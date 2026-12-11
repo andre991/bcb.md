@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4631"
+id: "bcb:resolucao:4631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4631"
 titulo: "Resolução N° 4.631"
-data_publicacao: "2018-02-22"
+data: "2018-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Define condições para as instituições financeiras contratarem operações de crédito rural por intermédio de agentes de crédito de rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-22"
 ementa: "Define condições para as instituições financeiras contratarem operações de crédito rural por intermédio de agentes de crédito de rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.631
 

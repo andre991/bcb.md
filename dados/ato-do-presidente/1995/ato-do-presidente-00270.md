@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-270"
+id: "bcb:ato-do-presidente:270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "270"
 titulo: "ATO-PRESI N. 000270"
-data_publicacao: "1995-05-15"
+data: "1995-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar liquidacao extrajudicial da NUCLEO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 57.550.402/0001-87), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-15"
 ementa: "I - decretar liquidacao extrajudicial da NUCLEO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 57.550.402/0001-87), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000270
 

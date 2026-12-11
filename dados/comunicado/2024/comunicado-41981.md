@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41981"
+id: "bcb:comunicado:41981"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41981"
 titulo: "Comunicado N° 41.981"
-data_publicacao: "2024-08-13"
+data: "2024-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41981"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-13"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41981"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.981
 

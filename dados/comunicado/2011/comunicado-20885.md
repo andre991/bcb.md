@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20885"
+id: "bcb:comunicado:20885"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20885"
 titulo: "COMUNICADO N. 020885"
-data_publicacao: "2011-04-11"
+data: "2011-04-11"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20885"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-11"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20885"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020885
 

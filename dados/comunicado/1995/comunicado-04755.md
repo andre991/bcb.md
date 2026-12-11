@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4755"
+id: "bcb:comunicado:4755"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4755"
 titulo: "COMUNICADO N. 004755"
-data_publicacao: "1995-09-01"
+data: "1995-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece instrucoes adicionais para o registro de dados no Sistema de Regis- tro de Operacoes de Credito com o Setor Publico (CADIP)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4755"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-01"
 ementa: "Estabelece instrucoes adicionais para o registro de dados no Sistema de Regis- tro de Operacoes de Credito com o Setor Publico (CADIP)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4755"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004755
 

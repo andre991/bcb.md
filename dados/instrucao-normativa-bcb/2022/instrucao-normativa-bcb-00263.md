@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-263"
+id: "bcb:instrucao-normativa-bcb:263"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "263"
 titulo: "Instrução Normativa BCB N° 263"
-data_publicacao: "2022-03-31"
+data: "2022-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga normativos do Sistema de Atendimento das Solicitações do Poder Judiciário ao Banco Central do Brasil (Bacen Jud) e do Cadastro de Clientes do Sistema Financeiro Nacional (CCS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=263"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-31"
 ementa: "Revoga normativos do Sistema de Atendimento das Solicitações do Poder Judiciário ao Banco Central do Brasil (Bacen Jud) e do Cadastro de Clientes do Sistema Financeiro Nacional (CCS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=263"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 263
 

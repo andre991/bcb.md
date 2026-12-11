@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41131"
+id: "bcb:comunicado:41131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41131"
 titulo: "Comunicado N° 41.131"
-data_publicacao: "2024-01-15"
+data: "2024-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos e prazos para a versão 5.08, ordinária, do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-15"
 ementa: "Comunica procedimentos e prazos para a versão 5.08, ordinária, do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.131
 

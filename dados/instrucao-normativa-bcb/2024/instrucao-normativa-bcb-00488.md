@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-488"
+id: "bcb:instrucao-normativa-bcb:488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "488"
 titulo: "Instrução Normativa BCB N° 488"
-data_publicacao: "2024-07-09"
+data: "2024-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece orientação para a rede bancária sobre o encaminhamento de cédulas nacionais legítimas da primeira família do Real, incluindo a cédula comemorativa de dez reais em polímero alusiva aos 500 Anos do Descobrimento do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-09"
 ementa: "Estabelece orientação para a rede bancária sobre o encaminhamento de cédulas nacionais legítimas da primeira família do Real, incluindo a cédula comemorativa de dez reais em polímero alusiva aos 500 Anos do Descobrimento do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 488
 

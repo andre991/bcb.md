@@ -1,15 +1,20 @@
 ---
-id: "resolucao-31"
+id: "bcb:resolucao:31"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "31"
 titulo: "Resolução Nº 31"
-data_publicacao: "1966-07-30"
+data: "1966-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS PARA RECEBIMENTO, PELOS BANCOS, DE DEPOSITOS A PRAZO FIXO E A REALIZACAO DE EMPRESTIMOS, AMBOS COM CLAUSULA DE CORRECAO MONETARIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=31"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-07-30"
 ementa: "NORMAS PARA RECEBIMENTO, PELOS BANCOS, DE DEPOSITOS A PRAZO FIXO E A REALIZACAO DE EMPRESTIMOS, AMBOS COM CLAUSULA DE CORRECAO MONETARIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=31"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 31
 

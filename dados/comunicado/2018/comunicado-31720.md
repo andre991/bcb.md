@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31720"
+id: "bcb:comunicado:31720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31720"
 titulo: "Comunicado N° 31.720"
-data_publicacao: "2018-03-02"
+data: "2018-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de Mato Grosso S.A. Desenvolve MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de Mato Grosso S.A. Desenvolve MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.720
 

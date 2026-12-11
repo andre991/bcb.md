@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21928"
+id: "bcb:comunicado:21928"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21928"
 titulo: "Comunicado Nº 21.928"
-data_publicacao: "2012-01-25"
+data: "2012-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga autorização para funcionamento da Central de Cessão de Crédito - C3."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21928"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-25"
 ementa: "Divulga autorização para funcionamento da Central de Cessão de Crédito - C3."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21928"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.928
 

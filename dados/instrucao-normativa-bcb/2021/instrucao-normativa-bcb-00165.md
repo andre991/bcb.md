@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-165"
+id: "bcb:instrucao-normativa-bcb:165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "165"
 titulo: "Instrução Normativa BCB N° 165"
-data_publicacao: "2021-10-07"
+data: "2021-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de preenchimento e o Leiaute do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que trata a Instrução Normativa BCB nº 81, de 23 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-07"
 ementa: "Altera as Instruções de preenchimento e o Leiaute do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que trata a Instrução Normativa BCB nº 81, de 23 de fevereiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 165
 

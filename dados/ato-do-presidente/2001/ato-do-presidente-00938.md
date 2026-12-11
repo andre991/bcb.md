@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-938"
+id: "bcb:ato-do-presidente:938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "938"
 titulo: "ATO-PRESI N. 000938"
-data_publicacao: "2001-08-09"
+data: "2001-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetida pelo Ato PRESI 234, de 03.03.95, publicado no Dia- rio Oficial da Uniao de 06.03.95, a DUARTE ROSA S.A. CORRETORA DE CAMBIO E VALORES (CNPJ 35.768.001/0001-65), com sede no Rio de Janei- ro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-09"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetida pelo Ato PRESI 234, de 03.03.95, publicado no Dia- rio Oficial da Uniao de 06.03.95, a DUARTE ROSA S.A. CORRETORA DE CAMBIO E VALORES (CNPJ 35.768.001/0001-65), com sede no Rio de Janei- ro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000938
 

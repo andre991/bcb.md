@@ -1,15 +1,20 @@
 ---
-id: "circular-1924"
+id: "bcb:circular:1924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1924"
 titulo: "Circular Nº 1.924"
-data_publicacao: "1991-03-27"
+data: "1991-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "CALCULO DOS RECURSOS DOS FUNDOS DE APLICACAO FINANCEIRA SUJEITOS A DEPOSITOS OBRIGATORIOS POR INSUFICIENCIA NA AQUISICAO DE TITULOS DE DESENVOLVIMENTO ECONOMICO VINCULADOS A PROJETOS CREDENCIADOS NO PROGRAMA DE FOMENTO A COMPETITIVIDADE INDUSTRIAL (PFCI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-27"
 ementa: "CALCULO DOS RECURSOS DOS FUNDOS DE APLICACAO FINANCEIRA SUJEITOS A DEPOSITOS OBRIGATORIOS POR INSUFICIENCIA NA AQUISICAO DE TITULOS DE DESENVOLVIMENTO ECONOMICO VINCULADOS A PROJETOS CREDENCIADOS NO PROGRAMA DE FOMENTO A COMPETITIVIDADE INDUSTRIAL (PFCI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.924
 

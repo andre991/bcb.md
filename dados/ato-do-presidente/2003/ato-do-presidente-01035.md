@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1035"
+id: "bcb:ato-do-presidente:1035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1035"
 titulo: "ATO-PRESI N. 001035"
-data_publicacao: "2003-07-03"
+data: "2003-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 803, de 15.05.98, publicado no Diário Oficial da União de 18.05.98, a BBC LEASING - ARRENDAMENTO MERCANTIL S.A. (CNPJ 37.623.907/0001-17), com sede em Aparecida de Goiânia (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-03"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 803, de 15.05.98, publicado no Diário Oficial da União de 18.05.98, a BBC LEASING - ARRENDAMENTO MERCANTIL S.A. (CNPJ 37.623.907/0001-17), com sede em Aparecida de Goiânia (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001035
 

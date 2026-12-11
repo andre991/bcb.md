@@ -1,15 +1,20 @@
 ---
-id: "circular-922"
+id: "bcb:circular:922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "922"
 titulo: "Circular Nº 922"
-data_publicacao: "1985-04-16"
+data: "1985-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS EM MOEDAS ESTRANGEIRAS - LIBERACAO DE RECURSOS ESTABELECIDOS PELA CIRCULAR 230, DE 29/08/74, PARA ATENDIMENTO DAS AMORTIZACOES NO EXTERIOR, PREVISTAS NO ESQUEMA DE PAGAMENTO DE EMPRESTIMO A QUE SE VINCULA O DEPOSITO - REPASSES NO PAIS, DESDE QUE NA DATA DA LIBERACAO TENHAM DECORRIDO NO MINIMO 180 (CENTO E OITENTA) DIAS A CONTAR DA DATA DA CONSTITUICAO DO DEPOSITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-04-16"
 ementa: "DEPOSITOS EM MOEDAS ESTRANGEIRAS - LIBERACAO DE RECURSOS ESTABELECIDOS PELA CIRCULAR 230, DE 29/08/74, PARA ATENDIMENTO DAS AMORTIZACOES NO EXTERIOR, PREVISTAS NO ESQUEMA DE PAGAMENTO DE EMPRESTIMO A QUE SE VINCULA O DEPOSITO - REPASSES NO PAIS, DESDE QUE NA DATA DA LIBERACAO TENHAM DECORRIDO NO MINIMO 180 (CENTO E OITENTA) DIAS A CONTAR DA DATA DA CONSTITUICAO DO DEPOSITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 922
 

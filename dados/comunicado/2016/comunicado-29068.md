@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29068"
+id: "bcb:comunicado:29068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29068"
 titulo: "Comunicado N° 29.068"
-data_publicacao: "2016-02-02"
+data: "2016-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 e 31 de janeiro e 01 de fevereiro de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-02"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 e 31 de janeiro e 01 de fevereiro de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.068
 

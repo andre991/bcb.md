@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29188"
+id: "bcb:comunicado:29188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29188"
 titulo: "Comunicado N° 29.188"
-data_publicacao: "2016-03-07"
+data: "2016-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Pilla Corretora de Valores Mobiliários e Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Pilla Corretora de Valores Mobiliários e Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.188
 

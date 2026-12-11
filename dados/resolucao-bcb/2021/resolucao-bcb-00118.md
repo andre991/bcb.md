@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-118"
+id: "bcb:resolucao-bcb:118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "118"
 titulo: "Resolução BCB N° 118"
-data_publicacao: "2021-07-22"
+data: "2021-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 1, de 12 de agosto de 2020, que institui o arranjo de pagamentos Pix e aprova o seu Regulamento, e o Regulamento anexo à Resolução BCB nº 1, de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-22"
 ementa: "Altera a Resolução BCB nº 1, de 12 de agosto de 2020, que institui o arranjo de pagamentos Pix e aprova o seu Regulamento, e o Regulamento anexo à Resolução BCB nº 1, de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 118
 

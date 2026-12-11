@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9998"
+id: "bcb:comunicado:9998"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9998"
 titulo: "COMUNICADO N. 009998"
-data_publicacao: "2002-09-02"
+data: "2002-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9998"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-02"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9998"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009998
 

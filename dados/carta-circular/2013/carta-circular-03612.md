@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3612"
+id: "bcb:carta-circular:3612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3612"
 titulo: "Carta Circular Nº 3.612"
-data_publicacao: "2013-09-18"
+data: "2013-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as informações que devem constar no relatório de que trata a Circular nº 3.647, de 4 de março de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-18"
 ementa: "Dispõe sobre as informações que devem constar no relatório de que trata a Circular nº 3.647, de 4 de março de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.612
 

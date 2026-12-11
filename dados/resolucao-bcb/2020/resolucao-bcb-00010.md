@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-10"
+id: "bcb:resolucao-bcb:10"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "10"
 titulo: "Resolução BCB N° 10"
-data_publicacao: "2020-08-20"
+data: "2020-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Circular nº 3.682, de 4 de novembro de 2013, que disciplina a prestação de serviço de pagamento no âmbito dos arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB), com a finalidade de estender o prazo para a adoção do BR Code."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=10"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-20"
 ementa: "Altera o Regulamento anexo à Circular nº 3.682, de 4 de novembro de 2013, que disciplina a prestação de serviço de pagamento no âmbito dos arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB), com a finalidade de estender o prazo para a adoção do BR Code."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=10"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 10
 

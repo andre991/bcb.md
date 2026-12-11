@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12888"
+id: "bcb:comunicado:12888"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12888"
 titulo: "COMUNICADO N. 012888"
-data_publicacao: "2005-01-18"
+data: "2005-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15, 16 e 17 de janeiro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12888"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-18"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15, 16 e 17 de janeiro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12888"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012888
 

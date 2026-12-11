@@ -1,15 +1,20 @@
 ---
-id: "circular-12"
+id: "bcb:circular:12"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "12"
 titulo: "Circular Nº 12"
-data_publicacao: "1965-09-17"
+data: "1965-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica aos estabelecimentos bancários normas regulando pedidos de autorização, formulados ao Banco Central, para a concessão de aval e fiança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=12"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-09-17"
 ementa: "Comunica aos estabelecimentos bancários normas regulando pedidos de autorização, formulados ao Banco Central, para a concessão de aval e fiança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=12"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 12
 

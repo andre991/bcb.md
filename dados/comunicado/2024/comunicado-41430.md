@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41430"
+id: "bcb:comunicado:41430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41430"
 titulo: "Comunicado N° 41.430"
-data_publicacao: "2024-03-28"
+data: "2024-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações relativas ao pedido de cancelamento de autorização para funcionamento da Simão Administradora de Consórcios Ltda., de 11 de março de 2024 (PE 265570)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-28"
 ementa: "Divulga informações relativas ao pedido de cancelamento de autorização para funcionamento da Simão Administradora de Consórcios Ltda., de 11 de março de 2024 (PE 265570)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.430
 

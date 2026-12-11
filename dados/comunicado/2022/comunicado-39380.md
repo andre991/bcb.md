@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39380"
+id: "bcb:comunicado:39380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39380"
 titulo: "Comunicado N° 39.380"
-data_publicacao: "2022-11-04"
+data: "2022-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-04"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.380
 

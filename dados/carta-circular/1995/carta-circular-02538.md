@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2538"
+id: "bcb:carta-circular:2538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2538"
 titulo: "Carta Circular Nº 2.538"
-data_publicacao: "1995-04-27"
+data: "1995-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos operacionais para a efetivacao das operacoes de captacao de recursos externos para financiamento de custeio, investimento e comercializacao da producao agropecuaria, de que trata a Resolucao n. 2.148, de 16.03.95 e Circular n. 2.564, de 27.04.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-27"
 ementa: "Define os procedimentos operacionais para a efetivacao das operacoes de captacao de recursos externos para financiamento de custeio, investimento e comercializacao da producao agropecuaria, de que trata a Resolucao n. 2.148, de 16.03.95 e Circular n. 2.564, de 27.04.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.538
 

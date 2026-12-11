@@ -1,15 +1,20 @@
 ---
-id: "circular-2523"
+id: "bcb:circular:2523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2523"
 titulo: "Circular Nº 2.523"
-data_publicacao: "1994-12-20"
+data: "1994-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga prazo para destruição de restos de cultura de algodão."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-20"
 ementa: "Prorroga prazo para destruição de restos de cultura de algodão."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.523
 

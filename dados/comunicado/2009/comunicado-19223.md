@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19223"
+id: "bcb:comunicado:19223"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19223"
 titulo: "COMUNICADO N. 019223"
-data_publicacao: "2009-12-28"
+data: "2009-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associa- do ao Catálogo de Mensagens e de Arquivos da RSFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19223"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-28"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associa- do ao Catálogo de Mensagens e de Arquivos da RSFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19223"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019223
 

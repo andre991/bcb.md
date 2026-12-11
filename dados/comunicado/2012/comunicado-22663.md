@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22663"
+id: "bcb:comunicado:22663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22663"
 titulo: "Comunicado Nº 22.663"
-data_publicacao: "2012-06-27"
+data: "2012-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Santinvest S.A. - Crédito, Financiamento e Investimentos e na Santinvest S.A. - Distribuidora de Títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Santinvest S.A. - Crédito, Financiamento e Investimentos e na Santinvest S.A. - Distribuidora de Títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.663
 

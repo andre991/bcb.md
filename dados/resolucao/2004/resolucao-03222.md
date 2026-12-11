@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3222"
+id: "bcb:resolucao:3222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3222"
 titulo: "Resolução Nº 3.222"
-data_publicacao: "2004-07-29"
+data: "2004-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a abertura de contas de depósitos em moeda estrangeira de titularidade de residentes no País ou no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-29"
 ementa: "Dispõe sobre a abertura de contas de depósitos em moeda estrangeira de titularidade de residentes no País ou no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.222
 

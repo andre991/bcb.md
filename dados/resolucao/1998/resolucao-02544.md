@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2544"
+id: "bcb:resolucao:2544"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2544"
 titulo: "Resolução Nº 2.544"
-data_publicacao: "1998-08-28"
+data: "1998-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida a regulamentação sobre linhas de crédito, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), destinadas a financiar a pré-comercialização da safra de café 1998/1999 e o custeio das lavouras cafeeiras, período agrícola 1998/1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2544"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-28"
 ementa: "Altera e consolida a regulamentação sobre linhas de crédito, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), destinadas a financiar a pré-comercialização da safra de café 1998/1999 e o custeio das lavouras cafeeiras, período agrícola 1998/1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2544"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.544
 

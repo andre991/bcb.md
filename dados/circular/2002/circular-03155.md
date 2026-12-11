@@ -1,15 +1,20 @@
 ---
-id: "circular-3155"
+id: "bcb:circular:3155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3155"
 titulo: "Circular Nº 3.155"
-data_publicacao: "2002-10-07"
+data: "2002-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o fator F\" aplicável às operações com ouro e com ativos e passivos referenciados em variação cambial, constante da fórmula do PLE de que trata o Regulamento Anexo IV da Resolução 2.099, de 1994, e modificações posteriores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-07"
 ementa: "Altera o fator F\" aplicável às operações com ouro e com ativos e passivos referenciados em variação cambial, constante da fórmula do PLE de que trata o Regulamento Anexo IV da Resolução 2.099, de 1994, e modificações posteriores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.155
 

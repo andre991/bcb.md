@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-29"
+id: "bcb:ato-de-diretor:29"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "29"
 titulo: "ATO-DE-DIRETOR N. 000029"
-data_publicacao: "1997-03-07"
+data: "1997-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO nas empresas ATIVACAO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 96.172.069/0001-71) e NEGOCIAL S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 62.269.352/0001-02), ambas com sede em Sao Paulo (SP), e PERFIL COR- RETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 24.543.688/0001-14), com sede em Recife (PE), todas em liquidacao extrajudicial, COMISSAO composta pelo Sr. PAULO GARCIA DE ANDRADE (matricula n. 8.107.180-9), na funcao de Presidente, e pelos Srs. AMADEU JOAO CAPARROZ (matricula n. 0.649.610-5) e ARTHUR COX VILLELA (matricula n. 1.362.840-2), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=29"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-07"
 ementa: "nomear, para proceder a INQUERITO nas empresas ATIVACAO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 96.172.069/0001-71) e NEGOCIAL S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 62.269.352/0001-02), ambas com sede em Sao Paulo (SP), e PERFIL COR- RETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 24.543.688/0001-14), com sede em Recife (PE), todas em liquidacao extrajudicial, COMISSAO composta pelo Sr. PAULO GARCIA DE ANDRADE (matricula n. 8.107.180-9), na funcao de Presidente, e pelos Srs. AMADEU JOAO CAPARROZ (matricula n. 0.649.610-5) e ARTHUR COX VILLELA (matricula n. 1.362.840-2), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=29"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000029
 

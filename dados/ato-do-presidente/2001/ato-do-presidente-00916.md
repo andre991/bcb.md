@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-916"
+id: "bcb:ato-do-presidente:916"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "916"
 titulo: "ATO-PRESI N. 000916"
-data_publicacao: "2001-03-28"
+data: "2001-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial do BANCO INTERPART S.A. (CNPJ 59.531.103/0001-20), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=916"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-28"
 ementa: "I _ decretar a liquidacao extrajudicial do BANCO INTERPART S.A. (CNPJ 59.531.103/0001-20), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=916"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000916
 

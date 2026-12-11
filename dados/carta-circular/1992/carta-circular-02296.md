@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2296"
+id: "bcb:carta-circular:2296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2296"
 titulo: "Carta Circular Nº 2.296"
-data_publicacao: "1992-07-08"
+data: "1992-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. ESTABELECE CONDICOES PARA AS TRANSFERENCIAS AO EXTERIOR DE VALORES DE TRANSPORTE MARITIMO INTERNACIONAL DE CARGAS, COMBINADO OU CONSOLIDADO, RELATIVO A IMPORTACAO BRASILEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-08"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. ESTABELECE CONDICOES PARA AS TRANSFERENCIAS AO EXTERIOR DE VALORES DE TRANSPORTE MARITIMO INTERNACIONAL DE CARGAS, COMBINADO OU CONSOLIDADO, RELATIVO A IMPORTACAO BRASILEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.296
 

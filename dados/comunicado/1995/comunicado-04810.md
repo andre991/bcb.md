@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4810"
+id: "bcb:comunicado:4810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4810"
 titulo: "COMUNICADO N. 004810"
-data_publicacao: "1995-10-03"
+data: "1995-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito da remessa de informacoes sobre os depositos a prazo de reaplicacao automatica, requeridas pela Circular n. 2.617, de 20.09.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-03"
 ementa: "Esclarece a respeito da remessa de informacoes sobre os depositos a prazo de reaplicacao automatica, requeridas pela Circular n. 2.617, de 20.09.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004810
 

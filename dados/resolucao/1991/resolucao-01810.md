@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1810"
+id: "bcb:resolucao:1810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1810"
 titulo: "Resolução Nº 1.810"
-data_publicacao: "1991-03-07"
+data: "1991-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "CONVERSÃO EM INVESTIMENTO DE CRÉDITOS EXTERNOS CORRESPONDENTES A DÍVIDAS DE ENTIDADES DO SETOR PÚBLICO FEDERAL, NO ÂMBITO DO PROGRAMA NACIONAL DE DESESTATIZAÇÃO, INSTITUÍDO PELA LEI Nº 8.031, DE 12.04.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-07"
 ementa: "CONVERSÃO EM INVESTIMENTO DE CRÉDITOS EXTERNOS CORRESPONDENTES A DÍVIDAS DE ENTIDADES DO SETOR PÚBLICO FEDERAL, NO ÂMBITO DO PROGRAMA NACIONAL DE DESESTATIZAÇÃO, INSTITUÍDO PELA LEI Nº 8.031, DE 12.04.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.810
 

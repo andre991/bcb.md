@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1601"
+id: "bcb:resolucao:1601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1601"
 titulo: "Resolução Nº 1.601"
-data_publicacao: "1989-04-27"
+data: "1989-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "DISPONIBILIDADES EM MOEDAS ESTRANGEIRAS - PERMITE AO BANCO CENTRAL ACOLHER DEPOSITOS EM MOEDA ESTRANGEIRA NO EXTERIOR TITULADOS POR INSTITUICOES FINANCEIRAS NACIONAIS OU ESTRANGEIRAS - REVOGACAO DA RESOLUCAO 637, DE 27/08/80, MANTIDAS TODAS AS CONDICOES DAS OPERACOES JA REALIZADAS, PELO PRAZO DE 30 DIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-04-27"
 ementa: "DISPONIBILIDADES EM MOEDAS ESTRANGEIRAS - PERMITE AO BANCO CENTRAL ACOLHER DEPOSITOS EM MOEDA ESTRANGEIRA NO EXTERIOR TITULADOS POR INSTITUICOES FINANCEIRAS NACIONAIS OU ESTRANGEIRAS - REVOGACAO DA RESOLUCAO 637, DE 27/08/80, MANTIDAS TODAS AS CONDICOES DAS OPERACOES JA REALIZADAS, PELO PRAZO DE 30 DIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.601
 

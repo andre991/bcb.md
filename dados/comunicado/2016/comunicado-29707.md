@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29707"
+id: "bcb:comunicado:29707"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29707"
 titulo: "Comunicado N° 29.707"
-data_publicacao: "2016-07-13"
+data: "2016-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29707"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-13"
 ementa: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29707"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.707
 

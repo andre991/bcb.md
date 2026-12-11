@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21653"
+id: "bcb:comunicado:21653"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21653"
 titulo: "COMUNICADO N. 021653"
-data_publicacao: "2011-11-03"
+data: "2011-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21653"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-03"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21653"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021653
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24637"
+id: "bcb:comunicado:24637"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24637"
 titulo: "Comunicado Nº 24.637"
-data_publicacao: "2013-10-10"
+data: "2013-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 09 de outubro de 2013"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24637"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-10"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 09 de outubro de 2013"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24637"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.637
 

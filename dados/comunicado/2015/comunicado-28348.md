@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28348"
+id: "bcb:comunicado:28348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28348"
 titulo: "Comunicado Nº 28.348"
-data_publicacao: "2015-08-25"
+data: "2015-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 22, 23 e 24 de agosto de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-25"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 22, 23 e 24 de agosto de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.348
 

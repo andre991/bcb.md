@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2574"
+id: "bcb:comunicado:2574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2574"
 titulo: "COMUNICADO N. 002574"
-data_publicacao: "1991-11-01"
+data: "1991-11-01"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-01"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002574
 

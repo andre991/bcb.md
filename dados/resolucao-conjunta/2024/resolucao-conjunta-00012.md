@@ -1,15 +1,20 @@
 ---
-id: "resolucao-conjunta-12"
+id: "bcb:resolucao-conjunta:12"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Conjunta"
 numero: "12"
 titulo: "Resolução Conjunta N° 12"
-data_publicacao: "2024-09-26"
+data: "2024-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a faculdade de concessão, como garantia de operações de crédito, do direito de resgate assegurado aos participantes de planos de previdência complementar aberta, aos segurados de seguros de pessoas e aos titulares de títulos de capitalização, de que trata a Lei nº 14.652, de 23 de agosto de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=12"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-26"
 ementa: "Dispõe sobre a faculdade de concessão, como garantia de operações de crédito, do direito de resgate assegurado aos participantes de planos de previdência complementar aberta, aos segurados de seguros de pessoas e aos titulares de títulos de capitalização, de que trata a Lei nº 14.652, de 23 de agosto de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=12"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Conjunta N° 12
 

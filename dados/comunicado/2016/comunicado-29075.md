@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29075"
+id: "bcb:comunicado:29075"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29075"
 titulo: "Comunicado N° 29.075"
-data_publicacao: "2016-02-03"
+data: "2016-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/03/2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29075"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-03"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/03/2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29075"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.075
 

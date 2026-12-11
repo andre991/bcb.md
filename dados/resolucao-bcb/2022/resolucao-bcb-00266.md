@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-266"
+id: "bcb:resolucao-bcb:266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "266"
 titulo: "Resolução BCB N° 266"
-data_publicacao: "2022-11-25"
+data: "2022-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera circulares e resolução BCB que estabelecem procedimentos para cálculo das parcelas do montante de ativos ponderados pelo risco (RWA), do Adicional Contracíclico de Capital Principal (ACPContracíclico) e do capital para cobertura do risco de variação das taxas de juros em instrumentos classificados na carteira bancária (IRRBB) para aplicação ao conglomerado do Tipo 3 e altera as circulares que estabelecem as parcelas de RWA nas abordagens simplificadas para aplicação aos conglomerados dos Tipos 2 e 3."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-25"
 ementa: "Altera circulares e resolução BCB que estabelecem procedimentos para cálculo das parcelas do montante de ativos ponderados pelo risco (RWA), do Adicional Contracíclico de Capital Principal (ACPContracíclico) e do capital para cobertura do risco de variação das taxas de juros em instrumentos classificados na carteira bancária (IRRBB) para aplicação ao conglomerado do Tipo 3 e altera as circulares que estabelecem as parcelas de RWA nas abordagens simplificadas para aplicação aos conglomerados dos Tipos 2 e 3."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 266
 

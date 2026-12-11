@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3419"
+id: "bcb:resolucao:3419"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3419"
 titulo: "Resolução Nº 3.419"
-data_publicacao: "2006-11-03"
+data: "2006-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alteração nas normas dos Empréstimos do Governo Federal (EGF) de leite, formalizados ao amparo de recursos obrigatórios (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3419"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-03"
 ementa: "Dispõe sobre alteração nas normas dos Empréstimos do Governo Federal (EGF) de leite, formalizados ao amparo de recursos obrigatórios (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3419"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.419
 

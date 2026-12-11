@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4292"
+id: "bcb:resolucao:4292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4292"
 titulo: "Resolução Nº 4.292"
-data_publicacao: "2013-12-20"
+data: "2013-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a portabilidade de operações de crédito realizadas com pessoas naturais, altera a Resolução nº 3.401, de 6 de setembro de 2006, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-20"
 ementa: "Dispõe sobre a portabilidade de operações de crédito realizadas com pessoas naturais, altera a Resolução nº 3.401, de 6 de setembro de 2006, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.292
 

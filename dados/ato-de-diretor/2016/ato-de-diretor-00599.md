@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-599"
+id: "bcb:ato-de-diretor:599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "599"
 titulo: "Ato de Diretor N° 599"
-data_publicacao: "2016-06-14"
+data: "2016-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão dos trabalhos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-14"
 ementa: "Prorroga o prazo para conclusão dos trabalhos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 599
 

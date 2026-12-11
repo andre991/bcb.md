@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2782"
+id: "bcb:resolucao:2782"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2782"
 titulo: "Resolução Nº 2.782"
-data_publicacao: "2000-10-18"
+data: "2000-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre créditos de custeio das safras agrícolas 2000/2001 e do nordeste 2001, destinados a beneficiários enquadrados no Grupo \"C\" do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF) e sobre ajustes na regulamentação do Programa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2782"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-18"
 ementa: "Dispõe sobre créditos de custeio das safras agrícolas 2000/2001 e do nordeste 2001, destinados a beneficiários enquadrados no Grupo \"C\" do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF) e sobre ajustes na regulamentação do Programa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2782"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.782
 

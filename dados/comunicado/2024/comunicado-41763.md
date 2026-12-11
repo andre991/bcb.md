@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41763"
+id: "bcb:comunicado:41763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41763"
 titulo: "Comunicado N° 41.763"
-data_publicacao: "2024-06-20"
+data: "2024-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Novinvest Corretora de Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-20"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Novinvest Corretora de Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.763
 

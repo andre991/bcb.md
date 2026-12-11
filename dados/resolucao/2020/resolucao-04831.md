@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4831"
+id: "bcb:resolucao:4831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4831"
 titulo: "Resolução N° 4.831"
-data_publicacao: "2020-06-25"
+data: "2020-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa a meta para a inflação e seu intervalo de tolerância para o ano de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-25"
 ementa: "Fixa a meta para a inflação e seu intervalo de tolerância para o ano de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.831
 

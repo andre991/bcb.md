@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1384"
+id: "bcb:resolucao:1384"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1384"
 titulo: "Resolução Nº 1.384"
-data_publicacao: "1987-08-27"
+data: "1987-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DO COEFICIENTE DIARIO CUMULATIVO DE FATORES DE DEFLACAO, DE QUE TRATA O ARTIGO 13, DO DECRETO-LEI 2335, DE 12/06/87 - REDUCAO DE 1,004670 PARA 1,003785, A PARTIR DE 01/09/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1384"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-27"
 ementa: "ALTERACAO DO COEFICIENTE DIARIO CUMULATIVO DE FATORES DE DEFLACAO, DE QUE TRATA O ARTIGO 13, DO DECRETO-LEI 2335, DE 12/06/87 - REDUCAO DE 1,004670 PARA 1,003785, A PARTIR DE 01/09/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1384"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.384
 

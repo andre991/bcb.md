@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-473"
+id: "bcb:resolucao-bcb:473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "473"
 titulo: "Resolução BCB N° 473"
-data_publicacao: "2025-05-20"
+data: "2025-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 76, de 23 de fevereiro de 2021, e a Resolução BCB nº 350, de 8 de novembro de 2023, para refletir mudanças operacionais na execução dos instrumentos de atuação do Banco Central do Brasil no mercado de câmbio brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-20"
 ementa: "Altera a Resolução BCB nº 76, de 23 de fevereiro de 2021, e a Resolução BCB nº 350, de 8 de novembro de 2023, para refletir mudanças operacionais na execução dos instrumentos de atuação do Banco Central do Brasil no mercado de câmbio brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 473
 

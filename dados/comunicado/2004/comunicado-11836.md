@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11836"
+id: "bcb:comunicado:11836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11836"
 titulo: "COMUNICADO N. 011836"
-data_publicacao: "2004-01-28"
+data: "2004-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga datas em que o Banco Central do Brasil não atuará no mercado interbancário de câmbio, no corrente ano."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-28"
 ementa: "Divulga datas em que o Banco Central do Brasil não atuará no mercado interbancário de câmbio, no corrente ano."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011836
 

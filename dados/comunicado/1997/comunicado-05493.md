@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5493"
+id: "bcb:comunicado:5493"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5493"
 titulo: "COMUNICADO N. 005493"
-data_publicacao: "1997-02-06"
+data: "1997-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica, as Instituicoes Financei- ras e Bolsas de Valores, o arquiva- mento do Inquerito da BANORTE PATRI- MONIAL S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5493"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-06"
 ementa: "Comunica, as Instituicoes Financei- ras e Bolsas de Valores, o arquiva- mento do Inquerito da BANORTE PATRI- MONIAL S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5493"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005493
 

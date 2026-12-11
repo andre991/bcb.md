@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-456"
+id: "bcb:ato-do-presidente:456"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "456"
 titulo: "ATO-PRESI N. 000456"
-data_publicacao: "1996-01-05"
+data: "1996-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. FELISARDO ALVES COSTA das funcoes de liquidante da CONMOVEL - CONSORCIO NACIONAL DE MOTO VEICU- LOS E ELETRODOMESTICOS S/C LTDA. (CGC n. 61.400.461/0001-46), em li- quidacao extrajudicial e com sede em Goiania (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=456"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-05"
 ementa: "I - dispensar o Sr. FELISARDO ALVES COSTA das funcoes de liquidante da CONMOVEL - CONSORCIO NACIONAL DE MOTO VEICU- LOS E ELETRODOMESTICOS S/C LTDA. (CGC n. 61.400.461/0001-46), em li- quidacao extrajudicial e com sede em Goiania (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=456"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000456
 

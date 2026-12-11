@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3613"
+id: "bcb:carta-circular:3613"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3613"
 titulo: "Carta Circular Nº 3.613"
-data_publicacao: "2013-10-09"
+data: "2013-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da aplicação do art. 3º da Resolução nº 4.271, de 30 de setembro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3613"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-09"
 ementa: "Esclarece acerca da aplicação do art. 3º da Resolução nº 4.271, de 30 de setembro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3613"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.613
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36749"
+id: "bcb:comunicado:36749"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36749"
 titulo: "Comunicado N° 36.749"
-data_publicacao: "2021-02-11"
+data: "2021-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36749"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-11"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36749"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.749
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2823"
+id: "bcb:carta-circular:2823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2823"
 titulo: "Carta Circular Nº 2.823"
-data_publicacao: "1998-11-13"
+data: "1998-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga os normativos que menciona."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-13"
 ementa: "Revoga os normativos que menciona."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.823
 

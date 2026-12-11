@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2695"
+id: "bcb:resolucao:2695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2695"
 titulo: "Resolução Nº 2.695"
-data_publicacao: "2000-02-24"
+data: "2000-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as aplicações dos recursos garantidores das provisões técnicas de sociedade seguradora e e ressegurador local em moeda estrangeira e sobre as aplicações dos recursos exigidos no País para a garantia das obrigações de ressegurador admitido."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-24"
 ementa: "Dispõe sobre as aplicações dos recursos garantidores das provisões técnicas de sociedade seguradora e e ressegurador local em moeda estrangeira e sobre as aplicações dos recursos exigidos no País para a garantia das obrigações de ressegurador admitido."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.695
 

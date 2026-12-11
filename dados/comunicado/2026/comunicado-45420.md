@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45420"
+id: "bcb:comunicado:45420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45420"
 titulo: "Comunicado N° 45.420"
-data_publicacao: "2026-06-18"
+data: "2026-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-18"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.420
 

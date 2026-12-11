@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-727"
+id: "bcb:instrucao-normativa-bcb:727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "727"
 titulo: "Instrução Normativa BCB N° 727"
-data_publicacao: "2026-04-24"
+data: "2026-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 282, de 27 de abril de 2022, que estabelece os modelos de documentos nº 6 – Demonstração dos Recursos de Consórcio e nº 7 – Demonstração das Variações das Disponibilidades de Grupos do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-24"
 ementa: "Altera a Instrução Normativa BCB nº 282, de 27 de abril de 2022, que estabelece os modelos de documentos nº 6 – Demonstração dos Recursos de Consórcio e nº 7 – Demonstração das Variações das Disponibilidades de Grupos do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 727
 

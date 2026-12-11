@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23491"
+id: "bcb:comunicado:23491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23491"
 titulo: "Comunicado Nº 23.491"
-data_publicacao: "2013-02-18"
+data: "2013-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Promove - Promoção de Negócios Mercantis Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Promove - Promoção de Negócios Mercantis Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.491
 

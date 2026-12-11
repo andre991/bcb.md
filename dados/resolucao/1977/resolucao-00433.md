@@ -1,15 +1,20 @@
 ---
-id: "resolucao-433"
+id: "bcb:resolucao:433"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "433"
 titulo: "Resolução Nº 433"
-data_publicacao: "1977-06-23"
+data: "1977-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 354, DE 02/12/75 - ISENCAO DO RECOLHIMENTO RESTITUIVEL PARA IMPORTACAO DE ALHO DA ESPANHA - PROPOE A ELIMINACAO DEFINITIVA DO IMPOSTO ADICIONAL DE 100%."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=433"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-06-23"
 ementa: "RESOLUCAO 354, DE 02/12/75 - ISENCAO DO RECOLHIMENTO RESTITUIVEL PARA IMPORTACAO DE ALHO DA ESPANHA - PROPOE A ELIMINACAO DEFINITIVA DO IMPOSTO ADICIONAL DE 100%."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=433"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 433
 

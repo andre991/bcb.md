@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32182"
+id: "bcb:comunicado:32182"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32182"
 titulo: "Comunicado N° 32.182"
-data_publicacao: "2018-06-15"
+data: "2018-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32182"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-15"
 ementa: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32182"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.182
 

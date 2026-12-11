@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3612"
+id: "bcb:resolucao:3612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3612"
 titulo: "Resolução Nº 3.612"
-data_publicacao: "2008-09-30"
+data: "2008-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos das Resoluções ns. 3.572, 3.573, 3.574, 3.575, 3.577, 3.578, 3.579 e 3.580, todas de 29 de maio de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-30"
 ementa: "Altera dispositivos das Resoluções ns. 3.572, 3.573, 3.574, 3.575, 3.577, 3.578, 3.579 e 3.580, todas de 29 de maio de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.612
 

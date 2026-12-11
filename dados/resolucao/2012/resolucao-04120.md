@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4120"
+id: "bcb:resolucao:4120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4120"
 titulo: "Resolução Nº 4.120"
-data_publicacao: "2012-08-02"
+data: "2012-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa o cumprimento do limite para renegociação das operações com recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) de que trata a Resolução nº 4.048, de 26 de janeiro de 2012; eleva o limite de crédito para retenção de matrizes suínas; autoriza o Financiamento Especial para Estocagem de Produtos Agropecuários não integrantes da PGPM (FEE) para leitão, o Financiamento para Estocagem de Produtos Agropecuários integrantes da Política de Garantia de Preços Mínimos (FEPM) e o Financiamento para Garantia de Preços ao Produtor (FGPP) para estocagem de derivados de suínos e de laranja; e suspende o FEE para derivados de suínos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-02"
 ementa: "Dispensa o cumprimento do limite para renegociação das operações com recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) de que trata a Resolução nº 4.048, de 26 de janeiro de 2012; eleva o limite de crédito para retenção de matrizes suínas; autoriza o Financiamento Especial para Estocagem de Produtos Agropecuários não integrantes da PGPM (FEE) para leitão, o Financiamento para Estocagem de Produtos Agropecuários integrantes da Política de Garantia de Preços Mínimos (FEPM) e o Financiamento para Garantia de Preços ao Produtor (FGPP) para estocagem de derivados de suínos e de laranja; e suspende o FEE para derivados de suínos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.120
 

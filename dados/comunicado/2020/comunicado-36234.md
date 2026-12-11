@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36234"
+id: "bcb:comunicado:36234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36234"
 titulo: "Comunicado N° 36.234"
-data_publicacao: "2020-10-01"
+data: "2020-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-01"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.234
 

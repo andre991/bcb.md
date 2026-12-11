@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2243"
+id: "bcb:carta-circular:2243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2243"
 titulo: "Carta Circular Nº 2.243"
-data_publicacao: "1992-01-09"
+data: "1992-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA E DIVULGA O DEMONSTRATIVO DE CONTROLE DO CUMPRIMENTO DA EXIGIBILIDADE DE APLICACOES EM CREDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-09"
 ementa: "ALTERA E DIVULGA O DEMONSTRATIVO DE CONTROLE DO CUMPRIMENTO DA EXIGIBILIDADE DE APLICACOES EM CREDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.243
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4842"
+id: "bcb:resolucao-cmn:4842"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4842"
 titulo: "Resolução CMN N° 4.842"
-data_publicacao: "2020-07-30"
+data: "2020-07-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Consolida os critérios gerais para mensuração e reconhecimento de ativos e passivos fiscais, correntes e diferidos, pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4842"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-30"
 ementa: "Consolida os critérios gerais para mensuração e reconhecimento de ativos e passivos fiscais, correntes e diferidos, pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4842"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.842
 

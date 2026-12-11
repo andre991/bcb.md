@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1366"
+id: "bcb:resolucao:1366"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1366"
 titulo: "Resolução Nº 1.366"
-data_publicacao: "1987-07-30"
+data: "1987-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE APOIO FINANCEIRO A ESTADOS E MUNICIPIOS - CRIACAO DE LINHAS DE CREDITO ATRAVES DA LEI 7614, DE 14/07/87, DESTINADAS A RECUPERAR AS FINANCAS DOS ESTADOS E MUNICIPIOS. LINHA DE CREDITO DE REFINANCIAMENTO E LINHA DE CREDITO DE CUSTEIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1366"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-30"
 ementa: "PROGRAMA DE APOIO FINANCEIRO A ESTADOS E MUNICIPIOS - CRIACAO DE LINHAS DE CREDITO ATRAVES DA LEI 7614, DE 14/07/87, DESTINADAS A RECUPERAR AS FINANCAS DOS ESTADOS E MUNICIPIOS. LINHA DE CREDITO DE REFINANCIAMENTO E LINHA DE CREDITO DE CUSTEIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1366"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.366
 

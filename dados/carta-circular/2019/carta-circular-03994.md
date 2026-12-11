@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3994"
+id: "bcb:carta-circular:3994"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3994"
 titulo: "Carta Circular N° 3.994"
-data_publicacao: "2019-12-23"
+data: "2019-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, altera e exclui rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro dos ativos não financeiros mantidos para venda."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3994"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-23"
 ementa: "Cria, altera e exclui rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro dos ativos não financeiros mantidos para venda."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3994"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.994
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3489"
+id: "bcb:circular:3489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3489"
 titulo: "Circular Nº 3.489"
-data_publicacao: "2010-03-18"
+data: "2010-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o aplicativo para acesso ao Sistema de Transferência de Reservas (STR) por meio da rede mundial de computadores (internet)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-18"
 ementa: "Regulamenta o aplicativo para acesso ao Sistema de Transferência de Reservas (STR) por meio da rede mundial de computadores (internet)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.489
 

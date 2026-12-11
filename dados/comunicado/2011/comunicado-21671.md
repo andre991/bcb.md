@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21671"
+id: "bcb:comunicado:21671"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21671"
 titulo: "COMUNICADO N. 021671"
-data_publicacao: "2011-11-08"
+data: "2011-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição do MSB Bank S.A. Banco de Câmbio e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21671"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-08"
 ementa: "Divulga Declaração de Propósito relativa à constituição do MSB Bank S.A. Banco de Câmbio e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21671"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021671
 

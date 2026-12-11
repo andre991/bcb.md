@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42782"
+id: "bcb:comunicado:42782"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42782"
 titulo: "Comunicado N° 42.782"
-data_publicacao: "2025-02-03"
+data: "2025-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a fevereiro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42782"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-03"
 ementa: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a fevereiro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42782"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.782
 

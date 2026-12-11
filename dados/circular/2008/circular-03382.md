@@ -1,15 +1,20 @@
 ---
-id: "circular-3382"
+id: "bcb:circular:3382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3382"
 titulo: "Circular Nº 3.382"
-data_publicacao: "2008-04-24"
+data: "2008-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa o envio, por parte das cooperativas de crédito, de comprovante de publicação de certidão de arquivamento expedida por Junta Comercial e determina sua manutenção à disposição do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-24"
 ementa: "Dispensa o envio, por parte das cooperativas de crédito, de comprovante de publicação de certidão de arquivamento expedida por Junta Comercial e determina sua manutenção à disposição do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.382
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40255"
+id: "bcb:comunicado:40255"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40255"
 titulo: "Comunicado N° 40.255"
-data_publicacao: "2023-06-06"
+data: "2023-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Economia e Crédito Mútuo dos Empregados nas Indústrias de Alimentação na Região da Grande Vitória do Estado do Espírito Santo – CREDI-ALIMENTO, em consonância com o disposto no artigo 23, incisos I e III e §1º, inciso I, da Resolução CMN nº 4.970, de 25 de novembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40255"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-06"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Economia e Crédito Mútuo dos Empregados nas Indústrias de Alimentação na Região da Grande Vitória do Estado do Espírito Santo – CREDI-ALIMENTO, em consonância com o disposto no artigo 23, incisos I e III e §1º, inciso I, da Resolução CMN nº 4.970, de 25 de novembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40255"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.255
 

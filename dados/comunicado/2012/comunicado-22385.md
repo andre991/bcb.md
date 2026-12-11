@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22385"
+id: "bcb:comunicado:22385"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22385"
 titulo: "Comunicado Nº 22.385"
-data_publicacao: "2012-05-02"
+data: "2012-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco BBM S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22385"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco BBM S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22385"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.385
 

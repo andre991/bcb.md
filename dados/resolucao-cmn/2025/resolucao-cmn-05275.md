@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5275"
+id: "bcb:resolucao-cmn:5275"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5275"
 titulo: "Resolução CMN N° 5.275"
-data_publicacao: "2025-12-18"
+data: "2025-12-18"
 orgao: "Conselho Monetário Nacional"
+resumo: "Institui bloqueio dinâmico, regionalizado ou integral ao enquadramento de operações no Programa de Garantia da Atividade Agropecuária – Proagro, em atendimento ao disposto no art. 66-B da Lei nº 8.171, de 17 de janeiro de 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5275"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-18"
 ementa: "Institui bloqueio dinâmico, regionalizado ou integral ao enquadramento de operações no Programa de Garantia da Atividade Agropecuária – Proagro, em atendimento ao disposto no art. 66-B da Lei nº 8.171, de 17 de janeiro de 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5275"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.275
 

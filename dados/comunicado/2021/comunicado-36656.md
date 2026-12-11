@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36656"
+id: "bcb:comunicado:36656"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36656"
 titulo: "Comunicado N° 36.656"
-data_publicacao: "2021-01-19"
+data: "2021-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o cronograma do primeiro ciclo de melhoria contínua da base de dados do CCS, para a correção dos CPFs suspensos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36656"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-19"
 ementa: "Altera o cronograma do primeiro ciclo de melhoria contínua da base de dados do CCS, para a correção dos CPFs suspensos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36656"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.656
 

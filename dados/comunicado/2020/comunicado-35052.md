@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35052"
+id: "bcb:comunicado:35052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35052"
 titulo: "Comunicado N° 35.052"
-data_publicacao: "2020-01-17"
+data: "2020-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-17"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.052
 

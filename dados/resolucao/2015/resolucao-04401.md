@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4401"
+id: "bcb:resolucao:4401"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4401"
 titulo: "Resolução Nº 4.401"
-data_publicacao: "2015-02-27"
+data: "2015-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os limites mínimos do indicador Liquidez de Curto Prazo (LCR) e as condições para sua observância."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4401"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-27"
 ementa: "Dispõe sobre os limites mínimos do indicador Liquidez de Curto Prazo (LCR) e as condições para sua observância."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4401"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.401
 

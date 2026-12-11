@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13415"
+id: "bcb:comunicado:13415"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13415"
 titulo: "COMUNICADO N. 013415"
-data_publicacao: "2005-06-03"
+data: "2005-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações relativas à vinculação de contratos de câmbio de exportação a registros de exportação (REs) de responsabilida- de de outra empresa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13415"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-03"
 ementa: "Divulga informações relativas à vinculação de contratos de câmbio de exportação a registros de exportação (REs) de responsabilida- de de outra empresa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13415"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013415
 

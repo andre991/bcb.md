@@ -1,15 +1,20 @@
 ---
-id: "circular-1833"
+id: "bcb:circular:1833"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1833"
 titulo: "Circular Nº 1.833"
-data_publicacao: "1990-10-31"
+data: "1990-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Programa federal de desregulamentação/Decreto 99.179, de 15/03/90 - Faculta às instituições autorizadas a funcionar pelo Banco Central a adoção do regime de capital autorizado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1833"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-31"
 ementa: "Programa federal de desregulamentação/Decreto 99.179, de 15/03/90 - Faculta às instituições autorizadas a funcionar pelo Banco Central a adoção do regime de capital autorizado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1833"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.833
 

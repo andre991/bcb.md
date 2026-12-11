@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12783"
+id: "bcb:comunicado:12783"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12783"
 titulo: "COMUNICADO N. 012783"
-data_publicacao: "2004-12-21"
+data: "2004-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 18, 19 e 20 de dezembro de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12783"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-21"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 18, 19 e 20 de dezembro de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12783"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012783
 

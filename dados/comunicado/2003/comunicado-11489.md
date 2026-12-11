@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11489"
+id: "bcb:comunicado:11489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11489"
 titulo: "COMUNICADO N. 011489"
-data_publicacao: "2003-10-07"
+data: "2003-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Informa sobre divulgação de registros e cancelamentos de registros de capitais estrangeiros na página do Banco Central do Brasil na internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-10-07"
 ementa: "Informa sobre divulgação de registros e cancelamentos de registros de capitais estrangeiros na página do Banco Central do Brasil na internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011489
 

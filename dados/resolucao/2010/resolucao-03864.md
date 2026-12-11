@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3864"
+id: "bcb:resolucao:3864"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3864"
 titulo: "Resolução Nº 3.864"
-data_publicacao: "2010-06-07"
+data: "2010-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições para financiamentos destinados à pesca e aquicultura."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3864"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-07"
 ementa: "Altera condições para financiamentos destinados à pesca e aquicultura."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3864"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.864
 

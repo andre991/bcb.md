@@ -1,15 +1,20 @@
 ---
-id: "circular-2290"
+id: "bcb:circular:2290"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2290"
 titulo: "Circular Nº 2.290"
-data_publicacao: "1993-03-18"
+data: "1993-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA A REMESSA DE 10% DE JUROS DO SETOR PÚBLICO VENCIDOS DE 1º.01 A 08.07.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2290"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-18"
 ementa: "AUTORIZA A REMESSA DE 10% DE JUROS DO SETOR PÚBLICO VENCIDOS DE 1º.01 A 08.07.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2290"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.290
 

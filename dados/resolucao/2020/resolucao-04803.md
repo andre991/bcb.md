@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4803"
+id: "bcb:resolucao:4803"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4803"
 titulo: "Resolução N° 4.803"
-data_publicacao: "2020-04-09"
+data: "2020-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios para a mensuração da provisão para créditos de liquidação duvidosa das operações renegociadas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil devido à pandemia da Covid-19."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4803"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-09"
 ementa: "Dispõe sobre os critérios para a mensuração da provisão para créditos de liquidação duvidosa das operações renegociadas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil devido à pandemia da Covid-19."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4803"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.803
 

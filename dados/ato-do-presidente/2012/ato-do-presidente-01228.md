@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1228"
+id: "bcb:ato-do-presidente:1228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1228"
 titulo: "Ato-Presi Nº 1.228"
-data_publicacao: "2012-08-09"
+data: "2012-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Quantia Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-09"
 ementa: "Decreta a liquidação extrajudicial da Quantia Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-Presi Nº 1.228
 

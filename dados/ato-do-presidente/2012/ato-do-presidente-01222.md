@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1222"
+id: "bcb:ato-do-presidente:1222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1222"
 titulo: "Ato-Presi Nº 1.222"
-data_publicacao: "2012-06-06"
+data: "2012-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial do Banco Porto Seguro S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-06"
 ementa: "Declara cessada a liquidação extrajudicial do Banco Porto Seguro S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-Presi Nº 1.222
 

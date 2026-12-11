@@ -1,15 +1,20 @@
 ---
-id: "circular-349"
+id: "bcb:circular:349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "349"
 titulo: "Circular Nº 349"
-data_publicacao: "1977-06-23"
+data: "1977-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - DEPOSITOS EM MOEDA ESTRANGEIRA JUNTO A BANCOS AUTORIZADOS A OPERAR EM CAMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-06-23"
 ementa: "EMPRESTIMOS EXTERNOS - DEPOSITOS EM MOEDA ESTRANGEIRA JUNTO A BANCOS AUTORIZADOS A OPERAR EM CAMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 349
 

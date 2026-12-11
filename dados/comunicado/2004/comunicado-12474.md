@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12474"
+id: "bcb:comunicado:12474"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12474"
 titulo: "COMUNICADO N. 012474"
-data_publicacao: "2004-08-31"
+data: "2004-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Pequenos Empresários, Microempre sários, Microempreendedores do Distrito Federal"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12474"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-31"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Pequenos Empresários, Microempre sários, Microempreendedores do Distrito Federal"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12474"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012474
 

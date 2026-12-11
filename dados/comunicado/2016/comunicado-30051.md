@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30051"
+id: "bcb:comunicado:30051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30051"
 titulo: "Comunicado N° 30.051"
-data_publicacao: "2016-10-18"
+data: "2016-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito Sul Riograndense - Sicredi União Metropolitana RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito Sul Riograndense - Sicredi União Metropolitana RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.051
 

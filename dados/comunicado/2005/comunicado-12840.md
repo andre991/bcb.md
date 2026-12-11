@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12840"
+id: "bcb:comunicado:12840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12840"
 titulo: "COMUNICADO N. 012840"
-data_publicacao: "2005-01-04"
+data: "2005-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda de títulos com compromisso de revenda assumido pelas instituições credenciadas a operar com o Demab."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-04"
 ementa: "Divulga oferta de venda de títulos com compromisso de revenda assumido pelas instituições credenciadas a operar com o Demab."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012840
 

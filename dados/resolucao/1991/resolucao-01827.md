@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1827"
+id: "bcb:resolucao:1827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1827"
 titulo: "Resolução Nº 1.827"
-data_publicacao: "1991-05-28"
+data: "1991-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa de prévia autorização do Banco Central do Brasil as importações financiadas com prazo de 361 a 720 dias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-28"
 ementa: "Dispensa de prévia autorização do Banco Central do Brasil as importações financiadas com prazo de 361 a 720 dias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.827
 

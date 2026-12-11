@@ -1,15 +1,20 @@
 ---
-id: "circular-2437"
+id: "bcb:circular:2437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2437"
 titulo: "Circular Nº 2.437"
-data_publicacao: "1994-06-30"
+data: "1994-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os valores nominais dos Bônus do Banco Central do Brasil (BBC) e das Notas do Banco Central (NBC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-30"
 ementa: "Altera os valores nominais dos Bônus do Banco Central do Brasil (BBC) e das Notas do Banco Central (NBC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.437
 

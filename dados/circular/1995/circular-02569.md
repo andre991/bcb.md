@@ -1,15 +1,20 @@
 ---
-id: "circular-2569"
+id: "bcb:circular:2569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2569"
 titulo: "Circular Nº 2.569"
-data_publicacao: "1995-05-05"
+data: "1995-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a gestão e administração da carteira de títulos dos Fundos de Investimento no Exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-05"
 ementa: "Dispõe sobre a gestão e administração da carteira de títulos dos Fundos de Investimento no Exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.569
 

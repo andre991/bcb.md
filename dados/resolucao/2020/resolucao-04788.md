@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4788"
+id: "bcb:resolucao:4788"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4788"
 titulo: "Resolução N° 4.788"
-data_publicacao: "2020-03-23"
+data: "2020-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.733, de 27 de junho de 2019, que dispõe sobre as condições de emissão de Letra Financeira por parte das instituições financeiras que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4788"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-23"
 ementa: "Altera a Resolução nº 4.733, de 27 de junho de 2019, que dispõe sobre as condições de emissão de Letra Financeira por parte das instituições financeiras que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4788"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.788
 

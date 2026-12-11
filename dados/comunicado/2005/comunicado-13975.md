@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13975"
+id: "bcb:comunicado:13975"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13975"
 titulo: "COMUNICADO N. 013975"
-data_publicacao: "2005-12-16"
+data: "2005-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a retirada da funcionalidade de bloqueio do sistema Bacen Jud 1.0."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13975"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-16"
 ementa: "Comunica a retirada da funcionalidade de bloqueio do sistema Bacen Jud 1.0."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13975"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013975
 

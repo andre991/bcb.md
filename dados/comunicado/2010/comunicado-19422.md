@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19422"
+id: "bcb:comunicado:19422"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19422"
 titulo: "COMUNICADO N. 019422"
-data_publicacao: "2010-03-09"
+data: "2010-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas e nomeada para cargos de órgãos estatutários de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19422"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-09"
 ementa: "Divulga nomes aprovados de pessoas eleitas e nomeada para cargos de órgãos estatutários de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19422"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019422
 

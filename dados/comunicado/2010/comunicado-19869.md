@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19869"
+id: "bcb:comunicado:19869"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19869"
 titulo: "COMUNICADO N. 019869"
-data_publicacao: "2010-06-29"
+data: "2010-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização nas instruções de preenchimento do documento de que tra- ta a Carta-Circular nº 3.418, de 22 de outubro de 2009, relativo ao Sistema de Informações de Crédito (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19869"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-29"
 ementa: "Comunica atualização nas instruções de preenchimento do documento de que tra- ta a Carta-Circular nº 3.418, de 22 de outubro de 2009, relativo ao Sistema de Informações de Crédito (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19869"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019869
 

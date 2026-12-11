@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3929"
+id: "bcb:carta-circular:3929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3929"
 titulo: "Carta Circular N° 3.929"
-data_publicacao: "2019-01-21"
+data: "2019-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro de operações de crédito com partes relacionadas, conforme o estabelecido na Resolução nº 4.693, de 29 de outubro de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-01-21"
 ementa: "Cria rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro de operações de crédito com partes relacionadas, conforme o estabelecido na Resolução nº 4.693, de 29 de outubro de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.929
 

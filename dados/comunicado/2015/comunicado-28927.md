@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28927"
+id: "bcb:comunicado:28927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28927"
 titulo: "Comunicado N° 28.927"
-data_publicacao: "2015-12-22"
+data: "2015-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-22"
 ementa: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.927
 

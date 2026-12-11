@@ -1,15 +1,20 @@
 ---
-id: "circular-6"
+id: "bcb:circular:6"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "6"
 titulo: "Circular Nº 6"
-data_publicacao: "1965-08-17"
+data: "1965-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o recolhimento da taxa de fiscalização no exercício de 1965."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=6"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-08-17"
 ementa: "Regulamenta o recolhimento da taxa de fiscalização no exercício de 1965."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=6"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 6
 

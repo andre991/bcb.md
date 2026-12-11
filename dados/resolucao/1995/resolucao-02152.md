@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2152"
+id: "bcb:resolucao:2152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2152"
 titulo: "Resolução Nº 2.152"
-data_publicacao: "1995-04-27"
+data: "1995-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as operações ativas autorizadas aos bancos de desenvolvimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-27"
 ementa: "Dispõe sobre as operações ativas autorizadas aos bancos de desenvolvimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.152
 

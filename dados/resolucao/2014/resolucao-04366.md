@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4366"
+id: "bcb:resolucao:4366"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4366"
 titulo: "Resolução Nº 4.366"
-data_publicacao: "2014-08-28"
+data: "2014-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o caput e o § 1º do art. 9°-V da Resolução nº 2.827, de 30 de março de 2001, que consolida e redefine as regras para o contingenciamento do crédito ao setor público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4366"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-28"
 ementa: "Altera o caput e o § 1º do art. 9°-V da Resolução nº 2.827, de 30 de março de 2001, que consolida e redefine as regras para o contingenciamento do crédito ao setor público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4366"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.366
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23022"
+id: "bcb:comunicado:23022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23022"
 titulo: "Comunicado Nº 23.022"
-data_publicacao: "2012-10-09"
+data: "2012-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no ICBC do Brasil Banco Múltiplo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no ICBC do Brasil Banco Múltiplo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.022
 

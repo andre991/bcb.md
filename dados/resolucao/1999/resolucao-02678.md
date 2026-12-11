@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2678"
+id: "bcb:resolucao:2678"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2678"
 titulo: "Resolução Nº 2.678"
-data_publicacao: "1999-12-21"
+data: "1999-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera prazos e condições relativamente aos limites mínimos de capital realizado e patrimônio líquido fixados no Regulamento Anexo II à Resolução nº 2.099, de 1994, com a redação dada pelo art. 1º da Resolução nº 2.607, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2678"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-21"
 ementa: "Altera prazos e condições relativamente aos limites mínimos de capital realizado e patrimônio líquido fixados no Regulamento Anexo II à Resolução nº 2.099, de 1994, com a redação dada pelo art. 1º da Resolução nº 2.607, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2678"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.678
 

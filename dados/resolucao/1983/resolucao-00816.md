@@ -1,15 +1,20 @@
 ---
-id: "resolucao-816"
+id: "bcb:resolucao:816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "816"
 titulo: "Resolução Nº 816"
-data_publicacao: "1983-04-06"
+data: "1983-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "APROVA O REGULAMENTO DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - IOF, QUE SUBSTITUI O CAPITULO 4 DO TITULO 4 DO MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-04-06"
 ementa: "APROVA O REGULAMENTO DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - IOF, QUE SUBSTITUI O CAPITULO 4 DO TITULO 4 DO MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 816
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42954"
+id: "bcb:comunicado:42954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42954"
 titulo: "Comunicado N° 42.954"
-data_publicacao: "2025-03-18"
+data: "2025-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 15, 16 e 17 de março de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-18"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 15, 16 e 17 de março de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.954
 

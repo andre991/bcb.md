@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18564"
+id: "bcb:comunicado:18564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18564"
 titulo: "COMUNICADO N. 018564"
-data_publicacao: "2009-06-10"
+data: "2009-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a taxa Selic, a partir de 12 de junho de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-10"
 ementa: "Divulga a meta para a taxa Selic, a partir de 12 de junho de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018564
 

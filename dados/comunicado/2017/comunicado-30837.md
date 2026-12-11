@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30837"
+id: "bcb:comunicado:30837"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30837"
 titulo: "Comunicado N° 30.837"
-data_publicacao: "2017-06-07"
+data: "2017-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Lecca Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30837"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Lecca Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30837"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.837
 

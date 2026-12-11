@@ -1,14 +1,18 @@
 ---
-id: "comunicado-7084"
+id: "bcb:comunicado:7084"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7084"
 titulo: "COMUNICADO N. 007084"
-data_publicacao: "1999-11-24"
+data: "1999-11-24"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7084"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-24"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7084"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007084
 

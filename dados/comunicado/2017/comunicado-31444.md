@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31444"
+id: "bcb:comunicado:31444"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31444"
 titulo: "Comunicado N° 31.444"
-data_publicacao: "2017-12-07"
+data: "2017-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Cambiall Cash Corretora de Câmbio Ltda., em consonância com o disposto no artigo 21, §1º, inciso I do Regulamento Anexo I à Resolução nº 4.122, de 2 de agosto de 2012, pelos motivos constantes no inciso V do referido artigo 21."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31444"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-07"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Cambiall Cash Corretora de Câmbio Ltda., em consonância com o disposto no artigo 21, §1º, inciso I do Regulamento Anexo I à Resolução nº 4.122, de 2 de agosto de 2012, pelos motivos constantes no inciso V do referido artigo 21."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31444"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.444
 

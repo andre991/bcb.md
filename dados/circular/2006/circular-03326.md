@@ -1,15 +1,20 @@
 ---
-id: "circular-3326"
+id: "bcb:circular:3326"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3326"
 titulo: "Circular Nº 3.326"
-data_publicacao: "2006-09-12"
+data: "2006-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as transferências interbancárias de recursos de que tratam as Resoluções 3.401 e 3.402, de 6 de setembro de 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3326"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-12"
 ementa: "Dispõe sobre as transferências interbancárias de recursos de que tratam as Resoluções 3.401 e 3.402, de 6 de setembro de 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3326"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.326
 

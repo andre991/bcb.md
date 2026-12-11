@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-457"
+id: "bcb:ato-de-diretor:457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "457"
 titulo: "Ato-de-Diretor Nº 457"
-data_publicacao: "2012-06-27"
+data: "2012-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga prazo para conclusão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-27"
 ementa: "Prorroga prazo para conclusão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-de-Diretor Nº 457
 

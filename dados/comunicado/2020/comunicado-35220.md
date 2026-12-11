@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35220"
+id: "bcb:comunicado:35220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35220"
 titulo: "Comunicado N° 35.220"
-data_publicacao: "2020-02-21"
+data: "2020-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Credicoamo Crédito Rural Cooperativa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-21"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Credicoamo Crédito Rural Cooperativa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.220
 

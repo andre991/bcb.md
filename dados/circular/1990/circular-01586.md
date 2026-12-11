@@ -1,15 +1,20 @@
 ---
-id: "circular-1586"
+id: "bcb:circular:1586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1586"
 titulo: "Circular Nº 1.586"
-data_publicacao: "1990-03-02"
+data: "1990-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Proíbe a inclusão, em contratos de abertura de contas de depósitos, de cláusulas que impeçam ou criem limitação à sustação de pagamento de cheques."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-02"
 ementa: "Proíbe a inclusão, em contratos de abertura de contas de depósitos, de cláusulas que impeçam ou criem limitação à sustação de pagamento de cheques."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.586
 

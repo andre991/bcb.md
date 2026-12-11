@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-589"
+id: "bcb:ato-do-presidente:589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "589"
 titulo: "ATO-PRESI N. 000589"
-data_publicacao: "1996-11-20"
+data: "1996-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetido, por Ato de 18.11.94, publicado no Diario O f icial da Uniao de 21.11.94, o BANCO SELLER S.A. (CGC n. 57.774.325/0001-49), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-20"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetido, por Ato de 18.11.94, publicado no Diario O f icial da Uniao de 21.11.94, o BANCO SELLER S.A. (CGC n. 57.774.325/0001-49), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000589
 

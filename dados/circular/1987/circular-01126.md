@@ -1,15 +1,20 @@
 ---
-id: "circular-1126"
+id: "bcb:circular:1126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1126"
 titulo: "Circular Nº 1.126"
-data_publicacao: "1987-02-05"
+data: "1987-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA - BANCOS COMERCIAIS E CAIXAS ECONOMICAS - ELIMINACAO DE PARCELA COMPOSTA EM TITULOS PUBLICOS FEDERAIS, PASSANDO OS RECOLHIMENTOS A SEREM EFETUADOS EM ESPECIE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-02-05"
 ementa: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA - BANCOS COMERCIAIS E CAIXAS ECONOMICAS - ELIMINACAO DE PARCELA COMPOSTA EM TITULOS PUBLICOS FEDERAIS, PASSANDO OS RECOLHIMENTOS A SEREM EFETUADOS EM ESPECIE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.126
 

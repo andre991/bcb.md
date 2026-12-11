@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4064"
+id: "bcb:carta-circular:4064"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4064"
 titulo: "Carta Circular N° 4.064"
-data_publicacao: "2020-06-30"
+data: "2020-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubrica contábil no Plano Contábil das Instituições do Sistema Financeiro Nacional para controle de saldo de crédito tributário."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4064"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-30"
 ementa: "Cria rubrica contábil no Plano Contábil das Instituições do Sistema Financeiro Nacional para controle de saldo de crédito tributário."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4064"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.064
 

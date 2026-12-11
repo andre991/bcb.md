@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33438"
+id: "bcb:comunicado:33438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33438"
 titulo: "Comunicado N° 33.438"
-data_publicacao: "2019-04-22"
+data: "2019-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Cooperativo do Brasil S.A. - Bancoob."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-22"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Cooperativo do Brasil S.A. - Bancoob."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.438
 

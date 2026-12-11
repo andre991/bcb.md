@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12032"
+id: "bcb:comunicado:12032"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12032"
 titulo: "COMUNICADO N. 012032"
-data_publicacao: "2004-04-08"
+data: "2004-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Cooperativa de Crédito Popular de Olímpia Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12032"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-08"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Cooperativa de Crédito Popular de Olímpia Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12032"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012032
 

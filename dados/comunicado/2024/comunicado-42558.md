@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42558"
+id: "bcb:comunicado:42558"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42558"
 titulo: "Comunicado N° 42.558"
-data_publicacao: "2024-12-16"
+data: "2024-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42558"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-16"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42558"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.558
 

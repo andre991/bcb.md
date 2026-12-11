@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3329"
+id: "bcb:carta-circular:3329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3329"
 titulo: "Carta Circular Nº 3.329"
-data_publicacao: "2008-07-15"
+data: "2008-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a retirada de circulação de cédulas e moedas nacionais identificadas como falsas ou de legitimidade duvidosa, por instituições financeiras titulares de conta Reservas Bancárias ou Conta de Liquidação, e seu envio ao Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-15"
 ementa: "Estabelece procedimentos para a retirada de circulação de cédulas e moedas nacionais identificadas como falsas ou de legitimidade duvidosa, por instituições financeiras titulares de conta Reservas Bancárias ou Conta de Liquidação, e seu envio ao Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.329
 

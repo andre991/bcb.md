@@ -1,15 +1,20 @@
 ---
-id: "circular-67"
+id: "bcb:circular:67"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "67"
 titulo: "Circular Nº 67"
-data_publicacao: "1966-12-28"
+data: "1966-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS PARA A CONCESSÃO DE AGÊNCIAS BANCÁRIAS PARA O ANO DE 1967 - REVISÃO DOS CRITÉRIOS NA CIRCULAR Nº 18, DE 7/12/65."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=67"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-12-28"
 ementa: "NORMAS PARA A CONCESSÃO DE AGÊNCIAS BANCÁRIAS PARA O ANO DE 1967 - REVISÃO DOS CRITÉRIOS NA CIRCULAR Nº 18, DE 7/12/65."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=67"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 67
 

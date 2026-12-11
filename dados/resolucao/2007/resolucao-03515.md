@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3515"
+id: "bcb:resolucao:3515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3515"
 titulo: "Resolução Nº 3.515"
-data_publicacao: "2007-11-30"
+data: "2007-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza que as despesas relacionadas a contratos de opção de venda em bolsas de mercadorias e futuros nacionais possam ser debitadas na conta gráfica do financiamento de custeio ou de comercialização, ao amparo de recursos obrigatórios de crédito rural (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-30"
 ementa: "Autoriza que as despesas relacionadas a contratos de opção de venda em bolsas de mercadorias e futuros nacionais possam ser debitadas na conta gráfica do financiamento de custeio ou de comercialização, ao amparo de recursos obrigatórios de crédito rural (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.515
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38714"
+id: "bcb:comunicado:38714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38714"
 titulo: "Comunicado N° 38.714"
-data_publicacao: "2022-05-31"
+data: "2022-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a4\" vigentes em junho de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-05-31"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a4\" vigentes em junho de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.714
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4627"
+id: "bcb:comunicado:4627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4627"
 titulo: "COMUNICADO N. 004627"
-data_publicacao: "1995-06-09"
+data: "1995-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracoes na relacao de agen- cias de turismo credenciadas a operar no Mercado de Cambio de Taxas Flutuan- tes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-09"
 ementa: "Divulga alteracoes na relacao de agen- cias de turismo credenciadas a operar no Mercado de Cambio de Taxas Flutuan- tes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004627
 

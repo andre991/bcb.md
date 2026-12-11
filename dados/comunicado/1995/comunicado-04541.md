@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4541"
+id: "bcb:comunicado:4541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4541"
 titulo: "COMUNICADO N. 004541"
-data_publicacao: "1995-04-10"
+data: "1995-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracoes na relacao de agen- cias de turismo e meios de hospedagem de turismo credenciados a operar no Mercado de Cambio de Taxas Flutuantes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-10"
 ementa: "Divulga alteracoes na relacao de agen- cias de turismo e meios de hospedagem de turismo credenciados a operar no Mercado de Cambio de Taxas Flutuantes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004541
 

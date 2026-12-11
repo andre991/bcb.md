@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11900"
+id: "bcb:comunicado:11900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11900"
 titulo: "COMUNICADO N. 011900"
-data_publicacao: "2004-02-17"
+data: "2004-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Lloyds TSB Bank PLC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Lloyds TSB Bank PLC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011900
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2188"
+id: "bcb:resolucao:2188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2188"
 titulo: "Resolução Nº 2.188"
-data_publicacao: "1995-08-10"
+data: "1995-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições dos Regulamentos Anexos I, II, III e IV à Resolução nº 1.289, de 20.03.87, e da Resolução nº 2.034, de 17.12.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-10"
 ementa: "Altera disposições dos Regulamentos Anexos I, II, III e IV à Resolução nº 1.289, de 20.03.87, e da Resolução nº 2.034, de 17.12.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.188
 

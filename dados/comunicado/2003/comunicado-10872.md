@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10872"
+id: "bcb:comunicado:10872"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10872"
 titulo: "COMUNICADO N. 010872"
-data_publicacao: "2003-03-26"
+data: "2003-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o exame de pleitos de interesse das instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10872"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-26"
 ementa: "Esclarece sobre o exame de pleitos de interesse das instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10872"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010872
 

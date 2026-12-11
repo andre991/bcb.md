@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-917"
+id: "bcb:ato-do-presidente:917"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "917"
 titulo: "ATO-PRESI N. 000917"
-data_publicacao: "2001-03-28"
+data: "2001-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial da MULTPLAN ADMINISTRADORA NACIONAL DE CONSORCIOS S/C LTDA. (CNPJ 79.448.098/0001-02), com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=917"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-28"
 ementa: "I _ decretar a liquidacao extrajudicial da MULTPLAN ADMINISTRADORA NACIONAL DE CONSORCIOS S/C LTDA. (CNPJ 79.448.098/0001-02), com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=917"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000917
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20876"
+id: "bcb:comunicado:20876"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20876"
 titulo: "COMUNICADO N. 020876"
-data_publicacao: "2011-04-08"
+data: "2011-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20876"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-08"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20876"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020876
 

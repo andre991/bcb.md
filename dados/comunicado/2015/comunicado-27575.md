@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27575"
+id: "bcb:comunicado:27575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27575"
 titulo: "Comunicado Nº 27.575"
-data_publicacao: "2015-04-01"
+data: "2015-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados da Grande Getúlio Vargas do Rio Grande do Sul, Sicredi Estação RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-01"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados da Grande Getúlio Vargas do Rio Grande do Sul, Sicredi Estação RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.575
 

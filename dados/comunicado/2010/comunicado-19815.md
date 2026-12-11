@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19815"
+id: "bcb:comunicado:19815"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19815"
 titulo: "COMUNICADO N. 019815"
-data_publicacao: "2010-06-15"
+data: "2010-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga cancelamento de parte do Comunicado nº 19.810, relativa ao Pt. 1001476936, de interesse da Cooperativa de Crédito de Livre Admissão de Associados de Bagé Sicredi Fronteira Sul RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19815"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-15"
 ementa: "Divulga cancelamento de parte do Comunicado nº 19.810, relativa ao Pt. 1001476936, de interesse da Cooperativa de Crédito de Livre Admissão de Associados de Bagé Sicredi Fronteira Sul RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19815"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019815
 

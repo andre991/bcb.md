@@ -1,15 +1,20 @@
 ---
-id: "circular-2872"
+id: "bcb:circular:2872"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2872"
 titulo: "Circular Nº 2.872"
-data_publicacao: "1999-03-04"
+data: "1999-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera custos financeiros por deficiências nos recolhimentos compulsórios/encaixes obrigatórios e na conta Reservas Bancárias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2872"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-04"
 ementa: "Altera custos financeiros por deficiências nos recolhimentos compulsórios/encaixes obrigatórios e na conta Reservas Bancárias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2872"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.872
 

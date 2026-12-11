@@ -1,15 +1,20 @@
 ---
-id: "circular-804"
+id: "bcb:circular:804"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "804"
 titulo: "Circular Nº 804"
-data_publicacao: "1983-07-29"
+data: "1983-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS EM MOEDA ESTRANGEIRA DO VALOR DAS VENDAS CELEBRADAS PELOS BANCOS AUTORIZADOS A OPERAR EM CAMBIO - CENTRALIZACAO DE PAGAMENTOS NO BANCO CENTRAL. REESCALONAMENTO DA DIVIDA EXTERNA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=804"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-29"
 ementa: "DEPOSITOS EM MOEDA ESTRANGEIRA DO VALOR DAS VENDAS CELEBRADAS PELOS BANCOS AUTORIZADOS A OPERAR EM CAMBIO - CENTRALIZACAO DE PAGAMENTOS NO BANCO CENTRAL. REESCALONAMENTO DA DIVIDA EXTERNA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=804"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 804
 

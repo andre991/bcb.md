@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36871"
+id: "bcb:comunicado:36871"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36871"
 titulo: "Comunicado N° 36.871"
-data_publicacao: "2021-03-11"
+data: "2021-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36871"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-11"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36871"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.871
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3944"
+id: "bcb:circular:3944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3944"
 titulo: "Circular N° 3.944"
-data_publicacao: "2019-05-29"
+data: "2019-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.681, de 4 de novembro de 2013, que dispõe sobre o gerenciamento de riscos, os requerimentos mínimos de patrimônio, a governança de instituições de pagamento e a preservação do valor e da liquidez dos saldos em contas de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-29"
 ementa: "Altera a Circular nº 3.681, de 4 de novembro de 2013, que dispõe sobre o gerenciamento de riscos, os requerimentos mínimos de patrimônio, a governança de instituições de pagamento e a preservação do valor e da liquidez dos saldos em contas de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.944
 

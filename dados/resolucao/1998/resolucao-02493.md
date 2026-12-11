@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2493"
+id: "bcb:resolucao:2493"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2493"
 titulo: "Resolução Nº 2.493"
-data_publicacao: "1998-05-07"
+data: "1998-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para a cessão de créditos a sociedades anônimas de objeto exclusivo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2493"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-07"
 ementa: "Estabelece condições para a cessão de créditos a sociedades anônimas de objeto exclusivo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2493"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.493
 

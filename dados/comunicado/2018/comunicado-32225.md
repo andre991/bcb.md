@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32225"
+id: "bcb:comunicado:32225"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32225"
 titulo: "Comunicado N° 32.225"
-data_publicacao: "2018-06-25"
+data: "2018-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica instruções para a remessa do documento de código 3026 - Dados Individualizados Complementares de Risco de Crédito do Sistema de Informações de Crédito (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32225"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-25"
 ementa: "Comunica instruções para a remessa do documento de código 3026 - Dados Individualizados Complementares de Risco de Crédito do Sistema de Informações de Crédito (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32225"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.225
 

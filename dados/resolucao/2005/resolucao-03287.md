@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3287"
+id: "bcb:resolucao:3287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3287"
 titulo: "Resolução Nº 3.287"
-data_publicacao: "2005-06-01"
+data: "2005-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de prazo adicional para pagamento dos financiamentos de custeio contratados no âmbito do Programa de Geração de Emprego e Renda Rural (Proger Rural). Estende aos agricultores familiares do Estado do Mato Grosso do Sul as prerrogativas das Resoluções 3.274 e 3.277, de 2005. Inclui o Estado do Mato Grosso do Sul na área de abrangência da Resolução 3.282, de 2005. Remaneja recursos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-01"
 ementa: "Dispõe sobre concessão de prazo adicional para pagamento dos financiamentos de custeio contratados no âmbito do Programa de Geração de Emprego e Renda Rural (Proger Rural). Estende aos agricultores familiares do Estado do Mato Grosso do Sul as prerrogativas das Resoluções 3.274 e 3.277, de 2005. Inclui o Estado do Mato Grosso do Sul na área de abrangência da Resolução 3.282, de 2005. Remaneja recursos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.287
 

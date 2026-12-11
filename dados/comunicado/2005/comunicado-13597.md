@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13597"
+id: "bcb:comunicado:13597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13597"
 titulo: "COMUNICADO N. 013597"
-data_publicacao: "2005-08-04"
+data: "2005-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção e de participação do controle na Geração Futuro Corretora de Valores S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção e de participação do controle na Geração Futuro Corretora de Valores S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013597
 

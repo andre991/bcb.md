@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3585"
+id: "bcb:carta-circular:3585"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3585"
 titulo: "Carta Circular Nº 3.585"
-data_publicacao: "2013-02-18"
+data: "2013-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para o registro de instrumentos financeiros representativos de operações de crédito e de arrendamento mercantil, de direitos creditórios decorrentes de operações de crédito e de arrendamento mercantil, e de cessões e alienações fiduciárias de operações de crédito e de arrendamento mercantil, em sistemas de registro e liquidação financeira de ativos autorizados pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3585"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-18"
 ementa: "Divulga procedimentos para o registro de instrumentos financeiros representativos de operações de crédito e de arrendamento mercantil, de direitos creditórios decorrentes de operações de crédito e de arrendamento mercantil, e de cessões e alienações fiduciárias de operações de crédito e de arrendamento mercantil, em sistemas de registro e liquidação financeira de ativos autorizados pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3585"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.585
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5024"
+id: "bcb:resolucao-cmn:5024"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5024"
 titulo: "Resolução CMN N° 5.024"
-data_publicacao: "2022-06-29"
+data: "2022-06-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas referentes ao Capítulo 1 (Disposições Preliminares), ao Capítulo 2 (Condições Básicas) e ao Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5024"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-29"
 ementa: "Ajusta normas referentes ao Capítulo 1 (Disposições Preliminares), ao Capítulo 2 (Condições Básicas) e ao Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5024"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.024
 

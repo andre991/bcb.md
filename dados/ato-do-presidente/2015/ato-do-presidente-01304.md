@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1304"
+id: "bcb:ato-do-presidente:1304"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1304"
 titulo: "Ato do Presidente N° 1.304"
-data_publicacao: "2015-10-07"
+data: "2015-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Pioneer Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1304"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-07"
 ementa: "Decreta a liquidação extrajudicial da Pioneer Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1304"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.304
 

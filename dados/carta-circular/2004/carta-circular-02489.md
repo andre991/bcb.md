@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2489"
+id: "bcb:carta-circular:2489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2489"
 titulo: "Carta Circular Nº 2.489"
-data_publicacao: "2004-09-02"
+data: "2004-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novo Demonstrativo do Saldo Exigivel - Depositos a Prazo de que tratam as Circulares n. 2.447, de 13.07.94, e n. 2.474, de 31.08.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-02"
 ementa: "Divulga novo Demonstrativo do Saldo Exigivel - Depositos a Prazo de que tratam as Circulares n. 2.447, de 13.07.94, e n. 2.474, de 31.08.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.489
 

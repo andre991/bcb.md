@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18724"
+id: "bcb:comunicado:18724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18724"
 titulo: "COMUNICADO N. 018724"
-data_publicacao: "2009-07-21"
+data: "2009-07-21"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-21"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018724
 

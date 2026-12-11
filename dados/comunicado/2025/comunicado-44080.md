@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44080"
+id: "bcb:comunicado:44080"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44080"
 titulo: "Comunicado N° 44.080"
-data_publicacao: "2025-10-22"
+data: "2025-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Sociedade de Crédito Direto, conforme consta do pedido para alteração de controle de 24 de setembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44080"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-22"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Sociedade de Crédito Direto, conforme consta do pedido para alteração de controle de 24 de setembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44080"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.080
 

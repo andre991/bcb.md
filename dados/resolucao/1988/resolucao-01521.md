@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1521"
+id: "bcb:resolucao:1521"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1521"
 titulo: "Resolução Nº 1.521"
-data_publicacao: "1988-09-21"
+data: "1988-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO BRASILEIRO DE FINANCIAMENTO - FASE IV MINUTAS DE CONTRATO DA REESTRUTURACAO DA DIVIDA EXTERNA JUNTO AOS BANCOS PRIVADOS ESTRANGEIROS, A SER FIRMADO PELO GOVERNO BRASILEIRO E A COMUNIDADE FINANCEIRA INTERNACIONAL PARALELL FINANCING AGREEMENT."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1521"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-09-21"
 ementa: "PLANO BRASILEIRO DE FINANCIAMENTO - FASE IV MINUTAS DE CONTRATO DA REESTRUTURACAO DA DIVIDA EXTERNA JUNTO AOS BANCOS PRIVADOS ESTRANGEIROS, A SER FIRMADO PELO GOVERNO BRASILEIRO E A COMUNIDADE FINANCEIRA INTERNACIONAL PARALELL FINANCING AGREEMENT."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1521"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.521
 

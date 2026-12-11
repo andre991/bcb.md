@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45351"
+id: "bcb:comunicado:45351"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45351"
 titulo: "Comunicado N° 45.351"
-data_publicacao: "2026-06-08"
+data: "2026-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Publicação da versão 6.00 do Manual de Segurança do Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45351"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-08"
 ementa: "Publicação da versão 6.00 do Manual de Segurança do Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45351"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.351
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5488"
+id: "bcb:comunicado:5488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5488"
 titulo: "COMUNICADO N. 005488"
-data_publicacao: "1997-02-05"
+data: "1997-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o impedimento para prestar servicos para o Programa de Garantia da Atividade Agrope cuaria - PROAGRO, na forma do MCR 7-9-13."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-05"
 ementa: "Comunica o impedimento para prestar servicos para o Programa de Garantia da Atividade Agrope cuaria - PROAGRO, na forma do MCR 7-9-13."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005488
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2847"
+id: "bcb:circular:2847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2847"
 titulo: "Circular Nº 2.847"
-data_publicacao: "1998-11-05"
+data: "1998-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga normas sem função, em desuso ou alteradas por regulamentação superveniente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-05"
 ementa: "Revoga normas sem função, em desuso ou alteradas por regulamentação superveniente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.847
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1908"
+id: "bcb:circular:1908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1908"
 titulo: "Circular Nº 1.908"
-data_publicacao: "1991-02-28"
+data: "1991-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - ALTERACAO DOS PROCEDIMENTOS PARA TROCA DE CHEQUES NAS SESSOES ESPECIFICAS - CHEQUES DE VALOR IGUAL OU INFERIOR A CR$ 4.000,00 CONTENDO CARIMBO DE COMPENSACAO COM DATA DO DIA DE SEU ACOLHIMENTO OU COM DATA DO DIA UTIL ANTERIOR AO DA SESSAO EM QUE ESTIVER SENDO TROCADO - PROPOSTA DA 14 SESSAO ORDINARIA DO GRUPO CONSULTIVO PARA ASSUNTOS DE COMPENSACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-28"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - ALTERACAO DOS PROCEDIMENTOS PARA TROCA DE CHEQUES NAS SESSOES ESPECIFICAS - CHEQUES DE VALOR IGUAL OU INFERIOR A CR$ 4.000,00 CONTENDO CARIMBO DE COMPENSACAO COM DATA DO DIA DE SEU ACOLHIMENTO OU COM DATA DO DIA UTIL ANTERIOR AO DA SESSAO EM QUE ESTIVER SENDO TROCADO - PROPOSTA DA 14 SESSAO ORDINARIA DO GRUPO CONSULTIVO PARA ASSUNTOS DE COMPENSACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.908
 

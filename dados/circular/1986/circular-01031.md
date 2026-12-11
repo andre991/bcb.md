@@ -1,15 +1,20 @@
 ---
-id: "circular-1031"
+id: "bcb:circular:1031"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1031"
 titulo: "Circular Nº 1.031"
-data_publicacao: "1986-05-20"
+data: "1986-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas com relação à politica de garantia de preços mínimos para os produtos agrícolas que enumera."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1031"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-20"
 ementa: "Baixa normas com relação à politica de garantia de preços mínimos para os produtos agrícolas que enumera."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1031"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.031
 

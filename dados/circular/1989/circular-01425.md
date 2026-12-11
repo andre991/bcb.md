@@ -1,15 +1,20 @@
 ---
-id: "circular-1425"
+id: "bcb:circular:1425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1425"
 titulo: "Circular Nº 1.425"
-data_publicacao: "1989-01-18"
+data: "1989-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento anexo à Resolução nº 1.008/1985, no que diz respeito às operações de \"Empréstimos de Liquidez\" aos bancos comerciais, que se aplicam, também, às caixas econômicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-18"
 ementa: "Altera o regulamento anexo à Resolução nº 1.008/1985, no que diz respeito às operações de \"Empréstimos de Liquidez\" aos bancos comerciais, que se aplicam, também, às caixas econômicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.425
 

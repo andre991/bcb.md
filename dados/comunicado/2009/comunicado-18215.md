@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18215"
+id: "bcb:comunicado:18215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18215"
 titulo: "COMUNICADO N. 018215"
-data_publicacao: "2009-03-24"
+data: "2009-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes na participação do controle societário e de pretendentes a cargos de administração na Administradora de Consórcio Real Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-24"
 ementa: "Divulga Declaração de Propósito de pretendentes na participação do controle societário e de pretendentes a cargos de administração na Administradora de Consórcio Real Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018215
 

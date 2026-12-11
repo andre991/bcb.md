@@ -1,15 +1,20 @@
 ---
-id: "circular-717"
+id: "bcb:circular:717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "717"
 titulo: "Circular Nº 717"
-data_publicacao: "1982-07-21"
+data: "1982-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a retirada de autos de processos administrativos em curso no Banco Central do Brasil, mediante requerimento de advogado devidamente constituído."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-07-21"
 ementa: "Faculta a retirada de autos de processos administrativos em curso no Banco Central do Brasil, mediante requerimento de advogado devidamente constituído."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 717
 

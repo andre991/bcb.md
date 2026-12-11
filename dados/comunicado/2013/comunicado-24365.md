@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24365"
+id: "bcb:comunicado:24365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24365"
 titulo: "Comunicado Nº 24.365"
-data_publicacao: "2013-08-22"
+data: "2013-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário da RB Capital Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário da RB Capital Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.365
 

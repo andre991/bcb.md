@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20175"
+id: "bcb:comunicado:20175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20175"
 titulo: "COMUNICADO N. 020175"
-data_publicacao: "2010-09-28"
+data: "2010-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga concessão de efeito suspensivo ao indeferimento do pleito de constituição da TRADIÇÃO CORRETORA DE CÂMBIO LTDA., tornando sem efeito a perda de validade, a partir de 2 de outubro de 2010, da autorização detida pela ZSW TURISMO LTDA. para operar no mercado de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-28"
 ementa: "Divulga concessão de efeito suspensivo ao indeferimento do pleito de constituição da TRADIÇÃO CORRETORA DE CÂMBIO LTDA., tornando sem efeito a perda de validade, a partir de 2 de outubro de 2010, da autorização detida pela ZSW TURISMO LTDA. para operar no mercado de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020175
 

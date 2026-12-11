@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5108"
+id: "bcb:resolucao-cmn:5108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5108"
 titulo: "Resolução CMN N° 5.108"
-data_publicacao: "2023-11-30"
+data: "2023-11-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a atuação das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil como contraparte em operações de carteiras de terceiros por elas administradas e sobre a segregação da atividade de administração de recursos de terceiros nessas instituições."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-30"
 ementa: "Dispõe sobre a atuação das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil como contraparte em operações de carteiras de terceiros por elas administradas e sobre a segregação da atividade de administração de recursos de terceiros nessas instituições."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.108
 

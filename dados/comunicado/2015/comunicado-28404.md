@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28404"
+id: "bcb:comunicado:28404"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28404"
 titulo: "Comunicado N° 28.404"
-data_publicacao: "2015-09-04"
+data: "2015-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Financeira Itaú CBD S.A. Crédito, Financiamneto e Investimento; Luizacred S.A. Sociedade de Crédito, Financiamento e Investimento; Banco Investcred Unibanco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28404"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-04"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Financeira Itaú CBD S.A. Crédito, Financiamneto e Investimento; Luizacred S.A. Sociedade de Crédito, Financiamento e Investimento; Banco Investcred Unibanco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28404"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.404
 

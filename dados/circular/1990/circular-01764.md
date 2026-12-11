@@ -1,15 +1,20 @@
 ---
-id: "circular-1764"
+id: "bcb:circular:1764"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1764"
 titulo: "Circular Nº 1.764"
-data_publicacao: "1990-06-21"
+data: "1990-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "FIXACAO DE NOVAS ALIQUOTAS DE RECOLHIMENTO COMPULSORIO ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA E SOB AVISO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1764"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-21"
 ementa: "FIXACAO DE NOVAS ALIQUOTAS DE RECOLHIMENTO COMPULSORIO ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA E SOB AVISO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1764"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.764
 

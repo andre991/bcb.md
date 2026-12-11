@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22051"
+id: "bcb:comunicado:22051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22051"
 titulo: "Comunicado Nº 22.051"
-data_publicacao: "2012-02-24"
+data: "2012-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Fator S/A Corretora de Valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-24"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Fator S/A Corretora de Valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.051
 

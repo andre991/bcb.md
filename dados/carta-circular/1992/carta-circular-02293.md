@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2293"
+id: "bcb:carta-circular:2293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2293"
 titulo: "Carta Circular Nº 2.293"
-data_publicacao: "1992-06-26"
+data: "1992-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE PROCESSAMENTO DE DESPESAS DO PROAGRO REFERENTES A ENQUADRAMENTOS EFETUADOS ATE 14.08.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-26"
 ementa: "DISPOE SOBRE PROCESSAMENTO DE DESPESAS DO PROAGRO REFERENTES A ENQUADRAMENTOS EFETUADOS ATE 14.08.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.293
 

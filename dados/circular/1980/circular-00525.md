@@ -1,15 +1,20 @@
 ---
-id: "circular-525"
+id: "bcb:circular:525"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "525"
 titulo: "Circular Nº 525"
-data_publicacao: "1980-04-30"
+data: "1980-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares para a aplicação do IOF nas operações de crédito enquadradas no sistema financeiro de habitação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=525"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-04-30"
 ementa: "Baixa normas complementares para a aplicação do IOF nas operações de crédito enquadradas no sistema financeiro de habitação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=525"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 525
 

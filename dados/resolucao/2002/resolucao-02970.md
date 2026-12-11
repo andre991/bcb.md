@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2970"
+id: "bcb:resolucao:2970"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2970"
 titulo: "Resolução Nº 2.970"
-data_publicacao: "2002-06-27"
+data: "2002-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Contingenciamento de Crédito ao Setor Público - Alteração do inciso VIII do parágrafo 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2970"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-27"
 ementa: "Contingenciamento de Crédito ao Setor Público - Alteração do inciso VIII do parágrafo 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2970"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.970
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12862"
+id: "bcb:comunicado:12862"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12862"
 titulo: "COMUNICADO N. 012862"
-data_publicacao: "2005-01-10"
+data: "2005-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento do Banco OK de Investimento S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12862"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-10"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento do Banco OK de Investimento S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12862"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012862
 

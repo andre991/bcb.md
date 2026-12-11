@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-616"
+id: "bcb:ato-do-presidente:616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "616"
 titulo: "ATO-PRESI N. 000616"
-data_publicacao: "1997-01-29"
+data: "1997-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a partir desta data, os Srs. PEDRO MICHELON, RONALDO SCHIMIDT GONCALVES DE ALMEIDA e RUY DIAS BRO- CHIERI do Conselho Diretor do BANCO DO ESTADO DE MATO GROSSO S.A. (CGC n. 03.468.907/0001-70), em regime de administracao especial tem- poraria, com sede em Cuiaba (MT)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-29"
 ementa: "I - dispensar, a partir desta data, os Srs. PEDRO MICHELON, RONALDO SCHIMIDT GONCALVES DE ALMEIDA e RUY DIAS BRO- CHIERI do Conselho Diretor do BANCO DO ESTADO DE MATO GROSSO S.A. (CGC n. 03.468.907/0001-70), em regime de administracao especial tem- poraria, com sede em Cuiaba (MT)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000616
 

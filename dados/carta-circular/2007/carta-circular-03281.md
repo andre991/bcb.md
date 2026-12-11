@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3281"
+id: "bcb:carta-circular:3281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3281"
 titulo: "Carta Circular Nº 3.281"
-data_publicacao: "2007-08-22"
+data: "2007-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende o cadastramento no serviço de mala-direta do Sistema Central de Risco de Crédito - SCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-22"
 ementa: "Suspende o cadastramento no serviço de mala-direta do Sistema Central de Risco de Crédito - SCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.281
 

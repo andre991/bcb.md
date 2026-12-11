@@ -1,15 +1,20 @@
 ---
-id: "circular-649"
+id: "bcb:circular:649"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "649"
 titulo: "Circular Nº 649"
-data_publicacao: "1981-08-24"
+data: "1981-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que o regulamento do Programa Nacional de Desenvolvimento da Pecuária (Propec) foi incluído no Capítulo 34 do MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=649"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-08-24"
 ementa: "Comunica que o regulamento do Programa Nacional de Desenvolvimento da Pecuária (Propec) foi incluído no Capítulo 34 do MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=649"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 649
 

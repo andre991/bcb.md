@@ -1,15 +1,20 @@
 ---
-id: "circular-2204"
+id: "bcb:circular:2204"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2204"
 titulo: "Circular Nº 2.204"
-data_publicacao: "1992-07-23"
+data: "1992-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "PERMITE A ABSORÇÃO PELOS ACIONISTAS OU SÓCIOS QUOTISTAS DO SALDO DE PREJUÍZOS ACUMULADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2204"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-23"
 ementa: "PERMITE A ABSORÇÃO PELOS ACIONISTAS OU SÓCIOS QUOTISTAS DO SALDO DE PREJUÍZOS ACUMULADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2204"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.204
 

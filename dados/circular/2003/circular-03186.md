@@ -1,15 +1,20 @@
 ---
-id: "circular-3186"
+id: "bcb:circular:3186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3186"
 titulo: "Circular Nº 3.186"
-data_publicacao: "2003-04-09"
+data: "2003-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre contemplação em grupos de consórcio por meio de lance embutido e de lance com recursos da conta vinculada do Fundo de Garantia do Tempo de Serviço - FGTS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-09"
 ementa: "Dispõe sobre contemplação em grupos de consórcio por meio de lance embutido e de lance com recursos da conta vinculada do Fundo de Garantia do Tempo de Serviço - FGTS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.186
 

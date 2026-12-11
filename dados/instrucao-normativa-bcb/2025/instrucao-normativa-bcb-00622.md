@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-622"
+id: "bcb:instrucao-normativa-bcb:622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "622"
 titulo: "Instrução Normativa BCB N° 622"
-data_publicacao: "2025-05-15"
+data: "2025-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o leiaute do Documento 6209 para elaboração e remessa de informações periódicas relativas a pagamentos de varejo e canais de atendimento previsto na Instrução Normativa nº 335, de 8 de dezembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-15"
 ementa: "Altera o leiaute do Documento 6209 para elaboração e remessa de informações periódicas relativas a pagamentos de varejo e canais de atendimento previsto na Instrução Normativa nº 335, de 8 de dezembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 622
 

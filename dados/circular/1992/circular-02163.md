@@ -1,15 +1,20 @@
 ---
-id: "circular-2163"
+id: "bcb:circular:2163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2163"
 titulo: "Circular Nº 2.163"
-data_publicacao: "1992-04-20"
+data: "1992-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a concessão de autorização para administrar consórcio, a transferência de controle, a cisão, incorporação e fusão de administradoras de consórcio já autorizadas, bem como disciplina a instrução de processos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-20"
 ementa: "Regulamenta a concessão de autorização para administrar consórcio, a transferência de controle, a cisão, incorporação e fusão de administradoras de consórcio já autorizadas, bem como disciplina a instrução de processos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.163
 

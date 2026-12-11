@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-141"
+id: "bcb:resolucao-bcb:141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "141"
 titulo: "Resolução BCB N° 141"
-data_publicacao: "2021-09-16"
+data: "2021-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 50, de 16 de dezembro de 2020, que dispõe sobre os requisitos para instauração e execução pelo Banco Central do Brasil do Ambiente Controlado de Testes para Inovações Financeiras e de Pagamento (Sandbox Regulatório) - Ciclo 1, bem como sobre os procedimentos e requisitos aplicáveis à classificação e à autorização para participação nesse ambiente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-16"
 ementa: "Altera a Resolução BCB nº 50, de 16 de dezembro de 2020, que dispõe sobre os requisitos para instauração e execução pelo Banco Central do Brasil do Ambiente Controlado de Testes para Inovações Financeiras e de Pagamento (Sandbox Regulatório) - Ciclo 1, bem como sobre os procedimentos e requisitos aplicáveis à classificação e à autorização para participação nesse ambiente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 141
 

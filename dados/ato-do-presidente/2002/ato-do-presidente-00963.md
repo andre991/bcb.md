@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-963"
+id: "bcb:ato-do-presidente:963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "963"
 titulo: "ATO-PRESI N. 000963"
-data_publicacao: "2002-04-17"
+data: "2002-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da OBJETIVA - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. (CNPJ 30.456.180/0001-81), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-17"
 ementa: "I - decretar a liquidação extrajudicial da OBJETIVA - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. (CNPJ 30.456.180/0001-81), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000963
 

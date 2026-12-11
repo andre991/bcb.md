@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34245"
+id: "bcb:comunicado:34245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34245"
 titulo: "Comunicado N° 34.245"
-data_publicacao: "2019-09-19"
+data: "2019-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 18 de setembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-19"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 18 de setembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.245
 

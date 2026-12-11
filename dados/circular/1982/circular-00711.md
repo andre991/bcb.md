@@ -1,15 +1,20 @@
 ---
-id: "circular-711"
+id: "bcb:circular:711"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "711"
 titulo: "Circular Nº 711"
-data_publicacao: "1982-07-12"
+data: "1982-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Por delegação de competência, altera o Plano Contábil das Sociedades corretoras, nos seguintes títulos: \"CAIXAS DE REGISTRO E LIQUIDAÇÃO\", \"CREDORES-CONTA LIQUIDAÇÕES PENDENTES\" e \"ENCARGOS E CONTRIBUIÇÕES SOCIAIS\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=711"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-07-12"
 ementa: "Por delegação de competência, altera o Plano Contábil das Sociedades corretoras, nos seguintes títulos: \"CAIXAS DE REGISTRO E LIQUIDAÇÃO\", \"CREDORES-CONTA LIQUIDAÇÕES PENDENTES\" e \"ENCARGOS E CONTRIBUIÇÕES SOCIAIS\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=711"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 711
 

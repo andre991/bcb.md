@@ -1,15 +1,20 @@
 ---
-id: "circular-3730"
+id: "bcb:circular:3730"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3730"
 titulo: "Circular Nº 3.730"
-data_publicacao: "2014-11-18"
+data: "2014-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares ns. 3.643 e 3.644, de 4 de março de 2013, as quais dispõem, respectivamente, sobre os procedimentos para o cálculo do montante dos ativos ponderados pelo risco na forma simplificada (RWArps), de que trata a Resolução nº 4.194, de 1º de março de 2013, e sobre os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWAcpad), de que trata a Resolução nº 4.193, de 1º de março de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3730"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-18"
 ementa: "Altera as Circulares ns. 3.643 e 3.644, de 4 de março de 2013, as quais dispõem, respectivamente, sobre os procedimentos para o cálculo do montante dos ativos ponderados pelo risco na forma simplificada (RWArps), de que trata a Resolução nº 4.194, de 1º de março de 2013, e sobre os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWAcpad), de que trata a Resolução nº 4.193, de 1º de março de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3730"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.730
 

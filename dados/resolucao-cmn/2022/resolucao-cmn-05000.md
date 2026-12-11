@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5000"
+id: "bcb:resolucao-cmn:5000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5000"
 titulo: "Resolução CMN N° 5.000"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a constituição e o funcionamento das sociedades de crédito imobiliário."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Dispõe sobre a constituição e o funcionamento das sociedades de crédito imobiliário."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.000
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-139"
+id: "bcb:instrucao-normativa-bcb:139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "139"
 titulo: "Instrução Normativa BCB N° 139"
-data_publicacao: "2021-08-04"
+data: "2021-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 128, de 22 de julho de 2021, que estabelece os procedimentos necessários para os testes formais de homologação no Diretório de Identificadores de Contas Transacionais (DICT), para a validação de QR Codes e para a validação da prestação de serviço de iniciação de transação de pagamento, no âmbito do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-04"
 ementa: "Altera a Instrução Normativa BCB nº 128, de 22 de julho de 2021, que estabelece os procedimentos necessários para os testes formais de homologação no Diretório de Identificadores de Contas Transacionais (DICT), para a validação de QR Codes e para a validação da prestação de serviço de iniciação de transação de pagamento, no âmbito do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 139
 

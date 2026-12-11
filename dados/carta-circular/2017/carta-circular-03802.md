@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3802"
+id: "bcb:carta-circular:3802"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3802"
 titulo: "Carta Circular N° 3.802"
-data_publicacao: "2017-01-25"
+data: "2017-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos relativos às medidas que devem ser adotadas por instituidores de arranjos de pagamento em funcionamento relacionadas à abertura de participação nos respectivos arranjos de pagamento, nos termos da Circular nº 3.682, de 4 de novembro de 2013, com a redação dada pela Circular nº 3.815, de 7 de dezembro de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3802"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-25"
 ementa: "Divulga esclarecimentos relativos às medidas que devem ser adotadas por instituidores de arranjos de pagamento em funcionamento relacionadas à abertura de participação nos respectivos arranjos de pagamento, nos termos da Circular nº 3.682, de 4 de novembro de 2013, com a redação dada pela Circular nº 3.815, de 7 de dezembro de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3802"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.802
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35035"
+id: "bcb:comunicado:35035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35035"
 titulo: "Comunicado N° 35.035"
-data_publicacao: "2020-01-14"
+data: "2020-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Porto Seguro Administradora de Consórcios LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-14"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Porto Seguro Administradora de Consórcios LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.035
 

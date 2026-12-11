@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4564"
+id: "bcb:resolucao:4564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4564"
 titulo: "Resolução N° 4.564"
-data_publicacao: "2017-03-31"
+data: "2017-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga o art. 9º-W e altera a redação do art. 9º-Y da Resolução no 2.827, de 30 de março de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-31"
 ementa: "Revoga o art. 9º-W e altera a redação do art. 9º-Y da Resolução no 2.827, de 30 de março de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.564
 

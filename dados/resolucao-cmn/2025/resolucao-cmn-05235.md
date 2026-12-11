@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5235"
+id: "bcb:resolucao-cmn:5235"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5235"
 titulo: "Resolução CMN N° 5.235"
-data_publicacao: "2025-07-11"
+data: "2025-07-11"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define os encargos financeiros para financiamentos rurais com recursos dos Fundos Constitucionais de Financiamento, de que trata a Seção 8 (Fundos Constitucionais de Financiamento) do Capítulo 7 (Encargos Financeiros e Limites de Crédito), ajusta normas da Seção 4-A (Metodologia de cálculo das Taxas de Juros Rurais dos Fundos Constitucionais de Financiamento – TRFC) do Capítulo 2 (Condições Básicas) e altera a Seção 6 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Capítulo 7 e a Seção 2 (Beneficiários) do Capítulo 1 (Disposições Preliminares) do Manual de Crédito Rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5235"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-11"
 ementa: "Define os encargos financeiros para financiamentos rurais com recursos dos Fundos Constitucionais de Financiamento, de que trata a Seção 8 (Fundos Constitucionais de Financiamento) do Capítulo 7 (Encargos Financeiros e Limites de Crédito), ajusta normas da Seção 4-A (Metodologia de cálculo das Taxas de Juros Rurais dos Fundos Constitucionais de Financiamento – TRFC) do Capítulo 2 (Condições Básicas) e altera a Seção 6 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Capítulo 7 e a Seção 2 (Beneficiários) do Capítulo 1 (Disposições Preliminares) do Manual de Crédito Rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5235"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.235
 

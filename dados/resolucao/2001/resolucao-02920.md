@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2920"
+id: "bcb:resolucao:2920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2920"
 titulo: "Resolução Nº 2.920"
-data_publicacao: "2001-12-26"
+data: "2001-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Contingenciamento do crédito ao setor público - Alteração da Resolução nº 2.827, de 2001 Limite para contratação de operações de crédito com órgãos e entidades públicos"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-26"
 ementa: "Contingenciamento do crédito ao setor público - Alteração da Resolução nº 2.827, de 2001 Limite para contratação de operações de crédito com órgãos e entidades públicos"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.920
 

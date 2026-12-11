@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4574"
+id: "bcb:comunicado:4574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4574"
 titulo: "COMUNICADO N. 004574"
-data_publicacao: "1995-05-05"
+data: "1995-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Bonus do Banco Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-05"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Bonus do Banco Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004574
 

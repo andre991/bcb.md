@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8192"
+id: "bcb:comunicado:8192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8192"
 titulo: "COMUNICADO N. 008192"
-data_publicacao: "2001-02-06"
+data: "2001-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 03, 04 e 05 de fevereiro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-06"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 03, 04 e 05 de fevereiro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008192
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44440"
+id: "bcb:comunicado:44440"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44440"
 titulo: "Comunicado N° 44.440"
-data_publicacao: "2025-12-23"
+data: "2025-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44440"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-23"
 ementa: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44440"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.440
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24917"
+id: "bcb:comunicado:24917"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24917"
 titulo: "Comunicado Nº 24.917"
-data_publicacao: "2013-12-03"
+data: "2013-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras TBF, os Redutores-R e as Taxas Referenciais TR relativos aos dias 30 de novembro e 01 e 02 de dezembro de 2013"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24917"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-03"
 ementa: "Divulga as Taxas Básicas Financeiras TBF, os Redutores-R e as Taxas Referenciais TR relativos aos dias 30 de novembro e 01 e 02 de dezembro de 2013"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24917"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.917
 

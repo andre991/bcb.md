@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20878"
+id: "bcb:comunicado:20878"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20878"
 titulo: "COMUNICADO N. 020878"
-data_publicacao: "2011-04-08"
+data: "2011-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20878"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-08"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20878"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020878
 

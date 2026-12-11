@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1424"
+id: "bcb:carta-circular:1424"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1424"
 titulo: "Carta Circular Nº 1.424"
-data_publicacao: "1986-06-24"
+data: "1986-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1424"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-06-24"
 ementa: "ALTERA O MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1424"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.424
 

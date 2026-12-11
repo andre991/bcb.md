@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-470"
+id: "bcb:resolucao-bcb:470"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "470"
 titulo: "Resolução BCB N° 470"
-data_publicacao: "2025-04-30"
+data: "2025-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para o cálculo, mediante abordagem padronizada, do valor diário da parcela dos ativos ponderados pelo risco – RWA relativa às sensibilidades dos instrumentos sujeitos ao risco de mercado – RWASENS e altera as Resoluções BCB ns. 200, de 11 de março de 2022, 111, de 6 de julho de 2021, 265, de 25 de novembro de 2022, e 313, de 26 de abril de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=470"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-30"
 ementa: "Estabelece os procedimentos para o cálculo, mediante abordagem padronizada, do valor diário da parcela dos ativos ponderados pelo risco – RWA relativa às sensibilidades dos instrumentos sujeitos ao risco de mercado – RWASENS e altera as Resoluções BCB ns. 200, de 11 de março de 2022, 111, de 6 de julho de 2021, 265, de 25 de novembro de 2022, e 313, de 26 de abril de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=470"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 470
 

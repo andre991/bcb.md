@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3631"
+id: "bcb:carta-circular:3631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3631"
 titulo: "Carta Circular Nº 3.631"
-data_publicacao: "2014-01-31"
+data: "2014-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a remessa de informações relativas à apuração dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal para as cooperativas de crédito que optarem pela apuração do montante dos ativos ponderados pelo risco na forma simplificada (RWArps), de que trata a Resolução n° 4.194, de 1º de março de 2013, e a Circular n° 3.643, de 4 de março de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-31"
 ementa: "Divulga procedimentos para a remessa de informações relativas à apuração dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal para as cooperativas de crédito que optarem pela apuração do montante dos ativos ponderados pelo risco na forma simplificada (RWArps), de que trata a Resolução n° 4.194, de 1º de março de 2013, e a Circular n° 3.643, de 4 de março de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.631
 

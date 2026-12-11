@@ -1,15 +1,20 @@
 ---
-id: "circular-1166"
+id: "bcb:circular:1166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1166"
 titulo: "Circular Nº 1.166"
-data_publicacao: "1987-04-30"
+data: "1987-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "BOLSAS DE MERCADORIAS E FUTUROS - CONDICOES PARA NEGOCIACAO DE CONTRATOS FUTUROS RELATIVOS A BOI GORDO E GARROTE - ALTERACAO - LIMITES MAXIMOS PARA AS POSICOES EM ABERTO COMPRADAS OU VENDIDAS, DETIDAS POR CLIENTE - REVOGACAO DAS CIRCULARES 1076, DE 08/10/86 E 1093, DE 21/11/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-04-30"
 ementa: "BOLSAS DE MERCADORIAS E FUTUROS - CONDICOES PARA NEGOCIACAO DE CONTRATOS FUTUROS RELATIVOS A BOI GORDO E GARROTE - ALTERACAO - LIMITES MAXIMOS PARA AS POSICOES EM ABERTO COMPRADAS OU VENDIDAS, DETIDAS POR CLIENTE - REVOGACAO DAS CIRCULARES 1076, DE 08/10/86 E 1093, DE 21/11/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.166
 

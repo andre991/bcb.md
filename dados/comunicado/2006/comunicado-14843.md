@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14843"
+id: "bcb:comunicado:14843"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14843"
 titulo: "COMUNICADO N. 014843"
-data_publicacao: "2006-09-05"
+data: "2006-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Auriverde SICOOB/SC - Cunha Porã - CREDIAL, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14843"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-05"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Auriverde SICOOB/SC - Cunha Porã - CREDIAL, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14843"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014843
 

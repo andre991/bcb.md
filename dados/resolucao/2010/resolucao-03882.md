@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3882"
+id: "bcb:resolucao:3882"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3882"
 titulo: "Resolução Nº 3.882"
-data_publicacao: "2010-06-30"
+data: "2010-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as condições para a concessão de financiamentos passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) destinados a obras de construção civil e capital de giro de empresas localizadas em municípios dos Estados de Alagoas e Pernambuco que decretaram situação de emergência ou calamidade pública."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3882"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-30"
 ementa: "Estabelece as condições para a concessão de financiamentos passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) destinados a obras de construção civil e capital de giro de empresas localizadas em municípios dos Estados de Alagoas e Pernambuco que decretaram situação de emergência ou calamidade pública."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3882"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.882
 

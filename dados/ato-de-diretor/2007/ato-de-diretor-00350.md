@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-350"
+id: "bcb:ato-de-diretor:350"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "350"
 titulo: "ATO-DE-DIRETOR N. 000350"
-data_publicacao: "2007-10-05"
+data: "2007-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, a partir desta data, a servidora MARLENE BESSA MAGGI (Matrícula 6.999.858-2) da função de Relatora da Comissão que procede a INQUERITO nas empresas CARAVELLO S.A. - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS E CARAVELLO S.A. - CORRETORA DE CÂMBIO, ambas Em liquidação extrajudicial (CNPJ 33.767.039/0001-98 e 03.136.334/0001-85, respectivamente), com sede no Rio de Janeiro (RJ), para a qual foi nomeada pelo ATO DE DIRETOR 343, de 21.03.2007, publicado no Diário Oficial da União de 22.03.2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=350"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-05"
 ementa: "I - dispensar, a pedido, a partir desta data, a servidora MARLENE BESSA MAGGI (Matrícula 6.999.858-2) da função de Relatora da Comissão que procede a INQUERITO nas empresas CARAVELLO S.A. - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS E CARAVELLO S.A. - CORRETORA DE CÂMBIO, ambas Em liquidação extrajudicial (CNPJ 33.767.039/0001-98 e 03.136.334/0001-85, respectivamente), com sede no Rio de Janeiro (RJ), para a qual foi nomeada pelo ATO DE DIRETOR 343, de 21.03.2007, publicado no Diário Oficial da União de 22.03.2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=350"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000350
 

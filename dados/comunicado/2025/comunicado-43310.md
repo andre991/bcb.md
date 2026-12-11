@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43310"
+id: "bcb:comunicado:43310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43310"
 titulo: "Comunicado N° 43.310"
-data_publicacao: "2025-06-11"
+data: "2025-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-11"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.310
 

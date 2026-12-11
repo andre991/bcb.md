@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15470"
+id: "bcb:comunicado:15470"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15470"
 titulo: "COMUNICADO N. 015470"
-data_publicacao: "2007-03-21"
+data: "2007-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15470"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-21"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15470"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015470
 

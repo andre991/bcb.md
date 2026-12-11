@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-708"
+id: "bcb:instrucao-normativa-bcb:708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "708"
 titulo: "Instrução Normativa BCB N° 708"
-data_publicacao: "2026-02-11"
+data: "2026-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 179, de 25 de outubro de 2021, que consolida e atualiza os procedimentos para a remessa do Balancete Combinado do Sistema Cooperativo, de que trata a Circular nº 3.669, de 2 de outubro de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-11"
 ementa: "Altera a Instrução Normativa BCB nº 179, de 25 de outubro de 2021, que consolida e atualiza os procedimentos para a remessa do Balancete Combinado do Sistema Cooperativo, de que trata a Circular nº 3.669, de 2 de outubro de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 708
 

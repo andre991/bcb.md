@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-673"
+id: "bcb:ato-do-presidente:673"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "673"
 titulo: "ATO-PRESI N. 000673"
-data_publicacao: "1997-05-15"
+data: "1997-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao ex- trajudicial da VEGA S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 36.149.557/0001-36), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=673"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-15"
 ementa: "I - decretar, por extensao, a liquidacao ex- trajudicial da VEGA S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CGC n. 36.149.557/0001-36), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=673"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000673
 

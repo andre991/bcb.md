@@ -1,15 +1,20 @@
 ---
-id: "circular-2092"
+id: "bcb:circular:2092"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2092"
 titulo: "Circular Nº 2.092"
-data_publicacao: "1991-12-03"
+data: "1991-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE OBRIGATORIEDADE DE CONSULTA PREVIA A CONSORCIADO PARA FORNECIMENTO DE SEU NOME E ENDERECO AOS PARTICIPANTES DO RESPECTIVO GRUPO E REVOGA O ARTIGO 01 DA CIRCULAR 2074, DE 31/10/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2092"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-03"
 ementa: "ESTABELECE OBRIGATORIEDADE DE CONSULTA PREVIA A CONSORCIADO PARA FORNECIMENTO DE SEU NOME E ENDERECO AOS PARTICIPANTES DO RESPECTIVO GRUPO E REVOGA O ARTIGO 01 DA CIRCULAR 2074, DE 31/10/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2092"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.092
 

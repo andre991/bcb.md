@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4215"
+id: "bcb:resolucao:4215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4215"
 titulo: "Resolução Nº 4.215"
-data_publicacao: "2013-04-30"
+data: "2013-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga os prazos para a contratação das linhas especiais de crédito de investimento e de custeio para os agricultores familiares enquadrados no Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) afetados pela seca ou estiagem na área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene), de que trata o MCR 10-19-7 e 9."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-30"
 ementa: "Prorroga os prazos para a contratação das linhas especiais de crédito de investimento e de custeio para os agricultores familiares enquadrados no Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) afetados pela seca ou estiagem na área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene), de que trata o MCR 10-19-7 e 9."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.215
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-386"
+id: "bcb:resolucao:386"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "386"
 titulo: "Resolução Nº 386"
-data_publicacao: "1976-07-21"
+data: "1976-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "NORMATIZACAO DAS OPERACOES DE CREDITO IMOBILIARIO - DEFINICAO DAS INSTITUICOES INTEGRANTES DO SISTEMA FINANCEIRO DA HABITACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=386"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-07-21"
 ementa: "NORMATIZACAO DAS OPERACOES DE CREDITO IMOBILIARIO - DEFINICAO DAS INSTITUICOES INTEGRANTES DO SISTEMA FINANCEIRO DA HABITACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=386"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 386
 

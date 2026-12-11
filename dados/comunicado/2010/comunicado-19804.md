@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19804"
+id: "bcb:comunicado:19804"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19804"
 titulo: "COMUNICADO N. 019804"
-data_publicacao: "2010-06-11"
+data: "2010-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco BVA S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19804"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco BVA S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19804"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019804
 

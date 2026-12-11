@@ -1,15 +1,20 @@
 ---
-id: "circular-1936"
+id: "bcb:circular:1936"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1936"
 titulo: "Circular Nº 1.936"
-data_publicacao: "1991-04-15"
+data: "1991-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. ALTERA O REGULAMENTO DO MERCADO DE CÂMBIO DE TAXAS FLUTUANTES - ATUALIZAÇÃO Nº 10 - CÂMBIO DE VIAJANTE E CARTÃO DE CRÉDITO INTERNACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1936"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-15"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. ALTERA O REGULAMENTO DO MERCADO DE CÂMBIO DE TAXAS FLUTUANTES - ATUALIZAÇÃO Nº 10 - CÂMBIO DE VIAJANTE E CARTÃO DE CRÉDITO INTERNACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1936"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.936
 

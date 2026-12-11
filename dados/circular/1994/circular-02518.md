@@ -1,15 +1,20 @@
 ---
-id: "circular-2518"
+id: "bcb:circular:2518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2518"
 titulo: "Circular Nº 2.518"
-data_publicacao: "1994-12-15"
+data: "1994-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados com relação a 24 de dezembro, quando dia útil, e ao último dia útil do ano."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-15"
 ementa: "Estabelece procedimentos a serem observados com relação a 24 de dezembro, quando dia útil, e ao último dia útil do ano."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.518
 

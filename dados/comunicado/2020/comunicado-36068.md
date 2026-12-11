@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36068"
+id: "bcb:comunicado:36068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36068"
 titulo: "Comunicado N° 36.068"
-data_publicacao: "2020-08-20"
+data: "2020-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-20"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.068
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22207"
+id: "bcb:comunicado:22207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22207"
 titulo: "Comunicado Nº 22.207"
-data_publicacao: "2012-03-28"
+data: "2012-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão de Associados de Colorado e Região - SICOOB COLORADO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão de Associados de Colorado e Região - SICOOB COLORADO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.207
 

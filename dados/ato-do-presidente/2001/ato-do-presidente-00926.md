@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-926"
+id: "bcb:ato-do-presidente:926"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "926"
 titulo: "ATO-PRESI N. 000926"
-data_publicacao: "2001-04-02"
+data: "2001-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "I _ dispensar, a pedido, FLAVIO CUNHA das funcoes de liquidante das empresas BANCO ECONOMICO S.A. (CNPJ 15.124.464/0001-87), com sede em Salvador (BA), e ECONOMICO S.A. ARRENDAMENTO MERCANTIL - ECOLEASING (CNPJ 15.102.080/0001-63), com sede em Sao Paulo (SP), ambas em liquidacao extrajudicial;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=926"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-02"
 ementa: "I _ dispensar, a pedido, FLAVIO CUNHA das funcoes de liquidante das empresas BANCO ECONOMICO S.A. (CNPJ 15.124.464/0001-87), com sede em Salvador (BA), e ECONOMICO S.A. ARRENDAMENTO MERCANTIL - ECOLEASING (CNPJ 15.102.080/0001-63), com sede em Sao Paulo (SP), ambas em liquidacao extrajudicial;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=926"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000926
 

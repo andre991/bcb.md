@@ -1,15 +1,20 @@
 ---
-id: "circular-2127"
+id: "bcb:circular:2127"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2127"
 titulo: "Circular Nº 2.127"
-data_publicacao: "1992-01-24"
+data: "1992-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O LIMITE DE FINANCIAMENTO E O PARÂMETRO DE CLASSIFICAÇÃO DE PEQUENAS E MÉDIAS EMPRESAS NO SEGMENTO AGROINDUSTRIAL DO PRODECER II."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2127"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-24"
 ementa: "ALTERA O LIMITE DE FINANCIAMENTO E O PARÂMETRO DE CLASSIFICAÇÃO DE PEQUENAS E MÉDIAS EMPRESAS NO SEGMENTO AGROINDUSTRIAL DO PRODECER II."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2127"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.127
 

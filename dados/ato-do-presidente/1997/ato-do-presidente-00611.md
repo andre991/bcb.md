@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-611"
+id: "bcb:ato-do-presidente:611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "611"
 titulo: "ATO-PRESI N. 000611"
-data_publicacao: "1997-01-20"
+data: "1997-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetido, pelo Ato PRESI N. 563, de 09.08.96, publicado no Diario Oficial da Uniao de 13.08.96, o BANCO COMERCIAL DE SAO PAULO S.A. (CGC n. 71.705.719/0001-76), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-20"
 ementa: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetido, pelo Ato PRESI N. 563, de 09.08.96, publicado no Diario Oficial da Uniao de 13.08.96, o BANCO COMERCIAL DE SAO PAULO S.A. (CGC n. 71.705.719/0001-76), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000611
 

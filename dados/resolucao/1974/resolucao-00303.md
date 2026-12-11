@@ -1,15 +1,20 @@
 ---
-id: "resolucao-303"
+id: "bcb:resolucao:303"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "303"
 titulo: "Resolução Nº 303"
-data_publicacao: "1974-10-11"
+data: "1974-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS - LIBERACAO, EM ESPECIE, DE 2% (DOIS POR CENTO), DOS DEPOSITOS SUJEITOS A RECOLHIMENTO COMPULSORIO, DE DE QUE TRATA A RESOLUCAO 169, DE 22/01/71."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=303"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-10-11"
 ementa: "DEPOSITOS COMPULSORIOS - LIBERACAO, EM ESPECIE, DE 2% (DOIS POR CENTO), DOS DEPOSITOS SUJEITOS A RECOLHIMENTO COMPULSORIO, DE DE QUE TRATA A RESOLUCAO 169, DE 22/01/71."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=303"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 303
 

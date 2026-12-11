@@ -1,15 +1,20 @@
 ---
-id: "circular-1585"
+id: "bcb:circular:1585"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1585"
 titulo: "Circular Nº 1.585"
-data_publicacao: "1990-02-23"
+data: "1990-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "CONSTITUICAO DE DEPOSITOS VOLUNTARIOS - CAPTACAO LIQUIDA DE POUPANCA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1585"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-23"
 ementa: "CONSTITUICAO DE DEPOSITOS VOLUNTARIOS - CAPTACAO LIQUIDA DE POUPANCA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1585"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.585
 

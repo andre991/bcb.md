@@ -1,15 +1,20 @@
 ---
-id: "circular-725"
+id: "bcb:circular:725"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "725"
 titulo: "Circular Nº 725"
-data_publicacao: "1982-08-19"
+data: "1982-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que as fichas de compensação relativas ao Documento de Crédito (DOC), quando a finalidade deste não puder ser cumprida em virtude de insuficiência na quantia transferida, podem ser devolvidas por \"transferência insuficiente para a finalidade indicada”, na forma que determina."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=725"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-08-19"
 ementa: "Comunica que as fichas de compensação relativas ao Documento de Crédito (DOC), quando a finalidade deste não puder ser cumprida em virtude de insuficiência na quantia transferida, podem ser devolvidas por \"transferência insuficiente para a finalidade indicada”, na forma que determina."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=725"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 725
 

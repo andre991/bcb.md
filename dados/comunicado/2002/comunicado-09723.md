@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9723"
+id: "bcb:comunicado:9723"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9723"
 titulo: "COMUNICADO N. 009723"
-data_publicacao: "2002-07-08"
+data: "2002-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores solicitação da Agência Nacional de Saúde Suplementar, referente a indisponibilidade de bens de administradores da Medplan - Serviços Médicos e Odontológicos Ltda. - Sob regime de direção fiscal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9723"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-08"
 ementa: "Transmite às instituições financeiras e bolsas de valores solicitação da Agência Nacional de Saúde Suplementar, referente a indisponibilidade de bens de administradores da Medplan - Serviços Médicos e Odontológicos Ltda. - Sob regime de direção fiscal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9723"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009723
 

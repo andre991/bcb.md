@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16051"
+id: "bcb:comunicado:16051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16051"
 titulo: "COMUNICADO N. 016051"
-data_publicacao: "2007-09-03"
+data: "2007-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-03"
 ementa: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016051
 

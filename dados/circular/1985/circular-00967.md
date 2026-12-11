@@ -1,15 +1,20 @@
 ---
-id: "circular-967"
+id: "bcb:circular:967"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "967"
 titulo: "Circular Nº 967"
-data_publicacao: "1985-10-30"
+data: "1985-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS REGISTRADOS EM MOEDAS ESTRANGEIRAS - CIRCULAR 230, DE 29/08/74 - ALTERACAO DO PRE-AVISO DE 15 PARA 30 DIAS - PLANO BRASILEIRO DE FINANCIAMENTO - MEDIDAS TRANSITORIAS - TETO DE REEMPRESTIMOS AO SETOR PRIVADO - PERIODO DE SETEMBRO A DEZEMBRO DE 1985."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=967"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-10-30"
 ementa: "DEPOSITOS REGISTRADOS EM MOEDAS ESTRANGEIRAS - CIRCULAR 230, DE 29/08/74 - ALTERACAO DO PRE-AVISO DE 15 PARA 30 DIAS - PLANO BRASILEIRO DE FINANCIAMENTO - MEDIDAS TRANSITORIAS - TETO DE REEMPRESTIMOS AO SETOR PRIVADO - PERIODO DE SETEMBRO A DEZEMBRO DE 1985."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=967"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 967
 

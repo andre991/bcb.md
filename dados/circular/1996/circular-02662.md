@@ -1,15 +1,20 @@
 ---
-id: "circular-2662"
+id: "bcb:circular:2662"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2662"
 titulo: "Circular Nº 2.662"
-data_publicacao: "1996-02-08"
+data: "1996-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para registro de capitais estrangeiros aplicados no País por pessoas físicas ou jurídicas domiciliadas ou com sede no exterior, fundos e outras entidades de investimento coletivo estrangeiros em Fundos Mútuos de Investimento em Empresas Emergentes, constituídos de acordo com a Instrução CVM nº 209, de 25.03.94, e regulamentação subseqüente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2662"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-08"
 ementa: "Estabelece condições para registro de capitais estrangeiros aplicados no País por pessoas físicas ou jurídicas domiciliadas ou com sede no exterior, fundos e outras entidades de investimento coletivo estrangeiros em Fundos Mútuos de Investimento em Empresas Emergentes, constituídos de acordo com a Instrução CVM nº 209, de 25.03.94, e regulamentação subseqüente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2662"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.662
 

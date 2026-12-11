@@ -1,15 +1,20 @@
 ---
-id: "circular-1873"
+id: "bcb:circular:1873"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1873"
 titulo: "Circular Nº 1.873"
-data_publicacao: "1990-12-27"
+data: "1990-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "INCLUSAO DO BONUS DO BANCO CENTRAL DO BRASIL (BBC) DA POSICAO PROPRIA DE CADA INSTITUICAO, REGISTRADOS NO SISTEMA ESPECIAL DE LIQUIDACAO E CUSTODIA (SELIC), NO CALCULO DO LIMITE DAS OPERACOES DA LINHA ESPECIAL DE LIQUIDEZ INSTITUIDA PELA RESOLUCAO 1717, DE 29/05/90 - ALTERACAO DOS CUSTOS. REVOGACAO DA CIRCULAR 1852, DE 28/11/90. ANEXO, CARTA PROPOSTA ANEXA A CIRCULAR 1873, DE 27/12/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1873"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-27"
 ementa: "INCLUSAO DO BONUS DO BANCO CENTRAL DO BRASIL (BBC) DA POSICAO PROPRIA DE CADA INSTITUICAO, REGISTRADOS NO SISTEMA ESPECIAL DE LIQUIDACAO E CUSTODIA (SELIC), NO CALCULO DO LIMITE DAS OPERACOES DA LINHA ESPECIAL DE LIQUIDEZ INSTITUIDA PELA RESOLUCAO 1717, DE 29/05/90 - ALTERACAO DOS CUSTOS. REVOGACAO DA CIRCULAR 1852, DE 28/11/90. ANEXO, CARTA PROPOSTA ANEXA A CIRCULAR 1873, DE 27/12/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1873"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.873
 

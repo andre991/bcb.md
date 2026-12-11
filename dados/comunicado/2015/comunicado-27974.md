@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27974"
+id: "bcb:comunicado:27974"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27974"
 titulo: "Comunicado Nº 27.974"
-data_publicacao: "2015-06-05"
+data: "2015-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão Centro Serrana do Espirito Santo Sicoob Centro Serrano."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27974"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão Centro Serrana do Espirito Santo Sicoob Centro Serrano."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27974"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.974
 

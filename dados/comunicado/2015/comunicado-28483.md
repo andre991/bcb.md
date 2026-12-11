@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28483"
+id: "bcb:comunicado:28483"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28483"
 titulo: "Comunicado N° 28.483"
-data_publicacao: "2015-09-21"
+data: "2015-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados da Região de Palmeira das Missões - Sicredi Grande Palmeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28483"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-21"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados da Região de Palmeira das Missões - Sicredi Grande Palmeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28483"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.483
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37052"
+id: "bcb:comunicado:37052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37052"
 titulo: "Comunicado N° 37.052"
-data_publicacao: "2021-04-23"
+data: "2021-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-23"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.052
 

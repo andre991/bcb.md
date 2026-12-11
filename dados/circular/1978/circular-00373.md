@@ -1,15 +1,20 @@
 ---
-id: "circular-373"
+id: "bcb:circular:373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "373"
 titulo: "Circular Nº 373"
-data_publicacao: "1978-04-26"
+data: "1978-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "ESTIAGEM NA REGIAO CENTRO-SUL - ASSISTENCIA FINANCEIRA ESPECIAL AOS AGRICULTORES DE SAO PAULO, PARANA, SANTA CATARINA, RIO GRANDE DO SUL E MATO GROSSO - ANO AGRICOLA 1977/1978."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-04-26"
 ementa: "ESTIAGEM NA REGIAO CENTRO-SUL - ASSISTENCIA FINANCEIRA ESPECIAL AOS AGRICULTORES DE SAO PAULO, PARANA, SANTA CATARINA, RIO GRANDE DO SUL E MATO GROSSO - ANO AGRICOLA 1977/1978."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 373
 

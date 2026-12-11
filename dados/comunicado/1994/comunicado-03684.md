@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3684"
+id: "bcb:comunicado:3684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3684"
 titulo: "COMUNICADO N. 003684"
-data_publicacao: "1994-01-14"
+data: "1994-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Bonus do Banco Central - B B C."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-14"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Bonus do Banco Central - B B C."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003684
 

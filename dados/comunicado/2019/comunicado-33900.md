@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33900"
+id: "bcb:comunicado:33900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33900"
 titulo: "Comunicado N° 33.900"
-data_publicacao: "2019-07-25"
+data: "2019-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Intrader Distribuidora de Títulos e Valores Mobiliários LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-25"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Intrader Distribuidora de Títulos e Valores Mobiliários LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.900
 

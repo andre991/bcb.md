@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20515"
+id: "bcb:comunicado:20515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20515"
 titulo: "COMUNICADO N. 020515"
-data_publicacao: "2011-01-19"
+data: "2011-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 20 de janeiro de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-19"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 20 de janeiro de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020515
 

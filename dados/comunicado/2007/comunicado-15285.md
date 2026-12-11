@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15285"
+id: "bcb:comunicado:15285"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15285"
 titulo: "COMUNICADO N. 015285"
-data_publicacao: "2007-01-25"
+data: "2007-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Rodobens Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15285"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-01-25"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Rodobens Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15285"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015285
 

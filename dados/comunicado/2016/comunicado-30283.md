@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30283"
+id: "bcb:comunicado:30283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30283"
 titulo: "Comunicado N° 30.283"
-data_publicacao: "2016-12-30"
+data: "2016-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de janeiro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-30"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de janeiro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.283
 

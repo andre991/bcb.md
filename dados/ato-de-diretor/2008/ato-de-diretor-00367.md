@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-367"
+id: "bcb:ato-de-diretor:367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "367"
 titulo: "ATO-DE-DIRETOR N. 000367"
-data_publicacao: "2008-11-25"
+data: "2008-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a partir desta data, o servidor FLÁVIO CRUZ ALVES (Matrícula 3.301.855-3) da função de relator da Comissão que procede a INQUÉRITO no CONSÓRCIO NACIONAL SANTA IGNEZ S/C LTDA. (CNPJ 03.658.697/0001-80), em liquidação extrajudicial, com sede em Brasília (DF), para a qual foi nomeado pelo ATO DE DIRETOR 364, de 9.9.2008, publicado no Diário Oficial da União de 11.9.2008;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-25"
 ementa: "I - dispensar, a partir desta data, o servidor FLÁVIO CRUZ ALVES (Matrícula 3.301.855-3) da função de relator da Comissão que procede a INQUÉRITO no CONSÓRCIO NACIONAL SANTA IGNEZ S/C LTDA. (CNPJ 03.658.697/0001-80), em liquidação extrajudicial, com sede em Brasília (DF), para a qual foi nomeado pelo ATO DE DIRETOR 364, de 9.9.2008, publicado no Diário Oficial da União de 11.9.2008;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000367
 

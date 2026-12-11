@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26390"
+id: "bcb:comunicado:26390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26390"
 titulo: "Comunicado Nº 26.390"
-data_publicacao: "2014-09-02"
+data: "2014-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-02"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.390
 

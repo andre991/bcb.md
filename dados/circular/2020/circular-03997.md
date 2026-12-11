@@ -1,15 +1,20 @@
 ---
-id: "circular-3997"
+id: "bcb:circular:3997"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3997"
 titulo: "Circular N° 3.997"
-data_publicacao: "2020-04-06"
+data: "2020-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.916, de 22 de novembro de 2018, que define e consolida as regras do recolhimento compulsório sobre recursos a prazo, para estabelecer dedução da exigibilidade do recolhimento compulsório de parcela dos financiamentos concedidos no âmbito do Programa Emergencial de Suporte a Empregos, instituído pela Medida Provisória nº 944, de 3 de abril de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3997"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-06"
 ementa: "Altera a Circular nº 3.916, de 22 de novembro de 2018, que define e consolida as regras do recolhimento compulsório sobre recursos a prazo, para estabelecer dedução da exigibilidade do recolhimento compulsório de parcela dos financiamentos concedidos no âmbito do Programa Emergencial de Suporte a Empregos, instituído pela Medida Provisória nº 944, de 3 de abril de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3997"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.997
 

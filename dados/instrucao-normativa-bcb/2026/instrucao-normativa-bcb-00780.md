@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-780"
+id: "bcb:instrucao-normativa-bcb:780"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "780"
 titulo: "Instrução Normativa BCB N° 780"
-data_publicacao: "2026-10-13"
+data: "2026-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Constitui o Centro de Excelência de Desenvolvimento de Software do Banco Central do Brasil."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=780"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-13"
 ementa: "Constitui o Centro de Excelência de Desenvolvimento de Software do Banco Central do Brasil."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=780"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 780
 

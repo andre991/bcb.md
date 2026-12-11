@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44614"
+id: "bcb:comunicado:44614"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44614"
 titulo: "Comunicado N° 44.614"
-data_publicacao: "2026-01-28"
+data: "2026-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para prestação de serviço de pagamento na modalidade emissor de moeda eletrônica do Banco Randon S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44614"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-28"
 ementa: "Divulga pedido de cancelamento da autorização para prestação de serviço de pagamento na modalidade emissor de moeda eletrônica do Banco Randon S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44614"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.614
 

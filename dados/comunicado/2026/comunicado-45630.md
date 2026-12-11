@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45630"
+id: "bcb:comunicado:45630"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45630"
 titulo: "Comunicado N° 45.630"
-data_publicacao: "2026-07-24"
+data: "2026-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a atualização de procedimentos e prazos para a versão 5.13, ordinária, do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45630"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-24"
 ementa: "Comunica a atualização de procedimentos e prazos para a versão 5.13, ordinária, do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45630"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.630
 

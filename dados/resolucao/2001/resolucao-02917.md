@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2917"
+id: "bcb:resolucao:2917"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2917"
 titulo: "Resolução Nº 2.917"
-data_publicacao: "2001-12-19"
+data: "2001-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de disponibilidades das empresas públicas e das sociedades de economia mista integrantes da Administração Federal Indireta."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2917"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-19"
 ementa: "Dispõe sobre a aplicação de disponibilidades das empresas públicas e das sociedades de economia mista integrantes da Administração Federal Indireta."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2917"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.917
 

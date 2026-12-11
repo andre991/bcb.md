@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4615"
+id: "bcb:comunicado:4615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4615"
 titulo: "COMUNICADO N. 004615"
-data_publicacao: "1995-06-01"
+data: "1995-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema Especial de Liquidacao e de Custodia (SELIC). Definicao de tipo de custodia no Subsistema de Movimentacao Especial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-01"
 ementa: "Sistema Especial de Liquidacao e de Custodia (SELIC). Definicao de tipo de custodia no Subsistema de Movimentacao Especial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004615
 

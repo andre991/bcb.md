@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-78"
+id: "bcb:ato-de-diretor:78"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "78"
 titulo: "ATO-DE-DIRETOR N. 000078"
-data_publicacao: "1997-12-30"
+data: "1997-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar LUIZ ANTONIO BERNARDES da Comissao nomeada para proceder a INQUERITO na empresa SPLIT CORRETORA DE MERCADORIAS LTDA. (CGC n. 67.483.727/0001-48), em liquidacao ex- trajudicial, com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=78"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-30"
 ementa: "I - dispensar LUIZ ANTONIO BERNARDES da Comissao nomeada para proceder a INQUERITO na empresa SPLIT CORRETORA DE MERCADORIAS LTDA. (CGC n. 67.483.727/0001-48), em liquidacao ex- trajudicial, com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=78"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000078
 

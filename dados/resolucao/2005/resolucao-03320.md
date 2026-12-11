@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3320"
+id: "bcb:resolucao:3320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3320"
 titulo: "Resolução Nº 3.320"
-data_publicacao: "2005-09-29"
+data: "2005-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alteração do prazo para a solicitação formal do mutuário e apresentação dos comprovantes de depósito do produto colhido, de que trata a Resolução 3.314, de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-29"
 ementa: "Dispõe sobre alteração do prazo para a solicitação formal do mutuário e apresentação dos comprovantes de depósito do produto colhido, de que trata a Resolução 3.314, de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.320
 

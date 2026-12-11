@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2749"
+id: "bcb:comunicado:2749"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2749"
 titulo: "COMUNICADO N. 002749"
-data_publicacao: "1992-03-12"
+data: "1992-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS CONFORME ABAIXO INDICADO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2749"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-12"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS CONFORME ABAIXO INDICADO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2749"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002749
 

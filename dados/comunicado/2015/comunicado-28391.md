@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28391"
+id: "bcb:comunicado:28391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28391"
 titulo: "Comunicado N° 28.391"
-data_publicacao: "2015-09-02"
+data: "2015-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Créditos dos Médicos, Profissionais da Saúde, Contabilista, Professores e Empresários do Litoral de Norte Catarinense Ltda - Unicred Litoral e Norte Catarinense."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Créditos dos Médicos, Profissionais da Saúde, Contabilista, Professores e Empresários do Litoral de Norte Catarinense Ltda - Unicred Litoral e Norte Catarinense."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.391
 

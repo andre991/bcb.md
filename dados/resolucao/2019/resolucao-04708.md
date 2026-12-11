@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4708"
+id: "bcb:resolucao:4708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4708"
 titulo: "Resolução N° 4.708"
-data_publicacao: "2019-01-31"
+data: "2019-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a restituição de valores creditados indevidamente em razão de óbito, em favor de pessoa natural falecida, em instituições integrantes do Sistema Financeiro Nacional, por pessoa jurídica de direito público interno, conforme Medida Provisória nº 871, de 18 de janeiro de 2019."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-01-31"
 ementa: "Regulamenta a restituição de valores creditados indevidamente em razão de óbito, em favor de pessoa natural falecida, em instituições integrantes do Sistema Financeiro Nacional, por pessoa jurídica de direito público interno, conforme Medida Provisória nº 871, de 18 de janeiro de 2019."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.708
 

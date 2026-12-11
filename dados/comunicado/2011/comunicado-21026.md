@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21026"
+id: "bcb:comunicado:21026"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21026"
 titulo: "COMUNICADO N. 021026"
-data_publicacao: "2011-05-09"
+data: "2011-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Bradesco Cartões S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21026"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Bradesco Cartões S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21026"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021026
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4072"
+id: "bcb:resolucao:4072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4072"
 titulo: "Resolução Nº 4.072"
-data_publicacao: "2012-04-26"
+data: "2012-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas sobre a instalação, no País, de dependências de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-26"
 ementa: "Altera e consolida as normas sobre a instalação, no País, de dependências de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.072
 

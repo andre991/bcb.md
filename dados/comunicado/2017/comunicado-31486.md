@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31486"
+id: "bcb:comunicado:31486"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31486"
 titulo: "Comunicado N° 31.486"
-data_publicacao: "2017-12-15"
+data: "2017-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/01/2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31486"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-15"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/01/2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31486"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.486
 

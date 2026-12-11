@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18413"
+id: "bcb:comunicado:18413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18413"
 titulo: "COMUNICADO N. 018413"
-data_publicacao: "2009-05-05"
+data: "2009-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Gmac S.A. e na Gmac Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Gmac S.A. e na Gmac Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018413
 

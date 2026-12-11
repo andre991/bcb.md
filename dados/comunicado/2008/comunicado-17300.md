@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17300"
+id: "bcb:comunicado:17300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17300"
 titulo: "COMUNICADO N. 017300"
-data_publicacao: "2008-08-19"
+data: "2008-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-19"
 ementa: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017300
 

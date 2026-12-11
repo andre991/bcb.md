@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-879"
+id: "bcb:ato-do-presidente:879"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "879"
 titulo: "ATO-PRESI N. 000879"
-data_publicacao: "1999-10-29"
+data: "1999-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar, por extensao, a liquidacao extrajudicial da PONTUAL LEASING S.A. ARRENDAMENTO MERCANTIL (CNPJ n. 68.271.295/0001-74), com sede em Barueri (SP), ora sob regime de intervencao, decretado pelo Ato PRESI n. 835, de 30.10.98 (D.O.U. de 04.11.98) e prorrogado pelo Ato PRESI n. 851, de 29.04.99 (D.O.U. de 30.04.99);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=879"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-29"
 ementa: "I _ decretar, por extensao, a liquidacao extrajudicial da PONTUAL LEASING S.A. ARRENDAMENTO MERCANTIL (CNPJ n. 68.271.295/0001-74), com sede em Barueri (SP), ora sob regime de intervencao, decretado pelo Ato PRESI n. 835, de 30.10.98 (D.O.U. de 04.11.98) e prorrogado pelo Ato PRESI n. 851, de 29.04.99 (D.O.U. de 30.04.99);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=879"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000879
 

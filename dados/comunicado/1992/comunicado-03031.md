@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3031"
+id: "bcb:comunicado:3031"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3031"
 titulo: "COMUNICADO N. 003031"
-data_publicacao: "1992-10-02"
+data: "1992-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 05 DE OUTUBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3031"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-02"
 ementa: "FIXA A TRD PARA O DIA 05 DE OUTUBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3031"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003031
 

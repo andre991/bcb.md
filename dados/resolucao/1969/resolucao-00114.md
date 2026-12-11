@@ -1,15 +1,20 @@
 ---
-id: "resolucao-114"
+id: "bcb:resolucao:114"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "114"
 titulo: "Resolução Nº 114"
-data_publicacao: "1969-05-07"
+data: "1969-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "TAXAS DE JUROS E TARIFAS BANCARIAS - EXPOSICAO DO CONSELHEIRO RUY DE CASTRO MAGALHAES - TELEX DO CONSELHEIRO GASTAO EDUARDO DE BUENO VIDIGAL AO MINISTRO DA FAZENDA - PROPOE A REVOGACAO DA RESOLUCAO 86, DE 12/01/68, EXCETO A REGRA ESTABELECIDA NO ITEM X DO REFERIDO DOCUMENTO, QUE REGULAMENTA A FIXACAO DE TAXAS MAXIMAS QUE OS ESTABELECIMENTOS BANCARIOS PODERAO COBRAR EM SUAS OPERACOES ATIVAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=114"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-05-07"
 ementa: "TAXAS DE JUROS E TARIFAS BANCARIAS - EXPOSICAO DO CONSELHEIRO RUY DE CASTRO MAGALHAES - TELEX DO CONSELHEIRO GASTAO EDUARDO DE BUENO VIDIGAL AO MINISTRO DA FAZENDA - PROPOE A REVOGACAO DA RESOLUCAO 86, DE 12/01/68, EXCETO A REGRA ESTABELECIDA NO ITEM X DO REFERIDO DOCUMENTO, QUE REGULAMENTA A FIXACAO DE TAXAS MAXIMAS QUE OS ESTABELECIMENTOS BANCARIOS PODERAO COBRAR EM SUAS OPERACOES ATIVAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=114"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 114
 

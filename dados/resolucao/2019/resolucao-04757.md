@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4757"
+id: "bcb:resolucao:4757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4757"
 titulo: "Resolução N° 4.757"
-data_publicacao: "2019-10-24"
+data: "2019-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas referentes aos créditos de investimento para construção ou reforma de moradias no imóvel rural, de que trata a Seção 5 do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-24"
 ementa: "Ajusta normas referentes aos créditos de investimento para construção ou reforma de moradias no imóvel rural, de que trata a Seção 5 do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.757
 

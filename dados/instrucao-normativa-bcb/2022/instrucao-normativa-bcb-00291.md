@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-291"
+id: "bcb:instrucao-normativa-bcb:291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "291"
 titulo: "Instrução Normativa BCB N° 291"
-data_publicacao: "2022-07-29"
+data: "2022-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos necessários para a adesão ao Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-07-29"
 ementa: "Estabelece os procedimentos necessários para a adesão ao Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 291
 

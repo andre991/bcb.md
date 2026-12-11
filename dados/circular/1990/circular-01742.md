@@ -1,15 +1,20 @@
 ---
-id: "circular-1742"
+id: "bcb:circular:1742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1742"
 titulo: "Circular Nº 1.742"
-data_publicacao: "1990-05-29"
+data: "1990-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DO CREDITO - RESOLUCAO 1715, DE 29/05/90 - REGULAMENTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-29"
 ementa: "CONTINGENCIAMENTO DO CREDITO - RESOLUCAO 1715, DE 29/05/90 - REGULAMENTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.742
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1807"
+id: "bcb:resolucao:1807"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1807"
 titulo: "Resolução Nº 1.807"
-data_publicacao: "1991-02-27"
+data: "1991-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE QUE AS DISPOSIÇÕES DO ART. 1º, ITEM II, DA RESOLUÇÃO Nº 1.781, DE 26.12.90, APLICAM-SE AO VALOR DAS PARCELAS DE JUROS E DEMAIS ENCARGOS DEVIDOS PELO SETOR PÚBLICO, VENCÍVEIS NO PERÍODO DE 1º.04.91 A 30.06.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1807"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-27"
 ementa: "ESTABELECE QUE AS DISPOSIÇÕES DO ART. 1º, ITEM II, DA RESOLUÇÃO Nº 1.781, DE 26.12.90, APLICAM-SE AO VALOR DAS PARCELAS DE JUROS E DEMAIS ENCARGOS DEVIDOS PELO SETOR PÚBLICO, VENCÍVEIS NO PERÍODO DE 1º.04.91 A 30.06.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1807"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.807
 

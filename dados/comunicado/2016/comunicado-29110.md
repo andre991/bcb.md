@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29110"
+id: "bcb:comunicado:29110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29110"
 titulo: "Comunicado N° 29.110"
-data_publicacao: "2016-02-16"
+data: "2016-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Deutsche Sparkassen Leasing do Brasil S.A. - Sociedade de Arrendamento Mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-16"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Deutsche Sparkassen Leasing do Brasil S.A. - Sociedade de Arrendamento Mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.110
 

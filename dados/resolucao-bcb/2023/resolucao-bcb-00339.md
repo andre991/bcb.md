@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-339"
+id: "bcb:resolucao-bcb:339"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "339"
 titulo: "Resolução BCB N° 339"
-data_publicacao: "2023-08-24"
+data: "2023-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a atividade de escrituração de duplicata escritural, sobre o sistema eletrônico de escrituração gerido por entidade autorizada a exercer essa atividade e sobre o registro, o depósito centralizado e a negociação desses títulos de crédito escriturais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=339"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-24"
 ementa: "Dispõe sobre a atividade de escrituração de duplicata escritural, sobre o sistema eletrônico de escrituração gerido por entidade autorizada a exercer essa atividade e sobre o registro, o depósito centralizado e a negociação desses títulos de crédito escriturais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=339"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 339
 

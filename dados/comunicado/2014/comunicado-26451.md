@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26451"
+id: "bcb:comunicado:26451"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26451"
 titulo: "Comunicado Nº 26.451"
-data_publicacao: "2014-09-16"
+data: "2014-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26451"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-16"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26451"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.451
 

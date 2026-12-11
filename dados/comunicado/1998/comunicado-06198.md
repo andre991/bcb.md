@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6198"
+id: "bcb:comunicado:6198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6198"
 titulo: "COMUNICADO N. 006198"
-data_publicacao: "1998-06-03"
+data: "1998-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de novos codigos de fonte de recursos para registro de operacoes de credito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-03"
 ementa: "Divulga relacao de novos codigos de fonte de recursos para registro de operacoes de credito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006198
 

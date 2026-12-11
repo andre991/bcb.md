@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3880"
+id: "bcb:resolucao:3880"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3880"
 titulo: "Resolução Nº 3.880"
-data_publicacao: "2010-06-22"
+data: "2010-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa a meta para a inflação e seu intervalo de tolerância para o ano de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3880"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-22"
 ementa: "Fixa a meta para a inflação e seu intervalo de tolerância para o ano de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3880"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.880
 

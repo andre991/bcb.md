@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-705"
+id: "bcb:instrucao-normativa-bcb:705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "705"
 titulo: "Instrução Normativa BCB N° 705"
-data_publicacao: "2026-01-29"
+data: "2026-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 103, de 30 de abril de 2021, e a Instrução Normativa BCB nº 299, de 30 de agosto de 2022, para dispor sobre alteração da instrução de pedidos de autorização para operar no mercado de câmbio pelas instituições de pagamento e pelas instituições de que trata a Resolução CMN nº 4.970, de 25 de novembro de 2021, respectivamente, e sobre a exclusão de referência a sociedade corretora de câmbio, sociedade corretora de títulos e valores mobiliários e sociedade distribuidora de títulos e valores mobiliários na Instrução Normativa BCB nº 299, de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-29"
 ementa: "Altera a Instrução Normativa BCB nº 103, de 30 de abril de 2021, e a Instrução Normativa BCB nº 299, de 30 de agosto de 2022, para dispor sobre alteração da instrução de pedidos de autorização para operar no mercado de câmbio pelas instituições de pagamento e pelas instituições de que trata a Resolução CMN nº 4.970, de 25 de novembro de 2021, respectivamente, e sobre a exclusão de referência a sociedade corretora de câmbio, sociedade corretora de títulos e valores mobiliários e sociedade distribuidora de títulos e valores mobiliários na Instrução Normativa BCB nº 299, de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 705
 

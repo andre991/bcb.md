@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6690"
+id: "bcb:comunicado:6690"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6690"
 titulo: "COMUNICADO N. 006690"
-data_publicacao: "1999-04-08"
+data: "1999-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga prorrogacao de prazo para entrada em vigor de Comunicado do Banco Central da Republica Argentina tratando sobre altera- coes no Convenio de Pagamentos e Creditos Reciprocos - CCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6690"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-08"
 ementa: "Divulga prorrogacao de prazo para entrada em vigor de Comunicado do Banco Central da Republica Argentina tratando sobre altera- coes no Convenio de Pagamentos e Creditos Reciprocos - CCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6690"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006690
 

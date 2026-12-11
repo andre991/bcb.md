@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-122"
+id: "bcb:resolucao-bcb:122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "122"
 titulo: "Resolução BCB N° 122"
-data_publicacao: "2021-08-02"
+data: "2021-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o depósito de Letras Financeiras em entidade autorizada pelo Banco Central do Brasil e sobre a autorização para utilização de recursos captados por meio de Letra Financeira na composição do Patrimônio de Referência."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-02"
 ementa: "Dispõe sobre o depósito de Letras Financeiras em entidade autorizada pelo Banco Central do Brasil e sobre a autorização para utilização de recursos captados por meio de Letra Financeira na composição do Patrimônio de Referência."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 122
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-338"
+id: "bcb:circular:338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "338"
 titulo: "Circular Nº 338"
-data_publicacao: "1977-03-02"
+data: "1977-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "CERTIFICADO DE RECOLHIMENTO RESTITUIVEL - CRR - NORMAS PARA A SUA IMPLANTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-03-02"
 ementa: "CERTIFICADO DE RECOLHIMENTO RESTITUIVEL - CRR - NORMAS PARA A SUA IMPLANTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 338
 

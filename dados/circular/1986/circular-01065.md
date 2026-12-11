@@ -1,15 +1,20 @@
 ---
-id: "circular-1065"
+id: "bcb:circular:1065"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1065"
 titulo: "Circular Nº 1.065"
-data_publicacao: "1986-08-27"
+data: "1986-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - EDICAO DE CIRCULAR DEFININDO A SISTEMATICA PARA APLICACAO DA ALIQUOTA ZERO NA IMPORTACAO DE ADITIVOS, VITAMINAS E MATERIAS-PRIMAS, DESTINADOS A FABRICACAO DE ALIMENTOS PARA ANIMAIS. (RESOLUCAO 1164, DE 24/07/86)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1065"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-08-27"
 ementa: "IOF - EDICAO DE CIRCULAR DEFININDO A SISTEMATICA PARA APLICACAO DA ALIQUOTA ZERO NA IMPORTACAO DE ADITIVOS, VITAMINAS E MATERIAS-PRIMAS, DESTINADOS A FABRICACAO DE ALIMENTOS PARA ANIMAIS. (RESOLUCAO 1164, DE 24/07/86)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1065"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.065
 

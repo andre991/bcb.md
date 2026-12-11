@@ -1,15 +1,20 @@
 ---
-id: "circular-924"
+id: "bcb:circular:924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "924"
 titulo: "Circular Nº 924"
-data_publicacao: "1985-05-02"
+data: "1985-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "RESERVAS INTERNACIONAIS - DEPOSITOS EM MOEDA ESTRANGEIRAS JUNTO AO BANCO CENTRAL NO EXTERIOR - REGULAMENTACAO - ALTERA ITENS 1 B, 1 C DA CIRCULAR 568, DE 05/09/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-02"
 ementa: "RESERVAS INTERNACIONAIS - DEPOSITOS EM MOEDA ESTRANGEIRAS JUNTO AO BANCO CENTRAL NO EXTERIOR - REGULAMENTACAO - ALTERA ITENS 1 B, 1 C DA CIRCULAR 568, DE 05/09/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 924
 

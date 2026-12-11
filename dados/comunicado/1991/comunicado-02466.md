@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2466"
+id: "bcb:comunicado:2466"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2466"
 titulo: "COMUNICADO N. 002466"
-data_publicacao: "1991-07-17"
+data: "1991-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA SUSPENSAO DE IMPEDIMENTO PARA PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL - DETERMINACAO JUDICIAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2466"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-17"
 ementa: "COMUNICA SUSPENSAO DE IMPEDIMENTO PARA PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL - DETERMINACAO JUDICIAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2466"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002466
 

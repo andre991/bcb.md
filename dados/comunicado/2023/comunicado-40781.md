@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40781"
+id: "bcb:comunicado:40781"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40781"
 titulo: "Comunicado N° 40.781"
-data_publicacao: "2023-10-11"
+data: "2023-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40781"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-11"
 ementa: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40781"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.781
 

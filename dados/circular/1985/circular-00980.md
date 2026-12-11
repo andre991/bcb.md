@@ -1,15 +1,20 @@
 ---
-id: "circular-980"
+id: "bcb:circular:980"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "980"
 titulo: "Circular Nº 980"
-data_publicacao: "1985-12-20"
+data: "1985-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "MEDIDAS DE ESTIMULO A PRODUCAO DE GRAOS VISANDO COMPENSAR AS PERDAS PROVOCADAS PELA ESTIAGEM - COMPLEMENTA MEDIDAS DETERMINADAS PELA CIRCULAR 973, DE 02/12/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=980"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-20"
 ementa: "MEDIDAS DE ESTIMULO A PRODUCAO DE GRAOS VISANDO COMPENSAR AS PERDAS PROVOCADAS PELA ESTIAGEM - COMPLEMENTA MEDIDAS DETERMINADAS PELA CIRCULAR 973, DE 02/12/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=980"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 980
 

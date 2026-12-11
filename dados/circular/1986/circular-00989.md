@@ -1,15 +1,20 @@
 ---
-id: "circular-989"
+id: "bcb:circular:989"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "989"
 titulo: "Circular Nº 989"
-data_publicacao: "1986-01-15"
+data: "1986-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que o recolhimento em dinheiro referente à subscrição do capital inicial, e dos seus aumentos, das instituições financeiras poderá ser realizado no Banco do Brasil, onde o BCB não tiver dependência."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=989"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-15"
 ementa: "Comunica que o recolhimento em dinheiro referente à subscrição do capital inicial, e dos seus aumentos, das instituições financeiras poderá ser realizado no Banco do Brasil, onde o BCB não tiver dependência."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=989"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 989
 

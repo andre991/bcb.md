@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3174"
+id: "bcb:comunicado:3174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3174"
 titulo: "COMUNICADO N. 003174"
-data_publicacao: "1993-02-01"
+data: "1993-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS DAS CONTAS DE DEPOSITO ESPE- CIAL REMUNERADO DECORRENTES DA CONVER- SAO DE QUE TRATA A CIRCULAR N. 2.001, DE 06.08.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-02-01"
 ementa: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS DAS CONTAS DE DEPOSITO ESPE- CIAL REMUNERADO DECORRENTES DA CONVER- SAO DE QUE TRATA A CIRCULAR N. 2.001, DE 06.08.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003174
 

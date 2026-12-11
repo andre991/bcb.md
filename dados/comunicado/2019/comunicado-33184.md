@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33184"
+id: "bcb:comunicado:33184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33184"
 titulo: "Comunicado N° 33.184"
-data_publicacao: "2019-02-20"
+data: "2019-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cielo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cielo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.184
 

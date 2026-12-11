@@ -1,15 +1,20 @@
 ---
-id: "circular-2154"
+id: "bcb:circular:2154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2154"
 titulo: "Circular Nº 2.154"
-data_publicacao: "1992-04-08"
+data: "1992-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-08"
 ementa: "DISPÕE SOBRE A EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.154
 

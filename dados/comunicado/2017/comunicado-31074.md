@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31074"
+id: "bcb:comunicado:31074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31074"
 titulo: "Comunicado N° 31.074"
-data_publicacao: "2017-08-08"
+data: "2017-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga o Comunicado 18.134, de 4 de março de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-08"
 ementa: "Revoga o Comunicado 18.134, de 4 de março de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.074
 

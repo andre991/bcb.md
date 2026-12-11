@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17143"
+id: "bcb:comunicado:17143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17143"
 titulo: "COMUNICADO N. 017143"
-data_publicacao: "2008-07-22"
+data: "2008-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Administradora de Consórcio Renault do Brasil Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-22"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Administradora de Consórcio Renault do Brasil Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017143
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10310"
+id: "bcb:comunicado:10310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10310"
 titulo: "COMUNICADO N. 010310"
-data_publicacao: "2002-10-23"
+data: "2002-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 22 de outubro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-23"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 22 de outubro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010310
 

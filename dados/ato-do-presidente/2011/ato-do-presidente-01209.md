@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1209"
+id: "bcb:ato-do-presidente:1209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1209"
 titulo: "ATO-PRESI N. 001209"
-data_publicacao: "2011-12-02"
+data: "2011-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica decretada a liquidação extrajudicial da São Paulo Corretora de Valores Ltda. (CNPJ 61.822.052/0001-38), com sede na cidade de São Paulo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-02"
 ementa: "Art. 1º Fica decretada a liquidação extrajudicial da São Paulo Corretora de Valores Ltda. (CNPJ 61.822.052/0001-38), com sede na cidade de São Paulo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001209
 

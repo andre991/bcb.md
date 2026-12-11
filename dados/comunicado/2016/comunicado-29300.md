@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29300"
+id: "bcb:comunicado:29300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29300"
 titulo: "Comunicado N° 29.300"
-data_publicacao: "2016-04-01"
+data: "2016-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Credito Rural de Ibiam Sulcredi/Ibiam."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-01"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Credito Rural de Ibiam Sulcredi/Ibiam."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.300
 

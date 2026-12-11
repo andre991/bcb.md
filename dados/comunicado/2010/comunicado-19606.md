@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19606"
+id: "bcb:comunicado:19606"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19606"
 titulo: "COMUNICADO N. 019606"
-data_publicacao: "2010-04-19"
+data: "2010-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a data de início de funcionamento do STR-Web no am- biente de produção."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19606"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-19"
 ementa: "Comunica a data de início de funcionamento do STR-Web no am- biente de produção."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19606"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019606
 

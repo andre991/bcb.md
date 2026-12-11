@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14413"
+id: "bcb:comunicado:14413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14413"
 titulo: "COMUNICADO N. 014413"
-data_publicacao: "2006-04-20"
+data: "2006-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Economia e Credito Mútuo dos Empresários de Transportes do Estado de Santa Catarina - Transpocred"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-20"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Economia e Credito Mútuo dos Empresários de Transportes do Estado de Santa Catarina - Transpocred"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014413
 

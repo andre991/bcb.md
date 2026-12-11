@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4084"
+id: "bcb:resolucao:4084"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4084"
 titulo: "Resolução Nº 4.084"
-data_publicacao: "2012-05-22"
+data: "2012-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.759, de 9 de julho de 2009, para reduzir a taxa de juros do tomador final e alterar o prazo de reembolso das operações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4084"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-22"
 ementa: "Altera a Resolução nº 3.759, de 9 de julho de 2009, para reduzir a taxa de juros do tomador final e alterar o prazo de reembolso das operações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4084"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.084
 

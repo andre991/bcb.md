@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-661"
+id: "bcb:ato-do-presidente:661"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "661"
 titulo: "ATO-PRESI N. 000661"
-data_publicacao: "1997-04-03"
+data: "1997-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 24.05.95, publicado no Diario Oficial da Uniao de 25.05.95, REDE COMERCIO E PARTICIPACOES LTDA. (CGC n. 25.497.793/0001-27), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=661"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-03"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 24.05.95, publicado no Diario Oficial da Uniao de 25.05.95, REDE COMERCIO E PARTICIPACOES LTDA. (CGC n. 25.497.793/0001-27), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=661"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000661
 

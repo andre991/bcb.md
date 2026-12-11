@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2743"
+id: "bcb:carta-circular:2743"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2743"
 titulo: "Carta Circular Nº 2.743"
-data_publicacao: "1997-06-19"
+data: "1997-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga criterios para apuracao de encargos em linhas de assistencia financeira do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2743"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-19"
 ementa: "Divulga criterios para apuracao de encargos em linhas de assistencia financeira do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2743"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.743
 

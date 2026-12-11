@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4820"
+id: "bcb:comunicado:4820"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4820"
 titulo: "COMUNICADO N. 004820"
-data_publicacao: "1995-10-06"
+data: "1995-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece duvidas a respeito de remessa de informacoes sobre fundos de investi- mento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4820"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-06"
 ementa: "Esclarece duvidas a respeito de remessa de informacoes sobre fundos de investi- mento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4820"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004820
 

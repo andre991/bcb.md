@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12782"
+id: "bcb:comunicado:12782"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12782"
 titulo: "COMUNICADO N. 012782"
-data_publicacao: "2004-12-21"
+data: "2004-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Presta informações acerca da Orientação Dinor 224, de 2000, relativa a esclarecimentos sobre aspectos operacionais da Circular 3.001, de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12782"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-21"
 ementa: "Presta informações acerca da Orientação Dinor 224, de 2000, relativa a esclarecimentos sobre aspectos operacionais da Circular 3.001, de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12782"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012782
 

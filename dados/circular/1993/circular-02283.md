@@ -1,15 +1,20 @@
 ---
-id: "circular-2283"
+id: "bcb:circular:2283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2283"
 titulo: "Circular Nº 2.283"
-data_publicacao: "1993-03-01"
+data: "1993-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL E CLASSIFICAÇÃO DE PRODUTORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-01"
 ementa: "DISPÕE SOBRE EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL E CLASSIFICAÇÃO DE PRODUTORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.283
 

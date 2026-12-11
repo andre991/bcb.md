@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20360"
+id: "bcb:comunicado:20360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20360"
 titulo: "COMUNICADO N. 020360"
-data_publicacao: "2010-12-02"
+data: "2010-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de assunção de controle acionário da Honorato Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-02"
 ementa: "Divulga Declaração de Propósito de assunção de controle acionário da Honorato Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020360
 

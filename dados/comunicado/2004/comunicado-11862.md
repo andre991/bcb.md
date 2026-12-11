@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11862"
+id: "bcb:comunicado:11862"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11862"
 titulo: "COMUNICADO N. 011862"
-data_publicacao: "2004-02-05"
+data: "2004-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Consórcio Nacional Panamericano S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11862"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Consórcio Nacional Panamericano S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11862"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011862
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3848"
+id: "bcb:resolucao:3848"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3848"
 titulo: "Resolução Nº 3.848"
-data_publicacao: "2010-03-25"
+data: "2010-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do art. 9º-M da Resolução nº 2.827, de 30 de março de 2001, incluído pela Resolução nº 3.653, de 17 de dezembro de 2009, com vistas a retirar a exigência de prazo limite para contratação das operações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3848"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-25"
 ementa: "Altera a redação do art. 9º-M da Resolução nº 2.827, de 30 de março de 2001, incluído pela Resolução nº 3.653, de 17 de dezembro de 2009, com vistas a retirar a exigência de prazo limite para contratação das operações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3848"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.848
 

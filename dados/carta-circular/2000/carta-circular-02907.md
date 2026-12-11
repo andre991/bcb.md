@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2907"
+id: "bcb:carta-circular:2907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2907"
 titulo: "Carta Circular Nº 2.907"
-data_publicacao: "2000-03-29"
+data: "2000-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera função de título e cria subtítulos contábeis no COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-29"
 ementa: "Altera função de título e cria subtítulos contábeis no COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.907
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-20"
+id: "bcb:circular:20"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "20"
 titulo: "Circular Nº 20"
-data_publicacao: "1965-12-10"
+data: "1965-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Institui a inspeção indireta dos estabelecimentos bancários, através de formulário a ser preenchido pelas unidades sob vistoria, sem prejuízo do serviço de fiscalização atualmente em uso."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=20"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-12-10"
 ementa: "Institui a inspeção indireta dos estabelecimentos bancários, através de formulário a ser preenchido pelas unidades sob vistoria, sem prejuízo do serviço de fiscalização atualmente em uso."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=20"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 20
 

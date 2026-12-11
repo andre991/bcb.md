@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20910"
+id: "bcb:comunicado:20910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20910"
 titulo: "COMUNICADO N. 020910"
-data_publicacao: "2011-04-14"
+data: "2011-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Mútuo dos Policiais Federais no Rio Grande do Norte - Federalcred."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-14"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Mútuo dos Policiais Federais no Rio Grande do Norte - Federalcred."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020910
 

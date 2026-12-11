@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1714"
+id: "bcb:carta-circular:1714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1714"
 titulo: "Carta Circular Nº 1.714"
-data_publicacao: "1987-09-04"
+data: "1987-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGA A DATA LIMITE, DE QUE TRATA O ITEM/III DA CARTA/CIRC BCB 1492/86, PARA LEVANTAMENTO DOS RECURSOS DOS DEPOSITOS, REFERENTES A PAGAMENTO DE EMPRESTIMOS EXTERNOS, EXCLUSIVAMENTE PARA APLICACAO EM OPERACOES DE EMPRESTIMO A MUTUARIOS DO SETOR PUBLICO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-04"
 ementa: "PRORROGA A DATA LIMITE, DE QUE TRATA O ITEM/III DA CARTA/CIRC BCB 1492/86, PARA LEVANTAMENTO DOS RECURSOS DOS DEPOSITOS, REFERENTES A PAGAMENTO DE EMPRESTIMOS EXTERNOS, EXCLUSIVAMENTE PARA APLICACAO EM OPERACOES DE EMPRESTIMO A MUTUARIOS DO SETOR PUBLICO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.714
 

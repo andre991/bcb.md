@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4506"
+id: "bcb:resolucao:4506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4506"
 titulo: "Resolução N° 4.506"
-data_publicacao: "2016-07-28"
+data: "2016-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 9º-R da Resolução nº 2.827, de 30 de março de 2001, com vistas a ampliar os limites para contratação de financiamento para empreendimentos de infraestrutura associados aos Jogos Olímpicos e Paraolímpicos Rio 2016."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-28"
 ementa: "Altera o art. 9º-R da Resolução nº 2.827, de 30 de março de 2001, com vistas a ampliar os limites para contratação de financiamento para empreendimentos de infraestrutura associados aos Jogos Olímpicos e Paraolímpicos Rio 2016."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.506
 

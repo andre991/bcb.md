@@ -1,15 +1,20 @@
 ---
-id: "circular-3832"
+id: "bcb:circular:3832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3832"
 titulo: "Circular N° 3.832"
-data_publicacao: "2017-05-11"
+data: "2017-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o pagamento das operações de exportação com a Venezuela, no âmbito do Convênio de Pagamentos e Créditos Recíprocos (CCR) da Associação Latino-Americana de Integração (Aladi)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-11"
 ementa: "Dispõe sobre o pagamento das operações de exportação com a Venezuela, no âmbito do Convênio de Pagamentos e Créditos Recíprocos (CCR) da Associação Latino-Americana de Integração (Aladi)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.832
 

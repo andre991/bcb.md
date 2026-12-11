@@ -1,15 +1,20 @@
 ---
-id: "circular-2274"
+id: "bcb:circular:2274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2274"
 titulo: "Circular Nº 2.274"
-data_publicacao: "1993-02-10"
+data: "1993-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA E CONSOLIDA NORMAS SOBRE CLASSIFICAÇÃO DE PRODUTORES E EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-02-10"
 ementa: "ALTERA E CONSOLIDA NORMAS SOBRE CLASSIFICAÇÃO DE PRODUTORES E EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.274
 

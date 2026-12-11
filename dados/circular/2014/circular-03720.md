@@ -1,15 +1,20 @@
 ---
-id: "circular-3720"
+id: "bcb:circular:3720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3720"
 titulo: "Circular Nº 3.720"
-data_publicacao: "2014-09-11"
+data: "2014-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa do documento Informações de Cooperados por parte das cooperativas singulares de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-11"
 ementa: "Dispõe sobre a remessa do documento Informações de Cooperados por parte das cooperativas singulares de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.720
 

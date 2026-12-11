@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1167"
+id: "bcb:ato-do-presidente:1167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1167"
 titulo: "ATO-PRESI N. 001167"
-data_publicacao: "2010-03-11"
+data: "2010-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial do Consórcio Fiorelli Administração de Bens Ltda., CNPJ 45.793.684/0001-64, com sede em Poá (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-11"
 ementa: "I - decretar a liquidação extrajudicial do Consórcio Fiorelli Administração de Bens Ltda., CNPJ 45.793.684/0001-64, com sede em Poá (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001167
 

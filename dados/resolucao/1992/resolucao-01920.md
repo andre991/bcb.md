@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1920"
+id: "bcb:resolucao:1920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1920"
 titulo: "Resolução Nº 1.920"
-data_publicacao: "1992-04-30"
+data: "1992-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI NOVO REGULAMENTO DE CRÉDITO RURAL PARA O PROGRAMA DE APOIO AO PEQUENO PRODUTOR RURAL (PAPP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-30"
 ementa: "INSTITUI NOVO REGULAMENTO DE CRÉDITO RURAL PARA O PROGRAMA DE APOIO AO PEQUENO PRODUTOR RURAL (PAPP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.920
 

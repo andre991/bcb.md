@@ -1,15 +1,20 @@
 ---
-id: "circular-92"
+id: "bcb:circular:92"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "92"
 titulo: "Circular Nº 92"
-data_publicacao: "1967-07-14"
+data: "1967-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS E DEPOSITOS A PRAZO FIXO COM CORRECAO MONETARIA - - ADITAMENTO A CIRCULAR 48, DE 15/08/66 - PROPOSTA DE QUE OS INDICES A SEREM UTILIZADOS NOS EMPRESTIMOS E DEPOSITOS A PRAZO FIXO, COM CORRECAO MONETARIA, SERA APLICADO O DISPOSTO NO ARTIGO 28 DA LEI 4728, DE 14/07/65, ENTENDIDO QUE O COEFICIENTE A SER UTILIZADO E O MESMO ESTABELECIDO, MENSALMENTE, PARA AS OBRIBACOES REAJUSTAVEIS DO TESOURO NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=92"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-07-14"
 ementa: "EMPRESTIMOS E DEPOSITOS A PRAZO FIXO COM CORRECAO MONETARIA - - ADITAMENTO A CIRCULAR 48, DE 15/08/66 - PROPOSTA DE QUE OS INDICES A SEREM UTILIZADOS NOS EMPRESTIMOS E DEPOSITOS A PRAZO FIXO, COM CORRECAO MONETARIA, SERA APLICADO O DISPOSTO NO ARTIGO 28 DA LEI 4728, DE 14/07/65, ENTENDIDO QUE O COEFICIENTE A SER UTILIZADO E O MESMO ESTABELECIDO, MENSALMENTE, PARA AS OBRIBACOES REAJUSTAVEIS DO TESOURO NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=92"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 92
 

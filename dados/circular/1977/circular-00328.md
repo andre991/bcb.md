@@ -1,15 +1,20 @@
 ---
-id: "circular-328"
+id: "bcb:circular:328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "328"
 titulo: "Circular Nº 328"
-data_publicacao: "1977-01-10"
+data: "1977-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas tendo em vista a extinção, a partir de 1º/1/1977, dos subsídios do preço de fertilização."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-01-10"
 ementa: "Baixa normas tendo em vista a extinção, a partir de 1º/1/1977, dos subsídios do preço de fertilização."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 328
 

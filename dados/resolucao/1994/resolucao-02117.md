@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2117"
+id: "bcb:resolucao:2117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2117"
 titulo: "Resolução Nº 2.117"
-data_publicacao: "1994-10-19"
+data: "1994-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Institui a Terceira Fase do Programa de Cooperação Nipo-Brasileira para o Desenvolvimento dos Cerrados (PRODECER III) - Segmento Agroindustrial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-19"
 ementa: "Institui a Terceira Fase do Programa de Cooperação Nipo-Brasileira para o Desenvolvimento dos Cerrados (PRODECER III) - Segmento Agroindustrial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.117
 

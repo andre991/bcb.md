@@ -1,15 +1,20 @@
 ---
-id: "circular-1264"
+id: "bcb:circular:1264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1264"
 titulo: "Circular Nº 1.264"
-data_publicacao: "1987-12-11"
+data: "1987-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "LINHAS DE CREDITO EM MOEDAS ESTRANGEIRAS - FINANCIAMENTOS A EXPORTACAO - ALTERACAO DO CRITERIO DE UTILIZACAO DAS LINHAS DE CREDITO INSTITUIDAS PELA CIRCULAR 1163, DE 24/04/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-11"
 ementa: "LINHAS DE CREDITO EM MOEDAS ESTRANGEIRAS - FINANCIAMENTOS A EXPORTACAO - ALTERACAO DO CRITERIO DE UTILIZACAO DAS LINHAS DE CREDITO INSTITUIDAS PELA CIRCULAR 1163, DE 24/04/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.264
 

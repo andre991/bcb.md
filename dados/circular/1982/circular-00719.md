@@ -1,15 +1,20 @@
 ---
-id: "circular-719"
+id: "bcb:circular:719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "719"
 titulo: "Circular Nº 719"
-data_publicacao: "1982-07-26"
+data: "1982-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MCR 25 e 35."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-07-26"
 ementa: "Atualiza o MCR 25 e 35."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 719
 

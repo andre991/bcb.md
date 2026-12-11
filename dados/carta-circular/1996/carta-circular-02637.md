@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2637"
+id: "bcb:carta-circular:2637"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2637"
 titulo: "Carta Circular Nº 2.637"
-data_publicacao: "1996-03-29"
+data: "1996-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtitulos contabeis no COSIF e dispoe sobre o registro de operacoes de \"swap\" em contas de compensacao."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2637"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-29"
 ementa: "Cria subtitulos contabeis no COSIF e dispoe sobre o registro de operacoes de \"swap\" em contas de compensacao."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2637"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.637
 

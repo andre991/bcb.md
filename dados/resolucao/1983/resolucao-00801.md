@@ -1,15 +1,20 @@
 ---
-id: "resolucao-801"
+id: "bcb:resolucao:801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "801"
 titulo: "Resolução Nº 801"
-data_publicacao: "1983-03-03"
+data: "1983-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO SOBRE DIVERSOS PRODUTOS - MODIFICA A RELACAO ANEXA A RESOLUCAO 800, DE 22/02/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-03-03"
 ementa: "IMPOSTO DE EXPORTACAO SOBRE DIVERSOS PRODUTOS - MODIFICA A RELACAO ANEXA A RESOLUCAO 800, DE 22/02/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 801
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37096"
+id: "bcb:comunicado:37096"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37096"
 titulo: "Comunicado N° 37.096"
-data_publicacao: "2021-05-05"
+data: "2021-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 4 de maio de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37096"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-05"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 4 de maio de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37096"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.096
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5347"
+id: "bcb:resolucao-cmn:5347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5347"
 titulo: "Resolução CMN N° 5.347"
-data_publicacao: "2026-11-19"
+data: "2026-11-19"
 orgao: "Conselho Monetário Nacional"
+resumo: "Autoriza a utilização de Conta de Liquidação em procedimentos aplicáveis ao Programa de Garantia da Atividade Agropecuária – Proagro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-19"
 ementa: "Autoriza a utilização de Conta de Liquidação em procedimentos aplicáveis ao Programa de Garantia da Atividade Agropecuária – Proagro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.347
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-500"
+id: "bcb:circular:500"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "500"
 titulo: "Circular Nº 500"
-data_publicacao: "1980-02-07"
+data: "1980-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - TAXAS DE JUROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=500"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-02-07"
 ementa: "BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - TAXAS DE JUROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=500"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 500
 

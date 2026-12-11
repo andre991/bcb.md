@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26002"
+id: "bcb:comunicado:26002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26002"
 titulo: "Comunicado Nº 26.002"
-data_publicacao: "2014-06-13"
+data: "2014-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Fibra S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Fibra S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.002
 

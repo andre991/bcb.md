@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44161"
+id: "bcb:comunicado:44161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44161"
 titulo: "Comunicado N° 44.161"
-data_publicacao: "2025-11-06"
+data: "2025-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 5 de novembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-06"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 5 de novembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.161
 

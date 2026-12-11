@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22910"
+id: "bcb:comunicado:22910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22910"
 titulo: "Comunicado Nº 22.910"
-data_publicacao: "2012-09-04"
+data: "2012-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na FIBRA ASSET MANAGEMENT DTVM LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na FIBRA ASSET MANAGEMENT DTVM LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.910
 

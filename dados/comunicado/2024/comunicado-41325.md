@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41325"
+id: "bcb:comunicado:41325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41325"
 titulo: "Comunicado N° 41.325"
-data_publicacao: "2024-03-05"
+data: "2024-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controladora da E.SIGA Sociedade de Crédito Direto S.A., conforme consta do pedido de autorização para funcionamento de 31 de março de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-05"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controladora da E.SIGA Sociedade de Crédito Direto S.A., conforme consta do pedido de autorização para funcionamento de 31 de março de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.325
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-919"
+id: "bcb:ato-do-presidente:919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "919"
 titulo: "ATO-PRESI N. 000919"
-data_publicacao: "2001-03-28"
+data: "2001-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial da ADCOM ADMINISTRADORA DE CONSORCIO MANATA MARTINS LTDA. (CNPJ 25.574.195/0001-04), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-28"
 ementa: "I _ decretar a liquidacao extrajudicial da ADCOM ADMINISTRADORA DE CONSORCIO MANATA MARTINS LTDA. (CNPJ 25.574.195/0001-04), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000919
 

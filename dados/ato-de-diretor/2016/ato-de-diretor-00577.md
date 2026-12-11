@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-577"
+id: "bcb:ato-de-diretor:577"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "577"
 titulo: "Ato de Diretor N° 577"
-data_publicacao: "2016-01-07"
+data: "2016-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Banco BRJ S.A. - Em liquidação extrajudicial - prorrogação do prazo para conclusão do inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=577"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-07"
 ementa: "Banco BRJ S.A. - Em liquidação extrajudicial - prorrogação do prazo para conclusão do inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=577"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 577
 

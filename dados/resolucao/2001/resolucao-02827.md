@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2827"
+id: "bcb:resolucao:2827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2827"
 titulo: "Resolução Nº 2.827"
-data_publicacao: "2001-03-30"
+data: "2001-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida e redefine as regras para o contingenciamento do crédito ao setor público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-30"
 ementa: "Consolida e redefine as regras para o contingenciamento do crédito ao setor público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.827
 

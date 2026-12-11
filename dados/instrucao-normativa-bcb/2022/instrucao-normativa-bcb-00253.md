@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-253"
+id: "bcb:instrucao-normativa-bcb:253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "253"
 titulo: "Instrução Normativa BCB N° 253"
-data_publicacao: "2022-03-29"
+data: "2022-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as tabelas padronizadas para fins da divulgação do Relatório de Pilar 3."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-29"
 ementa: "Estabelece as tabelas padronizadas para fins da divulgação do Relatório de Pilar 3."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 253
 

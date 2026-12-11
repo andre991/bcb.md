@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25644"
+id: "bcb:comunicado:25644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25644"
 titulo: "Comunicado Nº 25.644"
-data_publicacao: "2014-04-14"
+data: "2014-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 11 de abril de 2014."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-14"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 11 de abril de 2014."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.644
 

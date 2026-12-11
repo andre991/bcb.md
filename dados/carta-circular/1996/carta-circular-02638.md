@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2638"
+id: "bcb:carta-circular:2638"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2638"
 titulo: "Carta Circular Nº 2.638"
-data_publicacao: "1996-04-11"
+data: "1996-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da faculdade de aplicacao de recursos dos fundos de renda fixa - capital estrangeiro em quotas de fundos de investimento financeiro e de fundos de aplicacao em quotas de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2638"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-11"
 ementa: "Esclarece acerca da faculdade de aplicacao de recursos dos fundos de renda fixa - capital estrangeiro em quotas de fundos de investimento financeiro e de fundos de aplicacao em quotas de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2638"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.638
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3257"
+id: "bcb:resolucao:3257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3257"
 titulo: "Resolução Nº 3.257"
-data_publicacao: "2004-12-17"
+data: "2004-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação de vencimento de operações de custeio de café realizadas com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), safras 2002/2003 e 2003/2004, e sobre prorrogação do prazo de contratação das operações de custeio de café da safra 2004/2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-17"
 ementa: "Dispõe sobre prorrogação de vencimento de operações de custeio de café realizadas com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), safras 2002/2003 e 2003/2004, e sobre prorrogação do prazo de contratação das operações de custeio de café da safra 2004/2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.257
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1072"
+id: "bcb:ato-do-presidente:1072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1072"
 titulo: "ATO-PRESI N. 001072"
-data_publicacao: "2004-07-01"
+data: "2004-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar CARLOS ALBERTO BASTOS LEITE das funções de liquidante das empresas BANCO INTERUNION S.A. (CNPJ 33.861.907/0001-02) e INTERUNION S.A. CORRETORA DE TÍTULOS, VALORES E CÂMBIO (CNPJ 29.621.281/0001-81), ambas em liquidação extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-01"
 ementa: "I - dispensar CARLOS ALBERTO BASTOS LEITE das funções de liquidante das empresas BANCO INTERUNION S.A. (CNPJ 33.861.907/0001-02) e INTERUNION S.A. CORRETORA DE TÍTULOS, VALORES E CÂMBIO (CNPJ 29.621.281/0001-81), ambas em liquidação extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001072
 

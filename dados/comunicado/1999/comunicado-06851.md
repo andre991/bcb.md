@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6851"
+id: "bcb:comunicado:6851"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6851"
 titulo: "COMUNICADO N. 006851"
-data_publicacao: "1999-07-16"
+data: "1999-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento temporario do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6851"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-16"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento temporario do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6851"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006851
 

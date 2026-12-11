@@ -1,15 +1,20 @@
 ---
-id: "circular-3400"
+id: "bcb:circular:3400"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3400"
 titulo: "Circular Nº 3.400"
-data_publicacao: "2008-08-01"
+data: "2008-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para as cooperativas centrais de crédito, relativamente ao cumprimento das atribuições especiais previstas no Capítulo IV da Resolução nº 3.442, de 2007, e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3400"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-01"
 ementa: "Estabelece procedimentos para as cooperativas centrais de crédito, relativamente ao cumprimento das atribuições especiais previstas no Capítulo IV da Resolução nº 3.442, de 2007, e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3400"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.400
 

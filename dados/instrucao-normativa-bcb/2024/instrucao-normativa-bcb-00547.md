@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-547"
+id: "bcb:instrucao-normativa-bcb:547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "547"
 titulo: "Instrução Normativa BCB N° 547"
-data_publicacao: "2024-11-07"
+data: "2024-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 398, de 29 de junho de 2023, que divulga procedimentos, documentos, prazos e informações necessários à instrução dos pedidos de autorização relacionados ao funcionamento das administradoras de consórcio de que trata a Resolução BCB nº 233, de 27 de julho de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-07"
 ementa: "Altera a Instrução Normativa BCB nº 398, de 29 de junho de 2023, que divulga procedimentos, documentos, prazos e informações necessários à instrução dos pedidos de autorização relacionados ao funcionamento das administradoras de consórcio de que trata a Resolução BCB nº 233, de 27 de julho de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 547
 

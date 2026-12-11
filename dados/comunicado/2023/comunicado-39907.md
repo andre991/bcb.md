@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39907"
+id: "bcb:comunicado:39907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39907"
 titulo: "Comunicado N° 39.907"
-data_publicacao: "2023-03-13"
+data: "2023-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/04/2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-13"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/04/2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.907
 

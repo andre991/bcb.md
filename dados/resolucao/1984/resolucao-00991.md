@@ -1,15 +1,20 @@
 ---
-id: "resolucao-991"
+id: "bcb:resolucao:991"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "991"
 titulo: "Resolução Nº 991"
-data_publicacao: "1984-12-13"
+data: "1984-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "LIMITACAO DAS OPERACOES DO SISTEMA FINANCEIRO AO SETOR PUBLICO, NO EXERCICIO DE 1985, ATRAVES DE MEDIDAS MAIS COERCITIVAS, INIBINDO MAIS FORTEMENTE DISPENDIOS DO SETOR PUBLICO - REVOGACAO DAS RESOLUCOES 711, DE 04/12/81, 831, DE 09/06/83, 923, DE 17/05/84, 926, DE 07/06/84, 971, DE 29/11/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=991"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-13"
 ementa: "LIMITACAO DAS OPERACOES DO SISTEMA FINANCEIRO AO SETOR PUBLICO, NO EXERCICIO DE 1985, ATRAVES DE MEDIDAS MAIS COERCITIVAS, INIBINDO MAIS FORTEMENTE DISPENDIOS DO SETOR PUBLICO - REVOGACAO DAS RESOLUCOES 711, DE 04/12/81, 831, DE 09/06/83, 923, DE 17/05/84, 926, DE 07/06/84, 971, DE 29/11/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=991"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 991
 

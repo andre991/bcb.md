@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30626"
+id: "bcb:comunicado:30626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30626"
 titulo: "Comunicado N° 30.626"
-data_publicacao: "2017-04-12"
+data: "2017-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 13 de abril de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-12"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 13 de abril de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.626
 

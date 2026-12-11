@@ -1,15 +1,20 @@
 ---
-id: "circular-83"
+id: "bcb:circular:83"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "83"
 titulo: "Circular Nº 83"
-data_publicacao: "1967-03-20"
+data: "1967-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES FINANCEIRAS - NORMAS COMPLEMENTARES A CIRCULAR 74, DE 10/02/67 - CONFIRMA A PROIBICAO DE OCORRENCIA DE SALDOS DEVEDORES EM CONTAS DE DEPOSITOS - DEFINE CRITERIOS PARA APLICACAO DE MULTAS, NOS TERMOS DO ARTIGO 44 DA LEI 4595, DE 31/12/64 - ESTABELECE A EXIGENCIA DA REMESSA MENSAL AO BANCO CENTRAL DA RELACAO NOMINAL DOS CLIENTES CUJAS CONTAS DE DEPOSITOS APRESENTEM SALDOS DEVEDORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=83"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-03-20"
 ementa: "IMPOSTO SOBRE OPERACOES FINANCEIRAS - NORMAS COMPLEMENTARES A CIRCULAR 74, DE 10/02/67 - CONFIRMA A PROIBICAO DE OCORRENCIA DE SALDOS DEVEDORES EM CONTAS DE DEPOSITOS - DEFINE CRITERIOS PARA APLICACAO DE MULTAS, NOS TERMOS DO ARTIGO 44 DA LEI 4595, DE 31/12/64 - ESTABELECE A EXIGENCIA DA REMESSA MENSAL AO BANCO CENTRAL DA RELACAO NOMINAL DOS CLIENTES CUJAS CONTAS DE DEPOSITOS APRESENTEM SALDOS DEVEDORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=83"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 83
 

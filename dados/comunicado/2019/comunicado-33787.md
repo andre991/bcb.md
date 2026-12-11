@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33787"
+id: "bcb:comunicado:33787"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33787"
 titulo: "Comunicado N° 33.787"
-data_publicacao: "2019-06-28"
+data: "2019-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 27 de junho de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33787"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-28"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 27 de junho de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33787"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.787
 

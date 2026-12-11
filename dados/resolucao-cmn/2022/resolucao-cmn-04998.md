@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4998"
+id: "bcb:resolucao-cmn:4998"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4998"
 titulo: "Resolução CMN N° 4.998"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Regulamenta a restituição de valores creditados indevidamente em razão de óbito, em favor de pessoa natural falecida, em instituições integrantes do Sistema Financeiro Nacional, por pessoa jurídica de direito público interno, conforme a Lei nº 13.846, de 18 de junho de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4998"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Regulamenta a restituição de valores creditados indevidamente em razão de óbito, em favor de pessoa natural falecida, em instituições integrantes do Sistema Financeiro Nacional, por pessoa jurídica de direito público interno, conforme a Lei nº 13.846, de 18 de junho de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4998"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.998
 

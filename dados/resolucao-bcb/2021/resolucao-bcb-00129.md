@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-129"
+id: "bcb:resolucao-bcb:129"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "129"
 titulo: "Resolução BCB N° 129"
-data_publicacao: "2021-08-19"
+data: "2021-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre depósitos voluntários a prazo de instituições financeiras no Banco Central do Brasil para fins de política monetária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=129"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-19"
 ementa: "Dispõe sobre depósitos voluntários a prazo de instituições financeiras no Banco Central do Brasil para fins de política monetária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=129"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 129
 

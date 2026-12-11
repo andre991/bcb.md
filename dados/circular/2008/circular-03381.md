@@ -1,15 +1,20 @@
 ---
-id: "circular-3381"
+id: "bcb:circular:3381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3381"
 titulo: "Circular Nº 3.381"
-data_publicacao: "2008-04-24"
+data: "2008-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa de informações relativas às exposições a risco de mercado e à apuração das respectivas parcelas de Patrimônio de Referência Exigido (PRE), de que tratam as Resoluções nºs 3.464 e 3.490, ambas de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-24"
 ementa: "Estabelece procedimentos para a remessa de informações relativas às exposições a risco de mercado e à apuração das respectivas parcelas de Patrimônio de Referência Exigido (PRE), de que tratam as Resoluções nºs 3.464 e 3.490, ambas de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.381
 

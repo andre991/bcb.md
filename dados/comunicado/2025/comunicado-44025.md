@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44025"
+id: "bcb:comunicado:44025"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44025"
 titulo: "Comunicado N° 44.025"
-data_publicacao: "2025-10-14"
+data: "2025-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 11, 12 e 13 de outubro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44025"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-14"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 11, 12 e 13 de outubro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44025"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.025
 

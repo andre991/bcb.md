@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1372"
+id: "bcb:resolucao:1372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1372"
 titulo: "Resolução Nº 1.372"
-data_publicacao: "1987-08-12"
+data: "1987-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IMPORTACAO DE SACARIA DE JUTA/MALVA PARA AQUISICAO PELA COMPANHIA DE FINANCIAMENTO DA PRODUCAO (CFP) - REDUCAO A ZERO DA ALIQUOTA DO IOF - PRORROGACAO ATE 31/12/87 DOS BENEFICIOS PREVISTOS NO VOTO CMN 129/87 - A RESOLUCAO ORIGINADA NESTE VOTO, ENTRARA EM VIGOR NA DATA DE SUA PUBLICACAO, PRODUZINDO EFEITOS A PARTIR DE 31/03/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-12"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IMPORTACAO DE SACARIA DE JUTA/MALVA PARA AQUISICAO PELA COMPANHIA DE FINANCIAMENTO DA PRODUCAO (CFP) - REDUCAO A ZERO DA ALIQUOTA DO IOF - PRORROGACAO ATE 31/12/87 DOS BENEFICIOS PREVISTOS NO VOTO CMN 129/87 - A RESOLUCAO ORIGINADA NESTE VOTO, ENTRARA EM VIGOR NA DATA DE SUA PUBLICACAO, PRODUZINDO EFEITOS A PARTIR DE 31/03/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.372
 

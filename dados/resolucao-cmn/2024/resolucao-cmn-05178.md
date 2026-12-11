@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5178"
+id: "bcb:resolucao-cmn:5178"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5178"
 titulo: "Resolução CMN N° 5.178"
-data_publicacao: "2024-09-26"
+data: "2024-09-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 4.968, de 25 de novembro de 2021, que dispõe sobre os sistemas de controles internos das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5178"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-26"
 ementa: "Altera a Resolução CMN nº 4.968, de 25 de novembro de 2021, que dispõe sobre os sistemas de controles internos das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5178"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.178
 

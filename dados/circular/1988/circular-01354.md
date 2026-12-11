@@ -1,15 +1,20 @@
 ---
-id: "circular-1354"
+id: "bcb:circular:1354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1354"
 titulo: "Circular Nº 1.354"
-data_publicacao: "1988-09-09"
+data: "1988-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - LIMITES DE APLICACOES OBRIGATORIAS - RESOLUCAO 1505, DE 04/08/88 E CIRCULAR 1346, DE 03/08/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-09-09"
 ementa: "CREDITO RURAL - LIMITES DE APLICACOES OBRIGATORIAS - RESOLUCAO 1505, DE 04/08/88 E CIRCULAR 1346, DE 03/08/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.354
 

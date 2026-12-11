@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2702"
+id: "bcb:carta-circular:2702"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2702"
 titulo: "Carta Circular Nº 2.702"
-data_publicacao: "1996-11-28"
+data: "1996-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos relativos ao registro declaratório eletrônico dos investimentos externos em portfólio, de que tratam a Resolução nº 2.337, de 28.11.96, e a Circular nº 2.728, de 28.11.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2702"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-28"
 ementa: "Divulga procedimentos relativos ao registro declaratório eletrônico dos investimentos externos em portfólio, de que tratam a Resolução nº 2.337, de 28.11.96, e a Circular nº 2.728, de 28.11.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2702"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.702
 

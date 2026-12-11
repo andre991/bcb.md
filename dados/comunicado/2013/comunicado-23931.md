@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23931"
+id: "bcb:comunicado:23931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23931"
 titulo: "Comunicado Nº 23.931"
-data_publicacao: "2013-05-13"
+data: "2013-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Ativa S.A. Corretora de Títulos, Câmbio e Valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Ativa S.A. Corretora de Títulos, Câmbio e Valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.931
 

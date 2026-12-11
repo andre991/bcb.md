@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-214"
+id: "bcb:ato-do-presidente:214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "214"
 titulo: "ATO-PRESI N. 000214"
-data_publicacao: "1995-02-17"
+data: "1995-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOSE PINTO DOS SANTOS NETO das funcoes de liquidante da PLANAUTO ADMINISTRADORA DE CONSORCIOS LTDA. - Em Liquidacao Extrajudicial, com sede em Gramado (RS);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-17"
 ementa: "I - dispensar o Sr. JOSE PINTO DOS SANTOS NETO das funcoes de liquidante da PLANAUTO ADMINISTRADORA DE CONSORCIOS LTDA. - Em Liquidacao Extrajudicial, com sede em Gramado (RS);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000214
 

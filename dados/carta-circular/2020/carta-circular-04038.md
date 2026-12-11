@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4038"
+id: "bcb:carta-circular:4038"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4038"
 titulo: "Carta Circular N° 4.038"
-data_publicacao: "2020-04-29"
+data: "2020-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relativos ao envio de documentos de instrução por meio do Protocolo Digital, à solicitação de informações, à formalização de exigências, à comunicação da decisão e às demais comunicações relacionadas com a instrução e com o exame de processos de autorização conduzidos pelo Departamento de Organização do Sistema Financeiro (Deorf) e à suspensão do envio dos atos societários autenticados às instituições requerentes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4038"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-29"
 ementa: "Estabelece procedimentos relativos ao envio de documentos de instrução por meio do Protocolo Digital, à solicitação de informações, à formalização de exigências, à comunicação da decisão e às demais comunicações relacionadas com a instrução e com o exame de processos de autorização conduzidos pelo Departamento de Organização do Sistema Financeiro (Deorf) e à suspensão do envio dos atos societários autenticados às instituições requerentes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4038"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.038
 

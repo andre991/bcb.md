@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34250"
+id: "bcb:comunicado:34250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34250"
 titulo: "Comunicado N° 34.250"
-data_publicacao: "2019-09-19"
+data: "2019-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Votorantim S.A. e BV Financeira S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Votorantim S.A. e BV Financeira S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.250
 

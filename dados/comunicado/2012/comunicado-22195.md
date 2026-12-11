@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22195"
+id: "bcb:comunicado:22195"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22195"
 titulo: "Comunicado Nº 22.195"
-data_publicacao: "2012-03-27"
+data: "2012-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Médicos, Profissionais da Saúde, Contabilistas, Professores e Empresários da Região Sul Catarinense LTDA - UNICRED SUL CATARINENSE"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22195"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Médicos, Profissionais da Saúde, Contabilistas, Professores e Empresários da Região Sul Catarinense LTDA - UNICRED SUL CATARINENSE"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22195"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.195
 

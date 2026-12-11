@@ -1,15 +1,20 @@
 ---
-id: "circular-3765"
+id: "bcb:circular:3765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3765"
 titulo: "Circular N° 3.765"
-data_publicacao: "2015-09-25"
+data: "2015-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe, no âmbito de Arranjos de Pagamento integrantes do Sistema de Pagamentos Brasileiro, sobre a compensação e a liquidação de ordens eletrônicas de débito e de crédito e sobre a interoperabilidade e altera a Circular nº 3.682, de 4 de novembro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-25"
 ementa: "Dispõe, no âmbito de Arranjos de Pagamento integrantes do Sistema de Pagamentos Brasileiro, sobre a compensação e a liquidação de ordens eletrônicas de débito e de crédito e sobre a interoperabilidade e altera a Circular nº 3.682, de 4 de novembro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.765
 

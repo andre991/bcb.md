@@ -1,15 +1,20 @@
 ---
-id: "resolucao-686"
+id: "bcb:resolucao:686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "686"
 titulo: "Resolução Nº 686"
-data_publicacao: "1981-03-18"
+data: "1981-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "LIBERACAO DOS DEPOSITOS EFETUADOS NO BANCO CENTRAL AO AMPARO DA CIRCULAR 230, DE 29/08/74 - ALTERACAO DE NORMAS - ELEVACAO DO PRAZO DO SEU LEVANTAMENTO PARA A REALIZACAO DE REPASSES A NOVOS MUTUARIOS (RESOLUCAO 63) - REVOGACAO DA RESOLUCAO 618, DE 23/05/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-18"
 ementa: "LIBERACAO DOS DEPOSITOS EFETUADOS NO BANCO CENTRAL AO AMPARO DA CIRCULAR 230, DE 29/08/74 - ALTERACAO DE NORMAS - ELEVACAO DO PRAZO DO SEU LEVANTAMENTO PARA A REALIZACAO DE REPASSES A NOVOS MUTUARIOS (RESOLUCAO 63) - REVOGACAO DA RESOLUCAO 618, DE 23/05/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 686
 

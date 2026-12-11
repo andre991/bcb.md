@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3129"
+id: "bcb:comunicado:3129"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3129"
 titulo: "COMUNICADO N. 003129"
-data_publicacao: "1992-12-21"
+data: "1992-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA TRANSACAO DO SISBACEN DESTINADA AO CADASTRAMENTO DE CLAUSULAS A SEREM UTILIZADAS NOS CONTRATOS DE CAMBIO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3129"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-21"
 ementa: "DIVULGA TRANSACAO DO SISBACEN DESTINADA AO CADASTRAMENTO DE CLAUSULAS A SEREM UTILIZADAS NOS CONTRATOS DE CAMBIO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3129"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003129
 

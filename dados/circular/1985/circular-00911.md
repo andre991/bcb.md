@@ -1,15 +1,20 @@
 ---
-id: "circular-911"
+id: "bcb:circular:911"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "911"
 titulo: "Circular Nº 911"
-data_publicacao: "1985-01-17"
+data: "1985-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A PRAZO - ADMITE QUE TAL EXIGIBILIDADE POSSA SER CUMPRIDA COM LTN OU ORTN DE QUALQUER ESPECIE, EXCETUADAS APENAS AS ORTN COM CLAUSULA DE OPCAO DE RESGATE PELA CORRECAO CAMBIAL.REVOGA A CIRCULAR 886, DE 17/09/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=911"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-01-17"
 ementa: "RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A PRAZO - ADMITE QUE TAL EXIGIBILIDADE POSSA SER CUMPRIDA COM LTN OU ORTN DE QUALQUER ESPECIE, EXCETUADAS APENAS AS ORTN COM CLAUSULA DE OPCAO DE RESGATE PELA CORRECAO CAMBIAL.REVOGA A CIRCULAR 886, DE 17/09/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=911"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 911
 

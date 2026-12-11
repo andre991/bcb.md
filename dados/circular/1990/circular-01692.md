@@ -1,15 +1,20 @@
 ---
-id: "circular-1692"
+id: "bcb:circular:1692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1692"
 titulo: "Circular Nº 1.692"
-data_publicacao: "1990-04-25"
+data: "1990-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS PARA A TRANSFERÊNCIA DE TITULARIDADE DOS RECURSOS EM CRUZADOS NOVOS DE GRUPOS DE CONSÓRCIOS COM VISTAS A AQUISIÇÃO DOS BENS DOS CONSORCIADOS CONTEMPLADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-25"
 ementa: "ESTABELECE PROCEDIMENTOS PARA A TRANSFERÊNCIA DE TITULARIDADE DOS RECURSOS EM CRUZADOS NOVOS DE GRUPOS DE CONSÓRCIOS COM VISTAS A AQUISIÇÃO DOS BENS DOS CONSORCIADOS CONTEMPLADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.692
 

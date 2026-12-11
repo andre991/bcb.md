@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3360"
+id: "bcb:carta-circular:3360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3360"
 titulo: "Carta Circular Nº 3.360"
-data_publicacao: "2008-12-18"
+data: "2008-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e altera desdobramento de subgrupo, títulos e subtítulos contábeis no Cosif para o registro contábil de operações de venda ou de transferência de ativos financeiros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-18"
 ementa: "Cria e altera desdobramento de subgrupo, títulos e subtítulos contábeis no Cosif para o registro contábil de operações de venda ou de transferência de ativos financeiros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.360
 

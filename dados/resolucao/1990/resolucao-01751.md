@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1751"
+id: "bcb:resolucao:1751"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1751"
 titulo: "Resolução Nº 1.751"
-data_publicacao: "1990-09-21"
+data: "1990-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "SUSPENDE DA EXIGÊNCIA DE PRAZOS MÍNIMOS O PAGAMENTO DE IMPORTAÇÕES BRASILEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1751"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-21"
 ementa: "SUSPENDE DA EXIGÊNCIA DE PRAZOS MÍNIMOS O PAGAMENTO DE IMPORTAÇÕES BRASILEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1751"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.751
 

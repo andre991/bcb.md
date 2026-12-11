@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6962"
+id: "bcb:comunicado:6962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6962"
 titulo: "COMUNICADO N. 006962"
-data_publicacao: "1999-09-21"
+data: "1999-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacoes de autoridades judiciarias referente a ex- administrador das empresas Comind S.A. Distribuidora de Titulos e Valores Mobiliarios e Imobiliaria e Administradora Brooklin S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-21"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacoes de autoridades judiciarias referente a ex- administrador das empresas Comind S.A. Distribuidora de Titulos e Valores Mobiliarios e Imobiliaria e Administradora Brooklin S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006962
 

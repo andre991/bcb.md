@@ -1,15 +1,20 @@
 ---
-id: "resolucao-38"
+id: "bcb:resolucao:38"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "38"
 titulo: "Resolução Nº 38"
-data_publicacao: "1966-10-15"
+data: "1966-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Mercado de Câmbio - Intermediação das firmas individuais organizadas por corretores oficiais de fundos públicos e das sociedades corretoras nas operações de câmbio e negociação das respectivas letras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=38"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-10-15"
 ementa: "Mercado de Câmbio - Intermediação das firmas individuais organizadas por corretores oficiais de fundos públicos e das sociedades corretoras nas operações de câmbio e negociação das respectivas letras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=38"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 38
 

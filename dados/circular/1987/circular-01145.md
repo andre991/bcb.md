@@ -1,15 +1,20 @@
 ---
-id: "circular-1145"
+id: "bcb:circular:1145"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1145"
 titulo: "Circular Nº 1.145"
-data_publicacao: "1987-03-20"
+data: "1987-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO BRASILEIRO DE FINANCIAMENTO - FASE III - TETO PARA REEMPRESTIMOS AO SETOR PRIVADO FIXADO EMUS! 300 MILHOES PARA OS MESES DE MARCO A ABRIL DE 1987 - DEPOSITOS CONSTITUIDOS NOS TERMOS DO ITEM I-A DA RESOLUCAO 1189, DE 08/09/86 - DELEGACAO DE COMPETENCIA AO BANCO CENTRAL PARA FIXACAO DOS LIMITES MENSAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1145"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-20"
 ementa: "PLANO BRASILEIRO DE FINANCIAMENTO - FASE III - TETO PARA REEMPRESTIMOS AO SETOR PRIVADO FIXADO EMUS! 300 MILHOES PARA OS MESES DE MARCO A ABRIL DE 1987 - DEPOSITOS CONSTITUIDOS NOS TERMOS DO ITEM I-A DA RESOLUCAO 1189, DE 08/09/86 - DELEGACAO DE COMPETENCIA AO BANCO CENTRAL PARA FIXACAO DOS LIMITES MENSAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1145"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.145
 

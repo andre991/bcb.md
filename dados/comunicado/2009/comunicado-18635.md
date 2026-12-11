@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18635"
+id: "bcb:comunicado:18635"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18635"
 titulo: "COMUNICADO N. 018635"
-data_publicacao: "2009-06-25"
+data: "2009-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas/nomeadas para cargos de administração em Administradoras de Consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18635"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-25"
 ementa: "Divulga nomes aprovados de pessoas eleitas/nomeadas para cargos de administração em Administradoras de Consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18635"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018635
 

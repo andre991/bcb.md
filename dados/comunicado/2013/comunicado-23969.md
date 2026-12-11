@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23969"
+id: "bcb:comunicado:23969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23969"
 titulo: "Comunicado Nº 23.969"
-data_publicacao: "2013-05-21"
+data: "2013-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Jatai e Região Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-21"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Jatai e Região Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.969
 

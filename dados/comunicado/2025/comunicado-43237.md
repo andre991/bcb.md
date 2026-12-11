@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43237"
+id: "bcb:comunicado:43237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43237"
 titulo: "Comunicado N° 43.237"
-data_publicacao: "2025-05-30"
+data: "2025-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em junho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-30"
 ementa: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em junho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.237
 

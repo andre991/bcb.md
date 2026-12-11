@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2071"
+id: "bcb:comunicado:2071"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2071"
 titulo: "COMUNICADO N. 002071"
-data_publicacao: "1990-04-03"
+data: "1990-04-03"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2071"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-03"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2071"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002071
 

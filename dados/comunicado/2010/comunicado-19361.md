@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19361"
+id: "bcb:comunicado:19361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19361"
 titulo: "COMUNICADO N. 019361"
-data_publicacao: "2010-02-17"
+data: "2010-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Chloe Distribuidora de Títulos e Valores Mobiliários S.A. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-17"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Chloe Distribuidora de Títulos e Valores Mobiliários S.A. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019361
 

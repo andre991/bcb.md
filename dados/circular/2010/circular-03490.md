@@ -1,15 +1,20 @@
 ---
-id: "circular-3490"
+id: "bcb:circular:3490"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3490"
 titulo: "Circular Nº 3.490"
-data_publicacao: "2010-03-23"
+data: "2010-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a solicitação de saques, de depósitos e de troca de numerário a serem observados pelas instituições financeiras titulares de conta Reservas Bancárias ou de Conta de Liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3490"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-23"
 ementa: "Estabelece procedimentos para a solicitação de saques, de depósitos e de troca de numerário a serem observados pelas instituições financeiras titulares de conta Reservas Bancárias ou de Conta de Liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3490"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.490
 

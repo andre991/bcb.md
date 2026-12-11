@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21991"
+id: "bcb:comunicado:21991"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21991"
 titulo: "Comunicado Nº 21.991"
-data_publicacao: "2012-02-10"
+data: "2012-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica período de suspensão, habilitação e cancelamento de funcionalidades no Sistema de Informações de Créditos (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21991"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-10"
 ementa: "Comunica período de suspensão, habilitação e cancelamento de funcionalidades no Sistema de Informações de Créditos (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21991"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.991
 

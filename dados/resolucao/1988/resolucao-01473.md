@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1473"
+id: "bcb:resolucao:1473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1473"
 titulo: "Resolução Nº 1.473"
-data_publicacao: "1988-03-29"
+data: "1988-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - AQUISICAO DE ALEVINOS DE ENGUIA PARA ENGORDA. CONCESSAO DE PRAZO DE ATE 2 ANOS PARA FINANCIAMENTO. PLEITO DO BANCO AMERICA DO SUL S/A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-03-29"
 ementa: "CREDITO RURAL - AQUISICAO DE ALEVINOS DE ENGUIA PARA ENGORDA. CONCESSAO DE PRAZO DE ATE 2 ANOS PARA FINANCIAMENTO. PLEITO DO BANCO AMERICA DO SUL S/A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.473
 

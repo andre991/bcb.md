@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8281"
+id: "bcb:comunicado:8281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8281"
 titulo: "COMUNICADO N. 008281"
-data_publicacao: "2001-03-16"
+data: "2001-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 15 de marco de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-16"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 15 de marco de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008281
 

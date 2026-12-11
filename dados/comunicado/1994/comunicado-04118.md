@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4118"
+id: "bcb:comunicado:4118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4118"
 titulo: "COMUNICADO N. 004118"
-data_publicacao: "1994-08-18"
+data: "1994-08-18"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-18"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004118
 

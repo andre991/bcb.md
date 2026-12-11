@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6695"
+id: "bcb:comunicado:6695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6695"
 titulo: "COMUNICADO N. 006695"
-data_publicacao: "1999-04-12"
+data: "1999-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-12"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006695
 

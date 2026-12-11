@@ -1,15 +1,20 @@
 ---
-id: "circular-687"
+id: "bcb:circular:687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "687"
 titulo: "Circular Nº 687"
-data_publicacao: "1982-04-19"
+data: "1982-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica delegação de competência ao BNCC para a execução da fiscalização das cooperativas de crédito e das seções de crédito das cooperativas agrícolas mistas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-04-19"
 ementa: "Comunica delegação de competência ao BNCC para a execução da fiscalização das cooperativas de crédito e das seções de crédito das cooperativas agrícolas mistas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 687
 

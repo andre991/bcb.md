@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25450"
+id: "bcb:comunicado:25450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25450"
 titulo: "Comunicado Nº 25.450"
-data_publicacao: "2014-03-18"
+data: "2014-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga criação de grade de horários específica para registro de operações a termo no Selic."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-18"
 ementa: "Divulga criação de grade de horários específica para registro de operações a termo no Selic."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.450
 

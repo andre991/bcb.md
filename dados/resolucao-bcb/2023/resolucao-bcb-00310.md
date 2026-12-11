@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-310"
+id: "bcb:resolucao-bcb:310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "310"
 titulo: "Resolução BCB N° 310"
-data_publicacao: "2023-04-12"
+data: "2023-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 2, de 12 de agosto de 2020, que consolida os critérios gerais para elaboração e divulgação de demonstrações financeiras individuais e consolidadas pelas administradoras de consórcio e pelas instituições de pagamento e os procedimentos para elaboração, divulgação e remessa de demonstrações financeiras que devem ser observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-12"
 ementa: "Altera a Resolução BCB nº 2, de 12 de agosto de 2020, que consolida os critérios gerais para elaboração e divulgação de demonstrações financeiras individuais e consolidadas pelas administradoras de consórcio e pelas instituições de pagamento e os procedimentos para elaboração, divulgação e remessa de demonstrações financeiras que devem ser observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 310
 

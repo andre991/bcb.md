@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6138"
+id: "bcb:comunicado:6138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6138"
 titulo: "COMUNICADO N. 006138"
-data_publicacao: "1998-04-27"
+data: "1998-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento tempora- rio do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-27"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento tempora- rio do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006138
 

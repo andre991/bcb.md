@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4910"
+id: "bcb:resolucao-cmn:4910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4910"
 titulo: "Resolução CMN N° 4.910"
-data_publicacao: "2021-05-27"
+data: "2021-05-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a prestação de serviços de auditoria independente para as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-27"
 ementa: "Dispõe sobre a prestação de serviços de auditoria independente para as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.910
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2048"
+id: "bcb:circular:2048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2048"
 titulo: "Circular Nº 2.048"
-data_publicacao: "1991-10-03"
+data: "1991-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS QUE INICIARAM SUAS ATIVIDADES APOS 31/07/91 - CASOS ATIPICOS - SUGERE QUE SEJA CONCEDIDO AOS BANCOS E AS SOCIEDADES DE CREDITO FINANCIAMENTO QUE INICIARAM OU VENHAM A INICIAR ATIVIDADES, APOS 31/07/91, LIMITE ESPECIAL DE ISENCAO DE RECOLHIMENTO COMPULSORIO, A PARTIR DO QUAL COMECARIA A INCIDIR O RECOLHIMENTO COMPULSORIO CONSOANTE DISPOSICOES DA CIRCULAR 2020, DE 19/08/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-03"
 ementa: "INSTITUICOES FINANCEIRAS QUE INICIARAM SUAS ATIVIDADES APOS 31/07/91 - CASOS ATIPICOS - SUGERE QUE SEJA CONCEDIDO AOS BANCOS E AS SOCIEDADES DE CREDITO FINANCIAMENTO QUE INICIARAM OU VENHAM A INICIAR ATIVIDADES, APOS 31/07/91, LIMITE ESPECIAL DE ISENCAO DE RECOLHIMENTO COMPULSORIO, A PARTIR DO QUAL COMECARIA A INCIDIR O RECOLHIMENTO COMPULSORIO CONSOANTE DISPOSICOES DA CIRCULAR 2020, DE 19/08/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.048
 

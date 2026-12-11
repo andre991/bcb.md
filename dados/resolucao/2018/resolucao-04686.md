@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4686"
+id: "bcb:resolucao:4686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4686"
 titulo: "Resolução N° 4.686"
-data_publicacao: "2018-09-25"
+data: "2018-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas para formalização das operações de crédito rural, de que trata o MCR 3-1; da linha de Crédito de Investimento para Agregação de Renda (Pronaf Agroindústria), ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), de que trata o MCR 10-6; e do Programa de Incentivo à Irrigação e à Produção em Ambiente Protegido (Moderinfra), de que trata o MCR 13-3."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-25"
 ementa: "Ajusta normas para formalização das operações de crédito rural, de que trata o MCR 3-1; da linha de Crédito de Investimento para Agregação de Renda (Pronaf Agroindústria), ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), de que trata o MCR 10-6; e do Programa de Incentivo à Irrigação e à Produção em Ambiente Protegido (Moderinfra), de que trata o MCR 13-3."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.686
 

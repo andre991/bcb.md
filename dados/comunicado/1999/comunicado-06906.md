@@ -1,14 +1,18 @@
 ---
-id: "comunicado-6906"
+id: "bcb:comunicado:6906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6906"
 titulo: "COMUNICADO N. 006906"
-data_publicacao: "1999-08-18"
+data: "1999-08-18"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-18"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006906
 

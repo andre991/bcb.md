@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30804"
+id: "bcb:comunicado:30804"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30804"
 titulo: "Comunicado N° 30.804"
-data_publicacao: "2017-05-30"
+data: "2017-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Pine Investimentos Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30804"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Pine Investimentos Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30804"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.804
 

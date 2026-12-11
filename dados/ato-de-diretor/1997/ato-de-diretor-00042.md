@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-42"
+id: "bcb:ato-de-diretor:42"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "42"
 titulo: "ATO-DE-DIRETOR N. 000042"
-data_publicacao: "1997-06-13"
+data: "1997-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "nomear o Sr. LUIZ GERALDO PACHECO (matricula n. 6.494.600-2), em substituicao ao Sr. JOSE DO EGITO MONTEIRO COSTA, falecido em 12.05.97, para a Comissao que procede a INQUERITO nas empresas ARJEL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 55.359.533/0001-56), CONTRATO DISTRIBUIDORA DE TITULOS E VALORES MO- BILIARIOS LTDA. (CGC n. 62.276.456/0001-36), MERCADO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 43.836.170/0001-13) e TIBAGI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 33.849.266/0001-62), todas em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=42"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-13"
 ementa: "nomear o Sr. LUIZ GERALDO PACHECO (matricula n. 6.494.600-2), em substituicao ao Sr. JOSE DO EGITO MONTEIRO COSTA, falecido em 12.05.97, para a Comissao que procede a INQUERITO nas empresas ARJEL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 55.359.533/0001-56), CONTRATO DISTRIBUIDORA DE TITULOS E VALORES MO- BILIARIOS LTDA. (CGC n. 62.276.456/0001-36), MERCADO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 43.836.170/0001-13) e TIBAGI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 33.849.266/0001-62), todas em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=42"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000042
 

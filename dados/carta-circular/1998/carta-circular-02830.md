@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2830"
+id: "bcb:carta-circular:2830"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2830"
 titulo: "Carta Circular Nº 2.830"
-data_publicacao: "1998-12-23"
+data: "1998-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da sistematica de resgate de recursos dos fundos de investimento financeiro e dos fundos de aplicacao em quotas de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2830"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-23"
 ementa: "Esclarece acerca da sistematica de resgate de recursos dos fundos de investimento financeiro e dos fundos de aplicacao em quotas de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2830"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.830
 

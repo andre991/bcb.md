@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10934"
+id: "bcb:comunicado:10934"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10934"
 titulo: "COMUNICADO N. 010934"
-data_publicacao: "2003-04-14"
+data: "2003-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito Mútuo dos Comerciantes de Confecções de Francisco Beltrão - Cresud Lojista"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10934"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-14"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito Mútuo dos Comerciantes de Confecções de Francisco Beltrão - Cresud Lojista"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10934"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010934
 

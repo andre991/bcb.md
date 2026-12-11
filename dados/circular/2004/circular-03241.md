@@ -1,15 +1,20 @@
 ---
-id: "circular-3241"
+id: "bcb:circular:3241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3241"
 titulo: "Circular Nº 3.241"
-data_publicacao: "2004-06-17"
+data: "2004-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o título 13 do Regulamento de Câmbio de Importação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-17"
 ementa: "Divulga o título 13 do Regulamento de Câmbio de Importação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.241
 

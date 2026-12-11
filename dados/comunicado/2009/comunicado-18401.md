@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18401"
+id: "bcb:comunicado:18401"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18401"
 titulo: "COMUNICADO N. 018401"
-data_publicacao: "2009-04-30"
+data: "2009-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cooperativo do Brasil S.A. - Bancoob."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18401"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-30"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cooperativo do Brasil S.A. - Bancoob."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18401"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018401
 

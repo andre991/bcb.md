@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17964"
+id: "bcb:comunicado:17964"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17964"
 titulo: "COMUNICADO N. 017964"
-data_publicacao: "2009-01-26"
+data: "2009-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Médicos e Demais Profissionais de Nível Superior da Área de Saúde do Vale São Francisco Ltda. - Unicred Vale do São Francisco, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17964"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-26"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Médicos e Demais Profissionais de Nível Superior da Área de Saúde do Vale São Francisco Ltda. - Unicred Vale do São Francisco, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17964"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017964
 

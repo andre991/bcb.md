@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2535"
+id: "bcb:resolucao:2535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2535"
 titulo: "Resolução Nº 2.535"
-data_publicacao: "1998-08-26"
+data: "1998-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Racionalização das normas aplicáveis ao crédito rural. Revogação de normas sem função ou alteradas por regulamentação superveniente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-26"
 ementa: "Racionalização das normas aplicáveis ao crédito rural. Revogação de normas sem função ou alteradas por regulamentação superveniente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.535
 

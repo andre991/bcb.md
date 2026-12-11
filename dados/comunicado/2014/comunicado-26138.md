@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26138"
+id: "bcb:comunicado:26138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26138"
 titulo: "Comunicado Nº 26.138"
-data_publicacao: "2014-07-15"
+data: "2014-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Estado de Mato Grosso S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Estado de Mato Grosso S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.138
 

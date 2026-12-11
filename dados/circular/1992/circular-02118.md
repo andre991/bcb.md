@@ -1,15 +1,20 @@
 ---
-id: "circular-2118"
+id: "bcb:circular:2118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2118"
 titulo: "Circular Nº 2.118"
-data_publicacao: "1992-01-08"
+data: "1992-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA OS VALORES BÁSICOS DE CUSTEIO (VBC) DA SAFRA DE VERÃO 1991/1992, DISPÕE SOBRE SUPLEMENTAÇÃO DE CRÉDITO COM ENQUADRAMENTO NO PROAGRO E ELEVA O LIMITE DE RISCO DO PROGRAMA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-08"
 ementa: "ATUALIZA OS VALORES BÁSICOS DE CUSTEIO (VBC) DA SAFRA DE VERÃO 1991/1992, DISPÕE SOBRE SUPLEMENTAÇÃO DE CRÉDITO COM ENQUADRAMENTO NO PROAGRO E ELEVA O LIMITE DE RISCO DO PROGRAMA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.118
 

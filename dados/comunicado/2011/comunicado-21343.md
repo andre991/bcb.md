@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21343"
+id: "bcb:comunicado:21343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21343"
 titulo: "COMUNICADO N. 021343"
-data_publicacao: "2011-08-05"
+data: "2011-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à aquisição do controle societário da Boncred Leasing S.A. - Arrendamento Mercantil e da Boncred Financeira S.A. - Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-05"
 ementa: "Divulga Declaração de Propósito relativa à aquisição do controle societário da Boncred Leasing S.A. - Arrendamento Mercantil e da Boncred Financeira S.A. - Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021343
 

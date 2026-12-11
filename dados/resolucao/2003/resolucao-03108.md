@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3108"
+id: "bcb:resolucao:3108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3108"
 titulo: "Resolução Nº 3.108"
-data_publicacao: "2003-06-25"
+data: "2003-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa as metas para a inflação e seus respectivos intervalos de tolerância para os anos 2004 e 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-25"
 ementa: "Fixa as metas para a inflação e seus respectivos intervalos de tolerância para os anos 2004 e 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.108
 

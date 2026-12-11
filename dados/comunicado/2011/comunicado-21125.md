@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21125"
+id: "bcb:comunicado:21125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21125"
 titulo: "COMUNICADO N. 021125"
-data_publicacao: "2011-06-01"
+data: "2011-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações na transação PESP580 do Sisbacen, relativas à remessa de informações sobre valores de serviços tarifados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-01"
 ementa: "Comunica alterações na transação PESP580 do Sisbacen, relativas à remessa de informações sobre valores de serviços tarifados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021125
 

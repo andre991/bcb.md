@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2594"
+id: "bcb:carta-circular:2594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2594"
 titulo: "Carta Circular Nº 2.594"
-data_publicacao: "1995-11-07"
+data: "1995-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a prestacao de informacoes ao Banco Central relativas aos Fundos de Aplicacao Financeira - FAF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-07"
 ementa: "Dispoe sobre a prestacao de informacoes ao Banco Central relativas aos Fundos de Aplicacao Financeira - FAF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.594
 

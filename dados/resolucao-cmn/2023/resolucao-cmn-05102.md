@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5102"
+id: "bcb:resolucao-cmn:5102"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5102"
 titulo: "Resolução CMN N° 5.102"
-data_publicacao: "2023-08-24"
+data: "2023-08-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5102"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-24"
 ementa: "Ajusta normas do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5102"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.102
 

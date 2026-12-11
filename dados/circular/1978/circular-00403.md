@@ -1,15 +1,20 @@
 ---
-id: "circular-403"
+id: "bcb:circular:403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "403"
 titulo: "Circular Nº 403"
-data_publicacao: "1978-11-07"
+data: "1978-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - MEDIDAS COM O OBJETIVO DE ELIMINAR DIFICULDADES NA PRESTACAO DE SERVICOS DE PAGAMENTO A BENEFICIARIOS DO FGTS, SINPAS, PIS/PASEP E OUTRAS DA ESPECIE. DESMEMBRAMENTO DE SERVICOS E OU ANTECIPACAO DE HORARIO DE ATENDIMENTO AO PUBLICO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-11-07"
 ementa: "BANCOS COMERCIAIS - MEDIDAS COM O OBJETIVO DE ELIMINAR DIFICULDADES NA PRESTACAO DE SERVICOS DE PAGAMENTO A BENEFICIARIOS DO FGTS, SINPAS, PIS/PASEP E OUTRAS DA ESPECIE. DESMEMBRAMENTO DE SERVICOS E OU ANTECIPACAO DE HORARIO DE ATENDIMENTO AO PUBLICO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 403
 

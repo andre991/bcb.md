@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44690"
+id: "bcb:comunicado:44690"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44690"
 titulo: "Comunicado N° 44.690"
-data_publicacao: "2026-02-06"
+data: "2026-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em integrar o grupo de controle de administradora de consórcio, conforme consta do pedido de alteração de controle de 22 de dezembro de 2025 (PE 301162)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44690"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-06"
 ementa: "Divulga nome de pessoa com interesse em integrar o grupo de controle de administradora de consórcio, conforme consta do pedido de alteração de controle de 22 de dezembro de 2025 (PE 301162)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44690"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.690
 

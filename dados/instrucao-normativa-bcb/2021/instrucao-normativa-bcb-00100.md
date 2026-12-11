@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-100"
+id: "bcb:instrucao-normativa-bcb:100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "100"
 titulo: "Instrução Normativa BCB N° 100"
-data_publicacao: "2021-04-22"
+data: "2021-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida as instruções a respeito da utilização do Sistema de Controle de Remessa de Documentos (CRD)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-22"
 ementa: "Consolida as instruções a respeito da utilização do Sistema de Controle de Remessa de Documentos (CRD)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 100
 

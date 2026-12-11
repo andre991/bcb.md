@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5050"
+id: "bcb:resolucao-cmn:5050"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5050"
 titulo: "Resolução CMN N° 5.050"
-data_publicacao: "2022-11-25"
+data: "2022-11-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a organização e o funcionamento de sociedade de crédito direto e de sociedade de empréstimo entre pessoas e disciplina a realização de operações de empréstimo e de financiamento entre pessoas por meio de plataforma eletrônica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5050"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-25"
 ementa: "Dispõe sobre a organização e o funcionamento de sociedade de crédito direto e de sociedade de empréstimo entre pessoas e disciplina a realização de operações de empréstimo e de financiamento entre pessoas por meio de plataforma eletrônica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5050"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.050
 

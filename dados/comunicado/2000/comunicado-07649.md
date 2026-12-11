@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7649"
+id: "bcb:comunicado:7649"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7649"
 titulo: "COMUNICADO N. 007649"
-data_publicacao: "2000-06-26"
+data: "2000-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 22 e 23 de junho de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7649"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-26"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 22 e 23 de junho de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7649"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007649
 

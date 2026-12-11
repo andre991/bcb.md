@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1843"
+id: "bcb:resolucao:1843"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1843"
 titulo: "Resolução Nº 1.843"
-data_publicacao: "1991-07-23"
+data: "1991-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA FINANCIAMENTO DE LAVOURAS DA SAFRA DE VERÃO 1991/1992."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1843"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-23"
 ementa: "DIVULGA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA FINANCIAMENTO DE LAVOURAS DA SAFRA DE VERÃO 1991/1992."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1843"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.843
 

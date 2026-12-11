@@ -1,15 +1,20 @@
 ---
-id: "circular-1771"
+id: "bcb:circular:1771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1771"
 titulo: "Circular Nº 1.771"
-data_publicacao: "1990-07-06"
+data: "1990-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "LEI 8024, DE 12/04/90 - DEPOSITOS VOLUNTARIOS MANTIDOS NO BANCO CENTRAL -FIXACAO DE NORMAS PARA CONVERSAO DE DEPOSITOS COM LASTRO EM CADERNETAS DE POUPANCA COM RENDA TRIMESTRAL E QUADRIMESTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-06"
 ementa: "LEI 8024, DE 12/04/90 - DEPOSITOS VOLUNTARIOS MANTIDOS NO BANCO CENTRAL -FIXACAO DE NORMAS PARA CONVERSAO DE DEPOSITOS COM LASTRO EM CADERNETAS DE POUPANCA COM RENDA TRIMESTRAL E QUADRIMESTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.771
 

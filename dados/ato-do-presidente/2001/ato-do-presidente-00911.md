@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-911"
+id: "bcb:ato-do-presidente:911"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "911"
 titulo: "ATO-PRESI N. 000911"
-data_publicacao: "2001-02-07"
+data: "2001-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial do BANCO INTERIOR DE SAO PAULO S.A. (CNPJ n. 69.057.453/0001-50), com sede em Sao Jose do Rio Preto (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=911"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-07"
 ementa: "I _ decretar a liquidacao extrajudicial do BANCO INTERIOR DE SAO PAULO S.A. (CNPJ n. 69.057.453/0001-50), com sede em Sao Jose do Rio Preto (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=911"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000911
 

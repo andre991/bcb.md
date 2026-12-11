@@ -1,14 +1,18 @@
 ---
-id: "comunicado-17818"
+id: "bcb:comunicado:17818"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17818"
 titulo: "COMUNICADO N. 017818"
-data_publicacao: "2008-12-17"
+data: "2008-12-17"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17818"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-17"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17818"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017818
 

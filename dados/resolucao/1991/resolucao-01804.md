@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1804"
+id: "bcb:resolucao:1804"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1804"
 titulo: "Resolução Nº 1.804"
-data_publicacao: "1991-03-27"
+data: "1991-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece restrição para operações de crédito de instituições financeiras públicas federais, no âmbito do programa de competitividade industrial e do programa brasileiro de qualidade e produtividade."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1804"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-27"
 ementa: "Estabelece restrição para operações de crédito de instituições financeiras públicas federais, no âmbito do programa de competitividade industrial e do programa brasileiro de qualidade e produtividade."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1804"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.804
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1036"
+id: "bcb:circular:1036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1036"
 titulo: "Circular Nº 1.036"
-data_publicacao: "1986-05-27"
+data: "1986-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PROGRAMA DE FINANCIAMENTO PARA AQUISICAO DE EQUIPAMENTOS DE IRRIGACAO (PROFIR) - DISPENSA DA OBRIGATORIEDADE DE PLANTIO DE TRIGO, NOS PROJETOS DE MAIS DE 400 MVR - REVOGACAO DO MCR 25-2-3."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-27"
 ementa: "CREDITO RURAL - PROGRAMA DE FINANCIAMENTO PARA AQUISICAO DE EQUIPAMENTOS DE IRRIGACAO (PROFIR) - DISPENSA DA OBRIGATORIEDADE DE PLANTIO DE TRIGO, NOS PROJETOS DE MAIS DE 400 MVR - REVOGACAO DO MCR 25-2-3."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.036
 

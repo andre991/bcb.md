@@ -1,15 +1,20 @@
 ---
-id: "circular-1612"
+id: "bcb:circular:1612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1612"
 titulo: "Circular Nº 1.612"
-data_publicacao: "1990-03-21"
+data: "1990-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS PARA REALIZAÇÃO DE DEPÓSITOS EM MOEDA ESTRANGEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-21"
 ementa: "ESTABELECE CRITÉRIOS PARA REALIZAÇÃO DE DEPÓSITOS EM MOEDA ESTRANGEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.612
 

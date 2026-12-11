@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1470"
+id: "bcb:resolucao:1470"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1470"
 titulo: "Resolução Nº 1.470"
-data_publicacao: "1988-03-25"
+data: "1988-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - VALORES BASICOS DE CUSTEIO DAS LAVOURAS DE AVEIA, CENTEIO E CEVADA DA SAFRA DE INVERNO DE 1988, PARA AS REGIOES CENTRO-OESTE, SUDESTE E SUL - ANEXA CRONOGRAMA DE LIBERACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1470"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-03-25"
 ementa: "CREDITO RURAL - VALORES BASICOS DE CUSTEIO DAS LAVOURAS DE AVEIA, CENTEIO E CEVADA DA SAFRA DE INVERNO DE 1988, PARA AS REGIOES CENTRO-OESTE, SUDESTE E SUL - ANEXA CRONOGRAMA DE LIBERACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1470"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.470
 

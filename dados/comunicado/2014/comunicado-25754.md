@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25754"
+id: "bcb:comunicado:25754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25754"
 titulo: "Comunicado Nº 25.754"
-data_publicacao: "2014-05-02"
+data: "2014-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração nas empresas Banco Panamericano S.A., Panamericano Arrendamento Mercantil S.A., Panamericano Administradora de Consórcio Ltda. e Brazilian Mortgages Companhia Hipotecária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração nas empresas Banco Panamericano S.A., Panamericano Arrendamento Mercantil S.A., Panamericano Administradora de Consórcio Ltda. e Brazilian Mortgages Companhia Hipotecária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.754
 

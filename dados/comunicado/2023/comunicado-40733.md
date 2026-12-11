@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40733"
+id: "bcb:comunicado:40733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40733"
 titulo: "Comunicado N° 40.733"
-data_publicacao: "2023-09-29"
+data: "2023-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em outubro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-29"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em outubro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.733
 

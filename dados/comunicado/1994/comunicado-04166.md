@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4166"
+id: "bcb:comunicado:4166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4166"
 titulo: "COMUNICADO N. 004166"
-data_publicacao: "1994-09-13"
+data: "1994-09-13"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-13"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004166
 

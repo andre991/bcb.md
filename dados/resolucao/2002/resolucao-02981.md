@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2981"
+id: "bcb:resolucao:2981"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2981"
 titulo: "Resolução Nº 2.981"
-data_publicacao: "2002-07-03"
+data: "2002-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Programa Nacional de Recuperação de Pastagens Degradadas (Propasto)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2981"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-03"
 ementa: "Dispõe sobre o Programa Nacional de Recuperação de Pastagens Degradadas (Propasto)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2981"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.981
 

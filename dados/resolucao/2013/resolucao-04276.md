@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4276"
+id: "bcb:resolucao:4276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4276"
 titulo: "Resolução Nº 4.276"
-data_publicacao: "2013-10-31"
+data: "2013-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições do Programa de Garantia da Atividade Agropecuária (Proagro) e atualiza as faixas de renda para classificação de produtores rurais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-31"
 ementa: "Altera condições do Programa de Garantia da Atividade Agropecuária (Proagro) e atualiza as faixas de renda para classificação de produtores rurais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.276
 

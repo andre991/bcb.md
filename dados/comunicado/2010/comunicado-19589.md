@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19589"
+id: "bcb:comunicado:19589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19589"
 titulo: "COMUNICADO N. 019589"
-data_publicacao: "2010-04-16"
+data: "2010-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente a ex- administrador do BANCO COMERCIAL BANCESA S.A. (CNPJ 07.814.999/0001-51)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-16"
 ementa: "Transmite às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente a ex- administrador do BANCO COMERCIAL BANCESA S.A. (CNPJ 07.814.999/0001-51)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019589
 

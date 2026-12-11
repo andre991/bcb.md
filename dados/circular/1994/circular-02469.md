@@ -1,15 +1,20 @@
 ---
-id: "circular-2469"
+id: "bcb:circular:2469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2469"
 titulo: "Circular Nº 2.469"
-data_publicacao: "1994-08-25"
+data: "1994-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL (MCR 6-2) E ATUALIZA O MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-25"
 ementa: "DISPÕE SOBRE A EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL (MCR 6-2) E ATUALIZA O MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.469
 

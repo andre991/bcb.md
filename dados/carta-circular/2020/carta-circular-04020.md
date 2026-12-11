@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4020"
+id: "bcb:carta-circular:4020"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4020"
 titulo: "Carta Circular N° 4.020"
-data_publicacao: "2020-04-06"
+data: "2020-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Termo de Responsabilidade para Avaliação de Perdas do Programa de Garantia da Atividade Agropecuária, de que trata a Resolução nº 4.796, de 2 de abril de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4020"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-06"
 ementa: "Divulga o Termo de Responsabilidade para Avaliação de Perdas do Programa de Garantia da Atividade Agropecuária, de que trata a Resolução nº 4.796, de 2 de abril de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4020"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.020
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16906"
+id: "bcb:comunicado:16906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16906"
 titulo: "COMUNICADO N. 016906"
-data_publicacao: "2008-05-15"
+data: "2008-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Schroder Investment Management Brasil D.T.V.M. S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Schroder Investment Management Brasil D.T.V.M. S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016906
 

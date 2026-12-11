@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18122"
+id: "bcb:comunicado:18122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18122"
 titulo: "COMUNICADO N. 018122"
-data_publicacao: "2009-03-02"
+data: "2009-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Costa Oeste - SICREDI Costa Oeste PR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Costa Oeste - SICREDI Costa Oeste PR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018122
 

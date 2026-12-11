@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3815"
+id: "bcb:resolucao:3815"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3815"
 titulo: "Resolução Nº 3.815"
-data_publicacao: "2009-11-26"
+data: "2009-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Concede novos prazos para a renegociação de operações de investimento contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), de que tratam os arts. 15, 16, 17 e 21, da Lei nº 11.775, de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3815"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-26"
 ementa: "Concede novos prazos para a renegociação de operações de investimento contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), de que tratam os arts. 15, 16, 17 e 21, da Lei nº 11.775, de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3815"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.815
 

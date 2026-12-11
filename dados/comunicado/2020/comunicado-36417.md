@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36417"
+id: "bcb:comunicado:36417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36417"
 titulo: "Comunicado N° 36.417"
-data_publicacao: "2020-11-19"
+data: "2020-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a forma de classificação de operações de crédito relativas a programas para enfrentar os efeitos da pandemia do Covid-19 no âmbito do Documento 3050 - Estatísticas Agregadas de Crédito e Arrendamento Mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-19"
 ementa: "Comunica a forma de classificação de operações de crédito relativas a programas para enfrentar os efeitos da pandemia do Covid-19 no âmbito do Documento 3050 - Estatísticas Agregadas de Crédito e Arrendamento Mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.417
 

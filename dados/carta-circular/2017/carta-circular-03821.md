@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3821"
+id: "bcb:carta-circular:3821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3821"
 titulo: "Carta Circular N° 3.821"
-data_publicacao: "2017-05-24"
+data: "2017-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui atributo relativo às instituições de pagamento em rubricas do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-24"
 ementa: "Inclui atributo relativo às instituições de pagamento em rubricas do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.821
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3015"
+id: "bcb:carta-circular:3015"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3015"
 titulo: "Carta Circular Nº 3.015"
-data_publicacao: "2002-04-19"
+data: "2002-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos relativos à cobrança e ao pagamento de tarifas pela utilização do Sistema de Transferência de Reservas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3015"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-19"
 ementa: "Divulga procedimentos relativos à cobrança e ao pagamento de tarifas pela utilização do Sistema de Transferência de Reservas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3015"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.015
 

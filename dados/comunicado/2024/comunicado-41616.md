@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41616"
+id: "bcb:comunicado:41616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41616"
 titulo: "Comunicado N° 41.616"
-data_publicacao: "2024-05-14"
+data: "2024-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 11, 12 e 13 de maio de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-14"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 11, 12 e 13 de maio de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.616
 

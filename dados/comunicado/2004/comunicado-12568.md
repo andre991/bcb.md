@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12568"
+id: "bcb:comunicado:12568"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12568"
 titulo: "COMUNICADO N. 012568"
-data_publicacao: "2004-10-08"
+data: "2004-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco do Estado de Sergipe S/A - Banese"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12568"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco do Estado de Sergipe S/A - Banese"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12568"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012568
 

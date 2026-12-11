@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8361"
+id: "bcb:comunicado:8361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8361"
 titulo: "COMUNICADO N. 008361"
-data_publicacao: "2001-04-16"
+data: "2001-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 12 de abril de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-16"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 12 de abril de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008361
 

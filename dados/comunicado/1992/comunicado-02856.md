@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2856"
+id: "bcb:comunicado:2856"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2856"
 titulo: "COMUNICADO N. 002856"
-data_publicacao: "1992-06-04"
+data: "1992-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO/ENCAIXE OBRI- GATORIO SOBRE RECURSOS A VISTA - ESCLA- RECE SOBRE A CONTABILIZACAO DE ARRECA- DACAO DE TRIBUTOS E ASSEMELHADOS E RE- CURSOS EM TRANSITO DE TERCEIROS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2856"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-04"
 ementa: "RECOLHIMENTO COMPULSORIO/ENCAIXE OBRI- GATORIO SOBRE RECURSOS A VISTA - ESCLA- RECE SOBRE A CONTABILIZACAO DE ARRECA- DACAO DE TRIBUTOS E ASSEMELHADOS E RE- CURSOS EM TRANSITO DE TERCEIROS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2856"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002856
 

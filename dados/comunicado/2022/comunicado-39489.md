@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39489"
+id: "bcb:comunicado:39489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39489"
 titulo: "Comunicado N° 39.489"
-data_publicacao: "2022-12-01"
+data: "2022-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-01"
 ementa: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.489
 

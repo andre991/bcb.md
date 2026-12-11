@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7958"
+id: "bcb:comunicado:7958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7958"
 titulo: "COMUNICADO N. 007958"
-data_publicacao: "2000-10-30"
+data: "2000-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Fiat S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-30"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Fiat S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007958
 

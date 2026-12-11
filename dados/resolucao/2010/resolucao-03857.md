@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3857"
+id: "bcb:resolucao:3857"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3857"
 titulo: "Resolução Nº 3.857"
-data_publicacao: "2010-05-27"
+data: "2010-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 2.827, de 30 de março de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3857"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-27"
 ementa: "Altera a Resolução nº 2.827, de 30 de março de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3857"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.857
 

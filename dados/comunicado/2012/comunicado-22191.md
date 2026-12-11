@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22191"
+id: "bcb:comunicado:22191"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22191"
 titulo: "Comunicado Nº 22.191"
-data_publicacao: "2012-03-27"
+data: "2012-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde e Empresários de Araras e Região - UNICRED ANHANGUERA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22191"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde e Empresários de Araras e Região - UNICRED ANHANGUERA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22191"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.191
 

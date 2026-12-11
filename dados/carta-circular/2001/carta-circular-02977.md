@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2977"
+id: "bcb:carta-circular:2977"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2977"
 titulo: "Carta Circular Nº 2.977"
-data_publicacao: "2001-09-18"
+data: "2001-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a criacao da transacao PCAF500 do Sisbacen e as instrucoes operacionais de comunicacao de operacoes e situacoes que podem configurar indicio dos crimes previstos na Lei 9.613, de 1998."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2977"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-18"
 ementa: "Divulga a criacao da transacao PCAF500 do Sisbacen e as instrucoes operacionais de comunicacao de operacoes e situacoes que podem configurar indicio dos crimes previstos na Lei 9.613, de 1998."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2977"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.977
 

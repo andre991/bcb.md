@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4965"
+id: "bcb:comunicado:4965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4965"
 titulo: "COMUNICADO N. 004965"
-data_publicacao: "1996-01-15"
+data: "1996-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 12 de janeiro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-15"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 12 de janeiro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004965
 

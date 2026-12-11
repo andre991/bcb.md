@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-444"
+id: "bcb:resolucao-bcb:444"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "444"
 titulo: "Resolução BCB N° 444"
-data_publicacao: "2024-12-12"
+data: "2024-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 234, de 27 de julho de 2022, que dispõe sobre a constituição e o funcionamento das administradoras de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=444"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-12"
 ementa: "Altera a Resolução BCB nº 234, de 27 de julho de 2022, que dispõe sobre a constituição e o funcionamento das administradoras de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=444"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 444
 

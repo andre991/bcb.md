@@ -1,15 +1,20 @@
 ---
-id: "circular-3007"
+id: "bcb:circular:3007"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3007"
 titulo: "Circular Nº 3.007"
-data_publicacao: "2000-09-28"
+data: "2000-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera fator de ponderação de risco constante da Tabela de Classificação dos Ativos do Regulamento Anexo IV à Resolução nº 2.099, de 1994, alterada pela Circular nº 2.568, 2.568, de 1995."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3007"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-28"
 ementa: "Altera fator de ponderação de risco constante da Tabela de Classificação dos Ativos do Regulamento Anexo IV à Resolução nº 2.099, de 1994, alterada pela Circular nº 2.568, 2.568, de 1995."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3007"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.007
 

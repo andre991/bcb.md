@@ -1,15 +1,20 @@
 ---
-id: "circular-2737"
+id: "bcb:circular:2737"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2737"
 titulo: "Circular Nº 2.737"
-data_publicacao: "1997-01-16"
+data: "1997-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas de apropriação de rendimentos para fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2737"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-16"
 ementa: "Estabelece normas de apropriação de rendimentos para fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2737"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.737
 

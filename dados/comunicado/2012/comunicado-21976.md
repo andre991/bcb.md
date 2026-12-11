@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21976"
+id: "bcb:comunicado:21976"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21976"
 titulo: "Comunicado Nº 21.976"
-data_publicacao: "2012-02-08"
+data: "2012-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de assunção do controle societário da Fipal Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21976"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-08"
 ementa: "Divulga Declaração de Propósito de assunção do controle societário da Fipal Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21976"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.976
 

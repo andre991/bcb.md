@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2166"
+id: "bcb:carta-circular:2166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2166"
 titulo: "Carta Circular Nº 2.166"
-data_publicacao: "1991-05-14"
+data: "1991-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. PERMITE A CONTRATACAO DE CAMBIO DE EXPORTACAO EM PRACA DIVERSA DA INDICADA NA GUIA OU DECLARACAO DE EXPORTACAO E SIMPLIFICA PROCEDIMENTOS PARA A VINCULACAO DAQUELES DOCUMENTOS A CONTRATOS DE CAMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-14"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. PERMITE A CONTRATACAO DE CAMBIO DE EXPORTACAO EM PRACA DIVERSA DA INDICADA NA GUIA OU DECLARACAO DE EXPORTACAO E SIMPLIFICA PROCEDIMENTOS PARA A VINCULACAO DAQUELES DOCUMENTOS A CONTRATOS DE CAMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.166
 

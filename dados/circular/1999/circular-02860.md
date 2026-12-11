@@ -1,15 +1,20 @@
 ---
-id: "circular-2860"
+id: "bcb:circular:2860"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2860"
 titulo: "Circular Nº 2.860"
-data_publicacao: "1999-02-01"
+data: "1999-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece novo limite para a posição de câmbio vendida no Mercado de Câmbio de Taxas Livres e no Mercado de Câmbio de Taxas Flutuantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2860"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-02-01"
 ementa: "Estabelece novo limite para a posição de câmbio vendida no Mercado de Câmbio de Taxas Livres e no Mercado de Câmbio de Taxas Flutuantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2860"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.860
 

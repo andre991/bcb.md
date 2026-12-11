@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1527"
+id: "bcb:resolucao:1527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1527"
 titulo: "Resolução Nº 1.527"
-data_publicacao: "1988-11-03"
+data: "1988-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "CRITERIOS DE AUTORIZACAO PARA FUNCIONAMENTO DE INSTITUICOES DAS AREAS BANCARIA E DE MERCADOS DE CAPITAIS - ESTABELECE QUE OS PONTOS MANTIDOS JUNTO AO BANCO CENTRAL DO BRASIL DE ACORDO COM A RESOLUCAO 1060, DE 19/11/85, PODERAO SER UTILIZADOS EXCLUSIVAMENTE PELOS SEUS TITULARES, PARA INSTALACAO DE NOVAS AGENCIAS OU CONSTITUICAO DOS SALDOS DE PONTOS EXISTENTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-03"
 ementa: "CRITERIOS DE AUTORIZACAO PARA FUNCIONAMENTO DE INSTITUICOES DAS AREAS BANCARIA E DE MERCADOS DE CAPITAIS - ESTABELECE QUE OS PONTOS MANTIDOS JUNTO AO BANCO CENTRAL DO BRASIL DE ACORDO COM A RESOLUCAO 1060, DE 19/11/85, PODERAO SER UTILIZADOS EXCLUSIVAMENTE PELOS SEUS TITULARES, PARA INSTALACAO DE NOVAS AGENCIAS OU CONSTITUICAO DOS SALDOS DE PONTOS EXISTENTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.527
 

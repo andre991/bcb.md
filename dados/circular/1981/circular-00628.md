@@ -1,15 +1,20 @@
 ---
-id: "circular-628"
+id: "bcb:circular:628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "628"
 titulo: "Circular Nº 628"
-data_publicacao: "1981-04-10"
+data: "1981-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "ESTIMULOS ADICIONAIS AO PLANTIO DO FEIJAO EM 1981. VER VOTO BCB 091/81."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-04-10"
 ementa: "ESTIMULOS ADICIONAIS AO PLANTIO DO FEIJAO EM 1981. VER VOTO BCB 091/81."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 628
 

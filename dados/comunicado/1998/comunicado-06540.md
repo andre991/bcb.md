@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6540"
+id: "bcb:comunicado:6540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6540"
 titulo: "COMUNICADO N. 006540"
-data_publicacao: "1998-12-24"
+data: "1998-12-24"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administradores da empresa IEP - Itapiracem Empreendimentos e Participacoes S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-24"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administradores da empresa IEP - Itapiracem Empreendimentos e Participacoes S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006540
 

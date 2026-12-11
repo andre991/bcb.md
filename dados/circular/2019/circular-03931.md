@@ -1,15 +1,20 @@
 ---
-id: "circular-3931"
+id: "bcb:circular:3931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3931"
 titulo: "Circular N° 3.931"
-data_publicacao: "2019-02-14"
+data: "2019-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivo do Regulamento do Sistema de Transferência de Reservas (STR), anexo à Circular nº 3.100, de 28 de março de 2002, para atribuir ao Departamento de Operações Bancárias e de Sistema de Pagamentos a responsabilidade pela alteração e divulgação de tarifas do STR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-14"
 ementa: "Altera dispositivo do Regulamento do Sistema de Transferência de Reservas (STR), anexo à Circular nº 3.100, de 28 de março de 2002, para atribuir ao Departamento de Operações Bancárias e de Sistema de Pagamentos a responsabilidade pela alteração e divulgação de tarifas do STR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.931
 

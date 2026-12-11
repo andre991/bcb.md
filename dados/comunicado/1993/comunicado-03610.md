@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3610"
+id: "bcb:comunicado:3610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3610"
 titulo: "COMUNICADO N. 003610"
-data_publicacao: "1993-11-30"
+data: "1993-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito do disposto na Circular n. 2.385, de 26.11.93."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-30"
 ementa: "Esclarece a respeito do disposto na Circular n. 2.385, de 26.11.93."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003610
 

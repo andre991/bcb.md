@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1153"
+id: "bcb:carta-circular:1153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1153"
 titulo: "Carta Circular Nº 1.153"
-data_publicacao: "1984-12-27"
+data: "1984-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-27"
 ementa: "Atualiza o MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.153
 

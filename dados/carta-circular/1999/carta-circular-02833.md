@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2833"
+id: "bcb:carta-circular:2833"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2833"
 titulo: "Carta Circular Nº 2.833"
-data_publicacao: "1999-01-22"
+data: "1999-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera título no COSIF destinado ao registro das despesas de Contribuição para o Financiamento da Seguridade Social - COFINS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2833"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-22"
 ementa: "Altera título no COSIF destinado ao registro das despesas de Contribuição para o Financiamento da Seguridade Social - COFINS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2833"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.833
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37008"
+id: "bcb:comunicado:37008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37008"
 titulo: "Comunicado N° 37.008"
-data_publicacao: "2021-04-12"
+data: "2021-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-12"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.008
 

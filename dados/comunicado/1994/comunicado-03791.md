@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3791"
+id: "bcb:comunicado:3791"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3791"
 titulo: "COMUNICADO N. 003791"
-data_publicacao: "1994-03-23"
+data: "1994-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 19, 20 E 21 DE MARCO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3791"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-23"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 19, 20 E 21 DE MARCO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3791"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003791
 

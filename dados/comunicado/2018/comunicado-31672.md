@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31672"
+id: "bcb:comunicado:31672"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31672"
 titulo: "Comunicado N° 31.672"
-data_publicacao: "2018-02-16"
+data: "2018-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31672"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-16"
 ementa: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31672"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.672
 

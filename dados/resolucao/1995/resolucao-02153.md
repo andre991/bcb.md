@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2153"
+id: "bcb:resolucao:2153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2153"
 titulo: "Resolução Nº 2.153"
-data_publicacao: "1995-04-27"
+data: "1995-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa limites para as operações de crédito com recursos do Fundo de Garantia por Tempo de Serviço (FGTS) nos exercícios de 1995 e 1996."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-27"
 ementa: "Fixa limites para as operações de crédito com recursos do Fundo de Garantia por Tempo de Serviço (FGTS) nos exercícios de 1995 e 1996."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.153
 

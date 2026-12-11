@@ -1,15 +1,20 @@
 ---
-id: "circular-2919"
+id: "bcb:circular:2919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2919"
 titulo: "Circular Nº 2.919"
-data_publicacao: "1999-08-18"
+data: "1999-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento de Câmbio de Exportação, divulgado pela Circular nº 2.231, de 25 de setembro de 1992."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-18"
 ementa: "Altera o Regulamento de Câmbio de Exportação, divulgado pela Circular nº 2.231, de 25 de setembro de 1992."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.919
 

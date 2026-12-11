@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5788"
+id: "bcb:comunicado:5788"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5788"
 titulo: "COMUNICADO N. 005788"
-data_publicacao: "1997-09-04"
+data: "1997-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da AUTO PLAN LAR EMPREEND., PART. NEGOCIOS S/C LTDA., a nomeacao do respectivo liquidante e a incidencia de indis- ponibilidade sobre os bens do con- trolador e ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5788"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-04"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da AUTO PLAN LAR EMPREEND., PART. NEGOCIOS S/C LTDA., a nomeacao do respectivo liquidante e a incidencia de indis- ponibilidade sobre os bens do con- trolador e ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5788"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005788
 

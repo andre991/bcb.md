@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-927"
+id: "bcb:ato-do-presidente:927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "927"
 titulo: "ATO-PRESI N. 000927"
-data_publicacao: "2001-04-27"
+data: "2001-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar SIDNEY RAMOS FERREIRA das funcoes de liquidante das empresas BANCO DE CREDITO COMERCIAL S.A. (CNPJ 60.633.294/0001-10), COROA ADMINISTRACAO E PARTICIPACOES LTDA. (CNPJ 30.262.042/0001-61), COROA S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CNPJ 33.860.925/0001-61), BELL EMPREENDIMENTOS E PARTI- CIPACOES LTDA. (CNPJ 27.924.042/0001-75) BETA CORRETORA DE CAMBIO E VALORES MOBILIARIOS S.A. (CNPJ 33.837.568/0001-10), BANCO OPEN S.A. (CNPJ 42.466.284/0001-74) e OPEN S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CNPJ 35.902.295/0001-76), todas em liquidacao extrajudi- cial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-27"
 ementa: "I - dispensar SIDNEY RAMOS FERREIRA das funcoes de liquidante das empresas BANCO DE CREDITO COMERCIAL S.A. (CNPJ 60.633.294/0001-10), COROA ADMINISTRACAO E PARTICIPACOES LTDA. (CNPJ 30.262.042/0001-61), COROA S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CNPJ 33.860.925/0001-61), BELL EMPREENDIMENTOS E PARTI- CIPACOES LTDA. (CNPJ 27.924.042/0001-75) BETA CORRETORA DE CAMBIO E VALORES MOBILIARIOS S.A. (CNPJ 33.837.568/0001-10), BANCO OPEN S.A. (CNPJ 42.466.284/0001-74) e OPEN S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CNPJ 35.902.295/0001-76), todas em liquidacao extrajudi- cial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000927
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-384"
+id: "bcb:resolucao:384"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "384"
 titulo: "Resolução Nº 384"
-data_publicacao: "1976-07-21"
+data: "1976-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "DECRETO LEI-1290, DE 03/12/73 (ALINEA \"C\" DO ARTIGO QUARTO) - REVOGACAO DA RESOLUCAO 370, DE 09/04/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=384"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-07-21"
 ementa: "DECRETO LEI-1290, DE 03/12/73 (ALINEA \"C\" DO ARTIGO QUARTO) - REVOGACAO DA RESOLUCAO 370, DE 09/04/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=384"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 384
 

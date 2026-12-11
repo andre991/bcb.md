@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3310"
+id: "bcb:resolucao:3310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3310"
 titulo: "Resolução Nº 3.310"
-data_publicacao: "2005-08-31"
+data: "2005-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca da realização de operações de microcrédito destinadas à população de baixa renda e a microempreendedores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-31"
 ementa: "Dispõe acerca da realização de operações de microcrédito destinadas à população de baixa renda e a microempreendedores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.310
 

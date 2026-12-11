@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2299"
+id: "bcb:comunicado:2299"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2299"
 titulo: "COMUNICADO N. 002299"
-data_publicacao: "1991-02-04"
+data: "1991-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE OS PROCEDIMENTOS PARA CONDU- CAO DAS OPERACOES INTERBANCARIAS DE CAMBIO COM PREMIO PREFIXADO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2299"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-04"
 ementa: "ESCLARECE OS PROCEDIMENTOS PARA CONDU- CAO DAS OPERACOES INTERBANCARIAS DE CAMBIO COM PREMIO PREFIXADO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2299"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002299
 

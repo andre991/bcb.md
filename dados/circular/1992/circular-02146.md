@@ -1,15 +1,20 @@
 ---
-id: "circular-2146"
+id: "bcb:circular:2146"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2146"
 titulo: "Circular Nº 2.146"
-data_publicacao: "1992-03-19"
+data: "1992-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA PRODUTOS DA SAFRA 1992 E DISPÕE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2146"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-19"
 ementa: "ATUALIZA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA PRODUTOS DA SAFRA 1992 E DISPÕE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2146"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.146
 

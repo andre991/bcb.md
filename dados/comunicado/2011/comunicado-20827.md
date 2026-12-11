@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20827"
+id: "bcb:comunicado:20827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20827"
 titulo: "COMUNICADO N. 020827"
-data_publicacao: "2011-03-31"
+data: "2011-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Planalto Central - SICREDI Planalto Central GO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-31"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Planalto Central - SICREDI Planalto Central GO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020827
 

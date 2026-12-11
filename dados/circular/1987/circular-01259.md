@@ -1,15 +1,20 @@
 ---
-id: "circular-1259"
+id: "bcb:circular:1259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1259"
 titulo: "Circular Nº 1.259"
-data_publicacao: "1987-11-27"
+data: "1987-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "BOLSAS DE MERCADORIAS E FUTUROS - PRAZO MAXIMO PARA NEGOCIACAO DE CONTRATOS FUTUROS DE BOI GORDO E GARROTE - PROPOE A REVOGACAO DO DISPOSITIVO CONSTANTE DA CIRCULAR 1116, DE 30/04/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-11-27"
 ementa: "BOLSAS DE MERCADORIAS E FUTUROS - PRAZO MAXIMO PARA NEGOCIACAO DE CONTRATOS FUTUROS DE BOI GORDO E GARROTE - PROPOE A REVOGACAO DO DISPOSITIVO CONSTANTE DA CIRCULAR 1116, DE 30/04/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.259
 

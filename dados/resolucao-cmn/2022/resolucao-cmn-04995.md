@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4995"
+id: "bcb:resolucao-cmn:4995"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4995"
 titulo: "Resolução CMN N° 4.995"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Revisa e consolida as normas que dispõem sobre o limite máximo para o montante das operações de crédito com órgãos e entidades do setor público e o limite global anual de crédito aos órgãos e entidades do setor público, a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4995"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Revisa e consolida as normas que dispõem sobre o limite máximo para o montante das operações de crédito com órgãos e entidades do setor público e o limite global anual de crédito aos órgãos e entidades do setor público, a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4995"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.995
 

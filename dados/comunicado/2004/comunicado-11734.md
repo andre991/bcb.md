@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11734"
+id: "bcb:comunicado:11734"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11734"
 titulo: "COMUNICADO N. 011734"
-data_publicacao: "2004-01-02"
+data: "2004-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 31 de dezembro de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11734"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-02"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 31 de dezembro de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11734"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011734
 

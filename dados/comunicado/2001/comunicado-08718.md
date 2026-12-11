@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8718"
+id: "bcb:comunicado:8718"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8718"
 titulo: "COMUNICADO N. 008718"
-data_publicacao: "2001-08-03"
+data: "2001-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realizacao de operacao junto as instituicoes credenciadas a operar com o DEMAB."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8718"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-03"
 ementa: "Divulga a realizacao de operacao junto as instituicoes credenciadas a operar com o DEMAB."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8718"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008718
 

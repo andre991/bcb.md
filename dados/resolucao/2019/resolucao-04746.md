@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4746"
+id: "bcb:resolucao:4746"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4746"
 titulo: "Resolução N° 4.746"
-data_publicacao: "2019-08-29"
+data: "2019-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.694, de 26 de março de 2009, para disciplinar o atendimento presencial nas dependências das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4746"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-29"
 ementa: "Altera a Resolução nº 3.694, de 26 de março de 2009, para disciplinar o atendimento presencial nas dependências das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4746"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.746
 

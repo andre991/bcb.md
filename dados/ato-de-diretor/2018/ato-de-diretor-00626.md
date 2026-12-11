@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-626"
+id: "bcb:ato-de-diretor:626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "626"
 titulo: "Ato de Diretor N° 626"
-data_publicacao: "2018-03-20"
+data: "2018-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Nomeia Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-20"
 ementa: "Nomeia Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 626
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14713"
+id: "bcb:comunicado:14713"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14713"
 titulo: "COMUNICADO N. 014713"
-data_publicacao: "2006-07-25"
+data: "2006-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às Instituições Financeiras e Bolsas de Valores solicitação de autoridade judiciária referente ao levantamento do gravame de indisponibilidade de bens de controlador/ex-administrador da massa falida do Banco do Progresso S.A. (CNPJ 22.531.842/0001-02)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14713"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-07-25"
 ementa: "Transmite às Instituições Financeiras e Bolsas de Valores solicitação de autoridade judiciária referente ao levantamento do gravame de indisponibilidade de bens de controlador/ex-administrador da massa falida do Banco do Progresso S.A. (CNPJ 22.531.842/0001-02)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14713"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014713
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-684"
+id: "bcb:resolucao:684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "684"
 titulo: "Resolução Nº 684"
-data_publicacao: "1981-03-18"
+data: "1981-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "COMISSAO CONSULTIVA BANCARIA (COBAN) E COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS (COMEC) - INCLUSAO DE REPRESENTANTE DA ASSOCIACAO BRASILEIRA DE BANCOS DE DESENVOLVIMENTO (ABDE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-18"
 ementa: "COMISSAO CONSULTIVA BANCARIA (COBAN) E COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS (COMEC) - INCLUSAO DE REPRESENTANTE DA ASSOCIACAO BRASILEIRA DE BANCOS DE DESENVOLVIMENTO (ABDE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 684
 

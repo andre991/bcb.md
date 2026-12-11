@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11442"
+id: "bcb:comunicado:11442"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11442"
 titulo: "COMUNICADO N. 011442"
-data_publicacao: "2003-09-19"
+data: "2003-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os prazos de perda do poder liberatorio e de recolhimento da moeda de R$1,00 (um real) cunhada em aco inoxidavel."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11442"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-19"
 ementa: "Divulga os prazos de perda do poder liberatorio e de recolhimento da moeda de R$1,00 (um real) cunhada em aco inoxidavel."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11442"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011442
 

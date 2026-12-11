@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-58"
+id: "bcb:resolucao-bcb:58"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "58"
 titulo: "Resolução BCB N° 58"
-data_publicacao: "2020-12-23"
+data: "2020-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.871, de 21 de dezembro de 2017, que dispõe sobre o Convênio de Pagamentos e Créditos Recíprocos (CCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=58"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-23"
 ementa: "Altera a Circular nº 3.871, de 21 de dezembro de 2017, que dispõe sobre o Convênio de Pagamentos e Créditos Recíprocos (CCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=58"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 58
 

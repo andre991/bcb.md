@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3568"
+id: "bcb:carta-circular:3568"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3568"
 titulo: "Carta Circular Nº 3.568"
-data_publicacao: "2012-10-19"
+data: "2012-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o Regulamento da Plataforma Eletrônica de Negociação do Selic."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3568"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-19"
 ementa: "Aprova o Regulamento da Plataforma Eletrônica de Negociação do Selic."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3568"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.568
 

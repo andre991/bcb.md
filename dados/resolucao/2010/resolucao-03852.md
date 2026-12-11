@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3852"
+id: "bcb:resolucao:3852"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3852"
 titulo: "Resolução Nº 3.852"
-data_publicacao: "2010-04-29"
+data: "2010-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas do Programa de Plantio Comercial e Recuperação de Florestas (Propflora) e do Programa de Estímulo à Produção Agropecuária Sustentável (Produsa)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3852"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-29"
 ementa: "Ajusta normas do Programa de Plantio Comercial e Recuperação de Florestas (Propflora) e do Programa de Estímulo à Produção Agropecuária Sustentável (Produsa)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3852"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.852
 

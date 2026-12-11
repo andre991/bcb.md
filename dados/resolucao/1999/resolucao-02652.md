@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2652"
+id: "bcb:resolucao:2652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2652"
 titulo: "Resolução Nº 2.652"
-data_publicacao: "1999-09-23"
+data: "1999-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as aplicações dos recursos dos fundos com finalidade previdenciária."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-23"
 ementa: "Dispõe sobre as aplicações dos recursos dos fundos com finalidade previdenciária."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.652
 

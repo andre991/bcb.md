@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8967"
+id: "bcb:comunicado:8967"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8967"
 titulo: "COMUNICADO N. 008967"
-data_publicacao: "2001-10-23"
+data: "2001-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 20, 21 e 22 de outubro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8967"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-23"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 20, 21 e 22 de outubro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8967"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008967
 

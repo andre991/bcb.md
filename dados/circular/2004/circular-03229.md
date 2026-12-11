@@ -1,15 +1,20 @@
 ---
-id: "circular-3229"
+id: "bcb:circular:3229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3229"
 titulo: "Circular Nº 3.229"
-data_publicacao: "2004-03-26"
+data: "2004-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os procedimentos para o cálculo e a elaboração das informações relativas ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos a variação cambial, em bases consolidadas, de que tratam a Resolução 2.606, de 1999, e o Regulamento Anexo IV da Resolução 2.099, de 1994."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-26"
 ementa: "Altera os procedimentos para o cálculo e a elaboração das informações relativas ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos a variação cambial, em bases consolidadas, de que tratam a Resolução 2.606, de 1999, e o Regulamento Anexo IV da Resolução 2.099, de 1994."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.229
 

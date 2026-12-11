@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13723"
+id: "bcb:comunicado:13723"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13723"
 titulo: "COMUNICADO N. 013723"
-data_publicacao: "2005-09-16"
+data: "2005-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da intermediação pelas sociedades corretoras de títulos e valores mobiliários e sociedades corretoras de câmbio em operações no mercado de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13723"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-16"
 ementa: "Esclarece acerca da intermediação pelas sociedades corretoras de títulos e valores mobiliários e sociedades corretoras de câmbio em operações no mercado de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13723"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013723
 

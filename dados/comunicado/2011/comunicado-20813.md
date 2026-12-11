@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20813"
+id: "bcb:comunicado:20813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20813"
 titulo: "COMUNICADO N. 020813"
-data_publicacao: "2011-03-30"
+data: "2011-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-30"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020813
 

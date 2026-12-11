@@ -1,15 +1,20 @@
 ---
-id: "circular-172"
+id: "bcb:circular:172"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "172"
 titulo: "Circular Nº 172"
-data_publicacao: "1971-12-28"
+data: "1971-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "REGISTRO NACIONAL DE TITULOS DE VALORES MOBILIARIOS - BOLSA DE VALORES - NORMAS COMPLEMENTARES A RESOLUCAO 203 - PROPOSTA DE REGULAMENTACAO QUE REPRESENTA, EM SUA ESSENCIA, AS NORMAS E PRATICAS QUE JA VEM SENDO OBSERVADAS POR MEIO DE CONVENIO ENTRE AS BOLSAS DE VALORES QUE PARTICIPAM DO MERCADO NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=172"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-12-28"
 ementa: "REGISTRO NACIONAL DE TITULOS DE VALORES MOBILIARIOS - BOLSA DE VALORES - NORMAS COMPLEMENTARES A RESOLUCAO 203 - PROPOSTA DE REGULAMENTACAO QUE REPRESENTA, EM SUA ESSENCIA, AS NORMAS E PRATICAS QUE JA VEM SENDO OBSERVADAS POR MEIO DE CONVENIO ENTRE AS BOLSAS DE VALORES QUE PARTICIPAM DO MERCADO NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=172"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 172
 

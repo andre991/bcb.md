@@ -1,15 +1,20 @@
 ---
-id: "circular-792"
+id: "bcb:circular:792"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "792"
 titulo: "Circular Nº 792"
-data_publicacao: "1983-06-29"
+data: "1983-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - IMPLANTACAO DO PROGRAMA DE INVESTIMENTO AGRICOLA (PROINVEST) - MANUAL DE CREDITO RURAL CAPITULO 33. VER VOTO CMN 191/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=792"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-29"
 ementa: "CREDITO RURAL - IMPLANTACAO DO PROGRAMA DE INVESTIMENTO AGRICOLA (PROINVEST) - MANUAL DE CREDITO RURAL CAPITULO 33. VER VOTO CMN 191/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=792"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 792
 

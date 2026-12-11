@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2667"
+id: "bcb:resolucao:2667"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2667"
 titulo: "Resolução Nº 2.667"
-data_publicacao: "1999-11-19"
+data: "1999-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera à Resolução nº 2.576, de 17 de de dezembro de 1998, que define os critérios aplicáveis às operações do sistema de equalização de taxas de juros do Programa de Financiamento às Exportações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2667"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-19"
 ementa: "Altera à Resolução nº 2.576, de 17 de de dezembro de 1998, que define os critérios aplicáveis às operações do sistema de equalização de taxas de juros do Programa de Financiamento às Exportações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2667"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.667
 

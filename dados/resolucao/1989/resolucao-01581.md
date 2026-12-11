@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1581"
+id: "bcb:resolucao:1581"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1581"
 titulo: "Resolução Nº 1.581"
-data_publicacao: "1989-02-22"
+data: "1989-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o BCB a baixar normas sobre utilização de chancela mecânica em duplicatas emitidas ou endossadas pelo emitente, na forma que indica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1581"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-22"
 ementa: "Autoriza o BCB a baixar normas sobre utilização de chancela mecânica em duplicatas emitidas ou endossadas pelo emitente, na forma que indica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1581"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.581
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7307"
+id: "bcb:comunicado:7307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7307"
 titulo: "COMUNICADO N. 007307"
-data_publicacao: "2000-02-22"
+data: "2000-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 19, 20 e 21 de fevereiro de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-22"
 ementa: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 19, 20 e 21 de fevereiro de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007307
 

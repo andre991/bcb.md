@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22337"
+id: "bcb:comunicado:22337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22337"
 titulo: "Comunicado Nº 22.337"
-data_publicacao: "2012-04-23"
+data: "2012-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão do Centro Norte Goiano"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-23"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão do Centro Norte Goiano"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.337
 

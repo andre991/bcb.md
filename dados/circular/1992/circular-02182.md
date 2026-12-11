@@ -1,15 +1,20 @@
 ---
-id: "circular-2182"
+id: "bcb:circular:2182"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2182"
 titulo: "Circular Nº 2.182"
-data_publicacao: "1992-06-04"
+data: "1992-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA PARÂMETROS DE CLASSIFICAÇÃO DE PRODUTORES RURAIS E VALORES RELATIVOS A REMUNERAÇÃO DE DESPESAS COM MEDIÇÃO DE LAVOURAS OU PASTAGENS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2182"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-04"
 ementa: "ALTERA PARÂMETROS DE CLASSIFICAÇÃO DE PRODUTORES RURAIS E VALORES RELATIVOS A REMUNERAÇÃO DE DESPESAS COM MEDIÇÃO DE LAVOURAS OU PASTAGENS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2182"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.182
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7688"
+id: "bcb:comunicado:7688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7688"
 titulo: "COMUNICADO N. 007688"
-data_publicacao: "2000-07-13"
+data: "2000-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ALTERACAO NA RELACAO DE AGENCIAS DE TURISMO E MEIOS DE HOSPEDAGEM DE TURISMO CREDENCIADOS A OPERAR NO MERCADO DE CAMBIO DE TAXAS FLUTUANTES."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-13"
 ementa: "DIVULGA ALTERACAO NA RELACAO DE AGENCIAS DE TURISMO E MEIOS DE HOSPEDAGEM DE TURISMO CREDENCIADOS A OPERAR NO MERCADO DE CAMBIO DE TAXAS FLUTUANTES."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007688
 

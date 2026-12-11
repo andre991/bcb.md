@@ -1,15 +1,20 @@
 ---
-id: "circular-2739"
+id: "bcb:circular:2739"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2739"
 titulo: "Circular Nº 2.739"
-data_publicacao: "1997-02-19"
+data: "1997-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para o registro da remuneração do capital próprio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2739"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-19"
 ementa: "Estabelece procedimentos para o registro da remuneração do capital próprio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2739"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.739
 

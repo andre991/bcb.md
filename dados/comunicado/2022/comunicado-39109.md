@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39109"
+id: "bcb:comunicado:39109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39109"
 titulo: "Comunicado N° 39.109"
-data_publicacao: "2022-09-06"
+data: "2022-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 3, 4 e 5 de setembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-06"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 3, 4 e 5 de setembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.109
 

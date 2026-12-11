@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4707"
+id: "bcb:resolucao:4707"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4707"
 titulo: "Resolução N° 4.707"
-data_publicacao: "2018-12-19"
+data: "2018-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições e procedimentos para a realização, por instituições financeiras, de operações de crédito vinculadas a recebíveis de arranjo de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4707"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-19"
 ementa: "Estabelece condições e procedimentos para a realização, por instituições financeiras, de operações de crédito vinculadas a recebíveis de arranjo de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4707"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.707
 

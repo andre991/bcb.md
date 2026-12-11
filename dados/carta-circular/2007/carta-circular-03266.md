@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3266"
+id: "bcb:carta-circular:3266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3266"
 titulo: "Carta Circular Nº 3.266"
-data_publicacao: "2007-02-15"
+data: "2007-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os documentos \"Proagro Tradicional - Súmula de Julgamento do Pedido de Cobertura\" e \"Proagro Mais - Súmula de Julgamento do Pedido de Cobertura\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-15"
 ementa: "Divulga os documentos \"Proagro Tradicional - Súmula de Julgamento do Pedido de Cobertura\" e \"Proagro Mais - Súmula de Julgamento do Pedido de Cobertura\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.266
 

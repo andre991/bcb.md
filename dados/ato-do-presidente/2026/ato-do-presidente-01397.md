@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1397"
+id: "bcb:ato-do-presidente:1397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1397"
 titulo: "Ato do Presidente N° 1.397"
-data_publicacao: "2026-12-04"
+data: "2026-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-12-04"
 ementa: "Decreta a liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.397
 

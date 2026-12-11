@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21548"
+id: "bcb:comunicado:21548"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21548"
 titulo: "COMUNICADO N. 021548"
-data_publicacao: "2011-10-03"
+data: "2011-10-03"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21548"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-03"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21548"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021548
 

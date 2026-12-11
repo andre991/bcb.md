@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5691"
+id: "bcb:comunicado:5691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5691"
 titulo: "COMUNICADO N. 005691"
-data_publicacao: "1997-06-30"
+data: "1997-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de novos codigos de empreendimentos para registro de opera coes de credito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-30"
 ementa: "Divulga relacao de novos codigos de empreendimentos para registro de opera coes de credito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005691
 

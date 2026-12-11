@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-5"
+id: "bcb:ato-do-presidente:5"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "5"
 titulo: "ATO-PRESI N. 000005"
-data_publicacao: "1994-03-03"
+data: "1994-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. AMADEU JOAO CAPARROZ das funcoes de liquidante do CONSORCIO BANDEIRANTE S/C LTDA. - Em Liquidacao Ex- trajudicial, com sede na cidade de Sao Paaulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=5"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-03"
 ementa: "I - dispensar o Sr. AMADEU JOAO CAPARROZ das funcoes de liquidante do CONSORCIO BANDEIRANTE S/C LTDA. - Em Liquidacao Ex- trajudicial, com sede na cidade de Sao Paaulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=5"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000005
 

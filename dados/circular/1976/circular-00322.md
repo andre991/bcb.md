@@ -1,15 +1,20 @@
 ---
-id: "circular-322"
+id: "bcb:circular:322"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "322"
 titulo: "Circular Nº 322"
-data_publicacao: "1976-12-22"
+data: "1976-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS REGULAMENTANDO O PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO, ESTABELECIDO PELA RES CMN 398/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=322"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-12-22"
 ementa: "BAIXA NORMAS REGULAMENTANDO O PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO, ESTABELECIDO PELA RES CMN 398/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=322"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 322
 

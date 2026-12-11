@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-133"
+id: "bcb:ato-de-diretor:133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "133"
 titulo: "ATO-DE-DIRETOR N. 000133"
-data_publicacao: "1999-09-27"
+data: "1999-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa FROTA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 17.330.689/0001-15), em liquidacao extrajudicial, com sede em Belo Horizonte (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-27"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa FROTA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 17.330.689/0001-15), em liquidacao extrajudicial, com sede em Belo Horizonte (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000133
 

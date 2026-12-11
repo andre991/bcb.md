@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36302"
+id: "bcb:comunicado:36302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36302"
 titulo: "Comunicado N° 36.302"
-data_publicacao: "2020-10-21"
+data: "2020-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-21"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.302
 

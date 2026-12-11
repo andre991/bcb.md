@@ -1,15 +1,20 @@
 ---
-id: "resolucao-256"
+id: "bcb:resolucao:256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "256"
 titulo: "Resolução Nº 256"
-data_publicacao: "1973-04-26"
+data: "1973-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "FIXACAO DE LIMITES PARA CAPTACAO DE DEPOSITOS PELOS BANCOS COMERCIAIS - REVOGACAO DA RESOLUCAO 205."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-04-26"
 ementa: "FIXACAO DE LIMITES PARA CAPTACAO DE DEPOSITOS PELOS BANCOS COMERCIAIS - REVOGACAO DA RESOLUCAO 205."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 256
 

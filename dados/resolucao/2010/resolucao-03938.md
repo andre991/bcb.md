@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3938"
+id: "bcb:resolucao:3938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3938"
 titulo: "Resolução Nº 3.938"
-data_publicacao: "2010-12-16"
+data: "2010-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Redistribui recursos para as operações de financiamento destinadas à aquisição e produção de bens de capital, passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-16"
 ementa: "Redistribui recursos para as operações de financiamento destinadas à aquisição e produção de bens de capital, passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.938
 

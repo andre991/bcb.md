@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35146"
+id: "bcb:comunicado:35146"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35146"
 titulo: "Comunicado N° 35.146"
-data_publicacao: "2020-02-07"
+data: "2020-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Nu Financeira S.A. Sociedade de Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35146"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Nu Financeira S.A. Sociedade de Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35146"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.146
 

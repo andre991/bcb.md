@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2057"
+id: "bcb:resolucao:2057"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2057"
 titulo: "Resolução Nº 2.057"
-data_publicacao: "1994-03-18"
+data: "1994-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A UTILIZAÇÃO DA UNIDADE REAL DE VALOR - URV EM OPERAÇÕES ATIVAS REALIZADAS NO MERCADO FINANCEIRO PELAS INSTITUIÇÕES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2057"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-18"
 ementa: "DISPÕE SOBRE A UTILIZAÇÃO DA UNIDADE REAL DE VALOR - URV EM OPERAÇÕES ATIVAS REALIZADAS NO MERCADO FINANCEIRO PELAS INSTITUIÇÕES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2057"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.057
 

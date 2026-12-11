@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2735"
+id: "bcb:carta-circular:2735"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2735"
 titulo: "Carta Circular Nº 2.735"
-data_publicacao: "1997-04-30"
+data: "1997-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos contábeis no COSIF para registro de operações de crédito rural alongadas, indenizáveis pelo PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2735"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-30"
 ementa: "Cria títulos contábeis no COSIF para registro de operações de crédito rural alongadas, indenizáveis pelo PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2735"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.735
 

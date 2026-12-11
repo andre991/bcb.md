@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-546"
+id: "bcb:ato-de-diretor:546"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "546"
 titulo: "Ato de Diretor Nº 546"
-data_publicacao: "2015-05-07"
+data: "2015-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Corval Corretora de Valores Mobiliários S.A. - Em liquidação extrajudicial - prorrogação do prazo para conclusão do inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=546"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-07"
 ementa: "Corval Corretora de Valores Mobiliários S.A. - Em liquidação extrajudicial - prorrogação do prazo para conclusão do inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=546"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 546
 

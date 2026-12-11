@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3759"
+id: "bcb:resolucao:3759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3759"
 titulo: "Resolução Nº 3.759"
-data_publicacao: "2009-07-09"
+data: "2009-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as condições para a concessão de financiamentos passíveis de subvenção econômica pela União, destinados à aquisição e produção de bens de capital e à inovação tecnológica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-09"
 ementa: "Estabelece as condições para a concessão de financiamentos passíveis de subvenção econômica pela União, destinados à aquisição e produção de bens de capital e à inovação tecnológica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.759
 

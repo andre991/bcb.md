@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36119"
+id: "bcb:comunicado:36119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36119"
 titulo: "Comunicado N° 36.119"
-data_publicacao: "2020-08-31"
+data: "2020-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em setembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-31"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em setembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.119
 

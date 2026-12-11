@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5008"
+id: "bcb:comunicado:5008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5008"
 titulo: "COMUNICADO N. 005008"
-data_publicacao: "1996-02-14"
+data: "1996-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a descentralizacao do exame de pedidos de inclusao de operacoes de in- vestimento estrangeiro no Pais ou de credito externo no Acordo de Garantia de Investimentos Brasil/EUA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-14"
 ementa: "Comunica a descentralizacao do exame de pedidos de inclusao de operacoes de in- vestimento estrangeiro no Pais ou de credito externo no Acordo de Garantia de Investimentos Brasil/EUA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005008
 

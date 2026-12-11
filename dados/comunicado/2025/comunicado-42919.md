@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42919"
+id: "bcb:comunicado:42919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42919"
 titulo: "Comunicado N° 42.919"
-data_publicacao: "2025-03-10"
+data: "2025-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-10"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.919
 

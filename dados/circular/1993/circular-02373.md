@@ -1,15 +1,20 @@
 ---
-id: "circular-2373"
+id: "bcb:circular:2373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2373"
 titulo: "Circular Nº 2.373"
-data_publicacao: "1993-10-21"
+data: "1993-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição de provisão para desvalorização das quotas do Fundo de Desenvolvimento Social (FDS) e altera dispositivo da regulamentação dos Fundos de Aplicação Financeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-21"
 ementa: "Dispõe sobre a constituição de provisão para desvalorização das quotas do Fundo de Desenvolvimento Social (FDS) e altera dispositivo da regulamentação dos Fundos de Aplicação Financeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.373
 

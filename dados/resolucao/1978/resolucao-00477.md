@@ -1,15 +1,20 @@
 ---
-id: "resolucao-477"
+id: "bcb:resolucao:477"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "477"
 titulo: "Resolução Nº 477"
-data_publicacao: "1978-05-17"
+data: "1978-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 443, DE 14/09/77 - ACRESCIMO DOS SUBITENS 37 E 38 AO ITEM IV - ISENCAO DO RECOLHIMENTO RESTITUIVEL PARA IMPORTACOES DE MATERIAIS E EQUIPAMENTOS, SEM SIMILAR NACIONAL, DESTINADOS A COMBATE A INCENDIOS E A SALVAMENTO DE VIDAS HUMANAS - CORPO DE BOMBEIROS DO DISTRITO FEDERAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=477"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-05-17"
 ementa: "RESOLUCAO 443, DE 14/09/77 - ACRESCIMO DOS SUBITENS 37 E 38 AO ITEM IV - ISENCAO DO RECOLHIMENTO RESTITUIVEL PARA IMPORTACOES DE MATERIAIS E EQUIPAMENTOS, SEM SIMILAR NACIONAL, DESTINADOS A COMBATE A INCENDIOS E A SALVAMENTO DE VIDAS HUMANAS - CORPO DE BOMBEIROS DO DISTRITO FEDERAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=477"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 477
 

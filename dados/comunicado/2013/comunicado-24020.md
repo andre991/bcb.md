@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24020"
+id: "bcb:comunicado:24020"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24020"
 titulo: "Comunicado Nº 24.020"
-data_publicacao: "2013-05-31"
+data: "2013-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração/direção no Banco Citibank S.A. e Citigroup Global Markets Brasil, Corretora de Câmbio, Títulos e Valores Mobiliários S.A.."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24020"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-31"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração/direção no Banco Citibank S.A. e Citigroup Global Markets Brasil, Corretora de Câmbio, Títulos e Valores Mobiliários S.A.."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24020"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.020
 

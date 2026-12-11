@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7235"
+id: "bcb:comunicado:7235"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7235"
 titulo: "COMUNICADO N. 007235"
-data_publicacao: "2000-01-21"
+data: "2000-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposi- to de pretendente a cargo de administracao no Banco Sogeral S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7235"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-21"
 ementa: "Divulga Declaracao de Proposi- to de pretendente a cargo de administracao no Banco Sogeral S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7235"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007235
 

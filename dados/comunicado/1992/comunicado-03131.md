@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3131"
+id: "bcb:comunicado:3131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3131"
 titulo: "COMUNICADO N. 003131"
-data_publicacao: "1992-12-22"
+data: "1992-12-22"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-22"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003131
 

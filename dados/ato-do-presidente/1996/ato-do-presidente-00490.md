@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-490"
+id: "bcb:ato-do-presidente:490"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "490"
 titulo: "ATO-PRESI N. 000490"
-data_publicacao: "1996-02-28"
+data: "1996-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar a Sra SONIA MARIA CAMPOS da comissao que procede a INQUERITO na empresa COOPERATIVA DE CREDITO DOS LAVRADORES DE CANA DE ACUCAR DO ESTADO DO RIO DE JANEIRO LTDA. (CGC n. 28.952.679/0001-38), em liquidacao extrajudicial e com sede em Campos dos Goytacases (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=490"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-28"
 ementa: "I - dispensar a Sra SONIA MARIA CAMPOS da comissao que procede a INQUERITO na empresa COOPERATIVA DE CREDITO DOS LAVRADORES DE CANA DE ACUCAR DO ESTADO DO RIO DE JANEIRO LTDA. (CGC n. 28.952.679/0001-38), em liquidacao extrajudicial e com sede em Campos dos Goytacases (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=490"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000490
 

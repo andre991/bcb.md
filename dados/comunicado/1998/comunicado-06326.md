@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6326"
+id: "bcb:comunicado:6326"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6326"
 titulo: "COMUNICADO N. 006326"
-data_publicacao: "1998-08-24"
+data: "1998-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores decisao de autoridade judiciaria referente a ex-administrador da Far Consultoria S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6326"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-24"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores decisao de autoridade judiciaria referente a ex-administrador da Far Consultoria S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6326"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006326
 

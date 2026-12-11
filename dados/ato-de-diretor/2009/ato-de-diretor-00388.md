@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-388"
+id: "bcb:ato-de-diretor:388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "388"
 titulo: "ATO-DE-DIRETOR N. 000388"
-data_publicacao: "2009-06-16"
+data: "2009-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS COMERCIÁRIOS DE IGUATAMA LTDA. (CREDICOM) (CNPJ 66.455.718/0001-80), em liquidação extrajudicial, com sede no município de Iguatama (MG), COMISSÃO composta por Ronaldo Sérgio Gonçalves (matrícula 8.770.092-1), na função de Presidente; Bruno Colombo Figueiredo (matrícula 1.692.682- X), na função de Relator; e Enrique Montero Dias (matrícula 2.945.672 X), na função de Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-16"
 ementa: "I - designar, para proceder a INQUÉRITO na empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS COMERCIÁRIOS DE IGUATAMA LTDA. (CREDICOM) (CNPJ 66.455.718/0001-80), em liquidação extrajudicial, com sede no município de Iguatama (MG), COMISSÃO composta por Ronaldo Sérgio Gonçalves (matrícula 8.770.092-1), na função de Presidente; Bruno Colombo Figueiredo (matrícula 1.692.682- X), na função de Relator; e Enrique Montero Dias (matrícula 2.945.672 X), na função de Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000388
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-396"
+id: "bcb:resolucao:396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "396"
 titulo: "Resolução Nº 396"
-data_publicacao: "1976-11-17"
+data: "1976-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS - SUSPENSAO DOS AJUSTAMENTOS QUINZENAIS DOS RECOLHIMENTOS COMPULSORIOS DOS BANCOS COMERCIAIS A FIM DE OBRIGA-LOS A NIVELAR SUAS POSICOES COM BASE NOS DEPOSITOS DAS SEGUNDAS QUINZENAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-11-17"
 ementa: "DEPOSITOS COMPULSORIOS - SUSPENSAO DOS AJUSTAMENTOS QUINZENAIS DOS RECOLHIMENTOS COMPULSORIOS DOS BANCOS COMERCIAIS A FIM DE OBRIGA-LOS A NIVELAR SUAS POSICOES COM BASE NOS DEPOSITOS DAS SEGUNDAS QUINZENAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 396
 

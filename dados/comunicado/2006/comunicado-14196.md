@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14196"
+id: "bcb:comunicado:14196"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14196"
 titulo: "COMUNICADO N. 014196"
-data_publicacao: "2006-02-20"
+data: "2006-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Boncred Leasing S/A - Arredamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14196"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-20"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Boncred Leasing S/A - Arredamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14196"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014196
 

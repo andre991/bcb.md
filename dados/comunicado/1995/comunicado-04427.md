@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4427"
+id: "bcb:comunicado:4427"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4427"
 titulo: "COMUNICADO N. 004427"
-data_publicacao: "1995-01-30"
+data: "1995-01-30"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4427"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-30"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4427"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004427
 

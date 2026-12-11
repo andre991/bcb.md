@@ -1,15 +1,20 @@
 ---
-id: "circular-3925"
+id: "bcb:circular:3925"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3925"
 titulo: "Circular N° 3.925"
-data_publicacao: "2018-12-20"
+data: "2018-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento Anexo à Circular nº 3.682, de 4 de novembro de 2013, que disciplina a prestação de serviço de pagamento no âmbito dos arranjos integrantes do Sistema de Pagamentos Brasileiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3925"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-20"
 ementa: "Altera o Regulamento Anexo à Circular nº 3.682, de 4 de novembro de 2013, que disciplina a prestação de serviço de pagamento no âmbito dos arranjos integrantes do Sistema de Pagamentos Brasileiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3925"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.925
 

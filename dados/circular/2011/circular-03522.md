@@ -1,15 +1,20 @@
 ---
-id: "circular-3522"
+id: "bcb:circular:3522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3522"
 titulo: "Circular Nº 3.522"
-data_publicacao: "2011-01-14"
+data: "2011-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Veda às instituições financeiras a celebração de convênios, contratos ou acordos que impeçam o acesso de clientes a operações de crédito ofertadas por outras instituições."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-14"
 ementa: "Veda às instituições financeiras a celebração de convênios, contratos ou acordos que impeçam o acesso de clientes a operações de crédito ofertadas por outras instituições."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.522
 

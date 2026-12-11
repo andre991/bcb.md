@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39179"
+id: "bcb:comunicado:39179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39179"
 titulo: "Comunicado N° 39.179"
-data_publicacao: "2022-09-22"
+data: "2022-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a suspensão parcial dos efeitos do Comunicado nº 38.877, de 14 de julho de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-22"
 ementa: "Divulga a suspensão parcial dos efeitos do Comunicado nº 38.877, de 14 de julho de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.179
 

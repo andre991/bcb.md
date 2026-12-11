@@ -1,15 +1,20 @@
 ---
-id: "circular-2834"
+id: "bcb:circular:2834"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2834"
 titulo: "Circular Nº 2.834"
-data_publicacao: "1998-08-24"
+data: "1998-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos mínimos para a contratação, renovação e prorrogação de operações de empréstimo externo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2834"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-24"
 ementa: "Estabelece prazos mínimos para a contratação, renovação e prorrogação de operações de empréstimo externo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2834"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.834
 

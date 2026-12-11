@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14555"
+id: "bcb:comunicado:14555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14555"
 titulo: "COMUNICADO N. 014555"
-data_publicacao: "2006-05-31"
+data: "2006-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 1º de junho de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-31"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 1º de junho de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014555
 

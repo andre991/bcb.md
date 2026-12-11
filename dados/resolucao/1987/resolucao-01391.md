@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1391"
+id: "bcb:resolucao:1391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1391"
 titulo: "Resolução Nº 1.391"
-data_publicacao: "1987-09-21"
+data: "1987-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "ATRIBUI PODERES AO BCB PARA DISCIPLINAR AS OPERACOES DE CREDITO REALIZADAS COM PESSOAS FISICAS E REVOGA OS NORMATIVOS QUE RELACIONA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-21"
 ementa: "ATRIBUI PODERES AO BCB PARA DISCIPLINAR AS OPERACOES DE CREDITO REALIZADAS COM PESSOAS FISICAS E REVOGA OS NORMATIVOS QUE RELACIONA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.391
 

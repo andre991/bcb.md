@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3274"
+id: "bcb:carta-circular:3274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3274"
 titulo: "Carta Circular Nº 3.274"
-data_publicacao: "2007-04-24"
+data: "2007-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca dos critérios a serem observados pelas cooperativas de crédito, para a constituição de fundos ao amparo do art. 28, parágrafo 1º, da Lei nº 5.764, de 1971."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-24"
 ementa: "Esclarece acerca dos critérios a serem observados pelas cooperativas de crédito, para a constituição de fundos ao amparo do art. 28, parágrafo 1º, da Lei nº 5.764, de 1971."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.274
 

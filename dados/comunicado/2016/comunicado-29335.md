@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29335"
+id: "bcb:comunicado:29335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29335"
 titulo: "Comunicado N° 29.335"
-data_publicacao: "2016-04-08"
+data: "2016-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-08"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.335
 

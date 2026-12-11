@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9302"
+id: "bcb:comunicado:9302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9302"
 titulo: "COMUNICADO N. 009302"
-data_publicacao: "2002-03-06"
+data: "2002-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bol- sas de valores, em aditamento ao Comunicado 9275, de 21.02.2002, retificacao do endere- co da empresa Bemfacil Administradora de Consorcios S/C Ltda. - Em liquidacao extra- judicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-06"
 ementa: "Comunica as instituicoes financeiras e bol- sas de valores, em aditamento ao Comunicado 9275, de 21.02.2002, retificacao do endere- co da empresa Bemfacil Administradora de Consorcios S/C Ltda. - Em liquidacao extra- judicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009302
 

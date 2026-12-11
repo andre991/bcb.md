@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17203"
+id: "bcb:comunicado:17203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17203"
 titulo: "COMUNICADO N. 017203"
-data_publicacao: "2008-08-05"
+data: "2008-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga comunicado do grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-05"
 ementa: "Divulga comunicado do grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017203
 

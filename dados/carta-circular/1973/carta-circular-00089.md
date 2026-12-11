@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-89"
+id: "bcb:carta-circular:89"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "89"
 titulo: "Carta Circular Nº 89"
-data_publicacao: "1973-06-14"
+data: "1973-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "ENCAMINHA MODELOS DE PUBLICACAO DOS BALANCETES MENSAIS E BALANCOS SEMESTRAIS DE QUE TRATA A CIRCULAR BCB 114/1968, ATUALIZADOS, CONSOANTE AS ALTERACOES INTRODUZIDAS NO PLANO DE CONTAS DOS ESTABELECIMENTOS BANCARIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=89"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-06-14"
 ementa: "ENCAMINHA MODELOS DE PUBLICACAO DOS BALANCETES MENSAIS E BALANCOS SEMESTRAIS DE QUE TRATA A CIRCULAR BCB 114/1968, ATUALIZADOS, CONSOANTE AS ALTERACOES INTRODUZIDAS NO PLANO DE CONTAS DOS ESTABELECIMENTOS BANCARIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=89"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 89
 

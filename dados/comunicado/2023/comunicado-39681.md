@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39681"
+id: "bcb:comunicado:39681"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39681"
 titulo: "Comunicado N° 39.681"
-data_publicacao: "2023-01-16"
+data: "2023-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/02/2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39681"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-16"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/02/2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39681"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.681
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-460"
+id: "bcb:ato-do-presidente:460"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "460"
 titulo: "ATO-PRESI N. 000460"
-data_publicacao: "1996-01-10"
+data: "1996-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. PAULO DI CELIO DOS SANTOS do Conselho Diretor do BAN- CO DO ESTADO DE SAO PAULO S.A. (CGC n. 61.411.633/0001-87), ora sob regime de administracao especial temporaria e com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=460"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-10"
 ementa: "dispensar o Sr. PAULO DI CELIO DOS SANTOS do Conselho Diretor do BAN- CO DO ESTADO DE SAO PAULO S.A. (CGC n. 61.411.633/0001-87), ora sob regime de administracao especial temporaria e com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=460"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000460
 

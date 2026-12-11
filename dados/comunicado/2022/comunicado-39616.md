@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39616"
+id: "bcb:comunicado:39616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39616"
 titulo: "Comunicado N° 39.616"
-data_publicacao: "2022-12-30"
+data: "2022-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o primeiro trimestre de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-30"
 ementa: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o primeiro trimestre de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.616
 

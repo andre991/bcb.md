@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-49"
+id: "bcb:resolucao-bcb:49"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "49"
 titulo: "Resolução BCB N° 49"
-data_publicacao: "2020-12-15"
+data: "2020-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.885, de 26 de março de 2018, que estabelece os requisitos e os procedimentos para autorização para funcionamento, alteração de controle e reorganização societária, cancelamento da autorização para funcionamento, condições para o exercício de cargos de administração nas instituições de pagamento e autorização para a prestação de serviços de pagamento por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=49"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-15"
 ementa: "Altera a Circular nº 3.885, de 26 de março de 2018, que estabelece os requisitos e os procedimentos para autorização para funcionamento, alteração de controle e reorganização societária, cancelamento da autorização para funcionamento, condições para o exercício de cargos de administração nas instituições de pagamento e autorização para a prestação de serviços de pagamento por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=49"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 49
 

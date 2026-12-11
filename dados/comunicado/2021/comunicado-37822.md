@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37822"
+id: "bcb:comunicado:37822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37822"
 titulo: "Comunicado N° 37.822"
-data_publicacao: "2021-10-19"
+data: "2021-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-19"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.822
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-89"
+id: "bcb:resolucao-bcb:89"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "89"
 titulo: "Resolução BCB N° 89"
-data_publicacao: "2021-04-22"
+data: "2021-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.682, de 4 de novembro de 2013, e seu Regulamento anexo, para dispor sobre a interoperabilidade entre arranjos de pagamento abertos e arranjos de pagamento fechados; a compensação e a liquidação de operações entre participantes de um mesmo arranjo de pagamento integrante do Sistema de Pagamentos Brasileiro (SPB); os arranjos que não integram o SPB; e a inclusão de novo critério de dispensa de autorização de arranjo fechado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=89"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-22"
 ementa: "Altera a Circular nº 3.682, de 4 de novembro de 2013, e seu Regulamento anexo, para dispor sobre a interoperabilidade entre arranjos de pagamento abertos e arranjos de pagamento fechados; a compensação e a liquidação de operações entre participantes de um mesmo arranjo de pagamento integrante do Sistema de Pagamentos Brasileiro (SPB); os arranjos que não integram o SPB; e a inclusão de novo critério de dispensa de autorização de arranjo fechado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=89"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 89
 

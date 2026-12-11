@@ -1,15 +1,20 @@
 ---
-id: "circular-436"
+id: "bcb:circular:436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "436"
 titulo: "Circular Nº 436"
-data_publicacao: "1979-05-23"
+data: "1979-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "TAXAS DE JUROS OPERADAS NO SISTEMA PELAS INSTITUICOES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-05-23"
 ementa: "TAXAS DE JUROS OPERADAS NO SISTEMA PELAS INSTITUICOES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 436
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22237"
+id: "bcb:comunicado:22237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22237"
 titulo: "Comunicado Nº 22.237"
-data_publicacao: "2012-04-03"
+data: "2012-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Marechal Cândido Rondon e Região - SICOOB MARECHAL"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-03"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Marechal Cândido Rondon e Região - SICOOB MARECHAL"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.237
 

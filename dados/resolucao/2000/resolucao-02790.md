@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2790"
+id: "bcb:resolucao:2790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2790"
 titulo: "Resolução Nº 2.790"
-data_publicacao: "2000-11-30"
+data: "2000-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 1º da Resolução nº 2.515, de 29 de junho de 1998, que estabelece critérios para credenciamento e autorização de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos Municípios, de suas autarquias, fundações e empresas, inclusive suas coligadas, controladas, afiliadas e subsidiárias, e das autarquias, fundações e empresas não-financeiras da União, inclusive suas coligadas, controladas, afiliadas e subsidiárias, sem garantia da União, bem como para captação de recursos externos por bancos estaduais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-30"
 ementa: "Altera o art. 1º da Resolução nº 2.515, de 29 de junho de 1998, que estabelece critérios para credenciamento e autorização de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos Municípios, de suas autarquias, fundações e empresas, inclusive suas coligadas, controladas, afiliadas e subsidiárias, e das autarquias, fundações e empresas não-financeiras da União, inclusive suas coligadas, controladas, afiliadas e subsidiárias, sem garantia da União, bem como para captação de recursos externos por bancos estaduais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.790
 

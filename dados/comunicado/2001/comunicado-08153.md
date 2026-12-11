@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8153"
+id: "bcb:comunicado:8153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8153"
 titulo: "COMUNICADO N. 008153"
-data_publicacao: "2001-01-22"
+data: "2001-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Time _ Distribuidora de Titulos e Valores Mobiliarios Ltda"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-22"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Time _ Distribuidora de Titulos e Valores Mobiliarios Ltda"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008153
 

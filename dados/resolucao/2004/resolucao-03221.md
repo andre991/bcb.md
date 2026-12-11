@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3221"
+id: "bcb:resolucao:3221"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3221"
 titulo: "Resolução Nº 3.221"
-data_publicacao: "2004-07-29"
+data: "2004-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para registro de recursos captados no exterior, mediante emissão de títulos denominados em Reais, no mercado internacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3221"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-29"
 ementa: "Estabelece condições para registro de recursos captados no exterior, mediante emissão de títulos denominados em Reais, no mercado internacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3221"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.221
 

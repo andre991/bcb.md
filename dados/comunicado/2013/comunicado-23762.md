@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23762"
+id: "bcb:comunicado:23762"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23762"
 titulo: "Comunicado Nº 23.762"
-data_publicacao: "2013-04-15"
+data: "2013-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23762"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-15"
 ementa: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23762"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.762
 

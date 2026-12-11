@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44048"
+id: "bcb:comunicado:44048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44048"
 titulo: "Comunicado N° 44.048"
-data_publicacao: "2025-10-16"
+data: "2025-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 4/11/2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-16"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 4/11/2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.048
 

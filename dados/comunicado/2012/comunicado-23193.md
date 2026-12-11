@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23193"
+id: "bcb:comunicado:23193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23193"
 titulo: "Comunicado Nº 23.193"
-data_publicacao: "2012-12-03"
+data: "2012-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Unicred Crateús - Cooperativa de Crédito de Pequenos Empresários, Microempresários e Microempreendedores da Região de Crateús Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-03"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Unicred Crateús - Cooperativa de Crédito de Pequenos Empresários, Microempresários e Microempreendedores da Região de Crateús Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.193
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-68"
+id: "bcb:circular:68"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "68"
 titulo: "Circular Nº 68"
-data_publicacao: "1966-12-28"
+data: "1966-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "ORTN - OBRIGACOES DO TESOURO NACIONAL. TIPO REAJUSTAVEL DEVERAO COMPUTAR COMO RENDA, NOS BALANCOS LEVANTADOS A PARTIR DE 31/12/66, O MONTANTE DA RESPECTIVA CORRECAO MONETARIA, CORRESPONDENTE AO PERIODO VENCIDO. CANCELAMENTO DO DISPOSTO NO ITEM 14, DA CIRCULAR 109, DE 03/11/64, DA SUMOC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=68"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-12-28"
 ementa: "ORTN - OBRIGACOES DO TESOURO NACIONAL. TIPO REAJUSTAVEL DEVERAO COMPUTAR COMO RENDA, NOS BALANCOS LEVANTADOS A PARTIR DE 31/12/66, O MONTANTE DA RESPECTIVA CORRECAO MONETARIA, CORRESPONDENTE AO PERIODO VENCIDO. CANCELAMENTO DO DISPOSTO NO ITEM 14, DA CIRCULAR 109, DE 03/11/64, DA SUMOC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=68"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 68
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16593"
+id: "bcb:comunicado:16593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16593"
 titulo: "COMUNICADO N. 016593"
-data_publicacao: "2008-03-05"
+data: "2008-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito do Sudoeste Goiano"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito do Sudoeste Goiano"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016593
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4425"
+id: "bcb:comunicado:4425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4425"
 titulo: "COMUNICADO N. 004425"
-data_publicacao: "1995-01-27"
+data: "1995-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 26 de janeiro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-27"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 26 de janeiro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004425
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5622"
+id: "bcb:comunicado:5622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5622"
 titulo: "COMUNICADO N. 005622"
-data_publicacao: "1997-05-05"
+data: "1997-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores solicitacao do interventor do AEROS-FUNDO DE PENSAO MULTIPATROCINADO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-05"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores solicitacao do interventor do AEROS-FUNDO DE PENSAO MULTIPATROCINADO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005622
 

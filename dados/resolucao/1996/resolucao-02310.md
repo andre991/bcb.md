@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2310"
+id: "bcb:resolucao:2310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2310"
 titulo: "Resolução Nº 2.310"
-data_publicacao: "1996-08-29"
+data: "1996-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida as normas aplicáveis aos financiamentos rurais ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-29"
 ementa: "Consolida as normas aplicáveis aos financiamentos rurais ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.310
 

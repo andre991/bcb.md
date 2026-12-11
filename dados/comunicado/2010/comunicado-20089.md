@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20089"
+id: "bcb:comunicado:20089"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20089"
 titulo: "COMUNICADO N. 020089"
-data_publicacao: "2010-08-31"
+data: "2010-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de ex-administrador do BANCO NACIONAL S.A. - Em liquidação extrajudicial (CNPJ 17.157.777/0001-67)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20089"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-31"
 ementa: "Comunica às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de ex-administrador do BANCO NACIONAL S.A. - Em liquidação extrajudicial (CNPJ 17.157.777/0001-67)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20089"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020089
 

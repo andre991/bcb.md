@@ -1,15 +1,20 @@
 ---
-id: "circular-1891"
+id: "bcb:circular:1891"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1891"
 titulo: "Circular Nº 1.891"
-data_publicacao: "1991-02-02"
+data: "1991-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A EMISSÃO E NEGOCIAÇÃO DE TÍTULOS REMUNERADOS COM BASE NA TR OU TRD OU POR ÍNDICE DE PREÇOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1891"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-02"
 ementa: "ESCLARECE SOBRE A EMISSÃO E NEGOCIAÇÃO DE TÍTULOS REMUNERADOS COM BASE NA TR OU TRD OU POR ÍNDICE DE PREÇOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1891"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.891
 

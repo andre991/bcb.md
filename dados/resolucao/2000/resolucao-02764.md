@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2764"
+id: "bcb:resolucao:2764"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2764"
 titulo: "Resolução Nº 2.764"
-data_publicacao: "2000-08-10"
+data: "2000-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prorrogação do vencimento de financiamentos de custeio e de investimento formalizados ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2764"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-10"
 ementa: "Dispõe sobre a prorrogação do vencimento de financiamentos de custeio e de investimento formalizados ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2764"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.764
 

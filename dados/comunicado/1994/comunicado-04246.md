@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4246"
+id: "bcb:comunicado:4246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4246"
 titulo: "COMUNICADO N. 004246"
-data_publicacao: "1994-10-25"
+data: "1994-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 22, 23 e 24 de outubro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-25"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 22, 23 e 24 de outubro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004246
 

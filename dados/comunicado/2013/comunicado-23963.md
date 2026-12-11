@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23963"
+id: "bcb:comunicado:23963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23963"
 titulo: "Comunicado Nº 23.963"
-data_publicacao: "2013-05-17"
+data: "2013-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Acrescenta os Decretos ns. 8.006, de 15 de maio de 2013, e 8.011, 8.012, 8.013 e 8.014, de 16 de maio de 2013, à relação dos Decretos em vigor que dispõem sobre a execução, no território nacional, das Resoluções do Conselho de Segurança das Nações Unidas (CSNU)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-17"
 ementa: "Acrescenta os Decretos ns. 8.006, de 15 de maio de 2013, e 8.011, 8.012, 8.013 e 8.014, de 16 de maio de 2013, à relação dos Decretos em vigor que dispõem sobre a execução, no território nacional, das Resoluções do Conselho de Segurança das Nações Unidas (CSNU)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.963
 

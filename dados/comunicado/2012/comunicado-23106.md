@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23106"
+id: "bcb:comunicado:23106"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23106"
 titulo: "Comunicado Nº 23.106"
-data_publicacao: "2012-11-07"
+data: "2012-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à transferência de controle societário do Banco CR2 S.A. e de pretendente a cargo de administração no Banco ABN AMRO S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23106"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-07"
 ementa: "Divulga Declaração de Propósito relativa à transferência de controle societário do Banco CR2 S.A. e de pretendente a cargo de administração no Banco ABN AMRO S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23106"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.106
 

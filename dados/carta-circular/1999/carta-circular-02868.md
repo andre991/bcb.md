@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2868"
+id: "bcb:carta-circular:2868"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2868"
 titulo: "Carta Circular Nº 2.868"
-data_publicacao: "1999-08-24"
+data: "1999-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para registro declaratório eletrônico dos investimentos externos em contratos futuros de produtos agropecuários, de que trata a Circular n. 2.922, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2868"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-24"
 ementa: "Estabelece procedimentos para registro declaratório eletrônico dos investimentos externos em contratos futuros de produtos agropecuários, de que trata a Circular n. 2.922, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2868"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.868
 

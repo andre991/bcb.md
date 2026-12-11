@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40338"
+id: "bcb:comunicado:40338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40338"
 titulo: "Comunicado N° 40.338"
-data_publicacao: "2023-06-28"
+data: "2023-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 27 de junho de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-28"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 27 de junho de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.338
 

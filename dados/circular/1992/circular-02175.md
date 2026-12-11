@@ -1,15 +1,20 @@
 ---
-id: "circular-2175"
+id: "bcb:circular:2175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2175"
 titulo: "Circular Nº 2.175"
-data_publicacao: "1992-05-06"
+data: "1992-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "CRIA SUBTÍTULO NO COSIF E INSTITUI RECOLHIMENTO OMPULSÓRIO/ENCAIXE OBRIGATÓRIO SOBRE GARANTIA POR FIANÇA BANCÁRIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-06"
 ementa: "CRIA SUBTÍTULO NO COSIF E INSTITUI RECOLHIMENTO OMPULSÓRIO/ENCAIXE OBRIGATÓRIO SOBRE GARANTIA POR FIANÇA BANCÁRIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.175
 

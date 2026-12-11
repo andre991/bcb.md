@@ -1,15 +1,20 @@
 ---
-id: "circular-544"
+id: "bcb:circular:544"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "544"
 titulo: "Circular Nº 544"
-data_publicacao: "1980-06-09"
+data: "1980-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "LIMITE DE EXPANSAO DE EMPRESTIMOS - RESOLUCAO 605, DE 02/09/80. EXPANSAO DE CREDITO DOS BANCOS COMERCIAIS NA REGIAO NORTE/ NORDESTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=544"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-06-09"
 ementa: "LIMITE DE EXPANSAO DE EMPRESTIMOS - RESOLUCAO 605, DE 02/09/80. EXPANSAO DE CREDITO DOS BANCOS COMERCIAIS NA REGIAO NORTE/ NORDESTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=544"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 544
 

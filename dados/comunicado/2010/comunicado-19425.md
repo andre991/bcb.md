@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19425"
+id: "bcb:comunicado:19425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19425"
 titulo: "COMUNICADO N. 019425"
-data_publicacao: "2010-03-09"
+data: "2010-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Máxima S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Máxima S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019425
 

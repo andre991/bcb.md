@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30273"
+id: "bcb:comunicado:30273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30273"
 titulo: "Comunicado N° 30.273"
-data_publicacao: "2016-12-27"
+data: "2016-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 24, 25 e 26 de dezembro de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-27"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 24, 25 e 26 de dezembro de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.273
 

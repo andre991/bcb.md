@@ -1,15 +1,20 @@
 ---
-id: "resolucao-281"
+id: "bcb:resolucao:281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "281"
 titulo: "Resolução Nº 281"
-data_publicacao: "1974-02-19"
+data: "1974-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "EXCLUSIVIDADE DAS INSTITUICOES FINANCEIRAS CREDENCIADAS PELO BANCO CENTRAL DO BRASIL NA CAPTACAO DE RECURSOS ORIUNDOS DAS DEDUCOES DO IMPOSTO DE RENDA AUTORIZADAS AS PESSOAS JURIDICAS - REGULAMENTACAO DO DECRETO-LEI 1304, DE 08/01/74."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-02-19"
 ementa: "EXCLUSIVIDADE DAS INSTITUICOES FINANCEIRAS CREDENCIADAS PELO BANCO CENTRAL DO BRASIL NA CAPTACAO DE RECURSOS ORIUNDOS DAS DEDUCOES DO IMPOSTO DE RENDA AUTORIZADAS AS PESSOAS JURIDICAS - REGULAMENTACAO DO DECRETO-LEI 1304, DE 08/01/74."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 281
 

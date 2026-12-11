@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44050"
+id: "bcb:comunicado:44050"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44050"
 titulo: "Comunicado N° 44.050"
-data_publicacao: "2025-10-17"
+data: "2025-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44050"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-17"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44050"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.050
 

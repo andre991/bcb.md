@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9168"
+id: "bcb:comunicado:9168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9168"
 titulo: "COMUNICADO N. 009168"
-data_publicacao: "2002-01-15"
+data: "2002-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Dimarco Distribuidora de Titulos e Valores Mobiliarios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-15"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Dimarco Distribuidora de Titulos e Valores Mobiliarios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009168
 

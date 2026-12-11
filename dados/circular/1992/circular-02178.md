@@ -1,15 +1,20 @@
 ---
-id: "circular-2178"
+id: "bcb:circular:2178"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2178"
 titulo: "Circular Nº 2.178"
-data_publicacao: "1992-05-20"
+data: "1992-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa a aplicação das disposições contidas no regulamento anexo a Circular nº 2.163, de 20/4/1992, aos pleitos protocolizados no Banco Central do Brasil até 22/4/1992, e altera o conceito de administradora ligada."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2178"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-20"
 ementa: "Dispensa a aplicação das disposições contidas no regulamento anexo a Circular nº 2.163, de 20/4/1992, aos pleitos protocolizados no Banco Central do Brasil até 22/4/1992, e altera o conceito de administradora ligada."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2178"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.178
 

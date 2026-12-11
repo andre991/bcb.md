@@ -1,15 +1,20 @@
 ---
-id: "circular-3811"
+id: "bcb:circular:3811"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3811"
 titulo: "Circular N° 3.811"
-data_publicacao: "2016-09-14"
+data: "2016-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que regulamenta o mercado de câmbio, para dispor sobre a classificação de operações de organismos internacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3811"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-14"
 ementa: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que regulamenta o mercado de câmbio, para dispor sobre a classificação de operações de organismos internacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3811"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.811
 

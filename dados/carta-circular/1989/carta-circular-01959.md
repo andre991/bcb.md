@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1959"
+id: "bcb:carta-circular:1959"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1959"
 titulo: "Carta Circular Nº 1.959"
-data_publicacao: "1989-07-13"
+data: "1989-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Libera as tarifas bancárias do regime de congelamento de preços."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1959"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-13"
 ementa: "Libera as tarifas bancárias do regime de congelamento de preços."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1959"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.959
 

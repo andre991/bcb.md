@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-282"
+id: "bcb:instrucao-normativa-bcb:282"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "282"
 titulo: "Instrução Normativa BCB N° 282"
-data_publicacao: "2022-04-27"
+data: "2022-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os modelos de documentos nº 6 – Demonstração dos Recursos de Consórcio e nº 7 – Demonstração das Variações das Disponibilidades de Grupos do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=282"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-27"
 ementa: "Estabelece os modelos de documentos nº 6 – Demonstração dos Recursos de Consórcio e nº 7 – Demonstração das Variações das Disponibilidades de Grupos do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=282"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 282
 

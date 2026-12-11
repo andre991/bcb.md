@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-320"
+id: "bcb:instrucao-normativa-bcb:320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "320"
 titulo: "Instrução Normativa BCB N° 320"
-data_publicacao: "2022-11-09"
+data: "2022-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 3.5 do Manual de Segurança do Pix, que compõe o Regulamento do Pix."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-09"
 ementa: "Divulga a versão 3.5 do Manual de Segurança do Pix, que compõe o Regulamento do Pix."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 320
 

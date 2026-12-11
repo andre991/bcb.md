@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2680"
+id: "bcb:carta-circular:2680"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2680"
 titulo: "Carta Circular Nº 2.680"
-data_publicacao: "1996-09-11"
+data: "1996-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de municipios dos Estados de Mato Grosso do Sul, Parana, Rio Grande do Sul e Santa Catarina, para os efeitos das Resolucoes n. 2.294, de 28.06.96, e 2.311, de 29.08.96 (zoneamento agricola)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2680"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-11"
 ementa: "Divulga relacao de municipios dos Estados de Mato Grosso do Sul, Parana, Rio Grande do Sul e Santa Catarina, para os efeitos das Resolucoes n. 2.294, de 28.06.96, e 2.311, de 29.08.96 (zoneamento agricola)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2680"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.680
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12656"
+id: "bcb:comunicado:12656"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12656"
 titulo: "COMUNICADO N. 012656"
-data_publicacao: "2004-11-11"
+data: "2004-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Corval Corretora de Valores Mobiliários S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12656"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Corval Corretora de Valores Mobiliários S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12656"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012656
 

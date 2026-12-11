@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-614"
+id: "bcb:ato-de-diretor:614"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "614"
 titulo: "Ato de Diretor N° 614"
-data_publicacao: "2016-11-18"
+data: "2016-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Moeda Sociedade Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=614"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-18"
 ementa: "Declara cessada a liquidação extrajudicial da Moeda Sociedade Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=614"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 614
 

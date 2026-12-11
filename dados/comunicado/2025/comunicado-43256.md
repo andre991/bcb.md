@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43256"
+id: "bcb:comunicado:43256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43256"
 titulo: "Comunicado N° 43.256"
-data_publicacao: "2025-06-03"
+data: "2025-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 20 de dezembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-03"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 20 de dezembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.256
 

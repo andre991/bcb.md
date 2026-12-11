@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9237"
+id: "bcb:comunicado:9237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9237"
 titulo: "COMUNICADO N. 009237"
-data_publicacao: "2002-02-05"
+data: "2002-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Escudo S.A.- Credito Financiamento e Investimento, em constituicao"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-05"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Escudo S.A.- Credito Financiamento e Investimento, em constituicao"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009237
 

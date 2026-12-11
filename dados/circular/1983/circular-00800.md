@@ -1,15 +1,20 @@
 ---
-id: "circular-800"
+id: "bcb:circular:800"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "800"
 titulo: "Circular Nº 800"
-data_publicacao: "1983-07-19"
+data: "1983-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - CREDITOS DE COMERCIALIZACAO - REDESCONTOS - ALTERACAO DA SISTEMATICA OPERACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=800"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-19"
 ementa: "CREDITO RURAL - CREDITOS DE COMERCIALIZACAO - REDESCONTOS - ALTERACAO DA SISTEMATICA OPERACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=800"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 800
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-690"
+id: "bcb:circular:690"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "690"
 titulo: "Circular Nº 690"
-data_publicacao: "1982-04-28"
+data: "1982-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Antecipa prazos de transferência das terceiras parcelas dos recursos arrecadados a favor do FGTS, de que trata a Circular nº 267/1975, item V."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=690"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-04-28"
 ementa: "Antecipa prazos de transferência das terceiras parcelas dos recursos arrecadados a favor do FGTS, de que trata a Circular nº 267/1975, item V."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=690"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 690
 

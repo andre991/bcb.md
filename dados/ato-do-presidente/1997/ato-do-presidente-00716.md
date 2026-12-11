@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-716"
+id: "bcb:ato-do-presidente:716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "716"
 titulo: "ATO-PRESI N. 000716"
-data_publicacao: "1997-08-11"
+data: "1997-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da CEDRO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 33.858.630/0001-50), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-11"
 ementa: "I - decretar a liquidacao extrajudicial da CEDRO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 33.858.630/0001-50), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000716
 

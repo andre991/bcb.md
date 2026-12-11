@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2714"
+id: "bcb:carta-circular:2714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2714"
 titulo: "Carta Circular Nº 2.714"
-data_publicacao: "1997-01-14"
+data: "1997-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Tarifas bancarias Estabelece nova forma e prazos para prestacao de informacoes ao Banco Central do Brasil por parte das instituicoes financeiras que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-14"
 ementa: "Tarifas bancarias Estabelece nova forma e prazos para prestacao de informacoes ao Banco Central do Brasil por parte das instituicoes financeiras que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.714
 

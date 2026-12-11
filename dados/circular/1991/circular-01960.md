@@ -1,15 +1,20 @@
 ---
-id: "circular-1960"
+id: "bcb:circular:1960"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1960"
 titulo: "Circular Nº 1.960"
-data_publicacao: "1991-05-23"
+data: "1991-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA O CRITÉRIO DE REMUNERAÇÃO DOS SALDOS EM CRUZADOS NOVOS TRANSFERIDOS AO BANCO CENTRAL DO BRASIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1960"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-23"
 ementa: "ATUALIZA O CRITÉRIO DE REMUNERAÇÃO DOS SALDOS EM CRUZADOS NOVOS TRANSFERIDOS AO BANCO CENTRAL DO BRASIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1960"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.960
 

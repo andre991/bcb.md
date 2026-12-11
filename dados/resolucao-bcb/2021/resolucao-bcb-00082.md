@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-82"
+id: "bcb:resolucao-bcb:82"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "82"
 titulo: "Resolução BCB N° 82"
-data_publicacao: "2021-03-31"
+data: "2021-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina os procedimentos para a apuração do valor não sujeito à dedução na apuração do Patrimônio de Referência relativo aos créditos tributários de prejuízos fiscais decorrentes de posição vendida em moeda estrangeira realizada com o objetivo de proporcionar hedge de investimento no exterior, nos termos da Resolução nº 4.192, de 1º de março de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=82"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-31"
 ementa: "Disciplina os procedimentos para a apuração do valor não sujeito à dedução na apuração do Patrimônio de Referência relativo aos créditos tributários de prejuízos fiscais decorrentes de posição vendida em moeda estrangeira realizada com o objetivo de proporcionar hedge de investimento no exterior, nos termos da Resolução nº 4.192, de 1º de março de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=82"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 82
 

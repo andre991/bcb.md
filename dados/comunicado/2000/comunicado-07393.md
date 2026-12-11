@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7393"
+id: "bcb:comunicado:7393"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7393"
 titulo: "COMUNICADO N. 007393"
-data_publicacao: "2000-03-24"
+data: "2000-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Bradesco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7393"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-24"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Bradesco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7393"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007393
 

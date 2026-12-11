@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43565"
+id: "bcb:comunicado:43565"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43565"
 titulo: "Comunicado N° 43.565"
-data_publicacao: "2025-07-25"
+data: "2025-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido autorização para funcionamento de 27 de outubro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43565"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-25"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido autorização para funcionamento de 27 de outubro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43565"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.565
 

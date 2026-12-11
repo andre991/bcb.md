@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-373"
+id: "bcb:resolucao-bcb:373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "373"
 titulo: "Resolução BCB N° 373"
-data_publicacao: "2024-03-26"
+data: "2024-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 264, de 25 de novembro de 2022, para estabelecer quórum para tomada de decisão na alteração da convenção entre entidades registradoras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-26"
 ementa: "Altera a Resolução BCB nº 264, de 25 de novembro de 2022, para estabelecer quórum para tomada de decisão na alteração da convenção entre entidades registradoras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 373
 

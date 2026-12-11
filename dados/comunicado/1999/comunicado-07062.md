@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7062"
+id: "bcb:comunicado:7062"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7062"
 titulo: "COMUNICADO N. 007062"
-data_publicacao: "1999-11-17"
+data: "1999-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 13, 14, 15 e 16 de novembro de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7062"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-17"
 ementa: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 13, 14, 15 e 16 de novembro de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7062"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007062
 

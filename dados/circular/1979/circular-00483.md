@@ -1,15 +1,20 @@
 ---
-id: "circular-483"
+id: "bcb:circular:483"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "483"
 titulo: "Circular Nº 483"
-data_publicacao: "1979-12-21"
+data: "1979-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - COBERTURA DE ATE 100% AS LAVOURAS DE TRIGO - EXTENSAO DOS BENEFICIOS A TODOS OS ESTADOS PRODUTORES DO MESMO TRATAMENTO DISPENSADO AOS TRITICULTORES DO RIO GRANDE DO SUL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=483"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-21"
 ementa: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - COBERTURA DE ATE 100% AS LAVOURAS DE TRIGO - EXTENSAO DOS BENEFICIOS A TODOS OS ESTADOS PRODUTORES DO MESMO TRATAMENTO DISPENSADO AOS TRITICULTORES DO RIO GRANDE DO SUL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=483"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 483
 

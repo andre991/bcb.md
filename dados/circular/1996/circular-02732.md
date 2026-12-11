@@ -1,15 +1,20 @@
 ---
-id: "circular-2732"
+id: "bcb:circular:2732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2732"
 titulo: "Circular Nº 2.732"
-data_publicacao: "1996-12-18"
+data: "1996-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo mínimo dos depósitos interfinanceiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-18"
 ementa: "Altera o prazo mínimo dos depósitos interfinanceiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.732
 

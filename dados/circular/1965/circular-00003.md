@@ -1,15 +1,20 @@
 ---
-id: "circular-3"
+id: "bcb:circular:3"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3"
 titulo: "Circular Nº 3"
-data_publicacao: "1965-06-18"
+data: "1965-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica data a partir da qual será efetuada a restituição de juros na liquidação antecipada de operações de redesconto."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-06-18"
 ementa: "Comunica data a partir da qual será efetuada a restituição de juros na liquidação antecipada de operações de redesconto."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3
 

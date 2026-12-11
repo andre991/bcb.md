@@ -1,15 +1,20 @@
 ---
-id: "circular-2830"
+id: "bcb:circular:2830"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2830"
 titulo: "Circular Nº 2.830"
-data_publicacao: "1998-08-12"
+data: "1998-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os percentuais para cálculo do valor-base das operações de empréstimos de de liquidez garantidas por títulos públicos federais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2830"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-12"
 ementa: "Altera os percentuais para cálculo do valor-base das operações de empréstimos de de liquidez garantidas por títulos públicos federais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2830"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.830
 

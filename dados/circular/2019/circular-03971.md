@@ -1,15 +1,20 @@
 ---
-id: "circular-3971"
+id: "bcb:circular:3971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3971"
 titulo: "Circular N° 3.971"
-data_publicacao: "2019-12-04"
+data: "2019-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic), anexo à Circular nº 3.587, de 26 de março de 2012, para dispor sobre o registro de operação em data posterior àquela em que foi realizada (operações valorizadas)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-04"
 ementa: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic), anexo à Circular nº 3.587, de 26 de março de 2012, para dispor sobre o registro de operação em data posterior àquela em que foi realizada (operações valorizadas)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.971
 

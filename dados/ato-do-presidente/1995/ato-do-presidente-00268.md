@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-268"
+id: "bcb:ato-do-presidente:268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "268"
 titulo: "ATO-PRESI N. 000268"
-data_publicacao: "1995-05-08"
+data: "1995-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa DINIZ ADMINISTRADORA DE CONSORCIOS LTDA., com sede em Brasilia (DF), ora sob regime de liquidacao extrajudicial, a comissao composta pelo Sr. BALTAZAR NUNES CAIXETA (matricula n. 1.557.168-8), na funcao de Presidente, e pelos Srs. MARCELO BARBOZA RIBEIRO (matricula n. 6.765.713-3) e LEONARDO LIMA E SA (matricula n. 6.208.383-X), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-08"
 ementa: "nomear, para proceder a INQUERITO na empresa DINIZ ADMINISTRADORA DE CONSORCIOS LTDA., com sede em Brasilia (DF), ora sob regime de liquidacao extrajudicial, a comissao composta pelo Sr. BALTAZAR NUNES CAIXETA (matricula n. 1.557.168-8), na funcao de Presidente, e pelos Srs. MARCELO BARBOZA RIBEIRO (matricula n. 6.765.713-3) e LEONARDO LIMA E SA (matricula n. 6.208.383-X), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000268
 

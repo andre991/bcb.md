@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18169"
+id: "bcb:comunicado:18169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18169"
 titulo: "COMUNICADO N. 018169"
-data_publicacao: "2009-03-12"
+data: "2009-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa a cancelamento da autorização para administrar grupos de consórcios da Slaviero Decisão Administradora de Consórcios S.C. Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-12"
 ementa: "Divulga Declaração de Propósito relativa a cancelamento da autorização para administrar grupos de consórcios da Slaviero Decisão Administradora de Consórcios S.C. Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018169
 

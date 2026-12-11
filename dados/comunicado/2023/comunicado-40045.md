@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40045"
+id: "bcb:comunicado:40045"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40045"
 titulo: "Comunicado N° 40.045"
-data_publicacao: "2023-04-13"
+data: "2023-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 29 de junho de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40045"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-13"
 ementa: "Divulga nomes de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 29 de junho de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40045"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.045
 

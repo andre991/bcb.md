@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4351"
+id: "bcb:resolucao:4351"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4351"
 titulo: "Resolução Nº 4.351"
-data_publicacao: "2014-07-31"
+data: "2014-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas de financiamento de custeio e investimento aplicáveis a operações contratadas na área de abrangência da Superintendência do Desenvolvimento do Nordeste (Sudene)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4351"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-31"
 ementa: "Dispõe sobre ajustes nas normas de financiamento de custeio e investimento aplicáveis a operações contratadas na área de abrangência da Superintendência do Desenvolvimento do Nordeste (Sudene)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4351"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.351
 

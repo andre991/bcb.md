@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-481"
+id: "bcb:resolucao-bcb:481"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "481"
 titulo: "Resolução BCB N° 481"
-data_publicacao: "2025-06-04"
+data: "2025-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Posto de Controle do Banco Central do Brasil – PCBC, para armazenamento de informações classificadas em grau de sigilo e acesso a essas informações, e aprova o seu regulamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=481"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-04"
 ementa: "Institui o Posto de Controle do Banco Central do Brasil – PCBC, para armazenamento de informações classificadas em grau de sigilo e acesso a essas informações, e aprova o seu regulamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=481"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 481
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3279"
+id: "bcb:circular:3279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3279"
 titulo: "Circular Nº 3.279"
-data_publicacao: "2005-03-03"
+data: "2005-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa as instituições que menciona da remessa das Informações Financeiras Trimestrais - IFT."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-03"
 ementa: "Dispensa as instituições que menciona da remessa das Informações Financeiras Trimestrais - IFT."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.279
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14292"
+id: "bcb:comunicado:14292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14292"
 titulo: "COMUNICADO N. 014292"
-data_publicacao: "2006-03-20"
+data: "2006-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Companhia de Arrendamento Mercantil Renault do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-20"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Companhia de Arrendamento Mercantil Renault do Brasil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014292
 

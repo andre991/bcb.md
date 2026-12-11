@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9769"
+id: "bcb:comunicado:9769"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9769"
 titulo: "COMUNICADO N. 009769"
-data_publicacao: "2002-07-18"
+data: "2002-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas elei- tas para cargos de orgaos estatutarios de instituicoes financeiras e demais so- ciedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9769"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-18"
 ementa: "Divulga nomes aprovados de pessoas elei- tas para cargos de orgaos estatutarios de instituicoes financeiras e demais so- ciedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9769"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009769
 

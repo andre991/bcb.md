@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23392"
+id: "bcb:comunicado:23392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23392"
 titulo: "Comunicado Nº 23.392"
-data_publicacao: "2013-01-21"
+data: "2013-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Regional de Desenvolvimento do Extremo Sul - BRDE"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-21"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Regional de Desenvolvimento do Extremo Sul - BRDE"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.392
 

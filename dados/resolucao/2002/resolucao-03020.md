@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3020"
+id: "bcb:resolucao:3020"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3020"
 titulo: "Resolução Nº 3.020"
-data_publicacao: "2002-09-19"
+data: "2002-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito destinada ao financiamento de estocagem de álcool etílico combustível, ao amparo de recursos oriundos da Contribuição de Intervenção no Domínio Econômico (Cide)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3020"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-19"
 ementa: "Institui linha de crédito destinada ao financiamento de estocagem de álcool etílico combustível, ao amparo de recursos oriundos da Contribuição de Intervenção no Domínio Econômico (Cide)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3020"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.020
 

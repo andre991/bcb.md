@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3602"
+id: "bcb:resolucao:3602"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3602"
 titulo: "Resolução Nº 3.602"
-data_publicacao: "2008-08-29"
+data: "2008-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre fatores de ponderação, alcance de renegociações com base no MCR 2-6-9, prazos das operações de custeio da agricultura empresarial e revoga dispositivo da Resolução nº 3.537, de 31 de janeiro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3602"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-29"
 ementa: "Dispõe sobre fatores de ponderação, alcance de renegociações com base no MCR 2-6-9, prazos das operações de custeio da agricultura empresarial e revoga dispositivo da Resolução nº 3.537, de 31 de janeiro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3602"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.602
 

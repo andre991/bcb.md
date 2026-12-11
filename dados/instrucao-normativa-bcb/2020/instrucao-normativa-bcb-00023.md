@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-23"
+id: "bcb:instrucao-normativa-bcb:23"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "23"
 titulo: "Instrução Normativa BCB N° 23"
-data_publicacao: "2020-10-06"
+data: "2020-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados nas operações da linha de redesconto às instituições financeiras participantes diretas do Sistema de Pagamentos Instantâneos (SPI), de que trata a Resolução BCB nº 20, de 1º de outubro de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=23"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-06"
 ementa: "Divulga procedimentos a serem observados nas operações da linha de redesconto às instituições financeiras participantes diretas do Sistema de Pagamentos Instantâneos (SPI), de que trata a Resolução BCB nº 20, de 1º de outubro de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=23"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 23
 

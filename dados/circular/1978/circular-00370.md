@@ -1,15 +1,20 @@
 ---
-id: "circular-370"
+id: "bcb:circular:370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "370"
 titulo: "Circular Nº 370"
-data_publicacao: "1978-04-05"
+data: "1978-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA ESPECIAL AO SETOR TRITICOLA - PRORROGACAO PARA 30/06/78 DO PRAZO DE CONCESSAO DOS BENEFICIOS PREVISTOS NAS CIRCULARES 360 E 368."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-04-05"
 ementa: "ASSISTENCIA FINANCEIRA ESPECIAL AO SETOR TRITICOLA - PRORROGACAO PARA 30/06/78 DO PRAZO DE CONCESSAO DOS BENEFICIOS PREVISTOS NAS CIRCULARES 360 E 368."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 370
 

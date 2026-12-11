@@ -1,15 +1,20 @@
 ---
-id: "resolucao-259"
+id: "bcb:resolucao:259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "259"
 titulo: "Resolução Nº 259"
-data_publicacao: "1973-06-12"
+data: "1973-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ENDIVIDAMENTO EXTERNO - ESQUEMA OPERACIONAL PARA OS EMPRESTIMOS EM MOEDA PARA O RESTANTE DE 1973 E PERIODO SUBSEQUENTE - SUSPENDE A EXIGENCIA DO DEPOSITO DE 25% DA NEGOCIACAO DAS DIVISAS, NAS OPERACOES AUTORIZADAS A PARTIR DE 13/06/73."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-06-12"
 ementa: "POLITICA DE ENDIVIDAMENTO EXTERNO - ESQUEMA OPERACIONAL PARA OS EMPRESTIMOS EM MOEDA PARA O RESTANTE DE 1973 E PERIODO SUBSEQUENTE - SUSPENDE A EXIGENCIA DO DEPOSITO DE 25% DA NEGOCIACAO DAS DIVISAS, NAS OPERACOES AUTORIZADAS A PARTIR DE 13/06/73."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 259
 

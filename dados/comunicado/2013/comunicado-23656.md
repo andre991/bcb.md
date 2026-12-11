@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23656"
+id: "bcb:comunicado:23656"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23656"
 titulo: "Comunicado Nº 23.656"
-data_publicacao: "2013-03-26"
+data: "2013-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Alto Nordeste do Rio Grande do Sul - Sicredi Alto Nordeste RS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23656"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Alto Nordeste do Rio Grande do Sul - Sicredi Alto Nordeste RS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23656"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.656
 

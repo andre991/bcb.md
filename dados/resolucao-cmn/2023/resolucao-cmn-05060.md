@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5060"
+id: "bcb:resolucao-cmn:5060"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5060"
 titulo: "Resolução CMN N° 5.060"
-data_publicacao: "2023-02-16"
+data: "2023-02-16"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a organização e o funcionamento dos bancos comerciais e dos bancos múltiplos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5060"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-16"
 ementa: "Dispõe sobre a organização e o funcionamento dos bancos comerciais e dos bancos múltiplos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5060"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.060
 

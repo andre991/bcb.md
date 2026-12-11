@@ -1,15 +1,20 @@
 ---
-id: "circular-3900"
+id: "bcb:circular:3900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3900"
 titulo: "Circular N° 3.900"
-data_publicacao: "2018-05-17"
+data: "2018-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para transferência em caráter definitivo dos créditos aportados em conta destinada ao registro e controle do fluxo de recursos relativos ao pagamento de salários, proventos, soldos, vencimentos, aposentadorias, pensões e similares (conta-salário) para contas de depósitos ou de pagamento pré-pagas (portabilidade salarial)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-17"
 ementa: "Estabelece procedimentos para transferência em caráter definitivo dos créditos aportados em conta destinada ao registro e controle do fluxo de recursos relativos ao pagamento de salários, proventos, soldos, vencimentos, aposentadorias, pensões e similares (conta-salário) para contas de depósitos ou de pagamento pré-pagas (portabilidade salarial)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.900
 

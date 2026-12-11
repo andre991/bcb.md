@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10880"
+id: "bcb:comunicado:10880"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10880"
 titulo: "COMUNICADO N. 010880"
-data_publicacao: "2003-03-27"
+data: "2003-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 26 de março de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10880"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-27"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 26 de março de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10880"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010880
 

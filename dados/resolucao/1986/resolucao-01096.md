@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1096"
+id: "bcb:resolucao:1096"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1096"
 titulo: "Resolução Nº 1.096"
-data_publicacao: "1986-02-20"
+data: "1986-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE CREDITO - FIXACAO DE LIMITES PARA EMPRESTIMOS A PESSOAS FISICAS - LIMITA EM 25% DO TOTAL DE EMPRESTIMOS AS APLICACOES EM CREDITO PESSOAL DOS BANCOS COMERCIAIS E CAIXAS ECONOMICAS - FIXA O PRAZO DE 120 DIAS PARA TODAS AS MODALIDADES DE CREDITO PESSOAL - ADOTA O TETO INDIVIDUAL DE 100 ORTN'S PARA AS OPERACOES COM CHEQUES ESPECIAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1096"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-02-20"
 ementa: "OPERACOES DE CREDITO - FIXACAO DE LIMITES PARA EMPRESTIMOS A PESSOAS FISICAS - LIMITA EM 25% DO TOTAL DE EMPRESTIMOS AS APLICACOES EM CREDITO PESSOAL DOS BANCOS COMERCIAIS E CAIXAS ECONOMICAS - FIXA O PRAZO DE 120 DIAS PARA TODAS AS MODALIDADES DE CREDITO PESSOAL - ADOTA O TETO INDIVIDUAL DE 100 ORTN'S PARA AS OPERACOES COM CHEQUES ESPECIAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1096"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.096
 

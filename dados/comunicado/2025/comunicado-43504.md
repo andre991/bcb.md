@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43504"
+id: "bcb:comunicado:43504"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43504"
 titulo: "Comunicado N° 43.504"
-data_publicacao: "2025-07-15"
+data: "2025-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o Resumo de Instruções para o beneficiário do Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43504"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-15"
 ementa: "Atualiza o Resumo de Instruções para o beneficiário do Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43504"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.504
 

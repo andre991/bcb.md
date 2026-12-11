@@ -1,15 +1,20 @@
 ---
-id: "circular-1437"
+id: "bcb:circular:1437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1437"
 titulo: "Circular Nº 1.437"
-data_publicacao: "1989-02-02"
+data: "1989-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que os valores em OTN, para operações de financiamento no âmbito do SFH, convertidos em Cruzados Novos, com base no valor da OTN em janeiro de 1989, serão ajustados mensalmente, a partir de 1º/2/1989, com base no índice de atualização."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-02"
 ementa: "Dispõe que os valores em OTN, para operações de financiamento no âmbito do SFH, convertidos em Cruzados Novos, com base no valor da OTN em janeiro de 1989, serão ajustados mensalmente, a partir de 1º/2/1989, com base no índice de atualização."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.437
 

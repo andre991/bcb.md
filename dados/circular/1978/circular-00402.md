@@ -1,15 +1,20 @@
 ---
-id: "circular-402"
+id: "bcb:circular:402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "402"
 titulo: "Circular Nº 402"
-data_publicacao: "1978-11-07"
+data: "1978-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - PROPOE COM BASE NO PARAGRAFO SEGUNDO DO ARTIGO PRIMEIRO DO DECRETO-LEI 1578, DE 11/10/77, DETERMINE A COBRANCA DO IMPOSTO DE EXPORTACAO SOBRE AS MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICO E OUTRAS RELACIONADAS PELA CARTEIRA DE COMERCIO EXTERIOR DO BANCO DO BRASIL (CACEX), COM BASE NOS ENTENDIMENTOS BILATERAIS MANTIDOS COM OS ESTADOS UNIDOS DA AMERICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-11-07"
 ementa: "IMPOSTO DE EXPORTACAO - PROPOE COM BASE NO PARAGRAFO SEGUNDO DO ARTIGO PRIMEIRO DO DECRETO-LEI 1578, DE 11/10/77, DETERMINE A COBRANCA DO IMPOSTO DE EXPORTACAO SOBRE AS MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICO E OUTRAS RELACIONADAS PELA CARTEIRA DE COMERCIO EXTERIOR DO BANCO DO BRASIL (CACEX), COM BASE NOS ENTENDIMENTOS BILATERAIS MANTIDOS COM OS ESTADOS UNIDOS DA AMERICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 402
 

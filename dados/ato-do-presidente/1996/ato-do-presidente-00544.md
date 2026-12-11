@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-544"
+id: "bcb:ato-do-presidente:544"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "544"
 titulo: "ATO-PRESI N. 000544"
-data_publicacao: "1996-06-20"
+data: "1996-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO UNIVERSAL S.A. (CGC n. 68.700.376/0001-42), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=544"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-20"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO UNIVERSAL S.A. (CGC n. 68.700.376/0001-42), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=544"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000544
 

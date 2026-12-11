@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3298"
+id: "bcb:carta-circular:3298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3298"
 titulo: "Carta Circular Nº 3.298"
-data_publicacao: "2008-02-22"
+data: "2008-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa dos relatórios do diretor ou do administrador responsável pela Ouvidoria de que trata a Circular 3.370, de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-22"
 ementa: "Esclarece sobre a remessa dos relatórios do diretor ou do administrador responsável pela Ouvidoria de que trata a Circular 3.370, de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.298
 

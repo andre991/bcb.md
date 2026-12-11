@@ -1,15 +1,20 @@
 ---
-id: "resolucao-200"
+id: "bcb:resolucao:200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "200"
 titulo: "Resolução Nº 200"
-data_publicacao: "1971-12-20"
+data: "1971-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "REMANEJAMENTO DE AGENCIAS DE ESTABELECIMENTOS BANCARIOS COMERCIAIS E CAIXAS ECONOMICAS - REVALIDACAO DA RESOLUCAO 141, DE 23/03/70 -. PRORROGACAO ATE 31/12/76, DA SUSPENSAO DE NOVAS AUTORIZACOES PARA INSTALACAO DE AGENCIAS BANCARIAS E CAIXAS ECONOMICAS - A RESOLUCAO ORIGINADA NESTE VOTO ENTRARA EM VIGOR EM 01/01/72."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-12-20"
 ementa: "REMANEJAMENTO DE AGENCIAS DE ESTABELECIMENTOS BANCARIOS COMERCIAIS E CAIXAS ECONOMICAS - REVALIDACAO DA RESOLUCAO 141, DE 23/03/70 -. PRORROGACAO ATE 31/12/76, DA SUSPENSAO DE NOVAS AUTORIZACOES PARA INSTALACAO DE AGENCIAS BANCARIAS E CAIXAS ECONOMICAS - A RESOLUCAO ORIGINADA NESTE VOTO ENTRARA EM VIGOR EM 01/01/72."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 200
 

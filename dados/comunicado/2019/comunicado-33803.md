@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33803"
+id: "bcb:comunicado:33803"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33803"
 titulo: "Comunicado N° 33.803"
-data_publicacao: "2019-07-01"
+data: "2019-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga às instituições participantes do sistema CCS problemas decorrentes da implantação da versão 4.13 do Catálogo de Serviços do SFN, realizada no dia 29/6/2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33803"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-01"
 ementa: "Divulga às instituições participantes do sistema CCS problemas decorrentes da implantação da versão 4.13 do Catálogo de Serviços do SFN, realizada no dia 29/6/2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33803"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.803
 

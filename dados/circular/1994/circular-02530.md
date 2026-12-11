@@ -1,15 +1,20 @@
 ---
-id: "circular-2530"
+id: "bcb:circular:2530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2530"
 titulo: "Circular Nº 2.530"
-data_publicacao: "1994-12-28"
+data: "1994-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Define condições para adesão ao programa de securitização da dívida do PROAGRO, referente a operações enquadradas até 14.08.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-28"
 ementa: "Define condições para adesão ao programa de securitização da dívida do PROAGRO, referente a operações enquadradas até 14.08.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.530
 

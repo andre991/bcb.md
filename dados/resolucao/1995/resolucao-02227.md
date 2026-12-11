@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2227"
+id: "bcb:resolucao:2227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2227"
 titulo: "Resolução Nº 2.227"
-data_publicacao: "1995-12-20"
+data: "1995-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Fundo Garantidor de Créditos (FGC) - Altera dispositivo da Resolução nº 2.197, de 31.08.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-20"
 ementa: "Fundo Garantidor de Créditos (FGC) - Altera dispositivo da Resolução nº 2.197, de 31.08.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.227
 

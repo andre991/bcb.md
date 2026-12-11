@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6672"
+id: "bcb:comunicado:6672"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6672"
 titulo: "COMUNICADO N. 006672"
-data_publicacao: "1999-03-29"
+data: "1999-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil - Serie A (BBCA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6672"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-29"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil - Serie A (BBCA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6672"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006672
 

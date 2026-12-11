@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7718"
+id: "bcb:comunicado:7718"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7718"
 titulo: "COMUNICADO N. 007718"
-data_publicacao: "2000-07-24"
+data: "2000-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "DISPONIBILIZACAO DE TRANSACOES PARA ACESSO AS INFORMACOES DA CENTRAL DE RISCO DE CREDITO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7718"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-24"
 ementa: "DISPONIBILIZACAO DE TRANSACOES PARA ACESSO AS INFORMACOES DA CENTRAL DE RISCO DE CREDITO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7718"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007718
 

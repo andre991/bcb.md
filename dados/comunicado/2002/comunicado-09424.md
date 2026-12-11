@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9424"
+id: "bcb:comunicado:9424"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9424"
 titulo: "COMUNICADO N. 009424"
-data_publicacao: "2002-04-19"
+data: "2002-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Lider Administradora Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9424"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-19"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Lider Administradora Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9424"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009424
 

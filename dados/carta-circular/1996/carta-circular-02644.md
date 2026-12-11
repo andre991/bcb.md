@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2644"
+id: "bcb:carta-circular:2644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2644"
 titulo: "Carta Circular Nº 2.644"
-data_publicacao: "1996-05-02"
+data: "1996-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito da formalizacao de operacoes ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-02"
 ementa: "Esclarece a respeito da formalizacao de operacoes ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.644
 

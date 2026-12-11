@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1118"
+id: "bcb:ato-do-presidente:1118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1118"
 titulo: "ATO-PRESI N. 001118"
-data_publicacao: "2006-06-14"
+data: "2006-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "I) declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 1.091, de 11.03.2005, publicado no Diário Oficial da União de 14.03.2005, a ADMINISTRADORA DE CONSÓRCIOS CURITIBA S/C LTDA. (CNPJ 68.707.173/0001-88), com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-14"
 ementa: "I) declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 1.091, de 11.03.2005, publicado no Diário Oficial da União de 14.03.2005, a ADMINISTRADORA DE CONSÓRCIOS CURITIBA S/C LTDA. (CNPJ 68.707.173/0001-88), com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001118
 

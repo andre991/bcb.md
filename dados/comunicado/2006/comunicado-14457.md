@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14457"
+id: "bcb:comunicado:14457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14457"
 titulo: "COMUNICADO N. 014457"
-data_publicacao: "2006-05-03"
+data: "2006-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Unibanco Investshop - Corretora de Valores Mobiliários Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-03"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Unibanco Investshop - Corretora de Valores Mobiliários Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014457
 

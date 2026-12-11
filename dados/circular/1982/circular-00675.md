@@ -1,15 +1,20 @@
 ---
-id: "circular-675"
+id: "bcb:circular:675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "675"
 titulo: "Circular Nº 675"
-data_publicacao: "1982-02-03"
+data: "1982-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre o recolhimento, ao Banco Central, do IOF relativo a operações de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-02-03"
 ementa: "Baixa normas sobre o recolhimento, ao Banco Central, do IOF relativo a operações de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 675
 

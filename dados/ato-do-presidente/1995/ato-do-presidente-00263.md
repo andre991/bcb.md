@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-263"
+id: "bcb:ato-do-presidente:263"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "263"
 titulo: "ATO-PRESI N. 000263"
-data_publicacao: "1995-04-25"
+data: "1995-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa AF ADMINISTRADORA DE CONSORCIO LTDA., com sede em Belo Horizonte (MG), ora sob regime de liquidacao extrajudicial, a comissao composta por MARILIA PRADO PENIDO (matricula n. 6.880.344-3), na funcao de Presidente, ANTONIO SERGIO CARVALHO ELIZEU (matricula n. 1.111.753-2) e GISELE MARIA FREIRE REIS (matricula n. 3.801.162-X), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=263"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-25"
 ementa: "nomear, para proceder a INQUERITO na empresa AF ADMINISTRADORA DE CONSORCIO LTDA., com sede em Belo Horizonte (MG), ora sob regime de liquidacao extrajudicial, a comissao composta por MARILIA PRADO PENIDO (matricula n. 6.880.344-3), na funcao de Presidente, ANTONIO SERGIO CARVALHO ELIZEU (matricula n. 1.111.753-2) e GISELE MARIA FREIRE REIS (matricula n. 3.801.162-X), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=263"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000263
 

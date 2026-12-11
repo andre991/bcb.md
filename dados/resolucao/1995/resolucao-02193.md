@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2193"
+id: "bcb:resolucao:2193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2193"
 titulo: "Resolução Nº 2.193"
-data_publicacao: "1995-08-31"
+data: "1995-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição e o funcionamento de bancos comerciais com participação exclusiva de cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-31"
 ementa: "Dispõe sobre a constituição e o funcionamento de bancos comerciais com participação exclusiva de cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.193
 

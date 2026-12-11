@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40833"
+id: "bcb:comunicado:40833"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40833"
 titulo: "Comunicado N° 40.833"
-data_publicacao: "2023-10-26"
+data: "2023-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a exclusão da relação das “contas associadas” presente na Tabela 10 – Fatores de Ponderação de Exposições, das instruções de preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que trata a Instrução Normativa BCB nº 81, de 23 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40833"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-26"
 ementa: "Comunica a exclusão da relação das “contas associadas” presente na Tabela 10 – Fatores de Ponderação de Exposições, das instruções de preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que trata a Instrução Normativa BCB nº 81, de 23 de fevereiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40833"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.833
 

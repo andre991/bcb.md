@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-102"
+id: "bcb:resolucao-bcb:102"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "102"
 titulo: "Resolução BCB N° 102"
-data_publicacao: "2021-06-07"
+data: "2021-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a elaboração e a remessa de informações relativas aos instrumentos financeiros objeto de garantia ao Fundo Garantidor de Créditos (FGC) e sobre a apuração da base de cálculo e o recolhimento das contribuições das instituições associadas ao FGC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=102"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-07"
 ementa: "Dispõe sobre a elaboração e a remessa de informações relativas aos instrumentos financeiros objeto de garantia ao Fundo Garantidor de Créditos (FGC) e sobre a apuração da base de cálculo e o recolhimento das contribuições das instituições associadas ao FGC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=102"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 102
 

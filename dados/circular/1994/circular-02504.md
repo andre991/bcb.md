@@ -1,15 +1,20 @@
 ---
-id: "circular-2504"
+id: "bcb:circular:2504"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2504"
 titulo: "Circular Nº 2.504"
-data_publicacao: "1994-10-31"
+data: "1994-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 11 da Circular nº 2.499, de 20.10.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2504"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-31"
 ementa: "Altera o art. 11 da Circular nº 2.499, de 20.10.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2504"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.504
 

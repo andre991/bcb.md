@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28052"
+id: "bcb:comunicado:28052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28052"
 titulo: "Comunicado Nº 28.052"
-data_publicacao: "2015-06-22"
+data: "2015-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Larcky Sociedade de Crédito Imobiliário S.A., em consonância com o disposto nos incisos I e II do artigo 21 do Regulamento Anexo I à Resolução nº 4.122, de 2 de agosto de 2012 e no artigo 21, §1º, inciso I, do referido Regulamento Anexo I."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-22"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Larcky Sociedade de Crédito Imobiliário S.A., em consonância com o disposto nos incisos I e II do artigo 21 do Regulamento Anexo I à Resolução nº 4.122, de 2 de agosto de 2012 e no artigo 21, §1º, inciso I, do referido Regulamento Anexo I."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.052
 

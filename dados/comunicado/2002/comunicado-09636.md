@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9636"
+id: "bcb:comunicado:9636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9636"
 titulo: "COMUNICADO N. 009636"
-data_publicacao: "2002-06-17"
+data: "2002-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no BBV Banco de Investimento S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-17"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no BBV Banco de Investimento S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009636
 

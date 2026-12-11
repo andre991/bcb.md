@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-404"
+id: "bcb:resolucao-bcb:404"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "404"
 titulo: "Resolução BCB N° 404"
-data_publicacao: "2024-08-01"
+data: "2024-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.862, de 7 de dezembro de 2017, que estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco referente às exposições ao risco de crédito sujeitas à apuração do requerimento de capital mediante abordagem padronizada simplificada – RWARCSimp."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=404"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-01"
 ementa: "Altera a Circular nº 3.862, de 7 de dezembro de 2017, que estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco referente às exposições ao risco de crédito sujeitas à apuração do requerimento de capital mediante abordagem padronizada simplificada – RWARCSimp."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=404"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 404
 

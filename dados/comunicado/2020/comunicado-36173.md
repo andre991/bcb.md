@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36173"
+id: "bcb:comunicado:36173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36173"
 titulo: "Comunicado N° 36.173"
-data_publicacao: "2020-09-15"
+data: "2020-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle da Cartos Sociedade de Crédito Direto S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-15"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle da Cartos Sociedade de Crédito Direto S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.173
 

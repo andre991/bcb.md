@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3663"
+id: "bcb:resolucao:3663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3663"
 titulo: "Resolução Nº 3.663"
-data_publicacao: "2008-12-17"
+data: "2008-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece medidas emergenciais para agricultores atingidos pelo excesso de chuvas em Santa Catarina."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-17"
 ementa: "Estabelece medidas emergenciais para agricultores atingidos pelo excesso de chuvas em Santa Catarina."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.663
 

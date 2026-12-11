@@ -1,15 +1,20 @@
 ---
-id: "resolucao-730"
+id: "bcb:resolucao:730"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "730"
 titulo: "Resolução Nº 730"
-data_publicacao: "1982-04-28"
+data: "1982-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "LIMITE DO CRESCIMENTO DAS APLICACOES DAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO EM 1985 - EXCLUSAO DA PARCELA DIRECIONADA AO CONSUMIDOR FINAL DE BENS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=730"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-04-28"
 ementa: "LIMITE DO CRESCIMENTO DAS APLICACOES DAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO EM 1985 - EXCLUSAO DA PARCELA DIRECIONADA AO CONSUMIDOR FINAL DE BENS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=730"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 730
 

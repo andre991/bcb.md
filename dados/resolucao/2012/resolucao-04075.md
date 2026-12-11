@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4075"
+id: "bcb:resolucao:4075"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4075"
 titulo: "Resolução Nº 4.075"
-data_publicacao: "2012-05-04"
+data: "2012-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha especial de crédito para empreendedores afetados pela seca ou estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4075"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-04"
 ementa: "Institui linha especial de crédito para empreendedores afetados pela seca ou estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4075"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.075
 

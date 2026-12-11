@@ -1,15 +1,20 @@
 ---
-id: "circular-1733"
+id: "bcb:circular:1733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1733"
 titulo: "Circular Nº 1.733"
-data_publicacao: "1990-05-23"
+data: "1990-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA - LEI Nº 8.024, DE 12.04.90 CONTAS DE CRUZADOS NOVOS - ATUALIZAÇÃO MONETÁRIA DOS SALDOS E DEMAIS CONTROLES OPERACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-23"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA - LEI Nº 8.024, DE 12.04.90 CONTAS DE CRUZADOS NOVOS - ATUALIZAÇÃO MONETÁRIA DOS SALDOS E DEMAIS CONTROLES OPERACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.733
 

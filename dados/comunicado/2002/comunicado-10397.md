@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10397"
+id: "bcb:comunicado:10397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10397"
 titulo: "COMUNICADO N. 010397"
-data_publicacao: "2002-11-12"
+data: "2002-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Tática S/A Distribuidora de Títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Tática S/A Distribuidora de Títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010397
 

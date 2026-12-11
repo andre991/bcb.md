@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21608"
+id: "bcb:comunicado:21608"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21608"
 titulo: "COMUNICADO N. 021608"
-data_publicacao: "2011-10-21"
+data: "2011-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21608"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-21"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21608"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021608
 

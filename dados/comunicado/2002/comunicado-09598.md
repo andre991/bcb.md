@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9598"
+id: "bcb:comunicado:9598"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9598"
 titulo: "COMUNICADO N. 009598"
-data_publicacao: "2002-06-11"
+data: "2002-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banestes S.A. _ Banco do Estado do Espirito Santo e na Banestes Leasing S.A. _ Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9598"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-11"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banestes S.A. _ Banco do Estado do Espirito Santo e na Banestes Leasing S.A. _ Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9598"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009598
 

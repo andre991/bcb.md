@@ -1,15 +1,20 @@
 ---
-id: "circular-865"
+id: "bcb:circular:865"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "865"
 titulo: "Circular Nº 865"
-data_publicacao: "1984-06-28"
+data: "1984-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Tendo em vista a instituição de mecanismo especifico de acompanhamento das operações lastreadas por recursos aportados pelo BNH, comunica que será dispensado tratamento diferenciado aos financiamentos da espécie."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=865"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-06-28"
 ementa: "Tendo em vista a instituição de mecanismo especifico de acompanhamento das operações lastreadas por recursos aportados pelo BNH, comunica que será dispensado tratamento diferenciado aos financiamentos da espécie."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=865"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 865
 

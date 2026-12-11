@@ -1,15 +1,20 @@
 ---
-id: "circular-2937"
+id: "bcb:circular:2937"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2937"
 titulo: "Circular Nº 2.937"
-data_publicacao: "1999-10-14"
+data: "1999-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa das informações de que trata o art. 1º, inciso II, alínea \"a\", da Circular nº 2.720, de 1996."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2937"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-14"
 ementa: "Dispõe sobre a remessa das informações de que trata o art. 1º, inciso II, alínea \"a\", da Circular nº 2.720, de 1996."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2937"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.937
 

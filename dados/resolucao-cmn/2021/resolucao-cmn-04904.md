@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4904"
+id: "bcb:resolucao-cmn:4904"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4904"
 titulo: "Resolução CMN N° 4.904"
-data_publicacao: "2021-04-29"
+data: "2021-04-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Seção 4-A do Capítulo 2 (Condições Básicas), a Seção 6 do Capítulo 7 (Encargos Financeiros e Limites de Crédito), as Seções 1 e 9 do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) e a Seção 1 do Capítulo 11 (Programas com Recursos do BNDES) do Manual de Crédito Rural (MCR) de que tratam as Resoluções CMN ns. 4.883, de 23 de dezembro de 2020, 4.899, de 25 de março de 2021, e 4.889, de 26 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4904"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-29"
 ementa: "Altera a Seção 4-A do Capítulo 2 (Condições Básicas), a Seção 6 do Capítulo 7 (Encargos Financeiros e Limites de Crédito), as Seções 1 e 9 do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) e a Seção 1 do Capítulo 11 (Programas com Recursos do BNDES) do Manual de Crédito Rural (MCR) de que tratam as Resoluções CMN ns. 4.883, de 23 de dezembro de 2020, 4.899, de 25 de março de 2021, e 4.889, de 26 de fevereiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4904"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.904
 

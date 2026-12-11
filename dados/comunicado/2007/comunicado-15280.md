@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15280"
+id: "bcb:comunicado:15280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15280"
 titulo: "COMUNICADO N. 015280"
-data_publicacao: "2007-01-25"
+data: "2007-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 24 de janeiro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-01-25"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 24 de janeiro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015280
 

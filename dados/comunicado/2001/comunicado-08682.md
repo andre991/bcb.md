@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8682"
+id: "bcb:comunicado:8682"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8682"
 titulo: "COMUNICADO N. 008682"
-data_publicacao: "2001-07-26"
+data: "2001-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financei- ras e bolsas de valores solicitacao da Agencia Nacional de Saude Suple- mentar, referente a levantamento da indisponibilidade de bens de admi- nistradora do SMB - Sistema Medico Brasileiro Ltda. - Sob Regime de Di- recao Fiscal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8682"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-26"
 ementa: "Transmite as instituicoes financei- ras e bolsas de valores solicitacao da Agencia Nacional de Saude Suple- mentar, referente a levantamento da indisponibilidade de bens de admi- nistradora do SMB - Sistema Medico Brasileiro Ltda. - Sob Regime de Di- recao Fiscal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8682"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008682
 

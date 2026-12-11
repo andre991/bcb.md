@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36216"
+id: "bcb:comunicado:36216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36216"
 titulo: "Comunicado N° 36.216"
-data_publicacao: "2020-09-28"
+data: "2020-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-28"
 ementa: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.216
 

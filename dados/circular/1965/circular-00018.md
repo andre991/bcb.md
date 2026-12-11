@@ -1,15 +1,20 @@
 ---
-id: "circular-18"
+id: "bcb:circular:18"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "18"
 titulo: "Circular Nº 18"
-data_publicacao: "1965-12-07"
+data: "1965-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre autorizações para instalação de dependências (agências, filiais ou escritórios) de bancos, sociedades de crédito, financiamento e investimento, sociedades de investimento e as do tipo misto, para o exercício de 1966."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=18"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-12-07"
 ementa: "Baixa normas sobre autorizações para instalação de dependências (agências, filiais ou escritórios) de bancos, sociedades de crédito, financiamento e investimento, sociedades de investimento e as do tipo misto, para o exercício de 1966."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=18"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 18
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-460"
+id: "bcb:resolucao:460"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "460"
 titulo: "Resolução Nº 460"
-data_publicacao: "1978-02-23"
+data: "1978-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "DISCIPLINA A APLICACAO DAS RESERVAS TECNICAS DAS ENTIDADES DE PREVIDENCIA PRIVADA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=460"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-02-23"
 ementa: "DISCIPLINA A APLICACAO DAS RESERVAS TECNICAS DAS ENTIDADES DE PREVIDENCIA PRIVADA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=460"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 460
 

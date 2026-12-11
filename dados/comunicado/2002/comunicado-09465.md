@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9465"
+id: "bcb:comunicado:9465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9465"
 titulo: "COMUNICADO N. 009465"
-data_publicacao: "2002-05-03"
+data: "2002-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01 e 02 de maio de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-03"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01 e 02 de maio de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009465
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29410"
+id: "bcb:comunicado:29410"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29410"
 titulo: "Comunicado N° 29.410"
-data_publicacao: "2016-04-26"
+data: "2016-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco de Tokyo-Mitsubishi UFJ Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29410"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco de Tokyo-Mitsubishi UFJ Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29410"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.410
 

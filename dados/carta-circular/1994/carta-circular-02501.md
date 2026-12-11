@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2501"
+id: "bcb:carta-circular:2501"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2501"
 titulo: "Carta Circular Nº 2.501"
-data_publicacao: "1994-10-05"
+data: "1994-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimento para registro e remessa ao exterior de aplicacao em Fundos de Investimento no Exterior, constituidos na forma da Circular n. 2.485, de 22.09.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2501"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-05"
 ementa: "Divulga procedimento para registro e remessa ao exterior de aplicacao em Fundos de Investimento no Exterior, constituidos na forma da Circular n. 2.485, de 22.09.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2501"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.501
 

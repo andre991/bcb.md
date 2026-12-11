@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-55"
+id: "bcb:instrucao-normativa-bcb:55"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "55"
 titulo: "Instrução Normativa BCB N° 55"
-data_publicacao: "2020-12-09"
+data: "2020-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 49, que estabelece os procedimentos necessários para a adesão ao Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=55"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-09"
 ementa: "Altera a Instrução Normativa BCB nº 49, que estabelece os procedimentos necessários para a adesão ao Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=55"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 55
 

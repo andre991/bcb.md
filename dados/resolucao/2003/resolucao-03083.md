@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3083"
+id: "bcb:resolucao:3083"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3083"
 titulo: "Resolução Nº 3.083"
-data_publicacao: "2003-06-25"
+data: "2003-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre direcionamento dos recursos controlados do crédito rural, altera os limites de financiamento de custeio e de comercialização, institui a Linha Especial de Comercialização (LEC) para produtos amparados pela Política de Garantia de Preços Mínimos (PGPM) e estabelece outras condições para o crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3083"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-25"
 ementa: "Dispõe sobre direcionamento dos recursos controlados do crédito rural, altera os limites de financiamento de custeio e de comercialização, institui a Linha Especial de Comercialização (LEC) para produtos amparados pela Política de Garantia de Preços Mínimos (PGPM) e estabelece outras condições para o crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3083"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.083
 

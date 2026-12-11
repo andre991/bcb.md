@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5194"
+id: "bcb:resolucao-cmn:5194"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5194"
 titulo: "Resolução CMN N° 5.194"
-data_publicacao: "2024-12-19"
+data: "2024-12-19"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera as Resoluções ns. 4.553, de 30 de janeiro de 2017; 4.557, de 23 de fevereiro de 2017; e 4.606, de 19 de outubro de 2017; e as Resoluções CMN ns. 4.945, de 15 de setembro de 2021; 4.955, de 21 de outubro de 2021; e 4.958, de 21 de outubro de 2021, para excluir de seus escopos de aplicação as sociedades corretoras de títulos e valores mobiliários, as sociedades distribuidoras de títulos e valores mobiliários e as sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5194"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-19"
 ementa: "Altera as Resoluções ns. 4.553, de 30 de janeiro de 2017; 4.557, de 23 de fevereiro de 2017; e 4.606, de 19 de outubro de 2017; e as Resoluções CMN ns. 4.945, de 15 de setembro de 2021; 4.955, de 21 de outubro de 2021; e 4.958, de 21 de outubro de 2021, para excluir de seus escopos de aplicação as sociedades corretoras de títulos e valores mobiliários, as sociedades distribuidoras de títulos e valores mobiliários e as sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5194"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.194
 

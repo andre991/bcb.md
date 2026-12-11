@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3294"
+id: "bcb:carta-circular:3294"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3294"
 titulo: "Carta Circular Nº 3.294"
-data_publicacao: "2008-01-31"
+data: "2008-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubricas no Cosif para registro das captações de recursos de sociedades de arrendamento mercantil por meio de Depósitos Interfinanceiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3294"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-31"
 ementa: "Cria rubricas no Cosif para registro das captações de recursos de sociedades de arrendamento mercantil por meio de Depósitos Interfinanceiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3294"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.294
 

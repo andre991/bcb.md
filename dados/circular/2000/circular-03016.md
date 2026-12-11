@@ -1,15 +1,20 @@
 ---
-id: "circular-3016"
+id: "bcb:circular:3016"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3016"
 titulo: "Circular Nº 3.016"
-data_publicacao: "2000-12-06"
+data: "2000-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento de Câmbio de Exportação e o Regulamento sobre Contrato de Câmbio e Classificação de Operações do Mercado de Câmbio de Taxas Livres, divulgados pela Circular nº 2.231, de 25 de setembro de 1992."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3016"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-06"
 ementa: "Altera o Regulamento de Câmbio de Exportação e o Regulamento sobre Contrato de Câmbio e Classificação de Operações do Mercado de Câmbio de Taxas Livres, divulgados pela Circular nº 2.231, de 25 de setembro de 1992."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3016"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.016
 

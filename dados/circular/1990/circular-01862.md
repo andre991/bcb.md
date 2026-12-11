@@ -1,15 +1,20 @@
 ---
-id: "circular-1862"
+id: "bcb:circular:1862"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1862"
 titulo: "Circular Nº 1.862"
-data_publicacao: "1990-12-14"
+data: "1990-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta os depósitos vinculados ao financiamento da atividade rural de que trata o art. 9º da Lei nº 8.023, de 12.04.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1862"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-14"
 ementa: "Regulamenta os depósitos vinculados ao financiamento da atividade rural de que trata o art. 9º da Lei nº 8.023, de 12.04.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1862"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.862
 

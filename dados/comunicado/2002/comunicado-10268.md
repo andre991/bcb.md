@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10268"
+id: "bcb:comunicado:10268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10268"
 titulo: "COMUNICADO N. 010268"
-data_publicacao: "2002-10-15"
+data: "2002-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas elei- tas/nomeadas para cargos de orgaos esta- tutarios de instituicoes financeiras e demais sociedades autorizadas a funcio- nar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-15"
 ementa: "Divulga nomes aprovados de pessoas elei- tas/nomeadas para cargos de orgaos esta- tutarios de instituicoes financeiras e demais sociedades autorizadas a funcio- nar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010268
 

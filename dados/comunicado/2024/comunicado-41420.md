@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41420"
+id: "bcb:comunicado:41420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41420"
 titulo: "Comunicado N° 41.420"
-data_publicacao: "2024-03-27"
+data: "2024-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte, conforme consta do pedido de alteração de controle de 21 de dezembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-27"
 ementa: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte, conforme consta do pedido de alteração de controle de 21 de dezembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.420
 

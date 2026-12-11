@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9547"
+id: "bcb:comunicado:9547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9547"
 titulo: "COMUNICADO N. 009547"
-data_publicacao: "2002-05-22"
+data: "2002-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga credenciamento de empresa de transporte aereo internacional nos termos do Comunicado Decam 1.025, de 1987."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-22"
 ementa: "Divulga credenciamento de empresa de transporte aereo internacional nos termos do Comunicado Decam 1.025, de 1987."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009547
 

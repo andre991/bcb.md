@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5166"
+id: "bcb:resolucao-cmn:5166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5166"
 titulo: "Resolução CMN N° 5.166"
-data_publicacao: "2024-08-22"
+data: "2024-08-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre as condições de emissão de Certificado de Operações Estruturadas – COE pelas instituições financeiras que especifica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-22"
 ementa: "Dispõe sobre as condições de emissão de Certificado de Operações Estruturadas – COE pelas instituições financeiras que especifica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.166
 

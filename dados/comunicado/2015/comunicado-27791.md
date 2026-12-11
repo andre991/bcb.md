@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27791"
+id: "bcb:comunicado:27791"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27791"
 titulo: "Comunicado Nº 27.791"
-data_publicacao: "2015-05-05"
+data: "2015-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Interfloat Hz Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27791"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Interfloat Hz Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27791"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.791
 

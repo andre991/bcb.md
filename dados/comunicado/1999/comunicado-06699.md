@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6699"
+id: "bcb:comunicado:6699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6699"
 titulo: "COMUNICADO N. 006699"
-data_publicacao: "1999-04-14"
+data: "1999-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta da Taxa SELIC e seu vies, a partir de 15 de abril de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-14"
 ementa: "Divulga a meta da Taxa SELIC e seu vies, a partir de 15 de abril de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006699
 

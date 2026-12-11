@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-990"
+id: "bcb:ato-do-presidente:990"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "990"
 titulo: "ATO-PRESI N. 000990"
-data_publicacao: "2002-10-24"
+data: "2002-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 917, de 28.03.2001, publicado no Diário Oficial da União de 29.03.2001, a MULTPLAN ADMINISTRADORA NACIONAL DE CONSÓRCIOS S/C LTDA. (CNPJ 79.448.098/0001-02), com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=990"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-24"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 917, de 28.03.2001, publicado no Diário Oficial da União de 29.03.2001, a MULTPLAN ADMINISTRADORA NACIONAL DE CONSÓRCIOS S/C LTDA. (CNPJ 79.448.098/0001-02), com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=990"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000990
 

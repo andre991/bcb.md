@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30074"
+id: "bcb:comunicado:30074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30074"
 titulo: "Comunicado N° 30.074"
-data_publicacao: "2016-10-26"
+data: "2016-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Informa a instituição do Resumo de Instruções para o beneficiário do Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-26"
 ementa: "Informa a instituição do Resumo de Instruções para o beneficiário do Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.074
 

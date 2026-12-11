@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5123"
+id: "bcb:resolucao-cmn:5123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5123"
 titulo: "Resolução CMN N° 5.123"
-data_publicacao: "2024-03-28"
+data: "2024-03-28"
 orgao: "Conselho Monetário Nacional"
+resumo: "Autoriza a renegociação de parcelas de operações de crédito rural de investimento, com vencimento em 2024, contratadas por agricultores familiares, médios e demais produtores rurais cuja renda da atividade tenha sido prejudicada por adversidades climáticas ou dificuldades de comercialização."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-28"
 ementa: "Autoriza a renegociação de parcelas de operações de crédito rural de investimento, com vencimento em 2024, contratadas por agricultores familiares, médios e demais produtores rurais cuja renda da atividade tenha sido prejudicada por adversidades climáticas ou dificuldades de comercialização."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.123
 

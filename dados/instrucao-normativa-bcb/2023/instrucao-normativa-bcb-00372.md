@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-372"
+id: "bcb:instrucao-normativa-bcb:372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "372"
 titulo: "Instrução Normativa BCB N° 372"
-data_publicacao: "2023-04-25"
+data: "2023-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 290, de 29 de julho de 2022, que estabelece os procedimentos necessários para os testes formais de homologação no Diretório de Identificadores de Contas Transacionais (DICT), para a validação de QR Codes, para a validação da prestação de serviço de iniciação de transação de pagamento e para os testes de homologação para publicação de informações relativas ao serviço de saque, no âmbito do Pix, para ajustar instruções relativas à geração de QR Codes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-25"
 ementa: "Altera a Instrução Normativa BCB nº 290, de 29 de julho de 2022, que estabelece os procedimentos necessários para os testes formais de homologação no Diretório de Identificadores de Contas Transacionais (DICT), para a validação de QR Codes, para a validação da prestação de serviço de iniciação de transação de pagamento e para os testes de homologação para publicação de informações relativas ao serviço de saque, no âmbito do Pix, para ajustar instruções relativas à geração de QR Codes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 372
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38858"
+id: "bcb:comunicado:38858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38858"
 titulo: "Comunicado N° 38.858"
-data_publicacao: "2022-07-08"
+data: "2022-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-07-08"
 ementa: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.858
 

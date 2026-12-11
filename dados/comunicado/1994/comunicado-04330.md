@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4330"
+id: "bcb:comunicado:4330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4330"
 titulo: "COMUNICADO N. 004330"
-data_publicacao: "1994-12-08"
+data: "1994-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 07 de dezembro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-08"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 07 de dezembro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004330
 

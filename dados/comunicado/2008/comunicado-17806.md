@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17806"
+id: "bcb:comunicado:17806"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17806"
 titulo: "COMUNICADO N. 017806"
-data_publicacao: "2008-12-15"
+data: "2008-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Fidis de Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17806"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Fidis de Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17806"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017806
 

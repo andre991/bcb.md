@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2641"
+id: "bcb:resolucao:2641"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2641"
 titulo: "Resolução Nº 2.641"
-data_publicacao: "1999-08-25"
+data: "1999-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida a regulamentação sobre a utilização de recursos da Unidade Orçamentária Operações Oficiais de Crédito, destinados à cobertura e ao financiamento de despesas com a formação e manutenção de estoques públicos de produtos agropecuários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2641"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-25"
 ementa: "Altera e consolida a regulamentação sobre a utilização de recursos da Unidade Orçamentária Operações Oficiais de Crédito, destinados à cobertura e ao financiamento de despesas com a formação e manutenção de estoques públicos de produtos agropecuários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2641"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.641
 

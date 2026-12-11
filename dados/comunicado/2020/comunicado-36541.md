@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36541"
+id: "bcb:comunicado:36541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36541"
 titulo: "Comunicado N° 36.541"
-data_publicacao: "2020-12-18"
+data: "2020-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-18"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.541
 

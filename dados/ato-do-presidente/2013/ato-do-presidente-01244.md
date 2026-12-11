@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1244"
+id: "bcb:ato-do-presidente:1244"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1244"
 titulo: "Ato do Presidente Nº 1.244"
-data_publicacao: "2013-03-08"
+data: "2013-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Unânime - Cooperativa de Economia e Crédito Mútuo dos Servidores Públicos do Poder Executivo do Estado do Ceará, na Região Metropolitana de Fortaleza Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1244"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-08"
 ementa: "Decreta a liquidação extrajudicial da Unânime - Cooperativa de Economia e Crédito Mútuo dos Servidores Públicos do Poder Executivo do Estado do Ceará, na Região Metropolitana de Fortaleza Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1244"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.244
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4601"
+id: "bcb:resolucao:4601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4601"
 titulo: "Resolução N° 4.601"
-data_publicacao: "2017-09-28"
+data: "2017-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o quarto trimestre de 2017."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-28"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o quarto trimestre de 2017."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.601
 

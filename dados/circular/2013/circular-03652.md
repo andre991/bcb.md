@@ -1,15 +1,20 @@
 ---
-id: "circular-3652"
+id: "bcb:circular:3652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3652"
 titulo: "Circular Nº 3.652"
-data_publicacao: "2013-03-26"
+data: "2013-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares ns. 3.360, de 12 de setembro de 2007, que estabelece os procedimentos para o cálculo da parcela do Patrimônio de Referência Exigido (PRE) referente às exposições ponderadas por fator de risco (Pepr), e 3.644, de 4 de março de 2013, que estabelece os procedimentos para o cálculo da parcela dos ativos ponderados por risco (RWA) referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWAcpad)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-26"
 ementa: "Altera as Circulares ns. 3.360, de 12 de setembro de 2007, que estabelece os procedimentos para o cálculo da parcela do Patrimônio de Referência Exigido (PRE) referente às exposições ponderadas por fator de risco (Pepr), e 3.644, de 4 de março de 2013, que estabelece os procedimentos para o cálculo da parcela dos ativos ponderados por risco (RWA) referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWAcpad)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.652
 

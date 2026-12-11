@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3214"
+id: "bcb:carta-circular:3214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3214"
 titulo: "Carta Circular Nº 3.214"
-data_publicacao: "2005-11-01"
+data: "2005-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Define procedimentos operacionais do Sistema do Meio Circulante CIR, no âmbito do Sistema de Pagamentos Brasileiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-01"
 ementa: "Define procedimentos operacionais do Sistema do Meio Circulante CIR, no âmbito do Sistema de Pagamentos Brasileiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.214
 

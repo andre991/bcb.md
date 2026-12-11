@@ -1,15 +1,20 @@
 ---
-id: "circular-1366"
+id: "bcb:circular:1366"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1366"
 titulo: "Circular Nº 1.366"
-data_publicacao: "1988-10-13"
+data: "1988-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "ENCAIXE OBRIGATORIO SOBRE DEPOSITOS DE POUPANCA RURAL - REDUCAO DO PERCENTUAL DO ENCAIXE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1366"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-10-13"
 ementa: "ENCAIXE OBRIGATORIO SOBRE DEPOSITOS DE POUPANCA RURAL - REDUCAO DO PERCENTUAL DO ENCAIXE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1366"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.366
 

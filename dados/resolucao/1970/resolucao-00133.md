@@ -1,15 +1,20 @@
 ---
-id: "resolucao-133"
+id: "bcb:resolucao:133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "133"
 titulo: "Resolução Nº 133"
-data_publicacao: "1970-01-30"
+data: "1970-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - ESTENDE AOS BANCOS AUTORIZADOS A OPERAR EM CAMBIO A FACULDADE DE COMPRAR DIVISAS PROVENIENTES DE EMPRESTIMOS EXTERNOS NA FORMA DA INSTRUCAO 289, DE 14/01/65, DA SUMOC, ALTERADA PELA RESOLUCAO 83, DE 03/01/68, DO CONSELHO MONETARIO NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-01-30"
 ementa: "EMPRESTIMOS EXTERNOS - ESTENDE AOS BANCOS AUTORIZADOS A OPERAR EM CAMBIO A FACULDADE DE COMPRAR DIVISAS PROVENIENTES DE EMPRESTIMOS EXTERNOS NA FORMA DA INSTRUCAO 289, DE 14/01/65, DA SUMOC, ALTERADA PELA RESOLUCAO 83, DE 03/01/68, DO CONSELHO MONETARIO NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 133
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3889"
+id: "bcb:circular:3889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3889"
 titulo: "Circular N° 3.889"
-data_publicacao: "2018-03-28"
+data: "2018-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.461, de 24 de julho de 2009, que consolida as regras sobre os procedimentos a serem adotados na prevenção e combate às atividades relacionadas com os crimes previstos na Lei nº 9.613, de 3 de março de 1998."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-28"
 ementa: "Altera a Circular nº 3.461, de 24 de julho de 2009, que consolida as regras sobre os procedimentos a serem adotados na prevenção e combate às atividades relacionadas com os crimes previstos na Lei nº 9.613, de 3 de março de 1998."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.889
 

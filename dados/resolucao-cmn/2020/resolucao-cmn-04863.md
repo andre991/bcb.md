@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4863"
+id: "bcb:resolucao-cmn:4863"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4863"
 titulo: "Resolução CMN N° 4.863"
-data_publicacao: "2020-10-23"
+data: "2020-10-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispensa a exigência de apresentação de coordenadas geodésicas, no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), nas operações de crédito rural destinadas ao Microcrédito Produtivo Rural e ao atendimento de beneficiários da Reforma Agrária."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4863"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-23"
 ementa: "Dispensa a exigência de apresentação de coordenadas geodésicas, no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), nas operações de crédito rural destinadas ao Microcrédito Produtivo Rural e ao atendimento de beneficiários da Reforma Agrária."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4863"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.863
 

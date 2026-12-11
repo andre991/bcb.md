@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7028"
+id: "bcb:comunicado:7028"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7028"
 titulo: "COMUNICADO N. 007028"
-data_publicacao: "1999-11-01"
+data: "1999-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de administracao no Banco Santander Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7028"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-01"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de administracao no Banco Santander Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7028"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007028
 

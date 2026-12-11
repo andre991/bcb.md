@@ -1,15 +1,20 @@
 ---
-id: "circular-1905"
+id: "bcb:circular:1905"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1905"
 titulo: "Circular Nº 1.905"
-data_publicacao: "1991-02-27"
+data: "1991-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS COMPLEMENTARES À RESOLUÇÃO Nº 1.647, DE 18.10.89, QUE TRATA DE DEPÓSITOS INTERFINANCEIROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1905"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-27"
 ementa: "ESTABELECE NORMAS COMPLEMENTARES À RESOLUÇÃO Nº 1.647, DE 18.10.89, QUE TRATA DE DEPÓSITOS INTERFINANCEIROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1905"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.905
 

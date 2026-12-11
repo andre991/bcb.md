@@ -1,15 +1,20 @@
 ---
-id: "circular-2667"
+id: "bcb:circular:2667"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2667"
 titulo: "Circular Nº 2.667"
-data_publicacao: "1996-02-28"
+data: "1996-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a regulamentação relativa a impedimento estabelecida no Manual de Crédito Agroindustrial (MCA)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2667"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-28"
 ementa: "Revoga a regulamentação relativa a impedimento estabelecida no Manual de Crédito Agroindustrial (MCA)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2667"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.667
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29890"
+id: "bcb:comunicado:29890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29890"
 titulo: "Comunicado N° 29.890"
-data_publicacao: "2016-08-31"
+data: "2016-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 1º de setembro de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-31"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 1º de setembro de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.890
 

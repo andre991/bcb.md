@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3022"
+id: "bcb:comunicado:3022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3022"
 titulo: "COMUNICADO N. 003022"
-data_publicacao: "1992-09-25"
+data: "1992-09-25"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-25"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003022
 

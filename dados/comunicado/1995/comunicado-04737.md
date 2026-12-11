@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4737"
+id: "bcb:comunicado:4737"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4737"
 titulo: "COMUNICADO N. 004737"
-data_publicacao: "1995-08-23"
+data: "1995-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a remessa de informa- coes de que trata a Circular n. 2.598, de 03.08.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4737"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-23"
 ementa: "Dispoe sobre a remessa de informa- coes de que trata a Circular n. 2.598, de 03.08.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4737"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004737
 

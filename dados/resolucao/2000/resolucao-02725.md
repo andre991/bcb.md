@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2725"
+id: "bcb:resolucao:2725"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2725"
 titulo: "Resolução Nº 2.725"
-data_publicacao: "2000-05-31"
+data: "2000-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Elimina a isenção do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista dos depósitos captados em agências pioneiras e em Postos Avançados de Atendimento (PAA)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2725"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-31"
 ementa: "Elimina a isenção do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista dos depósitos captados em agências pioneiras e em Postos Avançados de Atendimento (PAA)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2725"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.725
 

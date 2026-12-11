@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2010"
+id: "bcb:comunicado:2010"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2010"
 titulo: "COMUNICADO N. 002010"
-data_publicacao: "1990-01-31"
+data: "1990-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O LANCAMENTO EM CIRCULACAO, A PARTIR DE 8.2.90, DA CEDULA DE 500 CRU- ZADOS NOVOS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2010"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-31"
 ementa: "COMUNICA O LANCAMENTO EM CIRCULACAO, A PARTIR DE 8.2.90, DA CEDULA DE 500 CRU- ZADOS NOVOS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2010"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002010
 

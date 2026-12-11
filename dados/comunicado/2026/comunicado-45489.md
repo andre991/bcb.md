@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45489"
+id: "bcb:comunicado:45489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45489"
 titulo: "Comunicado N° 45.489"
-data_publicacao: "2026-06-30"
+data: "2026-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Edenred Soluções de Mobilidade e Instituição de Pagamento HU S.A., CNPJ 18.587.586/0001-06, com sede em Campo Bom (RS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-30"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Edenred Soluções de Mobilidade e Instituição de Pagamento HU S.A., CNPJ 18.587.586/0001-06, com sede em Campo Bom (RS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.489
 

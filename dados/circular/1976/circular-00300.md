@@ -1,15 +1,20 @@
 ---
-id: "circular-300"
+id: "bcb:circular:300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "300"
 titulo: "Circular Nº 300"
-data_publicacao: "1976-05-05"
+data: "1976-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova a extensão dos benefícios da Circular nº 290/1976, que cria medidas financeiras emergenciais e prioritárias para atendimento de regiões atingidas por estiagens prolongadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-05-05"
 ementa: "Aprova a extensão dos benefícios da Circular nº 290/1976, que cria medidas financeiras emergenciais e prioritárias para atendimento de regiões atingidas por estiagens prolongadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 300
 

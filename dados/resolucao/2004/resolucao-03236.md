@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3236"
+id: "bcb:resolucao:3236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3236"
 titulo: "Resolução Nº 3.236"
-data_publicacao: "2004-09-29"
+data: "2004-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o último trimestre de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-29"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o último trimestre de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.236
 

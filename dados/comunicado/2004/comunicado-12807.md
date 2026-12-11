@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12807"
+id: "bcb:comunicado:12807"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12807"
 titulo: "COMUNICADO N. 012807"
-data_publicacao: "2004-12-24"
+data: "2004-12-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novo código de empreendimento para registro de operaçõesde crédito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12807"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-24"
 ementa: "Divulga novo código de empreendimento para registro de operaçõesde crédito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12807"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012807
 

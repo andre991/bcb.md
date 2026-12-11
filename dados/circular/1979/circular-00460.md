@@ -1,15 +1,20 @@
 ---
-id: "circular-460"
+id: "bcb:circular:460"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "460"
 titulo: "Circular Nº 460"
-data_publicacao: "1979-09-18"
+data: "1979-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "ARRECADACAO E PAGAMENTO PARA O SISTEMA NACIONAL DE PREVIDENCIA E ASSISTENCIA SOCIAL - SINPAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=460"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-18"
 ementa: "ARRECADACAO E PAGAMENTO PARA O SISTEMA NACIONAL DE PREVIDENCIA E ASSISTENCIA SOCIAL - SINPAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=460"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 460
 

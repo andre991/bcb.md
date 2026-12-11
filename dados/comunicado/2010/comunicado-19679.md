@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19679"
+id: "bcb:comunicado:19679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19679"
 titulo: "COMUNICADO N. 019679"
-data_publicacao: "2010-05-06"
+data: "2010-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Coopercitrus - Credicitrus, em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-06"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Coopercitrus - Credicitrus, em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019679
 

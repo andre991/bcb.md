@@ -1,15 +1,20 @@
 ---
-id: "circular-1341"
+id: "bcb:circular:1341"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1341"
 titulo: "Circular Nº 1.341"
-data_publicacao: "1988-07-28"
+data: "1988-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS COMPLEMENTARES A RES CMN 1499/88, DEFININDO O PATRIMONIO LIQUIDO AJUSTADO, O TOTAL DAS OBRIGACOES JUNTO A TERCEIROS E OS DEPOSITOS DE POUPANCA, TENDO EM VISTA OS LIMITES DE ENDIVIDAMENTO DAS SOCIEDADES DE CREDITO IMOBILIARIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1341"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-07-28"
 ementa: "BAIXA NORMAS COMPLEMENTARES A RES CMN 1499/88, DEFININDO O PATRIMONIO LIQUIDO AJUSTADO, O TOTAL DAS OBRIGACOES JUNTO A TERCEIROS E OS DEPOSITOS DE POUPANCA, TENDO EM VISTA OS LIMITES DE ENDIVIDAMENTO DAS SOCIEDADES DE CREDITO IMOBILIARIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1341"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.341
 

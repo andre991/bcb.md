@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2686"
+id: "bcb:resolucao:2686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2686"
 titulo: "Resolução Nº 2.686"
-data_publicacao: "2000-01-26"
+data: "2000-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para a cessão de créditos a sociedades anônimas de objeto exclusivo e a companhias securitizadoras de créditos imobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-26"
 ementa: "Estabelece condições para a cessão de créditos a sociedades anônimas de objeto exclusivo e a companhias securitizadoras de créditos imobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.686
 

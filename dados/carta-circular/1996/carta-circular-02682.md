@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2682"
+id: "bcb:carta-circular:2682"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2682"
 titulo: "Carta Circular Nº 2.682"
-data_publicacao: "1996-09-12"
+data: "1996-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Mercado de Cambio de Taxas Flutuantes - Atualizacao no 44"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2682"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-12"
 ementa: "Mercado de Cambio de Taxas Flutuantes - Atualizacao no 44"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2682"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.682
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-190"
+id: "bcb:resolucao:190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "190"
 titulo: "Resolução Nº 190"
-data_publicacao: "1971-05-20"
+data: "1971-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES SEGURADORAS - INCLUSAO DAS APLICACOES EM DEBENTURES COMUNS ENTRE AS MODALIDADES DE INVESTIMENTO PERMITIDAS PARA CONSTITUICAO DAS RESERVAS TECNICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-05-20"
 ementa: "SOCIEDADES SEGURADORAS - INCLUSAO DAS APLICACOES EM DEBENTURES COMUNS ENTRE AS MODALIDADES DE INVESTIMENTO PERMITIDAS PARA CONSTITUICAO DAS RESERVAS TECNICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 190
 

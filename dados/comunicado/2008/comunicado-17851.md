@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17851"
+id: "bcb:comunicado:17851"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17851"
 titulo: "COMUNICADO N. 017851"
-data_publicacao: "2008-12-29"
+data: "2008-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de órgãos estatutários de instituição financeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17851"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-29"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de órgãos estatutários de instituição financeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17851"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017851
 

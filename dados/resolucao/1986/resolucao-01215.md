@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1215"
+id: "bcb:resolucao:1215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1215"
 titulo: "Resolução Nº 1.215"
-data_publicacao: "1986-11-24"
+data: "1986-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DE CREDITO A PESSOA FISICA - PROPOSTA DE DE DILATACAO PARA 28/11/86 DO PRAZO PARA AS INSTITUICOES FINANCEIRAS AJUSTAREM SUAS APLICACOES DE ACORDO COM A RESOLUCAO 1196, DE 25/09/86 - PROPOE A ALTERACAO DO ITEM III DA CITADA RESOLUCAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-24"
 ementa: "CONTINGENCIAMENTO DE CREDITO A PESSOA FISICA - PROPOSTA DE DE DILATACAO PARA 28/11/86 DO PRAZO PARA AS INSTITUICOES FINANCEIRAS AJUSTAREM SUAS APLICACOES DE ACORDO COM A RESOLUCAO 1196, DE 25/09/86 - PROPOE A ALTERACAO DO ITEM III DA CITADA RESOLUCAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.215
 

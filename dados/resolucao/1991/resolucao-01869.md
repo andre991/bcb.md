@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1869"
+id: "bcb:resolucao:1869"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1869"
 titulo: "Resolução Nº 1.869"
-data_publicacao: "1991-09-25"
+data: "1991-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "ESTENDE AS DISPOSIÇÕES DO ITEM II DO ART. 1º DA RESOLUÇÃO Nº 1.838, DE 26.06.91, ÀS PARCELAS DE JUROS DO SETOR PÚBLICO VENCÍVEIS NO PERÍODO DE 01.10.91 A 31.12.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1869"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-25"
 ementa: "ESTENDE AS DISPOSIÇÕES DO ITEM II DO ART. 1º DA RESOLUÇÃO Nº 1.838, DE 26.06.91, ÀS PARCELAS DE JUROS DO SETOR PÚBLICO VENCÍVEIS NO PERÍODO DE 01.10.91 A 31.12.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1869"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.869
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2805"
+id: "bcb:circular:2805"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2805"
 titulo: "Circular Nº 2.805"
-data_publicacao: "1998-02-11"
+data: "1998-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento que rege o pagamento das importações brasileiras a prazo de até 360 dias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2805"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-11"
 ementa: "Altera o regulamento que rege o pagamento das importações brasileiras a prazo de até 360 dias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2805"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.805
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-192"
+id: "bcb:resolucao-bcb:192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "192"
 titulo: "Resolução BCB N° 192"
-data_publicacao: "2022-02-23"
+data: "2022-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução BCB nº 110, de 1º de julho de 2021, que instituiu as Linhas Financeiras de Liquidez (LFL) do Banco Central do Brasil, e altera a Resolução BCB nº 144, de 24 de setembro de 2021, que consolidou a disciplina das operações de empréstimo por meio de Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros (LTEL-LFG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-23"
 ementa: "Altera o Regulamento anexo à Resolução BCB nº 110, de 1º de julho de 2021, que instituiu as Linhas Financeiras de Liquidez (LFL) do Banco Central do Brasil, e altera a Resolução BCB nº 144, de 24 de setembro de 2021, que consolidou a disciplina das operações de empréstimo por meio de Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros (LTEL-LFG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 192
 

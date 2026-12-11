@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-70"
+id: "bcb:instrucao-normativa-bcb:70"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "70"
 titulo: "Instrução Normativa BCB N° 70"
-data_publicacao: "2021-01-15"
+data: "2021-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece o regramento do novo ciclo de testes homologatórios a ser observado por instituições financeiras, credenciadoras e subcredenciadoras e entidades registradoras que tiverem suas atividades suspensas a partir de 7 de junho de 2021 ou que pretendem iniciar o tratamento de operações de negociação de recebíveis de arranjos de pagamento de que trata a Resolução CMN nº 4.734, de 27 de junho de 2019; e altera a Instrução Normativa BCB nº 41, de 5 de novembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=70"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-15"
 ementa: "Estabelece o regramento do novo ciclo de testes homologatórios a ser observado por instituições financeiras, credenciadoras e subcredenciadoras e entidades registradoras que tiverem suas atividades suspensas a partir de 7 de junho de 2021 ou que pretendem iniciar o tratamento de operações de negociação de recebíveis de arranjos de pagamento de que trata a Resolução CMN nº 4.734, de 27 de junho de 2019; e altera a Instrução Normativa BCB nº 41, de 5 de novembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=70"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 70
 

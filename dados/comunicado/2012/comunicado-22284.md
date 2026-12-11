@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22284"
+id: "bcb:comunicado:22284"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22284"
 titulo: "Comunicado Nº 22.284"
-data_publicacao: "2012-04-11"
+data: "2012-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Fidis SA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22284"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Fidis SA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22284"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.284
 

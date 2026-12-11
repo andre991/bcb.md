@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27462"
+id: "bcb:comunicado:27462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27462"
 titulo: "Comunicado Nº 27.462"
-data_publicacao: "2015-03-18"
+data: "2015-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito de que trata o Requerimento nº 3, de 2015, da Câmara dos Deputados - CPI / Petrobras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-18"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito de que trata o Requerimento nº 3, de 2015, da Câmara dos Deputados - CPI / Petrobras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.462
 

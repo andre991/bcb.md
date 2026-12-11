@@ -1,15 +1,20 @@
 ---
-id: "circular-1671"
+id: "bcb:circular:1671"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1671"
 titulo: "Circular Nº 1.671"
-data_publicacao: "1990-04-17"
+data: "1990-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - EXTENSAO DO PRAZO DE RECOLHIMENTO DA CONTRIBUICAO DOS AGENTES FINANCEIROS DO SISTEMA FINANCEIRO DA HABITACAO PARA O FUNDO DE GARANTIA DOS DEPOSITOS E LETRAS IMOBILIARIAS DO PRIMEIRO TRIMESTRE DE 1990."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1671"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-17"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - EXTENSAO DO PRAZO DE RECOLHIMENTO DA CONTRIBUICAO DOS AGENTES FINANCEIROS DO SISTEMA FINANCEIRO DA HABITACAO PARA O FUNDO DE GARANTIA DOS DEPOSITOS E LETRAS IMOBILIARIAS DO PRIMEIRO TRIMESTRE DE 1990."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1671"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.671
 

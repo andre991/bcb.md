@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15055"
+id: "bcb:comunicado:15055"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15055"
 titulo: "COMUNICADO N. 015055"
-data_publicacao: "2006-11-16"
+data: "2006-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Alto Uruguai Catarinense SICOOB/SC-CREDIAUC, em trans-formação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15055"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-16"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Alto Uruguai Catarinense SICOOB/SC-CREDIAUC, em trans-formação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15055"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015055
 

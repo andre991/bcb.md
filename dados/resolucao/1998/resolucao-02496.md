@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2496"
+id: "bcb:resolucao:2496"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2496"
 titulo: "Resolução Nº 2.496"
-data_publicacao: "1998-05-07"
+data: "1998-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece limites para a realização de operações com o setor público, alterando a Resolução nº 2.461, de 26.12.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2496"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-07"
 ementa: "Estabelece limites para a realização de operações com o setor público, alterando a Resolução nº 2.461, de 26.12.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2496"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.496
 

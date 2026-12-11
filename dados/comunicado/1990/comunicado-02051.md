@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2051"
+id: "bcb:comunicado:2051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2051"
 titulo: "COMUNICADO N. 002051"
-data_publicacao: "1990-03-08"
+data: "1990-03-08"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-08"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002051
 

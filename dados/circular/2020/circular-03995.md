@@ -1,15 +1,20 @@
 ---
-id: "circular-3995"
+id: "bcb:circular:3995"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3995"
 titulo: "Circular N° 3.995"
-data_publicacao: "2020-03-24"
+data: "2020-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera, para a declaração anual referente à data-base de 31 de dezembro de 2019, e para a declaração trimestral referente à data-base de 31 de março de 2020, os prazos de que trata a Circular nº 3.624, de 6 de fevereiro de 2013, que estabelece períodos de entrega da declaração de Capitais Brasileiros no Exterior (CBE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3995"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-24"
 ementa: "Altera, para a declaração anual referente à data-base de 31 de dezembro de 2019, e para a declaração trimestral referente à data-base de 31 de março de 2020, os prazos de que trata a Circular nº 3.624, de 6 de fevereiro de 2013, que estabelece períodos de entrega da declaração de Capitais Brasileiros no Exterior (CBE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3995"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.995
 

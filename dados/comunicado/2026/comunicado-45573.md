@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45573"
+id: "bcb:comunicado:45573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45573"
 titulo: "Comunicado N° 45.573"
-data_publicacao: "2026-07-15"
+data: "2026-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/08/2026"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-15"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/08/2026"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.573
 

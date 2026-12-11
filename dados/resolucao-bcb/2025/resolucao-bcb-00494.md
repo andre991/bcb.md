@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-494"
+id: "bcb:resolucao-bcb:494"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "494"
 titulo: "Resolução BCB N° 494"
-data_publicacao: "2025-09-05"
+data: "2025-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 80, de 25 de março de 2021, que disciplina a constituição e o funcionamento das instituições de pagamento, estabelece os parâmetros para ingressar com pedidos de autorização de funcionamento por parte dessas instituições e dispõe sobre a prestação de serviços de pagamento por outras instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=494"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-05"
 ementa: "Altera a Resolução BCB nº 80, de 25 de março de 2021, que disciplina a constituição e o funcionamento das instituições de pagamento, estabelece os parâmetros para ingressar com pedidos de autorização de funcionamento por parte dessas instituições e dispõe sobre a prestação de serviços de pagamento por outras instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=494"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 494
 

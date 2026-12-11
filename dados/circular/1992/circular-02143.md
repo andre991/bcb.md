@@ -1,15 +1,20 @@
 ---
-id: "circular-2143"
+id: "bcb:circular:2143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2143"
 titulo: "Circular Nº 2.143"
-data_publicacao: "1992-03-12"
+data: "1992-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "ISENÇÃO DE RECOLHIMENTO COMPULSÓRIO SOBRE DEPÓSITOS VOLUNTÁRIOS DE COOPERATIVAS DE CRÉDITO - LEI Nº 7.730, DE 31.01.89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-12"
 ementa: "ISENÇÃO DE RECOLHIMENTO COMPULSÓRIO SOBRE DEPÓSITOS VOLUNTÁRIOS DE COOPERATIVAS DE CRÉDITO - LEI Nº 7.730, DE 31.01.89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.143
 

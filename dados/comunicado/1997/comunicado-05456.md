@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5456"
+id: "bcb:comunicado:5456"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5456"
 titulo: "COMUNICADO N. 005456"
-data_publicacao: "1997-01-17"
+data: "1997-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Finan- ceiras e Bolsas de Valores a de- cretacao da liquidacao extrajudi- cial da CAVESA ADMINISTRADORA DE CONSORCIO S/C LTDA., a nomeacao do respectivo liquidante e a in- cidencia de indisponibilidade sobre os bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5456"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-17"
 ementa: "Comunica as Instituicoes Finan- ceiras e Bolsas de Valores a de- cretacao da liquidacao extrajudi- cial da CAVESA ADMINISTRADORA DE CONSORCIO S/C LTDA., a nomeacao do respectivo liquidante e a in- cidencia de indisponibilidade sobre os bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5456"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005456
 

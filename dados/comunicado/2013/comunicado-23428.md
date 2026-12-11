@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23428"
+id: "bcb:comunicado:23428"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23428"
 titulo: "Comunicado Nº 23.428"
-data_publicacao: "2013-01-30"
+data: "2013-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23428"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-30"
 ementa: "Divulga o resultado de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23428"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.428
 

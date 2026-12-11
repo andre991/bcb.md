@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3432"
+id: "bcb:resolucao:3432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3432"
 titulo: "Resolução Nº 3.432"
-data_publicacao: "2006-12-29"
+data: "2006-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de prazo para os agricultores familiares solicitarem o financiamento de investimento para reconversão e revitalização de unidades de produção."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-29"
 ementa: "Dispõe sobre a concessão de prazo para os agricultores familiares solicitarem o financiamento de investimento para reconversão e revitalização de unidades de produção."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.432
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3290"
+id: "bcb:comunicado:3290"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3290"
 titulo: "COMUNICADO N. 003290"
-data_publicacao: "1993-04-23"
+data: "1993-04-23"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3290"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-23"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3290"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003290
 

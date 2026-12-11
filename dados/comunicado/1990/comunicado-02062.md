@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2062"
+id: "bcb:comunicado:2062"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2062"
 titulo: "COMUNICADO N. 002062"
-data_publicacao: "1990-03-23"
+data: "1990-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE RESGATE DE QUOTAS DE FUNDOS DE APLICACOES DE CURTO PRAZO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2062"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-23"
 ementa: "ESCLARECE SOBRE RESGATE DE QUOTAS DE FUNDOS DE APLICACOES DE CURTO PRAZO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2062"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002062
 

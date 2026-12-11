@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43342"
+id: "bcb:comunicado:43342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43342"
 titulo: "Comunicado N° 43.342"
-data_publicacao: "2025-06-17"
+data: "2025-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 14, 15 e 16 de junho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-17"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 14, 15 e 16 de junho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.342
 

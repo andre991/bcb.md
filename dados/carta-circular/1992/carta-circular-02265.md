@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2265"
+id: "bcb:carta-circular:2265"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2265"
 titulo: "Carta Circular Nº 2.265"
-data_publicacao: "1992-03-06"
+data: "1992-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTO ACERCA DA VEDACAO A UTILIZACAO DOS EXCESSOS DE APLICACOES DO MCR 6-2 PARA CUMPRIMENTO DE EXIGIBILIDADE DE RECURSOS DOS DEPOSITOS ESPECIAIS REMUNERADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2265"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-06"
 ementa: "PRESTA ESCLARECIMENTO ACERCA DA VEDACAO A UTILIZACAO DOS EXCESSOS DE APLICACOES DO MCR 6-2 PARA CUMPRIMENTO DE EXIGIBILIDADE DE RECURSOS DOS DEPOSITOS ESPECIAIS REMUNERADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2265"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.265
 

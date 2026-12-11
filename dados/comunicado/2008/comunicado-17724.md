@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17724"
+id: "bcb:comunicado:17724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17724"
 titulo: "COMUNICADO N. 017724"
-data_publicacao: "2008-11-24"
+data: "2008-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-24"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017724
 

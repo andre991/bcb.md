@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14452"
+id: "bcb:comunicado:14452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14452"
 titulo: "COMUNICADO N. 014452"
-data_publicacao: "2006-05-02"
+data: "2006-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-02"
 ementa: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014452
 

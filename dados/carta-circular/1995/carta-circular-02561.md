@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2561"
+id: "bcb:carta-circular:2561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2561"
 titulo: "Carta Circular Nº 2.561"
-data_publicacao: "1995-07-13"
+data: "1995-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito das informacoes requeridas pelo artigo segundo da Circular nº 2.132, de 6.2.1992, para operacoes pos-fixadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-13"
 ementa: "Esclarece a respeito das informacoes requeridas pelo artigo segundo da Circular nº 2.132, de 6.2.1992, para operacoes pos-fixadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.561
 

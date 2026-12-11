@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21085"
+id: "bcb:comunicado:21085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21085"
 titulo: "COMUNICADO N. 021085"
-data_publicacao: "2011-05-24"
+data: "2011-05-24"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-24"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021085
 

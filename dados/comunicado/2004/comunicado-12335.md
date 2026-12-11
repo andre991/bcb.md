@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12335"
+id: "bcb:comunicado:12335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12335"
 titulo: "COMUNICADO N. 012335"
-data_publicacao: "2004-07-12"
+data: "2004-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Posterga, excepcionalmente, o horário de encerramento do movimento CCR, no dia 12/07/2004, das 16:00 horas para as 18:30 horas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-12"
 ementa: "Posterga, excepcionalmente, o horário de encerramento do movimento CCR, no dia 12/07/2004, das 16:00 horas para as 18:30 horas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012335
 

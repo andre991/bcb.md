@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2285"
+id: "bcb:carta-circular:2285"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2285"
 titulo: "Carta Circular Nº 2.285"
-data_publicacao: "1992-06-15"
+data: "1992-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos específicos relativos a operações de câmbio para o mecanismo de \"depositary receipts\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2285"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-15"
 ementa: "Estabelece procedimentos específicos relativos a operações de câmbio para o mecanismo de \"depositary receipts\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2285"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.285
 

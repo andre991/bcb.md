@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4968"
+id: "bcb:comunicado:4968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4968"
 titulo: "COMUNICADO N. 004968"
-data_publicacao: "1996-01-16"
+data: "1996-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "INFORMA, AS INSTITUICOES ADMINISTRADO- RAS DE FUNDOS DE INVESTIMENTO, SOBRE A TRANSFERENCIA PARA O DEASF DAS ATIVI- DADES DE CAPTACAO, TRATAMENTO E DIVULGACAO DE INFORMACOES MENSAIS PERTINENTES A FUNDOS DE INVESTIMENTO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-16"
 ementa: "INFORMA, AS INSTITUICOES ADMINISTRADO- RAS DE FUNDOS DE INVESTIMENTO, SOBRE A TRANSFERENCIA PARA O DEASF DAS ATIVI- DADES DE CAPTACAO, TRATAMENTO E DIVULGACAO DE INFORMACOES MENSAIS PERTINENTES A FUNDOS DE INVESTIMENTO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004968
 

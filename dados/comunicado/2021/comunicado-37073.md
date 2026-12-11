@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37073"
+id: "bcb:comunicado:37073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37073"
 titulo: "Comunicado N° 37.073"
-data_publicacao: "2021-04-29"
+data: "2021-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/07/2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-29"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/07/2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.073
 

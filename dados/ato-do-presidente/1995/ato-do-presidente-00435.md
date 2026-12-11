@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-435"
+id: "bcb:ato-do-presidente:435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "435"
 titulo: "ATO-PRESI N. 000435"
-data_publicacao: "1995-12-26"
+data: "1995-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar os Srs. RAIMUNDO NONATO ALMEIDA FILHO e LEONTINO ALVES DOS SANTOS da Comissao que procede a INQUERITO nas empresas BANCO ECONOMICO S.A. (CGC n. 15.124.464/0001-87) e ECO- NOMICO S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 45.022.548/0001-70), ambas sob intervencao e com sede em Salvador (BA);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-26"
 ementa: "I - dispensar os Srs. RAIMUNDO NONATO ALMEIDA FILHO e LEONTINO ALVES DOS SANTOS da Comissao que procede a INQUERITO nas empresas BANCO ECONOMICO S.A. (CGC n. 15.124.464/0001-87) e ECO- NOMICO S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 45.022.548/0001-70), ambas sob intervencao e com sede em Salvador (BA);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000435
 

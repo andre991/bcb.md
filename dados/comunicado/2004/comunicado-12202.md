@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12202"
+id: "bcb:comunicado:12202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12202"
 titulo: "COMUNICADO N. 012202"
-data_publicacao: "2004-05-28"
+data: "2004-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa Itaquiense de Crédito Rural"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa Itaquiense de Crédito Rural"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012202
 

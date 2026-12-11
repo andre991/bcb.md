@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2902"
+id: "bcb:carta-circular:2902"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2902"
 titulo: "Carta Circular Nº 2.902"
-data_publicacao: "2000-03-23"
+data: "2000-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Cooperativas centrais de credito - Remessa de informacoes ao Banco Central do Brasil a respeito das cooperativas singulares filiadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2902"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-23"
 ementa: "Cooperativas centrais de credito - Remessa de informacoes ao Banco Central do Brasil a respeito das cooperativas singulares filiadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2902"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.902
 

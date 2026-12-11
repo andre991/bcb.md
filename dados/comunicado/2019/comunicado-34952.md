@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34952"
+id: "bcb:comunicado:34952"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34952"
 titulo: "Comunicado N° 34.952"
-data_publicacao: "2019-12-20"
+data: "2019-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34952"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-20"
 ementa: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34952"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.952
 

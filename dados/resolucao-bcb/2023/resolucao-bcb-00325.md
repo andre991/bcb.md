@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-325"
+id: "bcb:resolucao-bcb:325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "325"
 titulo: "Resolução BCB N° 325"
-data_publicacao: "2023-06-14"
+data: "2023-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 100, de 2 de junho de 2021, que consolida os procedimentos para a remessa de informações diárias referentes ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial e às parcelas relativas ao risco de mercado dos ativos ponderados pelo risco (RWA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-14"
 ementa: "Altera a Resolução BCB nº 100, de 2 de junho de 2021, que consolida os procedimentos para a remessa de informações diárias referentes ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial e às parcelas relativas ao risco de mercado dos ativos ponderados pelo risco (RWA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 325
 

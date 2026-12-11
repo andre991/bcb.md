@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4960"
+id: "bcb:resolucao-cmn:4960"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4960"
 titulo: "Resolução CMN N° 4.960"
-data_publicacao: "2021-10-21"
+data: "2021-10-21"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define critérios, condições, prazos e remuneração das instituições financeiras nos financiamentos concedidos ao amparo de recursos do Fundo de Desenvolvimento da Amazônia (FDA), do Fundo de Desenvolvimento do Nordeste (FDNE) e do Fundo de Desenvolvimento do Centro-Oeste (FDCO), inclusive aqueles passíveis de subvenção econômica pela União."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4960"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-21"
 ementa: "Define critérios, condições, prazos e remuneração das instituições financeiras nos financiamentos concedidos ao amparo de recursos do Fundo de Desenvolvimento da Amazônia (FDA), do Fundo de Desenvolvimento do Nordeste (FDNE) e do Fundo de Desenvolvimento do Centro-Oeste (FDCO), inclusive aqueles passíveis de subvenção econômica pela União."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4960"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.960
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21778"
+id: "bcb:comunicado:21778"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21778"
 titulo: "COMUNICADO N. 021778"
-data_publicacao: "2011-12-12"
+data: "2011-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Pine S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21778"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Pine S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21778"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021778
 

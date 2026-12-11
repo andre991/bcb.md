@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2567"
+id: "bcb:carta-circular:2567"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2567"
 titulo: "Carta Circular Nº 2.567"
-data_publicacao: "1995-08-11"
+data: "1995-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga codigos de classificacao das operacoes de cambio em face do disposto no Decreto n. 1.591, de 10.08.95 e na Portaria n. 202, 10.08.95, do Ministro de Estado da Fazenda."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2567"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-11"
 ementa: "Divulga codigos de classificacao das operacoes de cambio em face do disposto no Decreto n. 1.591, de 10.08.95 e na Portaria n. 202, 10.08.95, do Ministro de Estado da Fazenda."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2567"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.567
 

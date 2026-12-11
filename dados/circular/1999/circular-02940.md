@@ -1,15 +1,20 @@
 ---
-id: "circular-2940"
+id: "bcb:circular:2940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2940"
 titulo: "Circular Nº 2.940"
-data_publicacao: "1999-10-14"
+data: "1999-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Reduz a alíquota do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo de reaplicação automática, de que trata a Circular nº 2.586, de 30 de junho de 1995."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-14"
 ementa: "Reduz a alíquota do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo de reaplicação automática, de que trata a Circular nº 2.586, de 30 de junho de 1995."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.940
 

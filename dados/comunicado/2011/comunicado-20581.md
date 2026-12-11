@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20581"
+id: "bcb:comunicado:20581"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20581"
 titulo: "COMUNICADO N. 020581"
-data_publicacao: "2011-02-08"
+data: "2011-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Caixa Estadual S.A. - Agência de Fomento/RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20581"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Caixa Estadual S.A. - Agência de Fomento/RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20581"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020581
 

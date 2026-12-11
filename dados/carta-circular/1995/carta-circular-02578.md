@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2578"
+id: "bcb:carta-circular:2578"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2578"
 titulo: "Carta Circular Nº 2.578"
-data_publicacao: "1995-09-08"
+data: "1995-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga codigos de classificacao das operacoes de cambio em face do disposto no Decreto n. 1.591, de 10.08.95 e na Portaria n. 202, de 10.08.95, do Ministro de Estado da Fazenda."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2578"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-08"
 ementa: "Divulga codigos de classificacao das operacoes de cambio em face do disposto no Decreto n. 1.591, de 10.08.95 e na Portaria n. 202, de 10.08.95, do Ministro de Estado da Fazenda."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2578"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.578
 

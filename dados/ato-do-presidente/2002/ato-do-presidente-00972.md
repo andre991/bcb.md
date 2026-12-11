@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-972"
+id: "bcb:ato-do-presidente:972"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "972"
 titulo: "ATO-PRESI N. 000972"
-data_publicacao: "2002-07-09"
+data: "2002-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 680, de 21.05.97, publicado no Diário Oficial da União de 22.05.97, a SEQUEVEL ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 77.107.100/0001-46), com sede em Araçatuba (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=972"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-09"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 680, de 21.05.97, publicado no Diário Oficial da União de 22.05.97, a SEQUEVEL ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 77.107.100/0001-46), com sede em Araçatuba (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=972"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000972
 

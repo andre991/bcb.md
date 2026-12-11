@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6421"
+id: "bcb:comunicado:6421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6421"
 titulo: "COMUNICADO N. 006421"
-data_publicacao: "1998-10-15"
+data: "1998-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 14 de outubro de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-15"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 14 de outubro de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006421
 

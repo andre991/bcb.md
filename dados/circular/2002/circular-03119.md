@@ -1,15 +1,20 @@
 ---
-id: "circular-3119"
+id: "bcb:circular:3119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3119"
 titulo: "Circular Nº 3.119"
-data_publicacao: "2002-04-18"
+data: "2002-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 2º da Circular nº 2.900, de 24 de junho de 1999, que estabelece período de vigência da meta para a Taxa Selic, seu eventual viés e aprova o novo Regulamento do Comitê de Política Monetária (Copom)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-18"
 ementa: "Altera o art. 2º da Circular nº 2.900, de 24 de junho de 1999, que estabelece período de vigência da meta para a Taxa Selic, seu eventual viés e aprova o novo Regulamento do Comitê de Política Monetária (Copom)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.119
 

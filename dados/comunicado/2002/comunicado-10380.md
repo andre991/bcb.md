@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10380"
+id: "bcb:comunicado:10380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10380"
 titulo: "COMUNICADO N. 010380"
-data_publicacao: "2002-11-06"
+data: "2002-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores solicitação de autoridade judiciária referente a levantamento de indisponibilidade de bens de controladores e/ou ex- administradores do Banco São Jorge S.A. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-06"
 ementa: "Transmite às instituições financeiras e bolsas de valores solicitação de autoridade judiciária referente a levantamento de indisponibilidade de bens de controladores e/ou ex- administradores do Banco São Jorge S.A. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010380
 

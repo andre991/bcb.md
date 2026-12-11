@@ -1,15 +1,20 @@
 ---
-id: "circular-3414"
+id: "bcb:circular:3414"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3414"
 titulo: "Circular Nº 3.414"
-data_publicacao: "2008-10-15"
+data: "2008-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 3º da Circular nº 3.411, de 13 de outubro de 2008, que trata de recolhimento compulsório e encaixe obrigatório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3414"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-15"
 ementa: "Altera o art. 3º da Circular nº 3.411, de 13 de outubro de 2008, que trata de recolhimento compulsório e encaixe obrigatório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3414"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.414
 

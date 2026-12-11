@@ -1,15 +1,20 @@
 ---
-id: "circular-1073"
+id: "bcb:circular:1073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1073"
 titulo: "Circular Nº 1.073"
-data_publicacao: "1986-09-30"
+data: "1986-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO NACIONAL DA HABITACAO (BNH) - SOCIEDADES DE CREDITO IMOBILIARIO. PRORROGACAO DE PRAZO PARA A CONTABILIZACAO DOS EFEITOS DOS AJUSTES DE CONVERSAO MONETARIA E DOS REAJUSTES \"PRO RATA\" DAS OPERACOES ATIVAS E PASSIVAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-30"
 ementa: "BANCO NACIONAL DA HABITACAO (BNH) - SOCIEDADES DE CREDITO IMOBILIARIO. PRORROGACAO DE PRAZO PARA A CONTABILIZACAO DOS EFEITOS DOS AJUSTES DE CONVERSAO MONETARIA E DOS REAJUSTES \"PRO RATA\" DAS OPERACOES ATIVAS E PASSIVAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.073
 

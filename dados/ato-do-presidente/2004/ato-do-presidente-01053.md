@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1053"
+id: "bcb:ato-do-presidente:1053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1053"
 titulo: "ATO-PRESI N. 001053"
-data_publicacao: "2004-02-19"
+data: "2004-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 983, de 01.08.2002, publicado no Diário Oficial da União de 02.08.2002, a ASSOREDE ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 55.757.587/0001-70), com sede em Araçatuba (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-19"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 983, de 01.08.2002, publicado no Diário Oficial da União de 02.08.2002, a ASSOREDE ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 55.757.587/0001-70), com sede em Araçatuba (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001053
 

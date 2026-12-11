@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3523"
+id: "bcb:resolucao:3523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3523"
 titulo: "Resolução Nº 3.523"
-data_publicacao: "2007-12-20"
+data: "2007-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Complementa disposições das Resoluções nº 3.496 e 3.497, ambas de 30 de agosto de 2007, para fins de concessão de bônus de adimplência sobre as parcelas com vencimento em 2007 de financiamentos rurais, e concede novo prazo para pagamento de prestações de investimento rural com vencimento em 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-20"
 ementa: "Complementa disposições das Resoluções nº 3.496 e 3.497, ambas de 30 de agosto de 2007, para fins de concessão de bônus de adimplência sobre as parcelas com vencimento em 2007 de financiamentos rurais, e concede novo prazo para pagamento de prestações de investimento rural com vencimento em 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.523
 

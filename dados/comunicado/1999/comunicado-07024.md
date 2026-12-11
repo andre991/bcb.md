@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7024"
+id: "bcb:comunicado:7024"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7024"
 titulo: "COMUNICADO N. 007024"
-data_publicacao: "1999-10-29"
+data: "1999-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Transcreve normativo do Banco Central da Republica Argentina - BCRA, que altera procedimentos dos bancos daquele pais em relacao a operacoes cursadas sob o Convenio de Pagamentos e Creditos Reciprocos _ CCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7024"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-29"
 ementa: "Transcreve normativo do Banco Central da Republica Argentina - BCRA, que altera procedimentos dos bancos daquele pais em relacao a operacoes cursadas sob o Convenio de Pagamentos e Creditos Reciprocos _ CCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7024"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007024
 

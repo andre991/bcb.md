@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-322"
+id: "bcb:resolucao-bcb:322"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "322"
 titulo: "Resolução BCB N° 322"
-data_publicacao: "2023-06-07"
+data: "2023-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Regulamento do Comitê Estratégico de Gestão de Pessoas (CGP) no âmbito do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=322"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-07"
 ementa: "Institui o Regulamento do Comitê Estratégico de Gestão de Pessoas (CGP) no âmbito do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=322"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 322
 

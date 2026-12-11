@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7308"
+id: "bcb:comunicado:7308"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7308"
 titulo: "COMUNICADO N. 007308"
-data_publicacao: "2000-02-23"
+data: "2000-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Disponibilizacao de relatorios,na forma da Resolucao n. 2.653/99, alterada pela Resolucao n. 2.668/99."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7308"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-23"
 ementa: "Disponibilizacao de relatorios,na forma da Resolucao n. 2.653/99, alterada pela Resolucao n. 2.668/99."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7308"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007308
 

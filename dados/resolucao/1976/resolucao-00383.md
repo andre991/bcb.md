@@ -1,15 +1,20 @@
 ---
-id: "resolucao-383"
+id: "bcb:resolucao:383"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "383"
 titulo: "Resolução Nº 383"
-data_publicacao: "1976-07-21"
+data: "1976-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTO DE BENS DE CONSUMO DURAVEIS - ESTABELECIMENTO DE PRAZOS MAXIMOS PARA AS OPERACOES DE FINANCIAMENTO PRATICADAS PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - FIXACAO DO PERCENTUAL MAXIMO QUE PODE SER FINANCIADO, SOB GARANTIA DE ALIENACAO FIDUCIARIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=383"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-07-21"
 ementa: "FINANCIAMENTO DE BENS DE CONSUMO DURAVEIS - ESTABELECIMENTO DE PRAZOS MAXIMOS PARA AS OPERACOES DE FINANCIAMENTO PRATICADAS PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - FIXACAO DO PERCENTUAL MAXIMO QUE PODE SER FINANCIADO, SOB GARANTIA DE ALIENACAO FIDUCIARIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=383"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 383
 

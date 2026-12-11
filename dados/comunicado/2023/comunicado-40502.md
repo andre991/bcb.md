@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40502"
+id: "bcb:comunicado:40502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40502"
 titulo: "Comunicado N° 40.502"
-data_publicacao: "2023-08-07"
+data: "2023-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações relativas ao pedido de cancelamento da autorização para funcionamento da BRKB Distribuidora de Títulos e Valores Mobiliários S.A. - PE 242269"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-07"
 ementa: "Divulga informações relativas ao pedido de cancelamento da autorização para funcionamento da BRKB Distribuidora de Títulos e Valores Mobiliários S.A. - PE 242269"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.502
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40131"
+id: "bcb:comunicado:40131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40131"
 titulo: "Comunicado N° 40.131"
-data_publicacao: "2023-05-05"
+data: "2023-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para prestação de serviço de pagamento na modalidade Emissor de moeda eletrônica da RCCL Instituição de Pagamento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-05"
 ementa: "Divulga pedido de cancelamento da autorização para prestação de serviço de pagamento na modalidade Emissor de moeda eletrônica da RCCL Instituição de Pagamento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.131
 

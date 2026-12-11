@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4"
+id: "bcb:resolucao:4"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4"
 titulo: "Resolução Nº 4"
-data_publicacao: "1965-07-21"
+data: "1965-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "MANUTENCAO DE CONTAS E SALDOS DE INSTITUTOS DE APOSENTADORIA E PENSOES EM BANCOS NACIONAIS, QUE A JUIZO DO BANCO CENTRAL DEVAM SUPLEMENTAR A ATUACAO DO BANCO DO BRASIL S/A NA PRESTACAO DE SERVICOS BANCARIOS DE INTERESSE DOS REFERIDOS INSTITUTOS - REQUISITOS EXIGIDOS DAS INSTITUICOES FINANCEIRAS QUE VIEREM A PARTICIPAR DA PRESTACAO DE SERVICOS. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-07-21"
 ementa: "MANUTENCAO DE CONTAS E SALDOS DE INSTITUTOS DE APOSENTADORIA E PENSOES EM BANCOS NACIONAIS, QUE A JUIZO DO BANCO CENTRAL DEVAM SUPLEMENTAR A ATUACAO DO BANCO DO BRASIL S/A NA PRESTACAO DE SERVICOS BANCARIOS DE INTERESSE DOS REFERIDOS INSTITUTOS - REQUISITOS EXIGIDOS DAS INSTITUICOES FINANCEIRAS QUE VIEREM A PARTICIPAR DA PRESTACAO DE SERVICOS. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4
 

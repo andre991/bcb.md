@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42299"
+id: "bcb:comunicado:42299"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42299"
 titulo: "Comunicado N° 42.299"
-data_publicacao: "2024-10-18"
+data: "2024-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42299"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-18"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42299"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.299
 

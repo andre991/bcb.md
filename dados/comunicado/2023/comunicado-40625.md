@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40625"
+id: "bcb:comunicado:40625"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40625"
 titulo: "Comunicado N° 40.625"
-data_publicacao: "2023-09-04"
+data: "2023-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40625"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-04"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40625"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.625
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12828"
+id: "bcb:comunicado:12828"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12828"
 titulo: "COMUNICADO N. 012828"
-data_publicacao: "2004-12-30"
+data: "2004-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco JP Morgan S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12828"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-30"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco JP Morgan S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12828"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012828
 

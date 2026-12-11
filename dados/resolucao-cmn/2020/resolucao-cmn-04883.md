@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4883"
+id: "bcb:resolucao-cmn:4883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4883"
 titulo: "Resolução CMN N° 4.883"
-data_publicacao: "2020-12-23"
+data: "2020-12-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a consolidação dos dispositivos inseridos nos Capítulos 1, 2 e 3 do Manual de Crédito Rural (MCR), acerca de princípios, conceitos básicos e operação aplicáveis ao crédito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-23"
 ementa: "Dispõe sobre a consolidação dos dispositivos inseridos nos Capítulos 1, 2 e 3 do Manual de Crédito Rural (MCR), acerca de princípios, conceitos básicos e operação aplicáveis ao crédito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.883
 

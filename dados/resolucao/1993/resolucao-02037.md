@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2037"
+id: "bcb:resolucao:2037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2037"
 titulo: "Resolução Nº 2.037"
-data_publicacao: "1993-12-22"
+data: "1993-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo para consolidação de financiamentos de crédito rural concedidos a produtores de arroz irrigado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-22"
 ementa: "Altera o prazo para consolidação de financiamentos de crédito rural concedidos a produtores de arroz irrigado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.037
 

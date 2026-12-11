@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3022"
+id: "bcb:resolucao:3022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3022"
 titulo: "Resolução Nº 3.022"
-data_publicacao: "2002-09-19"
+data: "2002-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a emissão de certificados de depósitos em garantia, relativos a títulos cambiais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-19"
 ementa: "Dispõe sobre a emissão de certificados de depósitos em garantia, relativos a títulos cambiais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.022
 

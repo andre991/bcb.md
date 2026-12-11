@@ -1,15 +1,20 @@
 ---
-id: "circular-2341"
+id: "bcb:circular:2341"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2341"
 titulo: "Circular Nº 2.341"
-data_publicacao: "1993-07-15"
+data: "1993-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CONDIÇÕES PARA A CONTRATAÇÃO E LIQUIDAÇÃO DE OPERAÇÕES DE CÂMBIO DESTINADAS AO PAGAMENTO DE IMPORTAÇÕES BRASILEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2341"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-15"
 ementa: "ESTABELECE CONDIÇÕES PARA A CONTRATAÇÃO E LIQUIDAÇÃO DE OPERAÇÕES DE CÂMBIO DESTINADAS AO PAGAMENTO DE IMPORTAÇÕES BRASILEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2341"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.341
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25770"
+id: "bcb:comunicado:25770"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25770"
 titulo: "Comunicado Nº 25.770"
-data_publicacao: "2014-05-05"
+data: "2014-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de nova versão do Manual de Acesso ao STR via Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25770"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-05"
 ementa: "Comunica a publicação de nova versão do Manual de Acesso ao STR via Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25770"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.770
 

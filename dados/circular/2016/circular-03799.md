@@ -1,15 +1,20 @@
 ---
-id: "circular-3799"
+id: "bcb:circular:3799"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3799"
 titulo: "Circular N° 3.799"
-data_publicacao: "2016-06-28"
+data: "2016-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os requisitos para a definição do escopo da atividade de auditoria cooperativa e para a elaboração dos relatórios de auditoria de que trata a Resolução nº 4.454, de 17 de dezembro de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3799"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-28"
 ementa: "Estabelece os requisitos para a definição do escopo da atividade de auditoria cooperativa e para a elaboração dos relatórios de auditoria de que trata a Resolução nº 4.454, de 17 de dezembro de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3799"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.799
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-521"
+id: "bcb:instrucao-normativa-bcb:521"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "521"
 titulo: "Instrução Normativa BCB N° 521"
-data_publicacao: "2024-09-11"
+data: "2024-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 3.853, de 19 de dezembro de 2017, que detalha as rubricas contábeis a serem utilizadas no cálculo da parcela dos ativos ponderados pelo risco na forma simplificada referentes às exposições ao risco de crédito sujeitas à apuração do requerimento mínimo de capital mediante abordagem padronizada simplificada (RWARCSimp)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=521"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-11"
 ementa: "Altera a Carta Circular nº 3.853, de 19 de dezembro de 2017, que detalha as rubricas contábeis a serem utilizadas no cálculo da parcela dos ativos ponderados pelo risco na forma simplificada referentes às exposições ao risco de crédito sujeitas à apuração do requerimento mínimo de capital mediante abordagem padronizada simplificada (RWARCSimp)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=521"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 521
 

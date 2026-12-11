@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4669"
+id: "bcb:resolucao:4669"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4669"
 titulo: "Resolução N° 4.669"
-data_publicacao: "2018-06-06"
+data: "2018-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera regras sobre o período de cálculo dos Recursos Obrigatórios e da Poupança Rural, a dedução, a faixa de isenção da exigibilidade, o percentual de direcionamento e a utilização, em operações destinadas a investimentos agropecuários, dos Recursos Obrigatórios, a obrigatoriedade de aplicação em crédito rural dos recursos de direcionamentos recolhidos e transferidos às instituições financeiras e fixa a taxa máxima de juros aplicável a operações financiadas com recursos do subdirecionamento da Letra de Crédito do Agronegócio (LCA)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4669"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-06"
 ementa: "Altera regras sobre o período de cálculo dos Recursos Obrigatórios e da Poupança Rural, a dedução, a faixa de isenção da exigibilidade, o percentual de direcionamento e a utilização, em operações destinadas a investimentos agropecuários, dos Recursos Obrigatórios, a obrigatoriedade de aplicação em crédito rural dos recursos de direcionamentos recolhidos e transferidos às instituições financeiras e fixa a taxa máxima de juros aplicável a operações financiadas com recursos do subdirecionamento da Letra de Crédito do Agronegócio (LCA)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4669"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.669
 

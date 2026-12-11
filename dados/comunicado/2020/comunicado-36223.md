@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36223"
+id: "bcb:comunicado:36223"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36223"
 titulo: "Comunicado N° 36.223"
-data_publicacao: "2020-09-30"
+data: "2020-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em outubro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36223"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-30"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em outubro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36223"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.223
 

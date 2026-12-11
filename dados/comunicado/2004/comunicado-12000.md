@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12000"
+id: "bcb:comunicado:12000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12000"
 titulo: "COMUNICADO N. 012000"
-data_publicacao: "2004-03-26"
+data: "2004-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no BankBoston Banco Múltiplo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no BankBoston Banco Múltiplo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012000
 

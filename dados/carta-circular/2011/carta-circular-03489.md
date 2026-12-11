@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3489"
+id: "bcb:carta-circular:3489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3489"
 titulo: "Carta Circular Nº 3.489"
-data_publicacao: "2011-02-25"
+data: "2011-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera prazos estabelecidos nas Cartas-Circulares nº 3.486 e nº 3.487, de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-25"
 ementa: "Altera prazos estabelecidos nas Cartas-Circulares nº 3.486 e nº 3.487, de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.489
 

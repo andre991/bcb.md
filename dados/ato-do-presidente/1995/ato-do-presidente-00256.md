@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-256"
+id: "bcb:ato-do-presidente:256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "256"
 titulo: "ATO-PRESI N. 000256"
-data_publicacao: "1995-04-12"
+data: "1995-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO AGRIMISA S.A. (CGC n. 24.986.770/0001-13), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-12"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO AGRIMISA S.A. (CGC n. 24.986.770/0001-13), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000256
 

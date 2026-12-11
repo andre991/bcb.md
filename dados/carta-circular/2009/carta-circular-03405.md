@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3405"
+id: "bcb:carta-circular:3405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3405"
 titulo: "Carta Circular Nº 3.405"
-data_publicacao: "2009-07-08"
+data: "2009-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para credenciamento no Sistema de Controle de Atividades Financeiras (Siscoaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-08"
 ementa: "Divulga instruções para credenciamento no Sistema de Controle de Atividades Financeiras (Siscoaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.405
 

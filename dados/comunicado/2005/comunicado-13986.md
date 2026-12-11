@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13986"
+id: "bcb:comunicado:13986"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13986"
 titulo: "COMUNICADO N. 013986"
-data_publicacao: "2005-12-20"
+data: "2005-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13986"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-20"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13986"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013986
 

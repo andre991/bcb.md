@@ -1,15 +1,20 @@
 ---
-id: "circular-143"
+id: "bcb:circular:143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "143"
 titulo: "Circular Nº 143"
-data_publicacao: "1970-08-31"
+data: "1970-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - AUTORIZACAO PARA AS INSTITUICOES FINANCEIRAS REALIZAREM OPERACOES DE PRE-COMERCIALIZACAO ISOLADA DE CAFE E COMERCIALIZACAO DE CANA-DE-ACUCAR ATE O LIMITE DE 10% DE SUAS EXIGIBILIDADES, SEGUNDO A69, DE 22/09/67 - CONDICOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-08-31"
 ementa: "CREDITO RURAL - AUTORIZACAO PARA AS INSTITUICOES FINANCEIRAS REALIZAREM OPERACOES DE PRE-COMERCIALIZACAO ISOLADA DE CAFE E COMERCIALIZACAO DE CANA-DE-ACUCAR ATE O LIMITE DE 10% DE SUAS EXIGIBILIDADES, SEGUNDO A69, DE 22/09/67 - CONDICOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 143
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1372"
+id: "bcb:carta-circular:1372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1372"
 titulo: "Carta Circular Nº 1.372"
-data_publicacao: "1986-03-10"
+data: "1986-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA QUE OS RECOLHIMENTOS COMPULSORIOS SOBRE DEPOSITOS A VISTA E SOB AVISO DOS BANCOS COMERCIAIS E O ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA, MOVIMENTAVEIS POR CHEQUE DAS CAIXAS ECONOMICAS, SERAO RECEBIDOS PELO SEU RESPECTIVO VALOR NOMINAL AJUSTADO E MANTIDOS EM CUSTODIA VINCULADA NO SELIQ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-03-10"
 ementa: "COMUNICA QUE OS RECOLHIMENTOS COMPULSORIOS SOBRE DEPOSITOS A VISTA E SOB AVISO DOS BANCOS COMERCIAIS E O ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA, MOVIMENTAVEIS POR CHEQUE DAS CAIXAS ECONOMICAS, SERAO RECEBIDOS PELO SEU RESPECTIVO VALOR NOMINAL AJUSTADO E MANTIDOS EM CUSTODIA VINCULADA NO SELIQ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.372
 

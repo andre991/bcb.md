@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-537"
+id: "bcb:ato-de-diretor:537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "537"
 titulo: "Ato de Diretor Nº 537"
-data_publicacao: "2014-12-08"
+data: "2014-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Banco Simples S.A. - em Liquidação Extrajudicial - Arquivamento dos autos do inquérito administrativo instaurado em decorrência da decretação do regime de liquidação extrajudicial"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-08"
 ementa: "Banco Simples S.A. - em Liquidação Extrajudicial - Arquivamento dos autos do inquérito administrativo instaurado em decorrência da decretação do regime de liquidação extrajudicial"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 537
 

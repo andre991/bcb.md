@@ -1,15 +1,20 @@
 ---
-id: "circular-1056"
+id: "bcb:circular:1056"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1056"
 titulo: "Circular Nº 1.056"
-data_publicacao: "1986-08-11"
+data: "1986-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE CAPITAIS - FUNDOS MUTUOS DE ACOES - LIMITE PARA APLICACAO EM ACOES - FORMA DE ADAPTACAO - MODIFICACAO - REDUZ DE 75% PARA 30% A OBRIGATORIEDADE DE APLICACAO EM TITULOS FEDERAIS (OTN LTN LBC) DE RECURSOS INGRESSADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1056"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-08-11"
 ementa: "MERCADO DE CAPITAIS - FUNDOS MUTUOS DE ACOES - LIMITE PARA APLICACAO EM ACOES - FORMA DE ADAPTACAO - MODIFICACAO - REDUZ DE 75% PARA 30% A OBRIGATORIEDADE DE APLICACAO EM TITULOS FEDERAIS (OTN LTN LBC) DE RECURSOS INGRESSADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1056"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.056
 

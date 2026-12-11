@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3053"
+id: "bcb:resolucao:3053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3053"
 titulo: "Resolução Nº 3.053"
-data_publicacao: "2002-12-03"
+data: "2002-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende a contratação de operações ao amparo da linha de crédito destinada ao financiamento de estocagem de álcool etílico combustível, de que trata a Resolução 3.025, de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-03"
 ementa: "Suspende a contratação de operações ao amparo da linha de crédito destinada ao financiamento de estocagem de álcool etílico combustível, de que trata a Resolução 3.025, de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.053
 

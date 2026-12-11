@@ -1,15 +1,20 @@
 ---
-id: "circular-1787"
+id: "bcb:circular:1787"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1787"
 titulo: "Circular Nº 1.787"
-data_publicacao: "1990-07-30"
+data: "1990-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA E SOB AVISO - SUBSTITUICAO DE DEMONSTRATIVO - DEFINICAO DE PENALIDADE QUE ACARRETARA A PERDA DA PRERROGATIVA DE UTILIZACAO DE PARTE DOS RECURSOS DA RUBRICA \"CAIXA\" NA COMPOSICAO DAS EXIGIBILIDADES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1787"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-30"
 ementa: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA E SOB AVISO - SUBSTITUICAO DE DEMONSTRATIVO - DEFINICAO DE PENALIDADE QUE ACARRETARA A PERDA DA PRERROGATIVA DE UTILIZACAO DE PARTE DOS RECURSOS DA RUBRICA \"CAIXA\" NA COMPOSICAO DAS EXIGIBILIDADES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1787"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.787
 

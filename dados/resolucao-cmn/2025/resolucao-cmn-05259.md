@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5259"
+id: "bcb:resolucao-cmn:5259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5259"
 titulo: "Resolução CMN N° 5.259"
-data_publicacao: "2025-10-23"
+data: "2025-10-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Consolida os critérios gerais para a elaboração do Balancete Combinado do Sistema Cooperativo e das Demonstrações Combinadas do Sistema Cooperativo, a remessa do Balancete Combinado do Sistema Cooperativo e a divulgação das Demonstrações Combinadas do Sistema Cooperativo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-23"
 ementa: "Consolida os critérios gerais para a elaboração do Balancete Combinado do Sistema Cooperativo e das Demonstrações Combinadas do Sistema Cooperativo, a remessa do Balancete Combinado do Sistema Cooperativo e a divulgação das Demonstrações Combinadas do Sistema Cooperativo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.259
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3622"
+id: "bcb:circular:3622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3622"
 titulo: "Circular Nº 3.622"
-data_publicacao: "2012-12-27"
+data: "2012-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o cumprimento da exigibilidade de recolhimento compulsório sobre recursos à vista de que trata a Circular nº 3.274, de 10 de fevereiro de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-27"
 ementa: "Dispõe sobre o cumprimento da exigibilidade de recolhimento compulsório sobre recursos à vista de que trata a Circular nº 3.274, de 10 de fevereiro de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.622
 

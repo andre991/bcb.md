@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9958"
+id: "bcb:comunicado:9958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9958"
 titulo: "COMUNICADO N. 009958"
-data_publicacao: "2002-08-26"
+data: "2002-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda de moeda estrangeira no mercado interbancário de câmbio, vinculado à concessão de adiantamentos sobre contratos de câmbio de exportação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-26"
 ementa: "Divulga a realização de leilão de venda de moeda estrangeira no mercado interbancário de câmbio, vinculado à concessão de adiantamentos sobre contratos de câmbio de exportação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009958
 

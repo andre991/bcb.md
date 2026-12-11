@@ -1,15 +1,20 @@
 ---
-id: "resolucao-492"
+id: "bcb:resolucao:492"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "492"
 titulo: "Resolução Nº 492"
-data_publicacao: "1978-09-14"
+data: "1978-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NOVA BASE DE CALCULO PARA O AJUSTAMENTO DE CAPITAL MINIMO DE BANCO COMERCIAL SEDIADO EM MUNICIPIO QUE NAO O DE CAPITAL DO ESTADO - REVISAO DE CRITERIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=492"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-09-14"
 ementa: "ESTABELECE NOVA BASE DE CALCULO PARA O AJUSTAMENTO DE CAPITAL MINIMO DE BANCO COMERCIAL SEDIADO EM MUNICIPIO QUE NAO O DE CAPITAL DO ESTADO - REVISAO DE CRITERIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=492"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 492
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28999"
+id: "bcb:comunicado:28999"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28999"
 titulo: "Comunicado N° 28.999"
-data_publicacao: "2016-01-14"
+data: "2016-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Get Money Corretora de Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28999"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-14"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Get Money Corretora de Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28999"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.999
 

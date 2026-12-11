@@ -1,15 +1,20 @@
 ---
-id: "circular-1374"
+id: "bcb:circular:1374"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1374"
 titulo: "Circular Nº 1.374"
-data_publicacao: "1988-11-03"
+data: "1988-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "RECEBIMENTO DE CONTAS PAGAS EM DINHEIRO A FAVOR DE CORRENTIISTAS DE BANCOS COMERCIAIS - DETERMINA QUE NOS RECEBIMENTOS DE CONTAS DE SERVICOS PUBLICOS OU ENTES PRIVADOS, RESPALDADOS EM CONVENIOO ESPECIFICO, EM MOEDA CORRENTE NAO CABE DISCRIMINACAO ENTRE DEVEDORES CLIENTES E NAO-CLIENTES DA INSTITUICAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1374"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-03"
 ementa: "RECEBIMENTO DE CONTAS PAGAS EM DINHEIRO A FAVOR DE CORRENTIISTAS DE BANCOS COMERCIAIS - DETERMINA QUE NOS RECEBIMENTOS DE CONTAS DE SERVICOS PUBLICOS OU ENTES PRIVADOS, RESPALDADOS EM CONVENIOO ESPECIFICO, EM MOEDA CORRENTE NAO CABE DISCRIMINACAO ENTRE DEVEDORES CLIENTES E NAO-CLIENTES DA INSTITUICAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1374"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.374
 

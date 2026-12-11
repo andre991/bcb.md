@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22749"
+id: "bcb:comunicado:22749"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22749"
 titulo: "Comunicado Nº 22.749"
-data_publicacao: "2012-07-20"
+data: "2012-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Campos Novos -SICOOB Credicampos SC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22749"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Campos Novos -SICOOB Credicampos SC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22749"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.749
 

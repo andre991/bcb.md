@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19790"
+id: "bcb:comunicado:19790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19790"
 titulo: "COMUNICADO N. 019790"
-data_publicacao: "2010-06-08"
+data: "2010-06-08"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-08"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019790
 

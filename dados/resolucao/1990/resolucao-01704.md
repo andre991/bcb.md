@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1704"
+id: "bcb:resolucao:1704"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1704"
 titulo: "Resolução Nº 1.704"
-data_publicacao: "1990-04-27"
+data: "1990-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A LIBERAÇÃO DE DEPÓSITOS CONSTITUÍDOS SOB AS DISPOSIÇÕES DA RESOLUÇÃO Nº 1662, DE 16.11.89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1704"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-27"
 ementa: "DISPÕE SOBRE A LIBERAÇÃO DE DEPÓSITOS CONSTITUÍDOS SOB AS DISPOSIÇÕES DA RESOLUÇÃO Nº 1662, DE 16.11.89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1704"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.704
 

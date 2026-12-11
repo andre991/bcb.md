@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2949"
+id: "bcb:carta-circular:2949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2949"
 titulo: "Carta Circular Nº 2.949"
-data_publicacao: "2000-12-27"
+data: "2000-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Cria titulos contabeis no COSIF e inclui titulo no CONEF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-27"
 ementa: "Cria titulos contabeis no COSIF e inclui titulo no CONEF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.949
 

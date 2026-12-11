@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2607"
+id: "bcb:comunicado:2607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2607"
 titulo: "COMUNICADO N. 002607"
-data_publicacao: "1991-11-29"
+data: "1991-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 02 E 03 DE DE- ZEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-29"
 ementa: "FIXA A TRD PARA OS DIAS 02 E 03 DE DE- ZEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002607
 

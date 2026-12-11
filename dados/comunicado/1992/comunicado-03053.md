@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3053"
+id: "bcb:comunicado:3053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3053"
 titulo: "COMUNICADO N. 003053"
-data_publicacao: "1992-10-15"
+data: "1992-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE RELATIVAMENTE AOS CONTRATOS FIRMADOS NO AMBITO DO SISTEMA FINANCEI- RO DA HABITACAO (SFH) ANTERIORMENTE A EDICAO DA LEI N. 8.177, DE 01.03.91, EM DECORRENCIA DO JULGAMENTO DA CONSTITU- CIONALIDADE DE DISPOSITIVOS DA REFERIDA LEI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-15"
 ementa: "ESCLARECE RELATIVAMENTE AOS CONTRATOS FIRMADOS NO AMBITO DO SISTEMA FINANCEI- RO DA HABITACAO (SFH) ANTERIORMENTE A EDICAO DA LEI N. 8.177, DE 01.03.91, EM DECORRENCIA DO JULGAMENTO DA CONSTITU- CIONALIDADE DE DISPOSITIVOS DA REFERIDA LEI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003053
 

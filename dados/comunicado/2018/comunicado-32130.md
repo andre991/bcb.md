@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32130"
+id: "bcb:comunicado:32130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32130"
 titulo: "Comunicado N° 32.130"
-data_publicacao: "2018-06-05"
+data: "2018-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-05"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.130
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-552"
+id: "bcb:instrucao-normativa-bcb:552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "552"
 titulo: "Instrução Normativa BCB N° 552"
-data_publicacao: "2024-11-21"
+data: "2024-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 520, de 6 de setembro de 2024, que estabelece procedimentos para a prestação de informações relativas a títulos de crédito e direitos creditórios do agronegócio por instituições operadoras de sistema do mercado financeiro, e por instituições financeiras, com prorrogação do início de remessa do arquivo de que trata o art. 5º, § 1º, do citado normativo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-21"
 ementa: "Altera a Instrução Normativa BCB nº 520, de 6 de setembro de 2024, que estabelece procedimentos para a prestação de informações relativas a títulos de crédito e direitos creditórios do agronegócio por instituições operadoras de sistema do mercado financeiro, e por instituições financeiras, com prorrogação do início de remessa do arquivo de que trata o art. 5º, § 1º, do citado normativo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 552
 

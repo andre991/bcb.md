@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-505"
+id: "bcb:ato-de-diretor:505"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "505"
 titulo: "Ato de Diretor Nº 505"
-data_publicacao: "2013-08-26"
+data: "2013-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Substitui membro da comissão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=505"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-26"
 ementa: "Substitui membro da comissão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=505"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 505
 

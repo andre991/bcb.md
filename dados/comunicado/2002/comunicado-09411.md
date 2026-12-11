@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9411"
+id: "bcb:comunicado:9411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9411"
 titulo: "COMUNICADO N. 009411"
-data_publicacao: "2002-04-17"
+data: "2002-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores decretacao de regime especial em distribuidora de Titulos e Valores Mobiliarios, nomeacao do respec- tivo liquidante e incidencia de indispo- nibilidade sobre os bens dos controlado- res e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-17"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores decretacao de regime especial em distribuidora de Titulos e Valores Mobiliarios, nomeacao do respec- tivo liquidante e incidencia de indispo- nibilidade sobre os bens dos controlado- res e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009411
 

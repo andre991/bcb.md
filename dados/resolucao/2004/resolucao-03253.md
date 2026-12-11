@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3253"
+id: "bcb:resolucao:3253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3253"
 titulo: "Resolução Nº 3.253"
-data_publicacao: "2004-12-16"
+data: "2004-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga dispositivo da Resolução 3.106, de 2003, que disciplina a constituição e o funcionamento de cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-16"
 ementa: "Revoga dispositivo da Resolução 3.106, de 2003, que disciplina a constituição e o funcionamento de cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.253
 

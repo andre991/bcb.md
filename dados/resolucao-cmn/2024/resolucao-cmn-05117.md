@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5117"
+id: "bcb:resolucao-cmn:5117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5117"
 titulo: "Resolução CMN N° 5.117"
-data_publicacao: "2024-01-25"
+data: "2024-01-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.595, de 28 de agosto de 2017; e as Resoluções CMN ns. 4.860, de 23 de outubro de 2020; 4.879, de 23 de dezembro de 2020; 4.893, de 26 de fevereiro de 2021; 4.949, de 30 de setembro de 2021; 4.968, de 25 de novembro de 2021; e 4.984, de 17 de fevereiro de 2022, para excluir de seus escopos de aplicação as sociedades corretoras de títulos e valores mobiliários, as sociedades distribuidoras de títulos e valores mobiliários e as sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-25"
 ementa: "Altera a Resolução nº 4.595, de 28 de agosto de 2017; e as Resoluções CMN ns. 4.860, de 23 de outubro de 2020; 4.879, de 23 de dezembro de 2020; 4.893, de 26 de fevereiro de 2021; 4.949, de 30 de setembro de 2021; 4.968, de 25 de novembro de 2021; e 4.984, de 17 de fevereiro de 2022, para excluir de seus escopos de aplicação as sociedades corretoras de títulos e valores mobiliários, as sociedades distribuidoras de títulos e valores mobiliários e as sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.117
 

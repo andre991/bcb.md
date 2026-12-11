@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6972"
+id: "bcb:comunicado:6972"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6972"
 titulo: "COMUNICADO N. 006972"
-data_publicacao: "1999-09-28"
+data: "1999-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 25, 26 e 27 de setembro de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6972"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-28"
 ementa: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 25, 26 e 27 de setembro de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6972"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006972
 

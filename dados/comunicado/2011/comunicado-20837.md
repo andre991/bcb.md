@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20837"
+id: "bcb:comunicado:20837"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20837"
 titulo: "COMUNICADO N. 020837"
-data_publicacao: "2011-04-01"
+data: "2011-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito do Sul de Rondônia Ltda. - SICOOB CREDISUL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20837"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-01"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito do Sul de Rondônia Ltda. - SICOOB CREDISUL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20837"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020837
 

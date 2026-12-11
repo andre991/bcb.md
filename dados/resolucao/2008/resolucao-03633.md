@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3633"
+id: "bcb:resolucao:3633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3633"
 titulo: "Resolução Nº 3.633"
-data_publicacao: "2008-11-03"
+data: "2008-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.622, de 9 de outubro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-03"
 ementa: "Altera a Resolução nº 3.622, de 9 de outubro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.633
 

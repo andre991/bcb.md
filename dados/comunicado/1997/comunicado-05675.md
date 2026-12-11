@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5675"
+id: "bcb:comunicado:5675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5675"
 titulo: "COMUNICADO N. 005675"
-data_publicacao: "1997-06-18"
+data: "1997-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de As- sistencia do Banco Central (TBAN) para o mes de julho de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-18"
 ementa: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de As- sistencia do Banco Central (TBAN) para o mes de julho de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005675
 

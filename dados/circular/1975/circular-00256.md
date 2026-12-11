@@ -1,15 +1,20 @@
 ---
-id: "circular-256"
+id: "bcb:circular:256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "256"
 titulo: "Circular Nº 256"
-data_publicacao: "1975-06-05"
+data: "1975-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DE PASTAGENS (PRONAP) - LINHA DE CREDITO PREVISTA NA EXPOSICAO DE MOTIVOS 276, DE 11/12/74, APROVADA PELO PRESIDENTE DA REPUBLICA EM 19/12/74."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-06-05"
 ementa: "PROGRAMA NACIONAL DE PASTAGENS (PRONAP) - LINHA DE CREDITO PREVISTA NA EXPOSICAO DE MOTIVOS 276, DE 11/12/74, APROVADA PELO PRESIDENTE DA REPUBLICA EM 19/12/74."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 256
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2734"
+id: "bcb:circular:2734"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2734"
 titulo: "Circular Nº 2.734"
-data_publicacao: "1997-01-15"
+data: "1997-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Institui e disciplina nova modalidade de depósito de poupança para pessoas físicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2734"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-15"
 ementa: "Institui e disciplina nova modalidade de depósito de poupança para pessoas físicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2734"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.734
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8435"
+id: "bcb:comunicado:8435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8435"
 titulo: "COMUNICADO N. 008435"
-data_publicacao: "2001-05-16"
+data: "2001-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco John Deere S.A. e na John Deere Distribuidora de Titulos e Valores Mobiliarios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-16"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco John Deere S.A. e na John Deere Distribuidora de Titulos e Valores Mobiliarios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008435
 

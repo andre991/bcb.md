@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5298"
+id: "bcb:resolucao-cmn:5298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5298"
 titulo: "Resolução CMN N° 5.298"
-data_publicacao: "2026-04-24"
+data: "2026-04-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a organização e o funcionamento do mercado de derivativos no país."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-24"
 ementa: "Dispõe sobre a organização e o funcionamento do mercado de derivativos no país."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.298
 

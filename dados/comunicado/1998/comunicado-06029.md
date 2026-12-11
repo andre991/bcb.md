@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6029"
+id: "bcb:comunicado:6029"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6029"
 titulo: "COMUNICADO N. 006029"
-data_publicacao: "1998-02-09"
+data: "1998-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6029"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-09"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6029"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006029
 

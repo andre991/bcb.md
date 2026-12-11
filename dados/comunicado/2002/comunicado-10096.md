@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10096"
+id: "bcb:comunicado:10096"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10096"
 titulo: "COMUNICADO N. 010096"
-data_publicacao: "2002-09-18"
+data: "2002-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RESULTADO DO LEILÃO DE VENDA CONJUGADO COM LEILÃO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCÁRIO DE CÂMBIO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10096"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-18"
 ementa: "DIVULGA RESULTADO DO LEILÃO DE VENDA CONJUGADO COM LEILÃO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCÁRIO DE CÂMBIO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10096"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010096
 

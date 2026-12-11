@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36306"
+id: "bcb:comunicado:36306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36306"
 titulo: "Comunicado N° 36.306"
-data_publicacao: "2020-10-22"
+data: "2020-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/12/2020."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-22"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/12/2020."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.306
 

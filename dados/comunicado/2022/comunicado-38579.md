@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38579"
+id: "bcb:comunicado:38579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38579"
 titulo: "Comunicado N° 38.579"
-data_publicacao: "2022-04-27"
+data: "2022-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a habilitação da Autoridade Certificadora (AC) Soluti SPB para emissão de certificados digitais no padrão SPB e a publicação da versão 5.03 do Manual de Segurança do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-27"
 ementa: "Comunica a habilitação da Autoridade Certificadora (AC) Soluti SPB para emissão de certificados digitais no padrão SPB e a publicação da versão 5.03 do Manual de Segurança do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.579
 

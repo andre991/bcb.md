@@ -1,15 +1,20 @@
 ---
-id: "circular-1546"
+id: "bcb:circular:1546"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1546"
 titulo: "Circular Nº 1.546"
-data_publicacao: "1989-11-14"
+data: "1989-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Suspensão da utilização de cartão de crédito na aquisição de combustíveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1546"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-11-14"
 ementa: "Suspensão da utilização de cartão de crédito na aquisição de combustíveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1546"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.546
 

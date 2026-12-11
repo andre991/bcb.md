@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1360"
+id: "bcb:resolucao:1360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1360"
 titulo: "Resolução Nº 1.360"
-data_publicacao: "1987-07-23"
+data: "1987-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DA SAFRA CAFEEIRA 1987 1988 - DIRETRIZES E PROGRAMAS - FIXACAO DOS VALORES BASICOS DE CUSTEIO E DE PRECOS DE GARANTIA - SUPORTE FINANCEIRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-23"
 ementa: "PLANO DA SAFRA CAFEEIRA 1987 1988 - DIRETRIZES E PROGRAMAS - FIXACAO DOS VALORES BASICOS DE CUSTEIO E DE PRECOS DE GARANTIA - SUPORTE FINANCEIRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.360
 

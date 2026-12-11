@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7279"
+id: "bcb:comunicado:7279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7279"
 titulo: "COMUNICADO N. 007279"
-data_publicacao: "2000-02-11"
+data: "2000-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados em operacoes de Redesconto do Banco Central, na modalidade Compra, com compromisso de revenda, de que trata a Resolucao n. 2.685, de 26.01.2000, quando estiverem envolvidos titulos federais registrados no SELIC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-11"
 ementa: "Define os procedimentos a serem observados em operacoes de Redesconto do Banco Central, na modalidade Compra, com compromisso de revenda, de que trata a Resolucao n. 2.685, de 26.01.2000, quando estiverem envolvidos titulos federais registrados no SELIC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007279
 

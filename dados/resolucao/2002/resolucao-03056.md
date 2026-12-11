@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3056"
+id: "bcb:resolucao:3056"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3056"
 titulo: "Resolução Nº 3.056"
-data_publicacao: "2002-12-19"
+data: "2002-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a auditoria interna das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3056"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-19"
 ementa: "Dispõe sobre a auditoria interna das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3056"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.056
 

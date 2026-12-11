@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25320"
+id: "bcb:comunicado:25320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25320"
 titulo: "Comunicado Nº 25.320"
-data_publicacao: "2014-02-21"
+data: "2014-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração nas instituições Banco J.P. Morgan S.A., J.P. Morgan Corretora de Câmbio e Valores Mobiliários S.A., J.P. Morgan S.A. Distribuidora de Títulos e Valores Mobiliários e JP Morgan Chase Bank, National Association."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-21"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração nas instituições Banco J.P. Morgan S.A., J.P. Morgan Corretora de Câmbio e Valores Mobiliários S.A., J.P. Morgan S.A. Distribuidora de Títulos e Valores Mobiliários e JP Morgan Chase Bank, National Association."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.320
 

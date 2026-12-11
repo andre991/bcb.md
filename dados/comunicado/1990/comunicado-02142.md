@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2142"
+id: "bcb:comunicado:2142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2142"
 titulo: "COMUNICADO N. 002142"
-data_publicacao: "1990-07-13"
+data: "1990-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A EXONERACAO DE FUNCIONA- RIOS QUE MANIFESTARAM OPCAO NOS TERMOS DA ART. 1. DA PORTARIA N. 15-DRH/SAF/PR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-13"
 ementa: "COMUNICA A EXONERACAO DE FUNCIONA- RIOS QUE MANIFESTARAM OPCAO NOS TERMOS DA ART. 1. DA PORTARIA N. 15-DRH/SAF/PR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002142
 

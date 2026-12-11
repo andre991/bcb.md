@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11995"
+id: "bcb:comunicado:11995"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11995"
 titulo: "COMUNICADO N. 011995"
-data_publicacao: "2004-03-24"
+data: "2004-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Ibi S.A. - Banco Múltiplo"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11995"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-24"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Ibi S.A. - Banco Múltiplo"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11995"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011995
 

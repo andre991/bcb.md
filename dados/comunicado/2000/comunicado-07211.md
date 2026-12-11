@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7211"
+id: "bcb:comunicado:7211"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7211"
 titulo: "COMUNICADO N. 007211"
-data_publicacao: "2000-01-12"
+data: "2000-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de administracao no Multi Banco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7211"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-12"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de administracao no Multi Banco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7211"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007211
 

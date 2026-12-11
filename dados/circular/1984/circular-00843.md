@@ -1,15 +1,20 @@
 ---
-id: "circular-843"
+id: "bcb:circular:843"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "843"
 titulo: "Circular Nº 843"
-data_publicacao: "1984-01-26"
+data: "1984-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que fica autorizada a manutenção dos encargos financeiros do documento 3 do capítulo 5 do MCR nos municípios do \"Polígono das Secas\", que tenham sido anteriormente incluídos na área de emergência, e do estado do Maranhão, constantes do referido documento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=843"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-01-26"
 ementa: "Comunica que fica autorizada a manutenção dos encargos financeiros do documento 3 do capítulo 5 do MCR nos municípios do \"Polígono das Secas\", que tenham sido anteriormente incluídos na área de emergência, e do estado do Maranhão, constantes do referido documento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=843"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 843
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21489"
+id: "bcb:comunicado:21489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21489"
 titulo: "COMUNICADO N. 021489"
-data_publicacao: "2011-09-15"
+data: "2011-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação de intervenção nas empresas Oboé Crédito, Financiamento e Investimento S.A., Oboé Distribuidora de Títulos e Valores Mobiliários S.A., Oboé Tecnologia e Serviços Financeiros S.A. e Cia. Investimento Oboé, a nomeação do respectivo interventor e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-15"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação de intervenção nas empresas Oboé Crédito, Financiamento e Investimento S.A., Oboé Distribuidora de Títulos e Valores Mobiliários S.A., Oboé Tecnologia e Serviços Financeiros S.A. e Cia. Investimento Oboé, a nomeação do respectivo interventor e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021489
 

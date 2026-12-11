@@ -1,15 +1,20 @@
 ---
-id: "circular-4015"
+id: "bcb:circular:4015"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4015"
 titulo: "Circular N° 4.015"
-data_publicacao: "2020-05-04"
+data: "2020-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o escopo de dados e serviços do Sistema Financeiro Aberto (Open Banking)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4015"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-04"
 ementa: "Dispõe sobre o escopo de dados e serviços do Sistema Financeiro Aberto (Open Banking)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4015"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.015
 

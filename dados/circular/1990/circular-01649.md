@@ -1,15 +1,20 @@
 ---
-id: "circular-1649"
+id: "bcb:circular:1649"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1649"
 titulo: "Circular Nº 1.649"
-data_publicacao: "1990-04-04"
+data: "1990-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - MEDIDA PROVISORIA 168, DE 15/03/90 E PORTARIA MEFP 100, DE 03/04/90 - LIMITE E CONDICOES PARA CONVERSAO DE CRUZADOS NOVOS - TRANSPORTADOR DE CARGA PORTADOR DE CHEQUES RELATIVOS A PAGAMENTOS DE FRETES REALIZADOS ENTRE 01 E 16/03/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1649"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-04"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - MEDIDA PROVISORIA 168, DE 15/03/90 E PORTARIA MEFP 100, DE 03/04/90 - LIMITE E CONDICOES PARA CONVERSAO DE CRUZADOS NOVOS - TRANSPORTADOR DE CARGA PORTADOR DE CHEQUES RELATIVOS A PAGAMENTOS DE FRETES REALIZADOS ENTRE 01 E 16/03/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1649"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.649
 

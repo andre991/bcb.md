@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4285"
+id: "bcb:comunicado:4285"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4285"
 titulo: "COMUNICADO N. 004285"
-data_publicacao: "1994-11-14"
+data: "1994-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema Especial de Liquidacao e de Custodia (SELIC). Criacao de tipo de custodia no Subsistema de Movimenta- cao Especial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4285"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-14"
 ementa: "Sistema Especial de Liquidacao e de Custodia (SELIC). Criacao de tipo de custodia no Subsistema de Movimenta- cao Especial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4285"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004285
 

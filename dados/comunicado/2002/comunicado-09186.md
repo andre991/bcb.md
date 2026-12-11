@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9186"
+id: "bcb:comunicado:9186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9186"
 titulo: "COMUNICADO N. 009186"
-data_publicacao: "2002-01-16"
+data: "2002-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Bank of America S.A. Corretora de Cambio e Valores Mobiliarios"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-16"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Bank of America S.A. Corretora de Cambio e Valores Mobiliarios"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009186
 

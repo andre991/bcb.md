@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-364"
+id: "bcb:resolucao-bcb:364"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "364"
 titulo: "Resolução BCB N° 364"
-data_publicacao: "2023-12-19"
+data: "2023-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina as contratações relativas à gestão, direta e indireta, das reservas internacionais do País, inclusive as de serviços conexos ou acessórios a essa atividade, em atendimento ao disposto no § 5º do art. 1º da Lei nº 14.133, de 1º de abril de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=364"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-19"
 ementa: "Disciplina as contratações relativas à gestão, direta e indireta, das reservas internacionais do País, inclusive as de serviços conexos ou acessórios a essa atividade, em atendimento ao disposto no § 5º do art. 1º da Lei nº 14.133, de 1º de abril de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=364"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 364
 

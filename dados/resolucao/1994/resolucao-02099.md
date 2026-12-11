@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2099"
+id: "bcb:resolucao:2099"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2099"
 titulo: "Resolução Nº 2.099"
-data_publicacao: "1994-08-17"
+data: "1994-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova Regulamentos que dispõem sobre as condições relativamente ao acesso ao Sistema Financeiro Nacional, aos valores mínimos de capital e patrimônio líquido ajustado, à instalação de dependências e à obrigatoriedade da manutenção de patrimônio líquido ajustado em valor compatível com o grau de risco das operações ativas das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2099"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-17"
 ementa: "Aprova Regulamentos que dispõem sobre as condições relativamente ao acesso ao Sistema Financeiro Nacional, aos valores mínimos de capital e patrimônio líquido ajustado, à instalação de dependências e à obrigatoriedade da manutenção de patrimônio líquido ajustado em valor compatível com o grau de risco das operações ativas das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2099"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.099
 

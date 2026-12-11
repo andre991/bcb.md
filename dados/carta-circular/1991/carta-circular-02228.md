@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2228"
+id: "bcb:carta-circular:2228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2228"
 titulo: "Carta Circular Nº 2.228"
-data_publicacao: "1991-11-04"
+data: "1991-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI DEMONSTRATIVO DE APLICACOES EM CREDITO RURAL COM RECURSOS CAPTADOS EM DEPOSITOS ESPECIAIS REMUNERADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-04"
 ementa: "INSTITUI DEMONSTRATIVO DE APLICACOES EM CREDITO RURAL COM RECURSOS CAPTADOS EM DEPOSITOS ESPECIAIS REMUNERADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.228
 

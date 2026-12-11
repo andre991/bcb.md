@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3825"
+id: "bcb:comunicado:3825"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3825"
 titulo: "COMUNICADO N. 003825"
-data_publicacao: "1994-04-11"
+data: "1994-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a paridade entre o Cruzeiro Real e a Unidade Real de Valor (URV) relativa ao dia 12 de abril de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3825"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-11"
 ementa: "Divulga a paridade entre o Cruzeiro Real e a Unidade Real de Valor (URV) relativa ao dia 12 de abril de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3825"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003825
 

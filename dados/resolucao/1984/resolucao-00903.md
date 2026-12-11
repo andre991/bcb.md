@@ -1,15 +1,20 @@
 ---
-id: "resolucao-903"
+id: "bcb:resolucao:903"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "903"
 titulo: "Resolução Nº 903"
-data_publicacao: "1984-04-05"
+data: "1984-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO ESOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS(IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE COUROS E PELES DE BOVINOS - PRORROGACAO PARA ATE, 16/07/84, DO BENEFICIO FISCAL DE QUE TRATA A RESOLUCAO 861, DE 14/10/83. VER VOTO CMN 343/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=903"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-04-05"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO ESOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS(IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE COUROS E PELES DE BOVINOS - PRORROGACAO PARA ATE, 16/07/84, DO BENEFICIO FISCAL DE QUE TRATA A RESOLUCAO 861, DE 14/10/83. VER VOTO CMN 343/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=903"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 903
 

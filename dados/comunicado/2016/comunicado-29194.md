@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29194"
+id: "bcb:comunicado:29194"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29194"
 titulo: "Comunicado N° 29.194"
-data_publicacao: "2016-03-08"
+data: "2016-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 5, 6 e 7 de março de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29194"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-08"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 5, 6 e 7 de março de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29194"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.194
 

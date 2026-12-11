@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14612"
+id: "bcb:comunicado:14612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14612"
 titulo: "COMUNICADO N. 014612"
-data_publicacao: "2006-06-19"
+data: "2006-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15 e 16 de junho de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-19"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15 e 16 de junho de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014612
 

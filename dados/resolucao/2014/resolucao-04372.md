@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4372"
+id: "bcb:resolucao:4372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4372"
 titulo: "Resolução Nº 4.372"
-data_publicacao: "2014-09-29"
+data: "2014-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Define os encargos financeiros de inadimplemento aplicáveis às operações de crédito contratadas com recursos do Fundo Constitucional de Financiamento do Norte (FNO), do Fundo Constitucional de Financiamento do Nordeste (FNE) e do Fundo Constitucional de Financiamento do Centro-Oeste (FCO)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-29"
 ementa: "Define os encargos financeiros de inadimplemento aplicáveis às operações de crédito contratadas com recursos do Fundo Constitucional de Financiamento do Norte (FNO), do Fundo Constitucional de Financiamento do Nordeste (FNE) e do Fundo Constitucional de Financiamento do Centro-Oeste (FCO)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.372
 

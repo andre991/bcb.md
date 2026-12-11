@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25751"
+id: "bcb:comunicado:25751"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25751"
 titulo: "Comunicado Nº 25.751"
-data_publicacao: "2014-05-02"
+data: "2014-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 30 de abril de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25751"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-02"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 30 de abril de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25751"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.751
 

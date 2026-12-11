@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43865"
+id: "bcb:comunicado:43865"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43865"
 titulo: "Comunicado N° 43.865"
-data_publicacao: "2025-09-15"
+data: "2025-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2025"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43865"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-15"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2025"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43865"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.865
 

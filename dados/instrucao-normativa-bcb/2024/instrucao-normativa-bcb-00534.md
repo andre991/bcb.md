@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-534"
+id: "bcb:instrucao-normativa-bcb:534"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "534"
 titulo: "Instrução Normativa BCB N° 534"
-data_publicacao: "2024-10-31"
+data: "2024-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 6.0 do Manual de Tempos do Pix, que compõe o Regulamento do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=534"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-31"
 ementa: "Divulga a versão 6.0 do Manual de Tempos do Pix, que compõe o Regulamento do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=534"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 534
 

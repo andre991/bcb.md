@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-646"
+id: "bcb:ato-de-diretor:646"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "646"
 titulo: "Ato de Diretor N° 646"
-data_publicacao: "2018-12-14"
+data: "2018-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=646"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-14"
 ementa: "Prorroga o prazo para conclusão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=646"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 646
 

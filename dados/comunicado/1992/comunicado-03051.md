@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3051"
+id: "bcb:comunicado:3051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3051"
 titulo: "COMUNICADO N. 003051"
-data_publicacao: "1992-10-13"
+data: "1992-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS DAS CONTAS DE DEPOSITO ESPECIAL REMUNERADO DECORRENTES DA CON- VERSAO DE QUE TRATA A CIRCULAR N. 2.001, DE 06.08.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-13"
 ementa: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS DAS CONTAS DE DEPOSITO ESPECIAL REMUNERADO DECORRENTES DA CON- VERSAO DE QUE TRATA A CIRCULAR N. 2.001, DE 06.08.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003051
 

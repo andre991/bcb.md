@@ -1,15 +1,20 @@
 ---
-id: "circular-1179"
+id: "bcb:circular:1179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1179"
 titulo: "Circular Nº 1.179"
-data_publicacao: "1987-06-10"
+data: "1987-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "RESERVA ESPECIAL PARA MELHORIA DA CAPACIDADE OPERACIONAL E DO NIVEL DE CAPITALIZACAO DAS INSTITUICOES FINANCEIRAS E DEMAIS ENTIDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL - PROPOE A REGULAMENTACAO DOS ASPECTOS RELACIONADOS A RESERVA ESPECIAL A QUE SE REFEREM O DECRETO-LEI 2332, DE 09/06/87 E A RESOLUCAO 1334, DE 10/06/1987."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-10"
 ementa: "RESERVA ESPECIAL PARA MELHORIA DA CAPACIDADE OPERACIONAL E DO NIVEL DE CAPITALIZACAO DAS INSTITUICOES FINANCEIRAS E DEMAIS ENTIDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL - PROPOE A REGULAMENTACAO DOS ASPECTOS RELACIONADOS A RESERVA ESPECIAL A QUE SE REFEREM O DECRETO-LEI 2332, DE 09/06/87 E A RESOLUCAO 1334, DE 10/06/1987."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.179
 

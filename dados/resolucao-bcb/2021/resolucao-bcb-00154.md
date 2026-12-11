@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-154"
+id: "bcb:resolucao-bcb:154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "154"
 titulo: "Resolução BCB N° 154"
-data_publicacao: "2021-10-14"
+data: "2021-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 47, de 24 de novembro de 2020, e disciplina o retorno gradual das atividades presenciais para os servidores das carreiras do Banco Central do Brasil no âmbito do Programa de Gestão e Desempenho."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-14"
 ementa: "Altera a Resolução BCB nº 47, de 24 de novembro de 2020, e disciplina o retorno gradual das atividades presenciais para os servidores das carreiras do Banco Central do Brasil no âmbito do Programa de Gestão e Desempenho."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 154
 

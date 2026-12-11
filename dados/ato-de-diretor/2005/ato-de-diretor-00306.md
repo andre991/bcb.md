@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-306"
+id: "bcb:ato-de-diretor:306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "306"
 titulo: "ATO-DE-DIRETOR N. 000306"
-data_publicacao: "2005-08-02"
+data: "2005-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 45 (quarenta e cinco) dias, o prazo para conclusão do inquérito procedido na COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS MILITARES E DEFESA CIVIL DO ESTADO DO RIO DE JANEIRO - CREDIBOM, em liquidação extrajudicial (CNPJ 03.626.764/0001 -85), com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-02"
 ementa: "prorrogar, por 45 (quarenta e cinco) dias, o prazo para conclusão do inquérito procedido na COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES PÚBLICOS MILITARES E DEFESA CIVIL DO ESTADO DO RIO DE JANEIRO - CREDIBOM, em liquidação extrajudicial (CNPJ 03.626.764/0001 -85), com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000306
 

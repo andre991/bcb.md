@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4656"
+id: "bcb:resolucao:4656"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4656"
 titulo: "Resolução N° 4.656"
-data_publicacao: "2018-04-26"
+data: "2018-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a sociedade de crédito direto e a sociedade de empréstimo entre pessoas, disciplina a realização de operações de empréstimo e de financiamento entre pessoas por meio de plataforma eletrônica e estabelece os requisitos e os procedimentos para autorização para funcionamento, transferência de controle societário, reorganização societária e cancelamento da autorização dessas instituições."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4656"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-26"
 ementa: "Dispõe sobre a sociedade de crédito direto e a sociedade de empréstimo entre pessoas, disciplina a realização de operações de empréstimo e de financiamento entre pessoas por meio de plataforma eletrônica e estabelece os requisitos e os procedimentos para autorização para funcionamento, transferência de controle societário, reorganização societária e cancelamento da autorização dessas instituições."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4656"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.656
 

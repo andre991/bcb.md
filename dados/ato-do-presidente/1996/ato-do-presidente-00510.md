@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-510"
+id: "bcb:ato-do-presidente:510"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "510"
 titulo: "ATO-PRESI N. 000510"
-data_publicacao: "1996-04-18"
+data: "1996-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquidacao extrajudicial a que foi submetida, por Ato de 20.03.95, publicado no Diario Oficial da Uniao de 21.03.95, a UNIPLAN ADMINIS- TRADORA DE CONSORCIOS S/C LTDA. (CGC n. 81.246.688/0001-96), com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=510"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-18"
 ementa: "I - declarar cessada, a partir desta data, a liquidacao extrajudicial a que foi submetida, por Ato de 20.03.95, publicado no Diario Oficial da Uniao de 21.03.95, a UNIPLAN ADMINIS- TRADORA DE CONSORCIOS S/C LTDA. (CGC n. 81.246.688/0001-96), com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=510"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000510
 

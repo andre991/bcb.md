@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3725"
+id: "bcb:resolucao:3725"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3725"
 titulo: "Resolução Nº 3.725"
-data_publicacao: "2009-05-15"
+data: "2009-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições estabelecidas pela Resolução nº 3.714, de 16 de abril de 2009, com vistas a transferir recursos da linha de crédito instituída ao amparo de recursos do BNDES para financiamento de capital de giro a agroindústrias, indústrias de máquinas e equipamentos agrícolas e a cooperativas agropecuárias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3725"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-15"
 ementa: "Altera condições estabelecidas pela Resolução nº 3.714, de 16 de abril de 2009, com vistas a transferir recursos da linha de crédito instituída ao amparo de recursos do BNDES para financiamento de capital de giro a agroindústrias, indústrias de máquinas e equipamentos agrícolas e a cooperativas agropecuárias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3725"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.725
 

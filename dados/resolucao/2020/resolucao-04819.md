@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4819"
+id: "bcb:resolucao:4819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4819"
 titulo: "Resolução N° 4.819"
-data_publicacao: "2020-05-29"
+data: "2020-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.676, de 31 de julho de 2018, que dispõe sobre as condições gerais e os critérios para contratação de financiamento imobiliário pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil e disciplina o direcionamento dos recursos captados em depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-29"
 ementa: "Altera a Resolução nº 4.676, de 31 de julho de 2018, que dispõe sobre as condições gerais e os critérios para contratação de financiamento imobiliário pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil e disciplina o direcionamento dos recursos captados em depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.819
 

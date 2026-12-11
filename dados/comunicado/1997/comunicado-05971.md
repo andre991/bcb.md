@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5971"
+id: "bcb:comunicado:5971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5971"
 titulo: "COMUNICADO N. 005971"
-data_publicacao: "1997-12-24"
+data: "1997-12-24"
 orgao: "Banco Central do Brasil"
+resumo: "Define os codigos a serem utiliza- dos no SELIC, relativamente as Le- tras Financeiras do Tesouro, serie A - LFT-A, e as Letras Financeiras do Tesouro, serie B - LFT-B."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-24"
 ementa: "Define os codigos a serem utiliza- dos no SELIC, relativamente as Le- tras Financeiras do Tesouro, serie A - LFT-A, e as Letras Financeiras do Tesouro, serie B - LFT-B."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005971
 

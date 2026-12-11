@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-610"
+id: "bcb:ato-de-diretor:610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "610"
 titulo: "Ato de Diretor N° 610"
-data_publicacao: "2016-09-16"
+data: "2016-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Previbank S.A. Distribuidora de Títulos e Valores Mobiliários - Arquivamento dos autos do inquérito instaurado em decorrência da decretação do regime de liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-16"
 ementa: "Previbank S.A. Distribuidora de Títulos e Valores Mobiliários - Arquivamento dos autos do inquérito instaurado em decorrência da decretação do regime de liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 610
 

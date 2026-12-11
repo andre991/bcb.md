@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2043"
+id: "bcb:comunicado:2043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2043"
 titulo: "COMUNICADO N. 002043"
-data_publicacao: "1990-03-06"
+data: "1990-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "SOLICITA INFORMACOES A RESPEITO DO SR. JACO ASTOR LUFT, JUNTO AS INSTITUICOES BANCARIAS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-06"
 ementa: "SOLICITA INFORMACOES A RESPEITO DO SR. JACO ASTOR LUFT, JUNTO AS INSTITUICOES BANCARIAS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002043
 

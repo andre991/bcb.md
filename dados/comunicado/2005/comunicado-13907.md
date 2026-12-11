@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13907"
+id: "bcb:comunicado:13907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13907"
 titulo: "COMUNICADO N. 013907"
-data_publicacao: "2005-11-29"
+data: "2005-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Adipar Distribuidora de Títulos e Valores mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-29"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Adipar Distribuidora de Títulos e Valores mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013907
 

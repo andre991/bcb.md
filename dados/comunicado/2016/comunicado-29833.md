@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29833"
+id: "bcb:comunicado:29833"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29833"
 titulo: "Comunicado N° 29.833"
-data_publicacao: "2016-08-17"
+data: "2016-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29833"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-17"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29833"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.833
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5962"
+id: "bcb:comunicado:5962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5962"
 titulo: "COMUNICADO N. 005962"
-data_publicacao: "1997-12-18"
+data: "1997-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracoes na relacao de agencias de turismo e meios de hospedagem de turismo credenciados a operar no Mercado de Cambio de Taxas Flutuantes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-18"
 ementa: "Divulga alteracoes na relacao de agencias de turismo e meios de hospedagem de turismo credenciados a operar no Mercado de Cambio de Taxas Flutuantes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005962
 

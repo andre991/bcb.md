@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43866"
+id: "bcb:comunicado:43866"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43866"
 titulo: "Comunicado N° 43.866"
-data_publicacao: "2025-09-16"
+data: "2025-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 13, 14 e 15 de setembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43866"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-16"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 13, 14 e 15 de setembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43866"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.866
 

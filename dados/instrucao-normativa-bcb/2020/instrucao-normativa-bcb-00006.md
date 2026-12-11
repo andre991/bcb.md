@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-6"
+id: "bcb:instrucao-normativa-bcb:6"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "6"
 titulo: "Instrução Normativa BCB N° 6"
-data_publicacao: "2020-08-20"
+data: "2020-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 4.056, de 25 de maio de 2020, que estabelece os procedimentos necessários para a adesão ao PIX, desde o seu lançamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=6"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-20"
 ementa: "Altera a Carta Circular nº 4.056, de 25 de maio de 2020, que estabelece os procedimentos necessários para a adesão ao PIX, desde o seu lançamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=6"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 6
 

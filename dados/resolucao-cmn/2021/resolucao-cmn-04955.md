@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4955"
+id: "bcb:resolucao-cmn:4955"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4955"
 titulo: "Resolução CMN N° 4.955"
-data_publicacao: "2021-10-21"
+data: "2021-10-21"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a metodologia para apuração do Patrimônio de Referência (PR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4955"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-21"
 ementa: "Dispõe sobre a metodologia para apuração do Patrimônio de Referência (PR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4955"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.955
 

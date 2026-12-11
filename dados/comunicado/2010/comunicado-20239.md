@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20239"
+id: "bcb:comunicado:20239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20239"
 titulo: "COMUNICADO N. 020239"
-data_publicacao: "2010-10-21"
+data: "2010-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras partici- pantes do módulo Oferta Pública Formal Eletrônica (OFPUB)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-21"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras partici- pantes do módulo Oferta Pública Formal Eletrônica (OFPUB)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020239
 

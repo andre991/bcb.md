@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21894"
+id: "bcb:comunicado:21894"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21894"
 titulo: "COMUNICADO N. 021894"
-data_publicacao: "2012-01-13"
+data: "2012-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Bancários de Goiânia Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21894"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Bancários de Goiânia Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21894"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021894
 

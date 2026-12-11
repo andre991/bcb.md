@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4080"
+id: "bcb:comunicado:4080"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4080"
 titulo: "COMUNICADO N. 004080"
-data_publicacao: "1994-08-02"
+data: "1994-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito do recolhimento do encaixe obrigatorio incidente sobre os recursos de depositos de poupanca cap- tados pelo Sistema Brasileiro de Pou- panca e Emprestimo (SBPE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4080"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-02"
 ementa: "Esclarece a respeito do recolhimento do encaixe obrigatorio incidente sobre os recursos de depositos de poupanca cap- tados pelo Sistema Brasileiro de Pou- panca e Emprestimo (SBPE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4080"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004080
 

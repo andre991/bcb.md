@@ -1,15 +1,20 @@
 ---
-id: "circular-2760"
+id: "bcb:circular:2760"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2760"
 titulo: "Circular Nº 2.760"
-data_publicacao: "1997-06-16"
+data: "1997-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine o recolhimento compulsório sobre os recursos inscritos nos subgrupos/títulos contábeis do Plano Contábil das Instituições do Sistema Financeiro Nacional (COSIF) que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2760"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-16"
 ementa: "Redefine o recolhimento compulsório sobre os recursos inscritos nos subgrupos/títulos contábeis do Plano Contábil das Instituições do Sistema Financeiro Nacional (COSIF) que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2760"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.760
 

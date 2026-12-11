@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4322"
+id: "bcb:comunicado:4322"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4322"
 titulo: "COMUNICADO N. 004322"
-data_publicacao: "1994-12-05"
+data: "1994-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 02 de dezembro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4322"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-05"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 02 de dezembro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4322"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004322
 

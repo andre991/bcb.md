@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3744"
+id: "bcb:resolucao:3744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3744"
 titulo: "Resolução Nº 3.744"
-data_publicacao: "2009-06-30"
+data: "2009-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 2º da Resolução nº 3.631, de 30 de outubro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-30"
 ementa: "Altera o art. 2º da Resolução nº 3.631, de 30 de outubro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.744
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3968"
+id: "bcb:resolucao:3968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3968"
 titulo: "Resolução Nº 3.968"
-data_publicacao: "2011-04-28"
+data: "2011-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre direcionamento de recursos do Funcafé e prorroga o prazo para unificação dos financiamentos de custeio e de colheita com recursos desse fundo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-28"
 ementa: "Dispõe sobre direcionamento de recursos do Funcafé e prorroga o prazo para unificação dos financiamentos de custeio e de colheita com recursos desse fundo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.968
 

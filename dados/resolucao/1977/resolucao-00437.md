@@ -1,15 +1,20 @@
 ---
-id: "resolucao-437"
+id: "bcb:resolucao:437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "437"
 titulo: "Resolução Nº 437"
-data_publicacao: "1977-07-20"
+data: "1977-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa prazo para que os estabelecimentos bancários integrantes do sistema de arrecadação de receitas federais repassem, à Caixa Econômica Federal, o total das contribuições sindicais a eles recolhidas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-07-20"
 ementa: "Fixa prazo para que os estabelecimentos bancários integrantes do sistema de arrecadação de receitas federais repassem, à Caixa Econômica Federal, o total das contribuições sindicais a eles recolhidas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 437
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27675"
+id: "bcb:comunicado:27675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27675"
 titulo: "Comunicado Nº 27.675"
-data_publicacao: "2015-04-17"
+data: "2015-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Deutsche Bank -Corretora de Valores S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Deutsche Bank -Corretora de Valores S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.675
 

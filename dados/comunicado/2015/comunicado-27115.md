@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27115"
+id: "bcb:comunicado:27115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27115"
 titulo: "Comunicado Nº 27.115"
-data_publicacao: "2015-01-20"
+data: "2015-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os sistemas em funcionamento no âmbito do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-20"
 ementa: "Divulga os sistemas em funcionamento no âmbito do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.115
 

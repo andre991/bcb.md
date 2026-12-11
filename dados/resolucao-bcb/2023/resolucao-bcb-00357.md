@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-357"
+id: "bcb:resolucao-bcb:357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "357"
 titulo: "Resolução BCB N° 357"
-data_publicacao: "2023-11-28"
+data: "2023-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 171, de 9 de dezembro de 2021, que dispõe sobre a apuração das informações para avaliação da importância sistêmica global (IAISG) de instituições financeiras e sobre a remessa ao Banco Central do Brasil das referidas informações."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-28"
 ementa: "Altera a Resolução BCB nº 171, de 9 de dezembro de 2021, que dispõe sobre a apuração das informações para avaliação da importância sistêmica global (IAISG) de instituições financeiras e sobre a remessa ao Banco Central do Brasil das referidas informações."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 357
 

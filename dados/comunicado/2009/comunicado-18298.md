@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18298"
+id: "bcb:comunicado:18298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18298"
 titulo: "COMUNICADO N. 018298"
-data_publicacao: "2009-04-06"
+data: "2009-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários da Indústria e do Comércio de Bens e Serviços da Região Metropolitana, Zona da Mata e Agreste do Estado de Pernambuco Ltda. - Unicred Empresarial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários da Indústria e do Comércio de Bens e Serviços da Região Metropolitana, Zona da Mata e Agreste do Estado de Pernambuco Ltda. - Unicred Empresarial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018298
 

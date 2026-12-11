@@ -1,15 +1,20 @@
 ---
-id: "circular-2436"
+id: "bcb:circular:2436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2436"
 titulo: "Circular Nº 2.436"
-data_publicacao: "1994-07-01"
+data: "1994-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE AS OPERAÇÕES ATIVAS E PASSIVAS SUJEITAS A PRAZOS MÍNIMOS REALIZADAS NO MERCADO FINANCEIRO, SUAS RESPECTIVAS REMUNERAÇÕES E CONSOLIDA AS NORMAS A RESPEITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-01"
 ementa: "DISPÕE SOBRE AS OPERAÇÕES ATIVAS E PASSIVAS SUJEITAS A PRAZOS MÍNIMOS REALIZADAS NO MERCADO FINANCEIRO, SUAS RESPECTIVAS REMUNERAÇÕES E CONSOLIDA AS NORMAS A RESPEITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.436
 

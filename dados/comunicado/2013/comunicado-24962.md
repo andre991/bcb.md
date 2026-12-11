@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24962"
+id: "bcb:comunicado:24962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24962"
 titulo: "Comunicado Nº 24.962"
-data_publicacao: "2013-12-11"
+data: "2013-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração, em caráter extraordinário, de eventos do Grupo de Serviços COR do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-11"
 ementa: "Comunica a alteração, em caráter extraordinário, de eventos do Grupo de Serviços COR do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.962
 

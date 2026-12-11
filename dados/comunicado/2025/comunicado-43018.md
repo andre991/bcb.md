@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43018"
+id: "bcb:comunicado:43018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43018"
 titulo: "Comunicado N° 43.018"
-data_publicacao: "2025-04-01"
+data: "2025-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a abril de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-01"
 ementa: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a abril de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.018
 

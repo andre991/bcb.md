@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-44"
+id: "bcb:ato-do-presidente:44"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "44"
 titulo: "ATO-PRESI N. 000044"
-data_publicacao: "1994-07-14"
+data: "1994-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ELIESER FORTE MAGALHAES FILHO das funcoes de liquidante da GUAJARA - ADMINISTRADORA DE CONSORCIO S/C LTDA. - Em Liquidacao Extrajudicial, com sede em Fortaleza (CE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=44"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-14"
 ementa: "I - dispensar o Sr. ELIESER FORTE MAGALHAES FILHO das funcoes de liquidante da GUAJARA - ADMINISTRADORA DE CONSORCIO S/C LTDA. - Em Liquidacao Extrajudicial, com sede em Fortaleza (CE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=44"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000044
 

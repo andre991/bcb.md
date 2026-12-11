@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2682"
+id: "bcb:resolucao:2682"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2682"
 titulo: "Resolução Nº 2.682"
-data_publicacao: "1999-12-21"
+data: "1999-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre critérios de classificação das operações de crédito e regras para constituição de provisão para créditos de liquidação duvidosa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2682"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-21"
 ementa: "Dispõe sobre critérios de classificação das operações de crédito e regras para constituição de provisão para créditos de liquidação duvidosa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2682"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.682
 

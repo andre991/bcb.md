@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23738"
+id: "bcb:comunicado:23738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23738"
 titulo: "Comunicado Nº 23.738"
-data_publicacao: "2013-04-09"
+data: "2013-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Marsam Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Marsam Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.738
 

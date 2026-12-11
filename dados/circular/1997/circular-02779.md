@@ -1,15 +1,20 @@
 ---
-id: "circular-2779"
+id: "bcb:circular:2779"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2779"
 titulo: "Circular Nº 2.779"
-data_publicacao: "1997-10-29"
+data: "1997-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito da apuração dos riscos de derivativos (RCD) e da avaliação das operações a valor de mercado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2779"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-29"
 ementa: "Esclarece a respeito da apuração dos riscos de derivativos (RCD) e da avaliação das operações a valor de mercado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2779"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.779
 

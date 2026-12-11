@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1777"
+id: "bcb:resolucao:1777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1777"
 titulo: "Resolução Nº 1.777"
-data_publicacao: "1990-12-19"
+data: "1990-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a emissão de debêntures e respectiva subscrição por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-19"
 ementa: "Dispõe sobre a emissão de debêntures e respectiva subscrição por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.777
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-630"
+id: "bcb:resolucao:630"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "630"
 titulo: "Resolução Nº 630"
-data_publicacao: "1980-07-23"
+data: "1980-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - ISENCAO PARA AS IMPORTACOES DESTINADAS A MANUTENCAO E ATUALIZACAO DA FROTA DOMESTICA AEROVIARIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=630"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-07-23"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - ISENCAO PARA AS IMPORTACOES DESTINADAS A MANUTENCAO E ATUALIZACAO DA FROTA DOMESTICA AEROVIARIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=630"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 630
 

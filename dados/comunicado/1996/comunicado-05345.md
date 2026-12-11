@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5345"
+id: "bcb:comunicado:5345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5345"
 titulo: "COMUNICADO N. 005345"
-data_publicacao: "1996-10-23"
+data: "1996-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de As- sistencia do Banco Central (TBAN) para o mes de novembro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-23"
 ementa: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de As- sistencia do Banco Central (TBAN) para o mes de novembro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005345
 

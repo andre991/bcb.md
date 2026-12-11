@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-963"
+id: "bcb:carta-circular:963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "963"
 titulo: "Carta Circular Nº 963"
-data_publicacao: "1983-11-23"
+data: "1983-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "RELACIONA MUNICIPIOS INCLUIDOS ENTRE OS ATINGIDOS POR ESTIAGEM."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-11-23"
 ementa: "RELACIONA MUNICIPIOS INCLUIDOS ENTRE OS ATINGIDOS POR ESTIAGEM."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 963
 

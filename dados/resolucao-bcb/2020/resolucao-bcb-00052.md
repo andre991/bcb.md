@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-52"
+id: "bcb:resolucao-bcb:52"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "52"
 titulo: "Resolução BCB N° 52"
-data_publicacao: "2020-12-16"
+data: "2020-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a disponibilização de informações relativas a Cédulas de Produto Rural registradas ou depositadas em sistema de registro ou de depósito centralizado operado por entidade registradora ou depositária central autorizada pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=52"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-16"
 ementa: "Dispõe sobre a disponibilização de informações relativas a Cédulas de Produto Rural registradas ou depositadas em sistema de registro ou de depósito centralizado operado por entidade registradora ou depositária central autorizada pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=52"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 52
 

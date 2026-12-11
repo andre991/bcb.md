@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2341"
+id: "bcb:resolucao:2341"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2341"
 titulo: "Resolução Nº 2.341"
-data_publicacao: "1996-12-09"
+data: "1996-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece encargos financeiros para operações de crédito agroindustrial contratadas com recursos das Operações Oficiais de Crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2341"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-09"
 ementa: "Estabelece encargos financeiros para operações de crédito agroindustrial contratadas com recursos das Operações Oficiais de Crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2341"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.341
 

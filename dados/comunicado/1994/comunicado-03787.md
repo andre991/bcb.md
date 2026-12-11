@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3787"
+id: "bcb:comunicado:3787"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3787"
 titulo: "COMUNICADO N. 003787"
-data_publicacao: "1994-03-22"
+data: "1994-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 18 DE MARCO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3787"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-22"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 18 DE MARCO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3787"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003787
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-561"
+id: "bcb:ato-do-presidente:561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "561"
 titulo: "ATO-PRESI N. 000561"
-data_publicacao: "1996-08-09"
+data: "1996-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO ECO- NOMICO S.A. (CGC n. 15.124.464/0001-87), com sede em Salvador (BA), ora sob regime de intervencao, determinado pelo Ato PRESI N. 352, de 11.08.95, publicado no D.O.U. de 15.08.95, e prorrogado pelo Ato PRE- SI N. 475, de 07.02.96, publicado no D.O.U. de 09.02.96;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-09"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO ECO- NOMICO S.A. (CGC n. 15.124.464/0001-87), com sede em Salvador (BA), ora sob regime de intervencao, determinado pelo Ato PRESI N. 352, de 11.08.95, publicado no D.O.U. de 15.08.95, e prorrogado pelo Ato PRE- SI N. 475, de 07.02.96, publicado no D.O.U. de 09.02.96;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000561
 

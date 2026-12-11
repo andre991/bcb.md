@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20735"
+id: "bcb:comunicado:20735"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20735"
 titulo: "COMUNICADO N. 020735"
-data_publicacao: "2011-03-15"
+data: "2011-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Bracce S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20735"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Bracce S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20735"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020735
 

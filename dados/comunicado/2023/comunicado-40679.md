@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40679"
+id: "bcb:comunicado:40679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40679"
 titulo: "Comunicado N° 40.679"
-data_publicacao: "2023-09-18"
+data: "2023-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-18"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.679
 

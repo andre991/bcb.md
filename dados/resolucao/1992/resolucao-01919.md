@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1919"
+id: "bcb:resolucao:1919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1919"
 titulo: "Resolução Nº 1.919"
-data_publicacao: "1992-04-30"
+data: "1992-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA DISPOSITIVOS DO REGULAMENTO DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUÁRIA (PROAGRO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-30"
 ementa: "ALTERA DISPOSITIVOS DO REGULAMENTO DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUÁRIA (PROAGRO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.919
 

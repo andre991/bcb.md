@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17327"
+id: "bcb:comunicado:17327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17327"
 titulo: "COMUNICADO N. 017327"
-data_publicacao: "2008-08-27"
+data: "2008-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-27"
 ementa: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017327
 

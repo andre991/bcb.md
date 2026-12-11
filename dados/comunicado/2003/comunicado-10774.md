@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10774"
+id: "bcb:comunicado:10774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10774"
 titulo: "COMUNICADO N. 010774"
-data_publicacao: "2003-02-27"
+data: "2003-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RESULTADO DO LEILAO DE VENDA CONJUGADO COM LEILAO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCARIO DE CAMBIO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-27"
 ementa: "DIVULGA RESULTADO DO LEILAO DE VENDA CONJUGADO COM LEILAO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCARIO DE CAMBIO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010774
 

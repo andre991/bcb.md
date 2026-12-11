@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-727"
+id: "bcb:ato-do-presidente:727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "727"
 titulo: "ATO-PRESI N. 000727"
-data_publicacao: "1997-09-02"
+data: "1997-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOAO MENDES DE LACERDA das funcoes de liquidante do BANCO DO ESTADO DE ALAGOAS S.A. (CGC n. 12.275.749/0001-20), em liquidacao extrajudicial, comsede em Maceio (AL);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-02"
 ementa: "I - dispensar o Sr. JOAO MENDES DE LACERDA das funcoes de liquidante do BANCO DO ESTADO DE ALAGOAS S.A. (CGC n. 12.275.749/0001-20), em liquidacao extrajudicial, comsede em Maceio (AL);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000727
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2950"
+id: "bcb:resolucao:2950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2950"
 titulo: "Resolução Nº 2.950"
-data_publicacao: "2002-04-17"
+data: "2002-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas que disciplinam as operações e os compromissos envolvendo títulos de renda fixa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-17"
 ementa: "Altera e consolida as normas que disciplinam as operações e os compromissos envolvendo títulos de renda fixa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.950
 

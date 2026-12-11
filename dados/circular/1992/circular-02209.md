@@ -1,15 +1,20 @@
 ---
-id: "circular-2209"
+id: "bcb:circular:2209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2209"
 titulo: "Circular Nº 2.209"
-data_publicacao: "1992-08-05"
+data: "1992-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas que regulamentam a constituição e o funcionamento dos fundos de aplicação financeira e dos fundos de investimento em quotas de fundos de aplicação financeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-05"
 ementa: "Altera e consolida as normas que regulamentam a constituição e o funcionamento dos fundos de aplicação financeira e dos fundos de investimento em quotas de fundos de aplicação financeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.209
 

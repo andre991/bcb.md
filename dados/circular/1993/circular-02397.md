@@ -1,15 +1,20 @@
 ---
-id: "circular-2397"
+id: "bcb:circular:2397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2397"
 titulo: "Circular Nº 2.397"
-data_publicacao: "1993-12-29"
+data: "1993-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a elaboração e remessa de demonstrações contábeis para as instituições que detenham dependência ou participação societária, no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-29"
 ementa: "Estabelece procedimentos para a elaboração e remessa de demonstrações contábeis para as instituições que detenham dependência ou participação societária, no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.397
 

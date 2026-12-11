@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5158"
+id: "bcb:comunicado:5158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5158"
 titulo: "COMUNICADO N. 005158"
-data_publicacao: "1996-06-07"
+data: "1996-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da remuneracao dos va- lores pertinentes ao recolhimento com- pulsorio/encaixe obrigatorio sobre de- positos a prazo, recursos de aceites cambiais, cedulas pignoraticias de de- bentures e titulos de emissao propria, recolhidos no ajuste de 31.05.96."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-07"
 ementa: "Esclarece acerca da remuneracao dos va- lores pertinentes ao recolhimento com- pulsorio/encaixe obrigatorio sobre de- positos a prazo, recursos de aceites cambiais, cedulas pignoraticias de de- bentures e titulos de emissao propria, recolhidos no ajuste de 31.05.96."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005158
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-736"
+id: "bcb:instrucao-normativa-bcb:736"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "736"
 titulo: "Instrução Normativa BCB N° 736"
-data_publicacao: "2026-05-19"
+data: "2026-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 693, de 19 de dezembro de 2025 que estabelece os procedimentos para a remessa ao Banco Central do Brasil de informações relativas a prestação de serviços de ativos virtuais no mercado de câmbio de que trata a Resolução BCB nº 521, de 10 de novembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=736"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-19"
 ementa: "Altera a Instrução Normativa BCB nº 693, de 19 de dezembro de 2025 que estabelece os procedimentos para a remessa ao Banco Central do Brasil de informações relativas a prestação de serviços de ativos virtuais no mercado de câmbio de que trata a Resolução BCB nº 521, de 10 de novembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=736"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 736
 

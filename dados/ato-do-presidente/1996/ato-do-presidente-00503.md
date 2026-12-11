@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-503"
+id: "bcb:ato-do-presidente:503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "503"
 titulo: "ATO-PRESI N. 000503"
-data_publicacao: "1996-04-12"
+data: "1996-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na MERCANTIL CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 10.995.587/0001-70), sob Intervencao e com sede em Recife (PE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-12"
 ementa: "arquivar o INQUERITO a que procedeu na MERCANTIL CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 10.995.587/0001-70), sob Intervencao e com sede em Recife (PE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000503
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2553"
+id: "bcb:carta-circular:2553"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2553"
 titulo: "Carta Circular Nº 2.553"
-data_publicacao: "1995-06-12"
+data: "1995-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Demonstrativo do Saldo Exigivel - Depositos Judiciais de que trata a Circular n. 2.462, de 10.08.94, com a alteracao introduzida pela Circular n. 2.577, de 31.05.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2553"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-12"
 ementa: "Divulga o Demonstrativo do Saldo Exigivel - Depositos Judiciais de que trata a Circular n. 2.462, de 10.08.94, com a alteracao introduzida pela Circular n. 2.577, de 31.05.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2553"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.553
 

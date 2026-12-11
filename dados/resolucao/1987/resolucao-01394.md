@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1394"
+id: "bcb:resolucao:1394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1394"
 titulo: "Resolução Nº 1.394"
-data_publicacao: "1987-09-22"
+data: "1987-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - AUTORIZACAO PARA CRIACAO DE SUBCONTA ESPECIFICA DO FUNAGRI, DESTINADA A ABRIGAR AS OPERACOES AO AMPARO DO FUNDO NACIONAL DE REFINANCIAMENTO RURAL (FNRR) / PROGRAMA NACIONAL DE IRRIGACAO (PRONI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-22"
 ementa: "CREDITO RURAL - AUTORIZACAO PARA CRIACAO DE SUBCONTA ESPECIFICA DO FUNAGRI, DESTINADA A ABRIGAR AS OPERACOES AO AMPARO DO FUNDO NACIONAL DE REFINANCIAMENTO RURAL (FNRR) / PROGRAMA NACIONAL DE IRRIGACAO (PRONI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.394
 

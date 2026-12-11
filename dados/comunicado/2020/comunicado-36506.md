@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36506"
+id: "bcb:comunicado:36506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36506"
 titulo: "Comunicado N° 36.506"
-data_publicacao: "2020-12-11"
+data: "2020-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-11"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.506
 

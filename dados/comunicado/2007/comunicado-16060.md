@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16060"
+id: "bcb:comunicado:16060"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16060"
 titulo: "COMUNICADO N. 016060"
-data_publicacao: "2007-09-05"
+data: "2007-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O VALOR DA UNIDADE PADRÃO DE CAPITAL (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16060"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-05"
 ementa: "DIVULGA O VALOR DA UNIDADE PADRÃO DE CAPITAL (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16060"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016060
 

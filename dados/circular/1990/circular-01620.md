@@ -1,15 +1,20 @@
 ---
-id: "circular-1620"
+id: "bcb:circular:1620"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1620"
 titulo: "Circular Nº 1.620"
-data_publicacao: "1990-03-23"
+data: "1990-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - HORARIO DE EXPEDIENTE BANCARIO PARA ATENDIMENTO AO PUBLICO NOS DIAS 26 A 30/03/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1620"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-23"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - HORARIO DE EXPEDIENTE BANCARIO PARA ATENDIMENTO AO PUBLICO NOS DIAS 26 A 30/03/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1620"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.620
 

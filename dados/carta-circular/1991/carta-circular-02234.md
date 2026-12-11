@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2234"
+id: "bcb:carta-circular:2234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2234"
 titulo: "Carta Circular Nº 2.234"
-data_publicacao: "1991-11-19"
+data: "1991-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Cria titulo e subtítulos no Cosif para registrar Notas do Tesouro Nacional - NTN e ações de empresas privatizáveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-19"
 ementa: "Cria titulo e subtítulos no Cosif para registrar Notas do Tesouro Nacional - NTN e ações de empresas privatizáveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.234
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14086"
+id: "bcb:comunicado:14086"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14086"
 titulo: "COMUNICADO N. 014086"
-data_publicacao: "2006-01-18"
+data: "2006-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14086"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-01-18"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14086"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014086
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2928"
+id: "bcb:circular:2928"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2928"
 titulo: "Circular Nº 2.928"
-data_publicacao: "1999-09-09"
+data: "1999-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida a base de cálculo para a determinação das contribuições das participantes do Fundo Garantidor de Créditos - FGC e os procedimentos para seu recolhimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2928"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-09"
 ementa: "Altera e consolida a base de cálculo para a determinação das contribuições das participantes do Fundo Garantidor de Créditos - FGC e os procedimentos para seu recolhimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2928"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.928
 

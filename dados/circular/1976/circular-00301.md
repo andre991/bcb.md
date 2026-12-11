@@ -1,15 +1,20 @@
 ---
-id: "circular-301"
+id: "bcb:circular:301"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "301"
 titulo: "Circular Nº 301"
-data_publicacao: "1976-05-21"
+data: "1976-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os custos da assistência financeira de que trata a Resolução nº 168/1971."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=301"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-05-21"
 ementa: "Altera os custos da assistência financeira de que trata a Resolução nº 168/1971."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=301"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 301
 

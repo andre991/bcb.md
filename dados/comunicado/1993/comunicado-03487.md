@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3487"
+id: "bcb:comunicado:3487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3487"
 titulo: "COMUNICADO N. 003487"
-data_publicacao: "1993-09-01"
+data: "1993-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 28, 29 E 30 DE AGOSTO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-01"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 28, 29 E 30 DE AGOSTO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003487
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4454"
+id: "bcb:resolucao:4454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4454"
 titulo: "Resolução N° 4.454"
-data_publicacao: "2015-12-17"
+data: "2015-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre auditoria cooperativa no segmento de cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-17"
 ementa: "Dispõe sobre auditoria cooperativa no segmento de cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.454
 

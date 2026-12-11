@@ -1,15 +1,20 @@
 ---
-id: "circular-1153"
+id: "bcb:circular:1153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1153"
 titulo: "Circular Nº 1.153"
-data_publicacao: "1987-03-26"
+data: "1987-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE REFINANCIAMENTO PARA CAPITAL DE GIRO AS MICROEMPRESAS, PEQUENAS E MEDIAS EMPRESAS COMERCIAIS, INDUSTRIAIS E DE PRESTACAO DE SERVICOS - NORMAS COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-26"
 ementa: "PROGRAMA DE REFINANCIAMENTO PARA CAPITAL DE GIRO AS MICROEMPRESAS, PEQUENAS E MEDIAS EMPRESAS COMERCIAIS, INDUSTRIAIS E DE PRESTACAO DE SERVICOS - NORMAS COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.153
 

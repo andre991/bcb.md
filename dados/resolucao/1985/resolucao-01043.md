@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1043"
+id: "bcb:resolucao:1043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1043"
 titulo: "Resolução Nº 1.043"
-data_publicacao: "1985-08-15"
+data: "1985-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO AGROINDUSTRIAL - MUNICIPIOS DO NORTE E NORDESTE ATINGIDOS PELA ESTIAGEM - SUSPENSAO DOS BENEFICIOS - SUSPENSAO PARA NOVOS CREDITOS AGROINDUSTRIAIS, DOS ENCARGOS FINANCEIROS ESTABELECIDO PELA RESOLUCAO 876, DE 20/12/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-08-15"
 ementa: "CREDITO AGROINDUSTRIAL - MUNICIPIOS DO NORTE E NORDESTE ATINGIDOS PELA ESTIAGEM - SUSPENSAO DOS BENEFICIOS - SUSPENSAO PARA NOVOS CREDITOS AGROINDUSTRIAIS, DOS ENCARGOS FINANCEIROS ESTABELECIDO PELA RESOLUCAO 876, DE 20/12/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.043
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-894"
+id: "bcb:circular:894"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "894"
 titulo: "Circular Nº 894"
-data_publicacao: "1984-10-08"
+data: "1984-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - RECURSOS PROPRIOS LIVRES - FLEXIBILIZACAO DE NORMAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=894"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-10-08"
 ementa: "CREDITO RURAL - RECURSOS PROPRIOS LIVRES - FLEXIBILIZACAO DE NORMAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=894"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 894
 

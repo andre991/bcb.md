@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1526"
+id: "bcb:carta-circular:1526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1526"
 titulo: "Carta Circular Nº 1.526"
-data_publicacao: "1986-12-12"
+data: "1986-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA O MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-12"
 ementa: "ATUALIZA O MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.526
 

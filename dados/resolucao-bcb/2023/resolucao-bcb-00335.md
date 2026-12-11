@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-335"
+id: "bcb:resolucao-bcb:335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "335"
 titulo: "Resolução BCB N° 335"
-data_publicacao: "2023-08-16"
+data: "2023-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Constitui o Grupo de Trabalho (GT) para coordenar o Acordo de Cooperação Técnica celebrado entre o Banco Central do Brasil e a Confederação Brasileira das Cooperativas de Crédito (Confebras)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-16"
 ementa: "Constitui o Grupo de Trabalho (GT) para coordenar o Acordo de Cooperação Técnica celebrado entre o Banco Central do Brasil e a Confederação Brasileira das Cooperativas de Crédito (Confebras)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 335
 

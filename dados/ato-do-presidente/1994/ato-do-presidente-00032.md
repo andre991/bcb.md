@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-32"
+id: "bcb:ato-do-presidente:32"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "32"
 titulo: "ATO-PRESI N. 000032"
-data_publicacao: "1994-06-16"
+data: "1994-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da UNIPLAN AD- MINISTRACAO E CONSORCIOS LTDA., CGC n. 30.225.197/0001-28, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=32"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-16"
 ementa: "I - decretar a liquidacao extrajudicial da UNIPLAN AD- MINISTRACAO E CONSORCIOS LTDA., CGC n. 30.225.197/0001-28, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=32"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000032
 

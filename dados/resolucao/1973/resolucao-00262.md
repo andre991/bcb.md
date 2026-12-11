@@ -1,15 +1,20 @@
 ---
-id: "resolucao-262"
+id: "bcb:resolucao:262"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "262"
 titulo: "Resolução Nº 262"
-data_publicacao: "1973-07-19"
+data: "1973-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "CARNE - EXPORTACAO DE CARNE BOVINA - POLITICA DE ABASTECIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=262"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-07-19"
 ementa: "CARNE - EXPORTACAO DE CARNE BOVINA - POLITICA DE ABASTECIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=262"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 262
 

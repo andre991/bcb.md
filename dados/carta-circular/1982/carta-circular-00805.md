@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-805"
+id: "bcb:carta-circular:805"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "805"
 titulo: "Carta Circular Nº 805"
-data_publicacao: "1982-09-21"
+data: "1982-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=805"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-09-21"
 ementa: "Atualiza o MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=805"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 805
 

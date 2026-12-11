@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44792"
+id: "bcb:comunicado:44792"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44792"
 titulo: "Comunicado N° 44.792"
-data_publicacao: "2026-03-02"
+data: "2026-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de sociedade de crédito, financiamento e investimento, conforme consta do pedido de autorização para funcionamento de 17 de setembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44792"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-02"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de sociedade de crédito, financiamento e investimento, conforme consta do pedido de autorização para funcionamento de 17 de setembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44792"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.792
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3933"
+id: "bcb:carta-circular:3933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3933"
 titulo: "Carta Circular N° 3.933"
-data_publicacao: "2019-02-20"
+data: "2019-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca de dispositivos de que tratam a Resolução nº 4.707 e a Circular nº 3.924, ambas de 19 de dezembro de 2018, que dispõem sobre a utilização de recebíveis de arranjo de pagamento em garantia de operações de crédito."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-20"
 ementa: "Esclarece acerca de dispositivos de que tratam a Resolução nº 4.707 e a Circular nº 3.924, ambas de 19 de dezembro de 2018, que dispõem sobre a utilização de recebíveis de arranjo de pagamento em garantia de operações de crédito."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.933
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3025"
+id: "bcb:carta-circular:3025"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3025"
 titulo: "Carta Circular Nº 3.025"
-data_publicacao: "2002-06-21"
+data: "2002-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem adotados para a remessa de informações adicionais no âmbito do sistema Central de Risco de Crédito - SCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3025"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-21"
 ementa: "Divulga procedimentos a serem adotados para a remessa de informações adicionais no âmbito do sistema Central de Risco de Crédito - SCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3025"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.025
 

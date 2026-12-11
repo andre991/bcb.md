@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2038"
+id: "bcb:comunicado:2038"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2038"
 titulo: "COMUNICADO N. 002038"
-data_publicacao: "1990-02-23"
+data: "1990-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA E O FATOR DE CONVERSAO DOS LIMITES OPERACIONAIS E DE GARANTIA (VALOR REFERENCIAL DE FINAN- CIAMENTO - VRF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2038"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-23"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA E O FATOR DE CONVERSAO DOS LIMITES OPERACIONAIS E DE GARANTIA (VALOR REFERENCIAL DE FINAN- CIAMENTO - VRF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2038"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002038
 

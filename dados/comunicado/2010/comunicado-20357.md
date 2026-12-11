@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20357"
+id: "bcb:comunicado:20357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20357"
 titulo: "COMUNICADO N. 020357"
-data_publicacao: "2010-12-01"
+data: "2010-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Amapá S/A (AFAP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-01"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Amapá S/A (AFAP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020357
 

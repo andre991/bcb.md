@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28068"
+id: "bcb:comunicado:28068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28068"
 titulo: "Comunicado Nº 28.068"
-data_publicacao: "2015-06-25"
+data: "2015-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da BRB-Crédito, Financiamento e Investimento S.A.."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-25"
 ementa: "Divulga Declaração de Propósito de responsabilidade da BRB-Crédito, Financiamento e Investimento S.A.."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.068
 

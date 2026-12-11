@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2261"
+id: "bcb:carta-circular:2261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2261"
 titulo: "Carta Circular Nº 2.261"
-data_publicacao: "1992-02-27"
+data: "1992-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "ACRESCENTA TITULOS CONTABEIS A SEREM COMPUTADOS NA APURACAO DO LIMITE DE ENDIVIDAMENTO DE QUE TRATA O ITEM/II DA RESOLUCAO 1556/88, ALTERADA PELA RESOLUCAO 1909/92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-27"
 ementa: "ACRESCENTA TITULOS CONTABEIS A SEREM COMPUTADOS NA APURACAO DO LIMITE DE ENDIVIDAMENTO DE QUE TRATA O ITEM/II DA RESOLUCAO 1556/88, ALTERADA PELA RESOLUCAO 1909/92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.261
 

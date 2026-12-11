@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2346"
+id: "bcb:carta-circular:2346"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2346"
 titulo: "Carta Circular Nº 2.346"
-data_publicacao: "1993-01-27"
+data: "1993-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA NOVOS PROCEDIMENTOS SOBRE A ADMISSAO DE AGENCIA BANCARIA NO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2346"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-27"
 ementa: "DIVULGA NOVOS PROCEDIMENTOS SOBRE A ADMISSAO DE AGENCIA BANCARIA NO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2346"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.346
 

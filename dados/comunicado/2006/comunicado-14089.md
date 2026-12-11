@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14089"
+id: "bcb:comunicado:14089"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14089"
 titulo: "COMUNICADO N. 014089"
-data_publicacao: "2006-01-19"
+data: "2006-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de janeiro de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14089"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-01-19"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de janeiro de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14089"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014089
 

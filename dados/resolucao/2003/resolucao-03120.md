@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3120"
+id: "bcb:resolucao:3120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3120"
 titulo: "Resolução Nº 3.120"
-data_publicacao: "2003-09-25"
+data: "2003-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o último trimestre de 2003."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-25"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o último trimestre de 2003."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.120
 

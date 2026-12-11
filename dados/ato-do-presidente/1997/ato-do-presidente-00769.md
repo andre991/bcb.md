@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-769"
+id: "bcb:ato-do-presidente:769"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "769"
 titulo: "ATO-PRESI N. 000769"
-data_publicacao: "1997-12-01"
+data: "1997-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida pelo Ato PRESI N. 640, de 26.02.97, publica- do no Diario Oficial da Uniao de 28.02.97, a DIVISA FACTORING LTDA. (CGC n. 36.205.193/0001-64), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=769"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-01"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida pelo Ato PRESI N. 640, de 26.02.97, publica- do no Diario Oficial da Uniao de 28.02.97, a DIVISA FACTORING LTDA. (CGC n. 36.205.193/0001-64), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=769"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000769
 

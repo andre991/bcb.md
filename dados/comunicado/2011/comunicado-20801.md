@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20801"
+id: "bcb:comunicado:20801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20801"
 titulo: "COMUNICADO N. 020801"
-data_publicacao: "2011-03-28"
+data: "2011-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Empresários de Assis Chateaubriand - Sicoob Médio Oeste."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Empresários de Assis Chateaubriand - Sicoob Médio Oeste."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020801
 

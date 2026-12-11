@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5068"
+id: "bcb:comunicado:5068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5068"
 titulo: "COMUNICADO N. 005068"
-data_publicacao: "1996-04-02"
+data: "1996-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 30 e 31 de marco e 01 de abril de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-02"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 30 e 31 de marco e 01 de abril de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005068
 

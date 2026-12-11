@@ -1,15 +1,20 @@
 ---
-id: "circular-2877"
+id: "bcb:circular:2877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2877"
 titulo: "Circular Nº 2.877"
-data_publicacao: "1999-03-17"
+data: "1999-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aquisição de quotas de fundos de investimento no exterior por parte das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-17"
 ementa: "Dispõe sobre a aquisição de quotas de fundos de investimento no exterior por parte das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.877
 

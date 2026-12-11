@@ -1,15 +1,20 @@
 ---
-id: "circular-201"
+id: "bcb:circular:201"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "201"
 titulo: "Circular Nº 201"
-data_publicacao: "1973-02-12"
+data: "1973-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUCIONALIZACAO DO SISTEMA OVERDRAFT - REGULAMENTACAO DO SISTEMA EMPRESTIMO A DEPOSITANTES, FACULTANDO AOS BANCOS COMERCIAIS ACOLHER SAQUES SOBRE CONTAS DE DEPOSITOS SEM OU COM INSUFICIENTE PROVISAO DE FUNDOS - ALTERNATIVA PARA A ELIMINACAO DA CONTA 2.04.122 - SALDOS DEVEDORES EM CONTA DE DEPOSITOS - REVOGACAO - DA CIRCULAR 83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=201"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-02-12"
 ementa: "INSTITUCIONALIZACAO DO SISTEMA OVERDRAFT - REGULAMENTACAO DO SISTEMA EMPRESTIMO A DEPOSITANTES, FACULTANDO AOS BANCOS COMERCIAIS ACOLHER SAQUES SOBRE CONTAS DE DEPOSITOS SEM OU COM INSUFICIENTE PROVISAO DE FUNDOS - ALTERNATIVA PARA A ELIMINACAO DA CONTA 2.04.122 - SALDOS DEVEDORES EM CONTA DE DEPOSITOS - REVOGACAO - DA CIRCULAR 83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=201"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 201
 

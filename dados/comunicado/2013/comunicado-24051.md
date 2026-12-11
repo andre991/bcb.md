@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24051"
+id: "bcb:comunicado:24051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24051"
 titulo: "Comunicado Nº 24.051"
-data_publicacao: "2013-06-11"
+data: "2013-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-11"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.051
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-161"
+id: "bcb:circular:161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "161"
 titulo: "Circular Nº 161"
-data_publicacao: "1971-06-30"
+data: "1971-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTACAO DA RESOLUCAO 184, DE 20/05/71, QUE TRATA DA SUBSCRICOES DE ACOES OU DEBENTURES CONVERSIVEIS EM ACOES, NA FORMA DO ARTIGO 30, DA LEI 4595, DE 31/12/64. CONDICOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-06-30"
 ementa: "REGULAMENTACAO DA RESOLUCAO 184, DE 20/05/71, QUE TRATA DA SUBSCRICOES DE ACOES OU DEBENTURES CONVERSIVEIS EM ACOES, NA FORMA DO ARTIGO 30, DA LEI 4595, DE 31/12/64. CONDICOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 161
 

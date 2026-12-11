@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5220"
+id: "bcb:resolucao-cmn:5220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5220"
 titulo: "Resolução CMN N° 5.220"
-data_publicacao: "2025-05-29"
+data: "2025-05-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Autoriza a prorrogação do prazo de pagamento das operações de crédito rural de custeio contratadas por produtores rurais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-29"
 ementa: "Autoriza a prorrogação do prazo de pagamento das operações de crédito rural de custeio contratadas por produtores rurais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.220
 

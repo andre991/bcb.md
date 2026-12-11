@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34118"
+id: "bcb:comunicado:34118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34118"
 titulo: "Comunicado N° 34.118"
-data_publicacao: "2019-09-02"
+data: "2019-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-02"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.118
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4085"
+id: "bcb:resolucao:4085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4085"
 titulo: "Resolução Nº 4.085"
-data_publicacao: "2012-05-24"
+data: "2012-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 9°-B da Resolução nº 2.827, de 30 de março de 2001, ampliando o limite para contratação de operações de crédito de saneamento inseridas no Programa de Aceleração do Crescimento (PAC), e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-24"
 ementa: "Altera o art. 9°-B da Resolução nº 2.827, de 30 de março de 2001, ampliando o limite para contratação de operações de crédito de saneamento inseridas no Programa de Aceleração do Crescimento (PAC), e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.085
 

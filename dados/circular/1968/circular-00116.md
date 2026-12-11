@@ -1,15 +1,20 @@
 ---
-id: "circular-116"
+id: "bcb:circular:116"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "116"
 titulo: "Circular Nº 116"
-data_publicacao: "1968-04-11"
+data: "1968-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que o Banco Central atenderá pedidos de compra de novas obrigações do Tesouro Nacional - tipo reajustável, de um ano de prazo, nas condições que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=116"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-04-11"
 ementa: "Comunica que o Banco Central atenderá pedidos de compra de novas obrigações do Tesouro Nacional - tipo reajustável, de um ano de prazo, nas condições que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=116"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 116
 

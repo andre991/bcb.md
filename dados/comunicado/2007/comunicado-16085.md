@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16085"
+id: "bcb:comunicado:16085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16085"
 titulo: "COMUNICADO N. 016085"
-data_publicacao: "2007-09-12"
+data: "2007-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoa(s) nomeadas para cargos de administração de Administradora de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-12"
 ementa: "Divulga nomes aprovados de pessoa(s) nomeadas para cargos de administração de Administradora de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016085
 

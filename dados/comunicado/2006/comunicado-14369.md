@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14369"
+id: "bcb:comunicado:14369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14369"
 titulo: "COMUNICADO N. 014369"
-data_publicacao: "2006-04-11"
+data: "2006-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-11"
 ementa: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014369
 

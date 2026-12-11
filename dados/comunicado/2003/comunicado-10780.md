@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10780"
+id: "bcb:comunicado:10780"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10780"
 titulo: "COMUNICADO N. 010780"
-data_publicacao: "2003-02-28"
+data: "2003-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Ativa S.A. Corretora de Titulos, Cambio e Valores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10780"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-28"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Ativa S.A. Corretora de Titulos, Cambio e Valores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10780"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010780
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-conjunta-15"
+id: "bcb:resolucao-conjunta:15"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Conjunta"
 numero: "15"
 titulo: "Resolução Conjunta N° 15"
-data_publicacao: "2025-11-28"
+data: "2025-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução Conjunta nº 1, de 4 de maio de 2020, que dispõe sobre a implementação do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=15"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-28"
 ementa: "Altera a Resolução Conjunta nº 1, de 4 de maio de 2020, que dispõe sobre a implementação do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=15"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Conjunta N° 15
 

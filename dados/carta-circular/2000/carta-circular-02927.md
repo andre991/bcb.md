@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2927"
+id: "bcb:carta-circular:2927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2927"
 titulo: "Carta Circular Nº 2.927"
-data_publicacao: "2000-07-27"
+data: "2000-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGA O PRAZO PARA O ATENDIMENTO DA CARTA-CIRCULAR N. 2.915, DE 7.6.2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-27"
 ementa: "PRORROGA O PRAZO PARA O ATENDIMENTO DA CARTA-CIRCULAR N. 2.915, DE 7.6.2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.927
 

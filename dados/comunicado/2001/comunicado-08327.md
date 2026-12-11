@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8327"
+id: "bcb:comunicado:8327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8327"
 titulo: "COMUNICADO N. 008327"
-data_publicacao: "2001-03-30"
+data: "2001-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bol- sas de valores retificacao de CPF de contro- ladora da HM Administradora de Consorcios S/C Ltda. - em liquidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-30"
 ementa: "Comunica as instituicoes financeiras e bol- sas de valores retificacao de CPF de contro- ladora da HM Administradora de Consorcios S/C Ltda. - em liquidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008327
 

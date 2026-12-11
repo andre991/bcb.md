@@ -1,15 +1,20 @@
 ---
-id: "circular-2401"
+id: "bcb:circular:2401"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2401"
 titulo: "Circular Nº 2.401"
-data_publicacao: "1994-01-13"
+data: "1994-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui, no Regulamento de Operações de Câmbio de Natureza Financeira, as operações que menciona."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2401"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-13"
 ementa: "Inclui, no Regulamento de Operações de Câmbio de Natureza Financeira, as operações que menciona."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2401"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.401
 

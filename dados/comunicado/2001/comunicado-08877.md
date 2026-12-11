@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8877"
+id: "bcb:comunicado:8877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8877"
 titulo: "COMUNICADO N. 008877"
-data_publicacao: "2001-09-21"
+data: "2001-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-21"
 ementa: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008877
 

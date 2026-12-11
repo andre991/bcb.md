@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2320"
+id: "bcb:carta-circular:2320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2320"
 titulo: "Carta Circular Nº 2.320"
-data_publicacao: "1992-09-29"
+data: "1992-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE MODIFICACOES EM DOCUMENTOS DO MANUAL DE CREDITO RURAL (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-29"
 ementa: "DISPOE SOBRE MODIFICACOES EM DOCUMENTOS DO MANUAL DE CREDITO RURAL (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.320
 

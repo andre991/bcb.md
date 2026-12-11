@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-731"
+id: "bcb:ato-do-presidente:731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "731"
 titulo: "ATO-PRESI N. 000731"
-data_publicacao: "1997-09-10"
+data: "1997-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o BANCO BOZANO, SIMONSEN S.A. das funcoes de liquidante do BANCO DO ESTADO DO RIO DE JANEIRO S.A. (CGC n. 33.147.315/0001-15), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-10"
 ementa: "I - dispensar o BANCO BOZANO, SIMONSEN S.A. das funcoes de liquidante do BANCO DO ESTADO DO RIO DE JANEIRO S.A. (CGC n. 33.147.315/0001-15), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000731
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3748"
+id: "bcb:carta-circular:3748"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3748"
 titulo: "Carta Circular N° 3.748"
-data_publicacao: "2016-01-18"
+data: "2016-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil da remessa do Documento 2071 - Demonstrativo de Limites Operacionais (DLO), de que trata a Carta Circular nº 3.681, de 24 de novembro de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3748"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-18"
 ementa: "Dispensa as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil da remessa do Documento 2071 - Demonstrativo de Limites Operacionais (DLO), de que trata a Carta Circular nº 3.681, de 24 de novembro de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3748"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.748
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3383"
+id: "bcb:resolucao:3383"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3383"
 titulo: "Resolução Nº 3.383"
-data_publicacao: "2006-07-04"
+data: "2006-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui entre os beneficiários do Grupo \"A\" do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) agricultores familiares reassentados em função da construção de barragens."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3383"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-07-04"
 ementa: "Inclui entre os beneficiários do Grupo \"A\" do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) agricultores familiares reassentados em função da construção de barragens."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3383"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.383
 

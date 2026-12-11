@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27502"
+id: "bcb:comunicado:27502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27502"
 titulo: "Comunicado Nº 27.502"
-data_publicacao: "2015-03-23"
+data: "2015-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Centro Sul do Paraná, Sicredi Centro Sul PR-SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-23"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Centro Sul do Paraná, Sicredi Centro Sul PR-SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.502
 

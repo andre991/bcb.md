@@ -1,15 +1,20 @@
 ---
-id: "circular-1342"
+id: "bcb:circular:1342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1342"
 titulo: "Circular Nº 1.342"
-data_publicacao: "1988-07-29"
+data: "1988-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "REAVALIACAO DE IMOVEIS DE USO PROPRIO - REVISAO E APERFEICOAMENTO DE NORMAS REGULAMENTARES VIGENTES - ALTERACAO DOS CRITERIOS APLICAVEIS A REAVALIACAO DE IMOVEIS DE USO DAS INSTITUICOES FINANCEIRAS E DEMAIS SOCIEDADE AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL, BEM COMO COMPRA E VENDA DE IMOVEIS ENTRE ESSAS INSTITUICOES, ADOTANDO AS ALTERACOES QUE SE FIZEREM NECESSARIAS NO COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-07-29"
 ementa: "REAVALIACAO DE IMOVEIS DE USO PROPRIO - REVISAO E APERFEICOAMENTO DE NORMAS REGULAMENTARES VIGENTES - ALTERACAO DOS CRITERIOS APLICAVEIS A REAVALIACAO DE IMOVEIS DE USO DAS INSTITUICOES FINANCEIRAS E DEMAIS SOCIEDADE AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL, BEM COMO COMPRA E VENDA DE IMOVEIS ENTRE ESSAS INSTITUICOES, ADOTANDO AS ALTERACOES QUE SE FIZEREM NECESSARIAS NO COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.342
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-331"
+id: "bcb:resolucao-bcb:331"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "331"
 titulo: "Resolução BCB N° 331"
-data_publicacao: "2023-06-27"
+data: "2023-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a Política de Responsabilidade Social, Ambiental e Climática (PRSAC) a ser estabelecida por conglomerado prudencial classificado como Tipo 3 e sobre as ações com vistas à sua efetividade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=331"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-27"
 ementa: "Dispõe sobre a Política de Responsabilidade Social, Ambiental e Climática (PRSAC) a ser estabelecida por conglomerado prudencial classificado como Tipo 3 e sobre as ações com vistas à sua efetividade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=331"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 331
 

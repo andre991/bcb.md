@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-575"
+id: "bcb:carta-circular:575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "575"
 titulo: "Carta Circular Nº 575"
-data_publicacao: "1981-03-20"
+data: "1981-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-20"
 ementa: "Altera o MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 575
 

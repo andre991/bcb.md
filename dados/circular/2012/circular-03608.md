@@ -1,15 +1,20 @@
 ---
-id: "circular-3608"
+id: "bcb:circular:3608"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3608"
 titulo: "Circular Nº 3.608"
-data_publicacao: "2012-08-17"
+data: "2012-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.389, de 25 de junho de 2008, que estabelece os procedimentos para o cálculo da parcela do Patrimônio de Referência Exigido (PRE) referente ao risco das exposições em ouro, em moeda estrangeira e em ativos e passivos sujeitos à variação cambial (PCAM), de que trata a Resolução nº 3.490, de 29 de agosto de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3608"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-17"
 ementa: "Altera a Circular nº 3.389, de 25 de junho de 2008, que estabelece os procedimentos para o cálculo da parcela do Patrimônio de Referência Exigido (PRE) referente ao risco das exposições em ouro, em moeda estrangeira e em ativos e passivos sujeitos à variação cambial (PCAM), de que trata a Resolução nº 3.490, de 29 de agosto de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3608"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.608
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9549"
+id: "bcb:comunicado:9549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9549"
 titulo: "COMUNICADO N. 009549"
-data_publicacao: "2002-05-23"
+data: "2002-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica mudanca de denominacao do DERES para DELIQ."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-23"
 ementa: "Comunica mudanca de denominacao do DERES para DELIQ."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009549
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18688"
+id: "bcb:comunicado:18688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18688"
 titulo: "COMUNICADO N. 018688"
-data_publicacao: "2009-07-10"
+data: "2009-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens e de Arquivos da RSFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-10"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens e de Arquivos da RSFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018688
 

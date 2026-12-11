@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-256"
+id: "bcb:instrucao-normativa-bcb:256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "256"
 titulo: "Instrução Normativa BCB N° 256"
-data_publicacao: "2022-03-30"
+data: "2022-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida procedimentos e critérios para a divulgação das informações relativas às taxas de conversão de gastos em moeda estrangeira por meio de cartão de uso internacional, conforme determina o Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-30"
 ementa: "Consolida procedimentos e critérios para a divulgação das informações relativas às taxas de conversão de gastos em moeda estrangeira por meio de cartão de uso internacional, conforme determina o Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 256
 

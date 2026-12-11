@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3650"
+id: "bcb:resolucao:3650"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3650"
 titulo: "Resolução Nº 3.650"
-data_publicacao: "2008-11-26"
+data: "2008-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Cria linha de crédito para refinanciamento de dívidas de cooperados, contratadas por meio de cooperativas de crédito, no âmbito do Pronaf, de que trata o art. 57 da Lei nº 11.775, de 17 de setembro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3650"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-26"
 ementa: "Cria linha de crédito para refinanciamento de dívidas de cooperados, contratadas por meio de cooperativas de crédito, no âmbito do Pronaf, de que trata o art. 57 da Lei nº 11.775, de 17 de setembro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3650"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.650
 

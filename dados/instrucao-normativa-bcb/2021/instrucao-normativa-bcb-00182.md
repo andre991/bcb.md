@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-182"
+id: "bcb:instrucao-normativa-bcb:182"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "182"
 titulo: "Instrução Normativa BCB N° 182"
-data_publicacao: "2021-11-05"
+data: "2021-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga o item 2 da alínea 'a' do inciso II do art. 2º da Instrução Normativa BCB nº 158, de 30 de setembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=182"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-05"
 ementa: "Revoga o item 2 da alínea 'a' do inciso II do art. 2º da Instrução Normativa BCB nº 158, de 30 de setembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=182"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 182
 

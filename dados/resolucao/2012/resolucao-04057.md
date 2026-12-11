@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4057"
+id: "bcb:resolucao:4057"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4057"
 titulo: "Resolução Nº 4.057"
-data_publicacao: "2012-02-29"
+data: "2012-02-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as condições para renegociação de dívidas de produtores rurais que tiveram perda de renda em função de estiagem na região Sul, e as disposições dos Programas Procap-Agro e ABC, ao amparo de recursos do BNDES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4057"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-29"
 ementa: "Altera as condições para renegociação de dívidas de produtores rurais que tiveram perda de renda em função de estiagem na região Sul, e as disposições dos Programas Procap-Agro e ABC, ao amparo de recursos do BNDES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4057"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.057
 

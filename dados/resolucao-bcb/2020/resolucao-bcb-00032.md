@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-32"
+id: "bcb:resolucao-bcb:32"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "32"
 titulo: "Resolução BCB N° 32"
-data_publicacao: "2020-10-29"
+data: "2020-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os requisitos técnicos e procedimentos operacionais para a implementação no País do Sistema Financeiro Aberto (Open Banking)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=32"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-29"
 ementa: "Estabelece os requisitos técnicos e procedimentos operacionais para a implementação no País do Sistema Financeiro Aberto (Open Banking)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=32"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 32
 

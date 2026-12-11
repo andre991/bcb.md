@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21793"
+id: "bcb:comunicado:21793"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21793"
 titulo: "COMUNICADO N. 021793"
-data_publicacao: "2011-12-15"
+data: "2011-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras partici- pantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21793"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-15"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras partici- pantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21793"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021793
 

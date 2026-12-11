@@ -1,15 +1,20 @@
 ---
-id: "circular-4020"
+id: "bcb:circular:4020"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4020"
 titulo: "Circular N° 4.020"
-data_publicacao: "2020-05-22"
+data: "2020-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa de autorização prévia do Banco Central do Brasil alterações de regulamentos de arranjos de pagamentos promovidas visando a realizar transações de pagamento relacionadas com contas do tipo poupança social digital de que trata a Lei nº 13.982, de 2 de abril de 2020, e impõe limites às tarifas aplicáveis a essas transações em arranjos de pagamento na modalidade \"compra\" e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4020"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-22"
 ementa: "Dispensa de autorização prévia do Banco Central do Brasil alterações de regulamentos de arranjos de pagamentos promovidas visando a realizar transações de pagamento relacionadas com contas do tipo poupança social digital de que trata a Lei nº 13.982, de 2 de abril de 2020, e impõe limites às tarifas aplicáveis a essas transações em arranjos de pagamento na modalidade \"compra\" e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4020"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.020
 

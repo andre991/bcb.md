@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8185"
+id: "bcb:comunicado:8185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8185"
 titulo: "COMUNICADO N. 008185"
-data_publicacao: "2001-02-01"
+data: "2001-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores solicitacao dos Liquidantes da ADRESS - ADMINISTRACAO, REPRESENTACAO DE SISTEMAS DE SAUDE LTDA. - Em Liquidacao Extrajudicial e SAUDE UNICOR ASSISTENCIA MEDICA LTDA. - UNICOR - Em Liquidacao Extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-01"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores solicitacao dos Liquidantes da ADRESS - ADMINISTRACAO, REPRESENTACAO DE SISTEMAS DE SAUDE LTDA. - Em Liquidacao Extrajudicial e SAUDE UNICOR ASSISTENCIA MEDICA LTDA. - UNICOR - Em Liquidacao Extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008185
 

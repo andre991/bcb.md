@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-669"
+id: "bcb:instrucao-normativa-bcb:669"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "669"
 titulo: "Instrução Normativa BCB N° 669"
-data_publicacao: "2025-09-29"
+data: "2025-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 512, de 30 de agosto de 2024, que dispõe sobre os limites de valor para as transações no âmbito do Pix, para ajustar os critérios que devem ser observados pelos participantes para estabelecer limites máximos de valor para as transações."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=669"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-29"
 ementa: "Altera a Instrução Normativa BCB nº 512, de 30 de agosto de 2024, que dispõe sobre os limites de valor para as transações no âmbito do Pix, para ajustar os critérios que devem ser observados pelos participantes para estabelecer limites máximos de valor para as transações."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=669"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 669
 

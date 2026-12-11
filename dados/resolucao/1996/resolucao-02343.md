@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2343"
+id: "bcb:resolucao:2343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2343"
 titulo: "Resolução Nº 2.343"
-data_publicacao: "1996-12-19"
+data: "1996-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a remessa de informações de que trata a Resolução nº 2.303, de 25.07.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-19"
 ementa: "Disciplina a remessa de informações de que trata a Resolução nº 2.303, de 25.07.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.343
 

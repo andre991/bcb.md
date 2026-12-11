@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15175"
+id: "bcb:comunicado:15175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15175"
 titulo: "COMUNICADO N. 015175"
-data_publicacao: "2006-12-26"
+data: "2006-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na UBS Pactual Asset Management S.A. DTVM"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na UBS Pactual Asset Management S.A. DTVM"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015175
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4531"
+id: "bcb:resolucao:4531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4531"
 titulo: "Resolução N° 4.531"
-data_publicacao: "2016-11-24"
+data: "2016-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do art. 9º da Resolução nº 2.827, de 30 de março de 2001, que consolida e redefine as regras para o contingenciamento do crédito ao setor público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-24"
 ementa: "Altera a redação do art. 9º da Resolução nº 2.827, de 30 de março de 2001, que consolida e redefine as regras para o contingenciamento do crédito ao setor público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.531
 

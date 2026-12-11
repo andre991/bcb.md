@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24170"
+id: "bcb:comunicado:24170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24170"
 titulo: "Comunicado Nº 24.170"
-data_publicacao: "2013-07-08"
+data: "2013-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Pine Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-08"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Pine Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.170
 

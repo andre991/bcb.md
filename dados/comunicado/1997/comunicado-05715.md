@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5715"
+id: "bcb:comunicado:5715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5715"
 titulo: "COMUNICADO N. 005715"
-data_publicacao: "1997-07-18"
+data: "1997-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa, ao Banco Central do Brasil, das informacoes de que trata o art. 3o da Circular no 2.768, de 16.07.97."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-18"
 ementa: "Esclarece sobre a remessa, ao Banco Central do Brasil, das informacoes de que trata o art. 3o da Circular no 2.768, de 16.07.97."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005715
 

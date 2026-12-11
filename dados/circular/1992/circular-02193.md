@@ -1,15 +1,20 @@
 ---
-id: "circular-2193"
+id: "bcb:circular:2193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2193"
 titulo: "Circular Nº 2.193"
-data_publicacao: "1992-06-26"
+data: "1992-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os valores estabelecidos pela Circular nº 2.139, de 26.02.92, para efeito de cobrança das taxas de serviço previstas no regulamento anexo à Resolução nº 1.682, de 31.01.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-26"
 ementa: "Altera os valores estabelecidos pela Circular nº 2.139, de 26.02.92, para efeito de cobrança das taxas de serviço previstas no regulamento anexo à Resolução nº 1.682, de 31.01.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.193
 

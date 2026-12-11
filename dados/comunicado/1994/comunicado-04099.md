@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4099"
+id: "bcb:comunicado:4099"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4099"
 titulo: "COMUNICADO N. 004099"
-data_publicacao: "1994-08-11"
+data: "1994-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga taxa de juros para calculo dos encargos financeiros das operacoes ao amparo da Linha de Credito de Liquidez - Circular n. 2.455, de 27.07.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4099"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-11"
 ementa: "Divulga taxa de juros para calculo dos encargos financeiros das operacoes ao amparo da Linha de Credito de Liquidez - Circular n. 2.455, de 27.07.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4099"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004099
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11768"
+id: "bcb:comunicado:11768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11768"
 titulo: "COMUNICADO N. 011768"
-data_publicacao: "2004-01-13"
+data: "2004-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 10, 11 e 12 de janeiro de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-13"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 10, 11 e 12 de janeiro de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011768
 

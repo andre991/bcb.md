@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2190"
+id: "bcb:resolucao:2190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2190"
 titulo: "Resolução Nº 2.190"
-data_publicacao: "1995-08-23"
+data: "1995-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 6º do Regulamento anexo à Resolução nº 1.980, de 30.04.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-23"
 ementa: "Altera o art. 6º do Regulamento anexo à Resolução nº 1.980, de 30.04.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.190
 

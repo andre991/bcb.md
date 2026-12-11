@@ -1,15 +1,20 @@
 ---
-id: "resolucao-332"
+id: "bcb:resolucao:332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "332"
 titulo: "Resolução Nº 332"
-data_publicacao: "1975-07-23"
+data: "1975-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre a utilização de Letras do Tesouro Nacional, para efeito dos recolhimentos compulsórios a que estão sujeitos os bancos comerciais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-07-23"
 ementa: "Baixa normas sobre a utilização de Letras do Tesouro Nacional, para efeito dos recolhimentos compulsórios a que estão sujeitos os bancos comerciais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 332
 

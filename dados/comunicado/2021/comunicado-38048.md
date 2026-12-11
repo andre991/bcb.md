@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38048"
+id: "bcb:comunicado:38048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38048"
 titulo: "Comunicado N° 38.048"
-data_publicacao: "2021-12-13"
+data: "2021-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas que integram o grupo de controle de Instituição de Pagamento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-13"
 ementa: "Divulga nome de pessoas que integram o grupo de controle de Instituição de Pagamento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.048
 

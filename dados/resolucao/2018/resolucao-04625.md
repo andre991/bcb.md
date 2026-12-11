@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4625"
+id: "bcb:resolucao:4625"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4625"
 titulo: "Resolução N° 4.625"
-data_publicacao: "2018-01-25"
+data: "2018-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga a data de obrigatoriedade de apresentação do Cadastro Ambiental Rural (CAR) para a concessão de crédito rural no Bioma Amazônia e substitui a Taxa de Juros de Longo Prazo (TJLP) pela Taxa de Longo Prazo (TLP) nas operações contratadas ao amparo do Programa de Capitalização de Cooperativas Agropecuárias (Procap-Agro) e do Programa de Desenvolvimento Cooperativo para Agregação de Valor à Produção Agropecuária (Prodecoop)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4625"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-25"
 ementa: "Prorroga a data de obrigatoriedade de apresentação do Cadastro Ambiental Rural (CAR) para a concessão de crédito rural no Bioma Amazônia e substitui a Taxa de Juros de Longo Prazo (TJLP) pela Taxa de Longo Prazo (TLP) nas operações contratadas ao amparo do Programa de Capitalização de Cooperativas Agropecuárias (Procap-Agro) e do Programa de Desenvolvimento Cooperativo para Agregação de Valor à Produção Agropecuária (Prodecoop)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4625"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.625
 

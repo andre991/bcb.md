@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10470"
+id: "bcb:comunicado:10470"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10470"
 titulo: "COMUNICADO N. 010470"
-data_publicacao: "2002-12-03"
+data: "2002-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 de novembro e 01 e 02 de dezembro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10470"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-03"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 de novembro e 01 e 02 de dezembro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10470"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010470
 

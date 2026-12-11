@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2543"
+id: "bcb:resolucao:2543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2543"
 titulo: "Resolução Nº 2.543"
-data_publicacao: "1998-08-26"
+data: "1998-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece nova conceituação de capital mínimo compatível com o grau de risco das operações ativas das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-26"
 ementa: "Estabelece nova conceituação de capital mínimo compatível com o grau de risco das operações ativas das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.543
 

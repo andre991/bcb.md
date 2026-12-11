@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2894"
+id: "bcb:carta-circular:2894"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2894"
 titulo: "Carta Circular Nº 2.894"
-data_publicacao: "2000-02-01"
+data: "2000-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a documentação relativa às operações praticadas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2894"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-01"
 ementa: "Esclarece sobre a documentação relativa às operações praticadas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2894"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.894
 

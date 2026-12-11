@@ -1,14 +1,18 @@
 ---
-id: "carta-circular-3895"
+id: "bcb:carta-circular:3895"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3895"
 titulo: "Carta Circular N° 3.895"
-data_publicacao: "2018-08-07"
+data: "2018-08-07"
 orgao: "Banco Central do Brasil"
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3895"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-07"
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3895"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.895
 

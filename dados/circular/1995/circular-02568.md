@@ -1,15 +1,20 @@
 ---
-id: "circular-2568"
+id: "bcb:circular:2568"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2568"
 titulo: "Circular Nº 2.568"
-data_publicacao: "1995-05-04"
+data: "1995-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a classificação de fatores de risco de operações ativas, bem como os procedimentos para contabilização de operações de cessão de crédito e de receitas e despesas a apropriar."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2568"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-04"
 ementa: "Altera a classificação de fatores de risco de operações ativas, bem como os procedimentos para contabilização de operações de cessão de crédito e de receitas e despesas a apropriar."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2568"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.568
 

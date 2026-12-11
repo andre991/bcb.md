@@ -1,15 +1,20 @@
 ---
-id: "circular-941"
+id: "bcb:circular:941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "941"
 titulo: "Circular Nº 941"
-data_publicacao: "1985-07-02"
+data: "1985-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "OURO - AQUISICOES NO MERCADO INTERNO - AUMENTO DA PARTICIPACAO NO MERCADO NACIONAL DE OURO, REALIZANDO OPERACOES DE COMPRA DE METAL REFINADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-07-02"
 ementa: "OURO - AQUISICOES NO MERCADO INTERNO - AUMENTO DA PARTICIPACAO NO MERCADO NACIONAL DE OURO, REALIZANDO OPERACOES DE COMPRA DE METAL REFINADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 941
 

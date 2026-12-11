@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42644"
+id: "bcb:comunicado:42644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42644"
 titulo: "Comunicado N° 42.644"
-data_publicacao: "2024-12-31"
+data: "2024-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em janeiro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-31"
 ementa: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em janeiro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.644
 

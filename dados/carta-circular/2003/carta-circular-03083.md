@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3083"
+id: "bcb:carta-circular:3083"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3083"
 titulo: "Carta Circular Nº 3.083"
-data_publicacao: "2003-02-13"
+data: "2003-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, altera e exclui títulos e subtítulos no Cosif para administradoras de consórcios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3083"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-13"
 ementa: "Cria, altera e exclui títulos e subtítulos no Cosif para administradoras de consórcios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3083"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.083
 

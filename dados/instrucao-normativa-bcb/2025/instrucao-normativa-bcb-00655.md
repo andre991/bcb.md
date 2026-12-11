@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-655"
+id: "bcb:instrucao-normativa-bcb:655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "655"
 titulo: "Instrução Normativa BCB N° 655"
-data_publicacao: "2025-08-28"
+data: "2025-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 8.0 do Manual Operacional do Diretório de Identificadores de Contas Transacionais (DICT), que compõe o Regulamento do Pix."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-28"
 ementa: "Divulga a versão 8.0 do Manual Operacional do Diretório de Identificadores de Contas Transacionais (DICT), que compõe o Regulamento do Pix."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 655
 

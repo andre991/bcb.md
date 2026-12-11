@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-198"
+id: "bcb:resolucao-bcb:198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "198"
 titulo: "Resolução BCB N° 198"
-data_publicacao: "2022-03-11"
+data: "2022-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o requerimento mínimo de Patrimônio de Referência de Instituição de Pagamento (PRIP) de conglomerado do Tipo 2, nos termos da Resolução BCB nº 197, de 11 de março de 2022, e de instituição de pagamento não integrante de conglomerado prudencial, e sobre a metodologia de apuração desses requerimentos e a respectiva estrutura de gerenciamento contínuo de riscos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-11"
 ementa: "Dispõe sobre o requerimento mínimo de Patrimônio de Referência de Instituição de Pagamento (PRIP) de conglomerado do Tipo 2, nos termos da Resolução BCB nº 197, de 11 de março de 2022, e de instituição de pagamento não integrante de conglomerado prudencial, e sobre a metodologia de apuração desses requerimentos e a respectiva estrutura de gerenciamento contínuo de riscos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 198
 

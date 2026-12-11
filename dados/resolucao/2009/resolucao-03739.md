@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3739"
+id: "bcb:resolucao:3739"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3739"
 titulo: "Resolução Nº 3.739"
-data_publicacao: "2009-06-22"
+data: "2009-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Institui, no âmbito do BNDES, o Programa de Capitalização de Cooperativas Agropecuárias (ProcapAgro)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3739"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-22"
 ementa: "Institui, no âmbito do BNDES, o Programa de Capitalização de Cooperativas Agropecuárias (ProcapAgro)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3739"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.739
 

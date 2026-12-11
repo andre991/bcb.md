@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44177"
+id: "bcb:comunicado:44177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44177"
 titulo: "Comunicado N° 44.177"
-data_publicacao: "2025-11-07"
+data: "2025-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/12/2025"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-07"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/12/2025"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.177
 

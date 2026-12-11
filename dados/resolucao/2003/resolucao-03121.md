@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3121"
+id: "bcb:resolucao:3121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3121"
 titulo: "Resolução Nº 3.121"
-data_publicacao: "2003-09-25"
+data: "2003-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas que estabelecem as diretrizes pertinentes à aplicação dos recursos dos planos de benefícios das entidades fechadas de previdência complementar."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-25"
 ementa: "Altera e consolida as normas que estabelecem as diretrizes pertinentes à aplicação dos recursos dos planos de benefícios das entidades fechadas de previdência complementar."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.121
 

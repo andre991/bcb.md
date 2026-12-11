@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3497"
+id: "bcb:carta-circular:3497"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3497"
 titulo: "Carta Circular Nº 3.497"
-data_publicacao: "2011-04-04"
+data: "2011-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre procedimentos adicionais para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3497"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-04"
 ementa: "Esclarece sobre procedimentos adicionais para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3497"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.497
 

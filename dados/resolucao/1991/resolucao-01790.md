@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1790"
+id: "bcb:resolucao:1790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1790"
 titulo: "Resolução Nº 1.790"
-data_publicacao: "1991-02-22"
+data: "1991-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA DIVERSOS PRODUTOS DAS SAFRAS DA SECA 1991 E DA REGIÃO NORDESTE E ESTADOS DE RORAIMA E PARÁ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-22"
 ementa: "DIVULGA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA DIVERSOS PRODUTOS DAS SAFRAS DA SECA 1991 E DA REGIÃO NORDESTE E ESTADOS DE RORAIMA E PARÁ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.790
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19713"
+id: "bcb:comunicado:19713"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19713"
 titulo: "COMUNICADO N. 019713"
-data_publicacao: "2010-05-14"
+data: "2010-05-14"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19713"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-14"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19713"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019713
 

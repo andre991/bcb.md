@@ -1,15 +1,20 @@
 ---
-id: "circular-2908"
+id: "bcb:circular:2908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2908"
 titulo: "Circular Nº 2.908"
-data_publicacao: "1999-07-07"
+data: "1999-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Reduz a alíquota do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas de debêntures e contratos de assunção de obrigações vinculados a operações realizadas com o exterior de que trata a Circular nº 2.759, de 04 de junho de 1997, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-07"
 ementa: "Reduz a alíquota do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas de debêntures e contratos de assunção de obrigações vinculados a operações realizadas com o exterior de que trata a Circular nº 2.759, de 04 de junho de 1997, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.908
 

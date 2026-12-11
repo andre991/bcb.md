@@ -1,15 +1,20 @@
 ---
-id: "circular-1416"
+id: "bcb:circular:1416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1416"
 titulo: "Circular Nº 1.416"
-data_publicacao: "1989-01-15"
+data: "1989-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Determina feriado bancário, em todo o território nacional, nos dias 16 e 17/1/89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-15"
 ementa: "Determina feriado bancário, em todo o território nacional, nos dias 16 e 17/1/89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.416
 

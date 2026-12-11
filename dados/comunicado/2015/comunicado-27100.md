@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27100"
+id: "bcb:comunicado:27100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27100"
 titulo: "Comunicado Nº 27.100"
-data_publicacao: "2015-01-15"
+data: "2015-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração e de participação do controle societário na Incentivo S.A. Distribuidora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração e de participação do controle societário na Incentivo S.A. Distribuidora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.100
 

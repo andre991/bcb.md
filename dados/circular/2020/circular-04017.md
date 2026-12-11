@@ -1,15 +1,20 @@
 ---
-id: "circular-4017"
+id: "bcb:circular:4017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4017"
 titulo: "Circular N° 4.017"
-data_publicacao: "2020-05-08"
+data: "2020-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera parâmetros para o cálculo e a cobrança de custo financeiro das instituições financeiras que apresentarem deficiência nas exigibilidades de direcionamento de recursos para o crédito rural, de que trata a Seção 8 (Cálculo e Cobrança de Custo Financeiro por Deficiência no Cumprimento das Exigibilidades) do Capítulo 6 (Recursos) do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-08"
 ementa: "Altera parâmetros para o cálculo e a cobrança de custo financeiro das instituições financeiras que apresentarem deficiência nas exigibilidades de direcionamento de recursos para o crédito rural, de que trata a Seção 8 (Cálculo e Cobrança de Custo Financeiro por Deficiência no Cumprimento das Exigibilidades) do Capítulo 6 (Recursos) do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.017
 

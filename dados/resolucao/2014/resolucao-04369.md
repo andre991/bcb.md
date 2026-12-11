@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4369"
+id: "bcb:resolucao:4369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4369"
 titulo: "Resolução Nº 4.369"
-data_publicacao: "2014-09-18"
+data: "2014-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do art. 9º-W da Resolução nº 2.827, de 30 de março de 2001, para ampliar o limite autorizado para a contratação de operações de crédito destinadas a financiar projetos de Pavimentação e Qualificação de Vias Urbanas selecionados para o Programa de Aceleração do Crescimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-18"
 ementa: "Altera a redação do art. 9º-W da Resolução nº 2.827, de 30 de março de 2001, para ampliar o limite autorizado para a contratação de operações de crédito destinadas a financiar projetos de Pavimentação e Qualificação de Vias Urbanas selecionados para o Programa de Aceleração do Crescimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.369
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-921"
+id: "bcb:ato-do-presidente:921"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "921"
 titulo: "ATO-PRESI N. 000921"
-data_publicacao: "2001-03-28"
+data: "2001-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial da RSM ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CNPJ 61.061.032/0001-91), com sede em Sao Caetano do Sul (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=921"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-28"
 ementa: "I _ decretar a liquidacao extrajudicial da RSM ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CNPJ 61.061.032/0001-91), com sede em Sao Caetano do Sul (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=921"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000921
 

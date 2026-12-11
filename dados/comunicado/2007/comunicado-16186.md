@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16186"
+id: "bcb:comunicado:16186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16186"
 titulo: "COMUNICADO N. 016186"
-data_publicacao: "2007-10-15"
+data: "2007-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Máxima S/A Distribuidora de Títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Máxima S/A Distribuidora de Títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016186
 

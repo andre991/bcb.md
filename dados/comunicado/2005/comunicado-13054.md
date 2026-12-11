@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13054"
+id: "bcb:comunicado:13054"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13054"
 titulo: "COMUNICADO N. 013054"
-data_publicacao: "2005-03-02"
+data: "2005-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Cooperativa de Economia e Crédito Mútuo dos Pequenos Empresários, Microempresários e Microempreendedores da Produção Industrial do Distrito Federal Ltda. - Sicoob Credindústria"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13054"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Cooperativa de Economia e Crédito Mútuo dos Pequenos Empresários, Microempresários e Microempreendedores da Produção Industrial do Distrito Federal Ltda. - Sicoob Credindústria"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13054"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013054
 

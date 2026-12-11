@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3061"
+id: "bcb:carta-circular:3061"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3061"
 titulo: "Carta Circular Nº 3.061"
-data_publicacao: "2002-12-11"
+data: "2002-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera subtítulo contábil de conta no Cosif."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3061"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-11"
 ementa: "Altera subtítulo contábil de conta no Cosif."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3061"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.061
 

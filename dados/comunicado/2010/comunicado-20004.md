@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20004"
+id: "bcb:comunicado:20004"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20004"
 titulo: "COMUNICADO N. 020004"
-data_publicacao: "2010-08-05"
+data: "2010-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à aquisição do controle societário da Link S.A. Corretora de Câmbio, Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20004"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-05"
 ementa: "Divulga Declaração de Propósito relativa à aquisição do controle societário da Link S.A. Corretora de Câmbio, Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20004"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020004
 

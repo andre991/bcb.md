@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3264"
+id: "bcb:comunicado:3264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3264"
 titulo: "COMUNICADO N. 003264"
-data_publicacao: "1993-04-02"
+data: "1993-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os indices de atualizacao dos saldos dos depositos de poupanca."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-02"
 ementa: "Divulga os indices de atualizacao dos saldos dos depositos de poupanca."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003264
 

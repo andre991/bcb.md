@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1356"
+id: "bcb:ato-do-presidente:1356"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1356"
 titulo: "Ato do Presidente N° 1.356"
-data_publicacao: "2021-12-09"
+data: "2021-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta o encerramento da liquidação extrajudicial do Banco Mais S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1356"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-09"
 ementa: "Decreta o encerramento da liquidação extrajudicial do Banco Mais S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1356"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.356
 

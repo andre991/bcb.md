@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2694"
+id: "bcb:comunicado:2694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2694"
 titulo: "COMUNICADO N. 002694"
-data_publicacao: "1992-01-31"
+data: "1992-01-31"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-31"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002694
 

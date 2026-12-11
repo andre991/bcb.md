@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7382"
+id: "bcb:comunicado:7382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7382"
 titulo: "COMUNICADO N. 007382"
-data_publicacao: "2000-03-22"
+data: "2000-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, seu vies e as taxas de acrescimo a Taxa SELIC a serem utilizadas nas operacoes do Redesconto do Banco Central, a partir de 23 de marco de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-22"
 ementa: "Divulga a meta para a Taxa SELIC, seu vies e as taxas de acrescimo a Taxa SELIC a serem utilizadas nas operacoes do Redesconto do Banco Central, a partir de 23 de marco de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007382
 

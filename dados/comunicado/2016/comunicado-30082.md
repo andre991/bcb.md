@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30082"
+id: "bcb:comunicado:30082"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30082"
 titulo: "Comunicado N° 30.082"
-data_publicacao: "2016-10-27"
+data: "2016-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Original S.A. e do Banco Original do Agronegócio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30082"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Original S.A. e do Banco Original do Agronegócio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30082"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.082
 

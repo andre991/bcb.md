@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2587"
+id: "bcb:carta-circular:2587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2587"
 titulo: "Carta Circular Nº 2.587"
-data_publicacao: "1995-10-03"
+data: "1995-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da possibilidade de aplicacao de recursos das entidades fechadas de previdencia privada em quotas de fundos de investimento financeiro e de fundos de aplicacao em quotas de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-03"
 ementa: "Esclarece acerca da possibilidade de aplicacao de recursos das entidades fechadas de previdencia privada em quotas de fundos de investimento financeiro e de fundos de aplicacao em quotas de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.587
 

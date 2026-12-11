@@ -1,15 +1,20 @@
 ---
-id: "circular-3684"
+id: "bcb:circular:3684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3684"
 titulo: "Circular Nº 3.684"
-data_publicacao: "2013-11-20"
+data: "2013-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece metodologia padronizada para a realização de análise de sensibilidade do valor de mercado do Certificado de Operações Estruturadas (COE), para fins de informação à entidade administradora do sistema de registro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-20"
 ementa: "Estabelece metodologia padronizada para a realização de análise de sensibilidade do valor de mercado do Certificado de Operações Estruturadas (COE), para fins de informação à entidade administradora do sistema de registro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.684
 

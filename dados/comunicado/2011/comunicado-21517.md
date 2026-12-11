@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21517"
+id: "bcb:comunicado:21517"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21517"
 titulo: "COMUNICADO N. 021517"
-data_publicacao: "2011-09-22"
+data: "2011-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica edição de Portaria Conjunta CNJ/BACEN, sobre a constituição de Grupo Gestor do Sistema Bacen Jud."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21517"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-22"
 ementa: "Comunica edição de Portaria Conjunta CNJ/BACEN, sobre a constituição de Grupo Gestor do Sistema Bacen Jud."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21517"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021517
 

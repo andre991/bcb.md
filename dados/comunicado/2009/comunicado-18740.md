@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18740"
+id: "bcb:comunicado:18740"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18740"
 titulo: "COMUNICADO N. 018740"
-data_publicacao: "2009-07-23"
+data: "2009-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Liquidez Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18740"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-23"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Liquidez Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18740"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018740
 

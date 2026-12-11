@@ -1,14 +1,18 @@
 ---
-id: "decisao-conjunta-16"
+id: "bcb:decisao-conjunta:16"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Decisão Conjunta"
 numero: "16"
 titulo: "DECISAO-CONJUNTA N. 000016"
-data_publicacao: "2005-12-28"
+data: "2005-12-28"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=16"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-28"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=16"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # DECISAO-CONJUNTA N. 000016
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4827"
+id: "bcb:resolucao:4827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4827"
 titulo: "Resolução N° 4.827"
-data_publicacao: "2020-06-18"
+data: "2020-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Define as Taxas de Juros do Crédito Rural (TCR) a serem aplicadas às operações contratadas a partir de 1º de julho de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-18"
 ementa: "Define as Taxas de Juros do Crédito Rural (TCR) a serem aplicadas às operações contratadas a partir de 1º de julho de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.827
 

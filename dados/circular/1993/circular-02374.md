@@ -1,15 +1,20 @@
 ---
-id: "circular-2374"
+id: "bcb:circular:2374"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2374"
 titulo: "Circular Nº 2.374"
-data_publicacao: "1993-10-21"
+data: "1993-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os valores de remuneração, ao Banco do Brasil S.A., pelos serviços de acolhimento e processamento de documentos no sistema \"caixa única\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2374"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-21"
 ementa: "Altera os valores de remuneração, ao Banco do Brasil S.A., pelos serviços de acolhimento e processamento de documentos no sistema \"caixa única\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2374"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.374
 

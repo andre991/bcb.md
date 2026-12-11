@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3258"
+id: "bcb:carta-circular:3258"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3258"
 titulo: "Carta Circular Nº 3.258"
-data_publicacao: "2006-12-28"
+data: "2006-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui atributos de desdobramento de subgrupo, exclui e cria títulos no Cosif."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3258"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-28"
 ementa: "Exclui atributos de desdobramento de subgrupo, exclui e cria títulos no Cosif."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3258"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.258
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42045"
+id: "bcb:comunicado:42045"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42045"
 titulo: "Comunicado N° 42.045"
-data_publicacao: "2024-08-28"
+data: "2024-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42045"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-28"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42045"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.045
 

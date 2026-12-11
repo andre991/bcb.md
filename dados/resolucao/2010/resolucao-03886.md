@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3886"
+id: "bcb:resolucao:3886"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3886"
 titulo: "Resolução Nº 3.886"
-data_publicacao: "2010-07-22"
+data: "2010-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3886"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-22"
 ementa: "Ajusta normas do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3886"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.886
 

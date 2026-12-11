@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5919"
+id: "bcb:comunicado:5919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5919"
 titulo: "COMUNICADO N. 005919"
-data_publicacao: "1997-11-25"
+data: "1997-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do Inquerito da CORRETORA BANFORT DE CAMBIO E VALORES S.A. e o levanta- mento do gravame de indisponibilida- de sobre os bens de ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-25"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do Inquerito da CORRETORA BANFORT DE CAMBIO E VALORES S.A. e o levanta- mento do gravame de indisponibilida- de sobre os bens de ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005919
 

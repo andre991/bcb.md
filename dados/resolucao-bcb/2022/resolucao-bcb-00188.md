@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-188"
+id: "bcb:resolucao-bcb:188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "188"
 titulo: "Resolução BCB N° 188"
-data_publicacao: "2022-02-23"
+data: "2022-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Define e consolida as regras do recolhimento compulsório sobre recursos de depósitos de poupança."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-23"
 ementa: "Define e consolida as regras do recolhimento compulsório sobre recursos de depósitos de poupança."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 188
 

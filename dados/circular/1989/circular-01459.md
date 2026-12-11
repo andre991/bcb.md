@@ -1,15 +1,20 @@
 ---
-id: "circular-1459"
+id: "bcb:circular:1459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1459"
 titulo: "Circular Nº 1.459"
-data_publicacao: "1989-03-16"
+data: "1989-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que as sociedades corretoras de títulos e valores mobiliários podem transformar-se em instituição financeira múltipla, na forma que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-16"
 ementa: "Dispõe que as sociedades corretoras de títulos e valores mobiliários podem transformar-se em instituição financeira múltipla, na forma que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.459
 

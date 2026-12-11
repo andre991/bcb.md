@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3536"
+id: "bcb:carta-circular:3536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3536"
 titulo: "Carta Circular Nº 3.536"
-data_publicacao: "2012-01-07"
+data: "2012-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulo contábil no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de rendas de tarifas relativas a operações de câmbio manual."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-07"
 ementa: "Cria subtítulo contábil no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de rendas de tarifas relativas a operações de câmbio manual."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.536
 

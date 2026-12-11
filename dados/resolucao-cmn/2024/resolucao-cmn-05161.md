@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5161"
+id: "bcb:resolucao-cmn:5161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5161"
 titulo: "Resolução CMN N° 5.161"
-data_publicacao: "2024-07-24"
+data: "2024-07-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta regras atinentes às alíquotas básicas de adicional para enquadramento de empreendimento no Programa de Garantia da Atividade Agropecuária – Proagro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-24"
 ementa: "Ajusta regras atinentes às alíquotas básicas de adicional para enquadramento de empreendimento no Programa de Garantia da Atividade Agropecuária – Proagro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.161
 

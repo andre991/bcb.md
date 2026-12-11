@@ -1,15 +1,20 @@
 ---
-id: "circular-1468"
+id: "bcb:circular:1468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1468"
 titulo: "Circular Nº 1.468"
-data_publicacao: "1989-04-06"
+data: "1989-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares à Resolução nº 1.556/1988, dispondo sobre apuração do limite de endividamento das instituições financeiras habilitadas para a prática de operações compromissadas que envolvem títulos de renda fixa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-04-06"
 ementa: "Baixa normas complementares à Resolução nº 1.556/1988, dispondo sobre apuração do limite de endividamento das instituições financeiras habilitadas para a prática de operações compromissadas que envolvem títulos de renda fixa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.468
 

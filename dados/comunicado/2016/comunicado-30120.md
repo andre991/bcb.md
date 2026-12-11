@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30120"
+id: "bcb:comunicado:30120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30120"
 titulo: "Comunicado N° 30.120"
-data_publicacao: "2016-11-09"
+data: "2016-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga Comunicado de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-09"
 ementa: "Revoga Comunicado de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.120
 

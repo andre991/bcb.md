@@ -1,15 +1,20 @@
 ---
-id: "resolucao-915"
+id: "bcb:resolucao:915"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "915"
 titulo: "Resolução Nº 915"
-data_publicacao: "1984-05-14"
+data: "1984-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DO CAPITAL MINIMO DAS SOCIEDADES CORRETORAS AUTORIZADAS A INTERMEDIAR EXCLUSIVAMENTE EM OPERACOES DE CAMBIO - QUANDO NAO FOREM FILIADAS A BOLSA DE VALORES - ALTERACAO DA RESOLUCAO 38, DE 15/10/66 - REVOGACAO DA RESOLUCAO 359, DE 16/02/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=915"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-05-14"
 ementa: "ALTERACAO DO CAPITAL MINIMO DAS SOCIEDADES CORRETORAS AUTORIZADAS A INTERMEDIAR EXCLUSIVAMENTE EM OPERACOES DE CAMBIO - QUANDO NAO FOREM FILIADAS A BOLSA DE VALORES - ALTERACAO DA RESOLUCAO 38, DE 15/10/66 - REVOGACAO DA RESOLUCAO 359, DE 16/02/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=915"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 915
 

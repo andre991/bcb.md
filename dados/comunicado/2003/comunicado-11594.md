@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11594"
+id: "bcb:comunicado:11594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11594"
 titulo: "COMUNICADO N. 011594"
-data_publicacao: "2003-11-13"
+data: "2003-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os novos dados que devem instruir os comandos para o registro e a liquidação das operações com in- termediação no Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-13"
 ementa: "Divulga os novos dados que devem instruir os comandos para o registro e a liquidação das operações com in- termediação no Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011594
 

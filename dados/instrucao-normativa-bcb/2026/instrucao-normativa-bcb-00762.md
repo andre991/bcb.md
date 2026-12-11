@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-762"
+id: "bcb:instrucao-normativa-bcb:762"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "762"
 titulo: "Instrução Normativa BCB N° 762"
-data_publicacao: "2026-07-10"
+data: "2026-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções Normativas BCB ns. 428 e 430, ambas de 1º de dezembro de 2023, que definem as rubricas contábeis dos grupos Compensação Ativa e Patrimônio Líquido do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=762"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-10"
 ementa: "Altera as Instruções Normativas BCB ns. 428 e 430, ambas de 1º de dezembro de 2023, que definem as rubricas contábeis dos grupos Compensação Ativa e Patrimônio Líquido do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=762"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 762
 

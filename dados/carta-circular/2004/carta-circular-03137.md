@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3137"
+id: "bcb:carta-circular:3137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3137"
 titulo: "Carta Circular Nº 3.137"
-data_publicacao: "2004-05-28"
+data: "2004-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o título 3 (Cuba) do Capítulo 16 (Países com Disposições Especiais) da Consolidação das Normas Cambiais - CNC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-28"
 ementa: "Altera o título 3 (Cuba) do Capítulo 16 (Países com Disposições Especiais) da Consolidação das Normas Cambiais - CNC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.137
 

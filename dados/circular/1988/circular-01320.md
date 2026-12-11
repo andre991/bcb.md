@@ -1,15 +1,20 @@
 ---
-id: "circular-1320"
+id: "bcb:circular:1320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1320"
 titulo: "Circular Nº 1.320"
-data_publicacao: "1988-06-09"
+data: "1988-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Determina a indisponibilidade dos recursos existentes ou que venham a ingressar nas contas dos devedores, até o montante de seu débito junto ao Banco do Brasil S/A, de compromisso em moeda estrangeira não saldado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-06-09"
 ementa: "Determina a indisponibilidade dos recursos existentes ou que venham a ingressar nas contas dos devedores, até o montante de seu débito junto ao Banco do Brasil S/A, de compromisso em moeda estrangeira não saldado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.320
 

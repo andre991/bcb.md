@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2034"
+id: "bcb:resolucao:2034"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2034"
 titulo: "Resolução Nº 2.034"
-data_publicacao: "1993-12-17"
+data: "1993-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição de Fundos de Renda Fixa - Capital Estrangeiro e veda a utilização de recursos ingressados no País nos termos dos Regulamentos Anexos I, II, III e IV à Resolução nº 1.289, de 20.03.87, na aquisição de valores mobiliários de renda fixa e em operações realizadas em mercados de derivativos que resultem em rendimentos predeterminados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2034"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-17"
 ementa: "Dispõe sobre a constituição de Fundos de Renda Fixa - Capital Estrangeiro e veda a utilização de recursos ingressados no País nos termos dos Regulamentos Anexos I, II, III e IV à Resolução nº 1.289, de 20.03.87, na aquisição de valores mobiliários de renda fixa e em operações realizadas em mercados de derivativos que resultem em rendimentos predeterminados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2034"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.034
 

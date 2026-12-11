@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3839"
+id: "bcb:comunicado:3839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3839"
 titulo: "COMUNICADO N. 003839"
-data_publicacao: "1994-04-18"
+data: "1994-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 14 DE ABRIL DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-18"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 14 DE ABRIL DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003839
 

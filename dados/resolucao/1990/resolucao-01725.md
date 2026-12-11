@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1725"
+id: "bcb:resolucao:1725"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1725"
 titulo: "Resolução Nº 1.725"
-data_publicacao: "1990-06-27"
+data: "1990-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NÚMERO MÁXIMO DE SOCIEDADES CORRETORAS MEMBROS DA BOLSA DE VALORES DO RIO DE JANEIRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1725"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-27"
 ementa: "ESTABELECE NÚMERO MÁXIMO DE SOCIEDADES CORRETORAS MEMBROS DA BOLSA DE VALORES DO RIO DE JANEIRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1725"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.725
 

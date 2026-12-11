@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45832"
+id: "bcb:comunicado:45832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45832"
 titulo: "Comunicado N° 45.832"
-data_publicacao: "2026-08-27"
+data: "2026-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Reverso"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-27"
 ementa: "Divulga a realização de leilão de Swap Cambial Reverso"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.832
 

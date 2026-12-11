@@ -1,15 +1,20 @@
 ---
-id: "circular-3160"
+id: "bcb:circular:3160"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3160"
 titulo: "Circular Nº 3.160"
-data_publicacao: "2002-10-30"
+data: "2002-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Admite o curso sob o Convênio de Pagamentos e Créditos Recíprocos de instrumentos de pagamento com prazo superior a 360 dias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3160"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-30"
 ementa: "Admite o curso sob o Convênio de Pagamentos e Créditos Recíprocos de instrumentos de pagamento com prazo superior a 360 dias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3160"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.160
 

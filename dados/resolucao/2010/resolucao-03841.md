@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3841"
+id: "bcb:resolucao:3841"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3841"
 titulo: "Resolução Nº 3.841"
-data_publicacao: "2010-02-25"
+data: "2010-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE) e a compensação dos valores relativos aos descontos concedidos na forma da Lei nº 11.922, de 13 de abril de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3841"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-25"
 ementa: "Dispõe sobre o direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE) e a compensação dos valores relativos aos descontos concedidos na forma da Lei nº 11.922, de 13 de abril de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3841"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.841
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4021"
+id: "bcb:carta-circular:4021"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4021"
 titulo: "Carta Circular N° 4.021"
-data_publicacao: "2020-04-07"
+data: "2020-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a respeito de informações relativas ao recolhimento compulsório sobre recursos a prazo de que trata a Circular nº 3.916, de 22 de novembro de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4021"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-07"
 ementa: "Divulga procedimentos a respeito de informações relativas ao recolhimento compulsório sobre recursos a prazo de que trata a Circular nº 3.916, de 22 de novembro de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4021"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.021
 

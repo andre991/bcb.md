@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-238"
+id: "bcb:resolucao-bcb:238"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "238"
 titulo: "Resolução BCB N° 238"
-data_publicacao: "2022-08-31"
+data: "2022-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga expressamente atos normativos do Banco Central do Brasil, em atendimento ao disposto no Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=238"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-31"
 ementa: "Revoga expressamente atos normativos do Banco Central do Brasil, em atendimento ao disposto no Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=238"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 238
 

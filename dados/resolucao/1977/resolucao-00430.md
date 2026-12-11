@@ -1,15 +1,20 @@
 ---
-id: "resolucao-430"
+id: "bcb:resolucao:430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "430"
 titulo: "Resolução Nº 430"
-data_publicacao: "1977-06-23"
+data: "1977-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE TRANSFERENCIA E INSTALACAO DE AGENCIAS BANCARIAS - MANUTENCAO DA SUSPENSAO DE CONCEDER NOVAS AUTORIZACOES PARA A INSTALACAO OU TRANSFERENCIA DE AGENCIAS DE CAIXAS ECONOMICAS - REVOGACAO DAS RESOLUCOES 266 E 403."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-06-23"
 ementa: "POLITICA DE TRANSFERENCIA E INSTALACAO DE AGENCIAS BANCARIAS - MANUTENCAO DA SUSPENSAO DE CONCEDER NOVAS AUTORIZACOES PARA A INSTALACAO OU TRANSFERENCIA DE AGENCIAS DE CAIXAS ECONOMICAS - REVOGACAO DAS RESOLUCOES 266 E 403."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 430
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4474"
+id: "bcb:resolucao:4474"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4474"
 titulo: "Resolução N° 4.474"
-data_publicacao: "2016-03-31"
+data: "2016-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a digitalização e a gestão de documentos digitalizados relativos às operações e às transações realizadas pelas instituições financeiras e pelas demais instituições autorizadas a funcionar pelo Banco Central do Brasil, bem como sobre o procedimento de descarte das matrizes físicas dos documentos digitalizados e armazenados eletronicamente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4474"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-31"
 ementa: "Dispõe sobre a digitalização e a gestão de documentos digitalizados relativos às operações e às transações realizadas pelas instituições financeiras e pelas demais instituições autorizadas a funcionar pelo Banco Central do Brasil, bem como sobre o procedimento de descarte das matrizes físicas dos documentos digitalizados e armazenados eletronicamente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4474"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.474
 

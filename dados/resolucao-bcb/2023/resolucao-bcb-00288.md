@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-288"
+id: "bcb:resolucao-bcb:288"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "288"
 titulo: "Resolução BCB N° 288"
-data_publicacao: "2023-01-24"
+data: "2023-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Regulamento de Uso Seguro de Recursos de Computação em Nuvem."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=288"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-24"
 ementa: "Divulga o Regulamento de Uso Seguro de Recursos de Computação em Nuvem."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=288"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 288
 

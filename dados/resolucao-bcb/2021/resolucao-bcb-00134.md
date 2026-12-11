@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-134"
+id: "bcb:resolucao-bcb:134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "134"
 titulo: "Resolução BCB N° 134"
-data_publicacao: "2021-09-01"
+data: "2021-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a custódia de numerário do Banco Central do Brasil e aprova seu Regulamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-01"
 ementa: "Dispõe sobre a custódia de numerário do Banco Central do Brasil e aprova seu Regulamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 134
 

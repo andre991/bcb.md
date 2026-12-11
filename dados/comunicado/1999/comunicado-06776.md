@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6776"
+id: "bcb:comunicado:6776"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6776"
 titulo: "COMUNICADO N. 006776"
-data_publicacao: "1999-06-07"
+data: "1999-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais- TR relativos aos dias 03 e 04 de junho de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6776"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-07"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais- TR relativos aos dias 03 e 04 de junho de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6776"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006776
 

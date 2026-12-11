@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4195"
+id: "bcb:comunicado:4195"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4195"
 titulo: "COMUNICADO N. 004195"
-data_publicacao: "1994-09-26"
+data: "1994-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrao de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4195"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-26"
 ementa: "Divulga o valor da Unidade Padrao de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4195"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004195
 

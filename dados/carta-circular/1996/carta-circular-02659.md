@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2659"
+id: "bcb:carta-circular:2659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2659"
 titulo: "Carta Circular Nº 2.659"
-data_publicacao: "1996-06-20"
+data: "1996-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa exigencias regulamentares previstas no Comunicado DECAM no 1.025, de 10.07.87 e na Carta-Circular no 2.297, de 08.07.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-20"
 ementa: "Dispensa exigencias regulamentares previstas no Comunicado DECAM no 1.025, de 10.07.87 e na Carta-Circular no 2.297, de 08.07.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.659
 

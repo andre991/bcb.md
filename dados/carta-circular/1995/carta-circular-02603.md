@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2603"
+id: "bcb:carta-circular:2603"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2603"
 titulo: "Carta Circular Nº 2.603"
-data_publicacao: "1995-11-29"
+data: "1995-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera datas para a expansao da compensacao eletronica de bloquetos de cobranca e para o inicio da compensacao eletronica de cheques de valor acima do valor limite definido para as sessoes de troca especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2603"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-29"
 ementa: "Altera datas para a expansao da compensacao eletronica de bloquetos de cobranca e para o inicio da compensacao eletronica de cheques de valor acima do valor limite definido para as sessoes de troca especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2603"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.603
 

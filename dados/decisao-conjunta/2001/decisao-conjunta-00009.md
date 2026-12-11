@@ -1,15 +1,20 @@
 ---
-id: "decisao-conjunta-9"
+id: "bcb:decisao-conjunta:9"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Decisão Conjunta"
 numero: "9"
 titulo: "DECISAO-CONJUNTA N. 000009"
-data_publicacao: "2001-07-20"
+data: "2001-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a intermediacao de operacoes no mercado de cambio de taxas livres por parte das sociedades distribuidoras de titulos e valores mobiliarios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=9"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-20"
 ementa: "Autoriza a intermediacao de operacoes no mercado de cambio de taxas livres por parte das sociedades distribuidoras de titulos e valores mobiliarios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=9"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # DECISAO-CONJUNTA N. 000009
 

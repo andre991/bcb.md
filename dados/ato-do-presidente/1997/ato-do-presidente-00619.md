@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-619"
+id: "bcb:ato-do-presidente:619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "619"
 titulo: "ATO-PRESI N. 000619"
-data_publicacao: "1997-01-29"
+data: "1997-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. MOYSES DE OLIVEIRA ANDRA- DE das funcoes de liquidante da COOPERATIVA DE CREDITO RURAL DE MACAE LTDA. - CREDI-NORTE (CGC n. 73.634.503/0001-92), em liquidacao extra- judicial, com sede na cidade de Macae (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-29"
 ementa: "I - dispensar o Sr. MOYSES DE OLIVEIRA ANDRA- DE das funcoes de liquidante da COOPERATIVA DE CREDITO RURAL DE MACAE LTDA. - CREDI-NORTE (CGC n. 73.634.503/0001-92), em liquidacao extra- judicial, com sede na cidade de Macae (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000619
 

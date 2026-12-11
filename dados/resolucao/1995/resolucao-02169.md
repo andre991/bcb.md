@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2169"
+id: "bcb:resolucao:2169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2169"
 titulo: "Resolução Nº 2.169"
-data_publicacao: "1995-06-30"
+data: "1995-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o limite de garantia do Fundo de Garantia dos Depósitos e Letras Imobiliárias (FGDLI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-30"
 ementa: "Altera o limite de garantia do Fundo de Garantia dos Depósitos e Letras Imobiliárias (FGDLI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.169
 

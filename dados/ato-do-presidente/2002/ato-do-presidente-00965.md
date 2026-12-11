@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-965"
+id: "bcb:ato-do-presidente:965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "965"
 titulo: "ATO-PRESI N. 000965"
-data_publicacao: "2002-05-16"
+data: "2002-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 873, de 15.10.99, publicado no Diário Oficial da União de 18.10.99, o CONSÓRCIO NACIONAL APIS S/C LTDA. (CNPJ 49.134.018/0001-75), com sede em Londrina (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-16"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 873, de 15.10.99, publicado no Diário Oficial da União de 18.10.99, o CONSÓRCIO NACIONAL APIS S/C LTDA. (CNPJ 49.134.018/0001-75), com sede em Londrina (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000965
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7163"
+id: "bcb:comunicado:7163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7163"
 titulo: "COMUNICADO N. 007163"
-data_publicacao: "1999-12-21"
+data: "1999-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administradores da Rondonia Credito Imobiliario S.A. - Em Liquidacao Ordinaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-21"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administradores da Rondonia Credito Imobiliario S.A. - Em Liquidacao Ordinaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007163
 

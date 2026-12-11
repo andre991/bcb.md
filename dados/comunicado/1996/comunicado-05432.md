@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5432"
+id: "bcb:comunicado:5432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5432"
 titulo: "COMUNICADO N. 005432"
-data_publicacao: "1996-12-27"
+data: "1996-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF refe- rentes aos dias 25 e 26 de dezembro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-27"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF refe- rentes aos dias 25 e 26 de dezembro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005432
 

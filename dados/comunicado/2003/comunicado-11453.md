@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11453"
+id: "bcb:comunicado:11453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11453"
 titulo: "COMUNICADO N. 011453"
-data_publicacao: "2003-09-24"
+data: "2003-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Alto Uruguai - Sicredi Alto Uruguai, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-24"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Alto Uruguai - Sicredi Alto Uruguai, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011453
 

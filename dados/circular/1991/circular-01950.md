@@ -1,15 +1,20 @@
 ---
-id: "circular-1950"
+id: "bcb:circular:1950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1950"
 titulo: "Circular Nº 1.950"
-data_publicacao: "1991-04-26"
+data: "1991-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece as hipóteses de cobertura do FCVS, dispensa a exigência de registro em cartório para regularização de contratos transferidos sem anuência do agente financeiro e revoga a exigência relativa à revisão de prestações."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-26"
 ementa: "Esclarece as hipóteses de cobertura do FCVS, dispensa a exigência de registro em cartório para regularização de contratos transferidos sem anuência do agente financeiro e revoga a exigência relativa à revisão de prestações."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.950
 

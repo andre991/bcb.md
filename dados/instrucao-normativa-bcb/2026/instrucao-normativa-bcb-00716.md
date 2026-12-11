@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-716"
+id: "bcb:instrucao-normativa-bcb:716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "716"
 titulo: "Instrução Normativa BCB N° 716"
-data_publicacao: "2026-03-13"
+data: "2026-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos e modelos de documentos complementares à Instrução Normativa BCB n° 714, de 4 de março de 2026, necessários especificamente à instrução de pedidos de autorização de alterações de regulamentos de arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB) referentes ao atendimento da Resolução BCB nº 522, de 10 de novembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-13"
 ementa: "Divulga procedimentos e modelos de documentos complementares à Instrução Normativa BCB n° 714, de 4 de março de 2026, necessários especificamente à instrução de pedidos de autorização de alterações de regulamentos de arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB) referentes ao atendimento da Resolução BCB nº 522, de 10 de novembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 716
 

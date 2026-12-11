@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18423"
+id: "bcb:comunicado:18423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18423"
 titulo: "COMUNICADO N. 018423"
-data_publicacao: "2009-05-07"
+data: "2009-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os percentuais máximos aceitá- veis, objeto dos artigos 17 e 18 do Re- gulamento da Custódia de Numerário."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-07"
 ementa: "Divulga os percentuais máximos aceitá- veis, objeto dos artigos 17 e 18 do Re- gulamento da Custódia de Numerário."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018423
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1977"
+id: "bcb:circular:1977"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1977"
 titulo: "Circular Nº 1.977"
-data_publicacao: "1991-06-26"
+data: "1991-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "EXCLUI OPERAÇÕES DO CONTINGENCIAMENTO DE CRÉDITO, DE QUE TRATA A RESOLUÇÃO Nº 1.715, DE 29.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1977"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-26"
 ementa: "EXCLUI OPERAÇÕES DO CONTINGENCIAMENTO DE CRÉDITO, DE QUE TRATA A RESOLUÇÃO Nº 1.715, DE 29.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1977"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.977
 

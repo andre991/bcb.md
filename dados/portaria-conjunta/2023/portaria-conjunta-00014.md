@@ -1,15 +1,20 @@
 ---
-id: "portaria-conjunta-14"
+id: "bcb:portaria-conjunta:14"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Portaria Conjunta"
 numero: "14"
 titulo: "Portaria Conjunta N° 14"
-data_publicacao: "2023-09-11"
+data: "2023-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados na organização do processo de Prestação de Contas do Banco Central do Brasil referente ao exercício de 2023, para julgamento pelo Tribunal de Contas da União, incluindo a elaboração do Relatório Integrado do Banco Central e do Annual Report referentes ao exercício de 2023 e a atualização do Portal de Transparência e Prestação de Contas do Banco Central."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=14"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-11"
 ementa: "Estabelece procedimentos a serem observados na organização do processo de Prestação de Contas do Banco Central do Brasil referente ao exercício de 2023, para julgamento pelo Tribunal de Contas da União, incluindo a elaboração do Relatório Integrado do Banco Central e do Annual Report referentes ao exercício de 2023 e a atualização do Portal de Transparência e Prestação de Contas do Banco Central."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=14"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Portaria Conjunta N° 14
 

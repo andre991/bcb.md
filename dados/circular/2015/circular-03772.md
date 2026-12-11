@@ -1,15 +1,20 @@
 ---
-id: "circular-3772"
+id: "bcb:circular:3772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3772"
 titulo: "Circular N° 3.772"
-data_publicacao: "2015-12-01"
+data: "2015-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o reconhecimento de contrapartes centrais estrangeiras como qualificadas por parte do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-01"
 ementa: "Regulamenta o reconhecimento de contrapartes centrais estrangeiras como qualificadas por parte do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.772
 

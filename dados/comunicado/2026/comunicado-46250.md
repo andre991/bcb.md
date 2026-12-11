@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46250"
+id: "bcb:comunicado:46250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46250"
 titulo: "Comunicado N° 46.250"
-data_publicacao: "2026-11-09"
+data: "2026-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de autorização para funcionamento, de 20 de maio de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-09"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de autorização para funcionamento, de 20 de maio de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.250
 

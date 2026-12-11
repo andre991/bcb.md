@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1435"
+id: "bcb:resolucao:1435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1435"
 titulo: "Resolução Nº 1.435"
-data_publicacao: "1987-12-28"
+data: "1987-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE APOIO AO PEQUENO PRODUTOR RURAL - (PAPP) - PROPOE QUE OS MUTUARIOS QUE TENHAM FORMALIZADO SUAS OPERACOES NO PERIODO DE 01/10/86 A 31/12/86, E QUE VENHAM A OPTAR PELAS CONDICOES DA RESOLUCAO 1367, DE 30/07/87, GOZEM DOS MESMOS BENEFICIOS CONCEDIDOS NO ITEM III DA CITADA RESOLUCAO (REEMBOLSO PARCIAL E ESCALONADO DAS OPERACOES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-28"
 ementa: "PROGRAMA DE APOIO AO PEQUENO PRODUTOR RURAL - (PAPP) - PROPOE QUE OS MUTUARIOS QUE TENHAM FORMALIZADO SUAS OPERACOES NO PERIODO DE 01/10/86 A 31/12/86, E QUE VENHAM A OPTAR PELAS CONDICOES DA RESOLUCAO 1367, DE 30/07/87, GOZEM DOS MESMOS BENEFICIOS CONCEDIDOS NO ITEM III DA CITADA RESOLUCAO (REEMBOLSO PARCIAL E ESCALONADO DAS OPERACOES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.435
 

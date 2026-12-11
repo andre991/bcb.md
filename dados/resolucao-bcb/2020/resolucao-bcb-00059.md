@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-59"
+id: "bcb:resolucao-bcb:59"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "59"
 titulo: "Resolução BCB N° 59"
-data_publicacao: "2020-12-23"
+data: "2020-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios gerais para mensuração e reconhecimento de obrigações sociais e trabalhistas pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=59"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-23"
 ementa: "Dispõe sobre os critérios gerais para mensuração e reconhecimento de obrigações sociais e trabalhistas pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=59"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 59
 

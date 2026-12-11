@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6012"
+id: "bcb:comunicado:6012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6012"
 titulo: "COMUNICADO N. 006012"
-data_publicacao: "1998-01-28"
+data: "1998-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de As- sistencia do Banco Central (TBAN) a partir de 29.01.98."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-28"
 ementa: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de As- sistencia do Banco Central (TBAN) a partir de 29.01.98."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006012
 

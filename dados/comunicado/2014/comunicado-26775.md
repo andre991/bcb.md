@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26775"
+id: "bcb:comunicado:26775"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26775"
 titulo: "Comunicado Nº 26.775"
-data_publicacao: "2014-11-18"
+data: "2014-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15, 16 e 17 de novembro de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26775"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-18"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15, 16 e 17 de novembro de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26775"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.775
 

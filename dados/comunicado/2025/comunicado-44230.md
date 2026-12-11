@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44230"
+id: "bcb:comunicado:44230"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44230"
 titulo: "Comunicado N° 44.230"
-data_publicacao: "2025-11-17"
+data: "2025-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse assumir a condição de controlador da Harmos Distribuidora de Títulos e Valores Mobiliários Ltda., conforme consta do pedido de autorização para funcionamento de 26 de junho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44230"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-17"
 ementa: "Divulga nome de pessoas com interesse assumir a condição de controlador da Harmos Distribuidora de Títulos e Valores Mobiliários Ltda., conforme consta do pedido de autorização para funcionamento de 26 de junho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44230"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.230
 

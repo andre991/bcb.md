@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37617"
+id: "bcb:comunicado:37617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37617"
 titulo: "Comunicado N° 37.617"
-data_publicacao: "2021-09-01"
+data: "2021-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/11/2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-01"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/11/2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.617
 

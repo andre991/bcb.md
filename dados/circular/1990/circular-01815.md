@@ -1,15 +1,20 @@
 ---
-id: "circular-1815"
+id: "bcb:circular:1815"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1815"
 titulo: "Circular Nº 1.815"
-data_publicacao: "1990-09-17"
+data: "1990-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. DIVULGA PROCEDIMENTOS PARA A CELEBRAÇÃO DE OPERAÇÕES INTERBANCÁRIAS DE CÂMBIO, VIA SISBACEN."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1815"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-17"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. DIVULGA PROCEDIMENTOS PARA A CELEBRAÇÃO DE OPERAÇÕES INTERBANCÁRIAS DE CÂMBIO, VIA SISBACEN."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1815"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.815
 

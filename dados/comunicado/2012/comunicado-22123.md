@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22123"
+id: "bcb:comunicado:22123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22123"
 titulo: "Comunicado Nº 22.123"
-data_publicacao: "2012-03-15"
+data: "2012-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Cooperativa de Crédito Rural de Rio Bonito Ltda. - Credi-RB, a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-15"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Cooperativa de Crédito Rural de Rio Bonito Ltda. - Credi-RB, a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.123
 

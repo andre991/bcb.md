@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4421"
+id: "bcb:comunicado:4421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4421"
 titulo: "COMUNICADO N. 004421"
-data_publicacao: "1995-01-27"
+data: "1995-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o desimpedimento para prestar servicos para o Programa de Garantia da Atividade Agropecuaria-PROAGRO, na forma do MCR 1-6-12."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-27"
 ementa: "Comunica o desimpedimento para prestar servicos para o Programa de Garantia da Atividade Agropecuaria-PROAGRO, na forma do MCR 1-6-12."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004421
 

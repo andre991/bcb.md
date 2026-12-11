@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16663"
+id: "bcb:comunicado:16663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16663"
 titulo: "COMUNICADO N. 016663"
-data_publicacao: "2008-03-19"
+data: "2008-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação compromissada com as instituições credenciadas a operar com o Demab."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-19"
 ementa: "Divulga condições para a realização de operação compromissada com as instituições credenciadas a operar com o Demab."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016663
 

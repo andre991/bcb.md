@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-372"
+id: "bcb:resolucao-bcb:372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "372"
 titulo: "Resolução BCB N° 372"
-data_publicacao: "2024-03-26"
+data: "2024-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 339, de 24 de agosto de 2023, para estabelecer quórum para tomada de decisão na elaboração e alteração da convenção para exercício das atividades de escrituração, de registro e de depósito centralizado de duplicatas escriturais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-26"
 ementa: "Altera a Resolução BCB nº 339, de 24 de agosto de 2023, para estabelecer quórum para tomada de decisão na elaboração e alteração da convenção para exercício das atividades de escrituração, de registro e de depósito centralizado de duplicatas escriturais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 372
 

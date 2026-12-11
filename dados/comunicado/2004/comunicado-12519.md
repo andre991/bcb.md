@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12519"
+id: "bcb:comunicado:12519"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12519"
 titulo: "COMUNICADO N. 012519"
-data_publicacao: "2004-09-17"
+data: "2004-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteração na relação de agências de turismo e meios de hospedagem de turismo credenciados a operar no mercado de câmbio de taxas flutuantes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12519"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-17"
 ementa: "Divulga alteração na relação de agências de turismo e meios de hospedagem de turismo credenciados a operar no mercado de câmbio de taxas flutuantes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12519"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012519
 

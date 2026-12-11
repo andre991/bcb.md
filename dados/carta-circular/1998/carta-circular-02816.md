@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2816"
+id: "bcb:carta-circular:2816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2816"
 titulo: "Carta Circular Nº 2.816"
-data_publicacao: "1998-09-21"
+data: "1998-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracao no modelo de boleto de compra e venda utilizado no Mercado de Cambio de Taxas Livres."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-21"
 ementa: "Divulga alteracao no modelo de boleto de compra e venda utilizado no Mercado de Cambio de Taxas Livres."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.816
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23586"
+id: "bcb:comunicado:23586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23586"
 titulo: "Comunicado Nº 23.586"
-data_publicacao: "2013-03-11"
+data: "2013-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão Vale do Piquiri - Sicredi Vale do Piquiri PR"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão Vale do Piquiri - Sicredi Vale do Piquiri PR"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.586
 

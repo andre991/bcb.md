@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24906"
+id: "bcb:comunicado:24906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24906"
 titulo: "Comunicado Nº 24.906"
-data_publicacao: "2013-11-29"
+data: "2013-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2013, relativamente às operações de câmbio e respectivos registros e à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-29"
 ementa: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2013, relativamente às operações de câmbio e respectivos registros e à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.906
 

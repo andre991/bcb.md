@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1133"
+id: "bcb:resolucao:1133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1133"
 titulo: "Resolução Nº 1.133"
-data_publicacao: "1986-05-15"
+data: "1986-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Mercado de Capitais - Operações em margem - Financiamento para compra de valores mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-15"
 ementa: "Mercado de Capitais - Operações em margem - Financiamento para compra de valores mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.133
 

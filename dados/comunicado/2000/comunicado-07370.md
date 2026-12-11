@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7370"
+id: "bcb:comunicado:7370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7370"
 titulo: "COMUNICADO N. 007370"
-data_publicacao: "2000-03-21"
+data: "2000-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Fiat S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-21"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Fiat S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007370
 

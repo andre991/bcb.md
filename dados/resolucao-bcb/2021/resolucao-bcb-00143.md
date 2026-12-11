@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-143"
+id: "bcb:resolucao-bcb:143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "143"
 titulo: "Resolução BCB N° 143"
-data_publicacao: "2021-09-23"
+data: "2021-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Regulamento de Gestão de Projetos, Programas e Portfólio Corporativos do Banco Central do Brasil (RGP-BC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-23"
 ementa: "Divulga o Regulamento de Gestão de Projetos, Programas e Portfólio Corporativos do Banco Central do Brasil (RGP-BC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 143
 

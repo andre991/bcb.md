@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3412"
+id: "bcb:carta-circular:3412"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3412"
 titulo: "Carta Circular Nº 3.412"
-data_publicacao: "2009-09-03"
+data: "2009-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alterações nas Cartas-Circulares nº 3.020, de 20 de maio de 2002, nº 3.235, de 17 de maio de 2006, nº 3.265, de 13 de fevereiro de 2007 e nº 3.329, de 15 de julho de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3412"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-03"
 ementa: "Divulga alterações nas Cartas-Circulares nº 3.020, de 20 de maio de 2002, nº 3.235, de 17 de maio de 2006, nº 3.265, de 13 de fevereiro de 2007 e nº 3.329, de 15 de julho de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3412"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.412
 

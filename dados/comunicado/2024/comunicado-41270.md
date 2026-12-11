@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41270"
+id: "bcb:comunicado:41270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41270"
 titulo: "Comunicado N° 41.270"
-data_publicacao: "2024-02-21"
+data: "2024-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-02-21"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.270
 

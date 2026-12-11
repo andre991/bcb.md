@@ -1,15 +1,20 @@
 ---
-id: "resolucao-318"
+id: "bcb:resolucao:318"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "318"
 titulo: "Resolução Nº 318"
-data_publicacao: "1975-02-27"
+data: "1975-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas referentes à liberação de parcelas dos recolhimentos compulsórios a que os bancos comerciais estão sujeitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=318"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-02-27"
 ementa: "Baixa normas referentes à liberação de parcelas dos recolhimentos compulsórios a que os bancos comerciais estão sujeitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=318"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 318
 

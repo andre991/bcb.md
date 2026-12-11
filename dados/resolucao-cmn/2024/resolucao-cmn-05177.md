@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5177"
+id: "bcb:resolucao-cmn:5177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5177"
 titulo: "Resolução CMN N° 5.177"
-data_publicacao: "2024-09-26"
+data: "2024-09-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a política de remuneração de administradores das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-26"
 ementa: "Dispõe sobre a política de remuneração de administradores das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.177
 

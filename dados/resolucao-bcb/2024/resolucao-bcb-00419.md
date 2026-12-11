@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-419"
+id: "bcb:resolucao-bcb:419"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "419"
 titulo: "Resolução BCB N° 419"
-data_publicacao: "2024-10-02"
+data: "2024-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alterações no Regimento Interno do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=419"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-02"
 ementa: "Divulga alterações no Regimento Interno do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=419"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 419
 

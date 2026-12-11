@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17027"
+id: "bcb:comunicado:17027"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17027"
 titulo: "COMUNICADO N. 017027"
-data_publicacao: "2008-06-19"
+data: "2008-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração e de participação do controle na Negresco S/A - Crédito, Financiamento e Investimentos"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17027"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-19"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração e de participação do controle na Negresco S/A - Crédito, Financiamento e Investimentos"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17027"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017027
 

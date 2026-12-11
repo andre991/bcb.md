@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2675"
+id: "bcb:resolucao:2675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2675"
 titulo: "Resolução Nº 2.675"
-data_publicacao: "1999-12-21"
+data: "1999-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas que disciplinam as operações e os compromissos envolvendo títulos de renda fixa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-21"
 ementa: "Altera e consolida as normas que disciplinam as operações e os compromissos envolvendo títulos de renda fixa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.675
 

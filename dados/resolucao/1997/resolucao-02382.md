@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2382"
+id: "bcb:resolucao:2382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2382"
 titulo: "Resolução Nº 2.382"
-data_publicacao: "1997-05-19"
+data: "1997-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), destinada ao financiamento de despesas de colheita de café do período agrícola 1996/1997."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-19"
 ementa: "Institui linha de crédito, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), destinada ao financiamento de despesas de colheita de café do período agrícola 1996/1997."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.382
 

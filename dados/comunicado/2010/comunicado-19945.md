@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19945"
+id: "bcb:comunicado:19945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19945"
 titulo: "COMUNICADO N. 019945"
-data_publicacao: "2010-07-22"
+data: "2010-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização de informações referentes ao preenchimento dos documentos de que trata a Carta- Circular nº 3.419, de 2009, relativos ao Sistema de Informações de Crédito (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-22"
 ementa: "Comunica atualização de informações referentes ao preenchimento dos documentos de que trata a Carta- Circular nº 3.419, de 2009, relativos ao Sistema de Informações de Crédito (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019945
 

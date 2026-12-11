@@ -1,15 +1,20 @@
 ---
-id: "circular-234"
+id: "bcb:circular:234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "234"
 titulo: "Circular Nº 234"
-data_publicacao: "1974-10-24"
+data: "1974-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a formalização das operações de que trata a Resolução nº 306/1974 (linha especial de crédito destinada a amparar operações de crédito ao consumidor, realizadas pelas sociedades de crédito, financiamento e investimento)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-10-24"
 ementa: "Regulamenta a formalização das operações de que trata a Resolução nº 306/1974 (linha especial de crédito destinada a amparar operações de crédito ao consumidor, realizadas pelas sociedades de crédito, financiamento e investimento)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 234
 

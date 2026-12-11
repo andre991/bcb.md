@@ -1,15 +1,20 @@
 ---
-id: "circular-3668"
+id: "bcb:circular:3668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3668"
 titulo: "Circular Nº 3.668"
-data_publicacao: "2013-09-25"
+data: "2013-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para elaboração e remessa do Balancete Patrimonial Analítico – Conglomerado Prudencial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-25"
 ementa: "Estabelece procedimentos para elaboração e remessa do Balancete Patrimonial Analítico – Conglomerado Prudencial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.668
 

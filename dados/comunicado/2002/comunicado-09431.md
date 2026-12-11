@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9431"
+id: "bcb:comunicado:9431"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9431"
 titulo: "COMUNICADO N. 009431"
-data_publicacao: "2002-04-19"
+data: "2002-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Unidas Administradora de Consorcio S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9431"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-19"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Unidas Administradora de Consorcio S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9431"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009431
 

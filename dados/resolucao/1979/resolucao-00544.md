@@ -1,15 +1,20 @@
 ---
-id: "resolucao-544"
+id: "bcb:resolucao:544"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "544"
 titulo: "Resolução Nº 544"
-data_publicacao: "1979-05-23"
+data: "1979-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "PEQUENOS PRODUTORES RURAIS - ESTABELECE QUE O VENCIMENTO DAS OPERACOES DE CUSTEIO AGRICOLA, DEFERIDAS A PEQUENOS E MINIPRODUTORES PARA PERMITIR A COMERCIALIZACAO DOS PRODUTOS, SEJA FIXADO COM ACRESCIMO DE ATE 90 DIAS APOS A EPOCA DO TERMINO DA COLHEITA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=544"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-05-23"
 ementa: "PEQUENOS PRODUTORES RURAIS - ESTABELECE QUE O VENCIMENTO DAS OPERACOES DE CUSTEIO AGRICOLA, DEFERIDAS A PEQUENOS E MINIPRODUTORES PARA PERMITIR A COMERCIALIZACAO DOS PRODUTOS, SEJA FIXADO COM ACRESCIMO DE ATE 90 DIAS APOS A EPOCA DO TERMINO DA COLHEITA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=544"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 544
 

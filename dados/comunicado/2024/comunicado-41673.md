@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41673"
+id: "bcb:comunicado:41673"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41673"
 titulo: "Comunicado N° 41.673"
-data_publicacao: "2024-05-28"
+data: "2024-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 25, 26 e 27 de maio de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41673"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-28"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 25, 26 e 27 de maio de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41673"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.673
 

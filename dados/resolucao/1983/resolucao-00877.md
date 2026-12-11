@@ -1,15 +1,20 @@
 ---
-id: "resolucao-877"
+id: "bcb:resolucao:877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "877"
 titulo: "Resolução Nº 877"
-data_publicacao: "1983-12-20"
+data: "1983-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - APERFEICOAMENTO DA ADMINISTRACAO DO TRIBUTO - FIXACAO DE ALIQUOTAS PARA FIOS DE ALGODAO, CALCADOS E OUTROS DESTINADOS A COMUNIDADE ECONOMICA EUROPEIA (CEE). REVOGACAO DAS RESOLUCOES 777, DE 16/12/82, 798, DE 10/02/83, 799, DE 18/02/83, 812, DE 30/03/83, 819, DE 27/04/83, 838, DE 09/06/83, 845, 845, DE 20/07/83, 856, DE 15/09/83, 857, DE 15/09/83, 862, DE 09/11/83, 865, DE 30/11/83, E 866, DE 01/12/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-20"
 ementa: "IMPOSTO DE EXPORTACAO - APERFEICOAMENTO DA ADMINISTRACAO DO TRIBUTO - FIXACAO DE ALIQUOTAS PARA FIOS DE ALGODAO, CALCADOS E OUTROS DESTINADOS A COMUNIDADE ECONOMICA EUROPEIA (CEE). REVOGACAO DAS RESOLUCOES 777, DE 16/12/82, 798, DE 10/02/83, 799, DE 18/02/83, 812, DE 30/03/83, 819, DE 27/04/83, 838, DE 09/06/83, 845, 845, DE 20/07/83, 856, DE 15/09/83, 857, DE 15/09/83, 862, DE 09/11/83, 865, DE 30/11/83, E 866, DE 01/12/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 877
 

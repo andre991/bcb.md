@@ -1,15 +1,20 @@
 ---
-id: "resolucao-267"
+id: "bcb:resolucao:267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "267"
 titulo: "Resolução Nº 267"
-data_publicacao: "1973-10-15"
+data: "1973-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Imposto sobre Operações Financeiras (IOF) - Determina que o prazo para recolhimento ao Banco Central do Brasil será até o último dia util do mês subseqüente àquele em que se tornar devido."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-10-15"
 ementa: "Imposto sobre Operações Financeiras (IOF) - Determina que o prazo para recolhimento ao Banco Central do Brasil será até o último dia util do mês subseqüente àquele em que se tornar devido."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 267
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4744"
+id: "bcb:resolucao:4744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4744"
 titulo: "Resolução N° 4.744"
-data_publicacao: "2019-08-29"
+data: "2019-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.677, de 31 de julho de 2018, que estabelece limites máximos de exposição por cliente e limite máximo de exposições concentradas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-29"
 ementa: "Altera a Resolução nº 4.677, de 31 de julho de 2018, que estabelece limites máximos de exposição por cliente e limite máximo de exposições concentradas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.744
 

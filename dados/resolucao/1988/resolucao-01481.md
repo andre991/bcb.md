@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1481"
+id: "bcb:resolucao:1481"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1481"
 titulo: "Resolução Nº 1.481"
-data_publicacao: "1988-05-25"
+data: "1988-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE CUSTEIO AGRICOLA - REVOGACAO DO MCR 3-2-14, ESCLARECIDO QUE, EM CASO DE APROVACAO, PREVALECERA, COMO REGRA GERAL, AS DISPOSICOES DO MCR 2-7-1 E 2-7-2."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1481"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-05-25"
 ementa: "OPERACOES DE CUSTEIO AGRICOLA - REVOGACAO DO MCR 3-2-14, ESCLARECIDO QUE, EM CASO DE APROVACAO, PREVALECERA, COMO REGRA GERAL, AS DISPOSICOES DO MCR 2-7-1 E 2-7-2."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1481"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.481
 

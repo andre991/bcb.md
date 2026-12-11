@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1726"
+id: "bcb:resolucao:1726"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1726"
 titulo: "Resolução Nº 1.726"
-data_publicacao: "1990-06-27"
+data: "1990-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE COMPROMISSOS DECORRENTES DE OPERAÇÕES DE EMPRÉSTIMOS E FINANCIAMENTOS EXTERNOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1726"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-27"
 ementa: "DISPÕE SOBRE COMPROMISSOS DECORRENTES DE OPERAÇÕES DE EMPRÉSTIMOS E FINANCIAMENTOS EXTERNOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1726"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.726
 

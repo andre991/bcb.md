@@ -1,15 +1,20 @@
 ---
-id: "circular-3735"
+id: "bcb:circular:3735"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3735"
 titulo: "Circular Nº 3.735"
-data_publicacao: "2014-11-27"
+data: "2014-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina as medidas preventivas aplicáveis aos instituidores de arranjos de pagamento que integram o Sistema de Pagamentos Brasileiro (SPB), com o objetivo de assegurar a solidez, a eficiência e o regular funcionamento dos arranjos de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3735"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-27"
 ementa: "Disciplina as medidas preventivas aplicáveis aos instituidores de arranjos de pagamento que integram o Sistema de Pagamentos Brasileiro (SPB), com o objetivo de assegurar a solidez, a eficiência e o regular funcionamento dos arranjos de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3735"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.735
 

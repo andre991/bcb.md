@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4857"
+id: "bcb:resolucao-cmn:4857"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4857"
 titulo: "Resolução CMN N° 4.857"
-data_publicacao: "2020-10-23"
+data: "2020-10-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 3.844, de 23 de março de 2010, que dispõe sobre o capital estrangeiro no País e seu registro no Banco Central do Brasil, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4857"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-23"
 ementa: "Altera a Resolução nº 3.844, de 23 de março de 2010, que dispõe sobre o capital estrangeiro no País e seu registro no Banco Central do Brasil, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4857"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.857
 

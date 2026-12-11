@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30839"
+id: "bcb:comunicado:30839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30839"
 titulo: "Comunicado N° 30.839"
-data_publicacao: "2017-06-07"
+data: "2017-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 6 de junho de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-07"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 6 de junho de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.839
 

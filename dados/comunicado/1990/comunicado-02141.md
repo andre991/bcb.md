@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2141"
+id: "bcb:comunicado:2141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2141"
 titulo: "COMUNICADO N. 002141"
-data_publicacao: "1990-07-12"
+data: "1990-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A FORMA DE PUBLICACAO E COMPARACAO DE DEMONSTRACOES FINANCEIRAS DA DATA-BASE DE 30.06.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-12"
 ementa: "ESCLARECE SOBRE A FORMA DE PUBLICACAO E COMPARACAO DE DEMONSTRACOES FINANCEIRAS DA DATA-BASE DE 30.06.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002141
 

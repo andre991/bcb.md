@@ -1,15 +1,20 @@
 ---
-id: "circular-2051"
+id: "bcb:circular:2051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2051"
 titulo: "Circular Nº 2.051"
-data_publicacao: "1991-10-03"
+data: "1991-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. ALTERA O REGULAMENTO DO MERCADO DE CÂMBIO DE TAXAS FLUTUANTES - ATUALIZAÇÃO Nº 16 CARTÃO DE CRÉDITO INTERNACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-03"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. ALTERA O REGULAMENTO DO MERCADO DE CÂMBIO DE TAXAS FLUTUANTES - ATUALIZAÇÃO Nº 16 CARTÃO DE CRÉDITO INTERNACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.051
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1679"
+id: "bcb:circular:1679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1679"
 titulo: "Circular Nº 1.679"
-data_publicacao: "1990-04-18"
+data: "1990-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA E SOB AVISO - - DEMONSTRATIVOS PARA FINS DE APURACAO DE EXIGIBILIDADES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-18"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA E SOB AVISO - - DEMONSTRATIVOS PARA FINS DE APURACAO DE EXIGIBILIDADES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.679
 

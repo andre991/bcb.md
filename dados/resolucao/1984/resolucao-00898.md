@@ -1,15 +1,20 @@
 ---
-id: "resolucao-898"
+id: "bcb:resolucao:898"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "898"
 titulo: "Resolução Nº 898"
-data_publicacao: "1984-03-14"
+data: "1984-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "REMESSAS FINANCEIRAS PARA O EXTERIOR - SERA TAMBEM OBJETO DE DEPOSITOS NO BANCO CENTRAL O VALOR DE TODAS AS OPERACOES DE CAMBIO QUE SE LIQUIDEM PARA FIM DE PAGAMENTO DE PARCELAS DE DE PRINCIPAL E JUROS RELATIVAS A IMPORTACAO FINANCIADA ACIMA DE 360 DIAS.- REVOGACAO DA RESOLUCAO 851 E DAS CIRCULARES 804, DE 29/07/83, 806, DE 05/08/83, E 816, DE 14/09/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=898"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-03-14"
 ementa: "REMESSAS FINANCEIRAS PARA O EXTERIOR - SERA TAMBEM OBJETO DE DEPOSITOS NO BANCO CENTRAL O VALOR DE TODAS AS OPERACOES DE CAMBIO QUE SE LIQUIDEM PARA FIM DE PAGAMENTO DE PARCELAS DE DE PRINCIPAL E JUROS RELATIVAS A IMPORTACAO FINANCIADA ACIMA DE 360 DIAS.- REVOGACAO DA RESOLUCAO 851 E DAS CIRCULARES 804, DE 29/07/83, 806, DE 05/08/83, E 816, DE 14/09/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=898"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 898
 

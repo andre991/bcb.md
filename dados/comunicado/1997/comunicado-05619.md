@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5619"
+id: "bcb:comunicado:5619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5619"
 titulo: "COMUNICADO N. 005619"
-data_publicacao: "1997-05-05"
+data: "1997-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 01 e 02 de maio de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-05"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 01 e 02 de maio de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005619
 

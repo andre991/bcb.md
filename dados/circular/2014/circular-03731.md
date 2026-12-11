@@ -1,15 +1,20 @@
 ---
-id: "circular-3731"
+id: "bcb:circular:3731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3731"
 titulo: "Circular Nº 3.731"
-data_publicacao: "2014-11-18"
+data: "2014-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os valores máximos dos saldos e do somatório mensal dos depósitos permitidos para as contas especiais de depósitos à vista e de depósitos de poupança disciplinadas pela Resolução nº 3.211, de 30 de junho de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-18"
 ementa: "Altera os valores máximos dos saldos e do somatório mensal dos depósitos permitidos para as contas especiais de depósitos à vista e de depósitos de poupança disciplinadas pela Resolução nº 3.211, de 30 de junho de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.731
 

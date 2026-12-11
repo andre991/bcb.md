@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33435"
+id: "bcb:comunicado:33435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33435"
 titulo: "Comunicado N° 33.435"
-data_publicacao: "2019-04-22"
+data: "2019-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a cessação da liquidação extrajudicial da Unilance Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-22"
 ementa: "Comunica a cessação da liquidação extrajudicial da Unilance Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.435
 

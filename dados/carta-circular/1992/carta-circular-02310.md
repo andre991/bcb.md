@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2310"
+id: "bcb:carta-circular:2310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2310"
 titulo: "Carta Circular Nº 2.310"
-data_publicacao: "1992-09-01"
+data: "1992-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS ENCARGOS FINANCEIROS APLICAVEIS AOS FINANCIAMENTOS DO PRONAGRI NO PERIODO DE 01.07.92 A 31.12.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-01"
 ementa: "DIVULGA OS ENCARGOS FINANCEIROS APLICAVEIS AOS FINANCIAMENTOS DO PRONAGRI NO PERIODO DE 01.07.92 A 31.12.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.310
 

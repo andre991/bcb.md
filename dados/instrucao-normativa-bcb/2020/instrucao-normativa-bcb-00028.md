@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-28"
+id: "bcb:instrucao-normativa-bcb:28"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "28"
 titulo: "Instrução Normativa BCB N° 28"
-data_publicacao: "2020-10-19"
+data: "2020-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos a serem observados pelas cooperativas de crédito para a submissão de atos de concentração conforme disposto no art. 6º da Circular nº 3.590, de 26 de abril de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=28"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-19"
 ementa: "Divulga os procedimentos a serem observados pelas cooperativas de crédito para a submissão de atos de concentração conforme disposto no art. 6º da Circular nº 3.590, de 26 de abril de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=28"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 28
 

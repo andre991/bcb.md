@@ -1,15 +1,20 @@
 ---
-id: "circular-2564"
+id: "bcb:circular:2564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2564"
 titulo: "Circular Nº 2.564"
-data_publicacao: "1995-04-28"
+data: "1995-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o disposto na Resolução nº 2.148, de 16.03.95, quanto à aplicação de recursos externos no financiamento de custeio, investimento e comercialização da produção agropecuária."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-28"
 ementa: "Regulamenta o disposto na Resolução nº 2.148, de 16.03.95, quanto à aplicação de recursos externos no financiamento de custeio, investimento e comercialização da produção agropecuária."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.564
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-179"
+id: "bcb:instrucao-normativa-bcb:179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "179"
 titulo: "Instrução Normativa BCB N° 179"
-data_publicacao: "2021-10-25"
+data: "2021-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida e atualiza os procedimentos para a remessa do Balancete Combinado do Sistema Cooperativo, de que trata a Circular nº 3.669, de 2 de outubro de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-25"
 ementa: "Consolida e atualiza os procedimentos para a remessa do Balancete Combinado do Sistema Cooperativo, de que trata a Circular nº 3.669, de 2 de outubro de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 179
 

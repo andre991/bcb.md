@@ -1,15 +1,20 @@
 ---
-id: "circular-71"
+id: "bcb:circular:71"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "71"
 titulo: "Circular Nº 71"
-data_publicacao: "1967-01-31"
+data: "1967-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas contábeis relativas ao sistema de arrecadação de depósitos para o FGTS, através da rede bancaria do país."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=71"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-01-31"
 ementa: "Baixa normas contábeis relativas ao sistema de arrecadação de depósitos para o FGTS, através da rede bancaria do país."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=71"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 71
 

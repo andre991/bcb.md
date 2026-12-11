@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2027"
+id: "bcb:resolucao:2027"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2027"
 titulo: "Resolução Nº 2.027"
-data_publicacao: "1993-11-24"
+data: "1993-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a utilização de títulos de emissão do Tesouro Nacional ou do Banco Central para fins de recolhimento das quantias recebidas na subscrição inicial e nos aumentos de capital em espécie das instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2027"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-24"
 ementa: "Dispõe sobre a utilização de títulos de emissão do Tesouro Nacional ou do Banco Central para fins de recolhimento das quantias recebidas na subscrição inicial e nos aumentos de capital em espécie das instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2027"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.027
 

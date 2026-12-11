@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15302"
+id: "bcb:comunicado:15302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15302"
 titulo: "COMUNICADO N. 015302"
-data_publicacao: "2007-02-02"
+data: "2007-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 01 de fevereiro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-02"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 01 de fevereiro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015302
 

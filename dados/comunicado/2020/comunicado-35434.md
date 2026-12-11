@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35434"
+id: "bcb:comunicado:35434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35434"
 titulo: "Comunicado N° 35.434"
-data_publicacao: "2020-03-30"
+data: "2020-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Vision S.A. Corretora de Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Vision S.A. Corretora de Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.434
 

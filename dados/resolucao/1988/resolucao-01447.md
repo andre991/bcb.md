@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1447"
+id: "bcb:resolucao:1447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1447"
 titulo: "Resolução Nº 1.447"
-data_publicacao: "1988-01-05"
+data: "1988-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA BRASILEIRO DE POUPANCA EMPRESTIMO (SBPE) - ALTERACAO DA TAXA DE REMUNERACAO DOS ENCAIXES OBRIGATORIOIS E DEPOSITOS VOLUNTARIOS RECOLHIDOS PELOS AGENTES FINANCEIROS. ALTERACAO DO ITEM II DA RESOLUCAO 1220, DE 24/11/86. REVOGACAO DO ITEM I DA RESOLUCAO 1253, DE 28/01/87, DA RESOLUCAO 1374, DE 13/08/87 E DO ITEM I DA CIRCULAR 1135, DE 27/02/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-01-05"
 ementa: "SISTEMA BRASILEIRO DE POUPANCA EMPRESTIMO (SBPE) - ALTERACAO DA TAXA DE REMUNERACAO DOS ENCAIXES OBRIGATORIOIS E DEPOSITOS VOLUNTARIOS RECOLHIDOS PELOS AGENTES FINANCEIROS. ALTERACAO DO ITEM II DA RESOLUCAO 1220, DE 24/11/86. REVOGACAO DO ITEM I DA RESOLUCAO 1253, DE 28/01/87, DA RESOLUCAO 1374, DE 13/08/87 E DO ITEM I DA CIRCULAR 1135, DE 27/02/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.447
 

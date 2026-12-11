@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2330"
+id: "bcb:carta-circular:2330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2330"
 titulo: "Carta Circular Nº 2.330"
-data_publicacao: "1992-10-21"
+data: "1992-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO ESTABELECE CONDICOES PARA AS TRANSFERENCIAS, AO EXTERIOR, DE VALORES DE TRANSPORTE INTERNACIONAL FERROVIARIO DE CARGAS, RELATIVOS A IMPORTACAO E EXPORTACAO BRASILEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-21"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO ESTABELECE CONDICOES PARA AS TRANSFERENCIAS, AO EXTERIOR, DE VALORES DE TRANSPORTE INTERNACIONAL FERROVIARIO DE CARGAS, RELATIVOS A IMPORTACAO E EXPORTACAO BRASILEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.330
 

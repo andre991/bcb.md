@@ -1,15 +1,20 @@
 ---
-id: "circular-1014"
+id: "bcb:circular:1014"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1014"
 titulo: "Circular Nº 1.014"
-data_publicacao: "1986-03-25"
+data: "1986-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "HORARIO BANCARIO - ATENDIMENTO AO PUBLICO NOS BANCOS COMERCIAIS, BANCOS DE DESENVOLVIMENTO, BANCOS DE INVESTIMENTO, NAS CAIXAS ECONOMICAS E COOPERATIVAS DE CREDITO, NOS MUNICIPIOS DAS CAPITAIS DOS ESTADOS, DE TERRITORIOS, E NO DISTRITO FEDERAL E NOS DE PRIMEIRA CATEGORIA. INICIO APOS AS 10 HORAS E ENCERRAMENTO ATE AS 1630 H. DEMAIS MUNICIPIOS, INICIO AS 1130 H E ENCERRAMENTO AS 1630 H."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1014"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-03-25"
 ementa: "HORARIO BANCARIO - ATENDIMENTO AO PUBLICO NOS BANCOS COMERCIAIS, BANCOS DE DESENVOLVIMENTO, BANCOS DE INVESTIMENTO, NAS CAIXAS ECONOMICAS E COOPERATIVAS DE CREDITO, NOS MUNICIPIOS DAS CAPITAIS DOS ESTADOS, DE TERRITORIOS, E NO DISTRITO FEDERAL E NOS DE PRIMEIRA CATEGORIA. INICIO APOS AS 10 HORAS E ENCERRAMENTO ATE AS 1630 H. DEMAIS MUNICIPIOS, INICIO AS 1130 H E ENCERRAMENTO AS 1630 H."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1014"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.014
 

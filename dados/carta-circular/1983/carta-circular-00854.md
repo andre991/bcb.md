@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-854"
+id: "bcb:carta-circular:854"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "854"
 titulo: "Carta Circular Nº 854"
-data_publicacao: "1983-02-08"
+data: "1983-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=854"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-02-08"
 ementa: "Atualiza o MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=854"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 854
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-251"
+id: "bcb:resolucao-bcb:251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "251"
 titulo: "Resolução BCB N° 251"
-data_publicacao: "2022-10-11"
+data: "2022-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.846, de 13 de setembro de 2017, que estabelece procedimentos e parâmetros relativos ao Processo Interno de Avaliação da Adequação de Capital (Icaap) e ao Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp), e a Circular nº 3.979, de 30 de janeiro de 2020, que dispõe sobre a constituição e a atualização da base de dados de risco operacional e a remessa ao Banco Central do Brasil de informações relativas a eventos de risco operacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-11"
 ementa: "Altera a Circular nº 3.846, de 13 de setembro de 2017, que estabelece procedimentos e parâmetros relativos ao Processo Interno de Avaliação da Adequação de Capital (Icaap) e ao Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp), e a Circular nº 3.979, de 30 de janeiro de 2020, que dispõe sobre a constituição e a atualização da base de dados de risco operacional e a remessa ao Banco Central do Brasil de informações relativas a eventos de risco operacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 251
 

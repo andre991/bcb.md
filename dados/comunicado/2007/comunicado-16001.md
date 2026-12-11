@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16001"
+id: "bcb:comunicado:16001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16001"
 titulo: "COMUNICADO N. 016001"
-data_publicacao: "2007-08-16"
+data: "2007-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Guaraplan Administradora de Consórcios S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Guaraplan Administradora de Consórcios S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016001
 

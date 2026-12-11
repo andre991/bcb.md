@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2178"
+id: "bcb:carta-circular:2178"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2178"
 titulo: "Carta Circular Nº 2.178"
-data_publicacao: "1991-06-13"
+data: "1991-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS A SEREM OBSERVADOS NO FORNECIMENTO DE INFORMACOES AO BANCO CENTRAL DO BRASIL PARA EFEITO DE CONCILIACAO DA DIVIDA EXTERNA REGISTRADA DO SETOR PUBLICO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2178"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-13"
 ementa: "ESTABELECE PROCEDIMENTOS A SEREM OBSERVADOS NO FORNECIMENTO DE INFORMACOES AO BANCO CENTRAL DO BRASIL PARA EFEITO DE CONCILIACAO DA DIVIDA EXTERNA REGISTRADA DO SETOR PUBLICO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2178"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.178
 

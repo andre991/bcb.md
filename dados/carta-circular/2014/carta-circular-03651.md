@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3651"
+id: "bcb:carta-circular:3651"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3651"
 titulo: "Carta Circular Nº 3.651"
-data_publicacao: "2014-04-25"
+data: "2014-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos de remessa dos documentos Balancete Patrimonial Analítico – Conglomerado Prudencial e Balanço Patrimonial Analítico – Conglomerado Prudencial e de registro das instituições que não integram conglomerado prudencial, de que trata a Circular nº 3.701, de 13 de março de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3651"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-25"
 ementa: "Divulga procedimentos de remessa dos documentos Balancete Patrimonial Analítico – Conglomerado Prudencial e Balanço Patrimonial Analítico – Conglomerado Prudencial e de registro das instituições que não integram conglomerado prudencial, de que trata a Circular nº 3.701, de 13 de março de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3651"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.651
 

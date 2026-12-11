@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2061"
+id: "bcb:resolucao:2061"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2061"
 titulo: "Resolução Nº 2.061"
-data_publicacao: "1994-04-08"
+data: "1994-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a utilização da Unidade Real de Valor - URV em operações ativas realizadas no mercado financeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2061"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-08"
 ementa: "Dispõe sobre a utilização da Unidade Real de Valor - URV em operações ativas realizadas no mercado financeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2061"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.061
 

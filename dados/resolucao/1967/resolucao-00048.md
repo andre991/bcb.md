@@ -1,15 +1,20 @@
 ---
-id: "resolucao-48"
+id: "bcb:resolucao:48"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "48"
 titulo: "Resolução Nº 48"
-data_publicacao: "1967-03-10"
+data: "1967-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DISTRIBUIDORAS E OUTRAS INSTITUICOES FINANCEIRAS AUTORIZADAS - NORMAS PARA CONSTITUICAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=48"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-03-10"
 ementa: "SOCIEDADES DISTRIBUIDORAS E OUTRAS INSTITUICOES FINANCEIRAS AUTORIZADAS - NORMAS PARA CONSTITUICAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=48"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 48
 

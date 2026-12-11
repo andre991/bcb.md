@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44982"
+id: "bcb:comunicado:44982"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44982"
 titulo: "Comunicado N° 44.982"
-data_publicacao: "2026-03-27"
+data: "2026-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de nova versão do Catálogo de Serviços do SFN e de alterações no Dicionário de Domínios e na Relação de Códigos de Erros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44982"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-27"
 ementa: "Comunica a publicação de nova versão do Catálogo de Serviços do SFN e de alterações no Dicionário de Domínios e na Relação de Códigos de Erros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44982"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.982
 

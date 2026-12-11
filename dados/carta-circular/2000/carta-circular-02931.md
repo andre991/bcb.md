@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2931"
+id: "bcb:carta-circular:2931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2931"
 titulo: "Carta Circular Nº 2.931"
-data_publicacao: "2000-08-18"
+data: "2000-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Elimina titulo no COSIF destinado ao registro de depositos judiciais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-18"
 ementa: "Elimina titulo no COSIF destinado ao registro de depositos judiciais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.931
 

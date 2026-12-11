@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14218"
+id: "bcb:comunicado:14218"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14218"
 titulo: "COMUNICADO N. 014218"
-data_publicacao: "2006-02-24"
+data: "2006-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14218"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-24"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14218"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014218
 

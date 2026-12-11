@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5093"
+id: "bcb:resolucao-cmn:5093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5093"
 titulo: "Resolução CMN N° 5.093"
-data_publicacao: "2023-07-20"
+data: "2023-07-20"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas a serem aplicadas às operações contratadas no âmbito do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp), do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e às operações enquadradas no Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-20"
 ementa: "Ajusta normas a serem aplicadas às operações contratadas no âmbito do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp), do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e às operações enquadradas no Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.093
 

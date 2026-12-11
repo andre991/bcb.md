@@ -1,15 +1,20 @@
 ---
-id: "circular-3725"
+id: "bcb:circular:3725"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3725"
 titulo: "Circular Nº 3.725"
-data_publicacao: "2014-10-30"
+data: "2014-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.489, de 18 de março de 2010, que regulamenta o aplicativo para acesso ao Sistema de Transferência de Reservas (STR) por meio da rede mundial de computadores (internet), e dispõe sobre o envio de informações relativas a recolhimentos compulsórios e direcionamentos obrigatórios em substituição à transação PRCO500 do Sistema de Informações do Banco Central (Sisbacen)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3725"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-30"
 ementa: "Altera a Circular nº 3.489, de 18 de março de 2010, que regulamenta o aplicativo para acesso ao Sistema de Transferência de Reservas (STR) por meio da rede mundial de computadores (internet), e dispõe sobre o envio de informações relativas a recolhimentos compulsórios e direcionamentos obrigatórios em substituição à transação PRCO500 do Sistema de Informações do Banco Central (Sisbacen)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3725"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.725
 

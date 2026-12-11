@@ -1,15 +1,20 @@
 ---
-id: "resolucao-551"
+id: "bcb:resolucao:551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "551"
 titulo: "Resolução Nº 551"
-data_publicacao: "1979-06-21"
+data: "1979-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "CRIACAO DO PROGRAMA DE ASSISTENCIA CREDITICIA AMICROEMPRESA (PAMICRO), COMO LINHA OPERACIONAL DE CREDITO QUE DEVERA SER MANTIDO E ADMINISTRADO PELA CAIXA ECONOMICA FEDERAL - A FIANCA NAS OPERACOES SERA PRESTADA PELA CEF - DEFINICAO DE MICROEMPRESA - ESQUEMA OPERACIONAL - REVOGACAO DO ITEM V DA CIRCULAR BCB 29, DE 28/03/66."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-06-21"
 ementa: "CRIACAO DO PROGRAMA DE ASSISTENCIA CREDITICIA AMICROEMPRESA (PAMICRO), COMO LINHA OPERACIONAL DE CREDITO QUE DEVERA SER MANTIDO E ADMINISTRADO PELA CAIXA ECONOMICA FEDERAL - A FIANCA NAS OPERACOES SERA PRESTADA PELA CEF - DEFINICAO DE MICROEMPRESA - ESQUEMA OPERACIONAL - REVOGACAO DO ITEM V DA CIRCULAR BCB 29, DE 28/03/66."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 551
 

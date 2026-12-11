@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18615"
+id: "bcb:comunicado:18615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18615"
 titulo: "COMUNICADO N. 018615"
-data_publicacao: "2009-06-22"
+data: "2009-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Campo Belo Ltda. - Sicoob Credibelo, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-22"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Campo Belo Ltda. - Sicoob Credibelo, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018615
 

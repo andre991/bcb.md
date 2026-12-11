@@ -1,15 +1,20 @@
 ---
-id: "circular-3086"
+id: "bcb:circular:3086"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3086"
 titulo: "Circular Nº 3.086"
-data_publicacao: "2002-02-15"
+data: "2002-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para registro e avaliação contábil de títulos e valores mobiliários e de instrumentos financeiros derivativos pelos fundos de investimento financeiro, fundos de aplicação em quotas de fundos de investimento, fundos de aposentadoria programada individual e fundos de investimento no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3086"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-15"
 ementa: "Estabelece critérios para registro e avaliação contábil de títulos e valores mobiliários e de instrumentos financeiros derivativos pelos fundos de investimento financeiro, fundos de aplicação em quotas de fundos de investimento, fundos de aposentadoria programada individual e fundos de investimento no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3086"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.086
 

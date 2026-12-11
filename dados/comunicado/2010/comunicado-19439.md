@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19439"
+id: "bcb:comunicado:19439"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19439"
 titulo: "COMUNICADO N. 019439"
-data_publicacao: "2010-03-11"
+data: "2010-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras partici- pantes do módulo Oferta Pública Formal Eletrônica (OFPUB)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19439"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-11"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras partici- pantes do módulo Oferta Pública Formal Eletrônica (OFPUB)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19439"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019439
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-510"
+id: "bcb:circular:510"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "510"
 titulo: "Circular Nº 510"
-data_publicacao: "1980-03-06"
+data: "1980-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "ESTADOS, MUNICIPIOS E ENTIDADES DA ADMINISTRACAO INDIRETA FEDERAL, ESTADUAL OU MUNICIPAL - EMPRESTIMOS EXTERNOS - RENOVACAO JUNTO A BANCOS COMERCIAIS OU DE INVESTIMENTO DISTINTOS QUE CELEBRARAM A OPERACAO INICIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=510"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-03-06"
 ementa: "ESTADOS, MUNICIPIOS E ENTIDADES DA ADMINISTRACAO INDIRETA FEDERAL, ESTADUAL OU MUNICIPAL - EMPRESTIMOS EXTERNOS - RENOVACAO JUNTO A BANCOS COMERCIAIS OU DE INVESTIMENTO DISTINTOS QUE CELEBRARAM A OPERACAO INICIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=510"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 510
 

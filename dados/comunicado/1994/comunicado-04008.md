@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4008"
+id: "bcb:comunicado:4008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4008"
 titulo: "COMUNICADO N. 004008"
-data_publicacao: "1994-06-30"
+data: "1994-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece duvidas sobre a remessa de informacoes de que trata a Carta-Circu- lar 2.466, de 20.06.94"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-30"
 ementa: "Esclarece duvidas sobre a remessa de informacoes de que trata a Carta-Circu- lar 2.466, de 20.06.94"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004008
 

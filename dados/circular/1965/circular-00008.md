@@ -1,15 +1,20 @@
 ---
-id: "circular-8"
+id: "bcb:circular:8"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "8"
 titulo: "Circular Nº 8"
-data_publicacao: "1965-09-01"
+data: "1965-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas relativas a crédito rural, regulamentando normas sobre a liberação de recolhimento compulsório dos bancos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=8"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-09-01"
 ementa: "Baixa normas relativas a crédito rural, regulamentando normas sobre a liberação de recolhimento compulsório dos bancos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=8"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 8
 

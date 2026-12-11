@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1125"
+id: "bcb:ato-do-presidente:1125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1125"
 titulo: "ATO-PRESI N. 001125"
-data_publicacao: "2007-02-06"
+data: "2007-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido pelo Ato PRESI 606, de 30.12.96, publicado no Diário Oficial da União de 31.12.96, a INTERUNION S.A. CORRETORA DE TÍTULOS, VALORES E CÂMBIO (CNPJ 29.621.281/0001-81), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-06"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido pelo Ato PRESI 606, de 30.12.96, publicado no Diário Oficial da União de 31.12.96, a INTERUNION S.A. CORRETORA DE TÍTULOS, VALORES E CÂMBIO (CNPJ 29.621.281/0001-81), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001125
 

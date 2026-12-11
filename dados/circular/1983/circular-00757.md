@@ -1,15 +1,20 @@
 ---
-id: "circular-757"
+id: "bcb:circular:757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "757"
 titulo: "Circular Nº 757"
-data_publicacao: "1983-01-19"
+data: "1983-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO - CONTROLE DA EXPANSAO DAS APLICACOES. NORMAS COMPLEMENTARES A RESOLUCAO 780, DE 16/12/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-19"
 ementa: "BANCOS DE INVESTIMENTO - CONTROLE DA EXPANSAO DAS APLICACOES. NORMAS COMPLEMENTARES A RESOLUCAO 780, DE 16/12/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 757
 

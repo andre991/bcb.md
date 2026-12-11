@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12438"
+id: "bcb:comunicado:12438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12438"
 titulo: "COMUNICADO N. 012438"
-data_publicacao: "2004-08-17"
+data: "2004-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 14, 15 e 16 de agosto de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-17"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 14, 15 e 16 de agosto de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012438
 

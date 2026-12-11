@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3745"
+id: "bcb:resolucao:3745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3745"
 titulo: "Resolução Nº 3.745"
-data_publicacao: "2009-06-30"
+data: "2009-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as exigibilidades de aplicação em crédito rural ao amparo dos recursos obrigatórios (MCR 6-2) e da poupança rural (MCR 6-4) - Recolhimento e transferência dos recursos provenientes das deficiências apuradas no período de cumprimento das exigibilidades."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-30"
 ementa: "Dispõe sobre as exigibilidades de aplicação em crédito rural ao amparo dos recursos obrigatórios (MCR 6-2) e da poupança rural (MCR 6-4) - Recolhimento e transferência dos recursos provenientes das deficiências apuradas no período de cumprimento das exigibilidades."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.745
 

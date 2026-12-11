@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5099"
+id: "bcb:resolucao-cmn:5099"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5099"
 titulo: "Resolução CMN N° 5.099"
-data_publicacao: "2023-08-24"
+data: "2023-08-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas da Seção 6 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Capítulo 7 (Encargos Financeiros e Limites de Crédito), do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) e da Seção 1 (Disposições Gerais) do Capítulo 11 (Programas com Recursos do BNDES) do Manual de Crédito Rural (MCR), e dispensa temporariamente a exigência de enquadramento obrigatório no Programa de Garantia da Atividade Agropecuária (Proagro) para contratação de operação de crédito rural de custeio agrícola."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5099"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-24"
 ementa: "Ajusta normas da Seção 6 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Capítulo 7 (Encargos Financeiros e Limites de Crédito), do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) e da Seção 1 (Disposições Gerais) do Capítulo 11 (Programas com Recursos do BNDES) do Manual de Crédito Rural (MCR), e dispensa temporariamente a exigência de enquadramento obrigatório no Programa de Garantia da Atividade Agropecuária (Proagro) para contratação de operação de crédito rural de custeio agrícola."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5099"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.099
 

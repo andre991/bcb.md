@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43853"
+id: "bcb:comunicado:43853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43853"
 titulo: "Comunicado N° 43.853"
-data_publicacao: "2025-09-12"
+data: "2025-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-12"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.853
 

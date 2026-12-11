@@ -1,15 +1,20 @@
 ---
-id: "circular-3886"
+id: "bcb:circular:3886"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3886"
 titulo: "Circular N° 3.886"
-data_publicacao: "2018-03-26"
+data: "2018-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.682, de 4 de novembro de 2013, que disciplina a prestação de serviço de pagamento no âmbito dos arranjos integrantes do Sistema de Pagamentos Brasileiro (SPB), e seu Regulamento anexo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3886"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-26"
 ementa: "Altera a Circular nº 3.682, de 4 de novembro de 2013, que disciplina a prestação de serviço de pagamento no âmbito dos arranjos integrantes do Sistema de Pagamentos Brasileiro (SPB), e seu Regulamento anexo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3886"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.886
 

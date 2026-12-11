@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23457"
+id: "bcb:comunicado:23457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23457"
 titulo: "Comunicado Nº 23.457"
-data_publicacao: "2013-02-07"
+data: "2013-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Consavel Administradora de Consórcios Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-07"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Consavel Administradora de Consórcios Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.457
 

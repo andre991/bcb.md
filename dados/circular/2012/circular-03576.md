@@ -1,15 +1,20 @@
 ---
-id: "circular-3576"
+id: "bcb:circular:3576"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3576"
 titulo: "Circular Nº 3.576"
-data_publicacao: "2012-02-10"
+data: "2012-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.144, de 14 de agosto de 2002, e a Circular nº 3.569, de 22 de dezembro de 2011, que tratam do recolhimento compulsório sobre recursos a prazo e da exigibilidade adicional sobre depósitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3576"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-10"
 ementa: "Altera a Circular nº 3.144, de 14 de agosto de 2002, e a Circular nº 3.569, de 22 de dezembro de 2011, que tratam do recolhimento compulsório sobre recursos a prazo e da exigibilidade adicional sobre depósitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3576"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.576
 

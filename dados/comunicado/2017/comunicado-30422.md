@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30422"
+id: "bcb:comunicado:30422"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30422"
 titulo: "Comunicado N° 30.422"
-data_publicacao: "2017-02-10"
+data: "2017-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito de que trata o Requerimento de Instituição de CPI nº 26, de 2016, da Câmara dos Deputados (CPI/ Funai e Incra 2)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30422"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-10"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito de que trata o Requerimento de Instituição de CPI nº 26, de 2016, da Câmara dos Deputados (CPI/ Funai e Incra 2)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30422"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.422
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2217"
+id: "bcb:comunicado:2217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2217"
 titulo: "COMUNICADO N. 002217"
-data_publicacao: "1990-11-01"
+data: "1990-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE O RECEBIMENTO, PELAS INSTITUICOES FINANCEIRAS, DE TRIBUTOS FEDERAIS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-01"
 ementa: "ESCLARECE SOBRE O RECEBIMENTO, PELAS INSTITUICOES FINANCEIRAS, DE TRIBUTOS FEDERAIS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002217
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4468"
+id: "bcb:resolucao:4468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4468"
 titulo: "Resolução N° 4.468"
-data_publicacao: "2016-02-25"
+data: "2016-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 2.828, de 30 de março de 2001, que dispõe sobre a constituição e o funcionamento de agências de fomento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-25"
 ementa: "Altera a Resolução nº 2.828, de 30 de março de 2001, que dispõe sobre a constituição e o funcionamento de agências de fomento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.468
 

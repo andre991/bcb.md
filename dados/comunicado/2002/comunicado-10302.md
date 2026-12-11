@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10302"
+id: "bcb:comunicado:10302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10302"
 titulo: "COMUNICADO N. 010302"
-data_publicacao: "2002-10-21"
+data: "2002-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Honda S.A e Honda Leasing S.A Arrendamento Mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-21"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Honda S.A e Honda Leasing S.A Arrendamento Mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010302
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4032"
+id: "bcb:carta-circular:4032"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4032"
 titulo: "Carta Circular N° 4.032"
-data_publicacao: "2020-04-17"
+data: "2020-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos quanto aos eventos de competência do Departamento de Monitoramento do Sistema Financeiro (Desig), referidos nos artigos 5º e 20 da Circular nº 3.996, de 6 de abril de 2020, relativos à Linha Temporária Especial de Liquidez via emissão de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG), de que trata a Resolução nº 4.795, de 2 de abril de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4032"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-17"
 ementa: "Estabelece procedimentos quanto aos eventos de competência do Departamento de Monitoramento do Sistema Financeiro (Desig), referidos nos artigos 5º e 20 da Circular nº 3.996, de 6 de abril de 2020, relativos à Linha Temporária Especial de Liquidez via emissão de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG), de que trata a Resolução nº 4.795, de 2 de abril de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4032"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.032
 

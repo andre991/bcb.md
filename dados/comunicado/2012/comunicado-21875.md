@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21875"
+id: "bcb:comunicado:21875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21875"
 titulo: "COMUNICADO N. 021875"
-data_publicacao: "2012-01-06"
+data: "2012-01-06"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-06"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021875
 

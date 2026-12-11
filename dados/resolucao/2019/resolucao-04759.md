@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4759"
+id: "bcb:resolucao:4759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4759"
 titulo: "Resolução N° 4.759"
-data_publicacao: "2019-10-24"
+data: "2019-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas a serem aplicadas às operações contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) de que trata a Seção 18 do Capítulo 10 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-24"
 ementa: "Ajusta normas a serem aplicadas às operações contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) de que trata a Seção 18 do Capítulo 10 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.759
 

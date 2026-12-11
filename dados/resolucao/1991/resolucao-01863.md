@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1863"
+id: "bcb:resolucao:1863"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1863"
 titulo: "Resolução Nº 1.863"
-data_publicacao: "1991-09-03"
+data: "1991-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A INCLUSÃO DE BENS IMÓVEIS E AJUSTES DE PRAZOS EM OPERAÇÕES DE ARRENDAMENTO MERCANTIL EXTERNO, DE QUE TRATA A RESOLUÇÃO Nº 788, DE 11.01.83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1863"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-03"
 ementa: "DISPÕE SOBRE A INCLUSÃO DE BENS IMÓVEIS E AJUSTES DE PRAZOS EM OPERAÇÕES DE ARRENDAMENTO MERCANTIL EXTERNO, DE QUE TRATA A RESOLUÇÃO Nº 788, DE 11.01.83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1863"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.863
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2558"
+id: "bcb:circular:2558"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2558"
 titulo: "Circular Nº 2.558"
-data_publicacao: "1995-04-20"
+data: "1995-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a compensação dos cheques com divergência entre o valor expresso em algarismos e por extenso."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2558"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-20"
 ementa: "Disciplina a compensação dos cheques com divergência entre o valor expresso em algarismos e por extenso."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2558"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.558
 

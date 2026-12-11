@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40394"
+id: "bcb:comunicado:40394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40394"
 titulo: "Comunicado N° 40.394"
-data_publicacao: "2023-07-11"
+data: "2023-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 8, 9 e 10 de julho de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-11"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 8, 9 e 10 de julho de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.394
 

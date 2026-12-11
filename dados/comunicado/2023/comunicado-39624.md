@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39624"
+id: "bcb:comunicado:39624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39624"
 titulo: "Comunicado N° 39.624"
-data_publicacao: "2023-01-03"
+data: "2023-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-03"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.624
 

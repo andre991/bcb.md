@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14868"
+id: "bcb:comunicado:14868"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14868"
 titulo: "COMUNICADO N. 014868"
-data_publicacao: "2006-09-13"
+data: "2006-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às Instituições Financeiras e Bolsas de Valores, determinação de autoridade judiciária referente à suspensão do gravame de indisponibilidade de bens de controlador da Assahi Serviços S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14868"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-13"
 ementa: "Transmite às Instituições Financeiras e Bolsas de Valores, determinação de autoridade judiciária referente à suspensão do gravame de indisponibilidade de bens de controlador da Assahi Serviços S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14868"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014868
 

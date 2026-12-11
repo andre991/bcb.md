@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2524"
+id: "bcb:carta-circular:2524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2524"
 titulo: "Carta Circular Nº 2.524"
-data_publicacao: "1994-12-28"
+data: "1994-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulos contábeis no COSIF para registro de valores indenizáveis pelo PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-28"
 ementa: "Cria subtítulos contábeis no COSIF para registro de valores indenizáveis pelo PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.524
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2615"
+id: "bcb:carta-circular:2615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2615"
 titulo: "Carta Circular Nº 2.615"
-data_publicacao: "1996-02-13"
+data: "1996-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data-limite de prestacao das informacoes sobre diversas modalidades de recolhimento compulsorio/encaixe obrigatorio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-13"
 ementa: "Altera a data-limite de prestacao das informacoes sobre diversas modalidades de recolhimento compulsorio/encaixe obrigatorio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.615
 

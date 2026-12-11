@@ -1,15 +1,20 @@
 ---
-id: "circular-229"
+id: "bcb:circular:229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "229"
 titulo: "Circular Nº 229"
-data_publicacao: "1974-08-15"
+data: "1974-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa esclarecimentos complementares sobre o credenciamento dos agentes autônomos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-08-15"
 ementa: "Baixa esclarecimentos complementares sobre o credenciamento dos agentes autônomos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 229
 

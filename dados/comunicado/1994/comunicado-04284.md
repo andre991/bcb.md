@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4284"
+id: "bcb:comunicado:4284"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4284"
 titulo: "COMUNICADO N. 004284"
-data_publicacao: "1994-11-14"
+data: "1994-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 11 de novembro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4284"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-14"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 11 de novembro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4284"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004284
 

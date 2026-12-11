@@ -1,15 +1,20 @@
 ---
-id: "circular-3108"
+id: "bcb:circular:3108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3108"
 titulo: "Circular Nº 3.108"
-data_publicacao: "2002-04-11"
+data: "2002-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-11"
 ementa: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.108
 

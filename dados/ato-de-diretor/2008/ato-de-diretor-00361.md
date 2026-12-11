@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-361"
+id: "bcb:ato-de-diretor:361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "361"
 titulo: "ATO-DE-DIRETOR N. 000361"
-data_publicacao: "2008-07-08"
+data: "2008-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, VALDOR FACCIO, carteira de identidade 559.807 - SSP/PR e CPF 157.313.759-68, das funções de liquidante da REUNIDAS ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 58.628.934/0001-52), com sede em Araçatuba (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-08"
 ementa: "I - dispensar, a pedido, VALDOR FACCIO, carteira de identidade 559.807 - SSP/PR e CPF 157.313.759-68, das funções de liquidante da REUNIDAS ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 58.628.934/0001-52), com sede em Araçatuba (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000361
 

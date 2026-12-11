@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3470"
+id: "bcb:carta-circular:3470"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3470"
 titulo: "Carta Circular Nº 3.470"
-data_publicacao: "2010-11-11"
+data: "2010-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a metodologia de cálculo e os procedimentos para o ressarcimento dos custos devidos pelos participantes do Sistema Especial de Liquidação e de Custódia (Selic) a partir de 16 de novembro de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3470"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-11"
 ementa: "Divulga a metodologia de cálculo e os procedimentos para o ressarcimento dos custos devidos pelos participantes do Sistema Especial de Liquidação e de Custódia (Selic) a partir de 16 de novembro de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3470"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.470
 

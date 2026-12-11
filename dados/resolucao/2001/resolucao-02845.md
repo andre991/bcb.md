@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2845"
+id: "bcb:resolucao:2845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2845"
 titulo: "Resolução Nº 2.845"
-data_publicacao: "2001-06-29"
+data: "2001-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a IFC - International Finance Corporation a emitir no mercado de valores mobiliários brasileiro obrigações representativas dos investimentos previstos no Decreto nº 41.724, de 1957."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-29"
 ementa: "Autoriza a IFC - International Finance Corporation a emitir no mercado de valores mobiliários brasileiro obrigações representativas dos investimentos previstos no Decreto nº 41.724, de 1957."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.845
 

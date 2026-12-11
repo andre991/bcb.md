@@ -1,15 +1,20 @@
 ---
-id: "resolucao-145"
+id: "bcb:resolucao:145"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "145"
 titulo: "Resolução Nº 145"
-data_publicacao: "1970-04-14"
+data: "1970-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS MUTUOS DE INVESTIMENTO - CONSTITUICAO E FUNCIONAMENTO SOB A FORMA DE CONDOMINIO ABERTO, DE ACORDO COM A RESOLUCAO 131, DE 28/01/70 - REGULAMENTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=145"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-04-14"
 ementa: "FUNDOS MUTUOS DE INVESTIMENTO - CONSTITUICAO E FUNCIONAMENTO SOB A FORMA DE CONDOMINIO ABERTO, DE ACORDO COM A RESOLUCAO 131, DE 28/01/70 - REGULAMENTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=145"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 145
 

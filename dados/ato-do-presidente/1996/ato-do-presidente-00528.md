@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-528"
+id: "bcb:ato-do-presidente:528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "528"
 titulo: "ATO-PRESI N. 000528"
-data_publicacao: "1996-05-16"
+data: "1996-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 19.12.91, publicado no Diario Oficial da Uniao de 20.12.91, a ITAPEMIRIM EMPREENDIMENTOS E CONSOR- CIOS S/C LTDA. (CGC n. 00.720.656/0001-89), com sede em Brasilia (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-16"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 19.12.91, publicado no Diario Oficial da Uniao de 20.12.91, a ITAPEMIRIM EMPREENDIMENTOS E CONSOR- CIOS S/C LTDA. (CGC n. 00.720.656/0001-89), com sede em Brasilia (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000528
 

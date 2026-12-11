@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1158"
+id: "bcb:resolucao:1158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1158"
 titulo: "Resolução Nº 1.158"
-data_publicacao: "1986-07-24"
+data: "1986-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS - RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO - ALTERACAO DE CUSTOS E PENAS PECUNIARIAS DEVIDOS EM FUNCAO DE DEFICIENCIAS NOS RECOLHIMENTOS COMPULSORIOS OU ENCAIXES OBRIGATORIOS DAS INSTITUICOES FINANCEIRAS - AUTORIZACAO AO BANCO CENTRAL PARA ALTERAR, QUANDO NECESSARIO, O NIVEL DAS TAXAS - REVOGACAO DO ITEM IV DA RESOLUCAO 881, DE 20/12/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-24"
 ementa: "INSTITUICOES FINANCEIRAS - RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO - ALTERACAO DE CUSTOS E PENAS PECUNIARIAS DEVIDOS EM FUNCAO DE DEFICIENCIAS NOS RECOLHIMENTOS COMPULSORIOS OU ENCAIXES OBRIGATORIOS DAS INSTITUICOES FINANCEIRAS - AUTORIZACAO AO BANCO CENTRAL PARA ALTERAR, QUANDO NECESSARIO, O NIVEL DAS TAXAS - REVOGACAO DO ITEM IV DA RESOLUCAO 881, DE 20/12/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.158
 

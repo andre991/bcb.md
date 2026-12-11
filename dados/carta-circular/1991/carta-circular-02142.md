@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2142"
+id: "bcb:carta-circular:2142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2142"
 titulo: "Carta Circular Nº 2.142"
-data_publicacao: "1991-01-29"
+data: "1991-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "INCLUSAO DE MUNICIPIOS NA AREA DE ABRANGENCIA DO PAPP E ALTERACAO TOPONIMICA DE MUNICIPIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-29"
 ementa: "INCLUSAO DE MUNICIPIOS NA AREA DE ABRANGENCIA DO PAPP E ALTERACAO TOPONIMICA DE MUNICIPIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.142
 

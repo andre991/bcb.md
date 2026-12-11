@@ -1,15 +1,20 @@
 ---
-id: "resolucao-387"
+id: "bcb:resolucao:387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "387"
 titulo: "Resolução Nº 387"
-data_publicacao: "1976-08-18"
+data: "1976-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 354, DE 02/12/75, ITEM IV - PROPOE A DISPENSA DO RECOLHIMENTO RESTITUIVEL NAS IMPORTACOES AMPARADAS PELO DECRETO-LEI 1189, DE 24/09/71, E PELO ARTIGO NONO DO DECRETO-LEI 1428, DE 02/12/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-08-18"
 ementa: "RESOLUCAO 354, DE 02/12/75, ITEM IV - PROPOE A DISPENSA DO RECOLHIMENTO RESTITUIVEL NAS IMPORTACOES AMPARADAS PELO DECRETO-LEI 1189, DE 24/09/71, E PELO ARTIGO NONO DO DECRETO-LEI 1428, DE 02/12/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 387
 

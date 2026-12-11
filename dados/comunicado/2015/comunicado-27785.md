@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27785"
+id: "bcb:comunicado:27785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27785"
 titulo: "Comunicado Nº 27.785"
-data_publicacao: "2015-05-05"
+data: "2015-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da ING Corretora de Câmbio e Titulos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da ING Corretora de Câmbio e Titulos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.785
 

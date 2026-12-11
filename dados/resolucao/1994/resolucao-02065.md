@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2065"
+id: "bcb:resolucao:2065"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2065"
 titulo: "Resolução Nº 2.065"
-data_publicacao: "1994-04-13"
+data: "1994-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA FINANCIAMENTO DE LAVOURAS DA SAFRA DE INVERNO 1994 E DA SAFRA DA SECA 1994."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2065"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-13"
 ementa: "DIVULGA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA FINANCIAMENTO DE LAVOURAS DA SAFRA DE INVERNO 1994 E DA SAFRA DA SECA 1994."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2065"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.065
 

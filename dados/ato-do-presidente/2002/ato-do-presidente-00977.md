@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-977"
+id: "bcb:ato-do-presidente:977"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "977"
 titulo: "ATO-PRESI N. 000977"
-data_publicacao: "2002-08-01"
+data: "2002-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da AUTOBENS ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA. (CNPJ 80.507.114/0001- 61), com sede em Recife (PE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=977"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-01"
 ementa: "I - decretar a liquidação extrajudicial da AUTOBENS ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA. (CNPJ 80.507.114/0001- 61), com sede em Recife (PE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=977"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000977
 

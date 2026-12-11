@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17915"
+id: "bcb:comunicado:17915"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17915"
 titulo: "COMUNICADO N. 017915"
-data_publicacao: "2009-01-13"
+data: "2009-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de taxas para concessão de empréstimo em moeda estrangeira pelo Banco Central do Brasil a instituições financeiras bancárias autorizadas a operar no mercado de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17915"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-13"
 ementa: "Divulga a realização de leilão de taxas para concessão de empréstimo em moeda estrangeira pelo Banco Central do Brasil a instituições financeiras bancárias autorizadas a operar no mercado de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17915"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017915
 

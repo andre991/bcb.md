@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2029"
+id: "bcb:resolucao:2029"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2029"
 titulo: "Resolução Nº 2.029"
-data_publicacao: "1993-11-25"
+data: "1993-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o direcionamento de aplicação de recursos estabelecido pela Resolução nº 1.981, de 30.04.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2029"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-25"
 ementa: "Altera o direcionamento de aplicação de recursos estabelecido pela Resolução nº 1.981, de 30.04.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2029"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.029
 

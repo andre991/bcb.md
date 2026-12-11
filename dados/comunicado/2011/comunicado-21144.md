@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21144"
+id: "bcb:comunicado:21144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21144"
 titulo: "COMUNICADO N. 021144"
-data_publicacao: "2011-06-06"
+data: "2011-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração e de participação do controle societário da LLA Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração e de participação do controle societário da LLA Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021144
 

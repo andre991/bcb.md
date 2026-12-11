@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2182"
+id: "bcb:comunicado:2182"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2182"
 titulo: "COMUNICADO N. 002182"
-data_publicacao: "1990-09-12"
+data: "1990-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE PROCEDIMENTOS DE TRANSFEREN- CIA DE TITULARIDADE RELATIVA A PROCES- SOS PENDENTES DE AUTORIZACAO DO BANCO CENTRAL ."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2182"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-12"
 ementa: "ESCLARECE PROCEDIMENTOS DE TRANSFEREN- CIA DE TITULARIDADE RELATIVA A PROCES- SOS PENDENTES DE AUTORIZACAO DO BANCO CENTRAL ."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2182"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002182
 

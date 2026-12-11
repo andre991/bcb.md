@@ -1,15 +1,20 @@
 ---
-id: "circular-2113"
+id: "bcb:circular:2113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2113"
 titulo: "Circular Nº 2.113"
-data_publicacao: "1992-01-08"
+data: "1992-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. PERMITE A CELEBRAÇÃO DE OPERAÇÕES INTERBANCÁRIAS NO MERCADO DE CÂMBIO DE TAXAS FLUTUANTES, VIA SISBACEN."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-08"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. PERMITE A CELEBRAÇÃO DE OPERAÇÕES INTERBANCÁRIAS NO MERCADO DE CÂMBIO DE TAXAS FLUTUANTES, VIA SISBACEN."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.113
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5332"
+id: "bcb:comunicado:5332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5332"
 titulo: "COMUNICADO N. 005332"
-data_publicacao: "1996-10-17"
+data: "1996-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da parcela nao remune- rada do recolhimento compulsorio/encai- xe obrigatorio em especie sobre deposi- tos a prazo, recursos de aceites cam- biais, cedulas pignoraticias de deben- tures e titulos de emissao propria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-17"
 ementa: "Esclarece acerca da parcela nao remune- rada do recolhimento compulsorio/encai- xe obrigatorio em especie sobre deposi- tos a prazo, recursos de aceites cam- biais, cedulas pignoraticias de deben- tures e titulos de emissao propria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005332
 

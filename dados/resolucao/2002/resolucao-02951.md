@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2951"
+id: "bcb:resolucao:2951"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2951"
 titulo: "Resolução Nº 2.951"
-data_publicacao: "2002-04-19"
+data: "2002-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a obtenção de empréstimos ou financiamentos por parte de sociedades corretoras de títulos e valores mobiliários e de sociedades distribuidoras de títulos e valores mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2951"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-19"
 ementa: "Dispõe sobre a obtenção de empréstimos ou financiamentos por parte de sociedades corretoras de títulos e valores mobiliários e de sociedades distribuidoras de títulos e valores mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2951"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.951
 

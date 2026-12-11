@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3909"
+id: "bcb:carta-circular:3909"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3909"
 titulo: "Carta Circular N° 3.909"
-data_publicacao: "2018-09-18"
+data: "2018-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados na remessa da Programação Anual das Atividades de Auditoria Cooperativa"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3909"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-18"
 ementa: "Estabelece procedimentos a serem observados na remessa da Programação Anual das Atividades de Auditoria Cooperativa"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3909"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.909
 

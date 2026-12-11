@@ -1,15 +1,20 @@
 ---
-id: "circular-2357"
+id: "bcb:circular:2357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2357"
 titulo: "Circular Nº 2.357"
-data_publicacao: "1993-08-12"
+data: "1993-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE ACERCA DOS FUNDOS DE APLICAÇÃO FINANCEIRA - DÍVIDA PÚBLICA ESTADUAL E/OU MUNICIPAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-12"
 ementa: "DISPÕE ACERCA DOS FUNDOS DE APLICAÇÃO FINANCEIRA - DÍVIDA PÚBLICA ESTADUAL E/OU MUNICIPAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.357
 

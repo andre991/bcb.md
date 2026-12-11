@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8840"
+id: "bcb:comunicado:8840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8840"
 titulo: "COMUNICADO N. 008840"
-data_publicacao: "2001-09-13"
+data: "2001-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquida- cao extrajudicial da Administradora de Consorcios Varaschin S/C Ltda., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos con- troladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-13"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquida- cao extrajudicial da Administradora de Consorcios Varaschin S/C Ltda., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos con- troladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008840
 

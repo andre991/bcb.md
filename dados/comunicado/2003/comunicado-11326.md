@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11326"
+id: "bcb:comunicado:11326"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11326"
 titulo: "COMUNICADO N. 011326"
-data_publicacao: "2003-08-20"
+data: "2003-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 21 de agosto de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11326"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-08-20"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 21 de agosto de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11326"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011326
 

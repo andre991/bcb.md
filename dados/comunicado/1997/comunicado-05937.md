@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5937"
+id: "bcb:comunicado:5937"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5937"
 titulo: "COMUNICADO N. 005937"
-data_publicacao: "1997-12-05"
+data: "1997-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores determinacao de autoridade judiciaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5937"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-05"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores determinacao de autoridade judiciaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5937"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005937
 

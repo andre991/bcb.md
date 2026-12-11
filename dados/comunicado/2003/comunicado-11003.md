@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11003"
+id: "bcb:comunicado:11003"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11003"
 titulo: "COMUNICADO N. 011003"
-data_publicacao: "2003-05-09"
+data: "2003-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Regional de Desenvolvimento do Extremo Sul - BRDE"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11003"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Regional de Desenvolvimento do Extremo Sul - BRDE"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11003"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011003
 

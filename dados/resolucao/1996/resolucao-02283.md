@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2283"
+id: "bcb:resolucao:2283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2283"
 titulo: "Resolução Nº 2.283"
-data_publicacao: "1996-06-05"
+data: "1996-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a apuração, de forma consolidada, de limites operacionais e estabelece limite de aplicação de recursos no Ativo Permanente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-05"
 ementa: "Dispõe sobre a apuração, de forma consolidada, de limites operacionais e estabelece limite de aplicação de recursos no Ativo Permanente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.283
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30775"
+id: "bcb:comunicado:30775"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30775"
 titulo: "Comunicado N° 30.775"
-data_publicacao: "2017-05-22"
+data: "2017-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30775"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-22"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30775"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.775
 

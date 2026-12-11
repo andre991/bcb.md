@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29032"
+id: "bcb:comunicado:29032"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29032"
 titulo: "Comunicado N° 29.032"
-data_publicacao: "2016-01-22"
+data: "2016-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/02/2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29032"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-22"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/02/2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29032"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.032
 

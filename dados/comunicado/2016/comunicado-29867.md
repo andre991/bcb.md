@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29867"
+id: "bcb:comunicado:29867"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29867"
 titulo: "Comunicado N° 29.867"
-data_publicacao: "2016-08-26"
+data: "2016-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Tullett Prebon Brasil Corretora de Valores e Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29867"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Tullett Prebon Brasil Corretora de Valores e Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29867"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.867
 

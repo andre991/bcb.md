@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2463"
+id: "bcb:resolucao:2463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2463"
 titulo: "Resolução Nº 2.463"
-data_publicacao: "1998-01-28"
+data: "1998-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de desconto de Duplicata Rural (DR) e de Nota Promissória Rural (NPR) e de empréstimo a cooperativas para adiantamentos a cooperados, ao amparo de recursos obrigatórios (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-28"
 ementa: "Dispõe sobre a concessão de desconto de Duplicata Rural (DR) e de Nota Promissória Rural (NPR) e de empréstimo a cooperativas para adiantamentos a cooperados, ao amparo de recursos obrigatórios (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.463
 

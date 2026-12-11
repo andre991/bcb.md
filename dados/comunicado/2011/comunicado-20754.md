@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20754"
+id: "bcb:comunicado:20754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20754"
 titulo: "COMUNICADO N. 020754"
-data_publicacao: "2011-03-18"
+data: "2011-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Planalto Médio do Rio Grande do Sul - SICREDI PLANALTO MÉDIO RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-18"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Planalto Médio do Rio Grande do Sul - SICREDI PLANALTO MÉDIO RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020754
 

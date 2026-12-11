@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19400"
+id: "bcb:comunicado:19400"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19400"
 titulo: "COMUNICADO N. 019400"
-data_publicacao: "2010-03-04"
+data: "2010-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado do Pará S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19400"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado do Pará S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19400"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019400
 

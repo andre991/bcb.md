@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5579"
+id: "bcb:comunicado:5579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5579"
 titulo: "COMUNICADO N. 005579"
-data_publicacao: "1997-03-27"
+data: "1997-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da intervencao nas empresas BANCO BAMERINDUS DO BRA- SIL S.A., BAMERINDUS S.A. PART. EMPREEND., B A STEC TEC. E SERV. LTDA. e FUNDACAO BAME- RINDUS DE ASSIST. SO- CIAL, a nomeacao do res- pectivo interventor e a incidencia de indisponi- bilidade sobre os bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-27"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da intervencao nas empresas BANCO BAMERINDUS DO BRA- SIL S.A., BAMERINDUS S.A. PART. EMPREEND., B A STEC TEC. E SERV. LTDA. e FUNDACAO BAME- RINDUS DE ASSIST. SO- CIAL, a nomeacao do res- pectivo interventor e a incidencia de indisponi- bilidade sobre os bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005579
 

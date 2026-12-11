@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3046"
+id: "bcb:carta-circular:3046"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3046"
 titulo: "Carta Circular Nº 3.046"
-data_publicacao: "2002-10-11"
+data: "2002-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os limites individuais de que trata a Circular 3.146, de 30 de agosto de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3046"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-11"
 ementa: "Dispõe sobre os limites individuais de que trata a Circular 3.146, de 30 de agosto de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3046"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.046
 

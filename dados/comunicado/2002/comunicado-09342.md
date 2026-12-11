@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9342"
+id: "bcb:comunicado:9342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9342"
 titulo: "COMUNICADO N. 009342"
-data_publicacao: "2002-03-22"
+data: "2002-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a exclusao do rol de administradores com bens indisponiveis da Saude Assistencia Medica do ABC S/C Ltda. - Sob Regime de Direcao Fiscal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-22"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a exclusao do rol de administradores com bens indisponiveis da Saude Assistencia Medica do ABC S/C Ltda. - Sob Regime de Direcao Fiscal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009342
 

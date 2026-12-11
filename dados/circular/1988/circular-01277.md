@@ -1,15 +1,20 @@
 ---
-id: "circular-1277"
+id: "bcb:circular:1277"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1277"
 titulo: "Circular Nº 1.277"
-data_publicacao: "1988-01-05"
+data: "1988-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA BRASILEIRO DE POUPANCA E EMPRESTIMO (SBPE) - O ENCAIXE OBRIGATORIO SOBRE DEPOSITO DE POUPANCA, DE QUE TRATA A RESOLUCAO 1220, DE 24/11/86, SERA RECOLHIDO A ESTE ORGAO, OBSERVADA A ALIQUOTA DE 15%, INCIDENTE SOBRE OS SALDOS DE BALANCETES MENSAIS A PARTIR DA REFERENTE AO MES DE DEZEMBRO DESTE ANO. REVOGACAO DOS ITENS 1, 2 E 7 DA CIRCULAR 1098, DE 16/12/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1277"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-01-05"
 ementa: "SISTEMA BRASILEIRO DE POUPANCA E EMPRESTIMO (SBPE) - O ENCAIXE OBRIGATORIO SOBRE DEPOSITO DE POUPANCA, DE QUE TRATA A RESOLUCAO 1220, DE 24/11/86, SERA RECOLHIDO A ESTE ORGAO, OBSERVADA A ALIQUOTA DE 15%, INCIDENTE SOBRE OS SALDOS DE BALANCETES MENSAIS A PARTIR DA REFERENTE AO MES DE DEZEMBRO DESTE ANO. REVOGACAO DOS ITENS 1, 2 E 7 DA CIRCULAR 1098, DE 16/12/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1277"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.277
 

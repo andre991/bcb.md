@@ -1,15 +1,20 @@
 ---
-id: "circular-1006"
+id: "bcb:circular:1006"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1006"
 titulo: "Circular Nº 1.006"
-data_publicacao: "1986-03-06"
+data: "1986-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Bancos comerciais - caixas econômicas - empréstimo de liquidez - adequação a nova realidade de mercado - propõe a delegação de poderes ao Banco Central para alterar, sempre que necessário, os limites e as condições operacionais do instrumento monetário de empréstimo de liquidez."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1006"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-03-06"
 ementa: "Bancos comerciais - caixas econômicas - empréstimo de liquidez - adequação a nova realidade de mercado - propõe a delegação de poderes ao Banco Central para alterar, sempre que necessário, os limites e as condições operacionais do instrumento monetário de empréstimo de liquidez."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1006"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.006
 

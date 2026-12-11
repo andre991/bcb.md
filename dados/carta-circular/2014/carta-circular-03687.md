@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3687"
+id: "bcb:carta-circular:3687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3687"
 titulo: "Carta Circular Nº 3.687"
-data_publicacao: "2014-12-26"
+data: "2014-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para a remessa das informações relativas às exposições ao risco de mercado e à apuração das respectivas parcelas no cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e de Capital Adicional, de que trata a Circular nº 3.429, de 14 de janeiro de 2009, com a redação dada pela Circular nº 3.687, de 6 de dezembro de 2013, e pela Circular nº 3.740, 24 de dezembro de 2014, referentes ao Conglomerado Prudencial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-26"
 ementa: "Dispõe sobre os procedimentos para a remessa das informações relativas às exposições ao risco de mercado e à apuração das respectivas parcelas no cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e de Capital Adicional, de que trata a Circular nº 3.429, de 14 de janeiro de 2009, com a redação dada pela Circular nº 3.687, de 6 de dezembro de 2013, e pela Circular nº 3.740, 24 de dezembro de 2014, referentes ao Conglomerado Prudencial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.687
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1274"
+id: "bcb:ato-do-presidente:1274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1274"
 titulo: "Ato do Presidente Nº 1.274"
-data_publicacao: "2014-07-25"
+data: "2014-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da AJB Cred - Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-25"
 ementa: "Decreta a liquidação extrajudicial da AJB Cred - Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.274
 

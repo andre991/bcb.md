@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16612"
+id: "bcb:comunicado:16612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16612"
 titulo: "COMUNICADO N. 016612"
-data_publicacao: "2008-03-10"
+data: "2008-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-10"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016612
 

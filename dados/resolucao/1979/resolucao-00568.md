@@ -1,15 +1,20 @@
 ---
-id: "resolucao-568"
+id: "bcb:resolucao:568"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "568"
 titulo: "Resolução Nº 568"
-data_publicacao: "1979-09-20"
+data: "1979-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO NACIONAL DA HABITACAO - FIXACAO DE CONDICOES RELATIVAMENTE A EMPRESTIMOS A EMPRESARIOS E/OU INCORPORADORES, PARA A PRODUCAO DE HABITACOES OU AQUISICAO DE CREDITOS HIPOTECARIOS RESPEITADOS AS NORMAS BASICAS PREVISTAS NO ITEM 5 DA RESOLUCAO 36, DE 23/12/74, DO CONSELHO DE ADMINISTRACAO DO BANCO NACIONAL DA HABITACAO - REVOGACAO DA RESOLUCAO 534, DE 18/04/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=568"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-20"
 ementa: "BANCO NACIONAL DA HABITACAO - FIXACAO DE CONDICOES RELATIVAMENTE A EMPRESTIMOS A EMPRESARIOS E/OU INCORPORADORES, PARA A PRODUCAO DE HABITACOES OU AQUISICAO DE CREDITOS HIPOTECARIOS RESPEITADOS AS NORMAS BASICAS PREVISTAS NO ITEM 5 DA RESOLUCAO 36, DE 23/12/74, DO CONSELHO DE ADMINISTRACAO DO BANCO NACIONAL DA HABITACAO - REVOGACAO DA RESOLUCAO 534, DE 18/04/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=568"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 568
 

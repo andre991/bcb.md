@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3178"
+id: "bcb:comunicado:3178"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3178"
 titulo: "COMUNICADO N. 003178"
-data_publicacao: "1993-02-04"
+data: "1993-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DO LASTRO DE DEPOSITOS ESPECIAIS REMUNERADOS (DER) COM OPERA- COES DO SISTEMA FINANCEIRO DA HABITACAO E DE APLICACAO EM OPERACOES DE CREDITO RURAL DE QUE TRATA A CIRCULAR N. 2.269, DE 20.01.93."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3178"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-02-04"
 ementa: "ESCLARECE ACERCA DO LASTRO DE DEPOSITOS ESPECIAIS REMUNERADOS (DER) COM OPERA- COES DO SISTEMA FINANCEIRO DA HABITACAO E DE APLICACAO EM OPERACOES DE CREDITO RURAL DE QUE TRATA A CIRCULAR N. 2.269, DE 20.01.93."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3178"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003178
 

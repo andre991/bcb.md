@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1035"
+id: "bcb:resolucao:1035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1035"
 titulo: "Resolução Nº 1.035"
-data_publicacao: "1985-07-03"
+data: "1985-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACAO DE CAMBIO EM PAGAMENTO DE DIREITOS PELA CESSAO DE SERVICOS DE ATLETA PROFISSIONAL DE NACIONALIDADE BRASILEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-07-03"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACAO DE CAMBIO EM PAGAMENTO DE DIREITOS PELA CESSAO DE SERVICOS DE ATLETA PROFISSIONAL DE NACIONALIDADE BRASILEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.035
 

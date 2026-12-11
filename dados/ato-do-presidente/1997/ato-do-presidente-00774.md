@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-774"
+id: "bcb:ato-do-presidente:774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "774"
 titulo: "ATO-PRESI N. 000774"
-data_publicacao: "1997-12-23"
+data: "1997-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, pelo Ato PRESI N. 366, de 25.08.95, publi- cado no Diario Oficial da Uniao de 28.08.95, a IRMAOS GUIMARAES - CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 59.312.306/0001-26), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-23"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, pelo Ato PRESI N. 366, de 25.08.95, publi- cado no Diario Oficial da Uniao de 28.08.95, a IRMAOS GUIMARAES - CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 59.312.306/0001-26), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000774
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-767"
+id: "bcb:ato-do-presidente:767"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "767"
 titulo: "ATO-PRESI N. 000767"
-data_publicacao: "1997-11-28"
+data: "1997-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetido, pelo Ato PRESI N. 633, de 21.02.97, publi- cado no D.O.U. de 24.02.97, retificado pelo Ato PRESI N. 763, de 25.11.97, publicado no D.O.U. de 27.11.97, o BANCO SHECK S.A. (CGC n. 62.158.126/0001-46), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=767"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-28"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetido, pelo Ato PRESI N. 633, de 21.02.97, publi- cado no D.O.U. de 24.02.97, retificado pelo Ato PRESI N. 763, de 25.11.97, publicado no D.O.U. de 27.11.97, o BANCO SHECK S.A. (CGC n. 62.158.126/0001-46), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=767"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000767
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41185"
+id: "bcb:comunicado:41185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41185"
 titulo: "Comunicado N° 41.185"
-data_publicacao: "2024-01-29"
+data: "2024-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 26 de janeiro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-29"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 26 de janeiro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.185
 

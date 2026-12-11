@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3518"
+id: "bcb:carta-circular:3518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3518"
 titulo: "Carta Circular Nº 3.518"
-data_publicacao: "2011-08-19"
+data: "2011-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca das disposições da Circular nº 3.360, de 12 de setembro de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-19"
 ementa: "Esclarece acerca das disposições da Circular nº 3.360, de 12 de setembro de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.518
 

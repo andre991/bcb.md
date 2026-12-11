@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-316"
+id: "bcb:resolucao-bcb:316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "316"
 titulo: "Resolução BCB N° 316"
-data_publicacao: "2023-04-27"
+data: "2023-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Anexo II à Resolução BCB nº 108, de 24 de junho de 2021, que dispõe sobre os prazos específicos para as diferentes fases dos processos administrativos de liberação da atividade econômica no âmbito do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-27"
 ementa: "Altera o Anexo II à Resolução BCB nº 108, de 24 de junho de 2021, que dispõe sobre os prazos específicos para as diferentes fases dos processos administrativos de liberação da atividade econômica no âmbito do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 316
 

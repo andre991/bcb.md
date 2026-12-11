@@ -1,15 +1,20 @@
 ---
-id: "resolucao-584"
+id: "bcb:resolucao:584"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "584"
 titulo: "Resolução Nº 584"
-data_publicacao: "1979-12-07"
+data: "1979-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "SUSPENSAO DO RECOLHIMENTO RESTITUIVEL PARA EFEITO DE EMISSAO DA GUIA DE IMPORTACAO - REVOGACAO DA RESOLUCAO 443, DE 14/09/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=584"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-07"
 ementa: "SUSPENSAO DO RECOLHIMENTO RESTITUIVEL PARA EFEITO DE EMISSAO DA GUIA DE IMPORTACAO - REVOGACAO DA RESOLUCAO 443, DE 14/09/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=584"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 584
 

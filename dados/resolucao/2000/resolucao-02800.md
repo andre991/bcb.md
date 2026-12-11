@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2800"
+id: "bcb:resolucao:2800"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2800"
 titulo: "Resolução Nº 2.800"
-data_publicacao: "2000-12-06"
+data: "2000-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os arts. 2º e 3º da Resolução nº 2.653, de 1999, alterada pelas Resoluções nºs 2.668, de 1999, e 2.727, de 2000 - limites a serem observados pelos entes públicos - interpretação do critério de dispêndio com serviço da dívida operações de crédito previstas nos programas de ajuste fiscal firmado pelos Estados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2800"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-06"
 ementa: "Altera os arts. 2º e 3º da Resolução nº 2.653, de 1999, alterada pelas Resoluções nºs 2.668, de 1999, e 2.727, de 2000 - limites a serem observados pelos entes públicos - interpretação do critério de dispêndio com serviço da dívida operações de crédito previstas nos programas de ajuste fiscal firmado pelos Estados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2800"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.800
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2804"
+id: "bcb:carta-circular:2804"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2804"
 titulo: "Carta Circular Nº 2.804"
-data_publicacao: "1998-07-13"
+data: "1998-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui espécies de pescado entre aquelas passíveis de financiamento ao amparo de recursos controlados do crédito rural, nos termos da Resolução nº 2.428, de 01.10.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2804"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-13"
 ementa: "Inclui espécies de pescado entre aquelas passíveis de financiamento ao amparo de recursos controlados do crédito rural, nos termos da Resolução nº 2.428, de 01.10.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2804"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.804
 

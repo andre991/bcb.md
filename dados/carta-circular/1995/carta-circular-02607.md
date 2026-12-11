@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2607"
+id: "bcb:carta-circular:2607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2607"
 titulo: "Carta Circular Nº 2.607"
-data_publicacao: "1995-12-28"
+data: "1995-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui, no COSIF, titulos e subtítulos contábeis para registro de valores cursáveis no Convênio de Pagamentos e Créditos Recíprocos - CCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-28"
 ementa: "Inclui, no COSIF, titulos e subtítulos contábeis para registro de valores cursáveis no Convênio de Pagamentos e Créditos Recíprocos - CCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.607
 

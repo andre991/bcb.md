@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3000"
+id: "bcb:resolucao:3000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3000"
 titulo: "Resolução Nº 3.000"
-data_publicacao: "2002-07-24"
+data: "2002-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos do Regulamento anexo à Resolução 2.967, de 2002, que dispõe sobre a aplicação dos recursos das reservas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização e das entidades abertas de previdência complementar, bem como a aceitação dos ativos correspondentes como garantidores dos respectivos recursos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-24"
 ementa: "Altera dispositivos do Regulamento anexo à Resolução 2.967, de 2002, que dispõe sobre a aplicação dos recursos das reservas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização e das entidades abertas de previdência complementar, bem como a aceitação dos ativos correspondentes como garantidores dos respectivos recursos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.000
 

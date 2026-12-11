@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19274"
+id: "bcb:comunicado:19274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19274"
 titulo: "COMUNICADO N. 019274"
-data_publicacao: "2010-01-15"
+data: "2010-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração na forma de envio de informações ao Sistema de Informações de Crédito (SCR), referentes a valores registrados na conta Adiantamentos a Fornecedores por conta de Arrendatários - Recursos Internos, código 1.7.1.60.10-8, do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-15"
 ementa: "Comunica alteração na forma de envio de informações ao Sistema de Informações de Crédito (SCR), referentes a valores registrados na conta Adiantamentos a Fornecedores por conta de Arrendatários - Recursos Internos, código 1.7.1.60.10-8, do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019274
 

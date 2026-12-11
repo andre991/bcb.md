@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33817"
+id: "bcb:comunicado:33817"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33817"
 titulo: "Comunicado N° 33.817"
-data_publicacao: "2019-07-05"
+data: "2019-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga às instituições participantes do sistema Bacen Jud 2.0 suspensão do envio dos arquivos AJUD301, AJUD5301 e AJUD5308 na data-movimento de 4/7/2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33817"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-05"
 ementa: "Divulga às instituições participantes do sistema Bacen Jud 2.0 suspensão do envio dos arquivos AJUD301, AJUD5301 e AJUD5308 na data-movimento de 4/7/2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33817"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.817
 

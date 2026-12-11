@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3478"
+id: "bcb:carta-circular:3478"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3478"
 titulo: "Carta Circular Nº 3.478"
-data_publicacao: "2010-12-30"
+data: "2010-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a movimentação de contas de depósitos em dias não úteis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3478"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-30"
 ementa: "Esclarece sobre a movimentação de contas de depósitos em dias não úteis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3478"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.478
 

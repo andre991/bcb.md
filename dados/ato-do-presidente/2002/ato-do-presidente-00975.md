@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-975"
+id: "bcb:ato-do-presidente:975"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "975"
 titulo: "ATO-PRESI N. 000975"
-data_publicacao: "2002-07-09"
+data: "2002-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 675, de 15.05.97, publicado no Diário Oficial da União de 16.05.97, a EMPRESARIAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁIOS LTDA. (CNPJ 36.240.497/0001-63), com sede em São José do Rio Preto (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=975"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-09"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 675, de 15.05.97, publicado no Diário Oficial da União de 16.05.97, a EMPRESARIAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁIOS LTDA. (CNPJ 36.240.497/0001-63), com sede em São José do Rio Preto (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=975"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000975
 

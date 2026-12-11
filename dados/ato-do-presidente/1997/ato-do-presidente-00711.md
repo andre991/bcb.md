@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-711"
+id: "bcb:ato-do-presidente:711"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "711"
 titulo: "ATO-PRESI N. 000711"
-data_publicacao: "1997-08-11"
+data: "1997-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da VALOR CORRETORA DE CAMBIO TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.065.578/0001-83), com sede em Salvador (BA);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=711"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-11"
 ementa: "I - decretar a liquidacao extrajudicial da VALOR CORRETORA DE CAMBIO TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.065.578/0001-83), com sede em Salvador (BA);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=711"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000711
 

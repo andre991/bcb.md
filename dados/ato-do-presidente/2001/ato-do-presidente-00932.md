@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-932"
+id: "bcb:ato-do-presidente:932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "932"
 titulo: "ATO-PRESI N. 000932"
-data_publicacao: "2001-08-01"
+data: "2001-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial do BANCO SANTOS NEVES S.A. (CNPJ 28.157.204/0001-50), com sede em Vitoria (ES);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-01"
 ementa: "I _ decretar a liquidacao extrajudicial do BANCO SANTOS NEVES S.A. (CNPJ 28.157.204/0001-50), com sede em Vitoria (ES);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000932
 

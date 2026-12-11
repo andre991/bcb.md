@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5826"
+id: "bcb:comunicado:5826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5826"
 titulo: "COMUNICADO N. 005826"
-data_publicacao: "1997-09-29"
+data: "1997-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Define o codigo a ser utilizado no SELIC, relativamente as Notas do Tesouro Nacional-Serie D (NTN-D)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-29"
 ementa: "Define o codigo a ser utilizado no SELIC, relativamente as Notas do Tesouro Nacional-Serie D (NTN-D)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005826
 

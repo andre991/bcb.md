@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4182"
+id: "bcb:resolucao:4182"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4182"
 titulo: "Resolução Nº 4.182"
-data_publicacao: "2013-01-31"
+data: "2013-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do inciso III do § 2º do art. 9º-N, do § 4º do art. 9°-R e do § 1º do art. 9º-S da Resolução nº 2.827, de 30 de março de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4182"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-31"
 ementa: "Altera a redação do inciso III do § 2º do art. 9º-N, do § 4º do art. 9°-R e do § 1º do art. 9º-S da Resolução nº 2.827, de 30 de março de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4182"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.182
 

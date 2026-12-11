@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-304"
+id: "bcb:resolucao-bcb:304"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "304"
 titulo: "Resolução BCB N° 304"
-data_publicacao: "2023-03-20"
+data: "2023-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o Regulamento que disciplina, no âmbito do Sistema de Pagamentos Brasileiro, o funcionamento dos sistemas de liquidação, o exercício das atividades de registro e de depósito centralizado de ativos financeiros e a constituição de ônus e gravames sobre ativos financeiros registrados ou depositados, e consolida normas sobre a matéria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=304"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-20"
 ementa: "Aprova o Regulamento que disciplina, no âmbito do Sistema de Pagamentos Brasileiro, o funcionamento dos sistemas de liquidação, o exercício das atividades de registro e de depósito centralizado de ativos financeiros e a constituição de ônus e gravames sobre ativos financeiros registrados ou depositados, e consolida normas sobre a matéria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=304"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 304
 

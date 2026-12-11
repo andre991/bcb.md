@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25379"
+id: "bcb:comunicado:25379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25379"
 titulo: "Comunicado Nº 25.379"
-data_publicacao: "2014-03-06"
+data: "2014-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Alto São Francisco Ltda. - Sicoob Credialto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Alto São Francisco Ltda. - Sicoob Credialto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.379
 

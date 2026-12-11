@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10531"
+id: "bcb:comunicado:10531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10531"
 titulo: "COMUNICADO N. 010531"
-data_publicacao: "2002-12-16"
+data: "2002-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Catálogo de Mensagens do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-16"
 ementa: "Comunica publicação de nova versão do Catálogo de Mensagens do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010531
 

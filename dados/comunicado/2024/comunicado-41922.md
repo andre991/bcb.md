@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41922"
+id: "bcb:comunicado:41922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41922"
 titulo: "Comunicado N° 41.922"
-data_publicacao: "2024-07-30"
+data: "2024-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de constituir administradora de consórcio, conforme requerimento de autorização para funcionamento de 20 de julho de 2024 (PE 273202)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-30"
 ementa: "Divulga intenção de constituir administradora de consórcio, conforme requerimento de autorização para funcionamento de 20 de julho de 2024 (PE 273202)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.922
 

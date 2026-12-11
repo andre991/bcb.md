@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5603"
+id: "bcb:comunicado:5603"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5603"
 titulo: "COMUNICADO N. 005603"
-data_publicacao: "1997-04-16"
+data: "1997-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de As- s i stencia do Banco Central (TBAN) para o mes de maio de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5603"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-16"
 ementa: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de As- s i stencia do Banco Central (TBAN) para o mes de maio de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5603"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005603
 

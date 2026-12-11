@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2025"
+id: "bcb:resolucao:2025"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2025"
 titulo: "Resolução Nº 2.025"
-data_publicacao: "1993-11-24"
+data: "1993-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas relativas à abertura, manutenção e movimentação de contas de depósitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2025"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-24"
 ementa: "Altera e consolida as normas relativas à abertura, manutenção e movimentação de contas de depósitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2025"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.025
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-475"
+id: "bcb:circular:475"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "475"
 titulo: "Circular Nº 475"
-data_publicacao: "1979-11-23"
+data: "1979-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "REDESCONTO ESPECIAL - CACAU, FUMO, MAMONA E SISAL - PROGRAMACAO PARA A SAFRA DE 1979/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=475"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-11-23"
 ementa: "REDESCONTO ESPECIAL - CACAU, FUMO, MAMONA E SISAL - PROGRAMACAO PARA A SAFRA DE 1979/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=475"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 475
 

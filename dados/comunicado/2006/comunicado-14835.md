@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14835"
+id: "bcb:comunicado:14835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14835"
 titulo: "COMUNICADO N. 014835"
-data_publicacao: "2006-09-05"
+data: "2006-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-05"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014835
 

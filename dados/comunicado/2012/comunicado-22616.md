@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22616"
+id: "bcb:comunicado:22616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22616"
 titulo: "Comunicado Nº 22.616"
-data_publicacao: "2012-06-13"
+data: "2012-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Estado do Rio de Janeiro S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Estado do Rio de Janeiro S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.616
 

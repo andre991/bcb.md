@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36806"
+id: "bcb:comunicado:36806"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36806"
 titulo: "Comunicado N° 36.806"
-data_publicacao: "2021-02-26"
+data: "2021-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36806"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-26"
 ementa: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36806"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.806
 

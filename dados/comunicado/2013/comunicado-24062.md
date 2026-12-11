@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24062"
+id: "bcb:comunicado:24062"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24062"
 titulo: "Comunicado Nº 24.062"
-data_publicacao: "2013-06-12"
+data: "2013-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a desabilitação de opções de transações PCAM, do Sistema Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24062"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-12"
 ementa: "Comunica a desabilitação de opções de transações PCAM, do Sistema Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24062"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.062
 

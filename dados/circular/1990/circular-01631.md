@@ -1,15 +1,20 @@
 ---
-id: "circular-1631"
+id: "bcb:circular:1631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1631"
 titulo: "Circular Nº 1.631"
-data_publicacao: "1990-03-28"
+data: "1990-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - SOCIEDADES CORRETORAS E E DISTRIBUIDORAS - OBTENCAO DE LINHA DE CREDITO DESTINADA AO ATENDIMENTO DE ENCARGO DECORRENTE DE FOLHA DE PAGAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-28"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - SOCIEDADES CORRETORAS E E DISTRIBUIDORAS - OBTENCAO DE LINHA DE CREDITO DESTINADA AO ATENDIMENTO DE ENCARGO DECORRENTE DE FOLHA DE PAGAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.631
 

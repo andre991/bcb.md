@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29734"
+id: "bcb:comunicado:29734"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29734"
 titulo: "Comunicado N° 29.734"
-data_publicacao: "2016-07-21"
+data: "2016-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Ativa Investimentos S.A. Corretora de Títulos, Câmbio E Valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29734"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-21"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Ativa Investimentos S.A. Corretora de Títulos, Câmbio E Valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29734"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.734
 

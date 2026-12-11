@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11099"
+id: "bcb:comunicado:11099"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11099"
 titulo: "COMUNICADO N. 011099"
-data_publicacao: "2003-06-02"
+data: "2003-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargo de direção na Boa Viagem Sociedade Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11099"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargo de direção na Boa Viagem Sociedade Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11099"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011099
 

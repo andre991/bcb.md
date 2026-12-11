@@ -1,15 +1,20 @@
 ---
-id: "circular-2281"
+id: "bcb:circular:2281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2281"
 titulo: "Circular Nº 2.281"
-data_publicacao: "1993-03-01"
+data: "1993-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A CAPITALIZAÇÃO DE LUCROS APURADOS EM BALANÇO DE 30 DE JUNHO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-01"
 ementa: "DISPÕE SOBRE A CAPITALIZAÇÃO DE LUCROS APURADOS EM BALANÇO DE 30 DE JUNHO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.281
 

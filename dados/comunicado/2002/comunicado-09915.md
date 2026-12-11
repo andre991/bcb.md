@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9915"
+id: "bcb:comunicado:9915"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9915"
 titulo: "COMUNICADO N. 009915"
-data_publicacao: "2002-08-19"
+data: "2002-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 16 de agosto de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9915"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-19"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 16 de agosto de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9915"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009915
 

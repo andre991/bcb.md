@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8067"
+id: "bcb:comunicado:8067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8067"
 titulo: "COMUNICADO N. 008067"
-data_publicacao: "2000-12-11"
+data: "2000-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Notas do Ban- co Central do Brasil - Serie Especial (NBCE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-11"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Notas do Ban- co Central do Brasil - Serie Especial (NBCE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008067
 

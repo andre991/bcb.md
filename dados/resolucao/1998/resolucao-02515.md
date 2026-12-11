@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2515"
+id: "bcb:resolucao:2515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2515"
 titulo: "Resolução Nº 2.515"
-data_publicacao: "1998-06-29"
+data: "1998-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para credenciamento e autorização de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos Municípios, de suas autarquias, fundações e empresas, inclusive suas coligadas, controladas, afiliadas e subsidiárias, e das autarquias, fundações e empresas não-financeiras da União, inclusive suas coligadas, controladas, afiliadas e subsidiárias, sem garantia da União, bem como para captação de recursos externos por bancos estaduais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-29"
 ementa: "Estabelece critérios para credenciamento e autorização de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos Municípios, de suas autarquias, fundações e empresas, inclusive suas coligadas, controladas, afiliadas e subsidiárias, e das autarquias, fundações e empresas não-financeiras da União, inclusive suas coligadas, controladas, afiliadas e subsidiárias, sem garantia da União, bem como para captação de recursos externos por bancos estaduais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.515
 

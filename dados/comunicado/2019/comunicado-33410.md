@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33410"
+id: "bcb:comunicado:33410"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33410"
 titulo: "Comunicado N° 33.410"
-data_publicacao: "2019-04-15"
+data: "2019-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito Mútuo dos Servidores da Segurança Pública de São Paulo Crediafam."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33410"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito Mútuo dos Servidores da Segurança Pública de São Paulo Crediafam."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33410"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.410
 

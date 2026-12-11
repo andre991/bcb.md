@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1322"
+id: "bcb:resolucao:1322"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1322"
 titulo: "Resolução Nº 1.322"
-data_publicacao: "1987-05-21"
+data: "1987-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "CAFE - OPERACOES DE EMERGENCIA PARA ATENDIMENTO A COLHEITA DA SAFRA 1987 1988 - PROPOE A CONCESSAO DE CREDITO SUPLEMENTAR DE CUSTEIO PARA A COLHEITA NO VALOR DE CZ$ 50 / SACOS DE CAFE EM COCO (40KG), COM LIMITE DE CZ$ 3000 / HA - A LIBERACAO DO VALOR DO CREDITO SERA REALIZADA EM DUAS PARCELAS MENSAIS E IGUAIS, EM MAIO E JUNHO DE 1987 - O PRAZO DAS OPERACOES SERA DE, NO MAXIMO 6 MESESS, COM VENCIMENTO COINCIDENTE COM O DAS OPERACOES DE CUSTEIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1322"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-05-21"
 ementa: "CAFE - OPERACOES DE EMERGENCIA PARA ATENDIMENTO A COLHEITA DA SAFRA 1987 1988 - PROPOE A CONCESSAO DE CREDITO SUPLEMENTAR DE CUSTEIO PARA A COLHEITA NO VALOR DE CZ$ 50 / SACOS DE CAFE EM COCO (40KG), COM LIMITE DE CZ$ 3000 / HA - A LIBERACAO DO VALOR DO CREDITO SERA REALIZADA EM DUAS PARCELAS MENSAIS E IGUAIS, EM MAIO E JUNHO DE 1987 - O PRAZO DAS OPERACOES SERA DE, NO MAXIMO 6 MESESS, COM VENCIMENTO COINCIDENTE COM O DAS OPERACOES DE CUSTEIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1322"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.322
 

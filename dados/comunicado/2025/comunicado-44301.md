@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44301"
+id: "bcb:comunicado:44301"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44301"
 titulo: "Comunicado N° 44.301"
-data_publicacao: "2025-12-01"
+data: "2025-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a dezembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44301"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-01"
 ementa: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a dezembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44301"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.301
 

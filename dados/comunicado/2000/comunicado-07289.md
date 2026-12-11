@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7289"
+id: "bcb:comunicado:7289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7289"
 titulo: "COMUNICADO N. 007289"
-data_publicacao: "2000-02-16"
+data: "2000-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito procedido na empresa GIROBANK ADMINISTRADORA DE CONSORCIOS LTDA. - Em Liquidacao Extrajudicial, e a permanencia do gravame da indisponibilidade sobre os bens do controlador e ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-16"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito procedido na empresa GIROBANK ADMINISTRADORA DE CONSORCIOS LTDA. - Em Liquidacao Extrajudicial, e a permanencia do gravame da indisponibilidade sobre os bens do controlador e ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007289
 

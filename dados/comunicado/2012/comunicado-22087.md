@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22087"
+id: "bcb:comunicado:22087"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22087"
 titulo: "Comunicado Nº 22.087"
-data_publicacao: "2012-03-05"
+data: "2012-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Crédito do Estado de São Paulo Ltda. - Unicred Central SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22087"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Crédito do Estado de São Paulo Ltda. - Unicred Central SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22087"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.087
 

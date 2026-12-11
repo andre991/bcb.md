@@ -1,15 +1,20 @@
 ---
-id: "resolucao-222"
+id: "bcb:resolucao:222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "222"
 titulo: "Resolução Nº 222"
-data_publicacao: "1972-05-29"
+data: "1972-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - NORMAS A SEREM OBSERVADAS POR BANCOS AUTORIZADOS A CONTRATAR EMPRESTIMOS DESTINADOS A REPASSES A EMPRESAS NO PAIS. FIXA O PRAZO MINIMO PARA AMORTIZACAO DE EMPRESTIMOS EXTERNOS, PARA OS FINS DO DISPOSTO NO ARTIGO PRIMEIRO, DO DECRETO-LEI 1215, DE 04/05/72. NORMAS COMPLEMENTARES AS RESOLUCOES 63, DE 21/08/67, 64, DE 23/08/67, 104, DE 10/12/68 (ITEM II, ALINEA \"B\"). 112, DE 12/03/69 E 116, DE 21/05/69. REVOGACAO DA CIRCULAR 96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-05-29"
 ementa: "EMPRESTIMOS EXTERNOS - NORMAS A SEREM OBSERVADAS POR BANCOS AUTORIZADOS A CONTRATAR EMPRESTIMOS DESTINADOS A REPASSES A EMPRESAS NO PAIS. FIXA O PRAZO MINIMO PARA AMORTIZACAO DE EMPRESTIMOS EXTERNOS, PARA OS FINS DO DISPOSTO NO ARTIGO PRIMEIRO, DO DECRETO-LEI 1215, DE 04/05/72. NORMAS COMPLEMENTARES AS RESOLUCOES 63, DE 21/08/67, 64, DE 23/08/67, 104, DE 10/12/68 (ITEM II, ALINEA \"B\"). 112, DE 12/03/69 E 116, DE 21/05/69. REVOGACAO DA CIRCULAR 96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 222
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1940"
+id: "bcb:resolucao:1940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1940"
 titulo: "Resolução Nº 1.940"
-data_publicacao: "1992-07-09"
+data: "1992-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS ESPECIAIS DE CUSTEIO PARA A CULTURA DE TOMATE PARA FINS INDUSTRIAIS EM DIVERSOS MUNICÍPIOS E PERÍMETROS IRRIGADOS DOS ESTADOS DA BAHIA E PERNAMBUCO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-09"
 ementa: "ESTABELECE NORMAS ESPECIAIS DE CUSTEIO PARA A CULTURA DE TOMATE PARA FINS INDUSTRIAIS EM DIVERSOS MUNICÍPIOS E PERÍMETROS IRRIGADOS DOS ESTADOS DA BAHIA E PERNAMBUCO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.940
 

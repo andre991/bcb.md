@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29299"
+id: "bcb:comunicado:29299"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29299"
 titulo: "Comunicado N° 29.299"
-data_publicacao: "2016-04-01"
+data: "2016-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Região de Pará de Minas Ltda Sicoob Credirural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29299"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-01"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Região de Pará de Minas Ltda Sicoob Credirural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29299"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.299
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1984"
+id: "bcb:resolucao:1984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1984"
 titulo: "Resolução Nº 1.984"
-data_publicacao: "1993-05-18"
+data: "1993-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE FINANCIAMENTO DA COLHEITA DE CAFÉ DA SAFRA 92/93 COM RECURSOS DO FUNDO DE DEFESA DA ECONOMIA CAFEEIRA (FUNCAFÉ) E DE OUTRAS FONTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-18"
 ementa: "DISPÕE SOBRE FINANCIAMENTO DA COLHEITA DE CAFÉ DA SAFRA 92/93 COM RECURSOS DO FUNDO DE DEFESA DA ECONOMIA CAFEEIRA (FUNCAFÉ) E DE OUTRAS FONTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.984
 

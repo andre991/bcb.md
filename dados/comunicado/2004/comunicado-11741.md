@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11741"
+id: "bcb:comunicado:11741"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11741"
 titulo: "COMUNICADO N. 011741"
-data_publicacao: "2004-01-07"
+data: "2004-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos operacionais a serem observados quando da rea- lização de leilão de compra de mo- eda estrangeira no mercado inter- bancario de câmbio, para liquida- ção pronta."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11741"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-07"
 ementa: "Divulga procedimentos operacionais a serem observados quando da rea- lização de leilão de compra de mo- eda estrangeira no mercado inter- bancario de câmbio, para liquida- ção pronta."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11741"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011741
 

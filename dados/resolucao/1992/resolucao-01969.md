@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1969"
+id: "bcb:resolucao:1969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1969"
 titulo: "Resolução Nº 1.969"
-data_publicacao: "1992-09-30"
+data: "1992-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios a serem observados nas operações de arrendamento mercantil externo (\"LEASING\")."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-30"
 ementa: "Estabelece critérios a serem observados nas operações de arrendamento mercantil externo (\"LEASING\")."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.969
 

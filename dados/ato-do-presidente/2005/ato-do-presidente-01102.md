@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1102"
+id: "bcb:ato-do-presidente:1102"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1102"
 titulo: "ATO-PRESI N. 001102"
-data_publicacao: "2005-09-28"
+data: "2005-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 1.002, de 16.1.2003, publicado no Diário Oficial da União de 17.1.2003, a SÃO BRAZ ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 03.652.252/0001-93), com sede em Brasília (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1102"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-28"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 1.002, de 16.1.2003, publicado no Diário Oficial da União de 17.1.2003, a SÃO BRAZ ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 03.652.252/0001-93), com sede em Brasília (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1102"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001102
 

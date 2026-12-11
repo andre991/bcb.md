@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1584"
+id: "bcb:resolucao:1584"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1584"
 titulo: "Resolução Nº 1.584"
-data_publicacao: "1989-02-27"
+data: "1989-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE OS VALORES BASICOS DE CUSTEIO PARA O FINANCIAMENTO DA SAFRA DE 1989 DE FEIJAO IRRIGADO E FEIJAO DE SEQUEIRO - SEGUNDA SAFRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1584"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-27"
 ementa: "ESTABELECE OS VALORES BASICOS DE CUSTEIO PARA O FINANCIAMENTO DA SAFRA DE 1989 DE FEIJAO IRRIGADO E FEIJAO DE SEQUEIRO - SEGUNDA SAFRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1584"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.584
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3432"
+id: "bcb:circular:3432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3432"
 titulo: "Circular Nº 3.432"
-data_publicacao: "2009-02-03"
+data: "2009-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição e o funcionamento de grupos de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-03"
 ementa: "Dispõe sobre a constituição e o funcionamento de grupos de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.432
 

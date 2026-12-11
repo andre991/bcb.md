@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2638"
+id: "bcb:comunicado:2638"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2638"
 titulo: "COMUNICADO N. 002638"
-data_publicacao: "1991-12-11"
+data: "1991-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA O PERIODO DE 13 A 31 DE DEZEMBRO DE 1991 E PARA OS DIAS 01 E 02 DE JANEIRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2638"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-11"
 ementa: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA O PERIODO DE 13 A 31 DE DEZEMBRO DE 1991 E PARA OS DIAS 01 E 02 DE JANEIRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2638"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002638
 

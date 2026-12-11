@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-354"
+id: "bcb:ato-de-diretor:354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "354"
 titulo: "ATO-DE-DIRETOR N. 000354"
-data_publicacao: "2008-04-29"
+data: "2008-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, RENATO SOBROSA CORDEIRO, carteira de identidade 928.932 - IFP/RJ e CPF 531.883.068-49, da função de liquidante da empresa BETA CORRETORA DE CÂMBIO E VALORES MOBILLIÁRIOS S.A. (CNPJ 33.837.568/0001- 10), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-29"
 ementa: "I - dispensar, a pedido, RENATO SOBROSA CORDEIRO, carteira de identidade 928.932 - IFP/RJ e CPF 531.883.068-49, da função de liquidante da empresa BETA CORRETORA DE CÂMBIO E VALORES MOBILLIÁRIOS S.A. (CNPJ 33.837.568/0001- 10), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000354
 

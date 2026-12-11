@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45845"
+id: "bcb:comunicado:45845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45845"
 titulo: "Comunicado N° 45.845"
-data_publicacao: "2026-08-31"
+data: "2026-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em setembro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-31"
 ementa: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em setembro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.845
 

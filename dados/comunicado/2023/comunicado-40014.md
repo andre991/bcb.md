@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40014"
+id: "bcb:comunicado:40014"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40014"
 titulo: "Comunicado N° 40.014"
-data_publicacao: "2023-04-05"
+data: "2023-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em integrar o grupo de controle de Sociedade de Crédito Direto, conforme consta do pedido de alteração de controle de 8 de dezembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40014"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-05"
 ementa: "Divulga nome de pessoa com interesse em integrar o grupo de controle de Sociedade de Crédito Direto, conforme consta do pedido de alteração de controle de 8 de dezembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40014"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.014
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3742"
+id: "bcb:resolucao:3742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3742"
 titulo: "Resolução Nº 3.742"
-data_publicacao: "2009-06-23"
+data: "2009-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.712, de 16 de abril de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-23"
 ementa: "Altera a Resolução nº 3.712, de 16 de abril de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.742
 

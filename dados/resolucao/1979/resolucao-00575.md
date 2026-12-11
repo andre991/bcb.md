@@ -1,15 +1,20 @@
 ---
-id: "resolucao-575"
+id: "bcb:resolucao:575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "575"
 titulo: "Resolução Nº 575"
-data_publicacao: "1979-11-29"
+data: "1979-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "TARIFAS DE SERVICOS BANCARIOS - FIXACAO DE NOVAS BASES DE REMUNERACAO OBRIGATORIA DOS SERVICOS PRESTADOS PELOS ESTABELECIMENTOS BANCARIOS, QUE SERAO COBRADOS DE ACORDO COM AS TARIFAS PREVISTA EM TABELA. REVOGACAO DA RESOLUCAO CMN 312, DE 19/11/74. VER VOTO CMN 282/79. VER VOTO BCB 710/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-11-29"
 ementa: "TARIFAS DE SERVICOS BANCARIOS - FIXACAO DE NOVAS BASES DE REMUNERACAO OBRIGATORIA DOS SERVICOS PRESTADOS PELOS ESTABELECIMENTOS BANCARIOS, QUE SERAO COBRADOS DE ACORDO COM AS TARIFAS PREVISTA EM TABELA. REVOGACAO DA RESOLUCAO CMN 312, DE 19/11/74. VER VOTO CMN 282/79. VER VOTO BCB 710/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 575
 

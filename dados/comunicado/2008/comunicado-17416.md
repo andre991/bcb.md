@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17416"
+id: "bcb:comunicado:17416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17416"
 titulo: "COMUNICADO N. 017416"
-data_publicacao: "2008-09-22"
+data: "2008-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no HSBC (Brasil) Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-22"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no HSBC (Brasil) Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017416
 

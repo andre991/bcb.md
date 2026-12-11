@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26228"
+id: "bcb:comunicado:26228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26228"
 titulo: "Comunicado Nº 26.228"
-data_publicacao: "2014-07-31"
+data: "2014-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-31"
 ementa: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.228
 

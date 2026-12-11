@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23406"
+id: "bcb:comunicado:23406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23406"
 titulo: "Comunicado Nº 23.406"
-data_publicacao: "2013-01-24"
+data: "2013-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados no dia 13 de fevereiro de 2013 (quarta-feira de cinzas), relativamente à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-24"
 ementa: "Define os procedimentos a serem observados no dia 13 de fevereiro de 2013 (quarta-feira de cinzas), relativamente à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.406
 

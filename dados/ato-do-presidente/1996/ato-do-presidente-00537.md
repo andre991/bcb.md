@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-537"
+id: "bcb:ato-do-presidente:537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "537"
 titulo: "ATO-PRESI N. 000537"
-data_publicacao: "1996-05-30"
+data: "1996-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a intervencao a que foi submetida, por Ato de 11.08.95, publicado no Diario Oficial da Uniao de 15.08.95, MERCANTIL CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 10.995.587/0001-70), com sede em Recife (PE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-30"
 ementa: "I - declarar cessada, a partir desta data, a intervencao a que foi submetida, por Ato de 11.08.95, publicado no Diario Oficial da Uniao de 15.08.95, MERCANTIL CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 10.995.587/0001-70), com sede em Recife (PE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000537
 

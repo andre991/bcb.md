@@ -1,15 +1,20 @@
 ---
-id: "circular-543"
+id: "bcb:circular:543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "543"
 titulo: "Circular Nº 543"
-data_publicacao: "1980-06-04"
+data: "1980-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "PROALCOOL - ALTERACOES NO REGULAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-06-04"
 ementa: "PROALCOOL - ALTERACOES NO REGULAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 543
 

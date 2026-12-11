@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12627"
+id: "bcb:comunicado:12627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12627"
 titulo: "COMUNICADO N. 012627"
-data_publicacao: "2004-10-29"
+data: "2004-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para registros nos sistemas PGRO e RECOR das operações enquadradas no \"PROAGRO MAIS\", de que trata a Resolução 3.237, de 29.09.2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-29"
 ementa: "Divulga procedimentos para registros nos sistemas PGRO e RECOR das operações enquadradas no \"PROAGRO MAIS\", de que trata a Resolução 3.237, de 29.09.2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012627
 

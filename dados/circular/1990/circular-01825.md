@@ -1,15 +1,20 @@
 ---
-id: "circular-1825"
+id: "bcb:circular:1825"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1825"
 titulo: "Circular Nº 1.825"
-data_publicacao: "1990-10-16"
+data: "1990-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 FACULTA, NA EMISSÃO DE CHEQUE, A GRAFIA POR EXTENSO DOS VALORES DE CENTAVOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1825"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-16"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 FACULTA, NA EMISSÃO DE CHEQUE, A GRAFIA POR EXTENSO DOS VALORES DE CENTAVOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1825"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.825
 

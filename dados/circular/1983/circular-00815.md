@@ -1,15 +1,20 @@
 ---
-id: "circular-815"
+id: "bcb:circular:815"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "815"
 titulo: "Circular Nº 815"
-data_publicacao: "1983-09-08"
+data: "1983-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o crescimento acumulado do saldo das operações das Instituições Financeiras e Sociedades de Arrendamento Mercantil, classificáveis nas contas discriminadas no anexo da Resolução nº 831/1983."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=815"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-09-08"
 ementa: "Dispõe sobre o crescimento acumulado do saldo das operações das Instituições Financeiras e Sociedades de Arrendamento Mercantil, classificáveis nas contas discriminadas no anexo da Resolução nº 831/1983."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=815"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 815
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1657"
+id: "bcb:circular:1657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1657"
 titulo: "Circular Nº 1.657"
-data_publicacao: "1990-04-09"
+data: "1990-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - MEDIDA PROVISORIA 168, DE 15/03/90 OPERACOES COMPROMISSADAS EM SER NO DIA 13/03/90, NOS LIVROS DA INSTITUICAO QUE NAO SE ENCONTRAVAM CORRETAMENTE LANCADOS NO SISTEMA ESPECIAL DE LIQUIDACAO E DE CUSTODIA (SELIC) NAO REGISTRADAS) FORMA DE LIQUIDACAO NORMAS COMPLEMANTARES AS CIRCULARES 1642, DE 30/03/90 E 1645, DE 31/02/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-09"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - MEDIDA PROVISORIA 168, DE 15/03/90 OPERACOES COMPROMISSADAS EM SER NO DIA 13/03/90, NOS LIVROS DA INSTITUICAO QUE NAO SE ENCONTRAVAM CORRETAMENTE LANCADOS NO SISTEMA ESPECIAL DE LIQUIDACAO E DE CUSTODIA (SELIC) NAO REGISTRADAS) FORMA DE LIQUIDACAO NORMAS COMPLEMANTARES AS CIRCULARES 1642, DE 30/03/90 E 1645, DE 31/02/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.657
 

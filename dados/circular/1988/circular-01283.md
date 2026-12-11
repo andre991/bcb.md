@@ -1,15 +1,20 @@
 ---
-id: "circular-1283"
+id: "bcb:circular:1283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1283"
 titulo: "Circular Nº 1.283"
-data_publicacao: "1988-01-20"
+data: "1988-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "CONTABILIZACAO DE GASTOS COM AQUISICAO DE \"PONTOS\" - RECLASSIFICACAO DA CONTA \"DIREITOS AO EXERCICIO DE ATIVIDADES FINANCEIRAS\" PARA O ATIVO PERMANTE DIFERIDO, MANTIDAS A FUNCAO E O FUNCIONAMENTO, NOS PLANOS CONTABEIS DA AREA DE MERCADO DE CAPITAIS. AS DISPOSICOES DA CIRCULAR ORIGINADA NESTE VOTO DEVERAO SER OBSERVADAS A PARTIR DO BALANCO ENCERRADO EM 31/12/87, INCLUSIVE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-01-20"
 ementa: "CONTABILIZACAO DE GASTOS COM AQUISICAO DE \"PONTOS\" - RECLASSIFICACAO DA CONTA \"DIREITOS AO EXERCICIO DE ATIVIDADES FINANCEIRAS\" PARA O ATIVO PERMANTE DIFERIDO, MANTIDAS A FUNCAO E O FUNCIONAMENTO, NOS PLANOS CONTABEIS DA AREA DE MERCADO DE CAPITAIS. AS DISPOSICOES DA CIRCULAR ORIGINADA NESTE VOTO DEVERAO SER OBSERVADAS A PARTIR DO BALANCO ENCERRADO EM 31/12/87, INCLUSIVE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.283
 

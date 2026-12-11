@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2079"
+id: "bcb:carta-circular:2079"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2079"
 titulo: "Carta Circular Nº 2.079"
-data_publicacao: "1990-04-03"
+data: "1990-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os encargos financeiros aplicáveis aos financiamentos do PRONAGRI no período de 01.01.90 a 30.06.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2079"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-03"
 ementa: "Divulga os encargos financeiros aplicáveis aos financiamentos do PRONAGRI no período de 01.01.90 a 30.06.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2079"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.079
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-719"
+id: "bcb:resolucao:719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "719"
 titulo: "Resolução Nº 719"
-data_publicacao: "1981-12-22"
+data: "1981-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - FIXACAO DA ALIQUOTA INCIDENTE SOBRE MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, CALCADOS DE COURO, BORRACHA, PLASTICO E OUTRAS, EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA - ADEQUACAO AOS NIVEIS DA PORTARIA MF 270/81 - ALTERACAO DO ITEM II DA RESOLUCAO 692, 30/04/81, DOS ITENS I E II DA RESOLUCAO 708 E DA RESOLUCAO 709, AMBAS DE 13/11/81 - NOVAS ALIQUOTAS PARA DIVERSOS PRODUTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-22"
 ementa: "IMPOSTO DE EXPORTACAO - FIXACAO DA ALIQUOTA INCIDENTE SOBRE MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, CALCADOS DE COURO, BORRACHA, PLASTICO E OUTRAS, EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA - ADEQUACAO AOS NIVEIS DA PORTARIA MF 270/81 - ALTERACAO DO ITEM II DA RESOLUCAO 692, 30/04/81, DOS ITENS I E II DA RESOLUCAO 708 E DA RESOLUCAO 709, AMBAS DE 13/11/81 - NOVAS ALIQUOTAS PARA DIVERSOS PRODUTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 719
 

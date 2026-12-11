@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3435"
+id: "bcb:resolucao:3435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3435"
 titulo: "Resolução Nº 3.435"
-data_publicacao: "2006-12-29"
+data: "2006-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre crédito destinado à integralização de cotas-partes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-29"
 ementa: "Dispõe sobre crédito destinado à integralização de cotas-partes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.435
 

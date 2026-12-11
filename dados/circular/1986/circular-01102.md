@@ -1,15 +1,20 @@
 ---
-id: "circular-1102"
+id: "bcb:circular:1102"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1102"
 titulo: "Circular Nº 1.102"
-data_publicacao: "1986-12-30"
+data: "1986-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre as cadernetas de poupança, tendo em vista as Resoluções CMN ns. 1.235/86 e 1.236/86."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1102"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-30"
 ementa: "Baixa normas sobre as cadernetas de poupança, tendo em vista as Resoluções CMN ns. 1.235/86 e 1.236/86."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1102"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.102
 

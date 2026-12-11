@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-67"
+id: "bcb:ato-de-diretor:67"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "67"
 titulo: "ATO-DE-DIRETOR N. 000067"
-data_publicacao: "1997-11-28"
+data: "1997-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa TIBAGI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC N. 33.849.266/0001-62), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=67"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-28"
 ementa: "arquivar o INQUERITO a que procedeu na empresa TIBAGI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC N. 33.849.266/0001-62), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=67"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000067
 

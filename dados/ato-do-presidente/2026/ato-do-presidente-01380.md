@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1380"
+id: "bcb:ato-do-presidente:1380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1380"
 titulo: "Ato do Presidente N° 1.380"
-data_publicacao: "2026-03-17"
+data: "2026-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial do Banco Master Múltiplo S.A. – em Regime de Administração Especial Temporária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-17"
 ementa: "Decreta a liquidação extrajudicial do Banco Master Múltiplo S.A. – em Regime de Administração Especial Temporária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.380
 

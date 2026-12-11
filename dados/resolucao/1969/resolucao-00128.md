@@ -1,15 +1,20 @@
 ---
-id: "resolucao-128"
+id: "bcb:resolucao:128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "128"
 titulo: "Resolução Nº 128"
-data_publicacao: "1969-11-07"
+data: "1969-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "PADRONIZACAO DE DUPLICATAS - PRORROGACAO DO PRAZO PARA ADEQUACAO DAS INSTITUICOES FINANCEIRAS - AUTORIZACAO AS INSTITUICOES FINANCEIRAS BANCARIAS PARA COBRANCA, NO PERIODO DE 26/11/69 A 28/02/70, DE TARIFA CORRESPONDENTE A ATE O DOBRO DOS VALORES CONSTANTES DA TABELA ANEXA A RESOLUCAO 114, NA EXECUCAO DE SERVICOS RELACIONADOS COM DUPLICATAS NAO PADRONIZADAS NA FORMA DA RESOLUCAO 102, DE 26/11/68."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-11-07"
 ementa: "PADRONIZACAO DE DUPLICATAS - PRORROGACAO DO PRAZO PARA ADEQUACAO DAS INSTITUICOES FINANCEIRAS - AUTORIZACAO AS INSTITUICOES FINANCEIRAS BANCARIAS PARA COBRANCA, NO PERIODO DE 26/11/69 A 28/02/70, DE TARIFA CORRESPONDENTE A ATE O DOBRO DOS VALORES CONSTANTES DA TABELA ANEXA A RESOLUCAO 114, NA EXECUCAO DE SERVICOS RELACIONADOS COM DUPLICATAS NAO PADRONIZADAS NA FORMA DA RESOLUCAO 102, DE 26/11/68."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 128
 

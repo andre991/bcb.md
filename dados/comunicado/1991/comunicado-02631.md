@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2631"
+id: "bcb:comunicado:2631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2631"
 titulo: "COMUNICADO N. 002631"
-data_publicacao: "1991-12-10"
+data: "1991-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "INFORMA SOBRE A DIVULGACAO DOS NUMEROS DE REFERENCIA BACEN A SEREM UTILIZADOS EM OPERACOES DE CREDITO RURAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-10"
 ementa: "INFORMA SOBRE A DIVULGACAO DOS NUMEROS DE REFERENCIA BACEN A SEREM UTILIZADOS EM OPERACOES DE CREDITO RURAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002631
 

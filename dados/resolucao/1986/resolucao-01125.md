@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1125"
+id: "bcb:resolucao:1125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1125"
 titulo: "Resolução Nº 1.125"
-data_publicacao: "1986-05-15"
+data: "1986-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "TRIBUTACAO - TITULOS PUBLICOS FEDERAIS - LETRAS DO BANCO CENTRAL - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO DE RENDA NA FONTE INCIDENTE SOBRE OS RENDIMENTOS DAS LBC, CRIADAS PELA RESOLUCAO 1124, DE 15/05/86. VER VOTO BCB 230/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-15"
 ementa: "TRIBUTACAO - TITULOS PUBLICOS FEDERAIS - LETRAS DO BANCO CENTRAL - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO DE RENDA NA FONTE INCIDENTE SOBRE OS RENDIMENTOS DAS LBC, CRIADAS PELA RESOLUCAO 1124, DE 15/05/86. VER VOTO BCB 230/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.125
 

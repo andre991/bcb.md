@@ -1,15 +1,20 @@
 ---
-id: "circular-718"
+id: "bcb:circular:718"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "718"
 titulo: "Circular Nº 718"
-data_publicacao: "1982-07-21"
+data: "1982-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a exclusão do conceito de importação de serviços, para efeito da incidência de IOF, as operações de câmbio em pagamento de direitos autorais adquiridos de residentes no exterior, quando referentes a peças teatrais a serem encenadas no Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=718"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-07-21"
 ementa: "Dispõe sobre a exclusão do conceito de importação de serviços, para efeito da incidência de IOF, as operações de câmbio em pagamento de direitos autorais adquiridos de residentes no exterior, quando referentes a peças teatrais a serem encenadas no Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=718"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 718
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3217"
+id: "bcb:resolucao:3217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3217"
 titulo: "Resolução Nº 3.217"
-data_publicacao: "2004-06-30"
+data: "2004-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Permite a liquidação antecipada de obrigações relativas a operações de crédito externo, arrendamento mercantil e de importações de curto prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-30"
 ementa: "Permite a liquidação antecipada de obrigações relativas a operações de crédito externo, arrendamento mercantil e de importações de curto prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.217
 

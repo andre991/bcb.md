@@ -1,15 +1,20 @@
 ---
-id: "resolucao-19"
+id: "bcb:resolucao:19"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "19"
 titulo: "Resolução Nº 19"
-data_publicacao: "1966-03-01"
+data: "1966-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "AMPLIACAO DAS COMISSOES CONSULTIVAS DE CREDITO INDUSTRIAL E CREDITO RURAL QUE SE REUNIRAO SEMPRE QUE CONVOCADOS PELO CONSELHO MONETARIO NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=19"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-03-01"
 ementa: "AMPLIACAO DAS COMISSOES CONSULTIVAS DE CREDITO INDUSTRIAL E CREDITO RURAL QUE SE REUNIRAO SEMPRE QUE CONVOCADOS PELO CONSELHO MONETARIO NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=19"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 19
 

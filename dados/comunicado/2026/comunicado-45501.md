@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45501"
+id: "bcb:comunicado:45501"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45501"
 titulo: "Comunicado N° 45.501"
-data_publicacao: "2026-07-02"
+data: "2026-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Informamos que foi incluído um novo capítulo no Manual do Sistema Autran, contendo orientações gerais para a adequada utilização do sistema. O manual está disponível no menu Ajuda do sistema."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45501"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-02"
 ementa: "Informamos que foi incluído um novo capítulo no Manual do Sistema Autran, contendo orientações gerais para a adequada utilização do sistema. O manual está disponível no menu Ajuda do sistema."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45501"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.501
 

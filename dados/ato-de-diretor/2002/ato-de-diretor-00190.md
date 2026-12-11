@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-190"
+id: "bcb:ato-de-diretor:190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "190"
 titulo: "ATO-DE-DIRETOR N. 000190"
-data_publicacao: "2002-03-07"
+data: "2002-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUÉRITO na empresa CONSÓRCIO NACIONAL LITORAL S/C LTDA. - Em liquidação extrajudicial - (CNPJ 54.351.366/0001-34), com sede em Santos (SP), COMISSÃO composta por ROBERTO FLÁVIO ALVES CORDEIRO (matrícula 8.651.728-7), na função de Presidente, VANDERLEI ZANGROSSI (matrícula 9.456.316-0), na função de Relator, e MARIA APARECIDA PEREIRA (matrícula 6.828.824-7), como Secretária, todos funcionários do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-07"
 ementa: "nomear, para proceder a INQUÉRITO na empresa CONSÓRCIO NACIONAL LITORAL S/C LTDA. - Em liquidação extrajudicial - (CNPJ 54.351.366/0001-34), com sede em Santos (SP), COMISSÃO composta por ROBERTO FLÁVIO ALVES CORDEIRO (matrícula 8.651.728-7), na função de Presidente, VANDERLEI ZANGROSSI (matrícula 9.456.316-0), na função de Relator, e MARIA APARECIDA PEREIRA (matrícula 6.828.824-7), como Secretária, todos funcionários do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000190
 

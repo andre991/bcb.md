@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31682"
+id: "bcb:comunicado:31682"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31682"
 titulo: "Comunicado N° 31.682"
-data_publicacao: "2018-02-20"
+data: "2018-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da DESENBAHIA Agência de Fomento do Estado da Bahia S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31682"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da DESENBAHIA Agência de Fomento do Estado da Bahia S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31682"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.682
 

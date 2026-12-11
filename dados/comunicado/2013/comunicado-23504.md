@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23504"
+id: "bcb:comunicado:23504"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23504"
 titulo: "Comunicado Nº 23.504"
-data_publicacao: "2013-02-20"
+data: "2013-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores o arquivamento dos inquéritos realizados na Morada Administradora de Cartões de Crédito LTDA e na Morada Informática e Serviços Técnicos Ltda e o levantamento do gravame de indisponibilidade sobre os bens dos controladores/ex-administradores, bem como a permanência da indisponibilidade em relação ao Banco Morada S.A. e Morada Viagens e Turismo Ltda.- ambas em liquidação extrajudicial"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23504"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-20"
 ementa: "Comunica às instituições financeiras e bolsas de valores o arquivamento dos inquéritos realizados na Morada Administradora de Cartões de Crédito LTDA e na Morada Informática e Serviços Técnicos Ltda e o levantamento do gravame de indisponibilidade sobre os bens dos controladores/ex-administradores, bem como a permanência da indisponibilidade em relação ao Banco Morada S.A. e Morada Viagens e Turismo Ltda.- ambas em liquidação extrajudicial"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23504"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.504
 

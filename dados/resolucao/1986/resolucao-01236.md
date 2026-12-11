@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1236"
+id: "bcb:resolucao:1236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1236"
 titulo: "Resolução Nº 1.236"
-data_publicacao: "1986-12-30"
+data: "1986-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas para o recebimento de depósitos de poupança livre, de pessoa física, e o respectivo crédito de rendimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-30"
 ementa: "Baixa normas para o recebimento de depósitos de poupança livre, de pessoa física, e o respectivo crédito de rendimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.236
 

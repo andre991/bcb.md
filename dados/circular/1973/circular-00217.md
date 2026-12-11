@@ -1,15 +1,20 @@
 ---
-id: "circular-217"
+id: "bcb:circular:217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "217"
 titulo: "Circular Nº 217"
-data_publicacao: "1973-08-29"
+data: "1973-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "REGISTRO NACIONAL DE TITULOS E VALORES MOBILIARIOS - ANUIDADES - FIXACAO DE TAXAS E SUA DISTRIBUICAO - ANEXA TABELA RELATIVA AS ANUIDADES DEVIDAS PELAS EMPRESAS INSCRITAS NO REGISTRO NACIONAL DE TITULOS E VALORES MOBILIARIOS, EM SUBSTITUICAO A BAIXADA COM A CIRCULAR 172, DE 28/12/71."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-08-29"
 ementa: "REGISTRO NACIONAL DE TITULOS E VALORES MOBILIARIOS - ANUIDADES - FIXACAO DE TAXAS E SUA DISTRIBUICAO - ANEXA TABELA RELATIVA AS ANUIDADES DEVIDAS PELAS EMPRESAS INSCRITAS NO REGISTRO NACIONAL DE TITULOS E VALORES MOBILIARIOS, EM SUBSTITUICAO A BAIXADA COM A CIRCULAR 172, DE 28/12/71."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 217
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24755"
+id: "bcb:comunicado:24755"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24755"
 titulo: "Comunicado Nº 24.755"
-data_publicacao: "2013-10-31"
+data: "2013-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Crédite Agricole Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24755"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-31"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Crédite Agricole Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24755"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.755
 

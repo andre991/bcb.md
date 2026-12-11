@@ -1,15 +1,20 @@
 ---
-id: "resolucao-792"
+id: "bcb:resolucao:792"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "792"
 titulo: "Resolução Nº 792"
-data_publicacao: "1983-01-11"
+data: "1983-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "POSTO AVANCADO DE CREDITO RURAL (PACRE) - PROPOSTA DE ALTERACAO DAS NORMAS EM VIGOR PARA CRIACAO, CONCESSAO E FUNCIONAMENTO DOS PACRES - LOCALIZACAO E AQUISICAO DE INFORMACOES DETALHADAS SOBRE A LOCALIDADE ONDE E PLEITEADA SUA INSTALACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=792"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-11"
 ementa: "POSTO AVANCADO DE CREDITO RURAL (PACRE) - PROPOSTA DE ALTERACAO DAS NORMAS EM VIGOR PARA CRIACAO, CONCESSAO E FUNCIONAMENTO DOS PACRES - LOCALIZACAO E AQUISICAO DE INFORMACOES DETALHADAS SOBRE A LOCALIDADE ONDE E PLEITEADA SUA INSTALACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=792"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 792
 

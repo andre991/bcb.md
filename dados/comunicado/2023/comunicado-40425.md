@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40425"
+id: "bcb:comunicado:40425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40425"
 titulo: "Comunicado N° 40.425"
-data_publicacao: "2023-07-18"
+data: "2023-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 15, 16 e 17 de julho de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-18"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 15, 16 e 17 de julho de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.425
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14525"
+id: "bcb:comunicado:14525"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14525"
 titulo: "COMUNICADO N. 014525"
-data_publicacao: "2006-05-22"
+data: "2006-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Société Générale S.A. Corretora de Câmbio, Títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14525"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-22"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Société Générale S.A. Corretora de Câmbio, Títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14525"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014525
 

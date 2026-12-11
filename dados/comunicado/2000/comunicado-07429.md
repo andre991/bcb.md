@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7429"
+id: "bcb:comunicado:7429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7429"
 titulo: "COMUNICADO N. 007429"
-data_publicacao: "2000-04-06"
+data: "2000-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas/nomeadas para cargos de orgaos estatutarios de instituicoes financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-06"
 ementa: "Divulga nomes aprovados de pessoas eleitas/nomeadas para cargos de orgaos estatutarios de instituicoes financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007429
 

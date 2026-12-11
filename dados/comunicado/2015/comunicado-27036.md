@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27036"
+id: "bcb:comunicado:27036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27036"
 titulo: "Comunicado Nº 27.036"
-data_publicacao: "2015-01-05"
+data: "2015-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01 e 02 de janeiro de 2015"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-05"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01 e 02 de janeiro de 2015"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.036
 

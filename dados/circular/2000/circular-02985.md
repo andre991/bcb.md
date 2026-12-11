@@ -1,15 +1,20 @@
 ---
-id: "circular-2985"
+id: "bcb:circular:2985"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2985"
 titulo: "Circular Nº 2.985"
-data_publicacao: "2000-06-15"
+data: "2000-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações sobre depósitos a a prazo nos termos do art. 2º da Circular nº 2.132, de 1992."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2985"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-15"
 ementa: "Dispõe sobre a remessa de informações sobre depósitos a a prazo nos termos do art. 2º da Circular nº 2.132, de 1992."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2985"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.985
 

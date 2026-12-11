@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6200"
+id: "bcb:comunicado:6200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6200"
 titulo: "COMUNICADO N. 006200"
-data_publicacao: "1998-06-03"
+data: "1998-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o atendimento ao publi- co nos dias de jogos da Selecao Brasi- leira de futebol durante a \"Copa do Mundo\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-03"
 ementa: "Esclarece sobre o atendimento ao publi- co nos dias de jogos da Selecao Brasi- leira de futebol durante a \"Copa do Mundo\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006200
 

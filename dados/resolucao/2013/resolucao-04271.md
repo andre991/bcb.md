@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4271"
+id: "bcb:resolucao:4271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4271"
 titulo: "Resolução Nº 4.271"
-data_publicacao: "2013-09-30"
+data: "2013-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios de concessão de financiamento imobiliário e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-30"
 ementa: "Dispõe sobre os critérios de concessão de financiamento imobiliário e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.271
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19758"
+id: "bcb:comunicado:19758"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19758"
 titulo: "COMUNICADO N. 019758"
-data_publicacao: "2010-05-27"
+data: "2010-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Servidores Públicos do Vale do Itajaí - SICOOB/SC - BLUCREDI, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19758"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-27"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Servidores Públicos do Vale do Itajaí - SICOOB/SC - BLUCREDI, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19758"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019758
 

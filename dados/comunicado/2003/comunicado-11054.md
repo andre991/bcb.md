@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11054"
+id: "bcb:comunicado:11054"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11054"
 titulo: "COMUNICADO N. 011054"
-data_publicacao: "2003-05-22"
+data: "2003-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial do Banco Royal de Investimento S.A., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11054"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-22"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial do Banco Royal de Investimento S.A., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11054"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011054
 

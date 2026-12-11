@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40103"
+id: "bcb:comunicado:40103"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40103"
 titulo: "Comunicado N° 40.103"
-data_publicacao: "2023-04-28"
+data: "2023-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito rural com recursos controlados para o período de 1º de julho de 2023 a 30 de junho de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40103"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-28"
 ementa: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito rural com recursos controlados para o período de 1º de julho de 2023 a 30 de junho de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40103"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.103
 

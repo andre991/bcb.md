@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45768"
+id: "bcb:comunicado:45768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45768"
 titulo: "Comunicado N° 45.768"
-data_publicacao: "2026-08-17"
+data: "2026-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 29.8.2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-17"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 29.8.2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.768
 

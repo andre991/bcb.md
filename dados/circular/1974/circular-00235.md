@@ -1,15 +1,20 @@
 ---
-id: "circular-235"
+id: "bcb:circular:235"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "235"
 titulo: "Circular Nº 235"
-data_publicacao: "1974-11-07"
+data: "1974-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Com base na Resolução nº 4/1965, estabelece regime provisório para a transferência dos valores arrecadados pelos estabelecimentos bancários por conta do INPS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=235"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-11-07"
 ementa: "Com base na Resolução nº 4/1965, estabelece regime provisório para a transferência dos valores arrecadados pelos estabelecimentos bancários por conta do INPS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=235"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 235
 

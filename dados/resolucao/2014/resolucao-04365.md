@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4365"
+id: "bcb:resolucao:4365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4365"
 titulo: "Resolução Nº 4.365"
-data_publicacao: "2014-08-28"
+data: "2014-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remissão e a liquidação de dívidas decorrentes das operações de crédito rural contratadas ao amparo do Programa Especial de Crédito para a Reforma Agrária (Procera)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-28"
 ementa: "Dispõe sobre a remissão e a liquidação de dívidas decorrentes das operações de crédito rural contratadas ao amparo do Programa Especial de Crédito para a Reforma Agrária (Procera)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.365
 

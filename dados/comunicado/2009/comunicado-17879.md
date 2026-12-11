@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17879"
+id: "bcb:comunicado:17879"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17879"
 titulo: "COMUNICADO N. 017879"
-data_publicacao: "2009-01-06"
+data: "2009-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado de Sergipe S.A. - Banese."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17879"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-06"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado de Sergipe S.A. - Banese."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17879"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017879
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42606"
+id: "bcb:comunicado:42606"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42606"
 titulo: "Comunicado N° 42.606"
-data_publicacao: "2024-12-20"
+data: "2024-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga cancelamento de leilão de venda com recompra de moeda estrangeira no mercado interbancário de câmbio para liquidação conjugado spot/termo"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42606"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-20"
 ementa: "Divulga cancelamento de leilão de venda com recompra de moeda estrangeira no mercado interbancário de câmbio para liquidação conjugado spot/termo"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42606"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.606
 

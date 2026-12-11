@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33595"
+id: "bcb:comunicado:33595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33595"
 titulo: "Comunicado N° 33.595"
-data_publicacao: "2019-05-21"
+data: "2019-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-21"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.595
 

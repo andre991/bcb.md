@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3420"
+id: "bcb:resolucao:3420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3420"
 titulo: "Resolução Nº 3.420"
-data_publicacao: "2006-11-03"
+data: "2006-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de prazo para as instituições financeiras formalizarem os aditivos referentes às reprogramações de prestações de operações de que tratam as Resoluções 3.363, 3.373 e 3.376, todas de 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-03"
 ementa: "Dispõe sobre a concessão de prazo para as instituições financeiras formalizarem os aditivos referentes às reprogramações de prestações de operações de que tratam as Resoluções 3.363, 3.373 e 3.376, todas de 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.420
 

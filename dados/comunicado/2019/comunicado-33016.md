@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33016"
+id: "bcb:comunicado:33016"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33016"
 titulo: "Comunicado N° 33.016"
-data_publicacao: "2019-01-15"
+data: "2019-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 12, 13 e 14 de janeiro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33016"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-01-15"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 12, 13 e 14 de janeiro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33016"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.016
 

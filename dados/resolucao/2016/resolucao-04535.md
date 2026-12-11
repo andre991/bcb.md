@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4535"
+id: "bcb:resolucao:4535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4535"
 titulo: "Resolução N° 4.535"
-data_publicacao: "2016-11-24"
+data: "2016-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios de reconhecimento e registro contábil dos componentes do ativo imobilizado de uso."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-24"
 ementa: "Dispõe sobre os critérios de reconhecimento e registro contábil dos componentes do ativo imobilizado de uso."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.535
 

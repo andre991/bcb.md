@@ -1,15 +1,20 @@
 ---
-id: "resolucao-563"
+id: "bcb:resolucao:563"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "563"
 titulo: "Resolução Nº 563"
-data_publicacao: "1979-09-05"
+data: "1979-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "CONSELHO DE PREVIDENCIA COMPLEMENTAR - ENTIDADES FECHADAS DE PREVIDENCIA PRIVADA - PREVI E PETRUS - PEDIDOS DE TRATAMENTO DIFERENCIADO PARA APLICACOES DAS RESERVAS TECNICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=563"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-05"
 ementa: "CONSELHO DE PREVIDENCIA COMPLEMENTAR - ENTIDADES FECHADAS DE PREVIDENCIA PRIVADA - PREVI E PETRUS - PEDIDOS DE TRATAMENTO DIFERENCIADO PARA APLICACOES DAS RESERVAS TECNICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=563"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 563
 

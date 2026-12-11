@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4310"
+id: "bcb:resolucao:4310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4310"
 titulo: "Resolução Nº 4.310"
-data_publicacao: "2014-02-10"
+data: "2014-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.050, de 26 de janeiro de 2012, que dispõe sobre o cumprimento do direcionamento de depósitos à vista captados pelas instituições financeiras de que trata a Resolução nº 4.000, de 25 de agosto de 2011, com operações de crédito para aquisição de bens e serviços de tecnologia assistiva destinados a pessoas com deficiência, e revoga a Resolução nº 4.305, de 30 de janeiro de 2014."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-10"
 ementa: "Altera a Resolução nº 4.050, de 26 de janeiro de 2012, que dispõe sobre o cumprimento do direcionamento de depósitos à vista captados pelas instituições financeiras de que trata a Resolução nº 4.000, de 25 de agosto de 2011, com operações de crédito para aquisição de bens e serviços de tecnologia assistiva destinados a pessoas com deficiência, e revoga a Resolução nº 4.305, de 30 de janeiro de 2014."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.310
 

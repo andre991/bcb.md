@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35174"
+id: "bcb:comunicado:35174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35174"
 titulo: "Comunicado N° 35.174"
-data_publicacao: "2020-02-13"
+data: "2020-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da UNILETRA CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-13"
 ementa: "Comunica a decretação da liquidação extrajudicial da UNILETRA CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.174
 

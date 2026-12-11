@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32742"
+id: "bcb:comunicado:32742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32742"
 titulo: "Comunicado N° 32.742"
-data_publicacao: "2018-11-05"
+data: "2018-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-05"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.742
 

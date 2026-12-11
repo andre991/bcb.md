@@ -1,15 +1,20 @@
 ---
-id: "circular-778"
+id: "bcb:circular:778"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "778"
 titulo: "Circular Nº 778"
-data_publicacao: "1983-05-26"
+data: "1983-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - UTILIZACAO DOS RECURSOS DO MCR 37 NA CONCESSAO DE EMPRESTIMOS DO GOVERNO FEDERAL, SEM OPCAO DE VENDA (SOV)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=778"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-05-26"
 ementa: "CREDITO RURAL - UTILIZACAO DOS RECURSOS DO MCR 37 NA CONCESSAO DE EMPRESTIMOS DO GOVERNO FEDERAL, SEM OPCAO DE VENDA (SOV)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=778"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 778
 

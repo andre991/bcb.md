@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2890"
+id: "bcb:carta-circular:2890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2890"
 titulo: "Carta Circular Nº 2.890"
-data_publicacao: "1999-12-31"
+data: "1999-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Institui a transacao PCIR577, no SISBACEN, para registro e encaminhamento de cedulas e moedas nacionais identificadas como falsas ou de legitimidade duvidosa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-31"
 ementa: "Institui a transacao PCIR577, no SISBACEN, para registro e encaminhamento de cedulas e moedas nacionais identificadas como falsas ou de legitimidade duvidosa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.890
 

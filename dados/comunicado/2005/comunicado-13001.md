@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13001"
+id: "bcb:comunicado:13001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13001"
 titulo: "COMUNICADO N. 013001"
-data_publicacao: "2005-02-17"
+data: "2005-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimento acerca do depósito prévio para participação nas sessões diárias da Centrali- zadora da Compensação de Cheques e Outros Papéis - Compe."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-17"
 ementa: "Divulga esclarecimento acerca do depósito prévio para participação nas sessões diárias da Centrali- zadora da Compensação de Cheques e Outros Papéis - Compe."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013001
 

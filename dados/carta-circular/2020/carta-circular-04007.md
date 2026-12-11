@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4007"
+id: "bcb:carta-circular:4007"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4007"
 titulo: "Carta Circular N° 4.007"
-data_publicacao: "2020-02-21"
+data: "2020-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as instruções para registro de operações de crédito contratadas ao amparo da Resolução nº 4.589, de 29 de junho de 2017, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4007"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-21"
 ementa: "Altera e consolida as instruções para registro de operações de crédito contratadas ao amparo da Resolução nº 4.589, de 29 de junho de 2017, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4007"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.007
 

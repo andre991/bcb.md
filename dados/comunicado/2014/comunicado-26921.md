@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26921"
+id: "bcb:comunicado:26921"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26921"
 titulo: "Comunicado Nº 26.921"
-data_publicacao: "2014-12-12"
+data: "2014-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a atualização da relação dos decretos em vigor que tratam da execução, no território nacional, das Resoluções do Conselho de Segurança das Nações Unidas (CSNU)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26921"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-12"
 ementa: "Comunica a atualização da relação dos decretos em vigor que tratam da execução, no território nacional, das Resoluções do Conselho de Segurança das Nações Unidas (CSNU)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26921"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.921
 

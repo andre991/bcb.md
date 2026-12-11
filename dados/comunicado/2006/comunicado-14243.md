@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14243"
+id: "bcb:comunicado:14243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14243"
 titulo: "COMUNICADO N. 014243"
-data_publicacao: "2006-03-07"
+data: "2006-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 04, 05 e 06 de março de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-07"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 04, 05 e 06 de março de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014243
 

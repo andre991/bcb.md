@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13493"
+id: "bcb:comunicado:13493"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13493"
 titulo: "COMUNICADO N. 013493"
-data_publicacao: "2005-07-01"
+data: "2005-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13493"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-01"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13493"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013493
 

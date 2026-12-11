@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3751"
+id: "bcb:carta-circular:3751"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3751"
 titulo: "Carta Circular N° 3.751"
-data_publicacao: "2016-02-04"
+data: "2016-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Documento 24 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3751"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-04"
 ementa: "Altera o Documento 24 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3751"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.751
 

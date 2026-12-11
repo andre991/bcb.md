@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46415"
+id: "bcb:comunicado:46415"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46415"
 titulo: "Comunicado N° 46.415"
-data_publicacao: "2026-12-02"
+data: "2026-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46415"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-12-02"
 ementa: "Prorroga o prazo para conclusão de inquérito"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46415"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.415
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-573"
+id: "bcb:instrucao-normativa-bcb:573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "573"
 titulo: "Instrução Normativa BCB N° 573"
-data_publicacao: "2024-12-20"
+data: "2024-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a data de remessa do primeiro Plano de Recuperação e de Saída Organizada (PRSO)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-20"
 ementa: "Estabelece a data de remessa do primeiro Plano de Recuperação e de Saída Organizada (PRSO)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 573
 

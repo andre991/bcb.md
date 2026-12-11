@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11944"
+id: "bcb:comunicado:11944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11944"
 titulo: "COMUNICADO N. 011944"
-data_publicacao: "2004-03-03"
+data: "2004-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Merrill Lynch de Investimentos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-03"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Merrill Lynch de Investimentos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011944
 

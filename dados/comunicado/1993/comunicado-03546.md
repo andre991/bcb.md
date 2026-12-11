@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3546"
+id: "bcb:comunicado:3546"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3546"
 titulo: "COMUNICADO N. 003546"
-data_publicacao: "1993-10-13"
+data: "1993-10-13"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3546"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-13"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3546"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003546
 

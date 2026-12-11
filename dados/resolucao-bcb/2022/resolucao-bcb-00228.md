@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-228"
+id: "bcb:resolucao-bcb:228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "228"
 titulo: "Resolução BCB N° 228"
-data_publicacao: "2022-04-20"
+data: "2022-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga expressamente Circular do Banco Central do Brasil em atendimento às disposições do Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-20"
 ementa: "Revoga expressamente Circular do Banco Central do Brasil em atendimento às disposições do Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 228
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1780"
+id: "bcb:circular:1780"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1780"
 titulo: "Circular Nº 1.780"
-data_publicacao: "1990-07-18"
+data: "1990-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "CONVERSAO PARA CRUZEIROS DE DEPOSITOS JUDICIAIS EM CRUZADOS NOVOS - NORMA INSTRUINDO O SISTEMA FINANCEIRO NACIONAL NO SENTIDO DE QUE SOMENTE AS CONVERSOES DE DEPOSITOS JUDICIAIS SEM REMUNERACAO SERAO OBJETO DE COMUNICACAO A ESTE BANCO CENTRAL, VIA SISBACEN."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1780"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-18"
 ementa: "CONVERSAO PARA CRUZEIROS DE DEPOSITOS JUDICIAIS EM CRUZADOS NOVOS - NORMA INSTRUINDO O SISTEMA FINANCEIRO NACIONAL NO SENTIDO DE QUE SOMENTE AS CONVERSOES DE DEPOSITOS JUDICIAIS SEM REMUNERACAO SERAO OBJETO DE COMUNICACAO A ESTE BANCO CENTRAL, VIA SISBACEN."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1780"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.780
 

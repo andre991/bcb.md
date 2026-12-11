@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1273"
+id: "bcb:resolucao:1273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1273"
 titulo: "Resolução Nº 1.273"
-data_publicacao: "1987-03-17"
+data: "1987-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGACAO DO PRAZO PARA INTERNALIZACAO DA IMPORTACAO REMANESCENTE DE 11500 TONELADAS DE FIBRAS DE JUTA, DE 31/03/87 PARA 15/05/87 - ALTERACAO DO ITEM II DA RESOLUCAO 1210, DE 06/11/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-17"
 ementa: "PRORROGACAO DO PRAZO PARA INTERNALIZACAO DA IMPORTACAO REMANESCENTE DE 11500 TONELADAS DE FIBRAS DE JUTA, DE 31/03/87 PARA 15/05/87 - ALTERACAO DO ITEM II DA RESOLUCAO 1210, DE 06/11/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.273
 

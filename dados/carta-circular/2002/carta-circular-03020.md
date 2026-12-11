@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3020"
+id: "bcb:carta-circular:3020"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3020"
 titulo: "Carta Circular Nº 3.020"
-data_publicacao: "2002-05-20"
+data: "2002-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteração nos procedimentos de credenciamento de prepostos para proceder à movimentação de numerário junto ao Banco Central do Brasil e ao Custodiante, no âmbito da reestruturação do Sistema de Pagamentos Brasileiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3020"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-20"
 ementa: "Divulga alteração nos procedimentos de credenciamento de prepostos para proceder à movimentação de numerário junto ao Banco Central do Brasil e ao Custodiante, no âmbito da reestruturação do Sistema de Pagamentos Brasileiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3020"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.020
 

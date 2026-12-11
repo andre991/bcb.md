@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4872"
+id: "bcb:resolucao-cmn:4872"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4872"
 titulo: "Resolução CMN N° 4.872"
-data_publicacao: "2020-11-27"
+data: "2020-11-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre os critérios gerais para o registro contábil do patrimônio líquido das instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4872"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-27"
 ementa: "Dispõe sobre os critérios gerais para o registro contábil do patrimônio líquido das instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4872"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.872
 

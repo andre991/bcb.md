@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1678"
+id: "bcb:resolucao:1678"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1678"
 titulo: "Resolução Nº 1.678"
-data_publicacao: "1990-01-26"
+data: "1990-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA DIVERSOS PRODUTOS DAS SAFRAS DA SECA 1990 E DA REGIÃO NORDESTE, RORAIMA E PARÁ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1678"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-26"
 ementa: "DIVULGA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA DIVERSOS PRODUTOS DAS SAFRAS DA SECA 1990 E DA REGIÃO NORDESTE, RORAIMA E PARÁ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1678"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.678
 

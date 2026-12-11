@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2695"
+id: "bcb:comunicado:2695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2695"
 titulo: "COMUNICADO N. 002695"
-data_publicacao: "1992-01-31"
+data: "1992-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 3 E 4 DE FEVE- REIRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-31"
 ementa: "FIXA A TRD PARA OS DIAS 3 E 4 DE FEVE- REIRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002695
 

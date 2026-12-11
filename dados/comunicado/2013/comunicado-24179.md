@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24179"
+id: "bcb:comunicado:24179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24179"
 titulo: "Comunicado Nº 24.179"
-data_publicacao: "2013-07-10"
+data: "2013-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-10"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.179
 

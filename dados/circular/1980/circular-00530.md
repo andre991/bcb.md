@@ -1,15 +1,20 @@
 ---
-id: "circular-530"
+id: "bcb:circular:530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "530"
 titulo: "Circular Nº 530"
-data_publicacao: "1980-05-08"
+data: "1980-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACAO DE CREDITO, CAMBIO E SEGUROS E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - RESOLUCAO 612, DE 08/05/80 - NORMAS COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-08"
 ementa: "IMPOSTO SOBRE OPERACAO DE CREDITO, CAMBIO E SEGUROS E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - RESOLUCAO 612, DE 08/05/80 - NORMAS COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 530
 

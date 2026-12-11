@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11352"
+id: "bcb:comunicado:11352"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11352"
 titulo: "COMUNICADO N. 011352"
-data_publicacao: "2003-08-28"
+data: "2003-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administrador da Geral Record Empreendimentos Ltda. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11352"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-08-28"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administrador da Geral Record Empreendimentos Ltda. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11352"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011352
 

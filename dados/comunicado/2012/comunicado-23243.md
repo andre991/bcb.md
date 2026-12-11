@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23243"
+id: "bcb:comunicado:23243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23243"
 titulo: "Comunicado Nº 23.243"
-data_publicacao: "2012-12-13"
+data: "2012-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Araguaia -Sicredi Araguaia"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Araguaia -Sicredi Araguaia"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.243
 

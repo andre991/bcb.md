@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3212"
+id: "bcb:resolucao:3212"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3212"
 titulo: "Resolução Nº 3.212"
-data_publicacao: "2004-06-30"
+data: "2004-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução 3.109, de 2003, que dispõe sobre a realização de operações de microfinanças destinadas à população de baixa renda e a microempreendedores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3212"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-30"
 ementa: "Altera a Resolução 3.109, de 2003, que dispõe sobre a realização de operações de microfinanças destinadas à população de baixa renda e a microempreendedores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3212"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.212
 

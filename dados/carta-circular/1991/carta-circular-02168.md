@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2168"
+id: "bcb:carta-circular:2168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2168"
 titulo: "Carta Circular Nº 2.168"
-data_publicacao: "1991-05-17"
+data: "1991-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos contábeis no COSIF, os quais são excluídos da base de cálculo do índice de imobilizações de que trata a Resolução n. 1.558, de 22.12.88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-17"
 ementa: "Cria títulos contábeis no COSIF, os quais são excluídos da base de cálculo do índice de imobilizações de que trata a Resolução n. 1.558, de 22.12.88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.168
 

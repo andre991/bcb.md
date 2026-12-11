@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17217"
+id: "bcb:comunicado:17217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17217"
 titulo: "COMUNICADO N. 017217"
-data_publicacao: "2008-08-07"
+data: "2008-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da CBN Administradora de Consórcios Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-07"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da CBN Administradora de Consórcios Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017217
 

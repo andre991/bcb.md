@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4005"
+id: "bcb:comunicado:4005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4005"
 titulo: "COMUNICADO N. 004005"
-data_publicacao: "1994-06-30"
+data: "1994-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Contingenciamento do credito ao setor publico - Esclarece a forma de atuali- zacao do limite de contratacao das ope- racoes contingenciadas de que trata a Resolucao n. 2.008, de 28.07.93."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-30"
 ementa: "Contingenciamento do credito ao setor publico - Esclarece a forma de atuali- zacao do limite de contratacao das ope- racoes contingenciadas de que trata a Resolucao n. 2.008, de 28.07.93."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004005
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4945"
+id: "bcb:comunicado:4945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4945"
 titulo: "COMUNICADO N. 004945"
-data_publicacao: "1995-12-28"
+data: "1995-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica, as Instituicoes Financeiras e Bolsas de Valores, a decretacao da liquidacao extrajudicial da CCR DE TERESOPOLIS LTDA., nomeacao do res- pectivo liquidante e incidencia de indisponibilidade sobre os bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-28"
 ementa: "Comunica, as Instituicoes Financeiras e Bolsas de Valores, a decretacao da liquidacao extrajudicial da CCR DE TERESOPOLIS LTDA., nomeacao do res- pectivo liquidante e incidencia de indisponibilidade sobre os bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004945
 

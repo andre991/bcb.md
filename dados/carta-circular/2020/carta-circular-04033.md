@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4033"
+id: "bcb:carta-circular:4033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4033"
 titulo: "Carta Circular N° 4.033"
-data_publicacao: "2020-04-17"
+data: "2020-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 4.024, de 9 de abril de 2020, que estabelece procedimentos para verificação dos critérios de elegibilidade das garantias vinculadas para a Linha Temporária Especial de Liquidez via emissão de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG) de que tratam a Resolução nº 4.795, de 2 de abril de 2020, e a Circular nº 3.996, de 6 de abril de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-17"
 ementa: "Altera a Carta Circular nº 4.024, de 9 de abril de 2020, que estabelece procedimentos para verificação dos critérios de elegibilidade das garantias vinculadas para a Linha Temporária Especial de Liquidez via emissão de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG) de que tratam a Resolução nº 4.795, de 2 de abril de 2020, e a Circular nº 3.996, de 6 de abril de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.033
 

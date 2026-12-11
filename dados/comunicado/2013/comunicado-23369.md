@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23369"
+id: "bcb:comunicado:23369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23369"
 titulo: "Comunicado Nº 23.369"
-data_publicacao: "2013-01-15"
+data: "2013-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco John Deere S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco John Deere S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.369
 

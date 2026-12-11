@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44916"
+id: "bcb:comunicado:44916"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44916"
 titulo: "Comunicado N° 44.916"
-data_publicacao: "2026-03-18"
+data: "2026-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/04/2026"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44916"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-18"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/04/2026"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44916"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.916
 

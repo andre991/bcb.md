@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4301"
+id: "bcb:resolucao:4301"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4301"
 titulo: "Resolução Nº 4.301"
-data_publicacao: "2014-01-09"
+data: "2014-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.289, de 22 de novembro de 2013, que autoriza a renegociação de parcelas de financiamentos rurais vinculadas a lavouras de café arábica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4301"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-09"
 ementa: "Altera a Resolução nº 4.289, de 22 de novembro de 2013, que autoriza a renegociação de parcelas de financiamentos rurais vinculadas a lavouras de café arábica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4301"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.301
 

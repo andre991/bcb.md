@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3004"
+id: "bcb:resolucao:3004"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3004"
 titulo: "Resolução Nº 3.004"
-data_publicacao: "2002-07-29"
+data: "2002-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de crédito emergencial de custeio e sobre o rebate nas operações de custeio formalizadas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) em municípios decretados em situação de emergência ou estado de calamidade pública, em conseqüência de estiagem ocorrida nos Estados do Rio Grande do Sul e de Santa Catarina."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3004"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-29"
 ementa: "Dispõe sobre a concessão de crédito emergencial de custeio e sobre o rebate nas operações de custeio formalizadas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) em municípios decretados em situação de emergência ou estado de calamidade pública, em conseqüência de estiagem ocorrida nos Estados do Rio Grande do Sul e de Santa Catarina."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3004"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.004
 

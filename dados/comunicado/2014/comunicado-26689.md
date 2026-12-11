@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26689"
+id: "bcb:comunicado:26689"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26689"
 titulo: "Comunicado Nº 26.689"
-data_publicacao: "2014-10-31"
+data: "2014-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Bracce S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26689"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-31"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Bracce S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26689"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.689
 

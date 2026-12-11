@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-249"
+id: "bcb:instrucao-normativa-bcb:249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "249"
 titulo: "Instrução Normativa BCB N° 249"
-data_publicacao: "2022-03-29"
+data: "2022-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados na remessa da Programação Anual e do Relatório Geral das Atividades de Auditoria Cooperativa e da Comunicação de Fatos Materialmente Relevantes, de que trata a Resolução CMN nº 4.887, de 28 de janeiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-29"
 ementa: "Estabelece procedimentos a serem observados na remessa da Programação Anual e do Relatório Geral das Atividades de Auditoria Cooperativa e da Comunicação de Fatos Materialmente Relevantes, de que trata a Resolução CMN nº 4.887, de 28 de janeiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 249
 

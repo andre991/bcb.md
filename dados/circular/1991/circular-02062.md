@@ -1,15 +1,20 @@
 ---
-id: "circular-2062"
+id: "bcb:circular:2062"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2062"
 titulo: "Circular Nº 2.062"
-data_publicacao: "1991-10-16"
+data: "1991-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA A CONSTITUIÇÃO DE FUNDOS DE APLICAÇÃO FINANCEIRA - DÍVIDA PÚBLICA ESTADUAL E/OU MUNICIPAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2062"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-16"
 ementa: "FACULTA A CONSTITUIÇÃO DE FUNDOS DE APLICAÇÃO FINANCEIRA - DÍVIDA PÚBLICA ESTADUAL E/OU MUNICIPAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2062"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.062
 

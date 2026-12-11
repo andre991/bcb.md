@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12869"
+id: "bcb:comunicado:12869"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12869"
 titulo: "COMUNICADO N. 012869"
-data_publicacao: "2005-01-12"
+data: "2005-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento temporário da titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12869"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-12"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento temporário da titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12869"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012869
 

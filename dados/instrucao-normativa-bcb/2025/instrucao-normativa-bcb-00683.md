@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-683"
+id: "bcb:instrucao-normativa-bcb:683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "683"
 titulo: "Instrução Normativa BCB N° 683"
-data_publicacao: "2025-11-28"
+data: "2025-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 506, de 29 de agosto de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-28"
 ementa: "Altera a Instrução Normativa BCB nº 506, de 29 de agosto de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 683
 

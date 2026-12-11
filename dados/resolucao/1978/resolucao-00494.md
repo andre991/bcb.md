@@ -1,15 +1,20 @@
 ---
-id: "resolucao-494"
+id: "bcb:resolucao:494"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "494"
 titulo: "Resolução Nº 494"
-data_publicacao: "1978-10-19"
+data: "1978-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "INFRACOES AS NORMAS DISCIPLINADORAS DAS ATIVIDADES FISCALIZADAS PELO BANCO CENTRAL - REGULAMENTO DE APLICACAO DE PENALIDADES E DE PROCESSO ADMINISTRATIVO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=494"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-10-19"
 ementa: "INFRACOES AS NORMAS DISCIPLINADORAS DAS ATIVIDADES FISCALIZADAS PELO BANCO CENTRAL - REGULAMENTO DE APLICACAO DE PENALIDADES E DE PROCESSO ADMINISTRATIVO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=494"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 494
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-486"
+id: "bcb:instrucao-normativa-bcb:486"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "486"
 titulo: "Instrução Normativa BCB N° 486"
-data_publicacao: "2024-07-04"
+data: "2024-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga base de dados a ser utilizada como referência para identificação de instituições sujeitas à participação obrigatória no Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=486"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-04"
 ementa: "Divulga base de dados a ser utilizada como referência para identificação de instituições sujeitas à participação obrigatória no Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=486"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 486
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1803"
+id: "bcb:resolucao:1803"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1803"
 titulo: "Resolução Nº 1.803"
-data_publicacao: "1991-03-27"
+data: "1991-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRÉSTIMOS EXTERNOS - PRAZO MÍNIMO DE AMORTIZAÇÃO PARA EFEITO DE RESTITUIÇÃO, REDUÇÃO OU ISENÇÃO DO IMPOSTO DE RENDA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1803"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-27"
 ementa: "EMPRÉSTIMOS EXTERNOS - PRAZO MÍNIMO DE AMORTIZAÇÃO PARA EFEITO DE RESTITUIÇÃO, REDUÇÃO OU ISENÇÃO DO IMPOSTO DE RENDA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1803"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.803
 

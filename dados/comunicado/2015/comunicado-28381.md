@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28381"
+id: "bcb:comunicado:28381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28381"
 titulo: "Comunicado N° 28.381"
-data_publicacao: "2015-08-31"
+data: "2015-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Vale do Jamari Sicoob Vale do Jamari."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-31"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Vale do Jamari Sicoob Vale do Jamari."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.381
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25267"
+id: "bcb:comunicado:25267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25267"
 titulo: "Comunicado Nº 25.267"
-data_publicacao: "2014-02-12"
+data: "2014-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Pará de Minas Ltda Sicoob Ascicred."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-12"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Pará de Minas Ltda Sicoob Ascicred."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.267
 

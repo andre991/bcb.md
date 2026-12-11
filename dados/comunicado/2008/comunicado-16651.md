@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16651"
+id: "bcb:comunicado:16651"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16651"
 titulo: "COMUNICADO N. 016651"
-data_publicacao: "2008-03-17"
+data: "2008-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na LeasePlan Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16651"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na LeasePlan Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16651"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016651
 

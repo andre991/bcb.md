@@ -1,15 +1,20 @@
 ---
-id: "circular-1843"
+id: "bcb:circular:1843"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1843"
 titulo: "Circular Nº 1.843"
-data_publicacao: "1990-11-13"
+data: "1990-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO DE GARANTIA DE DEPOSITOS E LETRAS IMOBILIARIAS (FGDLI) PRORROGACAO DO PRAZO DE RECOLHIMENTO DAS CONTRIBUICOES PARA O DIA VINTE DO MES DE NOVEMBRO DE 1990."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1843"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-13"
 ementa: "FUNDO DE GARANTIA DE DEPOSITOS E LETRAS IMOBILIARIAS (FGDLI) PRORROGACAO DO PRAZO DE RECOLHIMENTO DAS CONTRIBUICOES PARA O DIA VINTE DO MES DE NOVEMBRO DE 1990."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1843"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.843
 

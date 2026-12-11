@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1672"
+id: "bcb:resolucao:1672"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1672"
 titulo: "Resolução Nº 1.672"
-data_publicacao: "1989-12-20"
+data: "1989-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a base de cálculo da contribuição anual paga pelas companhias abertas às entidades que admitiram a negociação de seus valores mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1672"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-12-20"
 ementa: "Altera a base de cálculo da contribuição anual paga pelas companhias abertas às entidades que admitiram a negociação de seus valores mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1672"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.672
 

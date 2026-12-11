@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22891"
+id: "bcb:comunicado:22891"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22891"
 titulo: "Comunicado Nº 22.891"
-data_publicacao: "2012-08-29"
+data: "2012-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente s a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Americana, Limeira e região - Sicoob Coopercred"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22891"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-29"
 ementa: "Divulga Declaração de Propósito de pretendente s a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Americana, Limeira e região - Sicoob Coopercred"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22891"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.891
 

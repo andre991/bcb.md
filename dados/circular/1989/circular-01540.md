@@ -1,15 +1,20 @@
 ---
-id: "circular-1540"
+id: "bcb:circular:1540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1540"
 titulo: "Circular Nº 1.540"
-data_publicacao: "1989-10-06"
+data: "1989-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Atualização do Plano Contábil das Instituições do Sistema Financeiro Nacional (COSIF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-06"
 ementa: "Atualização do Plano Contábil das Instituições do Sistema Financeiro Nacional (COSIF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.540
 

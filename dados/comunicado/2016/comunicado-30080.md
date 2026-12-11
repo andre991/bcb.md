@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30080"
+id: "bcb:comunicado:30080"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30080"
 titulo: "Comunicado N° 30.080"
-data_publicacao: "2016-10-27"
+data: "2016-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Bank of America Merrill Lynch Banco Múltiplo S.A. e da Merrill Lynch S.A. Corretora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30080"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Bank of America Merrill Lynch Banco Múltiplo S.A. e da Merrill Lynch S.A. Corretora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30080"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.080
 

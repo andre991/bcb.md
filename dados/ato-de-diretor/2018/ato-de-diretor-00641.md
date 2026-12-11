@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-641"
+id: "bcb:ato-de-diretor:641"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "641"
 titulo: "Ato de Diretor N° 641"
-data_publicacao: "2018-08-22"
+data: "2018-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=641"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-22"
 ementa: "Prorroga o prazo para conclusão inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=641"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 641
 

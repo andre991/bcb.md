@@ -1,15 +1,20 @@
 ---
-id: "circular-2479"
+id: "bcb:circular:2479"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2479"
 titulo: "Circular Nº 2.479"
-data_publicacao: "1994-09-14"
+data: "1994-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ALTERAÇÕES NO REGULAMENTO SOBRE CONTRATOS DE CÂMBIO E CLASSIFICAÇÃO DE OPERAÇÕES DIVULGADO PELA CIRCULAR Nº 2.231, DE 25.09.92, E NO REGULAMENTO DE OPERAÇÕES DE CÂMBIO DE NATUREZA FINANCEIRA DIVULGADO PELA CIRCULAR Nº 2.393, DE 22.12.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2479"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-14"
 ementa: "DIVULGA ALTERAÇÕES NO REGULAMENTO SOBRE CONTRATOS DE CÂMBIO E CLASSIFICAÇÃO DE OPERAÇÕES DIVULGADO PELA CIRCULAR Nº 2.231, DE 25.09.92, E NO REGULAMENTO DE OPERAÇÕES DE CÂMBIO DE NATUREZA FINANCEIRA DIVULGADO PELA CIRCULAR Nº 2.393, DE 22.12.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2479"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.479
 

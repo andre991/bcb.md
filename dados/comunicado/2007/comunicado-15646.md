@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15646"
+id: "bcb:comunicado:15646"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15646"
 titulo: "COMUNICADO N. 015646"
-data_publicacao: "2007-05-02"
+data: "2007-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa Regional de Crédito Rural do Vale do Rio Grande Ltda. - Sicoob Credicopervale em transformação para cooperativa de crédito rural e de pequenos empresários, microempresários e microempreendedores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15646"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-02"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa Regional de Crédito Rural do Vale do Rio Grande Ltda. - Sicoob Credicopervale em transformação para cooperativa de crédito rural e de pequenos empresários, microempresários e microempreendedores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15646"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015646
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-94"
+id: "bcb:ato-de-diretor:94"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "94"
 titulo: "ATO-DE-DIRETOR N. 000094"
-data_publicacao: "1998-04-16"
+data: "1998-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa VETOR CORRETORA DE VALORES E CAMBIO S.A. (CGC N. 36.159.085/0001-00), em liquidacao ex- trajudicial, com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=94"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-16"
 ementa: "arquivar o INQUERITO a que procedeu na empresa VETOR CORRETORA DE VALORES E CAMBIO S.A. (CGC N. 36.159.085/0001-00), em liquidacao ex- trajudicial, com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=94"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000094
 

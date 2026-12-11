@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2662"
+id: "bcb:resolucao:2662"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2662"
 titulo: "Resolução Nº 2.662"
-data_publicacao: "1999-10-28"
+data: "1999-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as condições especiais de financiamento, ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), para aquisição ou manutenção/recuperação de máquinas, tratores, colheitadeiras, equipamentos e implementos agrícolas, sistemas de irrigação, ordenhadeiras mecânicas e tanques de resfriamento e homogeneização de leite, bem como de equipamentos relacionados com armazéns agrícolas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2662"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-28"
 ementa: "Dispõe sobre as condições especiais de financiamento, ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), para aquisição ou manutenção/recuperação de máquinas, tratores, colheitadeiras, equipamentos e implementos agrícolas, sistemas de irrigação, ordenhadeiras mecânicas e tanques de resfriamento e homogeneização de leite, bem como de equipamentos relacionados com armazéns agrícolas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2662"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.662
 

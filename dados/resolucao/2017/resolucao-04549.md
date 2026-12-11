@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4549"
+id: "bcb:resolucao:4549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4549"
 titulo: "Resolução N° 4.549"
-data_publicacao: "2017-01-26"
+data: "2017-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o financiamento do saldo devedor da fatura de cartão de crédito e de demais instrumentos de pagamento pós-pagos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-26"
 ementa: "Dispõe sobre o financiamento do saldo devedor da fatura de cartão de crédito e de demais instrumentos de pagamento pós-pagos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.549
 

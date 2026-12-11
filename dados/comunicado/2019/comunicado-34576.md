@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34576"
+id: "bcb:comunicado:34576"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34576"
 titulo: "Comunicado N° 34.576"
-data_publicacao: "2019-11-01"
+data: "2019-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) BANCO PAN S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34576"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-01"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) BANCO PAN S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34576"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.576
 

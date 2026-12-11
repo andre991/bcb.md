@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2931"
+id: "bcb:resolucao:2931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2931"
 titulo: "Resolução Nº 2.931"
-data_publicacao: "2002-02-14"
+data: "2002-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o critério de avaliação dos ativos integrantes da carteira dos fundos de investimento financeiro e dos fundos de aplicação em quotas de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-14"
 ementa: "Dispõe sobre o critério de avaliação dos ativos integrantes da carteira dos fundos de investimento financeiro e dos fundos de aplicação em quotas de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.931
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-369"
+id: "bcb:circular:369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "369"
 titulo: "Circular Nº 369"
-data_publicacao: "1978-04-03"
+data: "1978-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA EM 60% O LIMITE DE ADIANTAMENTO DAS OPERACOES DE CUSTEIO CUSTEIO DE TRIGO DA SAFRA 1978 1979."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-04-03"
 ementa: "FIXA EM 60% O LIMITE DE ADIANTAMENTO DAS OPERACOES DE CUSTEIO CUSTEIO DE TRIGO DA SAFRA 1978 1979."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 369
 

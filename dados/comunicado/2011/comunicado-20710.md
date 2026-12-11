@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20710"
+id: "bcb:comunicado:20710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20710"
 titulo: "COMUNICADO N. 020710"
-data_publicacao: "2011-03-10"
+data: "2011-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nova forma de acesso ao Sistema de Registro de Denúncias, Reclamações e Pedidos de Informações (RDR) - Circular 3.289, de 31 de agosto de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-10"
 ementa: "Divulga nova forma de acesso ao Sistema de Registro de Denúncias, Reclamações e Pedidos de Informações (RDR) - Circular 3.289, de 31 de agosto de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020710
 

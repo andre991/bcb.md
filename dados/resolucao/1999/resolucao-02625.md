@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2625"
+id: "bcb:resolucao:2625"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2625"
 titulo: "Resolução Nº 2.625"
-data_publicacao: "1999-07-29"
+data: "1999-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o livre direcionamento de recursos captados no no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2625"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-29"
 ementa: "Dispõe sobre o livre direcionamento de recursos captados no no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2625"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.625
 

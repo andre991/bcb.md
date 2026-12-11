@@ -1,15 +1,20 @@
 ---
-id: "circular-3343"
+id: "bcb:circular:3343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3343"
 titulo: "Circular Nº 3.343"
-data_publicacao: "2007-03-01"
+data: "2007-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos a serem adotados na solicitação para que instrumentos de captação integrem o Nível I e o Nível II do Patrimônio de Referência (PR), de que trata a Resolução nº 3.444, de 2007, e demais autorizações estabelecidas naquela norma."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-01"
 ementa: "Dispõe sobre os procedimentos a serem adotados na solicitação para que instrumentos de captação integrem o Nível I e o Nível II do Patrimônio de Referência (PR), de que trata a Resolução nº 3.444, de 2007, e demais autorizações estabelecidas naquela norma."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.343
 

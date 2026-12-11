@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16757"
+id: "bcb:comunicado:16757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16757"
 titulo: "COMUNICADO N. 016757"
-data_publicacao: "2008-04-09"
+data: "2008-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-09"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016757
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3839"
+id: "bcb:resolucao:3839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3839"
 titulo: "Resolução Nº 3.839"
-data_publicacao: "2010-02-25"
+data: "2010-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de Empréstimos do Governo Federal para uva industrial a partir da safra 2009/2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-25"
 ementa: "Dispõe sobre concessão de Empréstimos do Governo Federal para uva industrial a partir da safra 2009/2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.839
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4159"
+id: "bcb:resolucao:4159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4159"
 titulo: "Resolução Nº 4.159"
-data_publicacao: "2012-11-22"
+data: "2012-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) de que trata o Capítulo 10 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-22"
 ementa: "Altera disposições do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) de que trata o Capítulo 10 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.159
 

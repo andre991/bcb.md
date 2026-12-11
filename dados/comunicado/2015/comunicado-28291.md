@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28291"
+id: "bcb:comunicado:28291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28291"
 titulo: "Comunicado Nº 28.291"
-data_publicacao: "2015-08-12"
+data: "2015-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Gávea Distribuidora de Títulos e Valores Mobiliários LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-12"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Gávea Distribuidora de Títulos e Valores Mobiliários LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.291
 

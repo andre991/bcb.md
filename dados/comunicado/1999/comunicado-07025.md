@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7025"
+id: "bcb:comunicado:7025"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7025"
 titulo: "COMUNICADO N. 007025"
-data_publicacao: "1999-10-29"
+data: "1999-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 28 de outubro de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7025"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-29"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 28 de outubro de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7025"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007025
 

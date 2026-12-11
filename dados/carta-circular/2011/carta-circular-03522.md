@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3522"
+id: "bcb:carta-circular:3522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3522"
 titulo: "Carta Circular Nº 3.522"
-data_publicacao: "2011-10-17"
+data: "2011-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos relativos à aplicação dos Recursos Obrigatórios (MCR 6-2) com base na Resolução nº 3.996, de 2011, e altera o Documento 24 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-17"
 ementa: "Divulga os procedimentos relativos à aplicação dos Recursos Obrigatórios (MCR 6-2) com base na Resolução nº 3.996, de 2011, e altera o Documento 24 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.522
 

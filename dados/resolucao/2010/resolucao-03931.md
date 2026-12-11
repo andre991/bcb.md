@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3931"
+id: "bcb:resolucao:3931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3931"
 titulo: "Resolução Nº 3.931"
-data_publicacao: "2010-12-03"
+data: "2010-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.692, de 26 de março de 2009, que dispõe sobre a captação de depósitos a prazo com garantia especial proporcionada pelo Fundo Garantidor de Créditos (FGC) e o valor máximo da garantia previsto na Resolução nº 3.400, de 6 de setembro de 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-03"
 ementa: "Altera a Resolução nº 3.692, de 26 de março de 2009, que dispõe sobre a captação de depósitos a prazo com garantia especial proporcionada pelo Fundo Garantidor de Créditos (FGC) e o valor máximo da garantia previsto na Resolução nº 3.400, de 6 de setembro de 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.931
 

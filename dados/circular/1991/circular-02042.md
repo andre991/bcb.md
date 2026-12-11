@@ -1,15 +1,20 @@
 ---
-id: "circular-2042"
+id: "bcb:circular:2042"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2042"
 titulo: "Circular Nº 2.042"
-data_publicacao: "1991-09-20"
+data: "1991-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICAO DA ASSEMBLEIA GERAL EXTRAORDINARIA PARA DELIBERAR SOBRE ASSUNTOS RELATIVOS A OPERACOES DE CONSORCIO - REVOGA O ITEM 39 DA PORTARIA 190, DE 27/10/89, DO MINISTERIO DA FAZENDA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2042"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-20"
 ementa: "INSTITUICAO DA ASSEMBLEIA GERAL EXTRAORDINARIA PARA DELIBERAR SOBRE ASSUNTOS RELATIVOS A OPERACOES DE CONSORCIO - REVOGA O ITEM 39 DA PORTARIA 190, DE 27/10/89, DO MINISTERIO DA FAZENDA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2042"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.042
 

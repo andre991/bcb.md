@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18580"
+id: "bcb:comunicado:18580"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18580"
 titulo: "COMUNICADO N. 018580"
-data_publicacao: "2009-06-17"
+data: "2009-06-17"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18580"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-17"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18580"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018580
 

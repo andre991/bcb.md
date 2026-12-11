@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34459"
+id: "bcb:comunicado:34459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34459"
 titulo: "Comunicado N° 34.459"
-data_publicacao: "2019-10-17"
+data: "2019-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga cronograma para homologação e entrada em produção dos eventos CCS0011 e CCS0012 e início de utilização dos novos campos dos eventos CCS0009 e CCS0009R1, conforme atualizações divulgadas no Comunicado 34.435, de 15 de outubro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-17"
 ementa: "Divulga cronograma para homologação e entrada em produção dos eventos CCS0011 e CCS0012 e início de utilização dos novos campos dos eventos CCS0009 e CCS0009R1, conforme atualizações divulgadas no Comunicado 34.435, de 15 de outubro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.459
 

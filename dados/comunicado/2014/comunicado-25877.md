@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25877"
+id: "bcb:comunicado:25877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25877"
 titulo: "Comunicado Nº 25.877"
-data_publicacao: "2014-05-21"
+data: "2014-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Sudoeste Goiano."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Sudoeste Goiano."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.877
 

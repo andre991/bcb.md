@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5241"
+id: "bcb:resolucao-cmn:5241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5241"
 titulo: "Resolução CMN N° 5.241"
-data_publicacao: "2025-08-22"
+data: "2025-08-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Propõe remanejar os sublimites autorizados para contratação de operações de crédito com os órgãos e as entidades do setor público para o exercício de 2025, por meio da modificação do Anexo à Resolução CMN nº 4.995, de 24 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-22"
 ementa: "Propõe remanejar os sublimites autorizados para contratação de operações de crédito com os órgãos e as entidades do setor público para o exercício de 2025, por meio da modificação do Anexo à Resolução CMN nº 4.995, de 24 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.241
 

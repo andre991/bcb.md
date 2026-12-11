@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13219"
+id: "bcb:comunicado:13219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13219"
 titulo: "COMUNICADO N. 013219"
-data_publicacao: "2005-04-12"
+data: "2005-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-12"
 ementa: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013219
 

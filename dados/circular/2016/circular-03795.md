@@ -1,15 +1,20 @@
 ---
-id: "circular-3795"
+id: "bcb:circular:3795"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3795"
 titulo: "Circular N° 3.795"
-data_publicacao: "2016-06-16"
+data: "2016-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os Censos Anual e Quinquenal de Capitais Estrangeiros no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3795"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-16"
 ementa: "Dispõe sobre os Censos Anual e Quinquenal de Capitais Estrangeiros no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3795"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.795
 

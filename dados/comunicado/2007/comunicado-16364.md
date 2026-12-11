@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16364"
+id: "bcb:comunicado:16364"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16364"
 titulo: "COMUNICADO N. 016364"
-data_publicacao: "2007-12-19"
+data: "2007-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga critérios para a liquidação das operações de câmbio contratadas com o Banco Central do Brasil no mercado inter bancário de câmbio e para a realização de débitos, de qualquer natureza, na conta Reservas Bancárias."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16364"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-19"
 ementa: "Divulga critérios para a liquidação das operações de câmbio contratadas com o Banco Central do Brasil no mercado inter bancário de câmbio e para a realização de débitos, de qualquer natureza, na conta Reservas Bancárias."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16364"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016364
 

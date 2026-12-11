@@ -1,15 +1,20 @@
 ---
-id: "circular-2700"
+id: "bcb:circular:2700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2700"
 titulo: "Circular Nº 2.700"
-data_publicacao: "1996-06-28"
+data: "1996-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-28"
 ementa: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.700
 

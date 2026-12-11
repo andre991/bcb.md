@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22412"
+id: "bcb:comunicado:22412"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22412"
 titulo: "Comunicado Nº 22.412"
-data_publicacao: "2012-05-04"
+data: "2012-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural do Médio Leste de Mato Grosso - Sicoob Primavera, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22412"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-04"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural do Médio Leste de Mato Grosso - Sicoob Primavera, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22412"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.412
 

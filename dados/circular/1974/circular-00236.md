@@ -1,15 +1,20 @@
 ---
-id: "circular-236"
+id: "bcb:circular:236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "236"
 titulo: "Circular Nº 236"
-data_publicacao: "1974-11-18"
+data: "1974-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Faz esclarecimentos para o exato cumprimento do disposto na Resolução nº 311/1974, que isentou de encargos bancários as operações de crédito rural de aquisição de insumos subsidiáveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-11-18"
 ementa: "Faz esclarecimentos para o exato cumprimento do disposto na Resolução nº 311/1974, que isentou de encargos bancários as operações de crédito rural de aquisição de insumos subsidiáveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 236
 

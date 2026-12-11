@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2621"
+id: "bcb:carta-circular:2621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2621"
 titulo: "Carta Circular Nº 2.621"
-data_publicacao: "1996-02-14"
+data: "1996-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Modifica a periodicidade para apresentacao do demonstrativo de movimentacoes financeiras e de valores mobiliarios realizadas no ambito de Programa de \"Depositary Receipts\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-14"
 ementa: "Modifica a periodicidade para apresentacao do demonstrativo de movimentacoes financeiras e de valores mobiliarios realizadas no ambito de Programa de \"Depositary Receipts\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.621
 

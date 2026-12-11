@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34397"
+id: "bcb:comunicado:34397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34397"
 titulo: "Comunicado N° 34.397"
-data_publicacao: "2019-10-09"
+data: "2019-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Itaúna Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-09"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Itaúna Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.397
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3153"
+id: "bcb:carta-circular:3153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3153"
 titulo: "Carta Circular Nº 3.153"
-data_publicacao: "2004-12-09"
+data: "2004-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui o item XVI - Depósitos para Investimento nas informações diárias instituídas pelo art. 1. da Circular 2.132, de 1992 e título contábil ao saldo do item IX Saldo de Moeda Escritural, do referido artigo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-09"
 ementa: "Inclui o item XVI - Depósitos para Investimento nas informações diárias instituídas pelo art. 1. da Circular 2.132, de 1992 e título contábil ao saldo do item IX Saldo de Moeda Escritural, do referido artigo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.153
 

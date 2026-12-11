@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14216"
+id: "bcb:comunicado:14216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14216"
 titulo: "COMUNICADO N. 014216"
-data_publicacao: "2006-02-23"
+data: "2006-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-23"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014216
 

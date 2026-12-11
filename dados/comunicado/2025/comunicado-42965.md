@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42965"
+id: "bcb:comunicado:42965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42965"
 titulo: "Comunicado N° 42.965"
-data_publicacao: "2025-03-19"
+data: "2025-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de sociedade de crédito, financiamento e investimento, conforme consta do pedido de alteração de controle de 29 de julho de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-19"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de sociedade de crédito, financiamento e investimento, conforme consta do pedido de alteração de controle de 29 de julho de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.965
 

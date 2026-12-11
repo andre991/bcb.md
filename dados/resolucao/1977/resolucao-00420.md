@@ -1,15 +1,20 @@
 ---
-id: "resolucao-420"
+id: "bcb:resolucao:420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "420"
 titulo: "Resolução Nº 420"
-data_publicacao: "1977-02-16"
+data: "1977-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "VIAGEM AO EXTERIOR DE BRASILEIROS - ELEVACAO DO VALOR DO RECOLHIMENTO RESTITUIVEL A QUE SE REFERE O DECRETO-LEI 1470, DE 04/06/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-02-16"
 ementa: "VIAGEM AO EXTERIOR DE BRASILEIROS - ELEVACAO DO VALOR DO RECOLHIMENTO RESTITUIVEL A QUE SE REFERE O DECRETO-LEI 1470, DE 04/06/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 420
 

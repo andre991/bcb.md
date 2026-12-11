@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2908"
+id: "bcb:carta-circular:2908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2908"
 titulo: "Carta Circular Nº 2.908"
-data_publicacao: "2000-04-04"
+data: "2000-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca do calculo da parcela do Patrimonio Liquido Exigido (PLE) para cobertura do risco decorrente da exposicao das operacoes denominadas em Real e remuneradas com base em taxas de juros prefixadas a variacao das taxas de juros praticadas no mercado, de que trata a Circular n. 2.972, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-04"
 ementa: "Esclarece acerca do calculo da parcela do Patrimonio Liquido Exigido (PLE) para cobertura do risco decorrente da exposicao das operacoes denominadas em Real e remuneradas com base em taxas de juros prefixadas a variacao das taxas de juros praticadas no mercado, de que trata a Circular n. 2.972, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.908
 

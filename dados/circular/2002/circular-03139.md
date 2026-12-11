@@ -1,15 +1,20 @@
 ---
-id: "circular-3139"
+id: "bcb:circular:3139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3139"
 titulo: "Circular Nº 3.139"
-data_publicacao: "2002-07-31"
+data: "2002-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre opções de venda de títulos públicos federais a serem lançadas pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-31"
 ementa: "Dispõe sobre opções de venda de títulos públicos federais a serem lançadas pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.139
 

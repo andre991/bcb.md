@@ -1,15 +1,20 @@
 ---
-id: "circular-783"
+id: "bcb:circular:783"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "783"
 titulo: "Circular Nº 783"
-data_publicacao: "1983-06-08"
+data: "1983-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES FINANCEIRAS - APLICACAO DA ALIQUOTA ZERO NAS LIQUIDACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE SERVICOS DE QUE TRATA A RESOLUCAO 823, DE 25/05/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=783"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-08"
 ementa: "IMPOSTO SOBRE OPERACOES FINANCEIRAS - APLICACAO DA ALIQUOTA ZERO NAS LIQUIDACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE SERVICOS DE QUE TRATA A RESOLUCAO 823, DE 25/05/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=783"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 783
 

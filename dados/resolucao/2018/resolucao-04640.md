@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4640"
+id: "bcb:resolucao:4640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4640"
 titulo: "Resolução N° 4.640"
-data_publicacao: "2018-02-22"
+data: "2018-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga regras de recolhimento por deficiências de aplicação em operações de crédito rural e de transferência de recursos para aplicação em período subsequente, disciplinadas no Capítulo 6 do Manual de Crédito Rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-22"
 ementa: "Revoga regras de recolhimento por deficiências de aplicação em operações de crédito rural e de transferência de recursos para aplicação em período subsequente, disciplinadas no Capítulo 6 do Manual de Crédito Rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.640
 

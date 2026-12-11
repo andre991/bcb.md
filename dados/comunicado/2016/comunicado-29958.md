@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29958"
+id: "bcb:comunicado:29958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29958"
 titulo: "Comunicado N° 29.958"
-data_publicacao: "2016-09-22"
+data: "2016-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-22"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.958
 

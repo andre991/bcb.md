@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11559"
+id: "bcb:comunicado:11559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11559"
 titulo: "COMUNICADO N. 011559"
-data_publicacao: "2003-10-31"
+data: "2003-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às Instituições Financeiras e Bolsas de Valores solicitação de autoridade judiciária referente ao levantamento do gravame de indisponibilidade de bens de controlador/ex-administrador da massa falida do Banco Rosa S.A. (CNPJ 33.812.322/0001-94)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-10-31"
 ementa: "Transmite às Instituições Financeiras e Bolsas de Valores solicitação de autoridade judiciária referente ao levantamento do gravame de indisponibilidade de bens de controlador/ex-administrador da massa falida do Banco Rosa S.A. (CNPJ 33.812.322/0001-94)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011559
 

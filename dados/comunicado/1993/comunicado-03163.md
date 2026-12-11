@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3163"
+id: "bcb:comunicado:3163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3163"
 titulo: "COMUNICADO N. 003163"
-data_publicacao: "1993-01-22"
+data: "1993-01-22"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-22"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003163
 

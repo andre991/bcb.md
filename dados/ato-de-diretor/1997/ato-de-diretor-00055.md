@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-55"
+id: "bcb:ato-de-diretor:55"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "55"
 titulo: "ATO-DE-DIRETOR N. 000055"
-data_publicacao: "1997-09-17"
+data: "1997-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 15 (quinze) dias, o prazo para conclusao do inquerito procedido na empresa ARJEL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 55.359.533/0001-56), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=55"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-17"
 ementa: "prorrogar, por 15 (quinze) dias, o prazo para conclusao do inquerito procedido na empresa ARJEL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 55.359.533/0001-56), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=55"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000055
 

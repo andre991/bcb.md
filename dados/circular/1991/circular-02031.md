@@ -1,15 +1,20 @@
 ---
-id: "circular-2031"
+id: "bcb:circular:2031"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2031"
 titulo: "Circular Nº 2.031"
-data_publicacao: "1991-09-04"
+data: "1991-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A CESSÃO DE CRÉDITOS ORIUNDOS DE OPERAÇÕES CONTINGENCIADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2031"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-04"
 ementa: "ESCLARECE SOBRE A CESSÃO DE CRÉDITOS ORIUNDOS DE OPERAÇÕES CONTINGENCIADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2031"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.031
 

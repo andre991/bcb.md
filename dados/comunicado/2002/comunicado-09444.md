@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9444"
+id: "bcb:comunicado:9444"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9444"
 titulo: "COMUNICADO N. 009444"
-data_publicacao: "2002-04-25"
+data: "2002-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargos de direcao no Banestes S.A. _ Banco do Estado do Espirito Santo e Banestes Leasing S.A. _ Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9444"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-25"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargos de direcao no Banestes S.A. _ Banco do Estado do Espirito Santo e Banestes Leasing S.A. _ Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9444"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009444
 

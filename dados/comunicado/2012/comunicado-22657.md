@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22657"
+id: "bcb:comunicado:22657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22657"
 titulo: "Comunicado Nº 22.657"
-data_publicacao: "2012-06-26"
+data: "2012-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Mogi Guaçu e Região - Sicoob Crediac."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Mogi Guaçu e Região - Sicoob Crediac."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.657
 

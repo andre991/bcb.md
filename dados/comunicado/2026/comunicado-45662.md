@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45662"
+id: "bcb:comunicado:45662"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45662"
 titulo: "Comunicado N° 45.662"
-data_publicacao: "2026-07-31"
+data: "2026-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em agosto de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45662"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-31"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em agosto de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45662"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.662
 

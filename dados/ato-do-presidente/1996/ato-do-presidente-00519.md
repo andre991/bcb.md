@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-519"
+id: "bcb:ato-do-presidente:519"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "519"
 titulo: "ATO-PRESI N. 000519"
-data_publicacao: "1996-05-08"
+data: "1996-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 16.03.95, publicado no Diario Oficial da Uniao de 17.03.95, a DINIZ ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 24.906.679/0001-40), com sede em Brasilia (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=519"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-08"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 16.03.95, publicado no Diario Oficial da Uniao de 17.03.95, a DINIZ ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 24.906.679/0001-40), com sede em Brasilia (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=519"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000519
 

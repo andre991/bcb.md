@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18236"
+id: "bcb:comunicado:18236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18236"
 titulo: "COMUNICADO N. 018236"
-data_publicacao: "2009-03-26"
+data: "2009-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Crédito de Livre Admissão de Associados Nova Mutum - SICREDI Mutum MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Crédito de Livre Admissão de Associados Nova Mutum - SICREDI Mutum MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018236
 

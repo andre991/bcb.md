@@ -1,15 +1,20 @@
 ---
-id: "resolucao-514"
+id: "bcb:resolucao:514"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "514"
 titulo: "Resolução Nº 514"
-data_publicacao: "1979-02-08"
+data: "1979-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA DE LIQUIDEZ - ATUALIZACAO DOS LIMITES OPERACIONAIS - EXERCICIO DE 1979 - ALTERACAO DO TITULO 16-12-1 DO MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=514"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-02-08"
 ementa: "ASSISTENCIA FINANCEIRA DE LIQUIDEZ - ATUALIZACAO DOS LIMITES OPERACIONAIS - EXERCICIO DE 1979 - ALTERACAO DO TITULO 16-12-1 DO MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=514"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 514
 

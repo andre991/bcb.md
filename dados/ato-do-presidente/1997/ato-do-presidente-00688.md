@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-688"
+id: "bcb:ato-do-presidente:688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "688"
 titulo: "ATO-PRESI N. 000688"
-data_publicacao: "1997-06-04"
+data: "1997-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 04.03.94, publicado no Diario Oficial da Uniao de 07.03.94, a GUAJARA - ADMINISTRADORA DE CONSORCIO S/C LTDA. (CGC n. 04.375.705/0001-44), com sede em Fortaleza (CE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-04"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 04.03.94, publicado no Diario Oficial da Uniao de 07.03.94, a GUAJARA - ADMINISTRADORA DE CONSORCIO S/C LTDA. (CGC n. 04.375.705/0001-44), com sede em Fortaleza (CE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000688
 

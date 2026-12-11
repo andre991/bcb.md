@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12509"
+id: "bcb:comunicado:12509"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12509"
 titulo: "COMUNICADO N. 012509"
-data_publicacao: "2004-09-15"
+data: "2004-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catologo de Mensagens do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12509"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-15"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catologo de Mensagens do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12509"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012509
 

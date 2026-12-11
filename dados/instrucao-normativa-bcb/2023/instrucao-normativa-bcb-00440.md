@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-440"
+id: "bcb:instrucao-normativa-bcb:440"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "440"
 titulo: "Instrução Normativa BCB N° 440"
-data_publicacao: "2023-12-19"
+data: "2023-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga regras e calendário para pontos de controle do processo de alteração do perfil de segurança do Open Finance."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=440"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-19"
 ementa: "Divulga regras e calendário para pontos de controle do processo de alteração do perfil de segurança do Open Finance."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=440"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 440
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-310"
+id: "bcb:ato-do-presidente:310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "310"
 titulo: "ATO-PRESI N. 000310"
-data_publicacao: "1995-06-26"
+data: "1995-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 25.08.86, publicado no Diario Oficial da Uniao de 27.08.86, a SUL BRASILEIRO PARTICIPA- COES LTDA - SBPAR, com sede em Porto Alegre (RS);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-26"
 ementa: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 25.08.86, publicado no Diario Oficial da Uniao de 27.08.86, a SUL BRASILEIRO PARTICIPA- COES LTDA - SBPAR, com sede em Porto Alegre (RS);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000310
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1049"
+id: "bcb:circular:1049"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1049"
 titulo: "Circular Nº 1.049"
-data_publicacao: "1986-07-16"
+data: "1986-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - NORMAS REGULAMENTARES - PROPOSTAS DA FEDERACAO BRASILEIRA DE BANCOS (FEBRABAN) - INVESTIMENTO AGROPECUARIO - PRORROGACAO DO PRAZO DO REAJUSTE DE POSICOES A QUE SE REFERE A ALINEA A DA CIRCULAR 1038, DE 05/06/86, BEM COMO DAS POSICOES DE MAIO A SETEMBRO DO CORRENTE ANO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1049"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-16"
 ementa: "CREDITO RURAL - NORMAS REGULAMENTARES - PROPOSTAS DA FEDERACAO BRASILEIRA DE BANCOS (FEBRABAN) - INVESTIMENTO AGROPECUARIO - PRORROGACAO DO PRAZO DO REAJUSTE DE POSICOES A QUE SE REFERE A ALINEA A DA CIRCULAR 1038, DE 05/06/86, BEM COMO DAS POSICOES DE MAIO A SETEMBRO DO CORRENTE ANO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1049"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.049
 

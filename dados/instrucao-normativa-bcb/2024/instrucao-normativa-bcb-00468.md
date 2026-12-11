@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-468"
+id: "bcb:instrucao-normativa-bcb:468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "468"
 titulo: "Instrução Normativa BCB N° 468"
-data_publicacao: "2024-04-29"
+data: "2024-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos operacionais relacionados às Linhas Financeiras de Liquidez (LFL), de que tratam os Regulamentos Anexos à Resolução BCB nº 374, de 27 de março de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-29"
 ementa: "Divulga os procedimentos operacionais relacionados às Linhas Financeiras de Liquidez (LFL), de que tratam os Regulamentos Anexos à Resolução BCB nº 374, de 27 de março de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 468
 

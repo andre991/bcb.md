@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1268"
+id: "bcb:resolucao:1268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1268"
 titulo: "Resolução Nº 1.268"
-data_publicacao: "1987-03-11"
+data: "1987-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), DE QUE TRATAM O DECRETO-LEI 1783, DE 18/04/80, E A RESOLUCAO 816, DE 06/04/83, INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE COQUE CALCINADO DE PETROLEO, CLASSIFICADO NO CODIGO 27-14-02-00, DA NOMENCLATURA BRASILEIRA DE MERCADORIAS (NBM)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-11"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), DE QUE TRATAM O DECRETO-LEI 1783, DE 18/04/80, E A RESOLUCAO 816, DE 06/04/83, INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE COQUE CALCINADO DE PETROLEO, CLASSIFICADO NO CODIGO 27-14-02-00, DA NOMENCLATURA BRASILEIRA DE MERCADORIAS (NBM)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.268
 

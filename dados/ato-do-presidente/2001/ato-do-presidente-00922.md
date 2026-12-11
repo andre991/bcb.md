@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-922"
+id: "bcb:ato-do-presidente:922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "922"
 titulo: "ATO-PRESI N. 000922"
-data_publicacao: "2001-03-30"
+data: "2001-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial da URUGUAIANA ADMINISTRADORA DE CONSORCIOS LTDA. (CNPJ 90.796.871/0001- 56), com sede em Uruguaiana (RS);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-30"
 ementa: "I _ decretar a liquidacao extrajudicial da URUGUAIANA ADMINISTRADORA DE CONSORCIOS LTDA. (CNPJ 90.796.871/0001- 56), com sede em Uruguaiana (RS);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000922
 

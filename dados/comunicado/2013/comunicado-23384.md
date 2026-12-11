@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23384"
+id: "bcb:comunicado:23384"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23384"
 titulo: "Comunicado Nº 23.384"
-data_publicacao: "2013-01-18"
+data: "2013-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos de administração no Banco Gmac S.A. e na Gmac Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23384"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos de administração no Banco Gmac S.A. e na Gmac Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23384"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.384
 

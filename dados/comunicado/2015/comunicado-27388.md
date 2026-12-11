@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27388"
+id: "bcb:comunicado:27388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27388"
 titulo: "Comunicado Nº 27.388"
-data_publicacao: "2015-03-06"
+data: "2015-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-06"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.388
 

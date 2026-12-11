@@ -1,15 +1,20 @@
 ---
-id: "circular-2232"
+id: "bcb:circular:2232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2232"
 titulo: "Circular Nº 2.232"
-data_publicacao: "1992-09-29"
+data: "1992-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA REVOGA NORMATIVOS RELACIONADOS A CRUZADOS NOVOS - LEI Nº 8.024, DE 12.04.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-29"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA REVOGA NORMATIVOS RELACIONADOS A CRUZADOS NOVOS - LEI Nº 8.024, DE 12.04.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.232
 

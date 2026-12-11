@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-614"
+id: "bcb:ato-do-presidente:614"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "614"
 titulo: "ATO-PRESI N. 000614"
-data_publicacao: "1997-01-23"
+data: "1997-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 19.07.96, publicado no Diario Oficial da Uniao de 22.07.96, a COOPERATIVA DE CREDITO RURAL DE CAM- POS LTDA. - CREDICAMPOS (CGC n. 39.238.837/0001-09), com sede na ci- dade de Campos (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=614"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-23"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 19.07.96, publicado no Diario Oficial da Uniao de 22.07.96, a COOPERATIVA DE CREDITO RURAL DE CAM- POS LTDA. - CREDICAMPOS (CGC n. 39.238.837/0001-09), com sede na ci- dade de Campos (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=614"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000614
 

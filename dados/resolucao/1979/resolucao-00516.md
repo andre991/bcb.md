@@ -1,15 +1,20 @@
 ---
-id: "resolucao-516"
+id: "bcb:resolucao:516"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "516"
 titulo: "Resolução Nº 516"
-data_publicacao: "1979-02-08"
+data: "1979-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 443, DE 14/09/77 - ISENCAO DO RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES DE CELULAS FOTOELETRICAS - FONEMAT S/A INDUSTRIA PARA TELECOMUNICACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=516"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-02-08"
 ementa: "RESOLUCAO 443, DE 14/09/77 - ISENCAO DO RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES DE CELULAS FOTOELETRICAS - FONEMAT S/A INDUSTRIA PARA TELECOMUNICACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=516"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 516
 

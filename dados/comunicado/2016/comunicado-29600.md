@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29600"
+id: "bcb:comunicado:29600"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29600"
 titulo: "Comunicado N° 29.600"
-data_publicacao: "2016-06-15"
+data: "2016-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Pernambucanas Financiadora S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29600"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Pernambucanas Financiadora S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29600"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.600
 

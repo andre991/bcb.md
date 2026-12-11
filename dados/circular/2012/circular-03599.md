@@ -1,15 +1,20 @@
 ---
-id: "circular-3599"
+id: "bcb:circular:3599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3599"
 titulo: "Circular Nº 3.599"
-data_publicacao: "2012-06-14"
+data: "2012-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine a sistemática de acompanhamento, por parte do Banco Central do Brasil, de informações sobre dívida vencida e vincenda do Fundo de Compensação de Variações Salariais (FCVS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-14"
 ementa: "Redefine a sistemática de acompanhamento, por parte do Banco Central do Brasil, de informações sobre dívida vencida e vincenda do Fundo de Compensação de Variações Salariais (FCVS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.599
 

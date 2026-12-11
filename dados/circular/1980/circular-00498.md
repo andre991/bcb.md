@@ -1,15 +1,20 @@
 ---
-id: "circular-498"
+id: "bcb:circular:498"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "498"
 titulo: "Circular Nº 498"
-data_publicacao: "1980-01-28"
+data: "1980-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITO EM MOEDA ESTRANGEIRA NO BANCO CENTRAL - PAGAMENTO DE JUROS - REGULAMENTACAO - ALTERACAO DA CIRCULAR 349, DE 23/06/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=498"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-28"
 ementa: "DEPOSITO EM MOEDA ESTRANGEIRA NO BANCO CENTRAL - PAGAMENTO DE JUROS - REGULAMENTACAO - ALTERACAO DA CIRCULAR 349, DE 23/06/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=498"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 498
 

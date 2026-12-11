@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2863"
+id: "bcb:comunicado:2863"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2863"
 titulo: "COMUNICADO N. 002863"
-data_publicacao: "1992-06-05"
+data: "1992-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS EM CRUZADOS NOVOS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2863"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-05"
 ementa: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS EM CRUZADOS NOVOS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2863"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002863
 

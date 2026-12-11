@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8695"
+id: "bcb:comunicado:8695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8695"
 titulo: "COMUNICADO N. 008695"
-data_publicacao: "2001-07-31"
+data: "2001-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituicoes financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-31"
 ementa: "Divulga nomes de representantes de instituicoes financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008695
 

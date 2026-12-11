@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22210"
+id: "bcb:comunicado:22210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22210"
 titulo: "Comunicado Nº 22.210"
-data_publicacao: "2012-03-29"
+data: "2012-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Patos de Minas Ltda. - Sicoob Credipatos"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-29"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Patos de Minas Ltda. - Sicoob Credipatos"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.210
 

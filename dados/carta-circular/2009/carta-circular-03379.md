@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3379"
+id: "bcb:carta-circular:3379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3379"
 titulo: "Carta Circular Nº 3.379"
-data_publicacao: "2009-02-16"
+data: "2009-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece modelos de documentos necessários à instrução, pelas administradoras de consórcio, de processos relativos aos assuntos disciplinados pela Circular nº 3.433, de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-16"
 ementa: "Estabelece modelos de documentos necessários à instrução, pelas administradoras de consórcio, de processos relativos aos assuntos disciplinados pela Circular nº 3.433, de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.379
 

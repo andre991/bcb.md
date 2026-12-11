@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3845"
+id: "bcb:resolucao:3845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3845"
 titulo: "Resolução Nº 3.845"
-data_publicacao: "2010-03-23"
+data: "2010-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dá nova redação ao Regulamento Anexo V à Resolução nº 1.289, de 20 de março de 1987."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-23"
 ementa: "Dá nova redação ao Regulamento Anexo V à Resolução nº 1.289, de 20 de março de 1987."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.845
 

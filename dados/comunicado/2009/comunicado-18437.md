@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18437"
+id: "bcb:comunicado:18437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18437"
 titulo: "COMUNICADO N. 018437"
-data_publicacao: "2009-05-11"
+data: "2009-05-11"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-11"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018437
 

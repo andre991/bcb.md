@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7608"
+id: "bcb:comunicado:7608"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7608"
 titulo: "COMUNICADO N. 007608"
-data_publicacao: "2000-06-08"
+data: "2000-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa, ao Ban- co Central do Brasil, das informa- coes de que trata o art 3. da Cir- cular n. 2.977, de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7608"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-08"
 ementa: "Esclarece sobre a remessa, ao Ban- co Central do Brasil, das informa- coes de que trata o art 3. da Cir- cular n. 2.977, de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7608"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007608
 

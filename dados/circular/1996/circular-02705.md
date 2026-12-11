@@ -1,15 +1,20 @@
 ---
-id: "circular-2705"
+id: "bcb:circular:2705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2705"
 titulo: "Circular Nº 2.705"
-data_publicacao: "1996-07-10"
+data: "1996-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial TR e da Taxa Básica Financeira - TBF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-10"
 ementa: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial TR e da Taxa Básica Financeira - TBF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.705
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2650"
+id: "bcb:carta-circular:2650"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2650"
 titulo: "Carta Circular Nº 2.650"
-data_publicacao: "1996-05-24"
+data: "1996-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, no COSIF, titulos contabeis para registro de programas especiais do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2650"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-24"
 ementa: "Cria, no COSIF, titulos contabeis para registro de programas especiais do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2650"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.650
 

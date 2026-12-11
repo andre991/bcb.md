@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31262"
+id: "bcb:comunicado:31262"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31262"
 titulo: "Comunicado N° 31.262"
-data_publicacao: "2017-10-04"
+data: "2017-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Manual de Redes do SFN"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31262"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-04"
 ementa: "Comunica publicação de nova versão do Manual de Redes do SFN"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31262"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.262
 

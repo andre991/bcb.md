@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-524"
+id: "bcb:ato-do-presidente:524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "524"
 titulo: "ATO-PRESI N. 000524"
-data_publicacao: "1996-05-14"
+data: "1996-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. RONALDO PINHEIRO DIAS das funcoes de liquidante das empresas BANCO DE CREDITO COMERCIAL S.A. (CGC n. 60.633.294/0001-10), COROA ADMINISTRACAO E PARTICIPACOES LTDA. (CGC n. 30.262.042/0001-61) e COROA S.A. DISTRIBUIDORA DE TITU- LOS E VALORES MOBILIARIOS (CGC n. 33.860.925/0001-61), todas em li- quidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-14"
 ementa: "I - dispensar o Sr. RONALDO PINHEIRO DIAS das funcoes de liquidante das empresas BANCO DE CREDITO COMERCIAL S.A. (CGC n. 60.633.294/0001-10), COROA ADMINISTRACAO E PARTICIPACOES LTDA. (CGC n. 30.262.042/0001-61) e COROA S.A. DISTRIBUIDORA DE TITU- LOS E VALORES MOBILIARIOS (CGC n. 33.860.925/0001-61), todas em li- quidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000524
 

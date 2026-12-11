@@ -1,15 +1,20 @@
 ---
-id: "circular-2126"
+id: "bcb:circular:2126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2126"
 titulo: "Circular Nº 2.126"
-data_publicacao: "1992-01-24"
+data: "1992-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O PERCENTUAL DE DIRECIONAMENTO DE QUE TRATA O ART. 2º DA RESOLUÇÃO Nº 1.745, DE 30.08.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-24"
 ementa: "ALTERA O PERCENTUAL DE DIRECIONAMENTO DE QUE TRATA O ART. 2º DA RESOLUÇÃO Nº 1.745, DE 30.08.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.126
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22687"
+id: "bcb:comunicado:22687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22687"
 titulo: "Comunicado Nº 22.687"
-data_publicacao: "2012-07-03"
+data: "2012-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão de Associados da Região dos Vales de Goiás - Sicredi Vale GO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-03"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão de Associados da Região dos Vales de Goiás - Sicredi Vale GO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.687
 

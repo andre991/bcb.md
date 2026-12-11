@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2340"
+id: "bcb:carta-circular:2340"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2340"
 titulo: "Carta Circular Nº 2.340"
-data_publicacao: "1992-12-10"
+data: "1992-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ALTERACAO NO VALOR LIMITE DOS CHEQUES TROCADOS NAS SESSOES ESPECIFICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2340"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-10"
 ementa: "DIVULGA ALTERACAO NO VALOR LIMITE DOS CHEQUES TROCADOS NAS SESSOES ESPECIFICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2340"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.340
 

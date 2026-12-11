@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2081"
+id: "bcb:carta-circular:2081"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2081"
 titulo: "Carta Circular Nº 2.081"
-data_publicacao: "1990-05-03"
+data: "1990-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga atualização do Plano Contábil das Instituições do Sistema Financeiro Nacional - COSIF e do documento Carteira de Câmbio - Normas Contábeis - COCAM."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2081"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-03"
 ementa: "Divulga atualização do Plano Contábil das Instituições do Sistema Financeiro Nacional - COSIF e do documento Carteira de Câmbio - Normas Contábeis - COCAM."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2081"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.081
 

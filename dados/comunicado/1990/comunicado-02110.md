@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2110"
+id: "bcb:comunicado:2110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2110"
 titulo: "COMUNICADO N. 002110"
-data_publicacao: "1990-05-31"
+data: "1990-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A SUSPENSAO DO IMPEDIMENTO PA- RA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL, NA FORMA DO MCR 1-7-10 E MCA 1-4-12."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-31"
 ementa: "COMUNICA A SUSPENSAO DO IMPEDIMENTO PA- RA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL, NA FORMA DO MCR 1-7-10 E MCA 1-4-12."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002110
 

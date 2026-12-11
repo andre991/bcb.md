@@ -1,15 +1,20 @@
 ---
-id: "circular-3802"
+id: "bcb:circular:3802"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3802"
 titulo: "Circular N° 3.802"
-data_publicacao: "2016-07-12"
+data: "2016-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Comitê de Política Monetária (Copom), anexo à Circular nº 3.593, de 16 de maio de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3802"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-12"
 ementa: "Altera o Regulamento do Comitê de Política Monetária (Copom), anexo à Circular nº 3.593, de 16 de maio de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3802"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.802
 

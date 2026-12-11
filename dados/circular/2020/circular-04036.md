@@ -1,15 +1,20 @@
 ---
-id: "circular-4036"
+id: "bcb:circular:4036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4036"
 titulo: "Circular N° 4.036"
-data_publicacao: "2020-07-15"
+data: "2020-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o exercício da atividade de escrituração de Cédula de Crédito Bancário e de Cédula de Crédito Rural por instituições financeiras e altera a Circular nº 3.616, de 30 de novembro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-15"
 ementa: "Dispõe sobre o exercício da atividade de escrituração de Cédula de Crédito Bancário e de Cédula de Crédito Rural por instituições financeiras e altera a Circular nº 3.616, de 30 de novembro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.036
 

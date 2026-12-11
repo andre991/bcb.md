@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-509"
+id: "bcb:ato-do-presidente:509"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "509"
 titulo: "ATO-PRESI N. 000509"
-data_publicacao: "1996-04-17"
+data: "1996-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. SILVIO GOMES DA SILVA da Comissao que procede a INQUERITO no BANCO DRACMA S.A. (CGC n. 17.348.152/0001-82), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=509"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-17"
 ementa: "I - dispensar o Sr. SILVIO GOMES DA SILVA da Comissao que procede a INQUERITO no BANCO DRACMA S.A. (CGC n. 17.348.152/0001-82), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=509"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000509
 

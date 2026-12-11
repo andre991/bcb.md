@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3397"
+id: "bcb:carta-circular:3397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3397"
 titulo: "Carta Circular Nº 3.397"
-data_publicacao: "2009-05-04"
+data: "2009-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o registro de depósitos de instituições do sistema financeiro no Cosif."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-04"
 ementa: "Altera o registro de depósitos de instituições do sistema financeiro no Cosif."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.397
 

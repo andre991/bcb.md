@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4854"
+id: "bcb:comunicado:4854"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4854"
 titulo: "COMUNICADO N. 004854"
-data_publicacao: "1995-10-27"
+data: "1995-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o fator de remu- neracao das contas \"Depo- sitos Especiais Remunera- dos - DER\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4854"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-27"
 ementa: "Divulga o fator de remu- neracao das contas \"Depo- sitos Especiais Remunera- dos - DER\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4854"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004854
 

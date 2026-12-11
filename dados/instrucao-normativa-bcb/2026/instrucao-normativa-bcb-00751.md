@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-751"
+id: "bcb:instrucao-normativa-bcb:751"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "751"
 titulo: "Instrução Normativa BCB N° 751"
-data_publicacao: "2026-06-24"
+data: "2026-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as rubricas contábeis do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil – Cosif, utilizadas como base de cálculo das contribuições ordinárias, especiais e adicionais das instituições associadas ao Fundo Garantidor de Créditos – FGC e do montante a ser alocado em títulos públicos federais – MATPF."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=751"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-24"
 ementa: "Divulga as rubricas contábeis do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil – Cosif, utilizadas como base de cálculo das contribuições ordinárias, especiais e adicionais das instituições associadas ao Fundo Garantidor de Créditos – FGC e do montante a ser alocado em títulos públicos federais – MATPF."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=751"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 751
 

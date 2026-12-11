@@ -1,15 +1,20 @@
 ---
-id: "circular-2580"
+id: "bcb:circular:2580"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2580"
 titulo: "Circular Nº 2.580"
-data_publicacao: "1995-06-07"
+data: "1995-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine as regras para o recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas pignoratícias de debêntures e títulos de emissão própria."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2580"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-07"
 ementa: "Redefine as regras para o recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas pignoratícias de debêntures e títulos de emissão própria."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2580"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.580
 

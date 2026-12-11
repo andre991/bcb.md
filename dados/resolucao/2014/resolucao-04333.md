@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4333"
+id: "bcb:resolucao:4333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4333"
 titulo: "Resolução Nº 4.333"
-data_publicacao: "2014-05-26"
+data: "2014-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do art. 9º-B da Resolução nº 2.827, de 30 de março de 2001, com vistas a alterar o limite para contratação de operações de crédito para ações de saneamento inseridos no Programa de Aceleração do Crescimento (PAC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-26"
 ementa: "Altera a redação do art. 9º-B da Resolução nº 2.827, de 30 de março de 2001, com vistas a alterar o limite para contratação de operações de crédito para ações de saneamento inseridos no Programa de Aceleração do Crescimento (PAC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.333
 

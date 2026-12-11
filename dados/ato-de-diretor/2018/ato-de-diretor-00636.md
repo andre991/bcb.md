@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-636"
+id: "bcb:ato-de-diretor:636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "636"
 titulo: "Ato de Diretor N° 636"
-data_publicacao: "2018-07-17"
+data: "2018-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-17"
 ementa: "Prorroga o prazo para conclusão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 636
 

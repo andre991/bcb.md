@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3928"
+id: "bcb:carta-circular:3928"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3928"
 titulo: "Carta Circular N° 3.928"
-data_publicacao: "2019-01-14"
+data: "2019-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação dos tipos de cliente no Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3928"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-01-14"
 ementa: "Divulga relação dos tipos de cliente no Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3928"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.928
 

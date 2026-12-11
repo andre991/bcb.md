@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2930"
+id: "bcb:comunicado:2930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2930"
 titulo: "COMUNICADO N. 002930"
-data_publicacao: "1992-07-15"
+data: "1992-07-15"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-15"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002930
 

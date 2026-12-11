@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3990"
+id: "bcb:carta-circular:3990"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3990"
 titulo: "Carta Circular N° 3.990"
-data_publicacao: "2019-12-10"
+data: "2019-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Manual de Utilização do sistema de Controle de Remessa de Documentos (CRD), de que trata a Carta Circular nº 3.644, de 28 de março de 2014, para contemplar o novo procedimento de tratamento de qualidade das informações prestadas pelas Entidades Supervisionadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3990"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-10"
 ementa: "Altera o Manual de Utilização do sistema de Controle de Remessa de Documentos (CRD), de que trata a Carta Circular nº 3.644, de 28 de março de 2014, para contemplar o novo procedimento de tratamento de qualidade das informações prestadas pelas Entidades Supervisionadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3990"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.990
 

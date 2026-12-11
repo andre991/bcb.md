@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4986"
+id: "bcb:resolucao-cmn:4986"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4986"
 titulo: "Resolução CMN N° 4.986"
-data_publicacao: "2022-02-17"
+data: "2022-02-17"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera e consolida as normas que dispõem sobre a forma de aplicação das disponibilidades oriundas de receitas próprias das empresas públicas e das sociedades de economia mista integrantes da Administração Federal Indireta."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4986"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-17"
 ementa: "Altera e consolida as normas que dispõem sobre a forma de aplicação das disponibilidades oriundas de receitas próprias das empresas públicas e das sociedades de economia mista integrantes da Administração Federal Indireta."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4986"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.986
 

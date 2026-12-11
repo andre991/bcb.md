@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30375"
+id: "bcb:comunicado:30375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30375"
 titulo: "Comunicado N° 30.375"
-data_publicacao: "2017-01-30"
+data: "2017-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Renascença Distribuidora de Títulos e Valores Mobiliários LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Renascença Distribuidora de Títulos e Valores Mobiliários LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.375
 

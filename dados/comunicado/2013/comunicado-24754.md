@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24754"
+id: "bcb:comunicado:24754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24754"
 titulo: "Comunicado Nº 24.754"
-data_publicacao: "2013-10-31"
+data: "2013-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de novembro de 2013"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-31"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de novembro de 2013"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.754
 

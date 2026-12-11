@@ -1,15 +1,20 @@
 ---
-id: "circular-2561"
+id: "bcb:circular:2561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2561"
 titulo: "Circular Nº 2.561"
-data_publicacao: "1995-04-20"
+data: "1995-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para o pagamento de importações brasileiras com prazo de até 360 dias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-20"
 ementa: "Estabelece condições para o pagamento de importações brasileiras com prazo de até 360 dias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.561
 

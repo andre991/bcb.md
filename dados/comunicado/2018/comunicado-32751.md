@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32751"
+id: "bcb:comunicado:32751"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32751"
 titulo: "Comunicado N° 32.751"
-data_publicacao: "2018-11-07"
+data: "2018-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Lecca Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32751"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Lecca Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32751"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.751
 

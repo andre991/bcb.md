@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5237"
+id: "bcb:resolucao-cmn:5237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5237"
 titulo: "Resolução CMN N° 5.237"
-data_publicacao: "2025-07-24"
+data: "2025-07-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a constituição, a organização e o funcionamento das sociedades de crédito, financiamento e investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-24"
 ementa: "Dispõe sobre a constituição, a organização e o funcionamento das sociedades de crédito, financiamento e investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.237
 

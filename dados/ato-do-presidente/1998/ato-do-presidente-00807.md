@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-807"
+id: "bcb:ato-do-presidente:807"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "807"
 titulo: "ATO-PRESI N. 000807"
-data_publicacao: "1998-05-15"
+data: "1998-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao ex- trajudicial da BMD S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIA- RIOS (CGC n. 62.225.826/0001-06), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=807"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-15"
 ementa: "I - decretar, por extensao, a liquidacao ex- trajudicial da BMD S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIA- RIOS (CGC n. 62.225.826/0001-06), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=807"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000807
 

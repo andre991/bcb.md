@@ -1,15 +1,20 @@
 ---
-id: "circular-776"
+id: "bcb:circular:776"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "776"
 titulo: "Circular Nº 776"
-data_publicacao: "1983-05-25"
+data: "1983-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "PERDAS DE PRODUCAO AGRICOLA E PECUARIA MOTIVADA POR CHUVAS E INUNDACOES NO RIO GRANDE DO SUL (RS), PARANA (PR) E SANTA CATARINA (SC) - MEDIDAS DE AMPARO CREDITICIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=776"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-05-25"
 ementa: "PERDAS DE PRODUCAO AGRICOLA E PECUARIA MOTIVADA POR CHUVAS E INUNDACOES NO RIO GRANDE DO SUL (RS), PARANA (PR) E SANTA CATARINA (SC) - MEDIDAS DE AMPARO CREDITICIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=776"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 776
 

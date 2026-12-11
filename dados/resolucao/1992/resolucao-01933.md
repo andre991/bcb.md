@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1933"
+id: "bcb:resolucao:1933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1933"
 titulo: "Resolução Nº 1.933"
-data_publicacao: "1992-07-30"
+data: "1992-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A FORMA DE ATUALIZAÇÃO DOS LIMITES MÍNIMOS DE CAPITAL REALIZADO E PATRIMÔNIO LÍQUIDO FIXADOS NA REGULAMENTAÇÃO EM VIGOR PARA AS INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-30"
 ementa: "DISPÕE SOBRE A FORMA DE ATUALIZAÇÃO DOS LIMITES MÍNIMOS DE CAPITAL REALIZADO E PATRIMÔNIO LÍQUIDO FIXADOS NA REGULAMENTAÇÃO EM VIGOR PARA AS INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.933
 

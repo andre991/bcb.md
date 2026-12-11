@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38746"
+id: "bcb:comunicado:38746"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38746"
 titulo: "Comunicado N° 38.746"
-data_publicacao: "2022-06-08"
+data: "2022-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38746"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-08"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38746"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.746
 

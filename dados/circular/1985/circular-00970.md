@@ -1,15 +1,20 @@
 ---
-id: "circular-970"
+id: "bcb:circular:970"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "970"
 titulo: "Circular Nº 970"
-data_publicacao: "1985-11-21"
+data: "1985-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE TRANSFERENCIA DE CREDITOS EM GERAL - TRANSFERENCIA POR MEIO DE DOCUMENTO DE CREDITO (DOC) - REAVALIACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=970"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-11-21"
 ementa: "SERVICO DE TRANSFERENCIA DE CREDITOS EM GERAL - TRANSFERENCIA POR MEIO DE DOCUMENTO DE CREDITO (DOC) - REAVALIACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=970"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 970
 

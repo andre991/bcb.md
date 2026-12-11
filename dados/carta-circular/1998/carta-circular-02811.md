@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2811"
+id: "bcb:carta-circular:2811"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2811"
 titulo: "Carta Circular Nº 2.811"
-data_publicacao: "1998-08-24"
+data: "1998-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS PARA A INCLUSAO NO REGISTRO DECLARATORIO ELETRONICO - RDE, MODULO REGISTRO DE OPERACOES FINANCEIRAS, DE OPERACOES DE IMPORTACAO CUJO INGRESSO DE BENS NO PAIS TENHA SIDO REALIZADO COM A EMISSAO DE DECLARACAO DE IMP0RTACAO - DI PAPEL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2811"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-24"
 ementa: "ESTABELECE PROCEDIMENTOS PARA A INCLUSAO NO REGISTRO DECLARATORIO ELETRONICO - RDE, MODULO REGISTRO DE OPERACOES FINANCEIRAS, DE OPERACOES DE IMPORTACAO CUJO INGRESSO DE BENS NO PAIS TENHA SIDO REALIZADO COM A EMISSAO DE DECLARACAO DE IMP0RTACAO - DI PAPEL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2811"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.811
 

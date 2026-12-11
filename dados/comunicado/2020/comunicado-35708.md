@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35708"
+id: "bcb:comunicado:35708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35708"
 titulo: "Comunicado N° 35.708"
-data_publicacao: "2020-05-22"
+data: "2020-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-22"
 ementa: "Prorroga o prazo para conclusão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.708
 

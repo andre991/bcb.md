@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2497"
+id: "bcb:carta-circular:2497"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2497"
 titulo: "Carta Circular Nº 2.497"
-data_publicacao: "1994-09-12"
+data: "1994-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novo Demonstrativo do Saldo Exigivel - Depositos a Prazo de que tratam as Circulares n. 2.447, de 13.07.94, n. 2.474, de 31.08.94 e n. 2.477, de 09.09.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2497"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-12"
 ementa: "Divulga novo Demonstrativo do Saldo Exigivel - Depositos a Prazo de que tratam as Circulares n. 2.447, de 13.07.94, n. 2.474, de 31.08.94 e n. 2.477, de 09.09.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2497"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.497
 

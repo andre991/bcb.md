@@ -1,15 +1,20 @@
 ---
-id: "circular-1624"
+id: "bcb:circular:1624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1624"
 titulo: "Circular Nº 1.624"
-data_publicacao: "1990-03-26"
+data: "1990-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - MEDIDA PROVISORIA 168, DE 15/03/90 - RELACIONAMENTO EM CRUZADOS NOVOS DA INSTITUICAO FINANCEIRA COM O BANCO CENTRAL - PROCEDIMENTOS CONTABEIS. RESERVA COMPULSORIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-26"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - MEDIDA PROVISORIA 168, DE 15/03/90 - RELACIONAMENTO EM CRUZADOS NOVOS DA INSTITUICAO FINANCEIRA COM O BANCO CENTRAL - PROCEDIMENTOS CONTABEIS. RESERVA COMPULSORIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.624
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-98"
+id: "bcb:resolucao:98"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "98"
 titulo: "Resolução Nº 98"
-data_publicacao: "1968-08-24"
+data: "1968-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "VENDA DE CAMBIO PARA ATENDER A DESPESAS PESSOAIS DE VIAJANTES - NORMAS PARA IMPLANTACAO DA SISTEMATICA DE REAJUSTE DA TAXA CAMBIAL - OS BANCOS DEVERAO ANOTAR NOS PASSAPORTES, OU DOCUMENTOS QUE OS SUBSTITUAM, O VALOR E A DATA DA OPERACAO PARA EFEITO DO LIMITE INSTITUIDO PELA RESOLUCAO 84, DE 03/01/68."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=98"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-08-24"
 ementa: "VENDA DE CAMBIO PARA ATENDER A DESPESAS PESSOAIS DE VIAJANTES - NORMAS PARA IMPLANTACAO DA SISTEMATICA DE REAJUSTE DA TAXA CAMBIAL - OS BANCOS DEVERAO ANOTAR NOS PASSAPORTES, OU DOCUMENTOS QUE OS SUBSTITUAM, O VALOR E A DATA DA OPERACAO PARA EFEITO DO LIMITE INSTITUIDO PELA RESOLUCAO 84, DE 03/01/68."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=98"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 98
 

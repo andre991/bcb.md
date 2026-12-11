@@ -1,15 +1,20 @@
 ---
-id: "circular-4016"
+id: "bcb:circular:4016"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4016"
 titulo: "Circular N° 4.016"
-data_publicacao: "2020-05-04"
+data: "2020-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a atividade de escrituração de duplicata escritural, sobre o sistema eletrônico de escrituração gerido por entidade autorizada a exercer essa atividade e sobre o registro ou o depósito centralizado e a negociação desses títulos de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4016"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-04"
 ementa: "Dispõe sobre a atividade de escrituração de duplicata escritural, sobre o sistema eletrônico de escrituração gerido por entidade autorizada a exercer essa atividade e sobre o registro ou o depósito centralizado e a negociação desses títulos de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4016"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.016
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25719"
+id: "bcb:comunicado:25719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25719"
 titulo: "Comunicado Nº 25.719"
-data_publicacao: "2014-04-28"
+data: "2014-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Martinho Campos Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Martinho Campos Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.719
 

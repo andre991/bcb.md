@@ -1,15 +1,20 @@
 ---
-id: "circular-362"
+id: "bcb:circular:362"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "362"
 titulo: "Circular Nº 362"
-data_publicacao: "1978-01-10"
+data: "1978-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "PADRONIZACAO DA CONTABILIDADE DOS ESTABELECIMENTOS BANCARIOS - INSTITUICAO DA CONTA \"RECEBIMENTOS POR CONTA DO FUNDO DE PREVIDENCIA E ASSISTENCIA SOCIAL (FPAS)\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=362"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-01-10"
 ementa: "PADRONIZACAO DA CONTABILIDADE DOS ESTABELECIMENTOS BANCARIOS - INSTITUICAO DA CONTA \"RECEBIMENTOS POR CONTA DO FUNDO DE PREVIDENCIA E ASSISTENCIA SOCIAL (FPAS)\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=362"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 362
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-94"
+id: "bcb:instrucao-normativa-bcb:94"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "94"
 titulo: "Instrução Normativa BCB N° 94"
-data_publicacao: "2021-04-08"
+data: "2021-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os procedimentos para remessa de informações sobre cotistas de fundos de investimento, de que trata a Resolução BCB nº 38, de 11 de novembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=94"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-08"
 ementa: "Consolida os procedimentos para remessa de informações sobre cotistas de fundos de investimento, de que trata a Resolução BCB nº 38, de 11 de novembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=94"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 94
 

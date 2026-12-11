@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24691"
+id: "bcb:comunicado:24691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24691"
 titulo: "Comunicado Nº 24.691"
-data_publicacao: "2013-10-21"
+data: "2013-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado de Sergipe S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-21"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado de Sergipe S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.691
 

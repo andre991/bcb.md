@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29202"
+id: "bcb:comunicado:29202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29202"
 titulo: "Comunicado N° 29.202"
-data_publicacao: "2016-03-09"
+data: "2016-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-09"
 ementa: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.202
 

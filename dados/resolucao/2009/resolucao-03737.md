@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3737"
+id: "bcb:resolucao:3737"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3737"
 titulo: "Resolução Nº 3.737"
-data_publicacao: "2009-06-22"
+data: "2009-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes no Programa de Geração de Emprego e Renda Rural (Proger Rural)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3737"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-22"
 ementa: "Dispõe sobre ajustes no Programa de Geração de Emprego e Renda Rural (Proger Rural)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3737"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.737
 

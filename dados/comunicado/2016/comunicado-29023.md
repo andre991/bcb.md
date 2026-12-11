@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29023"
+id: "bcb:comunicado:29023"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29023"
 titulo: "Comunicado N° 29.023"
-data_publicacao: "2016-01-20"
+data: "2016-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da na Cooperativa de Crédito de Livre Admissão de Campina Verde Ltda. SICOOB CREDICAMPINA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29023"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da na Cooperativa de Crédito de Livre Admissão de Campina Verde Ltda. SICOOB CREDICAMPINA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29023"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.023
 

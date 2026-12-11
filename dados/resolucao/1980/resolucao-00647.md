@@ -1,15 +1,20 @@
 ---
-id: "resolucao-647"
+id: "bcb:resolucao:647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "647"
 titulo: "Resolução Nº 647"
-data_publicacao: "1980-10-22"
+data: "1980-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - SUSPENSAO RELATIVA A OPERACOES DE CAMBIO FECHADAS PARA PAGAMENTO DE IMPORTACAO DE BATATAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-10-22"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - SUSPENSAO RELATIVA A OPERACOES DE CAMBIO FECHADAS PARA PAGAMENTO DE IMPORTACAO DE BATATAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 647
 

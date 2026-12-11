@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35497"
+id: "bcb:comunicado:35497"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35497"
 titulo: "Comunicado N° 35.497"
-data_publicacao: "2020-04-09"
+data: "2020-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Sofisa S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35497"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-09"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Sofisa S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35497"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.497
 

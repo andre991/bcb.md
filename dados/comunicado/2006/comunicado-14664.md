@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14664"
+id: "bcb:comunicado:14664"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14664"
 titulo: "COMUNICADO N. 014664"
-data_publicacao: "2006-07-07"
+data: "2006-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, em consonância com o disposto no parágrafo único do artigo 32 do Regulamento Anexo à Resolução 3.321, de 30 de setembro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14664"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-07-07"
 ementa: "Divulga intenção de cancelar autorização de funcionamento de cooperativa de crédito, em consonância com o disposto no parágrafo único do artigo 32 do Regulamento Anexo à Resolução 3.321, de 30 de setembro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14664"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014664
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21384"
+id: "bcb:comunicado:21384"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21384"
 titulo: "COMUNICADO N. 021384"
-data_publicacao: "2011-08-18"
+data: "2011-08-18"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21384"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-18"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21384"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021384
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3473"
+id: "bcb:carta-circular:3473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3473"
 titulo: "Carta Circular Nº 3.473"
-data_publicacao: "2010-12-13"
+data: "2010-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para o registro de operações de crédito contratadas ao amparo do art. 9º-U da Resolução nº 2.827, de 30 de março de 2001, incluído pela Resolução nº 3.907, de 30 de setembro de 2010, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-13"
 ementa: "Divulga instruções para o registro de operações de crédito contratadas ao amparo do art. 9º-U da Resolução nº 2.827, de 30 de março de 2001, incluído pela Resolução nº 3.907, de 30 de setembro de 2010, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.473
 

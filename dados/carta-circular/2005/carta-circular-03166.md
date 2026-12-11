@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3166"
+id: "bcb:carta-circular:3166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3166"
 titulo: "Carta Circular Nº 3.166"
-data_publicacao: "2005-02-22"
+data: "2005-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o modelo do documento Informações Financeiras Trimestrais - IFT."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-22"
 ementa: "Altera o modelo do documento Informações Financeiras Trimestrais - IFT."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.166
 

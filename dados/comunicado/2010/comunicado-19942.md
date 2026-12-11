@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19942"
+id: "bcb:comunicado:19942"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19942"
 titulo: "COMUNICADO N. 019942"
-data_publicacao: "2010-07-22"
+data: "2010-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 22 de julho de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19942"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-22"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 22 de julho de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19942"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019942
 

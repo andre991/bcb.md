@@ -1,15 +1,20 @@
 ---
-id: "circular-702"
+id: "bcb:circular:702"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "702"
 titulo: "Circular Nº 702"
-data_publicacao: "1982-06-16"
+data: "1982-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece que a alíquota zero fixada na Resolução nº 732/1982, para operações de Empréstimos do Governo Federal, relativos a soja e seus derivados, se aplica a partir de 30/04/82, nas bases de cálculo e condições que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=702"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-16"
 ementa: "Esclarece que a alíquota zero fixada na Resolução nº 732/1982, para operações de Empréstimos do Governo Federal, relativos a soja e seus derivados, se aplica a partir de 30/04/82, nas bases de cálculo e condições que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=702"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 702
 

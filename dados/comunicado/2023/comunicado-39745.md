@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39745"
+id: "bcb:comunicado:39745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39745"
 titulo: "Comunicado N° 39.745"
-data_publicacao: "2023-01-31"
+data: "2023-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 28, 29 e 30 de janeiro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-31"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 28, 29 e 30 de janeiro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.745
 

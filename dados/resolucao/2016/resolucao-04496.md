@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4496"
+id: "bcb:resolucao:4496"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4496"
 titulo: "Resolução N° 4.496"
-data_publicacao: "2016-05-31"
+data: "2016-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera datas de vigência e valores referentes à obrigatoriedade de informação das coordenadas geodésicas de empreendimento financiado por operações de crédito rural no Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4496"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-31"
 ementa: "Altera datas de vigência e valores referentes à obrigatoriedade de informação das coordenadas geodésicas de empreendimento financiado por operações de crédito rural no Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4496"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.496
 

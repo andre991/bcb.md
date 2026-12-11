@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42612"
+id: "bcb:comunicado:42612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42612"
 titulo: "Comunicado N° 42.612"
-data_publicacao: "2024-12-23"
+data: "2024-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 20 de dezembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-23"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 20 de dezembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.612
 

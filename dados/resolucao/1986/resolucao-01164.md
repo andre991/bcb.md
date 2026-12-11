@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1164"
+id: "bcb:resolucao:1164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1164"
 titulo: "Resolução Nº 1.164"
-data_publicacao: "1986-07-24"
+data: "1986-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO DA ALIQUOTA PARA ZERO NA LIQUIDACAO DAS OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE ADITIVOS, VITAMINAS E MATERIAS-PRIMAS DESTINADAS A FABRICACAO DE ALIMENTOS PARA ANIMAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-24"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO DA ALIQUOTA PARA ZERO NA LIQUIDACAO DAS OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE ADITIVOS, VITAMINAS E MATERIAS-PRIMAS DESTINADAS A FABRICACAO DE ALIMENTOS PARA ANIMAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.164
 

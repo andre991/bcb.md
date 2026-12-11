@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3010"
+id: "bcb:carta-circular:3010"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3010"
 titulo: "Carta Circular Nº 3.010"
-data_publicacao: "2002-04-19"
+data: "2002-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece procedimentos para operação de participante em regime de contingência no âmbito do novo Sistema de Pagamentos Brasileiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3010"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-19"
 ementa: "Esclarece procedimentos para operação de participante em regime de contingência no âmbito do novo Sistema de Pagamentos Brasileiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3010"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.010
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-918"
+id: "bcb:circular:918"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "918"
 titulo: "Circular Nº 918"
-data_publicacao: "1985-02-27"
+data: "1985-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "INSTRUCOES SOBRE O USO DE CHANCELA MECANICA EM DUPLICATAS PREVISTO PELA LEI 6304, DE 16/12/75 - COMUNICA QUE AS INSTITUICOES FINANCEIRAS ESTAO AUTORIZADAS A ACOLHER, EM SUAS OPERACOES, DUPLICATAS EM QUE A EMISSAO E O ENDOSSO PASSADO PELO EMITENTE SEJAM EFETUADOS MEDIANTE AUTENTICACAO MECANICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=918"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-02-27"
 ementa: "INSTRUCOES SOBRE O USO DE CHANCELA MECANICA EM DUPLICATAS PREVISTO PELA LEI 6304, DE 16/12/75 - COMUNICA QUE AS INSTITUICOES FINANCEIRAS ESTAO AUTORIZADAS A ACOLHER, EM SUAS OPERACOES, DUPLICATAS EM QUE A EMISSAO E O ENDOSSO PASSADO PELO EMITENTE SEJAM EFETUADOS MEDIANTE AUTENTICACAO MECANICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=918"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 918
 

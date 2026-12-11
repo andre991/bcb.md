@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12144"
+id: "bcb:comunicado:12144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12144"
 titulo: "COMUNICADO N. 012144"
-data_publicacao: "2004-05-12"
+data: "2004-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de operação com as instituições credenciadas a operar com o Demab."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-12"
 ementa: "Divulga a realização de operação com as instituições credenciadas a operar com o Demab."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012144
 

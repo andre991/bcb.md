@@ -1,15 +1,20 @@
 ---
-id: "circular-3972"
+id: "bcb:circular:3972"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3972"
 titulo: "Circular N° 3.972"
-data_publicacao: "2019-12-12"
+data: "2019-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.929, de 13 de fevereiro de 2019, que dispõe sobre a apuração da base de cálculo e sobre o recolhimento das contribuições das instituições associadas ao Fundo Garantidor de Créditos (FGC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3972"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-12"
 ementa: "Altera a Circular nº 3.929, de 13 de fevereiro de 2019, que dispõe sobre a apuração da base de cálculo e sobre o recolhimento das contribuições das instituições associadas ao Fundo Garantidor de Créditos (FGC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3972"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.972
 

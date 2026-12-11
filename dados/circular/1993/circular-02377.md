@@ -1,15 +1,20 @@
 ---
-id: "circular-2377"
+id: "bcb:circular:2377"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2377"
 titulo: "Circular Nº 2.377"
-data_publicacao: "1993-11-10"
+data: "1993-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2377"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-10"
 ementa: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2377"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.377
 

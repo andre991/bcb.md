@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28777"
+id: "bcb:comunicado:28777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28777"
 titulo: "Comunicado N° 28.777"
-data_publicacao: "2015-11-24"
+data: "2015-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito e Investimento de Livre Admissão de Associados da Região das Flores, das Águas e dos Ventos SP Sicredi Força dos Ventos SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-24"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito e Investimento de Livre Admissão de Associados da Região das Flores, das Águas e dos Ventos SP Sicredi Força dos Ventos SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.777
 

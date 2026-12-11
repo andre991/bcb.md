@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21186"
+id: "bcb:comunicado:21186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21186"
 titulo: "COMUNICADO N. 021186"
-data_publicacao: "2011-06-20"
+data: "2011-06-20"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-20"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021186
 

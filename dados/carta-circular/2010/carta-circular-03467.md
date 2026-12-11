@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3467"
+id: "bcb:carta-circular:3467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3467"
 titulo: "Carta Circular Nº 3.467"
-data_publicacao: "2010-08-26"
+data: "2010-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os testes integrados do novo Cadastro do Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-26"
 ementa: "Dispõe sobre os testes integrados do novo Cadastro do Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.467
 

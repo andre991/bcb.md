@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9586"
+id: "bcb:comunicado:9586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9586"
 titulo: "COMUNICADO N. 009586"
-data_publicacao: "2002-06-06"
+data: "2002-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração do horário das reuniões do Copom, das quartas- feiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-06"
 ementa: "Comunica alteração do horário das reuniões do Copom, das quartas- feiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009586
 

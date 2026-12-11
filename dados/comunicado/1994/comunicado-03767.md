@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3767"
+id: "bcb:comunicado:3767"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3767"
 titulo: "COMUNICADO N. 003767"
-data_publicacao: "1994-03-11"
+data: "1994-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa o valor da Unidade de Referencia Rural e Agroindustrial (UREF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3767"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-11"
 ementa: "Fixa o valor da Unidade de Referencia Rural e Agroindustrial (UREF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3767"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003767
 

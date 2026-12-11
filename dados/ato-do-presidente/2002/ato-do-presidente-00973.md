@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-973"
+id: "bcb:ato-do-presidente:973"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "973"
 titulo: "ATO-PRESI N. 000973"
-data_publicacao: "2002-07-09"
+data: "2002-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 877, de 29.10.99, publicado no Diário Oficial da União de 01.11.99, o BANCO MARTINELLI S.A. (CNPJ 61.083.697/0001-04), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=973"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-09"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 877, de 29.10.99, publicado no Diário Oficial da União de 01.11.99, o BANCO MARTINELLI S.A. (CNPJ 61.083.697/0001-04), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=973"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000973
 

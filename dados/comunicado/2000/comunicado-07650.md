@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7650"
+id: "bcb:comunicado:7650"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7650"
 titulo: "COMUNICADO N. 007650"
-data_publicacao: "2000-06-26"
+data: "2000-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na CCF Brasil Corretora de Titulos e Valores Mobiliarios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7650"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-26"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na CCF Brasil Corretora de Titulos e Valores Mobiliarios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7650"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007650
 

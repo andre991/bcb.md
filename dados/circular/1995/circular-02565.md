@@ -1,15 +1,20 @@
 ---
-id: "circular-2565"
+id: "bcb:circular:2565"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2565"
 titulo: "Circular Nº 2.565"
-data_publicacao: "1995-04-28"
+data: "1995-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Mercado de Câmbio de Taxas Flutuantes - Atualização nº 39."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2565"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-28"
 ementa: "Mercado de Câmbio de Taxas Flutuantes - Atualização nº 39."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2565"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.565
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40513"
+id: "bcb:comunicado:40513"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40513"
 titulo: "Comunicado N° 40.513"
-data_publicacao: "2023-08-09"
+data: "2023-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 8 de agosto de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40513"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-09"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 8 de agosto de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40513"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.513
 

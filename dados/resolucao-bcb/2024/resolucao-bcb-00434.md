@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-434"
+id: "bcb:resolucao-bcb:434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "434"
 titulo: "Resolução BCB N° 434"
-data_publicacao: "2024-11-21"
+data: "2024-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 198, de 11 de março de 2022, que dispõe sobre o requerimento mínimo de Patrimônio de Referência de Instituição de Pagamento – PRIP não integrante de conglomerado prudencial ou de conglomerado prudencial do Tipo 2."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-21"
 ementa: "Altera a Resolução BCB nº 198, de 11 de março de 2022, que dispõe sobre o requerimento mínimo de Patrimônio de Referência de Instituição de Pagamento – PRIP não integrante de conglomerado prudencial ou de conglomerado prudencial do Tipo 2."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 434
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1056"
+id: "bcb:resolucao:1056"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1056"
 titulo: "Resolução Nº 1.056"
-data_publicacao: "1985-10-30"
+data: "1985-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE PASTAS QUIMICAS DE MADEIRA - CONIFERAS - A SODA OU AO SULFATO, SEMIBRANQUEADAS OU BRANQUEADAS, DESDE QUE DESTINADAS A FABRICACAO DE PAPEL DE IMPRENSA - NBM/TAB 47-01-05-01."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1056"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-10-30"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE PASTAS QUIMICAS DE MADEIRA - CONIFERAS - A SODA OU AO SULFATO, SEMIBRANQUEADAS OU BRANQUEADAS, DESDE QUE DESTINADAS A FABRICACAO DE PAPEL DE IMPRENSA - NBM/TAB 47-01-05-01."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1056"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.056
 

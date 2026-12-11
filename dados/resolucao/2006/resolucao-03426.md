@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3426"
+id: "bcb:resolucao:3426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3426"
 titulo: "Resolução Nº 3.426"
-data_publicacao: "2006-12-21"
+data: "2006-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição e o funcionamento de instituições financeiras especializadas na realização de operações de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-21"
 ementa: "Dispõe sobre a constituição e o funcionamento de instituições financeiras especializadas na realização de operações de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.426
 

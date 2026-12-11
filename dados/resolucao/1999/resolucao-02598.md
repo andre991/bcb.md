@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2598"
+id: "bcb:resolucao:2598"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2598"
 titulo: "Resolução Nº 2.598"
-data_publicacao: "1999-03-26"
+data: "1999-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito, ao amparo de recursos do Fundo de Defesa da da Economia Cafeeira (FUNCAFÉ), destinada ao financiamento de despesas de colheita de café do período agrícola 1998/1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2598"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-26"
 ementa: "Institui linha de crédito, ao amparo de recursos do Fundo de Defesa da da Economia Cafeeira (FUNCAFÉ), destinada ao financiamento de despesas de colheita de café do período agrícola 1998/1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2598"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.598
 

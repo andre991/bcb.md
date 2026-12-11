@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12173"
+id: "bcb:comunicado:12173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12173"
 titulo: "COMUNICADO N. 012173"
-data_publicacao: "2004-05-19"
+data: "2004-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 20 de maio de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-19"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 20 de maio de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012173
 

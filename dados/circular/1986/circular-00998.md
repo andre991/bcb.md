@@ -1,15 +1,20 @@
 ---
-id: "circular-998"
+id: "bcb:circular:998"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "998"
 titulo: "Circular Nº 998"
-data_publicacao: "1986-02-18"
+data: "1986-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO BRASILEIRO DE FINANCIAMENTO - MEDIDAS TRANSITORIAS - TETO DE REEMPRESTIMO AO SETOR PRIVADO - FEVEREIRO DE 1986 - REVISAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=998"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-02-18"
 ementa: "PLANO BRASILEIRO DE FINANCIAMENTO - MEDIDAS TRANSITORIAS - TETO DE REEMPRESTIMO AO SETOR PRIVADO - FEVEREIRO DE 1986 - REVISAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=998"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 998
 

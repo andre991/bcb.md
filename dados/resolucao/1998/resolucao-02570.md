@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2570"
+id: "bcb:resolucao:2570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2570"
 titulo: "Resolução Nº 2.570"
-data_publicacao: "1998-11-13"
+data: "1998-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as condições para financiamento da nova fase do Programa de Recuperação da Lavoura Cacaueira Baiana, a partir de 1998, destinado à recomposição da lavoura com vistas ao combate à doença \"vassoura-de-bruxa\", de que trata a Resolução nº 2.513, de 17.06.98."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-13"
 ementa: "Dispõe sobre as condições para financiamento da nova fase do Programa de Recuperação da Lavoura Cacaueira Baiana, a partir de 1998, destinado à recomposição da lavoura com vistas ao combate à doença \"vassoura-de-bruxa\", de que trata a Resolução nº 2.513, de 17.06.98."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.570
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1374"
+id: "bcb:ato-do-presidente:1374"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1374"
 titulo: "Ato do Presidente N° 1.374"
-data_publicacao: "2026-01-15"
+data: "2026-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Advanced Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1374"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-15"
 ementa: "Decreta a liquidação extrajudicial da Advanced Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1374"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.374
 

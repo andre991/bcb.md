@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3074"
+id: "bcb:comunicado:3074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3074"
 titulo: "COMUNICADO N. 003074"
-data_publicacao: "1992-11-06"
+data: "1992-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 09 E 10 DE NO- VEMBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-06"
 ementa: "FIXA A TRD PARA OS DIAS 09 E 10 DE NO- VEMBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003074
 

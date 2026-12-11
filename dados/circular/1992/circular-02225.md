@@ -1,15 +1,20 @@
 ---
-id: "circular-2225"
+id: "bcb:circular:2225"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2225"
 titulo: "Circular Nº 2.225"
-data_publicacao: "1992-09-09"
+data: "1992-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "REDEFINE ALÍQUOTA DE RECOLHIMENTO COMPULSÓRIO/ENCAIXE OBRIGATÓRIO SOBRE RECURSOS À VISTA E ISENTA SUBTÍTULO CONTÁBIL DA OBRIGATORIEDADE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2225"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-09"
 ementa: "REDEFINE ALÍQUOTA DE RECOLHIMENTO COMPULSÓRIO/ENCAIXE OBRIGATÓRIO SOBRE RECURSOS À VISTA E ISENTA SUBTÍTULO CONTÁBIL DA OBRIGATORIEDADE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2225"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.225
 

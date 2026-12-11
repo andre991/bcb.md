@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4170"
+id: "bcb:resolucao:4170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4170"
 titulo: "Resolução Nº 4.170"
-data_publicacao: "2012-12-20"
+data: "2012-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as condições para contratação dos financiamentos passíveis de subvenção econômica de que tratam as Leis ns. 12.096, de 24 de novembro de 2009, e 12.409, de 25 de maio de 2011, e revoga a Resolução nº 4.141, de 27 de setembro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-20"
 ementa: "Estabelece as condições para contratação dos financiamentos passíveis de subvenção econômica de que tratam as Leis ns. 12.096, de 24 de novembro de 2009, e 12.409, de 25 de maio de 2011, e revoga a Resolução nº 4.141, de 27 de setembro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.170
 

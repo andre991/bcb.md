@@ -1,15 +1,20 @@
 ---
-id: "circular-3474"
+id: "bcb:circular:3474"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3474"
 titulo: "Circular Nº 3.474"
-data_publicacao: "2009-11-11"
+data: "2009-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro de instrumentos financeiros derivativos vinculados a empréstimos entre residentes ou domiciliados no País e residentes ou domiciliados no exterior realizados com base na Resolução nº 2.770, de 30 de agosto de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3474"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-11"
 ementa: "Dispõe sobre o registro de instrumentos financeiros derivativos vinculados a empréstimos entre residentes ou domiciliados no País e residentes ou domiciliados no exterior realizados com base na Resolução nº 2.770, de 30 de agosto de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3474"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.474
 

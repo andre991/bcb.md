@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2466"
+id: "bcb:carta-circular:2466"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2466"
 titulo: "Carta Circular Nº 2.466"
-data_publicacao: "1994-06-20"
+data: "1994-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre remessa de informacoes diarias ao Banco Central do Brasil -Taxas e volumes de captacao e aplicacao."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2466"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-20"
 ementa: "Dispoe sobre remessa de informacoes diarias ao Banco Central do Brasil -Taxas e volumes de captacao e aplicacao."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2466"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.466
 

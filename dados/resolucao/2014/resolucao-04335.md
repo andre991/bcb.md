@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4335"
+id: "bcb:resolucao:4335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4335"
 titulo: "Resolução Nº 4.335"
-data_publicacao: "2014-05-26"
+data: "2014-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Define os critérios aplicáveis aos financiamentos das exportações brasileiras previstas no art. 2º-A da Lei nº 10.184, de 12 de fevereiro de 2001, e revoga a Resolução nº 3.512, de 30 de novembro de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-26"
 ementa: "Define os critérios aplicáveis aos financiamentos das exportações brasileiras previstas no art. 2º-A da Lei nº 10.184, de 12 de fevereiro de 2001, e revoga a Resolução nº 3.512, de 30 de novembro de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.335
 

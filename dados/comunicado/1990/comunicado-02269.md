@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2269"
+id: "bcb:comunicado:2269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2269"
 titulo: "COMUNICADO N. 002269"
-data_publicacao: "1990-12-28"
+data: "1990-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA TAXAS DE CAMBIO PARA FINS DE DEMONSTRACOES FINANCEIRAS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-28"
 ementa: "DIVULGA TAXAS DE CAMBIO PARA FINS DE DEMONSTRACOES FINANCEIRAS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002269
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-883"
+id: "bcb:circular:883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "883"
 titulo: "Circular Nº 883"
-data_publicacao: "1984-09-13"
+data: "1984-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "REMESSAS AO EXTERIOR EM PAGAMENTO DE COMPROMISSOS BRASILEIROS - DEPOSITOS NO BANCO CENTRAL - RESOLUCOES 595, DE 16/01/80 E 956, DE 12/09/84 - PRAZOS DE INDISPONIBILIDADE PARA DEPOSITOS EXISTENTES OU QUE VENHAM A CONSTITUIR ATE 31/12/84 COM RECURSOS ORIGINARIOS DE OPERACOES A RESOLUCAO 63, DE 21/08/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-13"
 ementa: "REMESSAS AO EXTERIOR EM PAGAMENTO DE COMPROMISSOS BRASILEIROS - DEPOSITOS NO BANCO CENTRAL - RESOLUCOES 595, DE 16/01/80 E 956, DE 12/09/84 - PRAZOS DE INDISPONIBILIDADE PARA DEPOSITOS EXISTENTES OU QUE VENHAM A CONSTITUIR ATE 31/12/84 COM RECURSOS ORIGINARIOS DE OPERACOES A RESOLUCAO 63, DE 21/08/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 883
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1287"
+id: "bcb:ato-do-presidente:1287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1287"
 titulo: "Ato do Presidente Nº 1.287"
-data_publicacao: "2014-12-19"
+data: "2014-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Bastec Tecnologia e Serviços Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-19"
 ementa: "Declara cessada a liquidação extrajudicial da Bastec Tecnologia e Serviços Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.287
 

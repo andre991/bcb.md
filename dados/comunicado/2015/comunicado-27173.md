@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27173"
+id: "bcb:comunicado:27173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27173"
 titulo: "Comunicado Nº 27.173"
-data_publicacao: "2015-01-29"
+data: "2015-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-29"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.173
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-191"
+id: "bcb:resolucao:191"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "191"
 titulo: "Resolução Nº 191"
-data_publicacao: "1971-05-27"
+data: "1971-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "CACAU - ASSISTENCIA FINANCEIRA AOS PRODUTORES DE CACAU, MEDIANTE REFINANCIAMENTO DE DIVIDAS RESULTANTES DE CONCILIACAO E REAJUSTAMENTO DE PRECOS ENTRE PRODUTORES E ENTIDADES COMERCIALIZADORASS, A CARGO DA COMISSAO EXECUTIVA DO PLANO DE RECUPERACAO ECONOMICO RURAL DA LAVOURA CACAUEIRA (CEPLAC) - CONDICOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=191"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-05-27"
 ementa: "CACAU - ASSISTENCIA FINANCEIRA AOS PRODUTORES DE CACAU, MEDIANTE REFINANCIAMENTO DE DIVIDAS RESULTANTES DE CONCILIACAO E REAJUSTAMENTO DE PRECOS ENTRE PRODUTORES E ENTIDADES COMERCIALIZADORASS, A CARGO DA COMISSAO EXECUTIVA DO PLANO DE RECUPERACAO ECONOMICO RURAL DA LAVOURA CACAUEIRA (CEPLAC) - CONDICOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=191"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 191
 

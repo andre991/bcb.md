@@ -1,15 +1,20 @@
 ---
-id: "circular-272"
+id: "bcb:circular:272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "272"
 titulo: "Circular Nº 272"
-data_publicacao: "1975-09-30"
+data: "1975-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "PADRONIZACAO CONTABIL PARA USO DAS SOCIEDADES DE INVESTIMENTO -APRESENTA MINUTA DE CIRCULAR QUE INTRODUZ MAIS DE UM CAPITULO NA PADRONIZACAO BAIXADA PELA CIRCULAR BCB 263, DE 10/07/75 E FACULTA A UTILIZACAO DE CRITERIOS ESPECIAIS DE APROPRIACAO E DISTRIBUICAO DE RESULTADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-09-30"
 ementa: "PADRONIZACAO CONTABIL PARA USO DAS SOCIEDADES DE INVESTIMENTO -APRESENTA MINUTA DE CIRCULAR QUE INTRODUZ MAIS DE UM CAPITULO NA PADRONIZACAO BAIXADA PELA CIRCULAR BCB 263, DE 10/07/75 E FACULTA A UTILIZACAO DE CRITERIOS ESPECIAIS DE APROPRIACAO E DISTRIBUICAO DE RESULTADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 272
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2640"
+id: "bcb:circular:2640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2640"
 titulo: "Circular Nº 2.640"
-data_publicacao: "1995-11-22"
+data: "1995-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial TR e da Taxa Básica Financeira - TBF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-22"
 ementa: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial TR e da Taxa Básica Financeira - TBF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.640
 

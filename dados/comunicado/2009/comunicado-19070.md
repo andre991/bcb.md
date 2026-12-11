@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19070"
+id: "bcb:comunicado:19070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19070"
 titulo: "COMUNICADO N. 019070"
-data_publicacao: "2009-11-16"
+data: "2009-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-16"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019070
 

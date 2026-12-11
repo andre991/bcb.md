@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-907"
+id: "bcb:ato-do-presidente:907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "907"
 titulo: "ATO-PRESI N. 000907"
-data_publicacao: "2000-10-24"
+data: "2000-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, pelo Ato Presi 842, de 07.01.99, publicado no Diario Oficial da Uniao de 08.01.99, a MAFRA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. _ Em Liquidacao Extrajudicial (CNPJ 16.608.978/0001-70), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-24"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, pelo Ato Presi 842, de 07.01.99, publicado no Diario Oficial da Uniao de 08.01.99, a MAFRA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. _ Em Liquidacao Extrajudicial (CNPJ 16.608.978/0001-70), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000907
 

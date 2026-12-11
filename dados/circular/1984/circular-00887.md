@@ -1,15 +1,20 @@
 ---
-id: "circular-887"
+id: "bcb:circular:887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "887"
 titulo: "Circular Nº 887"
-data_publicacao: "1984-09-19"
+data: "1984-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO - CREDITOS EM LIQUIDACAO - AUTORIZACAO PARA A TRANSFERENCIA PARA AS CONTAS DE CURSO NORMAL OS CREDITOS ESCRITURADOS EM CREDITOS EM LIQUIDACAO MEDIANTE COMUNICACAO DO FATO AO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-19"
 ementa: "SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO - CREDITOS EM LIQUIDACAO - AUTORIZACAO PARA A TRANSFERENCIA PARA AS CONTAS DE CURSO NORMAL OS CREDITOS ESCRITURADOS EM CREDITOS EM LIQUIDACAO MEDIANTE COMUNICACAO DO FATO AO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 887
 

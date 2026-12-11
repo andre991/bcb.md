@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2280"
+id: "bcb:carta-circular:2280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2280"
 titulo: "Carta Circular Nº 2.280"
-data_publicacao: "1992-05-26"
+data: "1992-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e elimina títulos e subtítulos contábeis no plano contábil das instituições do sistema financeiro nacional - Cosif."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-26"
 ementa: "Cria e elimina títulos e subtítulos contábeis no plano contábil das instituições do sistema financeiro nacional - Cosif."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.280
 

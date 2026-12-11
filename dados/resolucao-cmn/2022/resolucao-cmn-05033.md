@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5033"
+id: "bcb:resolucao-cmn:5033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5033"
 titulo: "Resolução CMN N° 5.033"
-data_publicacao: "2022-07-21"
+data: "2022-07-21"
 orgao: "Conselho Monetário Nacional"
+resumo: "Revoga atos normativos do Conselho Monetário Nacional para cumprimento do disposto no Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-07-21"
 ementa: "Revoga atos normativos do Conselho Monetário Nacional para cumprimento do disposto no Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.033
 

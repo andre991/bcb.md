@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29967"
+id: "bcb:comunicado:29967"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29967"
 titulo: "Comunicado N° 29.967"
-data_publicacao: "2016-09-23"
+data: "2016-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Conseg Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29967"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Conseg Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29967"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.967
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14844"
+id: "bcb:comunicado:14844"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14844"
 titulo: "COMUNICADO N. 014844"
-data_publicacao: "2006-09-05"
+data: "2006-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Erechim - SICREDI Erechim, em transformação para coope- rativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14844"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-05"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Erechim - SICREDI Erechim, em transformação para coope- rativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14844"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014844
 

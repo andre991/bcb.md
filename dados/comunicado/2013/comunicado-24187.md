@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24187"
+id: "bcb:comunicado:24187"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24187"
 titulo: "Comunicado Nº 24.187"
-data_publicacao: "2013-07-11"
+data: "2013-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a alteração de denominação da área de Regulação e dos departamentos vinculados ao Diretor de Regulação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24187"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-11"
 ementa: "Divulga a alteração de denominação da área de Regulação e dos departamentos vinculados ao Diretor de Regulação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24187"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.187
 

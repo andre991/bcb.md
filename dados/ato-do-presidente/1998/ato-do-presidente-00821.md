@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-821"
+id: "bcb:ato-do-presidente:821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "821"
 titulo: "ATO-PRESI N. 000821"
-data_publicacao: "1998-07-30"
+data: "1998-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetido, pelo Ato PRESI N. 598, de 23.12.96, publi- cado no Diario Oficial da Uniao de 24.12.96, o CONSORCIO NORTE SUL LTDA. (CGC n. 25.693.912/0001-17), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-30"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetido, pelo Ato PRESI N. 598, de 23.12.96, publi- cado no Diario Oficial da Uniao de 24.12.96, o CONSORCIO NORTE SUL LTDA. (CGC n. 25.693.912/0001-17), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000821
 

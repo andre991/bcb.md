@@ -1,15 +1,20 @@
 ---
-id: "circular-2771"
+id: "bcb:circular:2771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2771"
 titulo: "Circular Nº 2.771"
-data_publicacao: "1997-07-30"
+data: "1997-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os fatores de risco dos referenciais objeto de operações de \"swap\" e respectivos coeficientes de correlação, para efeito de determinação dos riscos de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-30"
 ementa: "Divulga os fatores de risco dos referenciais objeto de operações de \"swap\" e respectivos coeficientes de correlação, para efeito de determinação dos riscos de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.771
 

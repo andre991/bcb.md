@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17751"
+id: "bcb:comunicado:17751"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17751"
 titulo: "COMUNICADO N. 017751"
-data_publicacao: "2008-12-02"
+data: "2008-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29 e 30 de novembro e 01 de dezembro de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17751"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-02"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29 e 30 de novembro e 01 de dezembro de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17751"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017751
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2509"
+id: "bcb:circular:2509"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2509"
 titulo: "Circular Nº 2.509"
-data_publicacao: "1994-11-23"
+data: "1994-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Antecipa a entrada em vigor da Circular nº 2.508, de 17.11.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2509"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-23"
 ementa: "Antecipa a entrada em vigor da Circular nº 2.508, de 17.11.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2509"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.509
 

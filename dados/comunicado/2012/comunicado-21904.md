@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21904"
+id: "bcb:comunicado:21904"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21904"
 titulo: "Comunicado Nº 21.904"
-data_publicacao: "2012-01-17"
+data: "2012-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da Finacap Distribuidora de Títulos e Valores Mobiliários Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21904"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-17"
 ementa: "Divulga Declaração de Propósito relativa à constituição da Finacap Distribuidora de Títulos e Valores Mobiliários Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21904"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.904
 

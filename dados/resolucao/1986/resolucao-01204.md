@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1204"
+id: "bcb:resolucao:1204"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1204"
 titulo: "Resolução Nº 1.204"
-data_publicacao: "1986-10-30"
+data: "1986-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PROPOE, PARA FINS DE CUMPRIMENTO DA EXIGIBILIDADE DE APLICACAO DE CREDITO RURAL DE QUE TRATA O MCR 18, VEDAR O COMPUTO DOS SALDOS DE OPERACOES DE DESCONTOS DE TITULOS REFERENTES A COMERCIALIZACAO DE PRODUTOS AGROPECUARIOS, EXCETO QUANTO AS DE HORTIFRUTIGRANJEIROS, LEITE E SEUS DERIVADOS, CARNE E BEM ASSIM AQUELAS REALIZADAS NO NORTE E NORDESTE ATE 31/12/86 - ALTERACAO DA RESOLUCAO 1109, DE 06/03/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1204"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-30"
 ementa: "CREDITO RURAL - PROPOE, PARA FINS DE CUMPRIMENTO DA EXIGIBILIDADE DE APLICACAO DE CREDITO RURAL DE QUE TRATA O MCR 18, VEDAR O COMPUTO DOS SALDOS DE OPERACOES DE DESCONTOS DE TITULOS REFERENTES A COMERCIALIZACAO DE PRODUTOS AGROPECUARIOS, EXCETO QUANTO AS DE HORTIFRUTIGRANJEIROS, LEITE E SEUS DERIVADOS, CARNE E BEM ASSIM AQUELAS REALIZADAS NO NORTE E NORDESTE ATE 31/12/86 - ALTERACAO DA RESOLUCAO 1109, DE 06/03/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1204"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.204
 

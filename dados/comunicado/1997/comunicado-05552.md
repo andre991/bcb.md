@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5552"
+id: "bcb:comunicado:5552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5552"
 titulo: "COMUNICADO N. 005552"
-data_publicacao: "1997-03-12"
+data: "1997-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores decisao de autoridade judiciaria sobre suspen- sao de indisponibilidade de bens de controlador da OLIMPIA DTVM LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-12"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores decisao de autoridade judiciaria sobre suspen- sao de indisponibilidade de bens de controlador da OLIMPIA DTVM LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005552
 

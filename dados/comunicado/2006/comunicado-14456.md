@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14456"
+id: "bcb:comunicado:14456"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14456"
 titulo: "COMUNICADO N. 014456"
-data_publicacao: "2006-05-03"
+data: "2006-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29 e 30 de abril e 01 e 02 de maio de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14456"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-03"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29 e 30 de abril e 01 e 02 de maio de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14456"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014456
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20072"
+id: "bcb:comunicado:20072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20072"
 titulo: "COMUNICADO N. 020072"
-data_publicacao: "2010-08-25"
+data: "2010-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Médicos e Demais Profissionais da Saúde da Região do Iguaçu - Unicred do Iguaçu, em transformação para cooperativa de crédito de empresários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-25"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Médicos e Demais Profissionais da Saúde da Região do Iguaçu - Unicred do Iguaçu, em transformação para cooperativa de crédito de empresários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020072
 

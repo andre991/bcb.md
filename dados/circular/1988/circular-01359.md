@@ -1,15 +1,20 @@
 ---
-id: "circular-1359"
+id: "bcb:circular:1359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1359"
 titulo: "Circular Nº 1.359"
-data_publicacao: "1988-09-30"
+data: "1988-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE COMPRA DE FATURAMENTO COMERCIAL \"FACTORING\" - CIRCULAR 703, DE 16/06/82 - POSICIONAMENTO A RESPEITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-09-30"
 ementa: "OPERACOES DE COMPRA DE FATURAMENTO COMERCIAL \"FACTORING\" - CIRCULAR 703, DE 16/06/82 - POSICIONAMENTO A RESPEITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.359
 

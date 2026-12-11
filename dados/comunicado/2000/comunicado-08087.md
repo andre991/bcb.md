@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8087"
+id: "bcb:comunicado:8087"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8087"
 titulo: "COMUNICADO N. 008087"
-data_publicacao: "2000-12-19"
+data: "2000-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Notas do Ban- co Central do Brasil - Serie Especial (NBCE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8087"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-19"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Notas do Ban- co Central do Brasil - Serie Especial (NBCE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8087"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008087
 

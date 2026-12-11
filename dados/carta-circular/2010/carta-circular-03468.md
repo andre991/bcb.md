@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3468"
+id: "bcb:carta-circular:3468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3468"
 titulo: "Carta Circular Nº 3.468"
-data_publicacao: "2010-10-08"
+data: "2010-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Documento 24 do MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-08"
 ementa: "Altera o Documento 24 do MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.468
 

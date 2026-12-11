@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12242"
+id: "bcb:comunicado:12242"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12242"
 titulo: "COMUNICADO N. 012242"
-data_publicacao: "2004-06-11"
+data: "2004-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Credifar S/A - Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12242"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Credifar S/A - Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12242"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012242
 

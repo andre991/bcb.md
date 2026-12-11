@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2365"
+id: "bcb:comunicado:2365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2365"
 titulo: "COMUNICADO N. 002365"
-data_publicacao: "1991-04-15"
+data: "1991-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ASPECTOS RELACIONADOS COM A LIQUIDACAO ANTECIPADA DOS FINANCIAMEN- TOS HABITACIONAIS E CANCELA O COMUNICA- DO N. 2.268, DE 28.12.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-15"
 ementa: "ESCLARECE ASPECTOS RELACIONADOS COM A LIQUIDACAO ANTECIPADA DOS FINANCIAMEN- TOS HABITACIONAIS E CANCELA O COMUNICA- DO N. 2.268, DE 28.12.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002365
 

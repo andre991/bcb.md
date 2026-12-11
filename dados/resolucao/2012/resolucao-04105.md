@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4105"
+id: "bcb:resolucao:4105"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4105"
 titulo: "Resolução Nº 4.105"
-data_publicacao: "2012-06-28"
+data: "2012-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Promove ajustes nas normas dos programas de investimento agropecuários amparados por recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4105"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-28"
 ementa: "Promove ajustes nas normas dos programas de investimento agropecuários amparados por recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4105"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.105
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2469"
+id: "bcb:carta-circular:2469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2469"
 titulo: "Carta Circular Nº 2.469"
-data_publicacao: "1994-06-28"
+data: "1994-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre prazo da guarda de documentacao - planilhas e memorias de calculo origem das informacoes requeridas pela Resolucao n. 1.979, de 30.04.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-28"
 ementa: "Esclarece sobre prazo da guarda de documentacao - planilhas e memorias de calculo origem das informacoes requeridas pela Resolucao n. 1.979, de 30.04.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.469
 

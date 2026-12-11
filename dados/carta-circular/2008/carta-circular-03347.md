@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3347"
+id: "bcb:carta-circular:3347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3347"
 titulo: "Carta Circular Nº 3.347"
-data_publicacao: "2008-10-27"
+data: "2008-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos acerca da antecipação voluntária das contribuições ordinárias ao Fundo Garantidor de Créditos (FGC) de que trata a Circular nº 3.416, de 27 de outubro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-27"
 ementa: "Divulga esclarecimentos acerca da antecipação voluntária das contribuições ordinárias ao Fundo Garantidor de Créditos (FGC) de que trata a Circular nº 3.416, de 27 de outubro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.347
 

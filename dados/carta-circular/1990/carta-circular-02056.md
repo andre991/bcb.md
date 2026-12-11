@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2056"
+id: "bcb:carta-circular:2056"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2056"
 titulo: "Carta Circular Nº 2.056"
-data_publicacao: "1990-03-18"
+data: "1990-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos aplicáveis às operações de compra e venda de moeda estrangeira com o Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2056"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-18"
 ementa: "Estabelece procedimentos aplicáveis às operações de compra e venda de moeda estrangeira com o Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2056"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.056
 

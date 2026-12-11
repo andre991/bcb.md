@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-95"
+id: "bcb:instrucao-normativa-bcb:95"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "95"
 titulo: "Instrução Normativa BCB N° 95"
-data_publicacao: "2021-04-14"
+data: "2021-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 2.0 do Manual de APIs do Open Banking."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=95"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-14"
 ementa: "Divulga a versão 2.0 do Manual de APIs do Open Banking."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=95"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 95
 

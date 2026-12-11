@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1312"
+id: "bcb:resolucao:1312"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1312"
 titulo: "Resolução Nº 1.312"
-data_publicacao: "1987-04-24"
+data: "1987-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "EXTENSAO, AS REGIOES NORTE E NORDESTE, DAS MEDIDAS DE APOIO AOS MINI E PEQUENOS PRODUTORES DAS REGIOES CENTRO-OESTE, SUDESTE E SUL, PREJUDICADOS POR PROBLEMAS DE COMERCIALIZACAO - PROPOE QUE AS PRERROGATIVAS DA RESOLUCAO 1306, DE 10/04/87 SEJAM ESTENDIDAS AO NORTE E NORDESTE, COMO FORMA DE ASSEGURAR TRATAMENTO EQUANIME A TODOS OS MINI E PEQUENOS PRODUTORES RURAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1312"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-04-24"
 ementa: "EXTENSAO, AS REGIOES NORTE E NORDESTE, DAS MEDIDAS DE APOIO AOS MINI E PEQUENOS PRODUTORES DAS REGIOES CENTRO-OESTE, SUDESTE E SUL, PREJUDICADOS POR PROBLEMAS DE COMERCIALIZACAO - PROPOE QUE AS PRERROGATIVAS DA RESOLUCAO 1306, DE 10/04/87 SEJAM ESTENDIDAS AO NORTE E NORDESTE, COMO FORMA DE ASSEGURAR TRATAMENTO EQUANIME A TODOS OS MINI E PEQUENOS PRODUTORES RURAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1312"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.312
 

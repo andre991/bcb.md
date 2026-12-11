@@ -1,15 +1,20 @@
 ---
-id: "circular-1777"
+id: "bcb:circular:1777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1777"
 titulo: "Circular Nº 1.777"
-data_publicacao: "1990-07-17"
+data: "1990-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTO ADICIONAL RELATIVAMENTE À AQUISIÇÃO DOS CERTIFICADOS DE PRIVATIZAÇÃO DE QUE TRATA A LEI Nº 8.018, DE 11.04.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-17"
 ementa: "ESTABELECE PROCEDIMENTO ADICIONAL RELATIVAMENTE À AQUISIÇÃO DOS CERTIFICADOS DE PRIVATIZAÇÃO DE QUE TRATA A LEI Nº 8.018, DE 11.04.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.777
 

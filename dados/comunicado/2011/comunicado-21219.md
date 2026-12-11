@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21219"
+id: "bcb:comunicado:21219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21219"
 titulo: "COMUNICADO N. 021219"
-data_publicacao: "2011-06-30"
+data: "2011-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Catálogo de Mensagens e de Arquivos da RSFN e do Dicionário de Domínios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-30"
 ementa: "Comunica publicação de nova versão do Catálogo de Mensagens e de Arquivos da RSFN e do Dicionário de Domínios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021219
 

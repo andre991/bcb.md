@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1694"
+id: "bcb:resolucao:1694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1694"
 titulo: "Resolução Nº 1.694"
-data_publicacao: "1990-03-26"
+data: "1990-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Plano de estabilização econômica - Medida Provisória Nº 168, DE 15.03.90 - Medidas Complementares."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-26"
 ementa: "Plano de estabilização econômica - Medida Provisória Nº 168, DE 15.03.90 - Medidas Complementares."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.694
 

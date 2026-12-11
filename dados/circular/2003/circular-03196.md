@@ -1,15 +1,20 @@
 ---
-id: "circular-3196"
+id: "bcb:circular:3196"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3196"
 titulo: "Circular Nº 3.196"
-data_publicacao: "2003-07-17"
+data: "2003-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o cálculo do Patrimônio Líquido Exigido (PLE) das cooperativas de crédito e dos bancos cooperativos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3196"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-17"
 ementa: "Dispõe sobre o cálculo do Patrimônio Líquido Exigido (PLE) das cooperativas de crédito e dos bancos cooperativos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3196"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.196
 

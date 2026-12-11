@@ -1,15 +1,20 @@
 ---
-id: "circular-90"
+id: "bcb:circular:90"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "90"
 titulo: "Circular Nº 90"
-data_publicacao: "1967-06-01"
+data: "1967-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE CAMBIO MANUAL - EXIGENCIA DE IDENTIFICACAO DOS COMPRADORES DE MOEDA ESTRANGEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=90"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-06-01"
 ementa: "MERCADO DE CAMBIO MANUAL - EXIGENCIA DE IDENTIFICACAO DOS COMPRADORES DE MOEDA ESTRANGEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=90"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 90
 

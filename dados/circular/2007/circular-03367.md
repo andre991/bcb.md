@@ -1,15 +1,20 @@
 ---
-id: "circular-3367"
+id: "bcb:circular:3367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3367"
 titulo: "Circular Nº 3.367"
-data_publicacao: "2007-09-12"
+data: "2007-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os procedimentos para o cálculo e a elaboração das informações relativas ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial, em bases consolidadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-12"
 ementa: "Consolida os procedimentos para o cálculo e a elaboração das informações relativas ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial, em bases consolidadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.367
 

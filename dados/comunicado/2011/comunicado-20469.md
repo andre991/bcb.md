@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20469"
+id: "bcb:comunicado:20469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20469"
 titulo: "COMUNICADO N. 020469"
-data_publicacao: "2011-01-05"
+data: "2011-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Alto e Médio São Francisco - SICOOB SÃO FRANCISCO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Alto e Médio São Francisco - SICOOB SÃO FRANCISCO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020469
 

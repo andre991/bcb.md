@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33409"
+id: "bcb:comunicado:33409"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33409"
 titulo: "Comunicado N° 33.409"
-data_publicacao: "2019-04-15"
+data: "2019-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Scania Administradora de Consócios LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33409"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Scania Administradora de Consócios LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33409"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.409
 

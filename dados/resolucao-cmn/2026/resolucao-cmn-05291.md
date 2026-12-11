@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5291"
+id: "bcb:resolucao-cmn:5291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5291"
 titulo: "Resolução CMN N° 5.291"
-data_publicacao: "2026-04-16"
+data: "2026-04-16"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera o art. 3º da Resolução CMN nº 5.140, de 5 de junho de 2024, que estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras das linhas de financiamento de que trata o art. 47-A da Lei nº 12.351, de 22 de dezembro de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-16"
 ementa: "Altera o art. 3º da Resolução CMN nº 5.140, de 5 de junho de 2024, que estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras das linhas de financiamento de que trata o art. 47-A da Lei nº 12.351, de 22 de dezembro de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.291
 

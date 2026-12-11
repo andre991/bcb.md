@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1146"
+id: "bcb:resolucao:1146"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1146"
 titulo: "Resolução Nº 1.146"
-data_publicacao: "1986-06-26"
+data: "1986-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "REDUCAO DE LIMITES DE CREDITO A PESSOAS FISICAS, POR PARTE DOS BANCO COMERCIAIS E CAIXAS ECONOMICAS - AJUSTE DA DEMANDA AGREGADA POR BENS E SERVICOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1146"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-06-26"
 ementa: "REDUCAO DE LIMITES DE CREDITO A PESSOAS FISICAS, POR PARTE DOS BANCO COMERCIAIS E CAIXAS ECONOMICAS - AJUSTE DA DEMANDA AGREGADA POR BENS E SERVICOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1146"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.146
 

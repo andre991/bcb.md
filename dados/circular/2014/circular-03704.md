@@ -1,15 +1,20 @@
 ---
-id: "circular-3704"
+id: "bcb:circular:3704"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3704"
 titulo: "Circular Nº 3.704"
-data_publicacao: "2014-04-24"
+data: "2014-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as movimentações financeiras relativas à manutenção, no Banco Central do Brasil, de recursos em espécie correspondentes ao valor de moedas eletrônicas mantidas em contas de pagamento e a participação das instituições de pagamento no Sistema de Transferência de Reservas (STR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3704"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-24"
 ementa: "Dispõe sobre as movimentações financeiras relativas à manutenção, no Banco Central do Brasil, de recursos em espécie correspondentes ao valor de moedas eletrônicas mantidas em contas de pagamento e a participação das instituições de pagamento no Sistema de Transferência de Reservas (STR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3704"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.704
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4352"
+id: "bcb:resolucao:4352"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4352"
 titulo: "Resolução Nº 4.352"
-data_publicacao: "2014-07-31"
+data: "2014-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas de financiamentos rurais no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4352"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-31"
 ementa: "Dispõe sobre ajustes nas normas de financiamentos rurais no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4352"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.352
 

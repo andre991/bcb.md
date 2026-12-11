@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2433"
+id: "bcb:carta-circular:2433"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2433"
 titulo: "Carta Circular Nº 2.433"
-data_publicacao: "1994-01-10"
+data: "1994-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE CONSORCIOS - INSTITUI NOVO MODELO A SER PREENCHIDO EM SUBSTITUICAO AO ANEXO A CIRCULAR 2071, DE 31/10/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2433"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-10"
 ementa: "OPERACOES DE CONSORCIOS - INSTITUI NOVO MODELO A SER PREENCHIDO EM SUBSTITUICAO AO ANEXO A CIRCULAR 2071, DE 31/10/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2433"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.433
 

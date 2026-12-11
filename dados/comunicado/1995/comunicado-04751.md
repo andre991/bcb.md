@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4751"
+id: "bcb:comunicado:4751"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4751"
 titulo: "COMUNICADO N. 004751"
-data_publicacao: "1995-08-31"
+data: "1995-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo - TJLP a vigorar no periodo de 01.09.95 a 30.11.95, inclusive."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4751"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-31"
 ementa: "Divulga a Taxa de Juros de Longo Prazo - TJLP a vigorar no periodo de 01.09.95 a 30.11.95, inclusive."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4751"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004751
 

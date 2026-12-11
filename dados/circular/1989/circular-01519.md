@@ -1,15 +1,20 @@
 ---
-id: "circular-1519"
+id: "bcb:circular:1519"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1519"
 titulo: "Circular Nº 1.519"
-data_publicacao: "1989-08-04"
+data: "1989-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "OPERAÇÕES ATIVAS E PASSIVAS REALIZADAS NO MERCADO FINANCEIRO ATÉ 15.01.89 COM CLÁUSULA DE CORREÇÃO MONETÁRIA VINCULADA À VARIAÇÃO DA OTN FISCAL - FORMA DE ATUALIZAÇÃO"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1519"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-04"
 ementa: "OPERAÇÕES ATIVAS E PASSIVAS REALIZADAS NO MERCADO FINANCEIRO ATÉ 15.01.89 COM CLÁUSULA DE CORREÇÃO MONETÁRIA VINCULADA À VARIAÇÃO DA OTN FISCAL - FORMA DE ATUALIZAÇÃO"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1519"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.519
 

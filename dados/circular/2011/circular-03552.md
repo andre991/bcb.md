@@ -1,15 +1,20 @@
 ---
-id: "circular-3552"
+id: "bcb:circular:3552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3552"
 titulo: "Circular Nº 3.552"
-data_publicacao: "2011-07-26"
+data: "2011-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a data a partir da qual deverão ser submetidas à liquidação em sistema operado pelo Banco Central do Brasil as Transferências Eletrônicas Disponíveis (TEDs) realizadas a favor ou por ordem de instituição titular de conta Reservas Bancárias ou de Conta de Liquidação, sempre que envolverem aplicação nos mercados financeiro e de capitais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-26"
 ementa: "Altera a data a partir da qual deverão ser submetidas à liquidação em sistema operado pelo Banco Central do Brasil as Transferências Eletrônicas Disponíveis (TEDs) realizadas a favor ou por ordem de instituição titular de conta Reservas Bancárias ou de Conta de Liquidação, sempre que envolverem aplicação nos mercados financeiro e de capitais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.552
 

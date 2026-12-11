@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18924"
+id: "bcb:comunicado:18924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18924"
 titulo: "COMUNICADO N. 018924"
-data_publicacao: "2009-09-23"
+data: "2009-09-23"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-23"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018924
 

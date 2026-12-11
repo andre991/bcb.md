@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2326"
+id: "bcb:comunicado:2326"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2326"
 titulo: "COMUNICADO N. 002326"
-data_publicacao: "1991-02-28"
+data: "1991-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DA LIQUIDACAO DE OPE- RACOES COMPROMISSADAS DE QUE TRATA A CIRCULAR N. 1.902, DE 26.02.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2326"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-28"
 ementa: "ESCLARECE ACERCA DA LIQUIDACAO DE OPE- RACOES COMPROMISSADAS DE QUE TRATA A CIRCULAR N. 1.902, DE 26.02.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2326"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002326
 

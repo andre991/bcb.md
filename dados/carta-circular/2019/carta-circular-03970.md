@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3970"
+id: "bcb:carta-circular:3970"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3970"
 titulo: "Carta Circular N° 3.970"
-data_publicacao: "2019-08-26"
+data: "2019-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Documento 6 (Demonstrativo das Exigibilidades e das Aplicações de Crédito Rural) do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3970"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-26"
 ementa: "Altera o Documento 6 (Demonstrativo das Exigibilidades e das Aplicações de Crédito Rural) do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3970"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.970
 

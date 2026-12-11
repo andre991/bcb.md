@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1632"
+id: "bcb:resolucao:1632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1632"
 titulo: "Resolução Nº 1.632"
-data_publicacao: "1989-08-24"
+data: "1989-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE INCENTIVOS A INSTALACAO DE AGENCIAS BANCARIAS EM PRACAS DESASSISTIDAS, MEDIANTE O APERFEICOAMENTO DOS MECANISMOS EXISTENTES - AGENCIAS PIONEIRAS - REVOGACAO DA CIRCULAR 1042, DE 20/06/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-24"
 ementa: "ESTABELECE INCENTIVOS A INSTALACAO DE AGENCIAS BANCARIAS EM PRACAS DESASSISTIDAS, MEDIANTE O APERFEICOAMENTO DOS MECANISMOS EXISTENTES - AGENCIAS PIONEIRAS - REVOGACAO DA CIRCULAR 1042, DE 20/06/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.632
 

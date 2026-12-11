@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1946"
+id: "bcb:resolucao:1946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1946"
 titulo: "Resolução Nº 1.946"
-data_publicacao: "1992-07-29"
+data: "1992-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS PARA IDENTIFICAÇÃO DAS PESSOAS RESPONSÁVEIS POR PAGAMENTOS E RECEBIMENTOS, EM ESPÉCIE, EM MOEDA NACIONAL OU ESTRANGEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-29"
 ementa: "ESTABELECE NORMAS PARA IDENTIFICAÇÃO DAS PESSOAS RESPONSÁVEIS POR PAGAMENTOS E RECEBIMENTOS, EM ESPÉCIE, EM MOEDA NACIONAL OU ESTRANGEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.946
 

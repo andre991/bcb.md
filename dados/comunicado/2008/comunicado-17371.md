@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17371"
+id: "bcb:comunicado:17371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17371"
 titulo: "COMUNICADO N. 017371"
-data_publicacao: "2008-09-09"
+data: "2008-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco GMAC S.A. e na GMAC Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco GMAC S.A. e na GMAC Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017371
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-92"
+id: "bcb:resolucao:92"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "92"
 titulo: "Resolução Nº 92"
-data_publicacao: "1968-06-26"
+data: "1968-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES SEGURADORAS - APLICACAO DAS RESERVAS TECNICAS - DETERMINA AS MODALIDADES DE INVESTIMENTOS OU DEPOSITOS ONDE PODERAO SER APLICADOS OS RECURSOS GARANTIDORES DAS RESERVAS TECNICAS DAS SEGURADORAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=92"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-06-26"
 ementa: "SOCIEDADES SEGURADORAS - APLICACAO DAS RESERVAS TECNICAS - DETERMINA AS MODALIDADES DE INVESTIMENTOS OU DEPOSITOS ONDE PODERAO SER APLICADOS OS RECURSOS GARANTIDORES DAS RESERVAS TECNICAS DAS SEGURADORAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=92"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 92
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2642"
+id: "bcb:circular:2642"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2642"
 titulo: "Circular Nº 2.642"
-data_publicacao: "1995-11-29"
+data: "1995-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo máximo fixado no art. 1º da Resolução nº 2.118, de 19.10.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2642"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-29"
 ementa: "Altera o prazo máximo fixado no art. 1º da Resolução nº 2.118, de 19.10.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2642"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.642
 

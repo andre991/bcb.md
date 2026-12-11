@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4495"
+id: "bcb:resolucao:4495"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4495"
 titulo: "Resolução N° 4.495"
-data_publicacao: "2016-05-31"
+data: "2016-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Introduz no Manual de Crédito Rural (MCR) o conceito de \"Garantia de Renda Mínima\", referente ao valor previsto no inciso III do art. 65-A da Lei nº 8.171, de 17 de janeiro de 1991, em substituição às menções no MCR aos \"recursos próprios de serviço\" e aos \"recursos próprios\" previstos no MCR 16-10-5-\"b\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4495"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-31"
 ementa: "Introduz no Manual de Crédito Rural (MCR) o conceito de \"Garantia de Renda Mínima\", referente ao valor previsto no inciso III do art. 65-A da Lei nº 8.171, de 17 de janeiro de 1991, em substituição às menções no MCR aos \"recursos próprios de serviço\" e aos \"recursos próprios\" previstos no MCR 16-10-5-\"b\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4495"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.495
 

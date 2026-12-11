@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23976"
+id: "bcb:comunicado:23976"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23976"
 titulo: "Comunicado Nº 23.976"
-data_publicacao: "2013-05-22"
+data: "2013-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito Mútuo de Livre Admissão de Associados do Agreste e Sertão Central do Estado de Pernambuco - Unicred Centro Pernambucana"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23976"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito Mútuo de Livre Admissão de Associados do Agreste e Sertão Central do Estado de Pernambuco - Unicred Centro Pernambucana"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23976"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.976
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13038"
+id: "bcb:comunicado:13038"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13038"
 titulo: "COMUNICADO N. 013038"
-data_publicacao: "2005-02-28"
+data: "2005-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Prestação de informação de que trata a Carta-Circular 3.122, de 2004, relativa ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13038"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-28"
 ementa: "Prestação de informação de que trata a Carta-Circular 3.122, de 2004, relativa ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13038"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013038
 

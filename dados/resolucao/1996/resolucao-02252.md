@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2252"
+id: "bcb:resolucao:2252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2252"
 titulo: "Resolução Nº 2.252"
-data_publicacao: "1996-03-01"
+data: "1996-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa a comprovação do adimplemento junto às instituições do sistema financeiro nacional no caso de renegociação de dívidas de estados, Distrito Federal e municípios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-01"
 ementa: "Dispensa a comprovação do adimplemento junto às instituições do sistema financeiro nacional no caso de renegociação de dívidas de estados, Distrito Federal e municípios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.252
 

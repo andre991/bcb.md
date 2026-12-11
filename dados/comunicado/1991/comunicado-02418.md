@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2418"
+id: "bcb:comunicado:2418"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2418"
 titulo: "COMUNICADO N. 002418"
-data_publicacao: "1991-06-10"
+data: "1991-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA SUSPENSAO DE IMPEDIMENTO PARA PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL - DETERMINACAO JUDICIAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2418"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-10"
 ementa: "COMUNICA SUSPENSAO DE IMPEDIMENTO PARA PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL - DETERMINACAO JUDICIAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2418"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002418
 

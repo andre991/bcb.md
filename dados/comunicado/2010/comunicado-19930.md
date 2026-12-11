@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19930"
+id: "bcb:comunicado:19930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19930"
 titulo: "COMUNICADO N. 019930"
-data_publicacao: "2010-07-19"
+data: "2010-07-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019930
 

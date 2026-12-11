@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-234"
+id: "bcb:ato-de-diretor:234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "234"
 titulo: "ATO-DE-DIRETOR N. 000234"
-data_publicacao: "2003-01-23"
+data: "2003-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 30 (trinta) dias, o prazo para conclusão do inquérito procedido na empresa CONSÓRCIO NACIONAL DE UTILIDADES UTILAR UTICAR S/C LTDA. - Em liquidação extrajudicial - (CNPJ 33.638.701/0001-00), com sede em Goiânia (GO)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-23"
 ementa: "prorrogar, por 30 (trinta) dias, o prazo para conclusão do inquérito procedido na empresa CONSÓRCIO NACIONAL DE UTILIDADES UTILAR UTICAR S/C LTDA. - Em liquidação extrajudicial - (CNPJ 33.638.701/0001-00), com sede em Goiânia (GO)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000234
 

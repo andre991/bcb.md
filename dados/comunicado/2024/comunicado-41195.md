@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41195"
+id: "bcb:comunicado:41195"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41195"
 titulo: "Comunicado N° 41.195"
-data_publicacao: "2024-01-31"
+data: "2024-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41195"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-31"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41195"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.195
 

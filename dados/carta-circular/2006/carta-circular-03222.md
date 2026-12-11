@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3222"
+id: "bcb:carta-circular:3222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3222"
 titulo: "Carta Circular Nº 3.222"
-data_publicacao: "2006-01-24"
+data: "2006-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para o registro de operações contratadas ao amparo do art. 9º-B, caput, inciso V, e § 1º, inciso V, e do art. 9º-E, da Resolução 2.827, de 2001, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-01-24"
 ementa: "Divulga instruções para o registro de operações contratadas ao amparo do art. 9º-B, caput, inciso V, e § 1º, inciso V, e do art. 9º-E, da Resolução 2.827, de 2001, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.222
 

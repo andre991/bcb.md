@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21192"
+id: "bcb:comunicado:21192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21192"
 titulo: "COMUNICADO N. 021192"
-data_publicacao: "2011-06-21"
+data: "2011-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargo na administração da Cooperativa de Crédito de Livre Admissão de Associados de Buritis - SICOOB Buritis."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargo na administração da Cooperativa de Crédito de Livre Admissão de Associados de Buritis - SICOOB Buritis."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021192
 

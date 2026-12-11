@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15339"
+id: "bcb:comunicado:15339"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15339"
 titulo: "COMUNICADO N. 015339"
-data_publicacao: "2007-02-15"
+data: "2007-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Regional de Mandaguari -SICREDI Terra Forte, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15339"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-15"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Regional de Mandaguari -SICREDI Terra Forte, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15339"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015339
 

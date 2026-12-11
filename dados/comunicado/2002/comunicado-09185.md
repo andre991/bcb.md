@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9185"
+id: "bcb:comunicado:9185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9185"
 titulo: "COMUNICADO N. 009185"
-data_publicacao: "2002-01-16"
+data: "2002-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Credit Lyonnais S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-16"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Credit Lyonnais S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009185
 

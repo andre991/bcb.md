@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1272"
+id: "bcb:resolucao:1272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1272"
 titulo: "Resolução Nº 1.272"
-data_publicacao: "1987-03-16"
+data: "1987-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS DE CUSTEIO PARA O FINANCIAMENTO DO TRIGO DO CERRADO E A SEGUNDA SAFRA DE AMENDOIM, BATATA-SEMENTE, GIRASSOL E SORGO - SAFRA DE 1987, PARA AS REGIOES NORTE E CENTRO-SUL, INDEPENDENTE DO PORTE DO PRODUTOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-16"
 ementa: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS DE CUSTEIO PARA O FINANCIAMENTO DO TRIGO DO CERRADO E A SEGUNDA SAFRA DE AMENDOIM, BATATA-SEMENTE, GIRASSOL E SORGO - SAFRA DE 1987, PARA AS REGIOES NORTE E CENTRO-SUL, INDEPENDENTE DO PORTE DO PRODUTOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.272
 

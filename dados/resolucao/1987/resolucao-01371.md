@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1371"
+id: "bcb:resolucao:1371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1371"
 titulo: "Resolução Nº 1.371"
-data_publicacao: "1987-08-05"
+data: "1987-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "MEDIDAS DE APOIO AOS MINI E PEQUENOS PRODUTORES PREJUDICADOS PELA SECA QUE ASSOLOU O ESTADO DO ESPIRITO SANTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-05"
 ementa: "MEDIDAS DE APOIO AOS MINI E PEQUENOS PRODUTORES PREJUDICADOS PELA SECA QUE ASSOLOU O ESTADO DO ESPIRITO SANTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.371
 

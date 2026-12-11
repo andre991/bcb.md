@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2168"
+id: "bcb:comunicado:2168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2168"
 titulo: "COMUNICADO N. 002168"
-data_publicacao: "1990-08-23"
+data: "1990-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A REORGANIZACAO ADMINISTRATIVA DA DIRETORIA DE NORMAS E ORGANIZACAO DO SISTEMA FINANCEIRO - DINOR E SUAS PRINCIPAIS ATIVIDADES."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-23"
 ementa: "DIVULGA A REORGANIZACAO ADMINISTRATIVA DA DIRETORIA DE NORMAS E ORGANIZACAO DO SISTEMA FINANCEIRO - DINOR E SUAS PRINCIPAIS ATIVIDADES."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002168
 

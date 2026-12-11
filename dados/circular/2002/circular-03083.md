@@ -1,15 +1,20 @@
 ---
-id: "circular-3083"
+id: "bcb:circular:3083"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3083"
 titulo: "Circular Nº 3.083"
-data_publicacao: "2002-01-30"
+data: "2002-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a atuação do Banco Central do Brasil no mercado de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3083"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-30"
 ementa: "Dispõe sobre a atuação do Banco Central do Brasil no mercado de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3083"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.083
 

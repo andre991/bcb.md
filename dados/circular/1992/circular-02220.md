@@ -1,15 +1,20 @@
 ---
-id: "circular-2220"
+id: "bcb:circular:2220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2220"
 titulo: "Circular Nº 2.220"
-data_publicacao: "1992-09-02"
+data: "1992-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI O SISTEMA DE \"LEILÃO ELETRÔNICO DE CÂMBIO\" PARA COMPRA E VENDA DE MOEDA ESTRANGEIRA PELO BANCO CENTRAL DO BRASIL NOS MERCADOS DE CÂMBIO DE TAXAS LIVRES E DE TAXAS FLUTUANTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-02"
 ementa: "INSTITUI O SISTEMA DE \"LEILÃO ELETRÔNICO DE CÂMBIO\" PARA COMPRA E VENDA DE MOEDA ESTRANGEIRA PELO BANCO CENTRAL DO BRASIL NOS MERCADOS DE CÂMBIO DE TAXAS LIVRES E DE TAXAS FLUTUANTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.220
 

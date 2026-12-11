@@ -1,15 +1,20 @@
 ---
-id: "circular-141"
+id: "bcb:circular:141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "141"
 titulo: "Circular Nº 141"
-data_publicacao: "1970-07-29"
+data: "1970-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas relativas à aplicação de exigibilidades da Resolução nº 69/67 em operações de comercialização de safras ao norte e ao nordeste."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-07-29"
 ementa: "Baixa normas relativas à aplicação de exigibilidades da Resolução nº 69/67 em operações de comercialização de safras ao norte e ao nordeste."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 141
 

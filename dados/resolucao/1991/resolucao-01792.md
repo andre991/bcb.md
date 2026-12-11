@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1792"
+id: "bcb:resolucao:1792"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1792"
 titulo: "Resolução Nº 1.792"
-data_publicacao: "1991-02-26"
+data: "1991-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA OS ENCARGOS FINANCEIROS APLICÁVEIS AOS NOVOS FINANCIAMENTOS COM RECURSOS DO PNDA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1792"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-26"
 ementa: "ALTERA OS ENCARGOS FINANCEIROS APLICÁVEIS AOS NOVOS FINANCIAMENTOS COM RECURSOS DO PNDA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1792"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.792
 

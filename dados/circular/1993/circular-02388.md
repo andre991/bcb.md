@@ -1,15 +1,20 @@
 ---
-id: "circular-2388"
+id: "bcb:circular:2388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2388"
 titulo: "Circular Nº 2.388"
-data_publicacao: "1993-12-17"
+data: "1993-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a constituição e o funcionamento de Fundos de Renda Fixa Capital Estrangeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-17"
 ementa: "Regulamenta a constituição e o funcionamento de Fundos de Renda Fixa Capital Estrangeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.388
 

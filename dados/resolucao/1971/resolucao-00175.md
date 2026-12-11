@@ -1,15 +1,20 @@
 ---
-id: "resolucao-175"
+id: "bcb:resolucao:175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "175"
 titulo: "Resolução Nº 175"
-data_publicacao: "1971-03-04"
+data: "1971-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE RECUPERACAO DA AGROPECUARIA NORDESTINA - CONDICOES OPERACIONAIS - ANEXO OFICIO PRESI-71/64-A, DE 25/02/71, DO PRESIDENTE DO BANCO DO BRASIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-03-04"
 ementa: "PROGRAMA DE RECUPERACAO DA AGROPECUARIA NORDESTINA - CONDICOES OPERACIONAIS - ANEXO OFICIO PRESI-71/64-A, DE 25/02/71, DO PRESIDENTE DO BANCO DO BRASIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 175
 

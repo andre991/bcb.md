@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-52"
+id: "bcb:ato-de-diretor:52"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "52"
 titulo: "ATO-DE-DIRETOR N. 000052"
-data_publicacao: "1997-09-01"
+data: "1997-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido nas empresas BANFORT - BANCO FORTALEZA S.A. (CGC n. 07.216.674/0001-77) e CORRETORA BANFORT DE CAMBIO E VALORES S.A. (CGC n. 05.452.073/0001-38), ambas em liquidacao extrajudicial, com sede em Sao Paulo (SP) e Rio de Janeiro (RJ), respectivamente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=52"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-01"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido nas empresas BANFORT - BANCO FORTALEZA S.A. (CGC n. 07.216.674/0001-77) e CORRETORA BANFORT DE CAMBIO E VALORES S.A. (CGC n. 05.452.073/0001-38), ambas em liquidacao extrajudicial, com sede em Sao Paulo (SP) e Rio de Janeiro (RJ), respectivamente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=52"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000052
 

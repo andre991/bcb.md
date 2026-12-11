@@ -1,15 +1,20 @@
 ---
-id: "resolucao-980"
+id: "bcb:resolucao:980"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "980"
 titulo: "Resolução Nº 980"
-data_publicacao: "1984-12-13"
+data: "1984-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "ARRENDAMENTO MERCANTIL - REGULAMENTACAO - REGULAMENTA NOVAS OPERACOES DE ARRENDAMENTO MERCANTIL EM DECORRENCIA DA PROMULGACAO DA LEI 7132, DE 26/10/83 E REFORMULA REGULAMENTO ANEXO A RESOLUCAO 351, DE 17/11/75, INCLUSIVE QUANTO A ESTRUTURA DAS SOCIEDADES AUTORIZADAS A PRATICA DESSAS OPERACOES - REVOGACAO DAS RESOLUCOES 351, DE 17/11/75, 662, DE 17/12/80, 678, DE 22/01/81 E 908, DE 05/04/84 - ALTERACAO DA RESOLUCAO 869, DE 20/12/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=980"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-13"
 ementa: "ARRENDAMENTO MERCANTIL - REGULAMENTACAO - REGULAMENTA NOVAS OPERACOES DE ARRENDAMENTO MERCANTIL EM DECORRENCIA DA PROMULGACAO DA LEI 7132, DE 26/10/83 E REFORMULA REGULAMENTO ANEXO A RESOLUCAO 351, DE 17/11/75, INCLUSIVE QUANTO A ESTRUTURA DAS SOCIEDADES AUTORIZADAS A PRATICA DESSAS OPERACOES - REVOGACAO DAS RESOLUCOES 351, DE 17/11/75, 662, DE 17/12/80, 678, DE 22/01/81 E 908, DE 05/04/84 - ALTERACAO DA RESOLUCAO 869, DE 20/12/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=980"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 980
 

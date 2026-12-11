@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11113"
+id: "bcb:comunicado:11113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11113"
 titulo: "COMUNICADO N. 011113"
-data_publicacao: "2003-06-06"
+data: "2003-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracão na relacão de agências de turismo e meios de hospedagem de turismo credenciados a operar no mercado de câmbio de taxas flutuantes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-06"
 ementa: "Divulga alteracão na relacão de agências de turismo e meios de hospedagem de turismo credenciados a operar no mercado de câmbio de taxas flutuantes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011113
 

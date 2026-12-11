@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-744"
+id: "bcb:ato-do-presidente:744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "744"
 titulo: "ATO-PRESI N. 000744"
-data_publicacao: "1997-09-24"
+data: "1997-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado pelo Ato PRESI n. 653, de 26.03.97, publicado no Diario Oficial da Uniao de 27.03.97, na BASTEC TECNOLOGIA E SERVICOS LTDA. (CGC n. 80.572.944/0001-72), com sede em Curitiba (PR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-24"
 ementa: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado pelo Ato PRESI n. 653, de 26.03.97, publicado no Diario Oficial da Uniao de 27.03.97, na BASTEC TECNOLOGIA E SERVICOS LTDA. (CGC n. 80.572.944/0001-72), com sede em Curitiba (PR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000744
 

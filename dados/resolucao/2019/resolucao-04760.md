@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4760"
+id: "bcb:resolucao:4760"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4760"
 titulo: "Resolução N° 4.760"
-data_publicacao: "2019-11-27"
+data: "2019-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito com recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) destinada a empresas cerealistas para financiamento de investimento em obras civis e na aquisição de máquinas e equipamentos necessários à construção de armazéns e à expansão da capacidade de armazenagem de grãos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4760"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-27"
 ementa: "Institui linha de crédito com recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) destinada a empresas cerealistas para financiamento de investimento em obras civis e na aquisição de máquinas e equipamentos necessários à construção de armazéns e à expansão da capacidade de armazenagem de grãos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4760"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.760
 

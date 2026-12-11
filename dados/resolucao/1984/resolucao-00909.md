@@ -1,15 +1,20 @@
 ---
-id: "resolucao-909"
+id: "bcb:resolucao:909"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "909"
 titulo: "Resolução Nº 909"
-data_publicacao: "1984-04-05"
+data: "1984-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS A PRAZO FIXO, COM CORRECAO MONETARIA - A DECISAO QUANTO A RESCISAO DE CONTRATOS DE DEPOSITOS A PRAZO FIXO, ADMITIDA EM CARATER DE EXCEPCIONALIDADE, E POR INICIATIVA DO DEPOSITANTE, E DE RESPONSABILIDADE DO BANCO DEPOSITARIO - REVISAO DA REGULAMENTACAO VIGENTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=909"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-04-05"
 ementa: "DEPOSITOS A PRAZO FIXO, COM CORRECAO MONETARIA - A DECISAO QUANTO A RESCISAO DE CONTRATOS DE DEPOSITOS A PRAZO FIXO, ADMITIDA EM CARATER DE EXCEPCIONALIDADE, E POR INICIATIVA DO DEPOSITANTE, E DE RESPONSABILIDADE DO BANCO DEPOSITARIO - REVISAO DA REGULAMENTACAO VIGENTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=909"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 909
 

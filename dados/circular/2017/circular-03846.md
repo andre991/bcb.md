@@ -1,15 +1,20 @@
 ---
-id: "circular-3846"
+id: "bcb:circular:3846"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3846"
 titulo: "Circular N° 3.846"
-data_publicacao: "2017-09-13"
+data: "2017-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos e parâmetros relativos ao Processo Interno de Avaliação da Adequação de Capital (Icaap)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3846"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-13"
 ementa: "Estabelece procedimentos e parâmetros relativos ao Processo Interno de Avaliação da Adequação de Capital (Icaap)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3846"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.846
 

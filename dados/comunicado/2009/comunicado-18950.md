@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18950"
+id: "bcb:comunicado:18950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18950"
 titulo: "COMUNICADO N. 018950"
-data_publicacao: "2009-10-01"
+data: "2009-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novos códigos de empreendimentos para registro de operações de crédito rural no Recor."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-01"
 ementa: "Divulga novos códigos de empreendimentos para registro de operações de crédito rural no Recor."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018950
 

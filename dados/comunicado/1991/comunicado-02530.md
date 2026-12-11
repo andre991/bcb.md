@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2530"
+id: "bcb:comunicado:2530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2530"
 titulo: "COMUNICADO N. 002530"
-data_publicacao: "1991-09-09"
+data: "1991-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE SETEMBRO DE 1991 E A TRD PARA OS DIAS 10, 11, 12, 13, 16, 17, 18, 19, 20, 23, 24, 25, 26, 27 E 30 DE SETEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-09"
 ementa: "FIXA A TR PARA O MES DE SETEMBRO DE 1991 E A TRD PARA OS DIAS 10, 11, 12, 13, 16, 17, 18, 19, 20, 23, 24, 25, 26, 27 E 30 DE SETEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002530
 

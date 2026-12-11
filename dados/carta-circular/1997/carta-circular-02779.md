@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2779"
+id: "bcb:carta-circular:2779"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2779"
 titulo: "Carta Circular Nº 2.779"
-data_publicacao: "1997-12-26"
+data: "1997-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga códigos de \"Fontes de Recursos\" para registro, no RECOR, de operações ao amparo do PRONAF sob a modalidade de crédito rotativo, de que trata a Resolução nº 2.410, de 31.07.97, e esclarece a respeito de enquadramento no PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2779"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-26"
 ementa: "Divulga códigos de \"Fontes de Recursos\" para registro, no RECOR, de operações ao amparo do PRONAF sob a modalidade de crédito rotativo, de que trata a Resolução nº 2.410, de 31.07.97, e esclarece a respeito de enquadramento no PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2779"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.779
 

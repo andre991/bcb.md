@@ -1,15 +1,20 @@
 ---
-id: "circular-892"
+id: "bcb:circular:892"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "892"
 titulo: "Circular Nº 892"
-data_publicacao: "1984-10-03"
+data: "1984-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - APLICACAO DE RECURSOS PROPRIOS - INDICE DE CORRECAO NAS AREAS DE ESTIAGEM."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=892"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-10-03"
 ementa: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - APLICACAO DE RECURSOS PROPRIOS - INDICE DE CORRECAO NAS AREAS DE ESTIAGEM."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=892"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 892
 

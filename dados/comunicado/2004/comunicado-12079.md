@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12079"
+id: "bcb:comunicado:12079"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12079"
 titulo: "COMUNICADO N. 012079"
-data_publicacao: "2004-04-23"
+data: "2004-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de transferência de controle societário da Arigatô Administradora de Consórcio S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12079"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-23"
 ementa: "Divulga Declaração de Propósito de transferência de controle societário da Arigatô Administradora de Consórcio S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12079"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012079
 

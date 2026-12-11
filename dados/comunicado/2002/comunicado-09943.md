@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9943"
+id: "bcb:comunicado:9943"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9943"
 titulo: "COMUNICADO N. 009943"
-data_publicacao: "2002-08-22"
+data: "2002-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para acolhimen- to de propostas de instituições financeiras para venda de Letras Financeiras do Tesouro (LFT)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9943"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-22"
 ementa: "Divulga condições para acolhimen- to de propostas de instituições financeiras para venda de Letras Financeiras do Tesouro (LFT)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9943"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009943
 

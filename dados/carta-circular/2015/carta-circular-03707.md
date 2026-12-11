@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3707"
+id: "bcb:carta-circular:3707"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3707"
 titulo: "Carta Circular Nº 3.707"
-data_publicacao: "2015-05-29"
+data: "2015-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular 3.601, de 31 de maio de 2013, que divulga critérios para credenciamento e descredenciamento de instituições \"dealers\" que operarão com o Departamento das Reservas Internacionais (Depin)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3707"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-29"
 ementa: "Altera a Carta Circular 3.601, de 31 de maio de 2013, que divulga critérios para credenciamento e descredenciamento de instituições \"dealers\" que operarão com o Departamento das Reservas Internacionais (Depin)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3707"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.707
 

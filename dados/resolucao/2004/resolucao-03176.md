@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3176"
+id: "bcb:resolucao:3176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3176"
 titulo: "Resolução Nº 3.176"
-data_publicacao: "2004-03-08"
+data: "2004-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações nas condições aplicáveis aos financiamentos ao amparo dos recursos do Fundo de Terras e da Reforma Agrária, de que tratam a Lei Complementar 93, de 1998, e o Decreto 4.892, de 2003."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-08"
 ementa: "Dispõe sobre alterações nas condições aplicáveis aos financiamentos ao amparo dos recursos do Fundo de Terras e da Reforma Agrária, de que tratam a Lei Complementar 93, de 1998, e o Decreto 4.892, de 2003."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.176
 

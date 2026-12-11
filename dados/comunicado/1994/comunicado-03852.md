@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3852"
+id: "bcb:comunicado:3852"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3852"
 titulo: "COMUNICADO N. 003852"
-data_publicacao: "1994-04-26"
+data: "1994-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 21 E 22 DE ABRIL DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3852"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-26"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 21 E 22 DE ABRIL DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3852"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003852
 

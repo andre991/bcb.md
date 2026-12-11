@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28534"
+id: "bcb:comunicado:28534"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28534"
 titulo: "Comunicado N° 28.534"
-data_publicacao: "2015-09-28"
+data: "2015-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento de Minas Gerais S.A. BDMG."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28534"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento de Minas Gerais S.A. BDMG."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28534"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.534
 

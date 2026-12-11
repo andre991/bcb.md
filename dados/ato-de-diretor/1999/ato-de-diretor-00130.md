@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-130"
+id: "bcb:ato-de-diretor:130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "130"
 titulo: "ATO-DE-DIRETOR N. 000130"
-data_publicacao: "1999-09-14"
+data: "1999-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido nas empresas GIROBANK S.A. CREDITO, FINANCIAMENTO E INVESTIMENTO (CGC n. 61.002.259/0001-66), GIROBANK DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.279.682/0001-70) e GIROBANK ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 66.650.425/0001- 54), todas em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-14"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido nas empresas GIROBANK S.A. CREDITO, FINANCIAMENTO E INVESTIMENTO (CGC n. 61.002.259/0001-66), GIROBANK DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.279.682/0001-70) e GIROBANK ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 66.650.425/0001- 54), todas em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000130
 

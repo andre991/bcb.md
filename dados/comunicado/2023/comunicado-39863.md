@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39863"
+id: "bcb:comunicado:39863"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39863"
 titulo: "Comunicado N° 39.863"
-data_publicacao: "2023-03-02"
+data: "2023-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controladora de Sociedade de Crédito Direto, conforme consta do pedido de alteração de controle de 30 de agosto de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39863"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-02"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controladora de Sociedade de Crédito Direto, conforme consta do pedido de alteração de controle de 30 de agosto de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39863"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.863
 

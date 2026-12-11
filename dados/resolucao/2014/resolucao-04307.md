@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4307"
+id: "bcb:resolucao:4307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4307"
 titulo: "Resolução Nº 4.307"
-data_publicacao: "2014-01-30"
+data: "2014-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas do Programa de Incentivo à Inovação Tecnológica na Produção Agropecuária (Inovagro), amparado por recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-30"
 ementa: "Ajusta as normas do Programa de Incentivo à Inovação Tecnológica na Produção Agropecuária (Inovagro), amparado por recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.307
 

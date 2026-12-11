@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1421"
+id: "bcb:resolucao:1421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1421"
 titulo: "Resolução Nº 1.421"
-data_publicacao: "1987-11-27"
+data: "1987-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES FINANCEIRAS DE CURTO PRAZO - PROPOSTA DE REDUCAO DA ALIQUOTA - FIXA EM 6% A ALIQUOTA DO IMPOSTO DE RENDA NA FONTE INCIDENTE SOBRE O RENDIMENTO TOTAL DAS OPERACOES FINANCEIRAS DE CURTO PRAZO - ALTERACAO DO ITEM XI DA RESOLUCAO 1401, DE 30/09/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-11-27"
 ementa: "OPERACOES FINANCEIRAS DE CURTO PRAZO - PROPOSTA DE REDUCAO DA ALIQUOTA - FIXA EM 6% A ALIQUOTA DO IMPOSTO DE RENDA NA FONTE INCIDENTE SOBRE O RENDIMENTO TOTAL DAS OPERACOES FINANCEIRAS DE CURTO PRAZO - ALTERACAO DO ITEM XI DA RESOLUCAO 1401, DE 30/09/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.421
 

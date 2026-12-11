@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2096"
+id: "bcb:carta-circular:2096"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2096"
 titulo: "Carta Circular Nº 2.096"
-data_publicacao: "1990-06-26"
+data: "1990-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os encargos financeiros aplicáveis aos financiamentos do PRONAGRI no período de 01.07.90 a 31.12.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2096"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-26"
 ementa: "Divulga os encargos financeiros aplicáveis aos financiamentos do PRONAGRI no período de 01.07.90 a 31.12.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2096"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.096
 

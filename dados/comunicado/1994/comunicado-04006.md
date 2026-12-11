@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4006"
+id: "bcb:comunicado:4006"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4006"
 titulo: "COMUNICADO N. 004006"
-data_publicacao: "1994-06-30"
+data: "1994-06-30"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4006"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-30"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4006"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004006
 

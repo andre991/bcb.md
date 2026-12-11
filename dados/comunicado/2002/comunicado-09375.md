@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9375"
+id: "bcb:comunicado:9375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9375"
 titulo: "COMUNICADO N. 009375"
-data_publicacao: "2002-04-05"
+data: "2002-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no HSBC (Brasil) Consorcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-05"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no HSBC (Brasil) Consorcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009375
 

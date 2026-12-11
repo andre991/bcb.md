@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2198"
+id: "bcb:resolucao:2198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2198"
 titulo: "Resolução Nº 2.198"
-data_publicacao: "1995-09-04"
+data: "1995-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 4º da Resolução nº 2.190, de 23.08.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-04"
 ementa: "Altera o art. 4º da Resolução nº 2.190, de 23.08.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.198
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4005"
+id: "bcb:carta-circular:4005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4005"
 titulo: "Carta Circular N° 4.005"
-data_publicacao: "2020-02-19"
+data: "2020-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o leiaute e as instruções de preenchimento do documento Relatório de Pilar 3, de que trata a Circular nº 3.930, de 14 de fevereiro de 2019 e a Carta Circular nº 3.936, de 26 de fevereiro de 2019."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-19"
 ementa: "Altera o leiaute e as instruções de preenchimento do documento Relatório de Pilar 3, de que trata a Circular nº 3.930, de 14 de fevereiro de 2019 e a Carta Circular nº 3.936, de 26 de fevereiro de 2019."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.005
 

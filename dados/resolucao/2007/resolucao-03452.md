@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3452"
+id: "bcb:resolucao:3452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3452"
 titulo: "Resolução Nº 3.452"
-data_publicacao: "2007-04-26"
+data: "2007-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 1º da Resolução nº 3.334, de 22 de dezembro de 2005, que autoriza transferências do e para o exterior relacionadas às aplicações por parte de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-26"
 ementa: "Altera o art. 1º da Resolução nº 3.334, de 22 de dezembro de 2005, que autoriza transferências do e para o exterior relacionadas às aplicações por parte de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.452
 

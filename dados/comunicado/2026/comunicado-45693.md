@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45693"
+id: "bcb:comunicado:45693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45693"
 titulo: "Comunicado N° 45.693"
-data_publicacao: "2026-08-05"
+data: "2026-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 6 de agosto de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-05"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 6 de agosto de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.693
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-342"
+id: "bcb:resolucao:342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "342"
 titulo: "Resolução Nº 342"
-data_publicacao: "1975-08-21"
+data: "1975-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo fixado na Resolução nº 234/1972 para adaptação das sociedades de crédito e financiamento e do tipo misto ao limite operacional ali previsto."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-08-21"
 ementa: "Prorroga o prazo fixado na Resolução nº 234/1972 para adaptação das sociedades de crédito e financiamento e do tipo misto ao limite operacional ali previsto."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 342
 

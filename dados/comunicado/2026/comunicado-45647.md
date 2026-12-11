@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45647"
+id: "bcb:comunicado:45647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45647"
 titulo: "Comunicado N° 45.647"
-data_publicacao: "2026-07-28"
+data: "2026-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Corretora de Câmbio, conforme consta do pedido de autorização para funcionamento de 18 de junho de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-28"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Corretora de Câmbio, conforme consta do pedido de autorização para funcionamento de 18 de junho de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.647
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1539"
+id: "bcb:circular:1539"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1539"
 titulo: "Circular Nº 1.539"
-data_publicacao: "1989-10-06"
+data: "1989-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamento do Mercado de Câmbio de Taxas Administradas - Viagens Internacionais - Atualização n° 1."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1539"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-06"
 ementa: "Regulamento do Mercado de Câmbio de Taxas Administradas - Viagens Internacionais - Atualização n° 1."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1539"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.539
 

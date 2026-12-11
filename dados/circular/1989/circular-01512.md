@@ -1,15 +1,20 @@
 ---
-id: "circular-1512"
+id: "bcb:circular:1512"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1512"
 titulo: "Circular Nº 1.512"
-data_publicacao: "1989-07-13"
+data: "1989-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITAÇÃO REAJUSTES DE PRESTAÇÕES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1512"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-13"
 ementa: "SISTEMA FINANCEIRO DA HABITAÇÃO REAJUSTES DE PRESTAÇÕES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1512"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.512
 

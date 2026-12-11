@@ -1,15 +1,20 @@
 ---
-id: "circular-3836"
+id: "bcb:circular:3836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3836"
 titulo: "Circular N° 3.836"
-data_publicacao: "2017-06-21"
+data: "2017-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.093, de 1º de março de 2002, que trata do encaixe obrigatório sobre recursos de depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-21"
 ementa: "Altera a Circular nº 3.093, de 1º de março de 2002, que trata do encaixe obrigatório sobre recursos de depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.836
 

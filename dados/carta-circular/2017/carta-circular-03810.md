@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3810"
+id: "bcb:carta-circular:3810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3810"
 titulo: "Carta Circular N° 3.810"
-data_publicacao: "2017-03-15"
+data: "2017-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para remessa de informações de que tratam as Circulares ns. 3.819 e 3.820, de 14 de dezembro de 2016, pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil em regime de liquidação extrajudicial e pelas administradoras de consórcio em regime de liquidação extrajudicial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-15"
 ementa: "Divulga procedimentos para remessa de informações de que tratam as Circulares ns. 3.819 e 3.820, de 14 de dezembro de 2016, pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil em regime de liquidação extrajudicial e pelas administradoras de consórcio em regime de liquidação extrajudicial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.810
 

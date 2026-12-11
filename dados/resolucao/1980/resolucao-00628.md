@@ -1,15 +1,20 @@
 ---
-id: "resolucao-628"
+id: "bcb:resolucao:628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "628"
 titulo: "Resolução Nº 628"
-data_publicacao: "1980-07-23"
+data: "1980-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "TARIFAS DE SERVICOS BANCARIOS - ATUALIZACAO DAS BASES DE REMUNERACAO OBRIGATORIAS REVOGACAO DA RESOLUCAO 575, DE 25/11/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-07-23"
 ementa: "TARIFAS DE SERVICOS BANCARIOS - ATUALIZACAO DAS BASES DE REMUNERACAO OBRIGATORIAS REVOGACAO DA RESOLUCAO 575, DE 25/11/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 628
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-826"
+id: "bcb:resolucao:826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "826"
 titulo: "Resolução Nº 826"
-data_publicacao: "1983-05-25"
+data: "1983-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS MUTUOS DE INVESTIMENTO - ADIA, INDETERMINADAMENTE, O PRAZO PARA ENTRADA EM VIGOR DA RESOLUCAO 817, DE 07/04/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-05-25"
 ementa: "FUNDOS MUTUOS DE INVESTIMENTO - ADIA, INDETERMINADAMENTE, O PRAZO PARA ENTRADA EM VIGOR DA RESOLUCAO 817, DE 07/04/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 826
 

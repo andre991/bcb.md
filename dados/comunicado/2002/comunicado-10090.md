@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10090"
+id: "bcb:comunicado:10090"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10090"
 titulo: "COMUNICADO N. 010090"
-data_publicacao: "2002-09-17"
+data: "2002-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 14, 15 e 16 de setembro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10090"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-17"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 14, 15 e 16 de setembro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10090"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010090
 

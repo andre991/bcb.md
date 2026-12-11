@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-375"
+id: "bcb:resolucao-bcb:375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "375"
 titulo: "Resolução BCB N° 375"
-data_publicacao: "2024-04-03"
+data: "2024-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Define o quadro demonstrativo de Cargos Comissionados Executivos (CCE) e de Funções Comissionadas Executivas (FCE) e a estrutura regimental do Conselho de Controle de Atividades Financeiras (Coaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-03"
 ementa: "Define o quadro demonstrativo de Cargos Comissionados Executivos (CCE) e de Funções Comissionadas Executivas (FCE) e a estrutura regimental do Conselho de Controle de Atividades Financeiras (Coaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 375
 

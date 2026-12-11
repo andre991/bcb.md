@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15536"
+id: "bcb:comunicado:15536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15536"
 titulo: "COMUNICADO N. 015536"
-data_publicacao: "2007-04-03"
+data: "2007-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco de La Nación Agentina"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-03"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco de La Nación Agentina"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015536
 

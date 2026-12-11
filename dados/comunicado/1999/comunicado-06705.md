@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6705"
+id: "bcb:comunicado:6705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6705"
 titulo: "COMUNICADO N. 006705"
-data_publicacao: "1999-04-19"
+data: "1999-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administrador do Banco Bancorp S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-19"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administrador do Banco Bancorp S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006705
 

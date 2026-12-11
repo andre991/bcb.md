@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4698"
+id: "bcb:resolucao:4698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4698"
 titulo: "Resolução N° 4.698"
-data_publicacao: "2018-11-27"
+data: "2018-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.677, de 31 de julho de 2018, que estabelece limites máximos de exposição por cliente e limite máximo de exposições concentradas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-27"
 ementa: "Altera a Resolução nº 4.677, de 31 de julho de 2018, que estabelece limites máximos de exposição por cliente e limite máximo de exposições concentradas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.698
 

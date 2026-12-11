@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42083"
+id: "bcb:comunicado:42083"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42083"
 titulo: "Comunicado N° 42.083"
-data_publicacao: "2024-09-03"
+data: "2024-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42083"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-03"
 ementa: "Divulga nome de pessoa com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42083"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.083
 

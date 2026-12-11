@@ -1,15 +1,20 @@
 ---
-id: "resolucao-960"
+id: "bcb:resolucao:960"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "960"
 titulo: "Resolução Nº 960"
-data_publicacao: "1984-09-12"
+data: "1984-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS, BANCOS DE DESENVOLVIMENTO E BANCOS DE INVESTIMENTO - FIXACAO DO PERCENTUAL EM 22% DO RECOLHIMENTO COMPULSORIO DO BANCO CENTRAL, SOB DEPOSITOS A PRAZO. REVOGACAO DOS ITENS I, II E III DA RESOLUCAO 833, DE 09/06/83 E DA CIRCULAR 786, DE 13/06/83 E DA CARTA-CIRCULAR 895, DE 28/06/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=960"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-12"
 ementa: "BANCOS COMERCIAIS, BANCOS DE DESENVOLVIMENTO E BANCOS DE INVESTIMENTO - FIXACAO DO PERCENTUAL EM 22% DO RECOLHIMENTO COMPULSORIO DO BANCO CENTRAL, SOB DEPOSITOS A PRAZO. REVOGACAO DOS ITENS I, II E III DA RESOLUCAO 833, DE 09/06/83 E DA CIRCULAR 786, DE 13/06/83 E DA CARTA-CIRCULAR 895, DE 28/06/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=960"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 960
 

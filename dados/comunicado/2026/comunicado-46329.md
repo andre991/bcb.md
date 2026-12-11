@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46329"
+id: "bcb:comunicado:46329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46329"
 titulo: "Comunicado N° 46.329"
-data_publicacao: "2026-11-19"
+data: "2026-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração da data de implantação em produção do Grupo de Serviços CAM, na versão 5.13 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-19"
 ementa: "Comunica alteração da data de implantação em produção do Grupo de Serviços CAM, na versão 5.13 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.329
 

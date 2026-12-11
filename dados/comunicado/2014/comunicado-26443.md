@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26443"
+id: "bcb:comunicado:26443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26443"
 titulo: "Comunicado Nº 26.443"
-data_publicacao: "2014-09-15"
+data: "2014-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 12 de setembro de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-15"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 12 de setembro de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.443
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4969"
+id: "bcb:resolucao-cmn:4969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4969"
 titulo: "Resolução CMN N° 4.969"
-data_publicacao: "2021-11-25"
+data: "2021-11-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera Resolução nº 4.662, de 25 de maio de 2018, que dispõe sobre requerimento de margem bilateral de garantia em operações com instrumentos financeiros derivativos realizadas no País ou no exterior por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, não liquidadas por meio de entidade que se interponha como contraparte central."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-25"
 ementa: "Altera Resolução nº 4.662, de 25 de maio de 2018, que dispõe sobre requerimento de margem bilateral de garantia em operações com instrumentos financeiros derivativos realizadas no País ou no exterior por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, não liquidadas por meio de entidade que se interponha como contraparte central."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.969
 

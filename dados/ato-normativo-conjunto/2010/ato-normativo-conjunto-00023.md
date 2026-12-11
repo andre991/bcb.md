@@ -1,14 +1,18 @@
 ---
-id: "ato-normativo-conjunto-23"
+id: "bcb:ato-normativo-conjunto:23"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato Normativo Conjunto"
 numero: "23"
 titulo: "ATO NORMATIVO CONJUNTO 000023"
-data_publicacao: "2010-08-06"
+data: "2010-08-06"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=23"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-06"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=23"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO NORMATIVO CONJUNTO 000023
 

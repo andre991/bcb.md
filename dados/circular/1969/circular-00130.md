@@ -1,15 +1,20 @@
 ---
-id: "circular-130"
+id: "bcb:circular:130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "130"
 titulo: "Circular Nº 130"
-data_publicacao: "1969-10-17"
+data: "1969-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "REVISAO DA CONTABILIZACAO DAS RENDAS OPERACIONAIS - RESOLUCAO 114, DE 07/05/69 - MODIFICACOES NO PACEB - PADRONIZACAO DA CONTABILIDADE DOS ESTABELECIMENTOS BANCARIOS - EXTINCAO E CRIACAO DE CONTAS - REGULAMENTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-10-17"
 ementa: "REVISAO DA CONTABILIZACAO DAS RENDAS OPERACIONAIS - RESOLUCAO 114, DE 07/05/69 - MODIFICACOES NO PACEB - PADRONIZACAO DA CONTABILIDADE DOS ESTABELECIMENTOS BANCARIOS - EXTINCAO E CRIACAO DE CONTAS - REGULAMENTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 130
 

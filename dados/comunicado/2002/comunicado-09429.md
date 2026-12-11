@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9429"
+id: "bcb:comunicado:9429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9429"
 titulo: "COMUNICADO N. 009429"
-data_publicacao: "2002-04-19"
+data: "2002-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Mercurio S.A. Distribuidora de Titulos e Valores Mobiliarios"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-19"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Mercurio S.A. Distribuidora de Titulos e Valores Mobiliarios"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009429
 

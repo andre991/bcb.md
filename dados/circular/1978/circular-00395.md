@@ -1,15 +1,20 @@
 ---
-id: "circular-395"
+id: "bcb:circular:395"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "395"
 titulo: "Circular Nº 395"
-data_publicacao: "1978-10-19"
+data: "1978-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "REDESCONTO ESPECIAL SAFRA 78/79 - CACAU, FUMO, MAMONA E SISAL - PROGRAMACAO DA SAFRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=395"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-10-19"
 ementa: "REDESCONTO ESPECIAL SAFRA 78/79 - CACAU, FUMO, MAMONA E SISAL - PROGRAMACAO DA SAFRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=395"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 395
 

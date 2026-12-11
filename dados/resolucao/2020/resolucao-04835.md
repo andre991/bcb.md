@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4835"
+id: "bcb:resolucao:4835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4835"
 titulo: "Resolução N° 4.835"
-data_publicacao: "2020-06-25"
+data: "2020-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Institui novos fatores de ponderação incidentes sobre as operações de custeio ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) lastreadas em Recursos à Vista, de que trata a Seção 2 (Obrigatórios) do Capítulo 6 (Recursos) do Manual de Crédito Rural (MCR), e promove ajustes em outras disposições do referido Capítulo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-25"
 ementa: "Institui novos fatores de ponderação incidentes sobre as operações de custeio ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) lastreadas em Recursos à Vista, de que trata a Seção 2 (Obrigatórios) do Capítulo 6 (Recursos) do Manual de Crédito Rural (MCR), e promove ajustes em outras disposições do referido Capítulo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.835
 

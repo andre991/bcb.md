@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40225"
+id: "bcb:comunicado:40225"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40225"
 titulo: "Comunicado N° 40.225"
-data_publicacao: "2023-05-30"
+data: "2023-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Valoriza Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40225"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Valoriza Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40225"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.225
 

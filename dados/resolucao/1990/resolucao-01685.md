@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1685"
+id: "bcb:resolucao:1685"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1685"
 titulo: "Resolução Nº 1.685"
-data_publicacao: "1990-02-15"
+data: "1990-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA O BANCO CENTRAL A ACOLHER DEPÓSITOS VOLUNTÁRIOS DOS AGENTES FINANCEIROS CAPTADORES DE DEPÓSITOS DE POUPANÇA E FIXA PRAZO PARA APLICAÇÕES ACIMA DE 10.000 VRF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1685"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-15"
 ementa: "AUTORIZA O BANCO CENTRAL A ACOLHER DEPÓSITOS VOLUNTÁRIOS DOS AGENTES FINANCEIROS CAPTADORES DE DEPÓSITOS DE POUPANÇA E FIXA PRAZO PARA APLICAÇÕES ACIMA DE 10.000 VRF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1685"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.685
 

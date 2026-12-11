@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4630"
+id: "bcb:comunicado:4630"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4630"
 titulo: "COMUNICADO N. 004630"
-data_publicacao: "1995-06-13"
+data: "1995-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 10, 11 e 12 de junho de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4630"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-13"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 10, 11 e 12 de junho de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4630"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004630
 

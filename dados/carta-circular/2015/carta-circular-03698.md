@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3698"
+id: "bcb:carta-circular:3698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3698"
 titulo: "Carta Circular Nº 3.698"
-data_publicacao: "2015-03-03"
+data: "2015-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Anexo à Carta Circular nº 3.681, de 24 de novembro de 2014, que dispõe sobre os procedimentos para a remessa do documento 2071 - Demonstrativo de Limites Operacionais (DLO), de que trata o art. 1º da Circular nº 3.726, de 6 de novembro de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-03"
 ementa: "Altera o Anexo à Carta Circular nº 3.681, de 24 de novembro de 2014, que dispõe sobre os procedimentos para a remessa do documento 2071 - Demonstrativo de Limites Operacionais (DLO), de que trata o art. 1º da Circular nº 3.726, de 6 de novembro de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.698
 

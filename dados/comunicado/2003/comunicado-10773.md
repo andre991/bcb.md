@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10773"
+id: "bcb:comunicado:10773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10773"
 titulo: "COMUNICADO N. 010773"
-data_publicacao: "2003-02-27"
+data: "2003-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administrador do Consórcio Nacional de Utilidades Utilar Uticar S/C Ltda. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-27"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administrador do Consórcio Nacional de Utilidades Utilar Uticar S/C Ltda. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010773
 

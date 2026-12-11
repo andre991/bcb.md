@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37886"
+id: "bcb:comunicado:37886"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37886"
 titulo: "Comunicado N° 37.886"
-data_publicacao: "2021-11-03"
+data: "2021-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da da Accesscrédito Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37886"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade da da Accesscrédito Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37886"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.886
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3743"
+id: "bcb:carta-circular:3743"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3743"
 titulo: "Carta Circular N° 3.743"
-data_publicacao: "2015-12-18"
+data: "2015-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubrica no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de depósitos a prazo contratados com fundos garantidores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3743"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-18"
 ementa: "Cria rubrica no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de depósitos a prazo contratados com fundos garantidores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3743"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.743
 

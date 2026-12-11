@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43445"
+id: "bcb:comunicado:43445"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43445"
 titulo: "Comunicado N° 43.445"
-data_publicacao: "2025-07-04"
+data: "2025-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43445"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-04"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43445"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.445
 

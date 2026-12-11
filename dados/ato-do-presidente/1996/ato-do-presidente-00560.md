@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-560"
+id: "bcb:ato-do-presidente:560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "560"
 titulo: "ATO-PRESI N. 000560"
-data_publicacao: "1996-08-07"
+data: "1996-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar retomada a liquidacao extrajudi- cial da TITULAR DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.063.292/0001-69), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-07"
 ementa: "I - declarar retomada a liquidacao extrajudi- cial da TITULAR DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.063.292/0001-69), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000560
 

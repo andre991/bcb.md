@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16945"
+id: "bcb:comunicado:16945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16945"
 titulo: "COMUNICADO N. 016945"
-data_publicacao: "2008-05-27"
+data: "2008-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Pequenos Empresários, Microempresários e Microempreendedores do Vale do Itajaí - SICREDI Empreendedores SC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Pequenos Empresários, Microempresários e Microempreendedores do Vale do Itajaí - SICREDI Empreendedores SC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016945
 

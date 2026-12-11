@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7934"
+id: "bcb:comunicado:7934"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7934"
 titulo: "COMUNICADO N. 007934"
-data_publicacao: "2000-10-20"
+data: "2000-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de diretor na OMNI S/A CREDITO, FINANCIAMENTO E INVESTIMENTO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7934"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-20"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de diretor na OMNI S/A CREDITO, FINANCIAMENTO E INVESTIMENTO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7934"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007934
 

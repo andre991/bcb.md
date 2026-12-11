@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-597"
+id: "bcb:resolucao-bcb:597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "597"
 titulo: "Resolução BCB N° 597"
-data_publicacao: "2026-09-30"
+data: "2026-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que institui o arranjo de pagamentos Pix e aprova o seu Regulamento, para prever a vedação de processar, liquidar ou viabilizar transações destinadas a loterias de aposta de quota fixa, de que trata o art. 14 da Medida Provisória nº 1.394, de 25 de setembro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-30"
 ementa: "Altera o regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que institui o arranjo de pagamentos Pix e aprova o seu Regulamento, para prever a vedação de processar, liquidar ou viabilizar transações destinadas a loterias de aposta de quota fixa, de que trata o art. 14 da Medida Provisória nº 1.394, de 25 de setembro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 597
 

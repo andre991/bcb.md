@@ -1,15 +1,20 @@
 ---
-id: "circular-1442"
+id: "bcb:circular:1442"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1442"
 titulo: "Circular Nº 1.442"
-data_publicacao: "1989-02-15"
+data: "1989-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece que os empréstimos em conta a pessoas físicas, inclusive cheques especiais, poderão ser aumentados até o valor que indica quando das renovações de contrato."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1442"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-15"
 ementa: "Estabelece que os empréstimos em conta a pessoas físicas, inclusive cheques especiais, poderão ser aumentados até o valor que indica quando das renovações de contrato."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1442"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.442
 

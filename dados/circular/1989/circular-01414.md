@@ -1,15 +1,20 @@
 ---
-id: "circular-1414"
+id: "bcb:circular:1414"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1414"
 titulo: "Circular Nº 1.414"
-data_publicacao: "1989-01-05"
+data: "1989-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Convênio Interbancário de Investimentos Mútuos Brasil/Portugal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1414"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-05"
 ementa: "Dispõe sobre o Convênio Interbancário de Investimentos Mútuos Brasil/Portugal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1414"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.414
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20026"
+id: "bcb:comunicado:20026"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20026"
 titulo: "COMUNICADO N. 020026"
-data_publicacao: "2010-08-12"
+data: "2010-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às Instituições Financeiras e bolsas de valores a decretação da liquidação extrajudicial da Regata Administradora de Consórcios S/C Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20026"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-12"
 ementa: "Comunica às Instituições Financeiras e bolsas de valores a decretação da liquidação extrajudicial da Regata Administradora de Consórcios S/C Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20026"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020026
 

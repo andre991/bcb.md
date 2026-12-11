@@ -1,15 +1,20 @@
 ---
-id: "circular-3958"
+id: "bcb:circular:3958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3958"
 titulo: "Circular N° 3.958"
-data_publicacao: "2019-08-28"
+data: "2019-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações a respeito da divulgação de dados abertos pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-28"
 ementa: "Dispõe sobre a remessa de informações a respeito da divulgação de dados abertos pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.958
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-352"
+id: "bcb:circular:352"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "352"
 titulo: "Circular Nº 352"
-data_publicacao: "1977-07-04"
+data: "1977-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES A PRECOS FIXOS - PRAZOS - APERFEICOAMENTO DA DIVULGACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=352"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-07-04"
 ementa: "OPERACOES A PRECOS FIXOS - PRAZOS - APERFEICOAMENTO DA DIVULGACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=352"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 352
 

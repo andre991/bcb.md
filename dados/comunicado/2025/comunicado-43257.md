@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43257"
+id: "bcb:comunicado:43257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43257"
 titulo: "Comunicado N° 43.257"
-data_publicacao: "2025-06-03"
+data: "2025-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-03"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.257
 

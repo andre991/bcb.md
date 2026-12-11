@@ -1,15 +1,20 @@
 ---
-id: "circular-1007"
+id: "bcb:circular:1007"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1007"
 titulo: "Circular Nº 1.007"
-data_publicacao: "1986-03-10"
+data: "1986-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS COMPLEMENTARES AOS ITENS V E VII DA RESOLUCAO 1094, DE 20/02/86 - AS OPERACOES PARA O FINANCIAMENTO DE CAPITAL DE GIRO POR SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO SUJEITAM-SE A COBRANCA DO IOF COM BASE NAS ALIQUOTAS 4.4.5.1, ALINEAS A, B OU C, PREVISTAS NO MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1007"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-03-10"
 ementa: "NORMAS COMPLEMENTARES AOS ITENS V E VII DA RESOLUCAO 1094, DE 20/02/86 - AS OPERACOES PARA O FINANCIAMENTO DE CAPITAL DE GIRO POR SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO SUJEITAM-SE A COBRANCA DO IOF COM BASE NAS ALIQUOTAS 4.4.5.1, ALINEAS A, B OU C, PREVISTAS NO MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1007"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.007
 

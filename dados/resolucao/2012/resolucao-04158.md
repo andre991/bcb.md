@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4158"
+id: "bcb:resolucao:4158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4158"
 titulo: "Resolução Nº 4.158"
-data_publicacao: "2012-11-22"
+data: "2012-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 9º-S da Resolução nº 2.827, de 30 de março de 2001, aumentando o valor global para contratação de operações de crédito destinadas a financiamentos de contrapartida das obras do Programa de Aceleração do Crescimento (PAC), do Programa Minha Casa Minha Vida (PMCMV) e dos projetos de mobilidade urbana diretamente associados à Copa de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-22"
 ementa: "Altera o art. 9º-S da Resolução nº 2.827, de 30 de março de 2001, aumentando o valor global para contratação de operações de crédito destinadas a financiamentos de contrapartida das obras do Programa de Aceleração do Crescimento (PAC), do Programa Minha Casa Minha Vida (PMCMV) e dos projetos de mobilidade urbana diretamente associados à Copa de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.158
 

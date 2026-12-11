@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-624"
+id: "bcb:instrucao-normativa-bcb:624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "624"
 titulo: "Instrução Normativa BCB N° 624"
-data_publicacao: "2025-05-22"
+data: "2025-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos de solicitações de autorização para classificação diversa na carteira de negociação quando do reconhecimento contábil inicial, para reclassificação de uma operação específica para a carteira bancária ou para a carteira de negociação e para a constituição de mesa de operações dedicada ao registro de transferências internas de riscos com efeitos no requerimento de capital, de que tratam a Resolução CMN nº 4.557, de 23 de fevereiro de 2017, a Resolução BCB nº 265, de 25 de novembro de 2022, e a Resolução BCB nº 111, de 6 de julho de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-22"
 ementa: "Dispõe sobre os procedimentos de solicitações de autorização para classificação diversa na carteira de negociação quando do reconhecimento contábil inicial, para reclassificação de uma operação específica para a carteira bancária ou para a carteira de negociação e para a constituição de mesa de operações dedicada ao registro de transferências internas de riscos com efeitos no requerimento de capital, de que tratam a Resolução CMN nº 4.557, de 23 de fevereiro de 2017, a Resolução BCB nº 265, de 25 de novembro de 2022, e a Resolução BCB nº 111, de 6 de julho de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 624
 

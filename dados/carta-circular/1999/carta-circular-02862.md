@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2862"
+id: "bcb:carta-circular:2862"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2862"
 titulo: "Carta Circular Nº 2.862"
-data_publicacao: "1999-07-09"
+data: "1999-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a celebracao eletronica de operacoes interbancarias de cambio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2862"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-09"
 ementa: "Dispoe sobre a celebracao eletronica de operacoes interbancarias de cambio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2862"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.862
 

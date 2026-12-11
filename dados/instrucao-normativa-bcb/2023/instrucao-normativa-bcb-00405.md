@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-405"
+id: "bcb:instrucao-normativa-bcb:405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "405"
 titulo: "Instrução Normativa BCB N° 405"
-data_publicacao: "2023-07-31"
+data: "2023-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MCR Documento 1 (Requisitos e Instruções de Preenchimento do Sistema de Operações do Crédito Rural e do Proagro - Sicor) do Manual de Crédito Rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-31"
 ementa: "Atualiza o MCR Documento 1 (Requisitos e Instruções de Preenchimento do Sistema de Operações do Crédito Rural e do Proagro - Sicor) do Manual de Crédito Rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 405
 

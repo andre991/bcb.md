@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16157"
+id: "bcb:comunicado:16157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16157"
 titulo: "COMUNICADO N. 016157"
-data_publicacao: "2007-10-04"
+data: "2007-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Unibanco - União de Bancos Brasileiros S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Unibanco - União de Bancos Brasileiros S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016157
 

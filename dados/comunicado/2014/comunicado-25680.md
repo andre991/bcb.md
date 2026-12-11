@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25680"
+id: "bcb:comunicado:25680"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25680"
 titulo: "Comunicado Nº 25.680"
-data_publicacao: "2014-04-17"
+data: "2014-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos de administração no HSBC Bank Brasil S.A. - Banco Múltiplo e na HSBC Corretora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25680"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos de administração no HSBC Bank Brasil S.A. - Banco Múltiplo e na HSBC Corretora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25680"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.680
 

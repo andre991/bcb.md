@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28335"
+id: "bcb:comunicado:28335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28335"
 titulo: "Comunicado Nº 28.335"
-data_publicacao: "2015-08-21"
+data: "2015-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Corretora Geral de Valores e Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-21"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Corretora Geral de Valores e Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.335
 

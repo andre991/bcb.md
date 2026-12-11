@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1786"
+id: "bcb:resolucao:1786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1786"
 titulo: "Resolução Nº 1.786"
-data_publicacao: "1991-02-01"
+data: "1991-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA DO BANCO CENTRAL A INSTITUICOES FINANCEIRAS - EXTINCAO DA LINHA ESPECIAL DE LIQUIDEZ INSTITUIDA PELA RESOLUCAO 1717, DE 29/05/90 E APROVACAO DO REGULAMENTO QUE DISCIPLINA A CONCESSAO DE ASSISTENCIA FINANCEIRA AS INSTITUICOES FINANCEIRAS - REVOGACAO DAS RESOLUCOES 1598, DE 29/03/89, 1664, DE 29/11/89, 1717, DE 29/05/90, 1771, DE 28/11/90, 1782, DE 27/12/90, DAS CIRCULARES 1796, DE 28/11/90, 1873 E 1874, DE 27/12/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-01"
 ementa: "ASSISTENCIA FINANCEIRA DO BANCO CENTRAL A INSTITUICOES FINANCEIRAS - EXTINCAO DA LINHA ESPECIAL DE LIQUIDEZ INSTITUIDA PELA RESOLUCAO 1717, DE 29/05/90 E APROVACAO DO REGULAMENTO QUE DISCIPLINA A CONCESSAO DE ASSISTENCIA FINANCEIRA AS INSTITUICOES FINANCEIRAS - REVOGACAO DAS RESOLUCOES 1598, DE 29/03/89, 1664, DE 29/11/89, 1717, DE 29/05/90, 1771, DE 28/11/90, 1782, DE 27/12/90, DAS CIRCULARES 1796, DE 28/11/90, 1873 E 1874, DE 27/12/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.786
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3058"
+id: "bcb:resolucao:3058"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3058"
 titulo: "Resolução Nº 3.058"
-data_publicacao: "2002-12-20"
+data: "2002-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Introduz alterações no Regulamento anexo à Resolução 2.771, de 2000, que disciplina a constituição e o funcionamento de cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3058"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-20"
 ementa: "Introduz alterações no Regulamento anexo à Resolução 2.771, de 2000, que disciplina a constituição e o funcionamento de cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3058"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.058
 

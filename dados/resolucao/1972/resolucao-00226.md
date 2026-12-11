@@ -1,15 +1,20 @@
 ---
-id: "resolucao-226"
+id: "bcb:resolucao:226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "226"
 titulo: "Resolução Nº 226"
-data_publicacao: "1972-07-04"
+data: "1972-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "CONTAS CAUCAO - REVITALIZACAO DO SEU USO COMO MEIO HABIL PARA A CONTINUIDADE DAS LINHAS DE CREDITO A EMPRESAS INDUSTRIAIS OU COMERCIAIS, ESTAS QUANDO OPERANDO EM EXPORTACAO - ALTERACAO DA RESOLUCAO 207, DE 02/02/72."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-07-04"
 ementa: "CONTAS CAUCAO - REVITALIZACAO DO SEU USO COMO MEIO HABIL PARA A CONTINUIDADE DAS LINHAS DE CREDITO A EMPRESAS INDUSTRIAIS OU COMERCIAIS, ESTAS QUANDO OPERANDO EM EXPORTACAO - ALTERACAO DA RESOLUCAO 207, DE 02/02/72."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 226
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42431"
+id: "bcb:comunicado:42431"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42431"
 titulo: "Comunicado N° 42.431"
-data_publicacao: "2024-11-19"
+data: "2024-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 15, 16, 17 e 18 de novembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42431"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-19"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 15, 16, 17 e 18 de novembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42431"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.431
 

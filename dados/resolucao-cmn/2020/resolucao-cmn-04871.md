@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4871"
+id: "bcb:resolucao-cmn:4871"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4871"
 titulo: "Resolução CMN N° 4.871"
-data_publicacao: "2020-11-27"
+data: "2020-11-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera o Regulamento anexo à Resolução nº 1.120, de 4 de abril de 1986, e o Regulamento anexo à Resolução nº 1.655, de 26 de outubro de 1989, que disciplinam a constituição, a organização e o funcionamento, respectivamente, das sociedades distribuidoras de títulos e valores mobiliários e das sociedades corretoras de títulos e valores mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4871"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-27"
 ementa: "Altera o Regulamento anexo à Resolução nº 1.120, de 4 de abril de 1986, e o Regulamento anexo à Resolução nº 1.655, de 26 de outubro de 1989, que disciplinam a constituição, a organização e o funcionamento, respectivamente, das sociedades distribuidoras de títulos e valores mobiliários e das sociedades corretoras de títulos e valores mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4871"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.871
 

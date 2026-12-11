@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3907"
+id: "bcb:carta-circular:3907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3907"
 titulo: "Carta Circular N° 3.907"
-data_publicacao: "2018-09-10"
+data: "2018-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os modelos dos relatórios do Processo Interno de Avaliação da Adequação de Capital (Icaap) e do Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp), de que trata a Circular nº 3.846, de 13 de setembro de 2017."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-10"
 ementa: "Divulga os modelos dos relatórios do Processo Interno de Avaliação da Adequação de Capital (Icaap) e do Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp), de que trata a Circular nº 3.846, de 13 de setembro de 2017."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.907
 

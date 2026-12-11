@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-295"
+id: "bcb:instrucao-normativa-bcb:295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "295"
 titulo: "Instrução Normativa BCB N° 295"
-data_publicacao: "2022-08-16"
+data: "2022-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de preenchimento do documento de código 2062 - Demonstrativo de Limites Operacionais Individuais (DLI), de que trata a Instrução Normativa BCB nº 85, de 10 de março de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-16"
 ementa: "Altera as Instruções de preenchimento do documento de código 2062 - Demonstrativo de Limites Operacionais Individuais (DLI), de que trata a Instrução Normativa BCB nº 85, de 10 de março de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 295
 

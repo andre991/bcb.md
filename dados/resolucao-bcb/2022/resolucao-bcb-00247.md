@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-247"
+id: "bcb:resolucao-bcb:247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "247"
 titulo: "Resolução BCB N° 247"
-data_publicacao: "2022-10-05"
+data: "2022-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Cria o Conselho Editorial do Manual de Elaboração de Documentos (CE/MED) do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-05"
 ementa: "Cria o Conselho Editorial do Manual de Elaboração de Documentos (CE/MED) do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 247
 

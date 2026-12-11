@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-458"
+id: "bcb:resolucao-bcb:458"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "458"
 titulo: "Resolução BCB N° 458"
-data_publicacao: "2025-03-20"
+data: "2025-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Constitui grupo de trabalho interdepartamental – GTI, para organizar a atuação do Banco Central do Brasil na 30ª Conferência das Nações Unidas sobre Mudança do Clima – Conferência das Partes – COP30."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=458"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-20"
 ementa: "Constitui grupo de trabalho interdepartamental – GTI, para organizar a atuação do Banco Central do Brasil na 30ª Conferência das Nações Unidas sobre Mudança do Clima – Conferência das Partes – COP30."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=458"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 458
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45668"
+id: "bcb:comunicado:45668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45668"
 titulo: "Comunicado N° 45.668"
-data_publicacao: "2026-07-31"
+data: "2026-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos complementares relativos à divulgação dos documentos previstos no Plano Contábil das Instituições do Sistema Financeiro Nacional – Cosif, por meio do Sistema Cosif e da página do Banco Central do Brasil na Internet, de que trata o Comunicado nº 44.132, de 31 de outubro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-31"
 ementa: "Comunica procedimentos complementares relativos à divulgação dos documentos previstos no Plano Contábil das Instituições do Sistema Financeiro Nacional – Cosif, por meio do Sistema Cosif e da página do Banco Central do Brasil na Internet, de que trata o Comunicado nº 44.132, de 31 de outubro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.668
 

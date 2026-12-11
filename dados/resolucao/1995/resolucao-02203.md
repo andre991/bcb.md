@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2203"
+id: "bcb:resolucao:2203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2203"
 titulo: "Resolução Nº 2.203"
-data_publicacao: "1995-09-28"
+data: "1995-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Conversão em investimento, no âmbito do Programa Nacional de Desestatização, de créditos externos correspondentes a dívidas de entidades do Setor Público Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-28"
 ementa: "Conversão em investimento, no âmbito do Programa Nacional de Desestatização, de créditos externos correspondentes a dívidas de entidades do Setor Público Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.203
 

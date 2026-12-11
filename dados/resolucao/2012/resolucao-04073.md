@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4073"
+id: "bcb:resolucao:4073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4073"
 titulo: "Resolução Nº 4.073"
-data_publicacao: "2012-04-26"
+data: "2012-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição de banco comercial sob controle societário de bolsa de valores, de bolsa de mercadorias e futuros ou de bolsa de valores e de mercadorias e futuros, para desempenhar funções de liquidante e de custodiante central referentes às operações nela cursadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-26"
 ementa: "Dispõe sobre a constituição de banco comercial sob controle societário de bolsa de valores, de bolsa de mercadorias e futuros ou de bolsa de valores e de mercadorias e futuros, para desempenhar funções de liquidante e de custodiante central referentes às operações nela cursadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.073
 

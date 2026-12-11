@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23450"
+id: "bcb:comunicado:23450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23450"
 titulo: "Comunicado Nº 23.450"
-data_publicacao: "2013-02-05"
+data: "2013-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da Companhia Hipotecária Piratini - CHP e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-05"
 ementa: "Divulga Declaração de Propósito relativa à constituição da Companhia Hipotecária Piratini - CHP e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.450
 

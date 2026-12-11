@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-560"
+id: "bcb:resolucao-bcb:560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "560"
 titulo: "Resolução BCB N° 560"
-data_publicacao: "2026-04-23"
+data: "2026-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os limites mínimos do indicador Liquidez de Curto Prazo – LCR e do indicador Liquidez de Curto Prazo Simplificado – LCRS e as condições para seu cumprimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-23"
 ementa: "Dispõe sobre os limites mínimos do indicador Liquidez de Curto Prazo – LCR e do indicador Liquidez de Curto Prazo Simplificado – LCRS e as condições para seu cumprimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 560
 

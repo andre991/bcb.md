@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32637"
+id: "bcb:comunicado:32637"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32637"
 titulo: "Comunicado N° 32.637"
-data_publicacao: "2018-10-05"
+data: "2018-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/11/2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32637"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-05"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/11/2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32637"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.637
 

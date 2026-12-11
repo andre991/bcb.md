@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8234"
+id: "bcb:comunicado:8234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8234"
 titulo: "COMUNICADO N. 008234"
-data_publicacao: "2001-03-02"
+data: "2001-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Cria novas contas de clientes, a nova conta de subcustodia Tipo 80- \"Cliente Especifico\" e o novo tipo de custodia 88 - \"Reservas Tecni- cas\", e faculta a utilizacao da conta de subcustodia Tipo 70 - \"Cliente Especial\" nas hipoteses que menciona."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-02"
 ementa: "Cria novas contas de clientes, a nova conta de subcustodia Tipo 80- \"Cliente Especifico\" e o novo tipo de custodia 88 - \"Reservas Tecni- cas\", e faculta a utilizacao da conta de subcustodia Tipo 70 - \"Cliente Especial\" nas hipoteses que menciona."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008234
 

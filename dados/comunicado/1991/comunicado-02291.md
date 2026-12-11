@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2291"
+id: "bcb:comunicado:2291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2291"
 titulo: "COMUNICADO N. 002291"
-data_publicacao: "1991-02-01"
+data: "1991-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A NECESSIDADE DE AUTORIZACAO PREVIA PARA A CONTRATACAO DE OPERACOES DE ARRENDAMENTO SIMPLES, ALUGUEL DE EQUIPAMENTOS E AFRETAMENTO DE EMBARCA- COES"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-01"
 ementa: "COMUNICA A NECESSIDADE DE AUTORIZACAO PREVIA PARA A CONTRATACAO DE OPERACOES DE ARRENDAMENTO SIMPLES, ALUGUEL DE EQUIPAMENTOS E AFRETAMENTO DE EMBARCA- COES"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002291
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3283"
+id: "bcb:comunicado:3283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3283"
 titulo: "COMUNICADO N. 003283"
-data_publicacao: "1993-04-14"
+data: "1993-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE ABRIL DE 1993 E A TRD PARA OS DIAS 15, 16, 19, 20, 22, 23, 26, 27, 28, 29 E 30 DE ABRIL DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-14"
 ementa: "FIXA A TR PARA O MES DE ABRIL DE 1993 E A TRD PARA OS DIAS 15, 16, 19, 20, 22, 23, 26, 27, 28, 29 E 30 DE ABRIL DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003283
 

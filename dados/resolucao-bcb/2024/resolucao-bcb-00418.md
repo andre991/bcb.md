@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-418"
+id: "bcb:resolucao-bcb:418"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "418"
 titulo: "Resolução BCB N° 418"
-data_publicacao: "2024-10-02"
+data: "2024-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece, no âmbito do Banco Central do Brasil, procedimentos para o atendimento às demandas formuladas com base na Lei nº 12.527, de 18 de novembro de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=418"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-02"
 ementa: "Estabelece, no âmbito do Banco Central do Brasil, procedimentos para o atendimento às demandas formuladas com base na Lei nº 12.527, de 18 de novembro de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=418"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 418
 

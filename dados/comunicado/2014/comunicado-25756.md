@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25756"
+id: "bcb:comunicado:25756"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25756"
 titulo: "Comunicado Nº 25.756"
-data_publicacao: "2014-05-02"
+data: "2014-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração nas empresas HSBC Bank Brasil S.A. - Banco Múltiplo, HSBC Finance (Brasil) S.A. - Banco Múltiplo e HSBC Leasing Arrendamento Mercantil (Brasil) S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25756"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração nas empresas HSBC Bank Brasil S.A. - Banco Múltiplo, HSBC Finance (Brasil) S.A. - Banco Múltiplo e HSBC Leasing Arrendamento Mercantil (Brasil) S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25756"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.756
 

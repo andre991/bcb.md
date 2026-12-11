@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28610"
+id: "bcb:comunicado:28610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28610"
 titulo: "Comunicado N° 28.610"
-data_publicacao: "2015-10-14"
+data: "2015-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 10, 11, 12 e 13 de outubro de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-14"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 10, 11, 12 e 13 de outubro de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.610
 

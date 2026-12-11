@@ -1,15 +1,20 @@
 ---
-id: "circular-2451"
+id: "bcb:circular:2451"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2451"
 titulo: "Circular Nº 2.451"
-data_publicacao: "1994-07-21"
+data: "1994-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o art. 8º da Resolução nº 2.008, de 28.07.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2451"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-21"
 ementa: "Regulamenta o art. 8º da Resolução nº 2.008, de 28.07.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2451"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.451
 

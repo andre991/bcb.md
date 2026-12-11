@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4183"
+id: "bcb:resolucao:4183"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4183"
 titulo: "Resolução Nº 4.183"
-data_publicacao: "2013-01-31"
+data: "2013-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as disposições do Manual de Crédito Rural (MCR) com a finalidade de conceder prazo adicional para pagamento da primeira parcela dos financiamentos de estocagem contratados em 2012 no âmbito do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4183"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-31"
 ementa: "Altera as disposições do Manual de Crédito Rural (MCR) com a finalidade de conceder prazo adicional para pagamento da primeira parcela dos financiamentos de estocagem contratados em 2012 no âmbito do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4183"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.183
 

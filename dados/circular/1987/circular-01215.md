@@ -1,15 +1,20 @@
 ---
-id: "circular-1215"
+id: "bcb:circular:1215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1215"
 titulo: "Circular Nº 1.215"
-data_publicacao: "1987-08-06"
+data: "1987-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS DE APLICACOES DE CURTO PRAZO - REGULAMENTO ANEXO A RESOLUCAO 1199, DE 10/10/86 - REMESSA DE DOCUMENTOS - PROPOE ALTERAR PARA 60 DIAS APOS O ENCERRAMENTO DO SEMESTRE A QUE SE REFERIREM, O PRAZO MAXIMO PARA REMESSA AO BANCO CENTRAL DO BRASIL DOS DOCUMENTOS MENCIONADOS NO REGULAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-06"
 ementa: "FUNDOS DE APLICACOES DE CURTO PRAZO - REGULAMENTO ANEXO A RESOLUCAO 1199, DE 10/10/86 - REMESSA DE DOCUMENTOS - PROPOE ALTERAR PARA 60 DIAS APOS O ENCERRAMENTO DO SEMESTRE A QUE SE REFERIREM, O PRAZO MAXIMO PARA REMESSA AO BANCO CENTRAL DO BRASIL DOS DOCUMENTOS MENCIONADOS NO REGULAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.215
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1931"
+id: "bcb:circular:1931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1931"
 titulo: "Circular Nº 1.931"
-data_publicacao: "1991-04-09"
+data: "1991-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS COMPLEMENTARES PARA O CONTINGENCIAMENTO DE CRÉDITO E A AMORTIZAÇÃO MÍNIMA DE SALDOS DEVEDORES DE USUÁRIOS DE CARTÕES DE CRÉDITO, DETERMINADOS PELA RESOLUÇÃO Nº 1.715, DE 29.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-09"
 ementa: "ESTABELECE NORMAS COMPLEMENTARES PARA O CONTINGENCIAMENTO DE CRÉDITO E A AMORTIZAÇÃO MÍNIMA DE SALDOS DEVEDORES DE USUÁRIOS DE CARTÕES DE CRÉDITO, DETERMINADOS PELA RESOLUÇÃO Nº 1.715, DE 29.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.931
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3025"
+id: "bcb:circular:3025"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3025"
 titulo: "Circular Nº 3.025"
-data_publicacao: "2001-01-24"
+data: "2001-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios aplicáveis às operações de arrendamento mercantil externo (\"leasing\") - Resolução nº 1.969, de 1992."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3025"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-24"
 ementa: "Estabelece critérios aplicáveis às operações de arrendamento mercantil externo (\"leasing\") - Resolução nº 1.969, de 1992."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3025"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.025
 

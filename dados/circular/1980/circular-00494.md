@@ -1,15 +1,20 @@
 ---
-id: "circular-494"
+id: "bcb:circular:494"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "494"
 titulo: "Circular Nº 494"
-data_publicacao: "1980-01-14"
+data: "1980-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA ESPECIAL DE LIQUIDACAO E DE CUSTODIA DE LETRAS DO TESOURO NACIONAL (SELIC) - PROPOSTA DE ALTERACAO NO REGULAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=494"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-14"
 ementa: "SISTEMA ESPECIAL DE LIQUIDACAO E DE CUSTODIA DE LETRAS DO TESOURO NACIONAL (SELIC) - PROPOSTA DE ALTERACAO NO REGULAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=494"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 494
 

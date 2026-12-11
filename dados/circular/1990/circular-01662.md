@@ -1,15 +1,20 @@
 ---
-id: "circular-1662"
+id: "bcb:circular:1662"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1662"
 titulo: "Circular Nº 1.662"
-data_publicacao: "1990-04-10"
+data: "1990-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.03.90 NORMAS OPERACIONAIS APLICÁVEIS AO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA - SELIC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1662"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-10"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.03.90 NORMAS OPERACIONAIS APLICÁVEIS AO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA - SELIC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1662"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.662
 

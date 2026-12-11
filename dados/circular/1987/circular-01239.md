@@ -1,15 +1,20 @@
 ---
-id: "circular-1239"
+id: "bcb:circular:1239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1239"
 titulo: "Circular Nº 1.239"
-data_publicacao: "1987-10-07"
+data: "1987-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO AGROINDUSTRIAL - RESOLUCAO 1132, DE 15/05/86 - CIRCULAR 1062, DE 27/08/86 - FIXACAO DE ENCARGOS FINANCEIROS PARA O PERIODO DE 01/09/87 A 29/02/88, PARA PROJETOS LOCALIZADOS NAS AREAS DA SUDAM, SUDENE, ESPIRITO SANTO E VALE DO JEQUITINHONHA (MG) E PROJETOS LOCALIZADOS NAS DEMAIS REGIOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-07"
 ementa: "CREDITO AGROINDUSTRIAL - RESOLUCAO 1132, DE 15/05/86 - CIRCULAR 1062, DE 27/08/86 - FIXACAO DE ENCARGOS FINANCEIROS PARA O PERIODO DE 01/09/87 A 29/02/88, PARA PROJETOS LOCALIZADOS NAS AREAS DA SUDAM, SUDENE, ESPIRITO SANTO E VALE DO JEQUITINHONHA (MG) E PROJETOS LOCALIZADOS NAS DEMAIS REGIOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.239
 

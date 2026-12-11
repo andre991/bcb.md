@@ -1,15 +1,20 @@
 ---
-id: "circular-1714"
+id: "bcb:circular:1714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1714"
 titulo: "Circular Nº 1.714"
-data_publicacao: "1990-05-04"
+data: "1990-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA -MEDIDAS COMPLEMENTARES À CIRCULAR Nº 1.648, DE 03.4.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-04"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA -MEDIDAS COMPLEMENTARES À CIRCULAR Nº 1.648, DE 03.4.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.714
 

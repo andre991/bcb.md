@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1363"
+id: "bcb:ato-do-presidente:1363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1363"
 titulo: "Ato do Presidente N° 1.363"
-data_publicacao: "2023-05-26"
+data: "2023-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Patacão Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-26"
 ementa: "Decreta a liquidação extrajudicial da Patacão Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.363
 

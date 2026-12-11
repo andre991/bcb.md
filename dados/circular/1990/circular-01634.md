@@ -1,15 +1,20 @@
 ---
-id: "circular-1634"
+id: "bcb:circular:1634"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1634"
 titulo: "Circular Nº 1.634"
-data_publicacao: "1990-03-29"
+data: "1990-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - CONVERSAO ADICIONAL DE CRUZEIROS PARA PAGAMENTO DE EMPREGADOS POR PARTE DE PRODUTORES RURAIS - PORTARIA DO MINISTERIO DA ECONOMIA, FAZENDA E PLANEJAMENTO 064, DE 23/03/90 - REGULAMENTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1634"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-29"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - CONVERSAO ADICIONAL DE CRUZEIROS PARA PAGAMENTO DE EMPREGADOS POR PARTE DE PRODUTORES RURAIS - PORTARIA DO MINISTERIO DA ECONOMIA, FAZENDA E PLANEJAMENTO 064, DE 23/03/90 - REGULAMENTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1634"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.634
 

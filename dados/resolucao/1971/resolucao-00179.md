@@ -1,15 +1,20 @@
 ---
-id: "resolucao-179"
+id: "bcb:resolucao:179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "179"
 titulo: "Resolução Nº 179"
-data_publicacao: "1971-03-29"
+data: "1971-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "FIXACAO DO CURSO DE CAMBIO - PUBLICACAO PERIODICA NO DIARIO OFICIAL DA UNIAO, COM BASE NAS TAXAS DE COMPRA E VENDA PARA ENTREGA PRONTA, DIARIAMENTE PELO BANCO CENTRAL. DISPENSA AS BOLSAS DE VALORES DA APURACAO DO CURSO DE CAMBIO, BEM COMO OS BANCOS, FIRMAS E SOCIEDADES CORRETORAS DA REMESSA AQUELAS ENTIDADES DOS INFORMES PERTINENTES. REVOGACAO DO ITEM X DA RESOLUCAO 38, DE 15/1066."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-03-29"
 ementa: "FIXACAO DO CURSO DE CAMBIO - PUBLICACAO PERIODICA NO DIARIO OFICIAL DA UNIAO, COM BASE NAS TAXAS DE COMPRA E VENDA PARA ENTREGA PRONTA, DIARIAMENTE PELO BANCO CENTRAL. DISPENSA AS BOLSAS DE VALORES DA APURACAO DO CURSO DE CAMBIO, BEM COMO OS BANCOS, FIRMAS E SOCIEDADES CORRETORAS DA REMESSA AQUELAS ENTIDADES DOS INFORMES PERTINENTES. REVOGACAO DO ITEM X DA RESOLUCAO 38, DE 15/1066."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 179
 

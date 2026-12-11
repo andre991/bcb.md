@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3215"
+id: "bcb:carta-circular:3215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3215"
 titulo: "Carta Circular Nº 3.215"
-data_publicacao: "2005-11-14"
+data: "2005-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a custódia dos títulos das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, no Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-14"
 ementa: "Dispõe sobre a custódia dos títulos das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, no Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.215
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2198"
+id: "bcb:carta-circular:2198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2198"
 titulo: "Carta Circular Nº 2.198"
-data_publicacao: "1991-08-15"
+data: "1991-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE A NECESSIDADE DE CORRECAO CAMBIAL E DEMAIS CONDICOES APLICAVEIS AOS ADIANTAMENTOS PARA FUTURO AUMENTO DE CAPITAL COM RECURSOS PROVENIENTES DO EXTERIOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-15"
 ementa: "ESTABELECE A NECESSIDADE DE CORRECAO CAMBIAL E DEMAIS CONDICOES APLICAVEIS AOS ADIANTAMENTOS PARA FUTURO AUMENTO DE CAPITAL COM RECURSOS PROVENIENTES DO EXTERIOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.198
 

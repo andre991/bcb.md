@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-527"
+id: "bcb:instrucao-normativa-bcb:527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "527"
 titulo: "Instrução Normativa BCB N° 527"
-data_publicacao: "2024-09-26"
+data: "2024-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução normativa BCB nº 94, de 8 de abril de 2021, que consolida os procedimentos para remessa de informações sobre cotistas de fundos de investimento, de que trata a Resolução BCB nº 38, de 11 de novembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-26"
 ementa: "Altera a Instrução normativa BCB nº 94, de 8 de abril de 2021, que consolida os procedimentos para remessa de informações sobre cotistas de fundos de investimento, de que trata a Resolução BCB nº 38, de 11 de novembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 527
 

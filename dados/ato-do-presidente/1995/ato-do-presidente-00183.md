@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-183"
+id: "bcb:ato-do-presidente:183"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "183"
 titulo: "ATO-PRESI N. 000183"
-data_publicacao: "1995-01-10"
+data: "1995-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO no BANCO DO ESTADO DE SAO PAULO S.A., com sede em Sao Paulo (SP), ora sob regime de administracao especial temporaria, a comissao composta pelo Sr. ANTONIO CARLOS VERZOLA (matricula n. 0.900.790-3), na funcao de Presidente, e pelo Sr. CARLOS JOSE BRAZ GOMES DE LEMOS (matricula n. 1.838.084-0) e Sr. IRMA YOSHIE SANO (matricula n. 4.425.834-8), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=183"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-10"
 ementa: "nomear, para proceder a INQUERITO no BANCO DO ESTADO DE SAO PAULO S.A., com sede em Sao Paulo (SP), ora sob regime de administracao especial temporaria, a comissao composta pelo Sr. ANTONIO CARLOS VERZOLA (matricula n. 0.900.790-3), na funcao de Presidente, e pelo Sr. CARLOS JOSE BRAZ GOMES DE LEMOS (matricula n. 1.838.084-0) e Sr. IRMA YOSHIE SANO (matricula n. 4.425.834-8), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=183"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000183
 

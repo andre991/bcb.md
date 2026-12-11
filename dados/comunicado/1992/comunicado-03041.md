@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3041"
+id: "bcb:comunicado:3041"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3041"
 titulo: "COMUNICADO N. 003041"
-data_publicacao: "1992-10-06"
+data: "1992-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS DAS CONTAS DE DEPOSITO ESPE- CIAL REMUNERADO DECORRENTES DA CONVER- SAO DE QUE TRATA A CIRCULAR N. 2.001, DE 06.08.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3041"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-06"
 ementa: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS DAS CONTAS DE DEPOSITO ESPE- CIAL REMUNERADO DECORRENTES DA CONVER- SAO DE QUE TRATA A CIRCULAR N. 2.001, DE 06.08.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3041"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003041
 

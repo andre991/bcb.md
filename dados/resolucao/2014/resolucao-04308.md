@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4308"
+id: "bcb:resolucao:4308"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4308"
 titulo: "Resolução Nº 4.308"
-data_publicacao: "2014-01-30"
+data: "2014-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.122, de 2 de agosto de 2012, que estabelece requisitos e procedimentos para constituição, autorização para funcionamento, cancelamento de autorização, alterações de controle, reorganizações societárias e condições para o exercício de cargos em órgãos estatutários ou contratuais das instituições que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4308"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-30"
 ementa: "Altera a Resolução nº 4.122, de 2 de agosto de 2012, que estabelece requisitos e procedimentos para constituição, autorização para funcionamento, cancelamento de autorização, alterações de controle, reorganizações societárias e condições para o exercício de cargos em órgãos estatutários ou contratuais das instituições que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4308"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.308
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-367"
+id: "bcb:resolucao-bcb:367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "367"
 titulo: "Resolução BCB N° 367"
-data_publicacao: "2024-01-25"
+data: "2024-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções BCB ns. 2, 5, 6, 7, 8 e 9, de 12 de agosto de 2020; 13, de 9 de setembro de 2020; 15, de 17 de setembro de 2020; 33, de 29 de outubro de 2020; 59, de 23 de dezembro de 2020; 66, de 26 de janeiro de 2021; 92, de 6 de maio de 2021; 120, de 27 de julho de 2021; 146, de 28 de setembro de 2021; 168, de 1º de dezembro de 2021; e 170, de 9 de dezembro de 2021, para incluir em seus escopos de aplicação as sociedades corretoras de títulos e valores mobiliários, as sociedades distribuidoras de títulos e valores mobiliários e as sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-25"
 ementa: "Altera as Resoluções BCB ns. 2, 5, 6, 7, 8 e 9, de 12 de agosto de 2020; 13, de 9 de setembro de 2020; 15, de 17 de setembro de 2020; 33, de 29 de outubro de 2020; 59, de 23 de dezembro de 2020; 66, de 26 de janeiro de 2021; 92, de 6 de maio de 2021; 120, de 27 de julho de 2021; 146, de 28 de setembro de 2021; 168, de 1º de dezembro de 2021; e 170, de 9 de dezembro de 2021, para incluir em seus escopos de aplicação as sociedades corretoras de títulos e valores mobiliários, as sociedades distribuidoras de títulos e valores mobiliários e as sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 367
 

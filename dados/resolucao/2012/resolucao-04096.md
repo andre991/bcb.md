@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4096"
+id: "bcb:resolucao:4096"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4096"
 titulo: "Resolução Nº 4.096"
-data_publicacao: "2012-06-28"
+data: "2012-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o percentual de direcionamento da exigibilidade de aplicação dos recursos obrigatórios em operações de crédito rural, previsto na Seção 6-2 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4096"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-28"
 ementa: "Altera o percentual de direcionamento da exigibilidade de aplicação dos recursos obrigatórios em operações de crédito rural, previsto na Seção 6-2 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4096"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.096
 

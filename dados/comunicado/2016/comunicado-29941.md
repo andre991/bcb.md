@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29941"
+id: "bcb:comunicado:29941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29941"
 titulo: "Comunicado N° 29.941"
-data_publicacao: "2016-09-16"
+data: "2016-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Scania Banco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-16"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Scania Banco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.941
 

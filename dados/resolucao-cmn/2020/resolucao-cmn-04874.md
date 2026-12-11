@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4874"
+id: "bcb:resolucao-cmn:4874"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4874"
 titulo: "Resolução CMN N° 4.874"
-data_publicacao: "2020-12-23"
+data: "2020-12-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Eleva o limite de crédito da linha de Financiamento para Recuperação de Cafezais Danificados no âmbito do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4874"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-23"
 ementa: "Eleva o limite de crédito da linha de Financiamento para Recuperação de Cafezais Danificados no âmbito do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4874"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.874
 

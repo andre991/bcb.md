@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11779"
+id: "bcb:comunicado:11779"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11779"
 titulo: "COMUNICADO N. 011779"
-data_publicacao: "2004-01-15"
+data: "2004-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Retifica data de liquidação do leilão 2004/009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11779"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-15"
 ementa: "Retifica data de liquidação do leilão 2004/009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11779"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011779
 

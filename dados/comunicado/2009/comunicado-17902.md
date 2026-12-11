@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17902"
+id: "bcb:comunicado:17902"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17902"
 titulo: "COMUNICADO N. 017902"
-data_publicacao: "2009-01-12"
+data: "2009-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Catálogo de Mensagens e de Arquivos da RSFN e do Dicionário de Domínios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17902"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-12"
 ementa: "Comunica publicação de nova versão do Catálogo de Mensagens e de Arquivos da RSFN e do Dicionário de Domínios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17902"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017902
 

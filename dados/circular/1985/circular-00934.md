@@ -1,15 +1,20 @@
 ---
-id: "circular-934"
+id: "bcb:circular:934"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "934"
 titulo: "Circular Nº 934"
-data_publicacao: "1985-06-05"
+data: "1985-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS AUTORIZADAS A REALIZACAO DE OPERACOES DE CESSAO E AQUISICAO DE CREDITOS ENTRE BANCOS DE INVESTIMENTO, SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO E BANCOS COMERCIAIS - REVOGACAO DO ITEM II DA RESOLUCAO 523, DE 14/03/79 E DA CIRCULAR 929, DE 07/05/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=934"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-05"
 ementa: "INSTITUICOES FINANCEIRAS AUTORIZADAS A REALIZACAO DE OPERACOES DE CESSAO E AQUISICAO DE CREDITOS ENTRE BANCOS DE INVESTIMENTO, SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO E BANCOS COMERCIAIS - REVOGACAO DO ITEM II DA RESOLUCAO 523, DE 14/03/79 E DA CIRCULAR 929, DE 07/05/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=934"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 934
 

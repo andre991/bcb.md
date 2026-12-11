@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-587"
+id: "bcb:resolucao-bcb:587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "587"
 titulo: "Resolução BCB N° 587"
-data_publicacao: "2026-09-18"
+data: "2026-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 1, de 12 de agosto de 2020, que institui o arranjo de pagamentos Pix e aprova o seu Regulamento, para ajustar dispositivo relacionado aos critérios de participação no Pix; altera o regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix, para: admitir a iniciação de transações relativas ao produto Pix Automático em conta-salário, instituir a cobrança híbrida, ajustar dispositivo referente ao Pix Saque, ajustar e revogar dispositivos que fazem referência a dispositivo já revogado, inserir dispositivo relativo aos requisitos e aos procedimentos para participação no Pix, ajustar o dispositivo relativo à perda da condição de participante do Pix, atribuir nova obrigação aos participantes do Pix, inserir e ajustar dispositivos que tratam da marcação de fundada suspeita de fraude transacional e inserir dispositivo para disciplinar os recursos interpostos contra decisões do Banco Central do Brasil no âmbito do Pix; e altera o anexo I à Resolução BCB nº 507, de 26 de setembro de 2025, que estabelece o rito de apuração de descumprimento do Regulamento do Pix e os parâmetros para a aplicação de penalidades, para ajustar o prazo para desligamento do Pix de instituição à qual for aplicada penalidade de exclusão."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-18"
 ementa: "Altera a Resolução BCB nº 1, de 12 de agosto de 2020, que institui o arranjo de pagamentos Pix e aprova o seu Regulamento, para ajustar dispositivo relacionado aos critérios de participação no Pix; altera o regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, que disciplina o funcionamento do arranjo de pagamentos Pix, para: admitir a iniciação de transações relativas ao produto Pix Automático em conta-salário, instituir a cobrança híbrida, ajustar dispositivo referente ao Pix Saque, ajustar e revogar dispositivos que fazem referência a dispositivo já revogado, inserir dispositivo relativo aos requisitos e aos procedimentos para participação no Pix, ajustar o dispositivo relativo à perda da condição de participante do Pix, atribuir nova obrigação aos participantes do Pix, inserir e ajustar dispositivos que tratam da marcação de fundada suspeita de fraude transacional e inserir dispositivo para disciplinar os recursos interpostos contra decisões do Banco Central do Brasil no âmbito do Pix; e altera o anexo I à Resolução BCB nº 507, de 26 de setembro de 2025, que estabelece o rito de apuração de descumprimento do Regulamento do Pix e os parâmetros para a aplicação de penalidades, para ajustar o prazo para desligamento do Pix de instituição à qual for aplicada penalidade de exclusão."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 587
 

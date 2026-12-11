@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4496"
+id: "bcb:comunicado:4496"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4496"
 titulo: "COMUNICADO N. 004496"
-data_publicacao: "1995-03-13"
+data: "1995-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o fator de remuneracao das con- tas \"Depositos Especiais Remunerados - DER\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4496"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-13"
 ementa: "Divulga o fator de remuneracao das con- tas \"Depositos Especiais Remunerados - DER\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4496"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004496
 

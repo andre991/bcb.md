@@ -1,15 +1,20 @@
 ---
-id: "circular-2607"
+id: "bcb:circular:2607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2607"
 titulo: "Circular Nº 2.607"
-data_publicacao: "1995-08-23"
+data: "1995-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o disposto na Resolução nº 2.170, de 30.06.95, quanto à aplicação de recursos externos no financiamento ao setor imobiliário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-23"
 ementa: "Regulamenta o disposto na Resolução nº 2.170, de 30.06.95, quanto à aplicação de recursos externos no financiamento ao setor imobiliário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.607
 

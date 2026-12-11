@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1078"
+id: "bcb:ato-do-presidente:1078"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1078"
 titulo: "ATO-PRESI N. 001078"
-data_publicacao: "2004-09-30"
+data: "2004-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 955, de 07.02.2002, publicado no Diário Oficial da União de 13.02.2002, a EMPRESA BRASILEIRA DE CONSÓRCIOS S/C LTDA (CNPJ 55.212.443/0001-38), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1078"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-30"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 955, de 07.02.2002, publicado no Diário Oficial da União de 13.02.2002, a EMPRESA BRASILEIRA DE CONSÓRCIOS S/C LTDA (CNPJ 55.212.443/0001-38), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1078"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001078
 

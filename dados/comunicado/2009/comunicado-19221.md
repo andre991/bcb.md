@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19221"
+id: "bcb:comunicado:19221"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19221"
 titulo: "COMUNICADO N. 019221"
-data_publicacao: "2009-12-28"
+data: "2009-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Bradesco Cartões S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19221"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Bradesco Cartões S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19221"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019221
 

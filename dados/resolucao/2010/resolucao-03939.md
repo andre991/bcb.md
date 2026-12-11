@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3939"
+id: "bcb:resolucao:3939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3939"
 titulo: "Resolução Nº 3.939"
-data_publicacao: "2010-12-16"
+data: "2010-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para contratação de operações de crédito no âmbito do Provias para 31 de dezembro de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-16"
 ementa: "Prorroga o prazo para contratação de operações de crédito no âmbito do Provias para 31 de dezembro de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.939
 

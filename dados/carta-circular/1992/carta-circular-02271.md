@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2271"
+id: "bcb:carta-circular:2271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2271"
 titulo: "Carta Circular Nº 2.271"
-data_publicacao: "1992-04-29"
+data: "1992-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A VALIDADE DE CERTIFICADOS E ESQUEMAS, PARA PAGAMENTO DE 30% DOS JUROS DE QUE TRATA A RES. N. 1.838, DE 26.06.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-29"
 ementa: "DISPOE SOBRE A VALIDADE DE CERTIFICADOS E ESQUEMAS, PARA PAGAMENTO DE 30% DOS JUROS DE QUE TRATA A RES. N. 1.838, DE 26.06.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.271
 

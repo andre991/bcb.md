@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10922"
+id: "bcb:comunicado:10922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10922"
 titulo: "COMUNICADO N. 010922"
-data_publicacao: "2003-04-09"
+data: "2003-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA NOMES APROVADOS DE PESSOAS ELEITAS/NOMEADAS PARA CARGOS DE ÓRGÃOS ESTATUTÁRIOS DE INSTITUIÇÕES FINANCEIRAS E DEMAIS SOCIEDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-09"
 ementa: "DIVULGA NOMES APROVADOS DE PESSOAS ELEITAS/NOMEADAS PARA CARGOS DE ÓRGÃOS ESTATUTÁRIOS DE INSTITUIÇÕES FINANCEIRAS E DEMAIS SOCIEDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010922
 

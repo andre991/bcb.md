@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10947"
+id: "bcb:comunicado:10947"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10947"
 titulo: "COMUNICADO N. 010947"
-data_publicacao: "2003-04-16"
+data: "2003-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Pequenos Empresários, Microempresários e Microempreendedores da Produção Industrial do Distrito Federal Ltda. - Sicoob Credindústria"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10947"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Pequenos Empresários, Microempresários e Microempreendedores da Produção Industrial do Distrito Federal Ltda. - Sicoob Credindústria"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10947"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010947
 

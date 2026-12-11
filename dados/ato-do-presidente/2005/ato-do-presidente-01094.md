@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1094"
+id: "bcb:ato-do-presidente:1094"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1094"
 titulo: "ATO-PRESI N. 001094"
-data_publicacao: "2005-04-08"
+data: "2005-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensão, a intervenção na E- FINANCIAL TECNOLOGIA E SERVIÇOS LTDA. (CNPJ 01.054.396/0001-12), com sede em São Paulo (SP); II - nomear interventor, com plenos poderes de gestão, VANIO CESAR PICKLER AGUIAR, carteira de identidade 6605001- SSP/PR e CPF 017.384.459-68."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1094"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-08"
 ementa: "I - decretar, por extensão, a intervenção na E- FINANCIAL TECNOLOGIA E SERVIÇOS LTDA. (CNPJ 01.054.396/0001-12), com sede em São Paulo (SP); II - nomear interventor, com plenos poderes de gestão, VANIO CESAR PICKLER AGUIAR, carteira de identidade 6605001- SSP/PR e CPF 017.384.459-68."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1094"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001094
 

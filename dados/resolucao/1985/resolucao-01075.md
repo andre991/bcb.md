@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1075"
+id: "bcb:resolucao:1075"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1075"
 titulo: "Resolução Nº 1.075"
-data_publicacao: "1985-12-26"
+data: "1985-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "DIVIDA INTERNA - AUTORIZACAO PARA EMISSAO E COLOCACAO DE OBRIGACOES DO TESOURO NACIONAL - TIPO REAJUSTAVEL, SOB A FORMA NOMINATIVA, EXCLUSIVAMENTE ESCRITURAIS, COM PRAZO MINIMO DE SEIS MESES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1075"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-26"
 ementa: "DIVIDA INTERNA - AUTORIZACAO PARA EMISSAO E COLOCACAO DE OBRIGACOES DO TESOURO NACIONAL - TIPO REAJUSTAVEL, SOB A FORMA NOMINATIVA, EXCLUSIVAMENTE ESCRITURAIS, COM PRAZO MINIMO DE SEIS MESES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1075"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.075
 

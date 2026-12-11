@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11536"
+id: "bcb:comunicado:11536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11536"
 titulo: "COMUNICADO N. 011536"
-data_publicacao: "2003-10-22"
+data: "2003-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Elite Corretora de Câmbio e Valores mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-10-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Elite Corretora de Câmbio e Valores mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011536
 

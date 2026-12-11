@@ -1,15 +1,20 @@
 ---
-id: "circular-1307"
+id: "bcb:circular:1307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1307"
 titulo: "Circular Nº 1.307"
-data_publicacao: "1988-03-30"
+data: "1988-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MCR, cancelando o capitulo \"12 - créditos a cooperativas\" que passa a constituir o capítulo 5 do referido manual."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-03-30"
 ementa: "Altera o MCR, cancelando o capitulo \"12 - créditos a cooperativas\" que passa a constituir o capítulo 5 do referido manual."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.307
 

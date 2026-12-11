@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-217"
+id: "bcb:ato-de-diretor:217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "217"
 titulo: "ATO-DE-DIRETOR N. 000217"
-data_publicacao: "2002-09-12"
+data: "2002-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUÉRITO na empresa ASSOREDE ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 55.757.587/0001-70), com sede em Araçatuba (SP), COMISSÃO composta por FLÁVIO ANTÔNIO GARRIDO (matrícula 3.298.304-2), na função de Presidente, DILSON CARVALHO DA CUNHA FILHO (matrícula 2.429.104-8), na função de Relator, e ARTHUR COX VILLELA (matrícula 1.362.840-2), como Secretário, todos funcionários do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-12"
 ementa: "nomear, para proceder a INQUÉRITO na empresa ASSOREDE ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 55.757.587/0001-70), com sede em Araçatuba (SP), COMISSÃO composta por FLÁVIO ANTÔNIO GARRIDO (matrícula 3.298.304-2), na função de Presidente, DILSON CARVALHO DA CUNHA FILHO (matrícula 2.429.104-8), na função de Relator, e ARTHUR COX VILLELA (matrícula 1.362.840-2), como Secretário, todos funcionários do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000217
 

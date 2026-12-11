@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-441"
+id: "bcb:instrucao-normativa-bcb:441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "441"
 titulo: "Instrução Normativa BCB N° 441"
-data_publicacao: "2023-12-20"
+data: "2023-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 1.0 do Manual de Monitoramento do Open Finance."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-20"
 ementa: "Divulga a versão 1.0 do Manual de Monitoramento do Open Finance."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 441
 

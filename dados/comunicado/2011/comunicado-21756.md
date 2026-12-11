@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21756"
+id: "bcb:comunicado:21756"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21756"
 titulo: "COMUNICADO N. 021756"
-data_publicacao: "2011-12-02"
+data: "2011-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação de liquidação extrajudicial da Rótula S.A. Crédito, Financiamento e Investimentos, nomeação do respectivo liquidante, incidência de indisponibilidade sobre os bens dos controladores, ex-administradores e membros do conselho de administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21756"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-02"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação de liquidação extrajudicial da Rótula S.A. Crédito, Financiamento e Investimentos, nomeação do respectivo liquidante, incidência de indisponibilidade sobre os bens dos controladores, ex-administradores e membros do conselho de administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21756"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021756
 

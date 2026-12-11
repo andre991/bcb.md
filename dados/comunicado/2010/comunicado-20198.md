@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20198"
+id: "bcb:comunicado:20198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20198"
 titulo: "COMUNICADO N. 020198"
-data_publicacao: "2010-10-05"
+data: "2010-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da MBM Corretora Porto Alegrense de Valores Mobiliários S/A - em liquidação ordinária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-05"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da MBM Corretora Porto Alegrense de Valores Mobiliários S/A - em liquidação ordinária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020198
 

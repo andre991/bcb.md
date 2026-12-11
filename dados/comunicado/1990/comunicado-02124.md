@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2124"
+id: "bcb:comunicado:2124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2124"
 titulo: "COMUNICADO N. 002124"
-data_publicacao: "1990-06-25"
+data: "1990-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "CONTAS DE POUPANCA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-25"
 ementa: "CONTAS DE POUPANCA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002124
 

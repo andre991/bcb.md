@@ -1,15 +1,20 @@
 ---
-id: "circular-2507"
+id: "bcb:circular:2507"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2507"
 titulo: "Circular Nº 2.507"
-data_publicacao: "1994-11-17"
+data: "1994-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os arts. 2º e 3º da Circular nº 2.498, de 20.10.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2507"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-17"
 ementa: "Altera os arts. 2º e 3º da Circular nº 2.498, de 20.10.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2507"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.507
 

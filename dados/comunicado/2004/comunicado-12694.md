@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12694"
+id: "bcb:comunicado:12694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12694"
 titulo: "COMUNICADO N. 012694"
-data_publicacao: "2004-11-24"
+data: "2004-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Informa o funcionamento, em regime de plantao, das mesas de operacoes do De- partamento de Operacoes das Reservas In- ternacionais - DEPIN, no feriado distri- tal DE 30.11.2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-24"
 ementa: "Informa o funcionamento, em regime de plantao, das mesas de operacoes do De- partamento de Operacoes das Reservas In- ternacionais - DEPIN, no feriado distri- tal DE 30.11.2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012694
 

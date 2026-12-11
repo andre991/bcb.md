@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12072"
+id: "bcb:comunicado:12072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12072"
 titulo: "COMUNICADO N. 012072"
-data_publicacao: "2004-04-20"
+data: "2004-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Informa sobre repactuação, renovação, renegociação e alteração nos cronogramas de liberação e pagamento no Sistema de Registro de Operações de Crédito com o Setor Público - Cadip."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-20"
 ementa: "Informa sobre repactuação, renovação, renegociação e alteração nos cronogramas de liberação e pagamento no Sistema de Registro de Operações de Crédito com o Setor Público - Cadip."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012072
 

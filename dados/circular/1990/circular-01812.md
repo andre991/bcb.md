@@ -1,15 +1,20 @@
 ---
-id: "circular-1812"
+id: "bcb:circular:1812"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1812"
 titulo: "Circular Nº 1.812"
-data_publicacao: "1990-09-18"
+data: "1990-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "TRANSFERENCIA DE TITULARIDADE - UTILIZACAO DE CRUZADOS NOVOS PARA OS FINS PREVISTOS NA LEI 8025/90 E NA MEDIDA PROVISORIA 212/90 APOS 12/09/90 - REVOGACAO DAS CIRCULARES 1599/90, 1610/90, 1615/90, 1630/90, 1719/90, 1758/90, 1767/90 E DAS CARTAS-CIRCULARES 2097/90 E 2101/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1812"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-18"
 ementa: "TRANSFERENCIA DE TITULARIDADE - UTILIZACAO DE CRUZADOS NOVOS PARA OS FINS PREVISTOS NA LEI 8025/90 E NA MEDIDA PROVISORIA 212/90 APOS 12/09/90 - REVOGACAO DAS CIRCULARES 1599/90, 1610/90, 1615/90, 1630/90, 1719/90, 1758/90, 1767/90 E DAS CARTAS-CIRCULARES 2097/90 E 2101/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1812"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.812
 

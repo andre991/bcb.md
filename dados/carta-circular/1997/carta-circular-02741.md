@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2741"
+id: "bcb:carta-circular:2741"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2741"
 titulo: "Carta Circular Nº 2.741"
-data_publicacao: "1997-06-16"
+data: "1997-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre procedimentos contabeis e elimina subtitulo no COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2741"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-16"
 ementa: "Esclarece sobre procedimentos contabeis e elimina subtitulo no COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2741"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.741
 

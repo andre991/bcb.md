@@ -1,15 +1,20 @@
 ---
-id: "circular-1827"
+id: "bcb:circular:1827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1827"
 titulo: "Circular Nº 1.827"
-data_publicacao: "1990-10-25"
+data: "1990-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "PERMITE A APLICAÇÃO EM OPERAÇÕES DE CRÉDITO RURAL DO MCR 6-3 DE RECURSOS CAPTADOS POR DIR ORIUNDOS DE DEPÓSITOS DE POUPANÇA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-25"
 ementa: "PERMITE A APLICAÇÃO EM OPERAÇÕES DE CRÉDITO RURAL DO MCR 6-3 DE RECURSOS CAPTADOS POR DIR ORIUNDOS DE DEPÓSITOS DE POUPANÇA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.827
 

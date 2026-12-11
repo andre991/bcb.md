@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17477"
+id: "bcb:comunicado:17477"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17477"
 titulo: "COMUNICADO N. 017477"
-data_publicacao: "2008-10-06"
+data: "2008-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novos códigos de fonte de recursos para o registro de operações de crédito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17477"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-06"
 ementa: "Divulga novos códigos de fonte de recursos para o registro de operações de crédito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17477"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017477
 

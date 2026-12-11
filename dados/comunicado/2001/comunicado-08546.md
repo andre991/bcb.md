@@ -1,14 +1,18 @@
 ---
-id: "comunicado-8546"
+id: "bcb:comunicado:8546"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8546"
 titulo: "COMUNICADO N. 008546"
-data_publicacao: "2001-06-18"
+data: "2001-06-18"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8546"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-18"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8546"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008546
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-684"
+id: "bcb:ato-do-presidente:684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "684"
 titulo: "ATO-PRESI N. 000684"
-data_publicacao: "1997-05-22"
+data: "1997-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ANTONIO ROBERTO NOBREGA TELLES DE MENEZES das funcoes de liquidante das empresas BANCO ROSA S.A. (CGC n. 33.812.322/0001-94), DUARTE ROSA S.A. CORRETORA DE CAMBIO E VALO- RES (CGC n. 35.768.001/0001-65) e TEC-INVEST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.213.632/0001-90), todas em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-22"
 ementa: "I - dispensar o Sr. ANTONIO ROBERTO NOBREGA TELLES DE MENEZES das funcoes de liquidante das empresas BANCO ROSA S.A. (CGC n. 33.812.322/0001-94), DUARTE ROSA S.A. CORRETORA DE CAMBIO E VALO- RES (CGC n. 35.768.001/0001-65) e TEC-INVEST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.213.632/0001-90), todas em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000684
 

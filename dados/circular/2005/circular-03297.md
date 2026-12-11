@@ -1,15 +1,20 @@
 ---
-id: "circular-3297"
+id: "bcb:circular:3297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3297"
 titulo: "Circular Nº 3.297"
-data_publicacao: "2005-10-31"
+data: "2005-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novo regulamento do Comitê de Política Monetária (Copom)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-10-31"
 ementa: "Divulga novo regulamento do Comitê de Política Monetária (Copom)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.297
 

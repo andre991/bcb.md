@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2929"
+id: "bcb:comunicado:2929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2929"
 titulo: "COMUNICADO N. 002929"
-data_publicacao: "1992-07-13"
+data: "1992-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ESCLARECIMENTO QUANTO A EXCLUSAO DE NOME DO CADASTRO DE EMITENTES DE CHE- QUES SEM FUNDOS-CCF - OCORRENCIA COMANDADA POR INSTITUICAO FINANCEIRA EM REGIME DE LIQUIDACAO EXTRAJUDICIAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-13"
 ementa: "DIVULGA ESCLARECIMENTO QUANTO A EXCLUSAO DE NOME DO CADASTRO DE EMITENTES DE CHE- QUES SEM FUNDOS-CCF - OCORRENCIA COMANDADA POR INSTITUICAO FINANCEIRA EM REGIME DE LIQUIDACAO EXTRAJUDICIAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002929
 

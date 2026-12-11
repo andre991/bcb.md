@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20926"
+id: "bcb:comunicado:20926"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20926"
 titulo: "COMUNICADO N. 020926"
-data_publicacao: "2011-04-18"
+data: "2011-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Yamaha Motor do Brasil S.A. e na Yamaha Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20926"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Yamaha Motor do Brasil S.A. e na Yamaha Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20926"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020926
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12923"
+id: "bcb:comunicado:12923"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12923"
 titulo: "COMUNICADO N. 012923"
-data_publicacao: "2005-01-27"
+data: "2005-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuação do Banco Central do Brasil no Mercado de Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12923"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-27"
 ementa: "Divulga a atuação do Banco Central do Brasil no Mercado de Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12923"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012923
 

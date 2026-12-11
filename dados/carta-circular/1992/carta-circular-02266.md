@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2266"
+id: "bcb:carta-circular:2266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2266"
 titulo: "Carta Circular Nº 2.266"
-data_publicacao: "1992-03-13"
+data: "1992-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA CRITERIOS PARA REGISTRO DE PARTICIPACOES ESTRANGEIRAS NAS CAPITALIZACOES DE LUCROS E RESERVAS EFETIVADAS A PARTIR DE 01.01.92, BEM COMO PARA REMESSAS DE LUCROS E DIVIDENDOS AO EXTERIOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-13"
 ementa: "DIVULGA CRITERIOS PARA REGISTRO DE PARTICIPACOES ESTRANGEIRAS NAS CAPITALIZACOES DE LUCROS E RESERVAS EFETIVADAS A PARTIR DE 01.01.92, BEM COMO PARA REMESSAS DE LUCROS E DIVIDENDOS AO EXTERIOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.266
 

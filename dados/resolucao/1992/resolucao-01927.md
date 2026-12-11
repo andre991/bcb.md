@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1927"
+id: "bcb:resolucao:1927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1927"
 titulo: "Resolução Nº 1.927"
-data_publicacao: "1992-05-18"
+data: "1992-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dá nova redação ao regulamento anexo V à Resolução nº 1.289, de 20.03.87, que autoriza e disciplina os investimentos de capitais estrangeiros através do mecanismo de \"Depositary Receipts\" e revoga a Resolução nº 1.848, de 31.07.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-18"
 ementa: "Dá nova redação ao regulamento anexo V à Resolução nº 1.289, de 20.03.87, que autoriza e disciplina os investimentos de capitais estrangeiros através do mecanismo de \"Depositary Receipts\" e revoga a Resolução nº 1.848, de 31.07.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.927
 

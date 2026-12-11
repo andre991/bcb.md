@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3250"
+id: "bcb:comunicado:3250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3250"
 titulo: "COMUNICADO N. 003250"
-data_publicacao: "1993-03-23"
+data: "1993-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE PROCEDIMENTOS PARA A CONTA- BILIZACAO DA RESERVA DE REAVALIACAO DE QUE TRATA A CIRCULAR N. 2.192/92."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-23"
 ementa: "ESCLARECE PROCEDIMENTOS PARA A CONTA- BILIZACAO DA RESERVA DE REAVALIACAO DE QUE TRATA A CIRCULAR N. 2.192/92."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003250
 

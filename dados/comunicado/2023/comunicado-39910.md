@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39910"
+id: "bcb:comunicado:39910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39910"
 titulo: "Comunicado N° 39.910"
-data_publicacao: "2023-03-14"
+data: "2023-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-14"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.910
 

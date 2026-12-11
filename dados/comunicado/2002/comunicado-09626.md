@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9626"
+id: "bcb:comunicado:9626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9626"
 titulo: "COMUNICADO N. 009626"
-data_publicacao: "2002-06-17"
+data: "2002-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para acolhimento de propostas para compra de Letras Financeiras do Tesouro (LFT) da car- teira do Banco Central do Brasil, conjugada com venda de LFT com ven- cimentos em 2003, a cotações prees- tabelecidas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-17"
 ementa: "Divulga condições para acolhimento de propostas para compra de Letras Financeiras do Tesouro (LFT) da car- teira do Banco Central do Brasil, conjugada com venda de LFT com ven- cimentos em 2003, a cotações prees- tabelecidas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009626
 

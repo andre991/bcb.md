@@ -1,15 +1,20 @@
 ---
-id: "resolucao-28"
+id: "bcb:resolucao:28"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "28"
 titulo: "Resolução Nº 28"
-data_publicacao: "1966-06-30"
+data: "1966-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO - COLOCACAO NO MERCADO DE LETRAS DE CAMBIO, A PRAZO NAO INFERIOR A 360 DIAS, COM CLAUSULA DE CORRECAO MONETARIA - REVOGACAO DO ITEM ITEM XII, DA RESOLUCAO 21."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=28"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-06-30"
 ementa: "SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO - COLOCACAO NO MERCADO DE LETRAS DE CAMBIO, A PRAZO NAO INFERIOR A 360 DIAS, COM CLAUSULA DE CORRECAO MONETARIA - REVOGACAO DO ITEM ITEM XII, DA RESOLUCAO 21."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=28"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 28
 

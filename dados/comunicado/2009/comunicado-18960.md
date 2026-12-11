@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18960"
+id: "bcb:comunicado:18960"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18960"
 titulo: "COMUNICADO N. 018960"
-data_publicacao: "2009-10-06"
+data: "2009-10-06"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18960"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-06"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18960"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018960
 

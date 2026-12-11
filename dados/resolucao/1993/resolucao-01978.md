@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1978"
+id: "bcb:resolucao:1978"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1978"
 titulo: "Resolução Nº 1.978"
-data_publicacao: "1993-04-02"
+data: "1993-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA VALOR DE FINANCIAMENTO E NORMAS ESPECIAIS DE CUSTEIO PARA A CANOLA SAFRA 1993."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1978"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-02"
 ementa: "DIVULGA VALOR DE FINANCIAMENTO E NORMAS ESPECIAIS DE CUSTEIO PARA A CANOLA SAFRA 1993."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1978"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.978
 

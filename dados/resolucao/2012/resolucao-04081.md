@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4081"
+id: "bcb:resolucao:4081"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4081"
 titulo: "Resolução Nº 4.081"
-data_publicacao: "2012-05-22"
+data: "2012-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a contratação de operação de investimento, ao amparo da Linha Especial de Crédito de Investimento para Produção de Alimentos do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf Mais Alimentos), para agricultores familiares que tiveram perdas por estiagem, seca, excesso de chuvas, enchentes ou enxurradas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4081"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-22"
 ementa: "Autoriza a contratação de operação de investimento, ao amparo da Linha Especial de Crédito de Investimento para Produção de Alimentos do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf Mais Alimentos), para agricultores familiares que tiveram perdas por estiagem, seca, excesso de chuvas, enchentes ou enxurradas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4081"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.081
 

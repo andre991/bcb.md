@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-214"
+id: "bcb:instrucao-normativa-bcb:214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "214"
 titulo: "Instrução Normativa BCB N° 214"
-data_publicacao: "2021-12-23"
+data: "2021-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 1.3 do Manual de Fluxos do Processo de Efetivação do Pix, que compõe o Regulamento do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-23"
 ementa: "Divulga a versão 1.3 do Manual de Fluxos do Processo de Efetivação do Pix, que compõe o Regulamento do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 214
 

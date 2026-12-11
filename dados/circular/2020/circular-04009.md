@@ -1,15 +1,20 @@
 ---
-id: "circular-4009"
+id: "bcb:circular:4009"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4009"
 titulo: "Circular N° 4.009"
-data_publicacao: "2020-04-28"
+data: "2020-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre medidas temporárias e em caráter de excepcionalidade aplicáveis à constituição e ao funcionamento de grupos de consórcio em decorrência da pandemia de Covid-19 e altera a Circular nº 3.432, de 3 de fevereiro de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4009"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-28"
 ementa: "Dispõe sobre medidas temporárias e em caráter de excepcionalidade aplicáveis à constituição e ao funcionamento de grupos de consórcio em decorrência da pandemia de Covid-19 e altera a Circular nº 3.432, de 3 de fevereiro de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4009"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.009
 

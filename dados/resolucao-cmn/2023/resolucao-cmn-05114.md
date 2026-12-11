@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5114"
+id: "bcb:resolucao-cmn:5114"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5114"
 titulo: "Resolução CMN N° 5.114"
-data_publicacao: "2023-12-21"
+data: "2023-12-21"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.222, de 23 de maio de 2013, para estabelecer as condições em que as instituições associadas ao Fundo Garantidor de Créditos (FGC) devem manter montante alocado em títulos públicos federais e para alterar o limite máximo para emissão de Depósitos a Prazo com Garantia Especial (DPGE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5114"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-21"
 ementa: "Altera a Resolução nº 4.222, de 23 de maio de 2013, para estabelecer as condições em que as instituições associadas ao Fundo Garantidor de Créditos (FGC) devem manter montante alocado em títulos públicos federais e para alterar o limite máximo para emissão de Depósitos a Prazo com Garantia Especial (DPGE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5114"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.114
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3093"
+id: "bcb:carta-circular:3093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3093"
 titulo: "Carta Circular Nº 3.093"
-data_publicacao: "2003-04-04"
+data: "2003-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida e altera procedimentos para reconhecimento e registro contábil de créditos tributários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-04"
 ementa: "Consolida e altera procedimentos para reconhecimento e registro contábil de créditos tributários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.093
 

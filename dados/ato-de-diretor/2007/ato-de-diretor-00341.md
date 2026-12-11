@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-341"
+id: "bcb:ato-de-diretor:341"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "341"
 titulo: "ATO-DE-DIRETOR N. 000341"
-data_publicacao: "2007-01-31"
+data: "2007-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, a partir de 05.02.2007, o servidor RICARDO LUIS CARLSON (Matrícula 8.604.914-3), da função de Secretário da Comissão que procede a INQUERITO no CONSÓRCIO NACIONAL CIDADELA LTDA. - Em liquidação extrajudicial (CNPJ 82.282.401/0001-46)com sede em Curitiba (PR), para a qual foi nomeado pelo ATO DE DIRETOR 340, de 21.12.2006, publicado no Diário Oficial da União de 26.12.2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=341"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-01-31"
 ementa: "I - dispensar, a pedido, a partir de 05.02.2007, o servidor RICARDO LUIS CARLSON (Matrícula 8.604.914-3), da função de Secretário da Comissão que procede a INQUERITO no CONSÓRCIO NACIONAL CIDADELA LTDA. - Em liquidação extrajudicial (CNPJ 82.282.401/0001-46)com sede em Curitiba (PR), para a qual foi nomeado pelo ATO DE DIRETOR 340, de 21.12.2006, publicado no Diário Oficial da União de 26.12.2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=341"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000341
 

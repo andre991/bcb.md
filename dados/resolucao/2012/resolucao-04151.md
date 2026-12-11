@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4151"
+id: "bcb:resolucao:4151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4151"
 titulo: "Resolução Nº 4.151"
-data_publicacao: "2012-10-30"
+data: "2012-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Cria o Balancete Combinado do Sistema Cooperativo e estabelece condições para sua elaboração e remessa ao Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-30"
 ementa: "Cria o Balancete Combinado do Sistema Cooperativo e estabelece condições para sua elaboração e remessa ao Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.151
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18982"
+id: "bcb:comunicado:18982"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18982"
 titulo: "COMUNICADO N. 018982"
-data_publicacao: "2009-10-14"
+data: "2009-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização nas instruções de preenchimento dos documentos de que trata a Carta-Circular nº 3.404, de 2009, relativos ao Sistema de Informações de Crédito (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18982"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-14"
 ementa: "Comunica atualização nas instruções de preenchimento dos documentos de que trata a Carta-Circular nº 3.404, de 2009, relativos ao Sistema de Informações de Crédito (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18982"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018982
 

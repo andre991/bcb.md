@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12189"
+id: "bcb:comunicado:12189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12189"
 titulo: "COMUNICADO N. 012189"
-data_publicacao: "2004-05-25"
+data: "2004-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre procedimento adotado referente aos arquivos remetidos ao Sistema de Informações de Crédito - SCR, por parte das cooperativas de crédito cujo montante da carteira classificada seja inferior a R$ 2.000.000,00 (dois milhões de reais)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-25"
 ementa: "Esclarece sobre procedimento adotado referente aos arquivos remetidos ao Sistema de Informações de Crédito - SCR, por parte das cooperativas de crédito cujo montante da carteira classificada seja inferior a R$ 2.000.000,00 (dois milhões de reais)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012189
 

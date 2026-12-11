@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7003"
+id: "bcb:comunicado:7003"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7003"
 titulo: "COMUNICADO N. 007003"
-data_publicacao: "1999-10-19"
+data: "1999-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de administracao no Banco Merrill Lynch S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7003"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-19"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de administracao no Banco Merrill Lynch S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7003"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007003
 

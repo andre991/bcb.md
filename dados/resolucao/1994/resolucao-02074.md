@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2074"
+id: "bcb:resolucao:2074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2074"
 titulo: "Resolução Nº 2.074"
-data_publicacao: "1994-05-25"
+data: "1994-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga o MCR 4-1-5-b, que estabelece tratamento diferenciado para as irregularidades praticadas em operações de EGF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-25"
 ementa: "Revoga o MCR 4-1-5-b, que estabelece tratamento diferenciado para as irregularidades praticadas em operações de EGF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.074
 

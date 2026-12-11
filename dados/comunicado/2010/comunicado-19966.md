@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19966"
+id: "bcb:comunicado:19966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19966"
 titulo: "COMUNICADO N. 019966"
-data_publicacao: "2010-07-27"
+data: "2010-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito dos Comerciantes do Centro-Oeste Mineiro Ltda. - Sicoob Centro-Oeste, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-27"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito dos Comerciantes do Centro-Oeste Mineiro Ltda. - Sicoob Centro-Oeste, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019966
 

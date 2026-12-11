@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20443"
+id: "bcb:comunicado:20443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20443"
 titulo: "COMUNICADO N. 020443"
-data_publicacao: "2010-12-27"
+data: "2010-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-27"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020443
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1289"
+id: "bcb:circular:1289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1289"
 titulo: "Circular Nº 1.289"
-data_publicacao: "1988-02-05"
+data: "1988-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "CONVERSAO, EM INVESTIMENTO, DE DEPOSITOS EM MOEDA ESTRANGEIRA - RESOLUCAO 1460, DE 01/02/88 - PROPOSTAS APRESENTADAS ATE 20/07/87 - PROPOE TETO DE US$150 MILHOES PARA LIBERACAO DOS RECURSOS RELATIVOS AO MES DE FEVEREIRO DE 1988."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-02-05"
 ementa: "CONVERSAO, EM INVESTIMENTO, DE DEPOSITOS EM MOEDA ESTRANGEIRA - RESOLUCAO 1460, DE 01/02/88 - PROPOSTAS APRESENTADAS ATE 20/07/87 - PROPOE TETO DE US$150 MILHOES PARA LIBERACAO DOS RECURSOS RELATIVOS AO MES DE FEVEREIRO DE 1988."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.289
 

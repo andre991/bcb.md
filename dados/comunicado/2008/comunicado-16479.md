@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16479"
+id: "bcb:comunicado:16479"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16479"
 titulo: "COMUNICADO N. 016479"
-data_publicacao: "2008-01-30"
+data: "2008-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Ativa S.A. Corretora de Títulos, Câmbio e Valores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16479"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-30"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Ativa S.A. Corretora de Títulos, Câmbio e Valores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16479"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016479
 

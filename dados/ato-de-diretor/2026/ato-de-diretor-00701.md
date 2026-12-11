@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-701"
+id: "bcb:ato-de-diretor:701"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "701"
 titulo: "Ato de Diretor N° 701"
-data_publicacao: "2026-06-12"
+data: "2026-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Designa servidores para compor a Comissão que procederá a inquérito na Dank Sociedade de Crédito Direto S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=701"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-12"
 ementa: "Designa servidores para compor a Comissão que procederá a inquérito na Dank Sociedade de Crédito Direto S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=701"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 701
 

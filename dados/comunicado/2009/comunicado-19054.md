@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19054"
+id: "bcb:comunicado:19054"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19054"
 titulo: "COMUNICADO N. 019054"
-data_publicacao: "2009-11-09"
+data: "2009-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à transferência de controle societário e de pretendentes a cargos de administração na Renova S.A. Corretora de Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19054"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-09"
 ementa: "Divulga Declaração de Propósito relativa à transferência de controle societário e de pretendentes a cargos de administração na Renova S.A. Corretora de Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19054"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019054
 

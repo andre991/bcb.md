@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-175"
+id: "bcb:ato-de-diretor:175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "175"
 titulo: "ATO-DE-DIRETOR N. 000175"
-data_publicacao: "2001-10-30"
+data: "2001-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUÉRITO na empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS EM EMPRESAS PRIVADAS DE TELECOMUNICAÇÕES - CREDITEL - Em liquidação extrajudicial - (CNPJ 27.059.344/0001-22), com sede em Vitória (ES), COMISSÃO composta por JOSÉ RAIMUNDO DOS SANTOS (matrícula 5.799.835-3), na função de Presidente, MARCELO MARGALHO MARTINS (matrícula 6.769.752-6), na função de Relator e VALTER GUEDES DOS SANTOS (matrícula 9.450.600-0), como Secretário, todos funcionários do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-30"
 ementa: "nomear, para proceder a INQUÉRITO na empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS EM EMPRESAS PRIVADAS DE TELECOMUNICAÇÕES - CREDITEL - Em liquidação extrajudicial - (CNPJ 27.059.344/0001-22), com sede em Vitória (ES), COMISSÃO composta por JOSÉ RAIMUNDO DOS SANTOS (matrícula 5.799.835-3), na função de Presidente, MARCELO MARGALHO MARTINS (matrícula 6.769.752-6), na função de Relator e VALTER GUEDES DOS SANTOS (matrícula 9.450.600-0), como Secretário, todos funcionários do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000175
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4531"
+id: "bcb:comunicado:4531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4531"
 titulo: "COMUNICADO N. 004531"
-data_publicacao: "1995-04-03"
+data: "1995-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o horario de recebimento das pro- postas relativas aa oferta de Bonus do Banco Central do Brasil (BBC) de que tra- ta o Comunicado n. 4.528, de 31.03.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-03"
 ementa: "Altera o horario de recebimento das pro- postas relativas aa oferta de Bonus do Banco Central do Brasil (BBC) de que tra- ta o Comunicado n. 4.528, de 31.03.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004531
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6936"
+id: "bcb:comunicado:6936"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6936"
 titulo: "COMUNICADO N. 006936"
-data_publicacao: "1999-09-03"
+data: "1999-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Convida as instituicoes participan- tes do SELIC a tomar parte nos tes- tes relativos a Solucao 2000 - BUG DO MILENIO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6936"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-03"
 ementa: "Convida as instituicoes participan- tes do SELIC a tomar parte nos tes- tes relativos a Solucao 2000 - BUG DO MILENIO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6936"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006936
 

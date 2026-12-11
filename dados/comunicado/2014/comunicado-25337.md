@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25337"
+id: "bcb:comunicado:25337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25337"
 titulo: "Comunicado Nº 25.337"
-data_publicacao: "2014-02-25"
+data: "2014-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Cooperativa de Crédito de Livre Admissão Da Margem Esquerda do Urucuia e São Francisco Ltda. - Sicoob Credichapada"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-25"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Cooperativa de Crédito de Livre Admissão Da Margem Esquerda do Urucuia e São Francisco Ltda. - Sicoob Credichapada"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.337
 

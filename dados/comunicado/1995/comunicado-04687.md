@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4687"
+id: "bcb:comunicado:4687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4687"
 titulo: "COMUNICADO N. 004687"
-data_publicacao: "1995-07-21"
+data: "1995-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema Especial de Liquidacao e de Custodia (SELIC). Criacao de tipos de custodia no Subsistema de Movimentacao Especial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-21"
 ementa: "Sistema Especial de Liquidacao e de Custodia (SELIC). Criacao de tipos de custodia no Subsistema de Movimentacao Especial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004687
 

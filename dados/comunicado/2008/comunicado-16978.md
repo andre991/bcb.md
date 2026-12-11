@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16978"
+id: "bcb:comunicado:16978"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16978"
 titulo: "COMUNICADO N. 016978"
-data_publicacao: "2008-06-05"
+data: "2008-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os novos preços de venda de moedas comemorativas de ouro, prata e cuproníquel."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16978"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-05"
 ementa: "Divulga os novos preços de venda de moedas comemorativas de ouro, prata e cuproníquel."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16978"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016978
 

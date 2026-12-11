@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2262"
+id: "bcb:resolucao:2262"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2262"
 titulo: "Resolução Nº 2.262"
-data_publicacao: "1996-03-28"
+data: "1996-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a fórmula de cálculo do patrimônio líquido de que trata o Regulamento Anexo IV à Resolução nº 2.099, de 17.08.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2262"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-28"
 ementa: "Altera a fórmula de cálculo do patrimônio líquido de que trata o Regulamento Anexo IV à Resolução nº 2.099, de 17.08.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2262"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.262
 

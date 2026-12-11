@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26334"
+id: "bcb:comunicado:26334"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26334"
 titulo: "Comunicado Nº 26.334"
-data_publicacao: "2014-08-21"
+data: "2014-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 15 de setembro de 2014, a autorização para operar no mercado de câmbio detida pela Segaltur Turismo e Câmbio Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26334"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-21"
 ementa: "Divulga que, em 15 de setembro de 2014, a autorização para operar no mercado de câmbio detida pela Segaltur Turismo e Câmbio Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26334"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.334
 

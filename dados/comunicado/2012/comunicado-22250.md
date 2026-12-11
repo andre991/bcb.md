@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22250"
+id: "bcb:comunicado:22250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22250"
 titulo: "Comunicado Nº 22.250"
-data_publicacao: "2012-04-05"
+data: "2012-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Sul América Investimentos Distribuidora de Títulos e Valores Mobiliários S.A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Sul América Investimentos Distribuidora de Títulos e Valores Mobiliários S.A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.250
 

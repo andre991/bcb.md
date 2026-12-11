@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2227"
+id: "bcb:carta-circular:2227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2227"
 titulo: "Carta Circular Nº 2.227"
-data_publicacao: "1991-10-29"
+data: "1991-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA O MCR EM VIRTUDE DA DIVULGACAO DOS VALORES BASICOS DE CUSTEIO (VBC) PARA AS LAVOURAS DE TRIGO, TRITICALE E CEVADA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-29"
 ementa: "ATUALIZA O MCR EM VIRTUDE DA DIVULGACAO DOS VALORES BASICOS DE CUSTEIO (VBC) PARA AS LAVOURAS DE TRIGO, TRITICALE E CEVADA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.227
 

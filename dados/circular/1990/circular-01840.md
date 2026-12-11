@@ -1,15 +1,20 @@
 ---
-id: "circular-1840"
+id: "bcb:circular:1840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1840"
 titulo: "Circular Nº 1.840"
-data_publicacao: "1990-12-11"
+data: "1990-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "COMPENSACAO ELETRONICA - ALTERACAO DO VALOR LIMITE - DE 100 PARA 400 BTN - DOS CHEQUES A SEREM TROCADOS, INICIALMENTE, PELO SISTEMA ELETRONICO COM ATUALIZACAO BIMESTRAL A PARTIR DO MES DE NOVEMBRO ATE O MES DE SETEMBRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-11"
 ementa: "COMPENSACAO ELETRONICA - ALTERACAO DO VALOR LIMITE - DE 100 PARA 400 BTN - DOS CHEQUES A SEREM TROCADOS, INICIALMENTE, PELO SISTEMA ELETRONICO COM ATUALIZACAO BIMESTRAL A PARTIR DO MES DE NOVEMBRO ATE O MES DE SETEMBRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.840
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5126"
+id: "bcb:resolucao-cmn:5126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5126"
 titulo: "Resolução CMN N° 5.126"
-data_publicacao: "2024-04-08"
+data: "2024-04-08"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta o valor limite para enquadramento de operações de crédito rural no Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-08"
 ementa: "Ajusta o valor limite para enquadramento de operações de crédito rural no Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.126
 

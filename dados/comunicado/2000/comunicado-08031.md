@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8031"
+id: "bcb:comunicado:8031"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8031"
 titulo: "COMUNICADO N. 008031"
-data_publicacao: "2000-11-28"
+data: "2000-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Lloyds TSB S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8031"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-28"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Lloyds TSB S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8031"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008031
 

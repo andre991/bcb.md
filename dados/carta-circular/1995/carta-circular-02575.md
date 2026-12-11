@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2575"
+id: "bcb:carta-circular:2575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2575"
 titulo: "Carta Circular Nº 2.575"
-data_publicacao: "1995-09-05"
+data: "1995-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos operacionais para a efetivacao das operacoes de captacao de recursos externos para financiamento ao setor imobiliario, de que tratam a Resolucao n. 2.170, de 30.06.95 e a Circular n. 2.607, de 23.08.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-05"
 ementa: "Define os procedimentos operacionais para a efetivacao das operacoes de captacao de recursos externos para financiamento ao setor imobiliario, de que tratam a Resolucao n. 2.170, de 30.06.95 e a Circular n. 2.607, de 23.08.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.575
 

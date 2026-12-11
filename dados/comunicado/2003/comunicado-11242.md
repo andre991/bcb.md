@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11242"
+id: "bcb:comunicado:11242"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11242"
 titulo: "COMUNICADO N. 011242"
-data_publicacao: "2003-07-22"
+data: "2003-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Micro e Pequenos Comerciantes de Confecções do Norte e Nordeste de Santa Catarina - Ajocredi"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11242"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Micro e Pequenos Comerciantes de Confecções do Norte e Nordeste de Santa Catarina - Ajocredi"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11242"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011242
 

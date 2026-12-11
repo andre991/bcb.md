@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18875"
+id: "bcb:comunicado:18875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18875"
 titulo: "COMUNICADO N. 018875"
-data_publicacao: "2009-09-08"
+data: "2009-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Para conhecimento e providências cabíveis, transmite às Instituições Financeiras e Bolsas de Valores ordem judicial de dis- ponibilização de bens."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-08"
 ementa: "Para conhecimento e providências cabíveis, transmite às Instituições Financeiras e Bolsas de Valores ordem judicial de dis- ponibilização de bens."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018875
 

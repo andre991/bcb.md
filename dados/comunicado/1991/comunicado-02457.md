@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2457"
+id: "bcb:comunicado:2457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2457"
 titulo: "COMUNICADO N. 002457"
-data_publicacao: "1991-07-05"
+data: "1991-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O EXTRAVIO DE CERTIFICADO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-05"
 ementa: "COMUNICA O EXTRAVIO DE CERTIFICADO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002457
 

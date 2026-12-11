@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40967"
+id: "bcb:comunicado:40967"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40967"
 titulo: "Comunicado N° 40.967"
-data_publicacao: "2023-11-29"
+data: "2023-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 28 de novembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40967"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-29"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 28 de novembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40967"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.967
 

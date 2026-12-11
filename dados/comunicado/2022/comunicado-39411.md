@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39411"
+id: "bcb:comunicado:39411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39411"
 titulo: "Comunicado N° 39.411"
-data_publicacao: "2022-11-11"
+data: "2022-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-11"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.411
 

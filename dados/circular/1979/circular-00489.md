@@ -1,15 +1,20 @@
 ---
-id: "circular-489"
+id: "bcb:circular:489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "489"
 titulo: "Circular Nº 489"
-data_publicacao: "1979-12-28"
+data: "1979-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO CONTABIL DOS BANCOS DE INVESTIMENTO TRATAMENTO CONTABIL PARA APROPRIACAO DE PARCELA QUE VISE A COMPENSAR DESPESAS INICIAIS NA CONTRATACAO DE SUAS OPERACOES ATIVAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-28"
 ementa: "PLANO CONTABIL DOS BANCOS DE INVESTIMENTO TRATAMENTO CONTABIL PARA APROPRIACAO DE PARCELA QUE VISE A COMPENSAR DESPESAS INICIAIS NA CONTRATACAO DE SUAS OPERACOES ATIVAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 489
 

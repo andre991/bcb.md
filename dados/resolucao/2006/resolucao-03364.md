@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3364"
+id: "bcb:resolucao:3364"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3364"
 titulo: "Resolução Nº 3.364"
-data_publicacao: "2006-04-26"
+data: "2006-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a reprogramação de parcelas vencidas e a concessão de prazo para pagamento de parcelas vincendas, em 2006, de operações de investimento agropecuário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3364"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-26"
 ementa: "Dispõe sobre a reprogramação de parcelas vencidas e a concessão de prazo para pagamento de parcelas vincendas, em 2006, de operações de investimento agropecuário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3364"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.364
 

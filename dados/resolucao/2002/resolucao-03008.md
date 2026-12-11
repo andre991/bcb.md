@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3008"
+id: "bcb:resolucao:3008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3008"
 titulo: "Resolução Nº 3.008"
-data_publicacao: "2002-08-02"
+data: "2002-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito destinada ao financiamento de estocagem de café da safra 2001/2002, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-02"
 ementa: "Institui linha de crédito destinada ao financiamento de estocagem de café da safra 2001/2002, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.008
 

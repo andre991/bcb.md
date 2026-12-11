@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29647"
+id: "bcb:comunicado:29647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29647"
 titulo: "Comunicado N° 29.647"
-data_publicacao: "2016-06-28"
+data: "2016-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 25, 26 e 27 de junho de 2016"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-28"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 25, 26 e 27 de junho de 2016"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.647
 

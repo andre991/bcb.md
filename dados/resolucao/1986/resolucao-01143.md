@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1143"
+id: "bcb:resolucao:1143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1143"
 titulo: "Resolução Nº 1.143"
-data_publicacao: "1986-06-26"
+data: "1986-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza as instituições financeiras a realizar operação de crédito (ativas e passivas) a taxas flutuantes (variáveis), que poderão ser resgatadas em períodos fixos, desde que tais operações tenham prazo igual ou superior a 180 dias."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-06-26"
 ementa: "Autoriza as instituições financeiras a realizar operação de crédito (ativas e passivas) a taxas flutuantes (variáveis), que poderão ser resgatadas em períodos fixos, desde que tais operações tenham prazo igual ou superior a 180 dias."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.143
 

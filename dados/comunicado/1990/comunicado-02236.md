@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2236"
+id: "bcb:comunicado:2236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2236"
 titulo: "COMUNICADO N. 002236"
-data_publicacao: "1990-11-29"
+data: "1990-11-29"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-29"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002236
 

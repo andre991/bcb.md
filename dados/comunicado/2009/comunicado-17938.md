@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17938"
+id: "bcb:comunicado:17938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17938"
 titulo: "COMUNICADO N. 017938"
-data_publicacao: "2009-01-19"
+data: "2009-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap, tendo por objetivo o prosseguimento da rolagem do vencimento do dia 02 de fevereiro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-19"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap, tendo por objetivo o prosseguimento da rolagem do vencimento do dia 02 de fevereiro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017938
 

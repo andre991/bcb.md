@@ -1,15 +1,20 @@
 ---
-id: "circular-2121"
+id: "bcb:circular:2121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2121"
 titulo: "Circular Nº 2.121"
-data_publicacao: "1992-01-22"
+data: "1992-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui o financiamento de estocagem de produtos lácteos entre as operações admitidas para efeito de aplicação dos recursos dos depósitos especiais remunerados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-22"
 ementa: "Inclui o financiamento de estocagem de produtos lácteos entre as operações admitidas para efeito de aplicação dos recursos dos depósitos especiais remunerados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.121
 

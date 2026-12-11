@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16615"
+id: "bcb:comunicado:16615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16615"
 titulo: "COMUNICADO N. 016615"
-data_publicacao: "2008-03-11"
+data: "2008-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa Regional de Crédito do Sudoeste Mineiro e Nordeste Paulista Ltda. - Sicoob Nossocrédito"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-11"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa Regional de Crédito do Sudoeste Mineiro e Nordeste Paulista Ltda. - Sicoob Nossocrédito"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016615
 

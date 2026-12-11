@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24775"
+id: "bcb:comunicado:24775"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24775"
 titulo: "Comunicado Nº 24.775"
-data_publicacao: "2013-11-05"
+data: "2013-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região Sudeste de Minas Gerais Ltda - SICOOB CREDISUCESSO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24775"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região Sudeste de Minas Gerais Ltda - SICOOB CREDISUCESSO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24775"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.775
 

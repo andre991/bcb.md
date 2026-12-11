@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2559"
+id: "bcb:comunicado:2559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2559"
 titulo: "COMUNICADO N. 002559"
-data_publicacao: "1991-10-18"
+data: "1991-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE O PRAZO DE TRANSFEREN- CIA, PARA CREDITOS EM LIQUIDACAO, DAS DIVIDAS DE EMPRESAS CONCORDATARIAS - RESOLUCAO N. 1.748, DE 30.08.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-18"
 ementa: "ESCLARECE SOBRE O PRAZO DE TRANSFEREN- CIA, PARA CREDITOS EM LIQUIDACAO, DAS DIVIDAS DE EMPRESAS CONCORDATARIAS - RESOLUCAO N. 1.748, DE 30.08.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002559
 

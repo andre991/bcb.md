@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2504"
+id: "bcb:carta-circular:2504"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2504"
 titulo: "Carta Circular Nº 2.504"
-data_publicacao: "1994-10-21"
+data: "1994-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Demonstrativo do Saldo Exigivel Operacoes de Adiantamento, Emprestimo, Financiamento e de Credito Circular n. 2.499, de 20.10.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2504"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-21"
 ementa: "Divulga Demonstrativo do Saldo Exigivel Operacoes de Adiantamento, Emprestimo, Financiamento e de Credito Circular n. 2.499, de 20.10.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2504"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.504
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2203"
+id: "bcb:circular:2203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2203"
 titulo: "Circular Nº 2.203"
-data_publicacao: "1992-07-23"
+data: "1992-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA A REALIZAÇÃO DE OPERAÇÕES COMPROMISSADAS TENDO POR OBJETO CÉDULAS PIGNORATÍCIAS DE DEBÊNTURES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-23"
 ementa: "FACULTA A REALIZAÇÃO DE OPERAÇÕES COMPROMISSADAS TENDO POR OBJETO CÉDULAS PIGNORATÍCIAS DE DEBÊNTURES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.203
 

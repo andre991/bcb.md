@@ -1,15 +1,20 @@
 ---
-id: "circular-1732"
+id: "bcb:circular:1732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1732"
 titulo: "Circular Nº 1.732"
-data_publicacao: "1990-05-23"
+data: "1990-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "DEFINE CRITÉRIO DE LIBERAÇÃO DE RECURSOS EM FINANCIAMENTO DE CUSTEIO DE LAVOURAS AMPARADAS POR VALOR BÁSICO DE CUSTEIO (VBC), COM RECURSOS LIVRES DAS INSTITUIÇÕES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-23"
 ementa: "DEFINE CRITÉRIO DE LIBERAÇÃO DE RECURSOS EM FINANCIAMENTO DE CUSTEIO DE LAVOURAS AMPARADAS POR VALOR BÁSICO DE CUSTEIO (VBC), COM RECURSOS LIVRES DAS INSTITUIÇÕES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.732
 

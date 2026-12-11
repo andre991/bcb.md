@@ -1,15 +1,20 @@
 ---
-id: "circular-1379"
+id: "bcb:circular:1379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1379"
 titulo: "Circular Nº 1.379"
-data_publicacao: "1988-11-17"
+data: "1988-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - FUNDO DE GARANTIA DOS DEPOSITOS E LETRAS IMOBILIARIAS (FGDLI) - BASE DE CALCULO DA CONTRIBUICAO - ESCLARECE QUE A CONTRIBUICAO DOS AGENTES FINANCEIROS AO FGDLI DEVIDA A PARTIR DE 01/04/88, DE 0,075% AO TRIMESTRE, INCIDE SOBRE OS SALDOS EM CRUZADOS DAS CONTAS DE POUPANCA E DAS LETRAS IMOBILIARIAS EXISTENTES NO ULTIMO DIA DO TRIMESTRE ANTERIOR AO DO RECOLHIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-17"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - FUNDO DE GARANTIA DOS DEPOSITOS E LETRAS IMOBILIARIAS (FGDLI) - BASE DE CALCULO DA CONTRIBUICAO - ESCLARECE QUE A CONTRIBUICAO DOS AGENTES FINANCEIROS AO FGDLI DEVIDA A PARTIR DE 01/04/88, DE 0,075% AO TRIMESTRE, INCIDE SOBRE OS SALDOS EM CRUZADOS DAS CONTAS DE POUPANCA E DAS LETRAS IMOBILIARIAS EXISTENTES NO ULTIMO DIA DO TRIMESTRE ANTERIOR AO DO RECOLHIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.379
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27224"
+id: "bcb:comunicado:27224"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27224"
 titulo: "Comunicado Nº 27.224"
-data_publicacao: "2015-02-09"
+data: "2015-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 06 de fevereiro de 2015"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27224"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-09"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 06 de fevereiro de 2015"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27224"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.224
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9689"
+id: "bcb:comunicado:9689"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9689"
 titulo: "COMUNICADO N. 009689"
-data_publicacao: "2002-07-02"
+data: "2002-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29 e 30 de junho e 01 de julho de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9689"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-02"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29 e 30 de junho e 01 de julho de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9689"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009689
 

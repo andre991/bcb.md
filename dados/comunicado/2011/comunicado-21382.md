@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21382"
+id: "bcb:comunicado:21382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21382"
 titulo: "COMUNICADO N. 021382"
-data_publicacao: "2011-08-17"
+data: "2011-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Presta esclarecimentos sobre enquadramento de empreendimentos no Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-17"
 ementa: "Presta esclarecimentos sobre enquadramento de empreendimentos no Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021382
 

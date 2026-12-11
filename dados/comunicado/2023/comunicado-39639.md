@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39639"
+id: "bcb:comunicado:39639"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39639"
 titulo: "Comunicado N° 39.639"
-data_publicacao: "2023-01-05"
+data: "2023-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em adquirir o controle societário de Creditas Sociedade de Crédito Direto S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39639"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-05"
 ementa: "Divulga nome de pessoas com interesse em adquirir o controle societário de Creditas Sociedade de Crédito Direto S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39639"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.639
 

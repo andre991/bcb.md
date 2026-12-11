@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42221"
+id: "bcb:comunicado:42221"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42221"
 titulo: "Comunicado N° 42.221"
-data_publicacao: "2024-10-02"
+data: "2024-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Sociedade de Crédito Direto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42221"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-02"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Sociedade de Crédito Direto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42221"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.221
 

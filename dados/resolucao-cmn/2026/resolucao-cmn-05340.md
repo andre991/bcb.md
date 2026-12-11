@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5340"
+id: "bcb:resolucao-cmn:5340"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5340"
 titulo: "Resolução CMN N° 5.340"
-data_publicacao: "2026-09-04"
+data: "2026-09-04"
 orgao: "Conselho Monetário Nacional"
+resumo: "Autoriza a composição de dívidas não enquadradas na Resolução CMN nº 5.330, de 23 de julho de 2026, que dispõe sobre a contratação, pelas instituições financeiras, de linha de crédito rural para composição de dívidas rurais para liquidação ou amortização de operações de crédito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5340"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-04"
 ementa: "Autoriza a composição de dívidas não enquadradas na Resolução CMN nº 5.330, de 23 de julho de 2026, que dispõe sobre a contratação, pelas instituições financeiras, de linha de crédito rural para composição de dívidas rurais para liquidação ou amortização de operações de crédito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5340"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.340
 

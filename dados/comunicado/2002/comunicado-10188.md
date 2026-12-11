@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10188"
+id: "bcb:comunicado:10188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10188"
 titulo: "COMUNICADO N. 010188"
-data_publicacao: "2002-10-02"
+data: "2002-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a compra de títulos, a qual faculta a realização de operação de venda de Letras Fi- nanceiras do Tesouro com deságios preestabelecidos e, também, a reali- zação de operação de venda a termo de 20% dos títulos ora adquiridos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-02"
 ementa: "Divulga condições para a compra de títulos, a qual faculta a realização de operação de venda de Letras Fi- nanceiras do Tesouro com deságios preestabelecidos e, também, a reali- zação de operação de venda a termo de 20% dos títulos ora adquiridos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010188
 

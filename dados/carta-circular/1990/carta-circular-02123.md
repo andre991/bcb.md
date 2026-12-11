@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2123"
+id: "bcb:carta-circular:2123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2123"
 titulo: "Carta Circular Nº 2.123"
-data_publicacao: "1990-11-27"
+data: "1990-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece procedimento contábil para realização de operações compromissadas com vinculação de títulos de emissão própria."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-27"
 ementa: "Esclarece procedimento contábil para realização de operações compromissadas com vinculação de títulos de emissão própria."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.123
 

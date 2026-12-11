@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2754"
+id: "bcb:resolucao:2754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2754"
 titulo: "Resolução Nº 2.754"
-data_publicacao: "2000-06-29"
+data: "2000-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Programa de Apoio ao Desenvolvimento da Vitivinicultura, ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-29"
 ementa: "Institui o Programa de Apoio ao Desenvolvimento da Vitivinicultura, ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.754
 

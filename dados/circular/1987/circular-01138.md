@@ -1,15 +1,20 @@
 ---
-id: "circular-1138"
+id: "bcb:circular:1138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1138"
 titulo: "Circular Nº 1.138"
-data_publicacao: "1987-03-09"
+data: "1987-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECIMENTO DO PERCENTUAL MINIMO A SER DETIDO POR ACIONISTAS MINORITARIOS EXCLUSIVOS DE INSTITUICOES NAO AUTORIZADAS A OPERAR EM CAMBIO OU REALIZAR OPERACOES COMPROMISSADAS, LIGADAS POR CONTROLE COMUM A INSTITUICOES HABILITADAS - A CIRCULAR, ORIGINADA NESTE VOTO, ENTRARA EM VIGOR NA DATA DE SUA PUBLICACAO, MANTIDAS AS DISPOSICOES DAS CIRCULARES 902, DE 13/12/84 E 927, DE 07/05/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-09"
 ementa: "ESTABELECIMENTO DO PERCENTUAL MINIMO A SER DETIDO POR ACIONISTAS MINORITARIOS EXCLUSIVOS DE INSTITUICOES NAO AUTORIZADAS A OPERAR EM CAMBIO OU REALIZAR OPERACOES COMPROMISSADAS, LIGADAS POR CONTROLE COMUM A INSTITUICOES HABILITADAS - A CIRCULAR, ORIGINADA NESTE VOTO, ENTRARA EM VIGOR NA DATA DE SUA PUBLICACAO, MANTIDAS AS DISPOSICOES DAS CIRCULARES 902, DE 13/12/84 E 927, DE 07/05/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.138
 

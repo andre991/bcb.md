@@ -1,15 +1,20 @@
 ---
-id: "resolucao-986"
+id: "bcb:resolucao:986"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "986"
 titulo: "Resolução Nº 986"
-data_publicacao: "1984-12-13"
+data: "1984-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA NORMAS, LIMITES E CRITERIOS PARA O INDICE DE IMOBILIZACOES A SER MANTIDO PELOS ESTABELECIMENTOS BANCARIOS COMERCIAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=986"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-13"
 ementa: "FIXA NORMAS, LIMITES E CRITERIOS PARA O INDICE DE IMOBILIZACOES A SER MANTIDO PELOS ESTABELECIMENTOS BANCARIOS COMERCIAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=986"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 986
 

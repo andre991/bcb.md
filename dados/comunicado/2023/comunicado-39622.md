@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39622"
+id: "bcb:comunicado:39622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39622"
 titulo: "Comunicado N° 39.622"
-data_publicacao: "2023-01-02"
+data: "2023-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-02"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.622
 

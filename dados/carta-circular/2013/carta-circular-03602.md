@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3602"
+id: "bcb:carta-circular:3602"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3602"
 titulo: "Carta Circular Nº 3.602"
-data_publicacao: "2013-06-13"
+data: "2013-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulos contábeis para registro da captação de depósitos a prazo e de obrigações por emissão de letras de crédito do agronegócio com garantia do Fundo Garantidor de Créditos (FGC) no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3602"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-13"
 ementa: "Cria subtítulos contábeis para registro da captação de depósitos a prazo e de obrigações por emissão de letras de crédito do agronegócio com garantia do Fundo Garantidor de Créditos (FGC) no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3602"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.602
 

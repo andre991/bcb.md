@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21124"
+id: "bcb:comunicado:21124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21124"
 titulo: "COMUNICADO N. 021124"
-data_publicacao: "2011-05-31"
+data: "2011-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a celebração de Acordo bi- lateral entre o Banco Central do Brasil e o Banco Central da Repú- blica Argentina autorizando o cur- so, no âmbito do Convênio de Paga- mentos e Créditos Recíprocos (CCR) da Associação Latino-americana de Integração - Aladi, de operações de comércio internacional de serviços necessários à execução de obras de engenharia civil destinadas à cons- trução de infraestrutura e de plan- tas industriais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-31"
 ementa: "Divulga a celebração de Acordo bi- lateral entre o Banco Central do Brasil e o Banco Central da Repú- blica Argentina autorizando o cur- so, no âmbito do Convênio de Paga- mentos e Créditos Recíprocos (CCR) da Associação Latino-americana de Integração - Aladi, de operações de comércio internacional de serviços necessários à execução de obras de engenharia civil destinadas à cons- trução de infraestrutura e de plan- tas industriais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021124
 

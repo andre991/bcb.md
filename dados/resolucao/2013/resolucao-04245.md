@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4245"
+id: "bcb:resolucao:4245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4245"
 titulo: "Resolução Nº 4.245"
-data_publicacao: "2013-06-28"
+data: "2013-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o financiamento de despesas acessórias relativas à aquisição do imóvel rural; concede novo prazo para renegociação das parcelas vencidas até 31 de dezembro de 2012 (Brasil); autoriza a renegociação das parcelas com vencimento em 2011, 2012, 2013 e 2014 na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene); e autoriza o financiamento dos custos com renegociação de dívidas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-28"
 ementa: "Autoriza o financiamento de despesas acessórias relativas à aquisição do imóvel rural; concede novo prazo para renegociação das parcelas vencidas até 31 de dezembro de 2012 (Brasil); autoriza a renegociação das parcelas com vencimento em 2011, 2012, 2013 e 2014 na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene); e autoriza o financiamento dos custos com renegociação de dívidas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.245
 

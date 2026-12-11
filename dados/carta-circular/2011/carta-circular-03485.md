@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3485"
+id: "bcb:carta-circular:3485"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3485"
 titulo: "Carta Circular Nº 3.485"
-data_publicacao: "2011-01-28"
+data: "2011-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos no Cosif para registro do valor da posição vendida de câmbio, para fins de cálculo de recolhimento compulsório e encaixe obrigatório."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3485"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-28"
 ementa: "Cria títulos no Cosif para registro do valor da posição vendida de câmbio, para fins de cálculo de recolhimento compulsório e encaixe obrigatório."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3485"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.485
 

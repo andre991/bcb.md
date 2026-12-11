@@ -1,15 +1,20 @@
 ---
-id: "resolucao-407"
+id: "bcb:resolucao:407"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "407"
 titulo: "Resolução Nº 407"
-data_publicacao: "1976-12-23"
+data: "1976-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO -CRITERIOS PARA CALCULO DE LIMITES OPERACIONAIS, COMBASE NO CAPITAL REALIZADO E RESERVAS - REVOGACAO DO ITEMXII DA RESOLUCAO 45, DE 30/12/66."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=407"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-12-23"
 ementa: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO -CRITERIOS PARA CALCULO DE LIMITES OPERACIONAIS, COMBASE NO CAPITAL REALIZADO E RESERVAS - REVOGACAO DO ITEMXII DA RESOLUCAO 45, DE 30/12/66."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=407"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 407
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3260"
+id: "bcb:circular:3260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3260"
 titulo: "Circular Nº 3.260"
-data_publicacao: "2004-10-28"
+data: "2004-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de autorização e cancelamento de autorização para administrar grupos de consórcio, transferência de controle societário, cisão, fusão, incorporação e outros atos societários e define as condições para o exercício de cargos de administração e de conselheiros fiscais em administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-28"
 ementa: "Dispõe sobre concessão de autorização e cancelamento de autorização para administrar grupos de consórcio, transferência de controle societário, cisão, fusão, incorporação e outros atos societários e define as condições para o exercício de cargos de administração e de conselheiros fiscais em administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.260
 

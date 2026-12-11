@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9105"
+id: "bcb:comunicado:9105"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9105"
 titulo: "COMUNICADO N. 009105"
-data_publicacao: "2001-12-26"
+data: "2001-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento tempora- rio do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9105"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-26"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento tempora- rio do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9105"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009105
 

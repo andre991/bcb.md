@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2331"
+id: "bcb:resolucao:2331"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2331"
 titulo: "Resolução Nº 2.331"
-data_publicacao: "1996-11-05"
+data: "1996-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazo para formalização de operações sob a égide do Programa de Recuperação da Lavoura Cacaueira Baiana, de que trata a Resolução nº 2.254, de 11.03.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2331"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-05"
 ementa: "Dispõe sobre prazo para formalização de operações sob a égide do Programa de Recuperação da Lavoura Cacaueira Baiana, de que trata a Resolução nº 2.254, de 11.03.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2331"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.331
 

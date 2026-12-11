@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21907"
+id: "bcb:comunicado:21907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21907"
 titulo: "Comunicado Nº 21.907"
-data_publicacao: "2012-01-18"
+data: "2012-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Woori Bank do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-18"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Woori Bank do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.907
 

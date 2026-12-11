@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28140"
+id: "bcb:comunicado:28140"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28140"
 titulo: "Comunicado Nº 28.140"
-data_publicacao: "2015-07-09"
+data: "2015-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Rio Branco Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28140"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-09"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Rio Branco Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28140"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.140
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41368"
+id: "bcb:comunicado:41368"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41368"
 titulo: "Comunicado N° 41.368"
-data_publicacao: "2024-03-15"
+data: "2024-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de nova versão do Catálogo de Serviços do SFN e de alterações na Relação de Códigos de Erros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41368"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-15"
 ementa: "Comunica a publicação de nova versão do Catálogo de Serviços do SFN e de alterações na Relação de Códigos de Erros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41368"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.368
 

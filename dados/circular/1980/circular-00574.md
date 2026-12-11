@@ -1,15 +1,20 @@
 ---
-id: "circular-574"
+id: "bcb:circular:574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "574"
 titulo: "Circular Nº 574"
-data_publicacao: "1980-10-22"
+data: "1980-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "IMPORTACOES COM COBERTURA CAMBIAL - CONDICOES DE PAGAMENTO NO EXTERIOR, VALORES FOB CONSTANTES DAS RESPECTIVAS GUIAS DE DE IMPORTACAO - NORMAS COMPLEMENTARES A RESOLUCAO 638, DE 14/09/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-10-22"
 ementa: "IMPORTACOES COM COBERTURA CAMBIAL - CONDICOES DE PAGAMENTO NO EXTERIOR, VALORES FOB CONSTANTES DAS RESPECTIVAS GUIAS DE DE IMPORTACAO - NORMAS COMPLEMENTARES A RESOLUCAO 638, DE 14/09/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 574
 

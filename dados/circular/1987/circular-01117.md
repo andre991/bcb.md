@@ -1,15 +1,20 @@
 ---
-id: "circular-1117"
+id: "bcb:circular:1117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1117"
 titulo: "Circular Nº 1.117"
-data_publicacao: "1987-01-28"
+data: "1987-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "INFORMACOES RELATIVAS AS OPERACOES DE CREDITO INTERNO, COM POSICAO EM 31/10/86, NAS QUAIS O TESOURO NACIONAL FIGURE COMO TOMADOR OU GARANTIDOR, BEM COMO AS PACTUADAS POR SUA CONTA E RISCO, AS QUE CONTEM COM AVAL OU FIANCA PRESTADOS POR EMPRESA ESTATAL FEDERAL E QUALQUER OUTRA EM QUE SE VERIFIQUE A INTERVENIENCIA DA UNIAO DE FORMA DIRETA OU INDIRETA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-28"
 ementa: "INFORMACOES RELATIVAS AS OPERACOES DE CREDITO INTERNO, COM POSICAO EM 31/10/86, NAS QUAIS O TESOURO NACIONAL FIGURE COMO TOMADOR OU GARANTIDOR, BEM COMO AS PACTUADAS POR SUA CONTA E RISCO, AS QUE CONTEM COM AVAL OU FIANCA PRESTADOS POR EMPRESA ESTATAL FEDERAL E QUALQUER OUTRA EM QUE SE VERIFIQUE A INTERVENIENCIA DA UNIAO DE FORMA DIRETA OU INDIRETA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.117
 

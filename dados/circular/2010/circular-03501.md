@@ -1,15 +1,20 @@
 ---
-id: "circular-3501"
+id: "bcb:circular:3501"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3501"
 titulo: "Circular Nº 3.501"
-data_publicacao: "2010-07-16"
+data: "2010-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o funcionamento de componente organizacional de ouvidoria das administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3501"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-16"
 ementa: "Dispõe sobre o funcionamento de componente organizacional de ouvidoria das administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3501"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.501
 

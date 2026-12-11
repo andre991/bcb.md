@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2520"
+id: "bcb:carta-circular:2520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2520"
 titulo: "Carta Circular Nº 2.520"
-data_publicacao: "1994-12-22"
+data: "1994-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos relativos as operacoes de cambio em que haja incidencia de IOF na forma do Decreto n. 1.071, de 02.03.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-22"
 ementa: "Divulga procedimentos relativos as operacoes de cambio em que haja incidencia de IOF na forma do Decreto n. 1.071, de 02.03.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.520
 

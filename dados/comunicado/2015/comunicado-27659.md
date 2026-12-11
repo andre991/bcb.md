@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27659"
+id: "bcb:comunicado:27659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27659"
 titulo: "Comunicado Nº 27.659"
-data_publicacao: "2015-04-16"
+data: "2015-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados do Sul do Estado de Santa Catarina - Sicredi Sul SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados do Sul do Estado de Santa Catarina - Sicredi Sul SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.659
 

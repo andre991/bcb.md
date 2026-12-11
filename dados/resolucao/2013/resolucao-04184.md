@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4184"
+id: "bcb:resolucao:4184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4184"
 titulo: "Resolução Nº 4.184"
-data_publicacao: "2013-01-31"
+data: "2013-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para contratação da linha de crédito para agricultores familiares de municípios da região Sul afetados por seca ou estiagem, de que trata a Resolução nº 4.112, de 10 de julho de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-31"
 ementa: "Prorroga o prazo para contratação da linha de crédito para agricultores familiares de municípios da região Sul afetados por seca ou estiagem, de que trata a Resolução nº 4.112, de 10 de julho de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.184
 

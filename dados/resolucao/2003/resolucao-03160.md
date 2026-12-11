@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3160"
+id: "bcb:resolucao:3160"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3160"
 titulo: "Resolução Nº 3.160"
-data_publicacao: "2003-12-17"
+data: "2003-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o primeiro trimestre de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3160"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-17"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o primeiro trimestre de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3160"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.160
 

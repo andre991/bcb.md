@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1361"
+id: "bcb:resolucao:1361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1361"
 titulo: "Resolução Nº 1.361"
-data_publicacao: "1987-07-30"
+data: "1987-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS SOBRE CAPTACAO DE RECURSOS EM DEPOSITOS DE POUPANCA PELAS SOCIEDADES DE CREDITO IMOBILIARIO, ASSOCIACOES DE POUPANCA E EMPRESTIMO E CAIXAS ECONOMICAS, E ESTABELECE CRITERIOS PARA APLICACAO DOS RECURSOS EM FINANCIAMENTO HABITACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-30"
 ementa: "BAIXA NORMAS SOBRE CAPTACAO DE RECURSOS EM DEPOSITOS DE POUPANCA PELAS SOCIEDADES DE CREDITO IMOBILIARIO, ASSOCIACOES DE POUPANCA E EMPRESTIMO E CAIXAS ECONOMICAS, E ESTABELECE CRITERIOS PARA APLICACAO DOS RECURSOS EM FINANCIAMENTO HABITACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.361
 

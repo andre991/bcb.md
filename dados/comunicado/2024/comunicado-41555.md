@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41555"
+id: "bcb:comunicado:41555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41555"
 titulo: "Comunicado N° 41.555"
-data_publicacao: "2024-04-29"
+data: "2024-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-29"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.555
 

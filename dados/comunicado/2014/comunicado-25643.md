@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25643"
+id: "bcb:comunicado:25643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25643"
 titulo: "Comunicado Nº 25.643"
-data_publicacao: "2014-04-14"
+data: "2014-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão Campos Gerais - Sicredi Campos Gerais PR/SP"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão Campos Gerais - Sicredi Campos Gerais PR/SP"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.643
 

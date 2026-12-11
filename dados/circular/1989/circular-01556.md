@@ -1,15 +1,20 @@
 ---
-id: "circular-1556"
+id: "bcb:circular:1556"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1556"
 titulo: "Circular Nº 1.556"
-data_publicacao: "1989-12-19"
+data: "1989-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida o regulamento do Programa de Investimentos Agropecuários (Proinap) e altera o MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1556"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-12-19"
 ementa: "Consolida o regulamento do Programa de Investimentos Agropecuários (Proinap) e altera o MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1556"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.556
 

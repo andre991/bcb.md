@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2602"
+id: "bcb:carta-circular:2602"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2602"
 titulo: "Carta Circular Nº 2.602"
-data_publicacao: "1995-11-29"
+data: "1995-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instrucoes para utilizacao da transacao PESP550 do Sistema de Informacoes Banco Central (SISBACEN)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2602"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-29"
 ementa: "Divulga instrucoes para utilizacao da transacao PESP550 do Sistema de Informacoes Banco Central (SISBACEN)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2602"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.602
 

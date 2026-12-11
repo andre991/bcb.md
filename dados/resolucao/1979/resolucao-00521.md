@@ -1,15 +1,20 @@
 ---
-id: "resolucao-521"
+id: "bcb:resolucao:521"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "521"
 titulo: "Resolução Nº 521"
-data_publicacao: "1979-03-14"
+data: "1979-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS - DIRECIONAMENTO DE CREDITO PARA EMPRESAS CONTROLADAS POR CAPITAIS PRIVADOS NACIONAIS, POR PARTE DE INSTITUICOES FINANCEIRAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL - REVOGACAO DA RESOLUCAO 53, DE 11/05/67 E DA CIRCULAR 94, DE 21/07/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=521"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-03-14"
 ementa: "INSTITUICOES FINANCEIRAS - DIRECIONAMENTO DE CREDITO PARA EMPRESAS CONTROLADAS POR CAPITAIS PRIVADOS NACIONAIS, POR PARTE DE INSTITUICOES FINANCEIRAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL - REVOGACAO DA RESOLUCAO 53, DE 11/05/67 E DA CIRCULAR 94, DE 21/07/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=521"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 521
 

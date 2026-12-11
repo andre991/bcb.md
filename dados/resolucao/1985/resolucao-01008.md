@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1008"
+id: "bcb:resolucao:1008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1008"
 titulo: "Resolução Nº 1.008"
-data_publicacao: "1985-05-02"
+data: "1985-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "DISCIPLINA A CONCESSAO DE ASSISTENCIA FINANCEIRA DO BANCO CENTRAL AOS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO. REVOGACAO DAS RESOLUCOES: 168, DE 22/01/71, 374, DE 09/04/76, 514, DE 08/02/79, 550, DE 21/06/79, 836, DE 09/06/83, 889 DE 27/12/83, 914, DE 14/05/84, 969, DE 07/11/84 E ALTERACAO DA RESOLUCAO 881, DE 20/12/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-02"
 ementa: "DISCIPLINA A CONCESSAO DE ASSISTENCIA FINANCEIRA DO BANCO CENTRAL AOS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO. REVOGACAO DAS RESOLUCOES: 168, DE 22/01/71, 374, DE 09/04/76, 514, DE 08/02/79, 550, DE 21/06/79, 836, DE 09/06/83, 889 DE 27/12/83, 914, DE 14/05/84, 969, DE 07/11/84 E ALTERACAO DA RESOLUCAO 881, DE 20/12/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.008
 

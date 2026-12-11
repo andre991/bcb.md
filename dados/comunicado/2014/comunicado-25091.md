@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25091"
+id: "bcb:comunicado:25091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25091"
 titulo: "Comunicado Nº 25.091"
-data_publicacao: "2014-01-09"
+data: "2014-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga orientações sobre a abertura, a movimentação e o encerramento de contas de depósitos à vista de comitês financeiros, partidos políticos e candidatos, bem como sobre os extratos eletrônicos dessas contas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-09"
 ementa: "Divulga orientações sobre a abertura, a movimentação e o encerramento de contas de depósitos à vista de comitês financeiros, partidos políticos e candidatos, bem como sobre os extratos eletrônicos dessas contas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.091
 

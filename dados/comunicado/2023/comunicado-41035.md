@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41035"
+id: "bcb:comunicado:41035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41035"
 titulo: "Comunicado N° 41.035"
-data_publicacao: "2023-12-18"
+data: "2023-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de constituir administradora de consórcio, conforme requerimento de autorização para funcionamento de 24 de novembro de 2023 (PE 259903)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-18"
 ementa: "Divulga intenção de constituir administradora de consórcio, conforme requerimento de autorização para funcionamento de 24 de novembro de 2023 (PE 259903)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.035
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24419"
+id: "bcb:comunicado:24419"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24419"
 titulo: "Comunicado Nº 24.419"
-data_publicacao: "2013-08-30"
+data: "2013-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24419"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-30"
 ementa: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24419"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.419
 

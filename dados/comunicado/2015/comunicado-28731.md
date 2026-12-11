@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28731"
+id: "bcb:comunicado:28731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28731"
 titulo: "Comunicado N° 28.731"
-data_publicacao: "2015-11-13"
+data: "2015-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da da BTG Pactual Corretora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-13"
 ementa: "Divulga Declaração de Propósito de responsabilidade da da BTG Pactual Corretora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.731
 

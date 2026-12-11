@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32002"
+id: "bcb:comunicado:32002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32002"
 titulo: "Comunicado N° 32.002"
-data_publicacao: "2018-05-10"
+data: "2018-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Pernambucanas Financiadora S.A. - Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-10"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Pernambucanas Financiadora S.A. - Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.002
 

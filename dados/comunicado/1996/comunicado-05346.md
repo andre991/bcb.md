@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5346"
+id: "bcb:comunicado:5346"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5346"
 titulo: "COMUNICADO N. 005346"
-data_publicacao: "1996-10-24"
+data: "1996-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 23 de outubro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5346"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-24"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 23 de outubro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5346"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005346
 

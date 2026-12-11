@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37479"
+id: "bcb:comunicado:37479"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37479"
 titulo: "Comunicado N° 37.479"
-data_publicacao: "2021-08-02"
+data: "2021-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37479"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-02"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37479"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.479
 

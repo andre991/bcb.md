@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41595"
+id: "bcb:comunicado:41595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41595"
 titulo: "Comunicado N° 41.595"
-data_publicacao: "2024-05-08"
+data: "2024-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 9 de maio de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-08"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 9 de maio de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.595
 

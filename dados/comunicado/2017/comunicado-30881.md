@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30881"
+id: "bcb:comunicado:30881"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30881"
 titulo: "Comunicado N° 30.881"
-data_publicacao: "2017-06-20"
+data: "2017-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 17, 18 e 19 de junho de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30881"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-20"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 17, 18 e 19 de junho de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30881"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.881
 

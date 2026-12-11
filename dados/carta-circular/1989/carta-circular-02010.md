@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2010"
+id: "bcb:carta-circular:2010"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2010"
 titulo: "Carta Circular Nº 2.010"
-data_publicacao: "1989-10-23"
+data: "1989-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MNI"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2010"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-23"
 ementa: "Atualiza o MNI"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2010"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.010
 

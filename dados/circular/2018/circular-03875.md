@@ -1,15 +1,20 @@
 ---
-id: "circular-3875"
+id: "bcb:circular:3875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3875"
 titulo: "Circular N° 3.875"
-data_publicacao: "2018-01-23"
+data: "2018-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos a serem observados no âmbito dos processos relativos aos pedidos de autorização para constituição e funcionamento, alteração de controle societário, alteração estatutária ou contratual e para posse e exercício de cargo em órgão estatutário ou contratual de administradoras de consórcios e de instituições de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-23"
 ementa: "Estabelece prazos a serem observados no âmbito dos processos relativos aos pedidos de autorização para constituição e funcionamento, alteração de controle societário, alteração estatutária ou contratual e para posse e exercício de cargo em órgão estatutário ou contratual de administradoras de consórcios e de instituições de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.875
 

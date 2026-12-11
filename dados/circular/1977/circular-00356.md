@@ -1,15 +1,20 @@
 ---
-id: "circular-356"
+id: "bcb:circular:356"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "356"
 titulo: "Circular Nº 356"
-data_publicacao: "1977-09-21"
+data: "1977-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS - LIMITE PARA EMISSAO DE ACOES PREFERENCIAIS SEM DIREITO A VOTO - INAPLICABILIDADE DO PARAGRAFO 2 DO ARTIGO 15 DA LEI 6404/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=356"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-09-21"
 ementa: "INSTITUICOES FINANCEIRAS - LIMITE PARA EMISSAO DE ACOES PREFERENCIAIS SEM DIREITO A VOTO - INAPLICABILIDADE DO PARAGRAFO 2 DO ARTIGO 15 DA LEI 6404/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=356"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 356
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2486"
+id: "bcb:comunicado:2486"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2486"
 titulo: "COMUNICADO N. 002486"
-data_publicacao: "1991-08-02"
+data: "1991-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A ATUALIZACAO DOS LIMI- TES ALTERNATIVOS, RELATIVOS AO CONTIN- GENCIAMENTO DE CREDITO, DE QUE TRATA A CIRCULAR N. 1.931, DE 09.04.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2486"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-02"
 ementa: "ESCLARECE SOBRE A ATUALIZACAO DOS LIMI- TES ALTERNATIVOS, RELATIVOS AO CONTIN- GENCIAMENTO DE CREDITO, DE QUE TRATA A CIRCULAR N. 1.931, DE 09.04.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2486"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002486
 

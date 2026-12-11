@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5320"
+id: "bcb:resolucao-cmn:5320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5320"
 titulo: "Resolução CMN N° 5.320"
-data_publicacao: "2026-06-25"
+data: "2026-06-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre o bloqueio de contas e o impedimento de transações financeiras de pessoas naturais e jurídicas que explorem a modalidade lotérica de apostas de quota fixa sem autorização."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-25"
 ementa: "Dispõe sobre o bloqueio de contas e o impedimento de transações financeiras de pessoas naturais e jurídicas que explorem a modalidade lotérica de apostas de quota fixa sem autorização."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.320
 

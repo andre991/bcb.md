@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-555"
+id: "bcb:ato-do-presidente:555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "555"
 titulo: "ATO-PRESI N. 000555"
-data_publicacao: "1996-07-19"
+data: "1996-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE CAMPOS LTDA. - CREDICAMPOS (CGC n. 39.238.837/0001-09), com sede na cidade de Campos (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-19"
 ementa: "I - decretar a liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE CAMPOS LTDA. - CREDICAMPOS (CGC n. 39.238.837/0001-09), com sede na cidade de Campos (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000555
 

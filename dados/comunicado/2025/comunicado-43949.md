@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43949"
+id: "bcb:comunicado:43949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43949"
 titulo: "Comunicado N° 43.949"
-data_publicacao: "2025-09-30"
+data: "2025-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumirem a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 3 de abril de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-30"
 ementa: "Divulga nome de pessoas com interesse em assumirem a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 3 de abril de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.949
 

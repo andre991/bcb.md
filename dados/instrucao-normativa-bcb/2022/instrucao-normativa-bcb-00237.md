@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-237"
+id: "bcb:instrucao-normativa-bcb:237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "237"
 titulo: "Instrução Normativa BCB N° 237"
-data_publicacao: "2022-02-21"
+data: "2022-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de preenchimento e o Leiaute dos documentos 4010 - Balancete e Balanço Patrimonial Analítico e 4016 - Balanço Patrimonial Analítico, de que trata a Instrução Normativa BCB nº 195, de 9 de dezembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-21"
 ementa: "Altera as Instruções de preenchimento e o Leiaute dos documentos 4010 - Balancete e Balanço Patrimonial Analítico e 4016 - Balanço Patrimonial Analítico, de que trata a Instrução Normativa BCB nº 195, de 9 de dezembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 237
 

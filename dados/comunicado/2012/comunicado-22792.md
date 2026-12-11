@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22792"
+id: "bcb:comunicado:22792"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22792"
 titulo: "Comunicado Nº 22.792"
-data_publicacao: "2012-08-02"
+data: "2012-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no ITAÚ UNIBANCO S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22792"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no ITAÚ UNIBANCO S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22792"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.792
 

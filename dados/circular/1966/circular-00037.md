@@ -1,15 +1,20 @@
 ---
-id: "circular-37"
+id: "bcb:circular:37"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "37"
 titulo: "Circular Nº 37"
-data_publicacao: "1966-05-03"
+data: "1966-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa condições indispensáveis para existência de contas de depósito em nome de entidades e repartições públicas e federais em bancos privados, excepcionalidade ao inciso II, artigo 19, da Lei 4.595/64."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=37"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-05-03"
 ementa: "Fixa condições indispensáveis para existência de contas de depósito em nome de entidades e repartições públicas e federais em bancos privados, excepcionalidade ao inciso II, artigo 19, da Lei 4.595/64."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=37"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 37
 

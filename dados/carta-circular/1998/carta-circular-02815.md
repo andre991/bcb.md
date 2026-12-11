@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2815"
+id: "bcb:carta-circular:2815"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2815"
 titulo: "Carta Circular Nº 2.815"
-data_publicacao: "1998-09-01"
+data: "1998-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções relativas ao mecanismo destinado ao acompanhamento de recursos captados no mercado externo para aplicação nas finalidades previstas na Resolução nº 2.483, de 26.03.98."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2815"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-01"
 ementa: "Divulga instruções relativas ao mecanismo destinado ao acompanhamento de recursos captados no mercado externo para aplicação nas finalidades previstas na Resolução nº 2.483, de 26.03.98."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2815"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.815
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3150"
+id: "bcb:circular:3150"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3150"
 titulo: "Circular Nº 3.150"
-data_publicacao: "2002-09-11"
+data: "2002-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para registro e avaliação contábil de instrumentos financeiros derivativos, contratados de forma associada a operação de captação ou aplicação de recursos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3150"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-11"
 ementa: "Estabelece critérios para registro e avaliação contábil de instrumentos financeiros derivativos, contratados de forma associada a operação de captação ou aplicação de recursos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3150"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.150
 

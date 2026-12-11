@@ -1,15 +1,20 @@
 ---
-id: "circular-2268"
+id: "bcb:circular:2268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2268"
 titulo: "Circular Nº 2.268"
-data_publicacao: "1993-01-20"
+data: "1993-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS PARA FORMAÇÃO DE GRUPOS DE CONSÓRCIO REFERENCIADOS EM ELETROELETRÔNICOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-20"
 ementa: "ESTABELECE CRITÉRIOS PARA FORMAÇÃO DE GRUPOS DE CONSÓRCIO REFERENCIADOS EM ELETROELETRÔNICOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.268
 

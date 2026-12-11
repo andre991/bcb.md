@@ -1,15 +1,20 @@
 ---
-id: "circular-2916"
+id: "bcb:circular:2916"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2916"
 titulo: "Circular Nº 2.916"
-data_publicacao: "1999-08-19"
+data: "1999-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os fatores de ponderação de risco constantes da Tabela de Classificação dos Ativos do Regulamento Anexo IV da Resolução nº 2.099, de 1994."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2916"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-19"
 ementa: "Altera os fatores de ponderação de risco constantes da Tabela de Classificação dos Ativos do Regulamento Anexo IV da Resolução nº 2.099, de 1994."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2916"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.916
 

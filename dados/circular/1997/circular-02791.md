@@ -1,15 +1,20 @@
 ---
-id: "circular-2791"
+id: "bcb:circular:2791"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2791"
 titulo: "Circular Nº 2.791"
-data_publicacao: "1997-12-10"
+data: "1997-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o recolhimento estabelecido pela Resolução nº 2.442, de 12.11.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2791"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-10"
 ementa: "Dispõe sobre o recolhimento estabelecido pela Resolução nº 2.442, de 12.11.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2791"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.791
 

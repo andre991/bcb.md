@@ -1,15 +1,20 @@
 ---
-id: "circular-2091"
+id: "bcb:circular:2091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2091"
 titulo: "Circular Nº 2.091"
-data_publicacao: "1991-11-29"
+data: "1991-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "DETERMINA NOVA FORMA DE CÁLCULO DAS OPERAÇÕES CONTINGENCIADAS REALIZADAS SOB A MODALIDADE DE \"CHEQUES ESPECIAIS\" E REVOGA RESTRIÇÃO À NEGOCIAÇÃO DE CRÉDITOS COM COOBRIGAÇÃO ENVOLVENDO OPERAÇÕES CONTINGENCIADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-29"
 ementa: "DETERMINA NOVA FORMA DE CÁLCULO DAS OPERAÇÕES CONTINGENCIADAS REALIZADAS SOB A MODALIDADE DE \"CHEQUES ESPECIAIS\" E REVOGA RESTRIÇÃO À NEGOCIAÇÃO DE CRÉDITOS COM COOBRIGAÇÃO ENVOLVENDO OPERAÇÕES CONTINGENCIADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.091
 

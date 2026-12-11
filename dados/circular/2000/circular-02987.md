@@ -1,15 +1,20 @@
 ---
-id: "circular-2987"
+id: "bcb:circular:2987"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2987"
 titulo: "Circular Nº 2.987"
-data_publicacao: "2000-06-23"
+data: "2000-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine as regras do recolhimento compulsório sobre recursos de depósitos e de garantias realizadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2987"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-23"
 ementa: "Redefine as regras do recolhimento compulsório sobre recursos de depósitos e de garantias realizadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2987"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.987
 

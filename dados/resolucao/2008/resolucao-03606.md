@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3606"
+id: "bcb:resolucao:3606"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3606"
 titulo: "Resolução Nº 3.606"
-data_publicacao: "2008-09-11"
+data: "2008-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução nº 3.198, de 2004, que dispõe sobre a prestação de serviços de auditoria independente para as instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e para as câmaras e prestadores de serviços de compensação e de liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3606"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-11"
 ementa: "Altera o Regulamento anexo à Resolução nº 3.198, de 2004, que dispõe sobre a prestação de serviços de auditoria independente para as instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e para as câmaras e prestadores de serviços de compensação e de liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3606"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.606
 

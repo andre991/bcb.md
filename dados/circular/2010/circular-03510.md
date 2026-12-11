@@ -1,15 +1,20 @@
 ---
-id: "circular-3510"
+id: "bcb:circular:3510"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3510"
 titulo: "Circular Nº 3.510"
-data_publicacao: "2010-10-26"
+data: "2010-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os procedimentos para a substituição de documentos contábeis remetidos ao Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3510"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-26"
 ementa: "Altera os procedimentos para a substituição de documentos contábeis remetidos ao Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3510"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.510
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2628"
+id: "bcb:resolucao:2628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2628"
 titulo: "Resolução Nº 2.628"
-data_publicacao: "1999-08-06"
+data: "1999-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos das sociedades, dos fundos e das carteiras de investimento instituídos pelos Regulamentos Anexos I a IV à Resolução nº 1.289, de 1987, em ativos financeiros e/ou modalidades operacionais de renda fixa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-06"
 ementa: "Dispõe sobre a aplicação de recursos das sociedades, dos fundos e das carteiras de investimento instituídos pelos Regulamentos Anexos I a IV à Resolução nº 1.289, de 1987, em ativos financeiros e/ou modalidades operacionais de renda fixa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.628
 

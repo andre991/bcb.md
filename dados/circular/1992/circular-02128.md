@@ -1,15 +1,20 @@
 ---
-id: "circular-2128"
+id: "bcb:circular:2128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2128"
 titulo: "Circular Nº 2.128"
-data_publicacao: "1992-01-24"
+data: "1992-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O LIMITE DE FINANCIAMENTO NO SEGMENTO RURAL DO PRODECER II."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-24"
 ementa: "ALTERA O LIMITE DE FINANCIAMENTO NO SEGMENTO RURAL DO PRODECER II."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.128
 

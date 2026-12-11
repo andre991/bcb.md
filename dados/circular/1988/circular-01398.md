@@ -1,15 +1,20 @@
 ---
-id: "circular-1398"
+id: "bcb:circular:1398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1398"
 titulo: "Circular Nº 1.398"
-data_publicacao: "1988-12-22"
+data: "1988-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "DEMONSTRACOES FINANCEIRAS - PROCEDIMENTOS PARA O BALANCO DE 31/12/88 - PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL - COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-22"
 ementa: "DEMONSTRACOES FINANCEIRAS - PROCEDIMENTOS PARA O BALANCO DE 31/12/88 - PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL - COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.398
 

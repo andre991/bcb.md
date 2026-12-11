@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3636"
+id: "bcb:comunicado:3636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3636"
 titulo: "COMUNICADO N. 003636"
-data_publicacao: "1993-12-16"
+data: "1993-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o prazo para solicitar a liberacao dos recursos recolhidos ao Banco Central do Brasil, oriundos das quotas de Fundos de Aplicacao de Curto Prazo emitidas sob a forma ao portador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-16"
 ementa: "Esclarece sobre o prazo para solicitar a liberacao dos recursos recolhidos ao Banco Central do Brasil, oriundos das quotas de Fundos de Aplicacao de Curto Prazo emitidas sob a forma ao portador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003636
 

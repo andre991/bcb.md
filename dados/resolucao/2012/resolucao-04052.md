@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4052"
+id: "bcb:resolucao:4052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4052"
 titulo: "Resolução Nº 4.052"
-data_publicacao: "2012-02-09"
+data: "2012-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Programa de Garantia de Preços para a Agricultura familiar (PGPAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-09"
 ementa: "Dispõe sobre o Programa de Garantia de Preços para a Agricultura familiar (PGPAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.052
 

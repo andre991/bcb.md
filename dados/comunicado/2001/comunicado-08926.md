@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8926"
+id: "bcb:comunicado:8926"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8926"
 titulo: "COMUNICADO N. 008926"
-data_publicacao: "2001-10-09"
+data: "2001-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Societe Generale S.A. Corretora de Cambio, Titulos e Valores Mobiliarios"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8926"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-09"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Societe Generale S.A. Corretora de Cambio, Titulos e Valores Mobiliarios"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8926"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008926
 

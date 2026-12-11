@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34450"
+id: "bcb:comunicado:34450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34450"
 titulo: "Comunicado N° 34.450"
-data_publicacao: "2019-10-17"
+data: "2019-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-17"
 ementa: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.450
 

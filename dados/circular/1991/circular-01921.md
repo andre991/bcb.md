@@ -1,15 +1,20 @@
 ---
-id: "circular-1921"
+id: "bcb:circular:1921"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1921"
 titulo: "Circular Nº 1.921"
-data_publicacao: "1991-03-26"
+data: "1991-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Define a aplicabilidade do disposto nos arts. 23 e 24, parágrafo 1º, da Lei nº 8.177, de 01.03.91, na quitação de financiamentos na forma do disposto na Lei nº 8.004, de 14.03.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1921"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-26"
 ementa: "Define a aplicabilidade do disposto nos arts. 23 e 24, parágrafo 1º, da Lei nº 8.177, de 01.03.91, na quitação de financiamentos na forma do disposto na Lei nº 8.004, de 14.03.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1921"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.921
 

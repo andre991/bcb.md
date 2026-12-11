@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2645"
+id: "bcb:resolucao:2645"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2645"
 titulo: "Resolução Nº 2.645"
-data_publicacao: "1999-09-22"
+data: "1999-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para o exercício de cargos em órgãos estatutários de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2645"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-22"
 ementa: "Estabelece condições para o exercício de cargos em órgãos estatutários de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2645"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.645
 

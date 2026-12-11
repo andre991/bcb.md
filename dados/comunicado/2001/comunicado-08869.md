@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8869"
+id: "bcb:comunicado:8869"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8869"
 titulo: "COMUNICADO N. 008869"
-data_publicacao: "2001-09-21"
+data: "2001-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 24/09 a 28/09/2001"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8869"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-21"
 ementa: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 24/09 a 28/09/2001"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8869"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008869
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45250"
+id: "bcb:comunicado:45250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45250"
 titulo: "Comunicado N° 45.250"
-data_publicacao: "2026-05-15"
+data: "2026-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-15"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.250
 

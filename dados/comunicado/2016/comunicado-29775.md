@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29775"
+id: "bcb:comunicado:29775"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29775"
 titulo: "Comunicado N° 29.775"
-data_publicacao: "2016-08-02"
+data: "2016-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 30 e 31 de julho e 01 de agosto de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29775"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-02"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 30 e 31 de julho e 01 de agosto de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29775"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.775
 

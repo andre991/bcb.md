@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-582"
+id: "bcb:resolucao-bcb:582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "582"
 titulo: "Resolução BCB N° 582"
-data_publicacao: "2026-07-01"
+data: "2026-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a gestão e os mecanismos de sustentabilidade e de custeio adotados pelo Programa de Assistência à Saúde dos Servidores do Banco Central."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-01"
 ementa: "Dispõe sobre a gestão e os mecanismos de sustentabilidade e de custeio adotados pelo Programa de Assistência à Saúde dos Servidores do Banco Central."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 582
 

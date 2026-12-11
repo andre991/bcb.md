@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-612"
+id: "bcb:instrucao-normativa-bcb:612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "612"
 titulo: "Instrução Normativa BCB N° 612"
-data_publicacao: "2025-04-25"
+data: "2025-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera Instrução Normativa BCB nº 385, de 30 de maio de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-25"
 ementa: "Altera Instrução Normativa BCB nº 385, de 30 de maio de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 612
 

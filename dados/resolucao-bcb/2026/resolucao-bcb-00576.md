@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-576"
+id: "bcb:resolucao-bcb:576"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "576"
 titulo: "Resolução BCB N° 576"
-data_publicacao: "2026-06-23"
+data: "2026-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a política de sucessão de administradores das administradoras de consórcio, das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários, das sociedades corretoras de câmbio, das sociedades prestadoras de serviços de ativos virtuais e das instituições de pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=576"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-23"
 ementa: "Dispõe sobre a política de sucessão de administradores das administradoras de consórcio, das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários, das sociedades corretoras de câmbio, das sociedades prestadoras de serviços de ativos virtuais e das instituições de pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=576"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 576
 

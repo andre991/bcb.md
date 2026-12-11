@@ -1,15 +1,20 @@
 ---
-id: "circular-2237"
+id: "bcb:circular:2237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2237"
 titulo: "Circular Nº 2.237"
-data_publicacao: "1992-09-30"
+data: "1992-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. MERCADO DE CÂMBIO DE TAXAS FLUTUANTES ATUALIZAÇÃO Nº 21."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-30"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. MERCADO DE CÂMBIO DE TAXAS FLUTUANTES ATUALIZAÇÃO Nº 21."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.237
 

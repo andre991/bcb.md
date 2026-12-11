@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-157"
+id: "bcb:ato-do-presidente:157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "157"
 titulo: "ATO-PRESI N. 000157"
-data_publicacao: "1994-12-15"
+data: "1994-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da TREVO ADMI- NISTRADORA DE CONSORCIOS LTDA. (CGC n. 32.908.527/0001-05), com sede em Brasilia (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-15"
 ementa: "I - decretar a liquidacao extrajudicial da TREVO ADMI- NISTRADORA DE CONSORCIOS LTDA. (CGC n. 32.908.527/0001-05), com sede em Brasilia (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000157
 

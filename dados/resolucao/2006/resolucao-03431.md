@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3431"
+id: "bcb:resolucao:3431"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3431"
 titulo: "Resolução Nº 3.431"
-data_publicacao: "2006-12-29"
+data: "2006-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre reprogramação do pagamento das dívidas de financiamentos ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3431"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-29"
 ementa: "Dispõe sobre reprogramação do pagamento das dívidas de financiamentos ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3431"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.431
 

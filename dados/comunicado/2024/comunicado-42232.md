@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42232"
+id: "bcb:comunicado:42232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42232"
 titulo: "Comunicado N° 42.232"
-data_publicacao: "2024-10-04"
+data: "2024-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de banco múltiplo, conforme consta do pedido de autorização para funcionamento de 27 de dezembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-04"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de banco múltiplo, conforme consta do pedido de autorização para funcionamento de 27 de dezembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.232
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16103"
+id: "bcb:comunicado:16103"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16103"
 titulo: "COMUNICADO N. 016103"
-data_publicacao: "2007-09-18"
+data: "2007-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15, 16 e 17 de setembro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16103"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-18"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 15, 16 e 17 de setembro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16103"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016103
 

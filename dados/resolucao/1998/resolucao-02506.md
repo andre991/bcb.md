@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2506"
+id: "bcb:resolucao:2506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2506"
 titulo: "Resolução Nº 2.506"
-data_publicacao: "1998-06-17"
+data: "1998-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre financiamentos ao amparo de recursos controlados do crédito rural e acerca da exigibilidade de aplicações em crédito rural (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-17"
 ementa: "Dispõe sobre financiamentos ao amparo de recursos controlados do crédito rural e acerca da exigibilidade de aplicações em crédito rural (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.506
 

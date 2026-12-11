@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1005"
+id: "bcb:ato-do-presidente:1005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1005"
 titulo: "ATO-PRESI N. 001005"
-data_publicacao: "2003-01-29"
+data: "2003-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 711, de 11.08.97, publicado no Diário Oficial da União de 12.08.97, a VALOR CORRETORA DE CÂMBIO TÍTULOS E VALORES MOBILIÁRIOS LTDA. (CNPJ 62.065.578/0001-83), com sede em Salvador (BA);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-29"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 711, de 11.08.97, publicado no Diário Oficial da União de 12.08.97, a VALOR CORRETORA DE CÂMBIO TÍTULOS E VALORES MOBILIÁRIOS LTDA. (CNPJ 62.065.578/0001-83), com sede em Salvador (BA);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001005
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-263"
+id: "bcb:circular:263"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "263"
 titulo: "Circular Nº 263"
-data_publicacao: "1975-07-10"
+data: "1975-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "SUBMETE A CONSIDERACAO DO COLEGIADO A MINUTA DE CIRCULAR, RELACIONADA COM A PADRONIZACAO CONTABIL DAS SOCIEDADES DE INVESTIMENTO PARA O REGISTRO DOS ATOS E FATOS DE SUA GESTAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=263"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-07-10"
 ementa: "SUBMETE A CONSIDERACAO DO COLEGIADO A MINUTA DE CIRCULAR, RELACIONADA COM A PADRONIZACAO CONTABIL DAS SOCIEDADES DE INVESTIMENTO PARA O REGISTRO DOS ATOS E FATOS DE SUA GESTAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=263"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 263
 

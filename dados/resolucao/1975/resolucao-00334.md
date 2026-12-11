@@ -1,15 +1,20 @@
 ---
-id: "resolucao-334"
+id: "bcb:resolucao:334"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "334"
 titulo: "Resolução Nº 334"
-data_publicacao: "1975-08-05"
+data: "1975-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga norma referente a imposto de renda."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=334"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-08-05"
 ementa: "Revoga norma referente a imposto de renda."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=334"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 334
 

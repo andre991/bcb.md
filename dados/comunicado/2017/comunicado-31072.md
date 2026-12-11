@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31072"
+id: "bcb:comunicado:31072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31072"
 titulo: "Comunicado N° 31.072"
-data_publicacao: "2017-08-07"
+data: "2017-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-07"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.072
 

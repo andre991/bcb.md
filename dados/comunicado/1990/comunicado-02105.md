@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2105"
+id: "bcb:comunicado:2105"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2105"
 titulo: "COMUNICADO N. 002105"
-data_publicacao: "1990-05-24"
+data: "1990-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "RESERVAS BANCARIAS - PERIODO DE MOVI- MENTACAO DE 07 A 20.03.90 - GRUPO \"A\" - AJUSTE DE POSICAO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2105"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-24"
 ementa: "RESERVAS BANCARIAS - PERIODO DE MOVI- MENTACAO DE 07 A 20.03.90 - GRUPO \"A\" - AJUSTE DE POSICAO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2105"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002105
 

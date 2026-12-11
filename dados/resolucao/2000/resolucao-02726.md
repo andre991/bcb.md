@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2726"
+id: "bcb:resolucao:2726"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2726"
 titulo: "Resolução Nº 2.726"
-data_publicacao: "2000-06-02"
+data: "2000-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 5º da Resolução nº 2.645, de 22 de setembro de 1999, que estabelece condições para o exercício de cargos em órgãos estatutários de instituições financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2726"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-02"
 ementa: "Altera o art. 5º da Resolução nº 2.645, de 22 de setembro de 1999, que estabelece condições para o exercício de cargos em órgãos estatutários de instituições financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2726"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.726
 

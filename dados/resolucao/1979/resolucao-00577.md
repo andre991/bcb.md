@@ -1,15 +1,20 @@
 ---
-id: "resolucao-577"
+id: "bcb:resolucao:577"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "577"
 titulo: "Resolução Nº 577"
-data_publicacao: "1979-11-29"
+data: "1979-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "POSTOS AVANCADOS DE CREDITO RURAL (PACRE) - ENQUADRAMENTO DAS NORMAS A NOVA DEFINICAO DE MINIPRODUTORES E PEQUENOS PRODUTORES - ESTABELECIMENTO DE CRITERIOS PARA A CLASSIFICACAO DOS BENEFICIARIOS DE ASSISTENCIA FINANCEIRA E PARA A DETERMINACAO DO VALOR DOS FINANCIAMENTOS DE CUSTEIO E INVESTIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=577"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-11-29"
 ementa: "POSTOS AVANCADOS DE CREDITO RURAL (PACRE) - ENQUADRAMENTO DAS NORMAS A NOVA DEFINICAO DE MINIPRODUTORES E PEQUENOS PRODUTORES - ESTABELECIMENTO DE CRITERIOS PARA A CLASSIFICACAO DOS BENEFICIARIOS DE ASSISTENCIA FINANCEIRA E PARA A DETERMINACAO DO VALOR DOS FINANCIAMENTOS DE CUSTEIO E INVESTIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=577"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 577
 

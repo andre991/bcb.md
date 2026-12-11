@@ -1,15 +1,20 @@
 ---
-id: "circular-2909"
+id: "bcb:circular:2909"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2909"
 titulo: "Circular Nº 2.909"
-data_publicacao: "1999-07-14"
+data: "1999-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos complementares com vistas à adequação dos sistemas eletrônicos de informação ao processamento de datas posteriores ao ano de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2909"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-14"
 ementa: "Estabelece procedimentos complementares com vistas à adequação dos sistemas eletrônicos de informação ao processamento de datas posteriores ao ano de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2909"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.909
 

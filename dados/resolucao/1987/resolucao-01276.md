@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1276"
+id: "bcb:resolucao:1276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1276"
 titulo: "Resolução Nº 1.276"
-data_publicacao: "1987-03-20"
+data: "1987-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - ESTABELECE QUE AS PRESTACOES EM ATRASO DO SISTEMA FINANCEIRO DA HABITACAO (SFH) DEVERAO SER ATUALIZADAS COM BASE NO MESMO INDICE APLICAVEL PARA A CORRECAO DOS SALDOS DAS CONTAS DE POUPANCA DESDE A DATA DO VENCIMENTO ATE A DATA DO EFETIVO PAGAMENTO, PODENDO TAMBEM SER COBRADO JUROS DE MORA DE 1% AO MES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-20"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - ESTABELECE QUE AS PRESTACOES EM ATRASO DO SISTEMA FINANCEIRO DA HABITACAO (SFH) DEVERAO SER ATUALIZADAS COM BASE NO MESMO INDICE APLICAVEL PARA A CORRECAO DOS SALDOS DAS CONTAS DE POUPANCA DESDE A DATA DO VENCIMENTO ATE A DATA DO EFETIVO PAGAMENTO, PODENDO TAMBEM SER COBRADO JUROS DE MORA DE 1% AO MES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.276
 

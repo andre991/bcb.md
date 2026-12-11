@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20760"
+id: "bcb:comunicado:20760"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20760"
 titulo: "COMUNICADO N. 020760"
-data_publicacao: "2011-03-21"
+data: "2011-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Empresários da Foz do Rio Itajaí Açu - CREDIFOZ."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20760"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Empresários da Foz do Rio Itajaí Açu - CREDIFOZ."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20760"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020760
 

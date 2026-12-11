@@ -1,15 +1,20 @@
 ---
-id: "circular-3457"
+id: "bcb:circular:3457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3457"
 titulo: "Circular Nº 3.457"
-data_publicacao: "2009-07-02"
+data: "2009-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a participação das cooperativas de crédito nos sistemas de compensação e de liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-02"
 ementa: "Dispõe sobre a participação das cooperativas de crédito nos sistemas de compensação e de liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.457
 

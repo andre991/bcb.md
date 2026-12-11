@@ -1,15 +1,20 @@
 ---
-id: "circular-3137"
+id: "bcb:circular:3137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3137"
 titulo: "Circular Nº 3.137"
-data_publicacao: "2002-07-12"
+data: "2002-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a transferência de recursos de que tratam o art. 85 do Ato das Disposições Constitucionais Transitórias e os arts. 3º e 8º da Lei 9.311, de 1996, e modalidade de depósito de poupança, com rendimento adicional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-12"
 ementa: "Dispõe sobre a transferência de recursos de que tratam o art. 85 do Ato das Disposições Constitucionais Transitórias e os arts. 3º e 8º da Lei 9.311, de 1996, e modalidade de depósito de poupança, com rendimento adicional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.137
 

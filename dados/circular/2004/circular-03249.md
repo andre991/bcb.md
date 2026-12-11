@@ -1,15 +1,20 @@
 ---
-id: "circular-3249"
+id: "bcb:circular:3249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3249"
 titulo: "Circular Nº 3.249"
-data_publicacao: "2004-08-02"
+data: "2004-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Regulamento sobre Frete Internacional, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-02"
 ementa: "Divulga o Regulamento sobre Frete Internacional, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.249
 

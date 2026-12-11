@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1233"
+id: "bcb:carta-circular:1233"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1233"
 titulo: "Carta Circular Nº 1.233"
-data_publicacao: "1985-06-24"
+data: "1985-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS COMPLEMENTARES A RES CMN 899/84, QUE TRATA DE EMPRESTIMOS EXTERNOS, DESEMBOLSADOS POR INSTITUICOES FINANCEIRAS E INGRESSADOS NO PAIS SEM A SIMULTANEA VINCULACAO A MUTUARIOS PREVIAMENTE IDENTIFICADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1233"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-24"
 ementa: "BAIXA NORMAS COMPLEMENTARES A RES CMN 899/84, QUE TRATA DE EMPRESTIMOS EXTERNOS, DESEMBOLSADOS POR INSTITUICOES FINANCEIRAS E INGRESSADOS NO PAIS SEM A SIMULTANEA VINCULACAO A MUTUARIOS PREVIAMENTE IDENTIFICADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1233"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.233
 

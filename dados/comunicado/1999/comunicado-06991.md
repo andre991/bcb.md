@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6991"
+id: "bcb:comunicado:6991"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6991"
 titulo: "COMUNICADO N. 006991"
-data_publicacao: "1999-10-14"
+data: "1999-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12 e 13 de outubro de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6991"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-14"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12 e 13 de outubro de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6991"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006991
 

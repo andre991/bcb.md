@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3325"
+id: "bcb:carta-circular:3325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3325"
 titulo: "Carta Circular Nº 3.325"
-data_publicacao: "2008-07-02"
+data: "2008-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre procedimentos para a liquidação de obrigações financeiras entre o Banco Central do Brasil e as instituições financeiras, as demais instituições por ele autorizadas a funcionar e as pessoas físicas e jurídicas nãofinanceiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-02"
 ementa: "Esclarece sobre procedimentos para a liquidação de obrigações financeiras entre o Banco Central do Brasil e as instituições financeiras, as demais instituições por ele autorizadas a funcionar e as pessoas físicas e jurídicas nãofinanceiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.325
 

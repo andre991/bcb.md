@@ -1,15 +1,20 @@
 ---
-id: "resolucao-626"
+id: "bcb:resolucao:626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "626"
 titulo: "Resolução Nº 626"
-data_publicacao: "1980-06-25"
+data: "1980-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "REDUZ A ALIQUOTA DE IOF INCIDENTE SOBRE AS OPERACOES DE CAMBIO FECHADAS PARA PAGAMENTO DE IMPORTACAO DE MAQUINAS E EQUIPAMENTOS DESTINADOS A IMPRESSAO DE LIVROS, JORNAIS E PERIODICOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-06-25"
 ementa: "REDUZ A ALIQUOTA DE IOF INCIDENTE SOBRE AS OPERACOES DE CAMBIO FECHADAS PARA PAGAMENTO DE IMPORTACAO DE MAQUINAS E EQUIPAMENTOS DESTINADOS A IMPRESSAO DE LIVROS, JORNAIS E PERIODICOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 626
 

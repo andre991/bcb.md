@@ -1,15 +1,20 @@
 ---
-id: "circular-1137"
+id: "bcb:circular:1137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1137"
 titulo: "Circular Nº 1.137"
-data_publicacao: "1987-03-09"
+data: "1987-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que as sociedades de crédito, financiamento e investimento na forma da Resolução CMN 958/1984 e da Circular BCB 885/84, podem dirigir recursos provenientes de aceites cambiais para operações de crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-09"
 ementa: "Comunica que as sociedades de crédito, financiamento e investimento na forma da Resolução CMN 958/1984 e da Circular BCB 885/84, podem dirigir recursos provenientes de aceites cambiais para operações de crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.137
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22735"
+id: "bcb:comunicado:22735"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22735"
 titulo: "Comunicado Nº 22.735"
-data_publicacao: "2012-07-17"
+data: "2012-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Corretora Geral de Valores e Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22735"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Corretora Geral de Valores e Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22735"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.735
 

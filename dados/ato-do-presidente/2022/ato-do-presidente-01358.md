@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1358"
+id: "bcb:ato-do-presidente:1358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1358"
 titulo: "Ato do Presidente N° 1.358"
-data_publicacao: "2022-10-05"
+data: "2022-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Encerra a liquidação extrajudicial do Banco Econômico S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-05"
 ementa: "Encerra a liquidação extrajudicial do Banco Econômico S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.358
 

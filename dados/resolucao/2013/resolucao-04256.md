@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4256"
+id: "bcb:resolucao:4256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4256"
 titulo: "Resolução Nº 4.256"
-data_publicacao: "2013-07-25"
+data: "2013-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o limite de crédito por tomador nas operações ao amparo do Programa de Capitalização de Cooperativas de Crédito (Procapcred)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-25"
 ementa: "Altera o limite de crédito por tomador nas operações ao amparo do Programa de Capitalização de Cooperativas de Crédito (Procapcred)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.256
 

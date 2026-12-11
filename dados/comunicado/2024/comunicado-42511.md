@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42511"
+id: "bcb:comunicado:42511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42511"
 titulo: "Comunicado N° 42.511"
-data_publicacao: "2024-12-09"
+data: "2024-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização no arquivo \"Definições detalhadas das mensagens do Catálogo de Mensagens do SPI”, na versão 5.09 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-09"
 ementa: "Comunica atualização no arquivo \"Definições detalhadas das mensagens do Catálogo de Mensagens do SPI”, na versão 5.09 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.511
 

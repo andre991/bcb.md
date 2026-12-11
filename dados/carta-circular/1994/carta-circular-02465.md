@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2465"
+id: "bcb:carta-circular:2465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2465"
 titulo: "Carta Circular Nº 2.465"
-data_publicacao: "1994-06-21"
+data: "1994-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre operacoes contratadas em cruzeiros reais e em URV."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-21"
 ementa: "Esclarece sobre operacoes contratadas em cruzeiros reais e em URV."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.465
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2409"
+id: "bcb:comunicado:2409"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2409"
 titulo: "COMUNICADO N. 002409"
-data_publicacao: "1991-06-06"
+data: "1991-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 07 E 10 DE JU- NHO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2409"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-06"
 ementa: "FIXA A TRD PARA OS DIAS 07 E 10 DE JU- NHO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2409"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002409
 

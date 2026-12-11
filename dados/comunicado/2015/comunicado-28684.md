@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28684"
+id: "bcb:comunicado:28684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28684"
 titulo: "Comunicado N° 28.684"
-data_publicacao: "2015-11-04"
+data: "2015-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o enquadramento prévio das cooperativas de crédito em funcionamento nas categorias estabelecidas no art. 15 da Resolução no 4.434, de 5 de agosto de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-04"
 ementa: "Divulga o enquadramento prévio das cooperativas de crédito em funcionamento nas categorias estabelecidas no art. 15 da Resolução no 4.434, de 5 de agosto de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.684
 

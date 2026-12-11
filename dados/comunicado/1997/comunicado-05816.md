@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5816"
+id: "bcb:comunicado:5816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5816"
 titulo: "COMUNICADO N. 005816"
-data_publicacao: "1997-09-22"
+data: "1997-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrao de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-22"
 ementa: "Divulga o valor da Unidade Padrao de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005816
 

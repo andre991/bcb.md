@@ -1,15 +1,20 @@
 ---
-id: "circular-28"
+id: "bcb:circular:28"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "28"
 titulo: "Circular Nº 28"
-data_publicacao: "1966-03-28"
+data: "1966-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a proibição de abono de juros expressa no item II da Resolução nº 15/1966."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=28"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-03-28"
 ementa: "Esclarece a proibição de abono de juros expressa no item II da Resolução nº 15/1966."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=28"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 28
 

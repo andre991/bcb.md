@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6323"
+id: "bcb:comunicado:6323"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6323"
 titulo: "COMUNICADO N. 006323"
-data_publicacao: "1998-08-21"
+data: "1998-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "ATOS SOCIETARIOS QUE CONTENHAM DELIBERA- COES QUE INDEPENDEM DE AUTORIZACAO DO BANCO CENTRAL DO BRASIL - DISPENSA DE ENCAMINHAMENTO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6323"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-21"
 ementa: "ATOS SOCIETARIOS QUE CONTENHAM DELIBERA- COES QUE INDEPENDEM DE AUTORIZACAO DO BANCO CENTRAL DO BRASIL - DISPENSA DE ENCAMINHAMENTO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6323"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006323
 

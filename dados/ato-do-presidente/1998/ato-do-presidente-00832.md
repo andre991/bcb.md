@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-832"
+id: "bcb:ato-do-presidente:832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "832"
 titulo: "ATO-PRESI N. 000832"
-data_publicacao: "1998-10-22"
+data: "1998-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, pelo Ato PRESI N. 773, de 23.12.97, publicado no Diario Oficial da Uniao de 24.12.97, a COOPERATIVA DE CREDITO RURAL DE ARACAJU LTDA. (CGC n. 00.377.854/0001-91), com sede em Aracaju (SE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-22"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, pelo Ato PRESI N. 773, de 23.12.97, publicado no Diario Oficial da Uniao de 24.12.97, a COOPERATIVA DE CREDITO RURAL DE ARACAJU LTDA. (CGC n. 00.377.854/0001-91), com sede em Aracaju (SE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000832
 

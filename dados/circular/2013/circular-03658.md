@@ -1,15 +1,20 @@
 ---
-id: "circular-3658"
+id: "bcb:circular:3658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3658"
 titulo: "Circular Nº 3.658"
-data_publicacao: "2013-06-19"
+data: "2013-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Sistema de Transferência de Reservas (STR), anexo à Circular nº 3.100, de 28 de março de 2002, e a Circular nº 3.489, de 18 de março de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-19"
 ementa: "Altera o Regulamento do Sistema de Transferência de Reservas (STR), anexo à Circular nº 3.100, de 28 de março de 2002, e a Circular nº 3.489, de 18 de março de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.658
 

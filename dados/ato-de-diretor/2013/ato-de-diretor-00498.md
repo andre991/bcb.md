@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-498"
+id: "bcb:ato-de-diretor:498"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "498"
 titulo: "Ato de Diretor Nº 498"
-data_publicacao: "2013-08-01"
+data: "2013-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga prazo para conclusão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=498"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-01"
 ementa: "Prorroga prazo para conclusão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=498"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 498
 

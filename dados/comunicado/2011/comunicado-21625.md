@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21625"
+id: "bcb:comunicado:21625"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21625"
 titulo: "COMUNICADO N. 021625"
-data_publicacao: "2011-10-26"
+data: "2011-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21625"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21625"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021625
 

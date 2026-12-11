@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13296"
+id: "bcb:comunicado:13296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13296"
 titulo: "COMUNICADO N. 013296"
-data_publicacao: "2005-05-03"
+data: "2005-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Carmo do Rio Claro Ltda., em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-03"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Carmo do Rio Claro Ltda., em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013296
 

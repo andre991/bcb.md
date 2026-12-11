@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20520"
+id: "bcb:comunicado:20520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20520"
 titulo: "COMUNICADO N. 020520"
-data_publicacao: "2011-01-20"
+data: "2011-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras partici- pantes do módulo Oferta Pública Formal Eletrônica (OFPUB)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-20"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras partici- pantes do módulo Oferta Pública Formal Eletrônica (OFPUB)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020520
 

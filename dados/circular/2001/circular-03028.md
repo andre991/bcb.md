@@ -1,15 +1,20 @@
 ---
-id: "circular-3028"
+id: "bcb:circular:3028"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3028"
 titulo: "Circular Nº 3.028"
-data_publicacao: "2001-02-28"
+data: "2001-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo estabelecido no art. 4º da Circular nº 3.012, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3028"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-28"
 ementa: "Prorroga o prazo estabelecido no art. 4º da Circular nº 3.012, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3028"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.028
 

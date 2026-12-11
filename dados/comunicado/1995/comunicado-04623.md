@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4623"
+id: "bcb:comunicado:4623"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4623"
 titulo: "COMUNICADO N. 004623"
-data_publicacao: "1995-06-08"
+data: "1995-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga para 14.06.95 o prazo de re- messa de informacoes relativas aos di- versos recolhimentos compulsorios, do periodo de calculo de 05.06 a 09.06.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4623"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-08"
 ementa: "Prorroga para 14.06.95 o prazo de re- messa de informacoes relativas aos di- versos recolhimentos compulsorios, do periodo de calculo de 05.06 a 09.06.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4623"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004623
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3199"
+id: "bcb:resolucao:3199"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3199"
 titulo: "Resolução Nº 3.199"
-data_publicacao: "2004-05-27"
+data: "2004-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação de prazo para formalização de renegociação de operações de crédito rural amparadas por recursos do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), dos Fundos Constitucionais de Financiamento do Norte, Nordeste e Centro-Oeste e de outras fontes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3199"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-27"
 ementa: "Dispõe sobre prorrogação de prazo para formalização de renegociação de operações de crédito rural amparadas por recursos do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), dos Fundos Constitucionais de Financiamento do Norte, Nordeste e Centro-Oeste e de outras fontes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3199"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.199
 

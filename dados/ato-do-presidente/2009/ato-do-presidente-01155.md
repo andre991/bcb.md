@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1155"
+id: "bcb:ato-do-presidente:1155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1155"
 titulo: "ATO-PRESI N. 001155"
-data_publicacao: "2009-04-17"
+data: "2009-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que a CONTEMPLA CONSÓRCIO NACIONAL S/C LTDA.(CNPJ 55.753.958/0002-45), com sede em Birigui (SP), foi submetida pelo Ato PRESI nº 1.131, de 11 de julho de 2007, publicado no Diário Oficial da União de 13 de julho de 2007;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-17"
 ementa: "I - declarar cessada a liquidação extrajudicial a que a CONTEMPLA CONSÓRCIO NACIONAL S/C LTDA.(CNPJ 55.753.958/0002-45), com sede em Birigui (SP), foi submetida pelo Ato PRESI nº 1.131, de 11 de julho de 2007, publicado no Diário Oficial da União de 13 de julho de 2007;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001155
 

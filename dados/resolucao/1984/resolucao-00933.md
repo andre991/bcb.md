@@ -1,15 +1,20 @@
 ---
-id: "resolucao-933"
+id: "bcb:resolucao:933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "933"
 titulo: "Resolução Nº 933"
-data_publicacao: "1984-08-01"
+data: "1984-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IOF - REDUZ A ZERO A ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE CARNE BOVINA (NBM 02-01-01-00), DESDE QUE INTERNADA ATE 31/12/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-01"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IOF - REDUZ A ZERO A ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE CARNE BOVINA (NBM 02-01-01-00), DESDE QUE INTERNADA ATE 31/12/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 933
 

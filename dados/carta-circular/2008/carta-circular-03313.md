@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3313"
+id: "bcb:carta-circular:3313"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3313"
 titulo: "Carta Circular Nº 3.313"
-data_publicacao: "2008-04-29"
+data: "2008-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Presta esclarecimentos e divulga procedimentos atinentes a enquadramentos no Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3313"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-29"
 ementa: "Presta esclarecimentos e divulga procedimentos atinentes a enquadramentos no Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3313"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.313
 

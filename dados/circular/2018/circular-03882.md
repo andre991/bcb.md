@@ -1,15 +1,20 @@
 ---
-id: "circular-3882"
+id: "bcb:circular:3882"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3882"
 titulo: "Circular N° 3.882"
-data_publicacao: "2018-03-07"
+data: "2018-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as contas contábeis a serem utilizadas na composição da receita de serviços e de produtos financeiros, de que trata o art. 7º da Lei nº 13.506, de 13 de novembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3882"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-07"
 ementa: "Dispõe sobre as contas contábeis a serem utilizadas na composição da receita de serviços e de produtos financeiros, de que trata o art. 7º da Lei nº 13.506, de 13 de novembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3882"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.882
 

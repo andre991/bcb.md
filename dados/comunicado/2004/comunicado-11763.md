@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11763"
+id: "bcb:comunicado:11763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11763"
 titulo: "COMUNICADO N. 011763"
-data_publicacao: "2004-01-13"
+data: "2004-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Unibanco - União de Bancos Brasileiros S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Unibanco - União de Bancos Brasileiros S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011763
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5593"
+id: "bcb:comunicado:5593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5593"
 titulo: "COMUNICADO N. 005593"
-data_publicacao: "1997-04-08"
+data: "1997-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga notificacao do Banco Cen- tral da Grecia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-08"
 ementa: "Divulga notificacao do Banco Cen- tral da Grecia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005593
 

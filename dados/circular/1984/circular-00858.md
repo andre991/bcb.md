@@ -1,15 +1,20 @@
 ---
-id: "circular-858"
+id: "bcb:circular:858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "858"
 titulo: "Circular Nº 858"
-data_publicacao: "1984-05-04"
+data: "1984-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o crescimento acumulado do saldo das operações das instituições financeiras e sociedades de arrendamento mercantil, classificáveis nas contas discriminadas no anexo da Resolução nº 831/1983, em relação ao mês de maio/1984."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-05-04"
 ementa: "Dispõe sobre o crescimento acumulado do saldo das operações das instituições financeiras e sociedades de arrendamento mercantil, classificáveis nas contas discriminadas no anexo da Resolução nº 831/1983, em relação ao mês de maio/1984."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 858
 

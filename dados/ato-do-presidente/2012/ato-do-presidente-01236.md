@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1236"
+id: "bcb:ato-do-presidente:1236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1236"
 titulo: "Ato-Presi Nº 1.236"
-data_publicacao: "2012-09-27"
+data: "2012-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Cooperativa de Economia e Crédito Mútuo dos Trabalhadores Metro-Ferroviários e Aeroviários de Porto Alegre e Região."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-27"
 ementa: "Decreta a liquidação extrajudicial da Cooperativa de Economia e Crédito Mútuo dos Trabalhadores Metro-Ferroviários e Aeroviários de Porto Alegre e Região."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-Presi Nº 1.236
 

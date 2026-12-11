@@ -1,15 +1,20 @@
 ---
-id: "resolucao-672"
+id: "bcb:resolucao:672"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "672"
 titulo: "Resolução Nº 672"
-data_publicacao: "1980-12-31"
+data: "1980-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 619, DE 29/05/80 - OPERACOES DE CAMBIO RELATIVAS AS IMPORTACOES DE MERCADORIAS POR INTERMEDIO DA ZONA FRANCA DE MANAUS, OUTRAS OPERACOES DE CAMBIO RELATIVAS AS IMPORTACOES DE BENS E SERVICOS E OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - ALTERACAO DE ALIQUOTAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=672"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-31"
 ementa: "RESOLUCAO 619, DE 29/05/80 - OPERACOES DE CAMBIO RELATIVAS AS IMPORTACOES DE MERCADORIAS POR INTERMEDIO DA ZONA FRANCA DE MANAUS, OUTRAS OPERACOES DE CAMBIO RELATIVAS AS IMPORTACOES DE BENS E SERVICOS E OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - ALTERACAO DE ALIQUOTAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=672"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 672
 

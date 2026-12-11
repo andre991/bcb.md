@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18021"
+id: "bcb:comunicado:18021"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18021"
 titulo: "COMUNICADO N. 018021"
-data_publicacao: "2009-01-30"
+data: "2009-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a disponibilização de novos modelos, leiautes, instruções de preenchimento, arquivos exemplo, perguntas frequentes e esquemas de validação para remessa do DRL, de que trata a Carta-Circular nº 3.374, de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18021"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-30"
 ementa: "Comunica a disponibilização de novos modelos, leiautes, instruções de preenchimento, arquivos exemplo, perguntas frequentes e esquemas de validação para remessa do DRL, de que trata a Carta-Circular nº 3.374, de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18021"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018021
 

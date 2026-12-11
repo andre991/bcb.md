@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1648"
+id: "bcb:resolucao:1648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1648"
 titulo: "Resolução Nº 1.648"
-data_publicacao: "1989-10-25"
+data: "1989-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "PROPOE SEJA BAIXADO NORMATIVO PERMITINDO A CONSTITUICAO DE NOVAS CARTEIRAS E AGENCIAS DE BANCOS MULTIPLOS, BANCOS COMERCIAIS E CAIXAS ECONOMICAS, DESDE QUE A INSTITUICAO DISPONHA DE CAPITAL E PATRIMONIO LIQUIDO EXCEDENTES, OBSERVADAS AS DEMAIS EXIGENCIAS CONSTANTES DAS RESOLUCOES 1524, DE 21/09/88 E 1535, DE 30/11/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-25"
 ementa: "PROPOE SEJA BAIXADO NORMATIVO PERMITINDO A CONSTITUICAO DE NOVAS CARTEIRAS E AGENCIAS DE BANCOS MULTIPLOS, BANCOS COMERCIAIS E CAIXAS ECONOMICAS, DESDE QUE A INSTITUICAO DISPONHA DE CAPITAL E PATRIMONIO LIQUIDO EXCEDENTES, OBSERVADAS AS DEMAIS EXIGENCIAS CONSTANTES DAS RESOLUCOES 1524, DE 21/09/88 E 1535, DE 30/11/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.648
 

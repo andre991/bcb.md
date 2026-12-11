@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3119"
+id: "bcb:carta-circular:3119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3119"
 titulo: "Carta Circular Nº 3.119"
-data_publicacao: "2004-02-17"
+data: "2004-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relativos ao Documento de Crédito (DOC) e à Centralizadora da Compensação de Cheques e Outros Papéis - Compe."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-17"
 ementa: "Estabelece procedimentos relativos ao Documento de Crédito (DOC) e à Centralizadora da Compensação de Cheques e Outros Papéis - Compe."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.119
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7016"
+id: "bcb:comunicado:7016"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7016"
 titulo: "COMUNICADO N. 007016"
-data_publicacao: "1999-10-26"
+data: "1999-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Define a data de inicio e o periodo de transicao para utilizacao das contas de subcustodia destinadas ao registro dos ativos financeiros in- tegrantes das carteiras dos fundos de investimento financeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7016"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-26"
 ementa: "Define a data de inicio e o periodo de transicao para utilizacao das contas de subcustodia destinadas ao registro dos ativos financeiros in- tegrantes das carteiras dos fundos de investimento financeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7016"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007016
 

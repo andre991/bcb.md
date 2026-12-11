@@ -1,15 +1,20 @@
 ---
-id: "circular-647"
+id: "bcb:circular:647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "647"
 titulo: "Circular Nº 647"
-data_publicacao: "1981-07-28"
+data: "1981-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZACAO DO MANUAL DE CREDITO RURAL - MCR - DIVERSOS ASSUNTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-07-28"
 ementa: "ATUALIZACAO DO MANUAL DE CREDITO RURAL - MCR - DIVERSOS ASSUNTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 647
 

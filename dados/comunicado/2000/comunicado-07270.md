@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7270"
+id: "bcb:comunicado:7270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7270"
 titulo: "COMUNICADO N. 007270"
-data_publicacao: "2000-02-09"
+data: "2000-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO N. 2411 - INOBSERVANCIA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-09"
 ementa: "RESOLUCAO N. 2411 - INOBSERVANCIA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007270
 

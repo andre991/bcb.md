@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2723"
+id: "bcb:resolucao:2723"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2723"
 titulo: "Resolução Nº 2.723"
-data_publicacao: "2000-05-31"
+data: "2000-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas, condições e procedimentos para a instalação de dependências, no exterior, e para a participação societária, direta ou indireta, no País e no exterior, por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2723"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-31"
 ementa: "Estabelece normas, condições e procedimentos para a instalação de dependências, no exterior, e para a participação societária, direta ou indireta, no País e no exterior, por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2723"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.723
 

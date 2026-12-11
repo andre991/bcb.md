@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-606"
+id: "bcb:instrucao-normativa-bcb:606"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "606"
 titulo: "Instrução Normativa BCB N° 606"
-data_publicacao: "2025-04-03"
+data: "2025-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece orientações sobre o processo de elaboração e submissão da convenção que disporá sobre os eventos de crédito a serem utilizados pelas instituições autorizadas a funcionar pelo Banco Central do Brasil nas operações de derivativos de crédito contratadas no país ou na emissão de certificados de operações estruturadas (COE) na modalidade risco de crédito, conforme previsto na regulamentação específica desses produtos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=606"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-03"
 ementa: "Estabelece orientações sobre o processo de elaboração e submissão da convenção que disporá sobre os eventos de crédito a serem utilizados pelas instituições autorizadas a funcionar pelo Banco Central do Brasil nas operações de derivativos de crédito contratadas no país ou na emissão de certificados de operações estruturadas (COE) na modalidade risco de crédito, conforme previsto na regulamentação específica desses produtos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=606"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 606
 

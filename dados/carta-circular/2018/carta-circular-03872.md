@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3872"
+id: "bcb:carta-circular:3872"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3872"
 titulo: "Carta Circular N° 3.872"
-data_publicacao: "2018-03-28"
+data: "2018-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece critérios básicos para o cálculo de valores estabelecidos pelos arts. 2º e 4º da Circular nº 3.682, de 4 de novembro de 2013, e para o cálculo do valor total estipulado pelo § 5º do art. 26 do Regulamento anexo à Circular nº 3.682, de 2013, no âmbito dos arranjos de pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3872"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-28"
 ementa: "Esclarece critérios básicos para o cálculo de valores estabelecidos pelos arts. 2º e 4º da Circular nº 3.682, de 4 de novembro de 2013, e para o cálculo do valor total estipulado pelo § 5º do art. 26 do Regulamento anexo à Circular nº 3.682, de 2013, no âmbito dos arranjos de pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3872"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.872
 

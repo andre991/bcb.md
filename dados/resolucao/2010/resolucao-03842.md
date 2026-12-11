@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3842"
+id: "bcb:resolucao:3842"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3842"
 titulo: "Resolução Nº 3.842"
-data_publicacao: "2010-03-10"
+data: "2010-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa a taxa efetiva de juros do Fundo de Financiamento ao Estudante do Ensino Superior (FIES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3842"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-10"
 ementa: "Fixa a taxa efetiva de juros do Fundo de Financiamento ao Estudante do Ensino Superior (FIES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3842"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.842
 

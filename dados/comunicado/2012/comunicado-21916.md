@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21916"
+id: "bcb:comunicado:21916"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21916"
 titulo: "Comunicado Nº 21.916"
-data_publicacao: "2012-01-20"
+data: "2012-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados no dia 22 de fevereiro de 2012 (quarta-feira de cinzas), relativamente à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21916"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-20"
 ementa: "Define os procedimentos a serem observados no dia 22 de fevereiro de 2012 (quarta-feira de cinzas), relativamente à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21916"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.916
 

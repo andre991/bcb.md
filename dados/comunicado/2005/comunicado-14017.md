@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14017"
+id: "bcb:comunicado:14017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14017"
 titulo: "COMUNICADO N. 014017"
-data_publicacao: "2005-12-28"
+data: "2005-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes na participação do controle societário da Consavel Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-28"
 ementa: "Divulga Declaração de Propósito de pretendentes na participação do controle societário da Consavel Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014017
 

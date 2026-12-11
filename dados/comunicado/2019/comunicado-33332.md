@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33332"
+id: "bcb:comunicado:33332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33332"
 titulo: "Comunicado N° 33.332"
-data_publicacao: "2019-03-29"
+data: "2019-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a1\" vigentes em abril de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-03-29"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a1\" vigentes em abril de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.332
 

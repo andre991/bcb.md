@@ -1,15 +1,20 @@
 ---
-id: "resolucao-78"
+id: "bcb:resolucao:78"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "78"
 titulo: "Resolução Nº 78"
-data_publicacao: "1967-12-20"
+data: "1967-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "ISENCAO DE ENCARGOS DE NATUREZA CAMBIAL NAS OPERACOES CONTRATADAS COM BASE NAS RESOLUCOES 63, DE 21/08/67 E 64, DE 23/08/67, ATRIBUIDAS AS TRANSACOES CONCRETIZADAS AO AMPARO DA INSTRUCAO SUMOC 289, DE 14/01/65."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=78"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-12-20"
 ementa: "ISENCAO DE ENCARGOS DE NATUREZA CAMBIAL NAS OPERACOES CONTRATADAS COM BASE NAS RESOLUCOES 63, DE 21/08/67 E 64, DE 23/08/67, ATRIBUIDAS AS TRANSACOES CONCRETIZADAS AO AMPARO DA INSTRUCAO SUMOC 289, DE 14/01/65."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=78"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 78
 

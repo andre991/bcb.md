@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29675"
+id: "bcb:comunicado:29675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29675"
 titulo: "Comunicado N° 29.675"
-data_publicacao: "2016-07-06"
+data: "2016-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 5 de julho de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-06"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 5 de julho de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.675
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-672"
+id: "bcb:circular:672"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "672"
 titulo: "Circular Nº 672"
-data_publicacao: "1981-12-30"
+data: "1981-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSA DE ENQUADRAMENTO DE CREDITOS DE CUSTEIO - SERINGAIS NATIVOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=672"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-30"
 ementa: "DISPENSA DE ENQUADRAMENTO DE CREDITOS DE CUSTEIO - SERINGAIS NATIVOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=672"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 672
 

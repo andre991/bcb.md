@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1097"
+id: "bcb:ato-do-presidente:1097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1097"
 titulo: "ATO-PRESI N. 001097"
-data_publicacao: "2005-06-09"
+data: "2005-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da GARANTIA ADMINISTRADORA DE CONSÓRCIO S/C LTDA. (CNPJ 40.201.931/0001-72), com sede em Criciúma (SC);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-09"
 ementa: "I - decretar a liquidação extrajudicial da GARANTIA ADMINISTRADORA DE CONSÓRCIO S/C LTDA. (CNPJ 40.201.931/0001-72), com sede em Criciúma (SC);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001097
 

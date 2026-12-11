@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4811"
+id: "bcb:resolucao:4811"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4811"
 titulo: "Resolução N° 4.811"
-data_publicacao: "2020-04-30"
+data: "2020-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.568, de 29 de maio de 2008, que dispõe sobre o mercado de câmbio, e a Resolução nº 3.954, de 24 de fevereiro de 2011, que altera e consolida as normas que dispõem sobre a contratação de correspondentes no País, para elevar limites de instituições para a realização de operações de câmbio e aprimorar os dispositivos relativos a correspondentes em operações de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4811"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-30"
 ementa: "Altera a Resolução nº 3.568, de 29 de maio de 2008, que dispõe sobre o mercado de câmbio, e a Resolução nº 3.954, de 24 de fevereiro de 2011, que altera e consolida as normas que dispõem sobre a contratação de correspondentes no País, para elevar limites de instituições para a realização de operações de câmbio e aprimorar os dispositivos relativos a correspondentes em operações de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4811"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.811
 

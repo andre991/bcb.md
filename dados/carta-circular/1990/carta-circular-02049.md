@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2049"
+id: "bcb:carta-circular:2049"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2049"
 titulo: "Carta Circular Nº 2.049"
-data_publicacao: "1990-01-04"
+data: "1990-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições da Carta-Circular nº 1.952, de 30.06.89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2049"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-04"
 ementa: "Altera disposições da Carta-Circular nº 1.952, de 30.06.89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2049"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.049
 

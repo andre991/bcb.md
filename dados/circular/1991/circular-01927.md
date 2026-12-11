@@ -1,15 +1,20 @@
 ---
-id: "circular-1927"
+id: "bcb:circular:1927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1927"
 titulo: "Circular Nº 1.927"
-data_publicacao: "1991-04-01"
+data: "1991-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "DEFINE O CRITÉRIO DE AJUSTE DOS LIMITES OPERACIONAIS NO ÂMBITO DO SFH."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-01"
 ementa: "DEFINE O CRITÉRIO DE AJUSTE DOS LIMITES OPERACIONAIS NO ÂMBITO DO SFH."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.927
 

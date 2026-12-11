@@ -1,15 +1,20 @@
 ---
-id: "circular-3603"
+id: "bcb:circular:3603"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3603"
 titulo: "Circular Nº 3.603"
-data_publicacao: "2012-06-28"
+data: "2012-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares ns. 3.144, de 14 de agosto de 2002, que institui exigibilidade adicional sobre depósitos, e 3.274, de 10 de fevereiro de 2005, que redefine e consolida as regras do recolhimento compulsório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3603"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-28"
 ementa: "Altera as Circulares ns. 3.144, de 14 de agosto de 2002, que institui exigibilidade adicional sobre depósitos, e 3.274, de 10 de fevereiro de 2005, que redefine e consolida as regras do recolhimento compulsório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3603"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.603
 

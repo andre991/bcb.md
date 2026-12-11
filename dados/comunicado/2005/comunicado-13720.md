@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13720"
+id: "bcb:comunicado:13720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13720"
 titulo: "COMUNICADO N. 013720"
-data_publicacao: "2005-09-15"
+data: "2005-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos de direção no Banco Santander S.A, Banco Santander Brasil S.A, Banco Santander Meridional S.A. e Banco do Estado de São Paulo S.A. - Banespa"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos de direção no Banco Santander S.A, Banco Santander Brasil S.A, Banco Santander Meridional S.A. e Banco do Estado de São Paulo S.A. - Banespa"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013720
 

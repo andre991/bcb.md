@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36686"
+id: "bcb:comunicado:36686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36686"
 titulo: "Comunicado N° 36.686"
-data_publicacao: "2021-01-27"
+data: "2021-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-27"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.686
 

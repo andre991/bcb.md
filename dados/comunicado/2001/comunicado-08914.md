@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8914"
+id: "bcb:comunicado:8914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8914"
 titulo: "COMUNICADO N. 008914"
-data_publicacao: "2001-10-04"
+data: "2001-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de orgaos estatutarios de instituicoes financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-04"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de orgaos estatutarios de instituicoes financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008914
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3516"
+id: "bcb:carta-circular:3516"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3516"
 titulo: "Carta Circular Nº 3.516"
-data_publicacao: "2011-07-21"
+data: "2011-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da contabilização de dividendos e outras formas de distribuição de resultados, cria subtítulo contábil e altera função de contas no Cosif."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3516"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-21"
 ementa: "Esclarece acerca da contabilização de dividendos e outras formas de distribuição de resultados, cria subtítulo contábil e altera função de contas no Cosif."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3516"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.516
 

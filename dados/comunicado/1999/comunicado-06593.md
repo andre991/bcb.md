@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6593"
+id: "bcb:comunicado:6593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6593"
 titulo: "COMUNICADO N. 006593"
-data_publicacao: "1999-02-04"
+data: "1999-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA CONDICOES PARA ACOLHIMENTO DE PROPOSTAS PARA COMPRA DE LETRAS DO BANCO CENTRAL DO BRASIL (LBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-02-04"
 ementa: "DIVULGA CONDICOES PARA ACOLHIMENTO DE PROPOSTAS PARA COMPRA DE LETRAS DO BANCO CENTRAL DO BRASIL (LBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006593
 

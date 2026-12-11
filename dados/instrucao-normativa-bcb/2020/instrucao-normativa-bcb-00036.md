@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-36"
+id: "bcb:instrucao-normativa-bcb:36"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "36"
 titulo: "Instrução Normativa BCB N° 36"
-data_publicacao: "2020-10-29"
+data: "2020-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 1.0 do Manual de Serviços Prestados pela Estrutura Responsável pela Governança do Open Banking."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=36"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-29"
 ementa: "Divulga a versão 1.0 do Manual de Serviços Prestados pela Estrutura Responsável pela Governança do Open Banking."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=36"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 36
 

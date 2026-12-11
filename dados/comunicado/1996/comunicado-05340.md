@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5340"
+id: "bcb:comunicado:5340"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5340"
 titulo: "COMUNICADO N. 005340"
-data_publicacao: "1996-10-21"
+data: "1996-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Finan- ceiras e Bolsas de Valores soli- citacao da SUSEP sobre decretacao de liquidacao extrajudicial da COMPANHIA INTERNACIONAL DE PREVI- DENCIA PRIVADA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5340"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-21"
 ementa: "Comunica as Instituicoes Finan- ceiras e Bolsas de Valores soli- citacao da SUSEP sobre decretacao de liquidacao extrajudicial da COMPANHIA INTERNACIONAL DE PREVI- DENCIA PRIVADA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5340"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005340
 

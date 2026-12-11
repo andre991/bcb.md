@@ -1,15 +1,20 @@
 ---
-id: "resolucao-41"
+id: "bcb:resolucao:41"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "41"
 titulo: "Resolução Nº 41"
-data_publicacao: "1966-11-22"
+data: "1966-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "REDUCAO DAS ALIQUOTAS ALFANDEGARIAS - APROVACAO DA REDACAO DE PROJETO DE DECRETO-LEI A SER SUBMETIDO AO PRESIDENTE DA REPUBLICA. UNIFICACAO, A PARTIR DE 01/03/67, DE TRATAMENTO PARA TODOS OS PRODUTOS DE IMPORTACAO, NO REGIME DA CATEGORIA GERAL PREVISTA NA LEI 3244, DE 14/08/57 - RELATORIO DO GRUPO DE TRABALHO. EXPOSICAO DE MOTIVOS A SER SUBMETIDA AO PRESIDENTE DA REPUBLICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=41"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-11-22"
 ementa: "REDUCAO DAS ALIQUOTAS ALFANDEGARIAS - APROVACAO DA REDACAO DE PROJETO DE DECRETO-LEI A SER SUBMETIDO AO PRESIDENTE DA REPUBLICA. UNIFICACAO, A PARTIR DE 01/03/67, DE TRATAMENTO PARA TODOS OS PRODUTOS DE IMPORTACAO, NO REGIME DA CATEGORIA GERAL PREVISTA NA LEI 3244, DE 14/08/57 - RELATORIO DO GRUPO DE TRABALHO. EXPOSICAO DE MOTIVOS A SER SUBMETIDA AO PRESIDENTE DA REPUBLICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=41"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 41
 

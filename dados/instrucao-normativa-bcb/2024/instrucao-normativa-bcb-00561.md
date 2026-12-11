@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-561"
+id: "bcb:instrucao-normativa-bcb:561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "561"
 titulo: "Instrução Normativa BCB N° 561"
-data_publicacao: "2024-12-06"
+data: "2024-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 7.4 do Manual Operacional do Diretório de Identificadores de Contas Transacionais (DICT), que compõe o Regulamento do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-06"
 ementa: "Divulga a versão 7.4 do Manual Operacional do Diretório de Identificadores de Contas Transacionais (DICT), que compõe o Regulamento do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 561
 

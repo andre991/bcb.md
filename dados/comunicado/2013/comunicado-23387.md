@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23387"
+id: "bcb:comunicado:23387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23387"
 titulo: "Comunicado Nº 23.387"
-data_publicacao: "2013-01-18"
+data: "2013-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação de liquidação extrajudicial da Terra Companhia de Crédito Imobiliário, a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-18"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação de liquidação extrajudicial da Terra Companhia de Crédito Imobiliário, a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.387
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-131"
+id: "bcb:ato-de-diretor:131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "131"
 titulo: "ATO-DE-DIRETOR N. 000131"
-data_publicacao: "1999-09-15"
+data: "1999-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa MARVEL ADMINISTRACAO DE CONSORCIOS S/C LTDA. (CGC n. 57.738.270/0001-11), em liquidacao extrajudicial, com sede em Santos (SP), COMISSAO composta por OSWALDO LUIS CAETANO SENGER (matricula n. 7.958.560-4), na funcao de Presidente, MARCO ANTONIO BELEM DA SILVA (matricula n. 6.795.408-1) e MARCIA DE ANDRADE CORREA (matricula n. 6.771.925-2), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-15"
 ementa: "nomear, para proceder a INQUERITO na empresa MARVEL ADMINISTRACAO DE CONSORCIOS S/C LTDA. (CGC n. 57.738.270/0001-11), em liquidacao extrajudicial, com sede em Santos (SP), COMISSAO composta por OSWALDO LUIS CAETANO SENGER (matricula n. 7.958.560-4), na funcao de Presidente, MARCO ANTONIO BELEM DA SILVA (matricula n. 6.795.408-1) e MARCIA DE ANDRADE CORREA (matricula n. 6.771.925-2), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000131
 

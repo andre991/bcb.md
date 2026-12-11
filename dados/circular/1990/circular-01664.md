@@ -1,15 +1,20 @@
 ---
-id: "circular-1664"
+id: "bcb:circular:1664"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1664"
 titulo: "Circular Nº 1.664"
-data_publicacao: "1990-04-11"
+data: "1990-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "EXIGIBILIDADES DO CREDITO RURAL - MCR 6-2 E 6-6 - AJUSTES DE POSICAO EM 30/04/90 E UNIFORMIZACAO DE CRITERIOS EM DECORRENCIA DA MEDIDA PROVISORIA 168, DE 15/03/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1664"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-11"
 ementa: "EXIGIBILIDADES DO CREDITO RURAL - MCR 6-2 E 6-6 - AJUSTES DE POSICAO EM 30/04/90 E UNIFORMIZACAO DE CRITERIOS EM DECORRENCIA DA MEDIDA PROVISORIA 168, DE 15/03/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1664"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.664
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4712"
+id: "bcb:resolucao:4712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4712"
 titulo: "Resolução N° 4.712"
-data_publicacao: "2019-03-28"
+data: "2019-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.844, de 23 de março de 2010, que dispõe sobre o capital estrangeiro no País e seu registro no Banco Central do Brasil e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-03-28"
 ementa: "Altera a Resolução nº 3.844, de 23 de março de 2010, que dispõe sobre o capital estrangeiro no País e seu registro no Banco Central do Brasil e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.712
 

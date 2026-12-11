@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36086"
+id: "bcb:comunicado:36086"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36086"
 titulo: "Comunicado N° 36.086"
-data_publicacao: "2020-08-25"
+data: "2020-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 22, 23 e 24 de agosto de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36086"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-25"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 22, 23 e 24 de agosto de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36086"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.086
 

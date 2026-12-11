@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4242"
+id: "bcb:resolucao:4242"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4242"
 titulo: "Resolução Nº 4.242"
-data_publicacao: "2013-06-28"
+data: "2013-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.000, de 25 de agosto de 2011, que dispõe sobre o direcionamento de depósitos à vista captados pelas instituições financeiras para operações de crédito destinadas à população de baixa renda e a microempreendedores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4242"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-28"
 ementa: "Altera a Resolução nº 4.000, de 25 de agosto de 2011, que dispõe sobre o direcionamento de depósitos à vista captados pelas instituições financeiras para operações de crédito destinadas à população de baixa renda e a microempreendedores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4242"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.242
 

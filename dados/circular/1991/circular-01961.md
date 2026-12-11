@@ -1,15 +1,20 @@
 ---
-id: "circular-1961"
+id: "bcb:circular:1961"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1961"
 titulo: "Circular Nº 1.961"
-data_publicacao: "1991-05-23"
+data: "1991-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Programa Federal de Desregulamentação - Decreto nº 99.179, de 15.3.90. Atualiza as normas do MCR em decorrência das Resoluções 1.815 e 1.816."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1961"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-23"
 ementa: "Programa Federal de Desregulamentação - Decreto nº 99.179, de 15.3.90. Atualiza as normas do MCR em decorrência das Resoluções 1.815 e 1.816."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1961"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.961
 

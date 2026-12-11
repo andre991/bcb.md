@@ -1,15 +1,20 @@
 ---
-id: "circular-2857"
+id: "bcb:circular:2857"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2857"
 titulo: "Circular Nº 2.857"
-data_publicacao: "1999-01-25"
+data: "1999-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre limites de posição de câmbio e divulga esclarecimentos sobre as operações de câmbio que as instituições autorizadas e credenciadas podem realizar."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2857"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-25"
 ementa: "Dispõe sobre limites de posição de câmbio e divulga esclarecimentos sobre as operações de câmbio que as instituições autorizadas e credenciadas podem realizar."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2857"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.857
 

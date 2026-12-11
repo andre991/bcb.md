@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3627"
+id: "bcb:resolucao:3627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3627"
 titulo: "Resolução Nº 3.627"
-data_publicacao: "2008-10-30"
+data: "2008-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a aplicação antecipada de procedimentos para classificação, registro contábil e divulgação de operações de venda ou de transferência de ativos financeiros de que trata a Resolução nº 3.533, de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-30"
 ementa: "Faculta a aplicação antecipada de procedimentos para classificação, registro contábil e divulgação de operações de venda ou de transferência de ativos financeiros de que trata a Resolução nº 3.533, de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.627
 

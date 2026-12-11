@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-541"
+id: "bcb:ato-do-presidente:541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "541"
 titulo: "ATO-PRESI N. 000541"
-data_publicacao: "1996-06-07"
+data: "1996-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, ate 28 de dezembro de 1996, o regime de administracao es- pecial temporaria, decretado por Ato PRESI N. 298, de 07.06.95, pu- blicado no Diario Oficial da Uniao de 09.06.95, na BANERJ - DISTRI- BUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (33.885.724/0001-19), com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-07"
 ementa: "prorrogar, ate 28 de dezembro de 1996, o regime de administracao es- pecial temporaria, decretado por Ato PRESI N. 298, de 07.06.95, pu- blicado no Diario Oficial da Uniao de 09.06.95, na BANERJ - DISTRI- BUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (33.885.724/0001-19), com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000541
 

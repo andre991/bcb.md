@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16187"
+id: "bcb:comunicado:16187"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16187"
 titulo: "COMUNICADO N. 016187"
-data_publicacao: "2007-10-15"
+data: "2007-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Esmeraldas Ltda. - Sicoob Crediesmeraldas em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16187"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-15"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Esmeraldas Ltda. - Sicoob Crediesmeraldas em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16187"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016187
 

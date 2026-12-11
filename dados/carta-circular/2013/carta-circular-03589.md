@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3589"
+id: "bcb:carta-circular:3589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3589"
 titulo: "Carta Circular Nº 3.589"
-data_publicacao: "2013-03-28"
+data: "2013-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados para o envio ao Banco Central do Brasil da informação de que trata a Circular nº 3.650, de 18 de março de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-28"
 ementa: "Divulga procedimentos a serem observados para o envio ao Banco Central do Brasil da informação de que trata a Circular nº 3.650, de 18 de março de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.589
 

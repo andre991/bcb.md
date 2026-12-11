@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37262"
+id: "bcb:comunicado:37262"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37262"
 titulo: "Comunicado N° 37.262"
-data_publicacao: "2021-06-11"
+data: "2021-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/08/2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37262"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-11"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/08/2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37262"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.262
 

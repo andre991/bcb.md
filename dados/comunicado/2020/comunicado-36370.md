@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36370"
+id: "bcb:comunicado:36370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36370"
 titulo: "Comunicado N° 36.370"
-data_publicacao: "2020-11-10"
+data: "2020-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 7, 8 e 9 de novembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-10"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 7, 8 e 9 de novembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.370
 

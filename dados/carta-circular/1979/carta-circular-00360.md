@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-360"
+id: "bcb:carta-circular:360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "360"
 titulo: "Carta Circular Nº 360"
-data_publicacao: "1979-10-30"
+data: "1979-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA PRORROGACAO DE VENCIMENTOS PARA OS FINANCIAMENTOS DE CUSTEIO PARA AQUISICAO DE FERTILIZANTES, DEFENSIVOS E DESPESAS COM OBRA, QUE TENHAM SIDO PACTUADOS SOB AS CONDICOES DO PLANO DE REVIGORAMENTO DE CAFEZAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-10-30"
 ementa: "COMUNICA PRORROGACAO DE VENCIMENTOS PARA OS FINANCIAMENTOS DE CUSTEIO PARA AQUISICAO DE FERTILIZANTES, DEFENSIVOS E DESPESAS COM OBRA, QUE TENHAM SIDO PACTUADOS SOB AS CONDICOES DO PLANO DE REVIGORAMENTO DE CAFEZAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 360
 

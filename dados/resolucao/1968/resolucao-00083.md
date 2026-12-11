@@ -1,15 +1,20 @@
 ---
-id: "resolucao-83"
+id: "bcb:resolucao:83"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "83"
 titulo: "Resolução Nº 83"
-data_publicacao: "1968-01-03"
+data: "1968-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "COBERTURA CAMBIAL PARA AS REMESSAS DESTINADAS AO PAGAMENTO DE EMPRESTIMOS CONTRAIDOS CONFORME RESOLUCOES 63, DE 21/08/67 E 64, DE 23/08/67 - REVOGACAO DA FACULDADE DE CONTRATAR CAMBIO PARA LIQUIDACAO FUTURA, CONCEDIDA AOS TOMADORES DE EMPRESTIMOS EXTERNOS NOS TERMOS DA INSTRUCAO SUMOC 289."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=83"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-01-03"
 ementa: "COBERTURA CAMBIAL PARA AS REMESSAS DESTINADAS AO PAGAMENTO DE EMPRESTIMOS CONTRAIDOS CONFORME RESOLUCOES 63, DE 21/08/67 E 64, DE 23/08/67 - REVOGACAO DA FACULDADE DE CONTRATAR CAMBIO PARA LIQUIDACAO FUTURA, CONCEDIDA AOS TOMADORES DE EMPRESTIMOS EXTERNOS NOS TERMOS DA INSTRUCAO SUMOC 289."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=83"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 83
 

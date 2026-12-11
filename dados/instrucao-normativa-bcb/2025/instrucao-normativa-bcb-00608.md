@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-608"
+id: "bcb:instrucao-normativa-bcb:608"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "608"
 titulo: "Instrução Normativa BCB N° 608"
-data_publicacao: "2025-04-08"
+data: "2025-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 282, de 27 de abril de 2022, que estabelece os modelos de documentos nº 6 – Demonstração dos Recursos de Consórcio e nº 7 – Demonstração das Variações das Disponibilidades de Grupos do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=608"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-08"
 ementa: "Altera a Instrução Normativa BCB nº 282, de 27 de abril de 2022, que estabelece os modelos de documentos nº 6 – Demonstração dos Recursos de Consórcio e nº 7 – Demonstração das Variações das Disponibilidades de Grupos do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=608"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 608
 

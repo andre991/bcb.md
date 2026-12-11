@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-12"
+id: "bcb:resolucao-bcb:12"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "12"
 titulo: "Resolução BCB N° 12"
-data_publicacao: "2020-08-25"
+data: "2020-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.644, de 4 de março de 2013, relativa ao procedimento para cálculo do requerimento de capital das exposições sujeitas a risco de crédito mediante abordagem padronizada (RWACPAD)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=12"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-25"
 ementa: "Altera a Circular nº 3.644, de 4 de março de 2013, relativa ao procedimento para cálculo do requerimento de capital das exposições sujeitas a risco de crédito mediante abordagem padronizada (RWACPAD)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=12"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 12
 

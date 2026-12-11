@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1776"
+id: "bcb:resolucao:1776"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1776"
 titulo: "Resolução Nº 1.776"
-data_publicacao: "1990-12-06"
+data: "1990-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera regras sobre capital mínimo para instituições a serem organizadas nos termos da Resolução nº 1.524, de 21.09.88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1776"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-06"
 ementa: "Altera regras sobre capital mínimo para instituições a serem organizadas nos termos da Resolução nº 1.524, de 21.09.88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1776"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.776
 

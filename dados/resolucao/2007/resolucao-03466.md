@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3466"
+id: "bcb:resolucao:3466"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3466"
 titulo: "Resolução Nº 3.466"
-data_publicacao: "2007-06-29"
+data: "2007-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 9º-I da Resolução nº 2.827, de 30 de março 2001, com a redação dada pela Resolução nº 3.438, de 22 de janeiro de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3466"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-29"
 ementa: "Altera o art. 9º-I da Resolução nº 2.827, de 30 de março 2001, com a redação dada pela Resolução nº 3.438, de 22 de janeiro de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3466"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.466
 

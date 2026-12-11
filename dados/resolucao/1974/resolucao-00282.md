@@ -1,15 +1,20 @@
 ---
-id: "resolucao-282"
+id: "bcb:resolucao:282"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "282"
 titulo: "Resolução Nº 282"
-data_publicacao: "1974-03-28"
+data: "1974-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "AMPLIACAO DO LIMITE DE CONCEITUACAO DAS EMPRESAS INDUSTRIAIS DE PEQUENO E MEDIO PORTES, PARA CUJO MONTANTE DE VENDAS ANUAIS NAO EXCEDA A 70 MIL VEZES O MAIOR SALARIO MINIMO VIGENTE NO PAIS, PARA OS EFEITOS DA RESOLUCAO 130, DE 28/01/70."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=282"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-03-28"
 ementa: "AMPLIACAO DO LIMITE DE CONCEITUACAO DAS EMPRESAS INDUSTRIAIS DE PEQUENO E MEDIO PORTES, PARA CUJO MONTANTE DE VENDAS ANUAIS NAO EXCEDA A 70 MIL VEZES O MAIOR SALARIO MINIMO VIGENTE NO PAIS, PARA OS EFEITOS DA RESOLUCAO 130, DE 28/01/70."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=282"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 282
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-280"
+id: "bcb:instrucao-normativa-bcb:280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "280"
 titulo: "Instrução Normativa BCB N° 280"
-data_publicacao: "2022-04-13"
+data: "2022-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a autorização para o exercício da função de agente fiduciário em emissão de Letra Imobiliária Garantida (LIG), sobre os procedimentos e as informações necessárias para o depósito de LIG e para o registro ou depósito dos ativos integrantes da carteira de ativos e sobre a prestação de informações aos investidores por parte de instituições emissoras de LIG."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-13"
 ementa: "Dispõe sobre a autorização para o exercício da função de agente fiduciário em emissão de Letra Imobiliária Garantida (LIG), sobre os procedimentos e as informações necessárias para o depósito de LIG e para o registro ou depósito dos ativos integrantes da carteira de ativos e sobre a prestação de informações aos investidores por parte de instituições emissoras de LIG."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 280
 

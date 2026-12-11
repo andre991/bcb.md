@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36946"
+id: "bcb:comunicado:36946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36946"
 titulo: "Comunicado N° 36.946"
-data_publicacao: "2021-03-25"
+data: "2021-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a cessação da liquidação extrajudicial da UM INVESTIMENTOS S.A. Corretora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-25"
 ementa: "Comunica a cessação da liquidação extrajudicial da UM INVESTIMENTOS S.A. Corretora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.946
 

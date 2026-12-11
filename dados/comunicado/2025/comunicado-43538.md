@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43538"
+id: "bcb:comunicado:43538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43538"
 titulo: "Comunicado N° 43.538"
-data_publicacao: "2025-07-18"
+data: "2025-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 4/8/2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-18"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 4/8/2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.538
 

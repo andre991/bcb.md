@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13821"
+id: "bcb:comunicado:13821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13821"
 titulo: "COMUNICADO N. 013821"
-data_publicacao: "2005-10-31"
+data: "2005-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-10-31"
 ementa: "Divulga o Calendário das Reuniões Ordinárias do Comitê de Política Monetária (Copom) para o ano de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013821
 

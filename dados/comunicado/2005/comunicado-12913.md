@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12913"
+id: "bcb:comunicado:12913"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12913"
 titulo: "COMUNICADO N. 012913"
-data_publicacao: "2005-01-25"
+data: "2005-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a realização de teste de carga do Sistema de Informações de Crédito do Banco Central - SCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12913"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-25"
 ementa: "Comunica a realização de teste de carga do Sistema de Informações de Crédito do Banco Central - SCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12913"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012913
 

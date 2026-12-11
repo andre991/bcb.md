@@ -1,15 +1,20 @@
 ---
-id: "circular-1202"
+id: "bcb:circular:1202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1202"
 titulo: "Circular Nº 1.202"
-data_publicacao: "1987-07-08"
+data: "1987-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES ANONIMAS - ESTABELECE EXIGENCIA DE PUBLICACAO DE DOCUMENTOS DA ADMINISTRACAO DAS INSTITUICOES FINANCEIRAS, INSTRUCOES DE PROCESSOS, CONFORME MENCIONADA NA LEI 6404, DE 15/12/76, ARTIGO 133- ALTERACAO DAS SECOES 13-10-1, 16-17-1, 18-12-1, 19-10-1, 20-9-1, 21-9-1, 24-8-1 E 27-7-1 DO MNI - ANEXA FOLHAS DE ATUALIZACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-08"
 ementa: "SOCIEDADES ANONIMAS - ESTABELECE EXIGENCIA DE PUBLICACAO DE DOCUMENTOS DA ADMINISTRACAO DAS INSTITUICOES FINANCEIRAS, INSTRUCOES DE PROCESSOS, CONFORME MENCIONADA NA LEI 6404, DE 15/12/76, ARTIGO 133- ALTERACAO DAS SECOES 13-10-1, 16-17-1, 18-12-1, 19-10-1, 20-9-1, 21-9-1, 24-8-1 E 27-7-1 DO MNI - ANEXA FOLHAS DE ATUALIZACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.202
 

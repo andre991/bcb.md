@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2999"
+id: "bcb:comunicado:2999"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2999"
 titulo: "COMUNICADO N. 002999"
-data_publicacao: "1992-09-08"
+data: "1992-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 09 DE SETEMBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2999"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-08"
 ementa: "FIXA A TRD PARA O DIA 09 DE SETEMBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2999"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002999
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12966"
+id: "bcb:comunicado:12966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12966"
 titulo: "COMUNICADO N. 012966"
-data_publicacao: "2005-02-04"
+data: "2005-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuação do Banco Central do Brasil no Mercado de Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-04"
 ementa: "Divulga a atuação do Banco Central do Brasil no Mercado de Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012966
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-903"
+id: "bcb:circular:903"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "903"
 titulo: "Circular Nº 903"
-data_publicacao: "1984-12-14"
+data: "1984-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA QUE, TENDO EM VISTA O DISPOSTO NA RES CMN 980/84, DECIDIU QUE, NAO OBSTANTE A REVOGACAO DA RES CMN 351/75 E RES CMN 678/81, PERMANECEM EM VIGOR AS NORMAS DA CIRC BCB 600/81."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=903"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-14"
 ementa: "COMUNICA QUE, TENDO EM VISTA O DISPOSTO NA RES CMN 980/84, DECIDIU QUE, NAO OBSTANTE A REVOGACAO DA RES CMN 351/75 E RES CMN 678/81, PERMANECEM EM VIGOR AS NORMAS DA CIRC BCB 600/81."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=903"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 903
 

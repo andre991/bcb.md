@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18155"
+id: "bcb:comunicado:18155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18155"
 titulo: "COMUNICADO N. 018155"
-data_publicacao: "2009-03-10"
+data: "2009-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração na Cooperativa de Crédito de Livre Admissão de Associados de Panambi - SICREDI Panambi."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-10"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração na Cooperativa de Crédito de Livre Admissão de Associados de Panambi - SICREDI Panambi."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018155
 

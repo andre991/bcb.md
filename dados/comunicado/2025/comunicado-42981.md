@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42981"
+id: "bcb:comunicado:42981"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42981"
 titulo: "Comunicado N° 42.981"
-data_publicacao: "2025-03-21"
+data: "2025-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42981"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-21"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42981"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.981
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-708"
+id: "bcb:ato-de-diretor:708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "708"
 titulo: "Ato de Diretor N° 708"
-data_publicacao: "2026-12-08"
+data: "2026-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Designa servidores para compor a Comissão que procederá a inquérito nas instituições do conglomerado Trustee/Banvox."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-12-08"
 ementa: "Designa servidores para compor a Comissão que procederá a inquérito nas instituições do conglomerado Trustee/Banvox."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 708
 

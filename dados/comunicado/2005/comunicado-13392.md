@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13392"
+id: "bcb:comunicado:13392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13392"
 titulo: "COMUNICADO N. 013392"
-data_publicacao: "2005-05-27"
+data: "2005-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Sonaecred Sociedade de Credito, Financiamento e Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-27"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Sonaecred Sociedade de Credito, Financiamento e Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013392
 

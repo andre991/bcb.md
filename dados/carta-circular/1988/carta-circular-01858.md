@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1858"
+id: "bcb:carta-circular:1858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1858"
 titulo: "Carta Circular Nº 1.858"
-data_publicacao: "1988-11-25"
+data: "1988-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-25"
 ementa: "Atualiza o MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.858
 

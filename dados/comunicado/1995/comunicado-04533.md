@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4533"
+id: "bcb:comunicado:4533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4533"
 titulo: "COMUNICADO N. 004533"
-data_publicacao: "1995-04-05"
+data: "1995-04-05"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-05"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004533
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10555"
+id: "bcb:comunicado:10555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10555"
 titulo: "COMUNICADO N. 010555"
-data_publicacao: "2002-12-19"
+data: "2002-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda ao Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-19"
 ementa: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda ao Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010555
 

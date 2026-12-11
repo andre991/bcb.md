@@ -1,15 +1,20 @@
 ---
-id: "circular-2773"
+id: "bcb:circular:2773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2773"
 titulo: "Circular Nº 2.773"
-data_publicacao: "1997-08-13"
+data: "1997-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial - TR e da Taxa Básica Financeira - TBF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-13"
 ementa: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial - TR e da Taxa Básica Financeira - TBF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.773
 

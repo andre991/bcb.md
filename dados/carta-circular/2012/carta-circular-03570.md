@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3570"
+id: "bcb:carta-circular:3570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3570"
 titulo: "Carta Circular Nº 3.570"
-data_publicacao: "2012-10-31"
+data: "2012-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga metodologia de cálculo e procedimentos para o ressarcimento dos custos a que estão sujeitos os participantes do Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-31"
 ementa: "Divulga metodologia de cálculo e procedimentos para o ressarcimento dos custos a que estão sujeitos os participantes do Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.570
 

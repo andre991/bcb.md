@@ -1,15 +1,20 @@
 ---
-id: "circular-104"
+id: "bcb:circular:104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "104"
 titulo: "Circular Nº 104"
-data_publicacao: "1967-11-29"
+data: "1967-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "PADRONIZACAO DO CHEQUE - CRIA MODELO UNICO PARA CHEQUE E ADOTA SISTEMA DE CARACTERES MAGNETICOS CODIFICADOS EM SETE BARRAS (CMC-7), OBEDECIDAS AS NORMAS TECNICAS A SEREM ESTABELECIDAS PELO BANCO CENTRAL NA OCASIAO DO VI CONGRESSO NACIONAL DE BANCOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-11-29"
 ementa: "PADRONIZACAO DO CHEQUE - CRIA MODELO UNICO PARA CHEQUE E ADOTA SISTEMA DE CARACTERES MAGNETICOS CODIFICADOS EM SETE BARRAS (CMC-7), OBEDECIDAS AS NORMAS TECNICAS A SEREM ESTABELECIDAS PELO BANCO CENTRAL NA OCASIAO DO VI CONGRESSO NACIONAL DE BANCOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 104
 

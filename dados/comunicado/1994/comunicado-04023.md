@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4023"
+id: "bcb:comunicado:4023"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4023"
 titulo: "COMUNICADO N. 004023"
-data_publicacao: "1994-07-04"
+data: "1994-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo de informacao das po- sicoes de Valores Sujeitos a Recolhi- mento das instituicoes do grupo \"B\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4023"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-04"
 ementa: "Prorroga o prazo de informacao das po- sicoes de Valores Sujeitos a Recolhi- mento das instituicoes do grupo \"B\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4023"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004023
 

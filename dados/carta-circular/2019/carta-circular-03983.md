@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3983"
+id: "bcb:carta-circular:3983"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3983"
 titulo: "Carta Circular N° 3.983"
-data_publicacao: "2019-11-07"
+data: "2019-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, altera e exclui rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para controle das operações de microcrédito por meio de contas de compensação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3983"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-07"
 ementa: "Cria, altera e exclui rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para controle das operações de microcrédito por meio de contas de compensação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3983"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.983
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44358"
+id: "bcb:comunicado:44358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44358"
 titulo: "Comunicado N° 44.358"
-data_publicacao: "2025-12-10"
+data: "2025-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 9 de dezembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-10"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 9 de dezembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.358
 

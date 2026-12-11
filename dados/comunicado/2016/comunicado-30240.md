@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30240"
+id: "bcb:comunicado:30240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30240"
 titulo: "Comunicado N° 30.240"
-data_publicacao: "2016-12-13"
+data: "2016-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para administrar grupos de consórcio da Cancella Nacional Administradora de Consórcios Ltda., em consonância com o disposto no inciso I e § 1º do artigo 19 da Circular nº 3.433, de 3 de fevereiro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-13"
 ementa: "Divulga intenção de cancelar a autorização para administrar grupos de consórcio da Cancella Nacional Administradora de Consórcios Ltda., em consonância com o disposto no inciso I e § 1º do artigo 19 da Circular nº 3.433, de 3 de fevereiro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.240
 

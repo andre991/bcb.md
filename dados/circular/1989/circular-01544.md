@@ -1,15 +1,20 @@
 ---
-id: "circular-1544"
+id: "bcb:circular:1544"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1544"
 titulo: "Circular Nº 1.544"
-data_publicacao: "1989-11-09"
+data: "1989-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Utilização de cartão de crédito na aquisição de combustíveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1544"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-11-09"
 ementa: "Utilização de cartão de crédito na aquisição de combustíveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1544"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.544
 

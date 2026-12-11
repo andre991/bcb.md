@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31309"
+id: "bcb:comunicado:31309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31309"
 titulo: "Comunicado N° 31.309"
-data_publicacao: "2017-10-20"
+data: "2017-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Yamaha Motor do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Yamaha Motor do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.309
 

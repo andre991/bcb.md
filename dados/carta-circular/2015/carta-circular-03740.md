@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3740"
+id: "bcb:carta-circular:3740"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3740"
 titulo: "Carta Circular N° 3.740"
-data_publicacao: "2015-12-16"
+data: "2015-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 3.562, de 7 de agosto de 2012, que divulga procedimentos a respeito da prestação de informações de que trata a Circular nº 3.569, de 22 de dezembro de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3740"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-16"
 ementa: "Altera a Carta Circular nº 3.562, de 7 de agosto de 2012, que divulga procedimentos a respeito da prestação de informações de que trata a Circular nº 3.569, de 22 de dezembro de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3740"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.740
 

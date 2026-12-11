@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2920"
+id: "bcb:comunicado:2920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2920"
 titulo: "COMUNICADO N. 002920"
-data_publicacao: "1992-07-09"
+data: "1992-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA SUSPENSAO DE IMPEDIMENTO PARA PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL - DETERMINACAO JUDICIAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-09"
 ementa: "COMUNICA SUSPENSAO DE IMPEDIMENTO PARA PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL - DETERMINACAO JUDICIAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002920
 

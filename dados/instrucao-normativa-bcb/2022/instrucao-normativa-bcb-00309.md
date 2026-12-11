@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-309"
+id: "bcb:instrucao-normativa-bcb:309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "309"
 titulo: "Instrução Normativa BCB N° 309"
-data_publicacao: "2022-10-04"
+data: "2022-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções de Preenchimento do documento 2080 - Posição de Cotas e de Grupos das Operações de Consórcio - Bens Imóveis e Móveis, de que tratam a Circular nº 3.394, de 9 de julho de 2008, e a Instrução Normativa BCB nº 248, de 28 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-04"
 ementa: "Altera o Leiaute e as Instruções de Preenchimento do documento 2080 - Posição de Cotas e de Grupos das Operações de Consórcio - Bens Imóveis e Móveis, de que tratam a Circular nº 3.394, de 9 de julho de 2008, e a Instrução Normativa BCB nº 248, de 28 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 309
 

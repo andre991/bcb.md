@@ -1,15 +1,20 @@
 ---
-id: "circular-306"
+id: "bcb:circular:306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "306"
 titulo: "Circular Nº 306"
-data_publicacao: "1976-07-15"
+data: "1976-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova medidas financeiras de caráter emergencial e prioritário visando ao amparo dos agropecuaristas que tiveram suas atividades rurais prejudicadas pela estiagem, nos municípios que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-07-15"
 ementa: "Aprova medidas financeiras de caráter emergencial e prioritário visando ao amparo dos agropecuaristas que tiveram suas atividades rurais prejudicadas pela estiagem, nos municípios que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 306
 

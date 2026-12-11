@@ -1,15 +1,20 @@
 ---
-id: "circular-3456"
+id: "bcb:circular:3456"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3456"
 titulo: "Circular Nº 3.456"
-data_publicacao: "2009-06-29"
+data: "2009-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo de que trata o inciso II do § 1º do art. 3º da Circular nº 3.427, de 19 de dezembro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3456"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-29"
 ementa: "Prorroga o prazo de que trata o inciso II do § 1º do art. 3º da Circular nº 3.427, de 19 de dezembro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3456"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.456
 

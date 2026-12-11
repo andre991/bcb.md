@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4586"
+id: "bcb:resolucao:4586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4586"
 titulo: "Resolução N° 4.586"
-data_publicacao: "2017-06-29"
+data: "2017-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas do Crédito Rural e do Programa de Garantia da Atividade Agropecuária (Proagro) para simplificar o método de definição do preço de referência considerado no cálculo de cobertura do Proagro; para admitir a concessão de crédito rural e o enquadramento no Proagro de cesta de hortícolas; para instituir alíquota de adicional diferenciada para cultivo de frutas temperadas com proteção contra granizo; e para ajustar as regras de início de vigência do Proagro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-29"
 ementa: "Ajusta as normas do Crédito Rural e do Programa de Garantia da Atividade Agropecuária (Proagro) para simplificar o método de definição do preço de referência considerado no cálculo de cobertura do Proagro; para admitir a concessão de crédito rural e o enquadramento no Proagro de cesta de hortícolas; para instituir alíquota de adicional diferenciada para cultivo de frutas temperadas com proteção contra granizo; e para ajustar as regras de início de vigência do Proagro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.586
 

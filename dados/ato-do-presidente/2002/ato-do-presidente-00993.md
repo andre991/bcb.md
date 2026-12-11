@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-993"
+id: "bcb:ato-do-presidente:993"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "993"
 titulo: "ATO-PRESI N. 000993"
-data_publicacao: "2002-10-30"
+data: "2002-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar JOSÉ AUGUSTO PEREIRA CHAVES das funções de liquidante da empresa CONSÓRCIO NACIONAL TAPAJÓS LTDA. - Em liquidação extrajudicial - (CNPJ 25.459.272/0001-85), com sede em Goiânia (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=993"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-30"
 ementa: "I - dispensar JOSÉ AUGUSTO PEREIRA CHAVES das funções de liquidante da empresa CONSÓRCIO NACIONAL TAPAJÓS LTDA. - Em liquidação extrajudicial - (CNPJ 25.459.272/0001-85), com sede em Goiânia (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=993"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000993
 

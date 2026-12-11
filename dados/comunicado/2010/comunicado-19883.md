@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19883"
+id: "bcb:comunicado:19883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19883"
 titulo: "COMUNICADO N. 019883"
-data_publicacao: "2010-07-02"
+data: "2010-07-02"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-02"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019883
 

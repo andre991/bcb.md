@@ -1,15 +1,20 @@
 ---
-id: "circular-2688"
+id: "bcb:circular:2688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2688"
 titulo: "Circular Nº 2.688"
-data_publicacao: "1996-06-05"
+data: "1996-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos de fundos de investimento financeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-05"
 ementa: "Dispõe sobre a aplicação de recursos de fundos de investimento financeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.688
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17063"
+id: "bcb:comunicado:17063"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17063"
 titulo: "COMUNICADO N. 017063"
-data_publicacao: "2008-07-01"
+data: "2008-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de julho de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17063"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-01"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para utilização em contratos de financiamento prefixados celebrados no âmbito do Sistema Financeiro da Habitação (SFH), de que trata a Resolução 3.409, de 2006, ambos relativos ao mês de julho de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17063"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017063
 

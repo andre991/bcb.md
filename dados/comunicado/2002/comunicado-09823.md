@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9823"
+id: "bcb:comunicado:9823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9823"
 titulo: "COMUNICADO N. 009823"
-data_publicacao: "2002-07-31"
+data: "2002-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O VOLUME DO LEILAO DE VENDA CONJUGADO COM LEILAO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCARIO DE CAMBIO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-31"
 ementa: "DIVULGA O VOLUME DO LEILAO DE VENDA CONJUGADO COM LEILAO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCARIO DE CAMBIO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009823
 

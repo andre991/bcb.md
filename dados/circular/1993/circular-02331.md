@@ -1,15 +1,20 @@
 ---
-id: "circular-2331"
+id: "bcb:circular:2331"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2331"
 titulo: "Circular Nº 2.331"
-data_publicacao: "1993-07-07"
+data: "1993-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE PROCESSAMENTO E ATUALIZAÇÃO DE DESPESAS E RECEITAS DO PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2331"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-07"
 ementa: "DISPÕE SOBRE PROCESSAMENTO E ATUALIZAÇÃO DE DESPESAS E RECEITAS DO PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2331"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.331
 

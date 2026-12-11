@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1222"
+id: "bcb:resolucao:1222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1222"
 titulo: "Resolução Nº 1.222"
-data_publicacao: "1986-11-24"
+data: "1986-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE RENDA NA FONTE - ALTERACAO DE ALIQUOTAS - DEFINICAO DE TAXA REFERENCIAL - APLICACOES NO MERCADO FINANCEIRO E DE CAPITAIS - SUGERE AS SEGUINTES ALIQUOTAS DE IMPOSTO DE RENDA NA FONTE INCIDENTES SOBRE OS RENDIMENTOS REAIS E SOBRE GANHOS DE CAPITAL: A) MANUTENCAO EM 40% NAS APLICACOES AO PORTADOR;; B) FIXACAO EM 35% NAS APLICACOES EM QUE HOUVER IDENTIFICACAO DO BENEFICIARIO DO RENDIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-24"
 ementa: "IMPOSTO DE RENDA NA FONTE - ALTERACAO DE ALIQUOTAS - DEFINICAO DE TAXA REFERENCIAL - APLICACOES NO MERCADO FINANCEIRO E DE CAPITAIS - SUGERE AS SEGUINTES ALIQUOTAS DE IMPOSTO DE RENDA NA FONTE INCIDENTES SOBRE OS RENDIMENTOS REAIS E SOBRE GANHOS DE CAPITAL: A) MANUTENCAO EM 40% NAS APLICACOES AO PORTADOR;; B) FIXACAO EM 35% NAS APLICACOES EM QUE HOUVER IDENTIFICACAO DO BENEFICIARIO DO RENDIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.222
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-737"
+id: "bcb:circular:737"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "737"
 titulo: "Circular Nº 737"
-data_publicacao: "1982-10-06"
+data: "1982-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a matéria da Resolução nº 767/1982, que dispõe sobre importações com cobertura cambial realizadas por pessoas físicas ou jurídicas, para uso próprio ou revenda, e estabelece condições para que a CACEX autorize as referidas importações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=737"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-10-06"
 ementa: "Regulamenta a matéria da Resolução nº 767/1982, que dispõe sobre importações com cobertura cambial realizadas por pessoas físicas ou jurídicas, para uso próprio ou revenda, e estabelece condições para que a CACEX autorize as referidas importações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=737"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 737
 

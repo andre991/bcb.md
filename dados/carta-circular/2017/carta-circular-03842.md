@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3842"
+id: "bcb:carta-circular:3842"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3842"
 titulo: "Carta Circular N° 3.842"
-data_publicacao: "2017-09-22"
+data: "2017-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MCR - Documento 5-A, que trata do Sistema de Operações do Crédito Rural e do Proagro (Sicor), para adaptar o conteúdo às alterações decorrentes do Plano Agrícola e Pecuário 2017/2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3842"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-22"
 ementa: "Atualiza o MCR - Documento 5-A, que trata do Sistema de Operações do Crédito Rural e do Proagro (Sicor), para adaptar o conteúdo às alterações decorrentes do Plano Agrícola e Pecuário 2017/2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3842"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.842
 

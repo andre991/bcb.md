@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5045"
+id: "bcb:resolucao-cmn:5045"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5045"
 titulo: "Resolução CMN N° 5.045"
-data_publicacao: "2022-11-25"
+data: "2022-11-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.734, de 27 de junho de 2019, que estabelece condições e procedimentos para a realização de operações de desconto de recebíveis de arranjo de pagamento integrante do Sistema de Pagamentos Brasileiro baseado em conta pós-paga e de depósito à vista e de operações de crédito garantidas por esses recebíveis, por parte das instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5045"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-25"
 ementa: "Altera a Resolução nº 4.734, de 27 de junho de 2019, que estabelece condições e procedimentos para a realização de operações de desconto de recebíveis de arranjo de pagamento integrante do Sistema de Pagamentos Brasileiro baseado em conta pós-paga e de depósito à vista e de operações de crédito garantidas por esses recebíveis, por parte das instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5045"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.045
 

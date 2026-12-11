@@ -1,15 +1,20 @@
 ---
-id: "circular-1363"
+id: "bcb:circular:1363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1363"
 titulo: "Circular Nº 1.363"
-data_publicacao: "1988-10-04"
+data: "1988-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - TAXAS DE CAPTACAO E APLICACAO - INFORMACAO AO BANCO CENTRAL - DEMONSTRATIVO CADOC 3515 - REVOGACAO DA CIRCULAR 1321, DE 13/05/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-10-04"
 ementa: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - TAXAS DE CAPTACAO E APLICACAO - INFORMACAO AO BANCO CENTRAL - DEMONSTRATIVO CADOC 3515 - REVOGACAO DA CIRCULAR 1321, DE 13/05/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.363
 

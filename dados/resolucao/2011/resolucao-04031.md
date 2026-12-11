@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4031"
+id: "bcb:resolucao:4031"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4031"
 titulo: "Resolução Nº 4.031"
-data_publicacao: "2011-11-18"
+data: "2011-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação das operações contratadas ao amparo das linhas de crédito para os Grupos “A” e “A/C” do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4031"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-18"
 ementa: "Autoriza a renegociação das operações contratadas ao amparo das linhas de crédito para os Grupos “A” e “A/C” do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4031"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.031
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21819"
+id: "bcb:comunicado:21819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21819"
 titulo: "COMUNICADO N. 021819"
-data_publicacao: "2011-12-22"
+data: "2011-12-22"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-22"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021819
 

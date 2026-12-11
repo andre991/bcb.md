@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21626"
+id: "bcb:comunicado:21626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21626"
 titulo: "COMUNICADO N. 021626"
-data_publicacao: "2011-10-26"
+data: "2011-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Mirae Asset Securities (Brasil) CTVM Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Mirae Asset Securities (Brasil) CTVM Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021626
 

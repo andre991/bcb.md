@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45810"
+id: "bcb:comunicado:45810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45810"
 titulo: "Comunicado N° 45.810"
-data_publicacao: "2026-08-25"
+data: "2026-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 22, 23 e 24 de agosto de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-25"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 22, 23 e 24 de agosto de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.810
 

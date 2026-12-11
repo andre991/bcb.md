@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15841"
+id: "bcb:comunicado:15841"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15841"
 titulo: "COMUNICADO N. 015841"
-data_publicacao: "2007-07-03"
+data: "2007-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação de novos códigos de empreendimentos, de fontes de recursos e de categoria de emitente para registro de operações de crédito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15841"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-03"
 ementa: "Divulga relação de novos códigos de empreendimentos, de fontes de recursos e de categoria de emitente para registro de operações de crédito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15841"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015841
 

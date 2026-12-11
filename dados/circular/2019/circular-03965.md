@@ -1,15 +1,20 @@
 ---
-id: "circular-3965"
+id: "bcb:circular:3965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3965"
 titulo: "Circular N° 3.965"
-data_publicacao: "2019-10-02"
+data: "2019-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios para reconhecimento e mensuração contábeis de ativos não financeiros mantidos para venda pelas administradoras de consórcio e instituições de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-02"
 ementa: "Dispõe sobre os critérios para reconhecimento e mensuração contábeis de ativos não financeiros mantidos para venda pelas administradoras de consórcio e instituições de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.965
 

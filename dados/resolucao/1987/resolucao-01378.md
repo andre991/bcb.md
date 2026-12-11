@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1378"
+id: "bcb:resolucao:1378"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1378"
 titulo: "Resolução Nº 1.378"
-data_publicacao: "1987-08-24"
+data: "1987-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTOS COMPULSORIOS E ENCAIXES OBRIGATORIOS - ESTIPULACAO DE EXIGIBILIDADE SOBRE DEPOSITOS A PRAZO DOS BANCOS COMERCIAIS, BANCO DE INVESTIMENTO, BANCOS DE DESENVOLVIMENTO E CAIXAS ECONOMICAS - FIXACAO DO LIMITE MAXIMO DE 30% SOBRE O SALDO DOS DEPOSITOS A PRAZO - REVOGACAO DAS RESOLUCOES 1030, DE 28/06/85 E 1070, DE 19/12/85 E DA CIRCULAR 991, DE 16/01/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1378"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-24"
 ementa: "RECOLHIMENTOS COMPULSORIOS E ENCAIXES OBRIGATORIOS - ESTIPULACAO DE EXIGIBILIDADE SOBRE DEPOSITOS A PRAZO DOS BANCOS COMERCIAIS, BANCO DE INVESTIMENTO, BANCOS DE DESENVOLVIMENTO E CAIXAS ECONOMICAS - FIXACAO DO LIMITE MAXIMO DE 30% SOBRE O SALDO DOS DEPOSITOS A PRAZO - REVOGACAO DAS RESOLUCOES 1030, DE 28/06/85 E 1070, DE 19/12/85 E DA CIRCULAR 991, DE 16/01/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1378"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.378
 

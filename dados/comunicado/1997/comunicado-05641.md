@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5641"
+id: "bcb:comunicado:5641"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5641"
 titulo: "COMUNICADO N. 005641"
-data_publicacao: "1997-05-21"
+data: "1997-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores solici- tacao de autoridade judiciaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5641"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-21"
 ementa: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores solici- tacao de autoridade judiciaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5641"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005641
 

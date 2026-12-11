@@ -1,15 +1,20 @@
 ---
-id: "resolucao-660"
+id: "bcb:resolucao:660"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "660"
 titulo: "Resolução Nº 660"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES CORRETORAS E FIRMAS INDIVIDUAIS, MEMBROS DE BOLSAS DE VALORES - REAJUSTE DOS NIVEIS DE CAPITAL MINIMO E OUTRAS PROVIDENCIAS - ALTERACAO DA RESOLUCAO 39 DE 20/10/66 E DAS RESOLUCOES 372, DE 09/04/76 E 406, DE 23/12/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=660"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "SOCIEDADES CORRETORAS E FIRMAS INDIVIDUAIS, MEMBROS DE BOLSAS DE VALORES - REAJUSTE DOS NIVEIS DE CAPITAL MINIMO E OUTRAS PROVIDENCIAS - ALTERACAO DA RESOLUCAO 39 DE 20/10/66 E DAS RESOLUCOES 372, DE 09/04/76 E 406, DE 23/12/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=660"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 660
 

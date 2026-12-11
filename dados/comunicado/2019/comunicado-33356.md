@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33356"
+id: "bcb:comunicado:33356"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33356"
 titulo: "Comunicado N° 33.356"
-data_publicacao: "2019-04-03"
+data: "2019-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de São Roque de Minas Ltda. SICOOB SAROMCREDI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33356"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de São Roque de Minas Ltda. SICOOB SAROMCREDI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33356"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.356
 

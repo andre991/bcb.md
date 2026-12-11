@@ -1,15 +1,20 @@
 ---
-id: "resolucao-197"
+id: "bcb:resolucao:197"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "197"
 titulo: "Resolução Nº 197"
-data_publicacao: "1971-11-30"
+data: "1971-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE FINANCIAMENTO AO CONSUMIDOR PARA AQUISICAO DE SERVICOS - ALTERACAO DO LIMITE PARA 2,5 VEZES CAPITAL E RESERVAS LIVRES DA SOCIEDADE FINANCIADORA, MANTIDAS AS DEMAIS NORMAS REGULAMENTARES SOBRE A MATERIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=197"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-11-30"
 ementa: "OPERACOES DE FINANCIAMENTO AO CONSUMIDOR PARA AQUISICAO DE SERVICOS - ALTERACAO DO LIMITE PARA 2,5 VEZES CAPITAL E RESERVAS LIVRES DA SOCIEDADE FINANCIADORA, MANTIDAS AS DEMAIS NORMAS REGULAMENTARES SOBRE A MATERIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=197"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 197
 

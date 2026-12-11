@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43940"
+id: "bcb:comunicado:43940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43940"
 titulo: "Comunicado N° 43.940"
-data_publicacao: "2025-09-29"
+data: "2025-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de instituição de pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-29"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de instituição de pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.940
 

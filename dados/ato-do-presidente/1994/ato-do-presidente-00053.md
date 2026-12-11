@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-53"
+id: "bcb:ato-do-presidente:53"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "53"
 titulo: "ATO-PRESI N. 000053"
-data_publicacao: "1994-07-28"
+data: "1994-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da HERCULES DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA., CGC n. 24.492.613, com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=53"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-28"
 ementa: "I - decretar a liquidacao extrajudicial da HERCULES DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA., CGC n. 24.492.613, com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=53"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000053
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9622"
+id: "bcb:comunicado:9622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9622"
 titulo: "COMUNICADO N. 009622"
-data_publicacao: "2002-06-14"
+data: "2002-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o horario-limite para a conformidade as operaçoes de cambio nos dias uteis em que ocorrerem os jogos da Selecao Brasileira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-14"
 ementa: "Divulga o horario-limite para a conformidade as operaçoes de cambio nos dias uteis em que ocorrerem os jogos da Selecao Brasileira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009622
 

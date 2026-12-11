@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30344"
+id: "bcb:comunicado:30344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30344"
 titulo: "Comunicado N° 30.344"
-data_publicacao: "2017-01-20"
+data: "2017-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 19 de janeiro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-20"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 19 de janeiro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.344
 

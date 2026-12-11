@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29475"
+id: "bcb:comunicado:29475"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29475"
 titulo: "Comunicado N° 29.475"
-data_publicacao: "2016-05-10"
+data: "2016-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Haitong Banco de Investimento do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29475"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-10"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Haitong Banco de Investimento do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29475"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.475
 

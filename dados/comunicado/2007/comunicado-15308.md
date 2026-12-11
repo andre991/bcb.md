@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15308"
+id: "bcb:comunicado:15308"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15308"
 titulo: "COMUNICADO N. 015308"
-data_publicacao: "2007-02-06"
+data: "2007-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Pine S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15308"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Pine S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15308"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015308
 

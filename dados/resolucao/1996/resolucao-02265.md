@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2265"
+id: "bcb:resolucao:2265"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2265"
 titulo: "Resolução Nº 2.265"
-data_publicacao: "1996-03-28"
+data: "1996-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o redutor \"R\" fixado na Resolução nº 2.097, de 27.07.94, e a sistemática de constituição da amostra de instituições financeiras para fins de cálculo da TR e da TBF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2265"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-28"
 ementa: "Altera o redutor \"R\" fixado na Resolução nº 2.097, de 27.07.94, e a sistemática de constituição da amostra de instituições financeiras para fins de cálculo da TR e da TBF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2265"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.265
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1791"
+id: "bcb:circular:1791"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1791"
 titulo: "Circular Nº 1.791"
-data_publicacao: "1990-08-03"
+data: "1990-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "CIRCULAR 1740, DE 29/05/90 - SALDO MINIMO DIARIO DAS RESERVAS BANCARIAS - PRORROGACAO DO PISO DE 80% ATE 12/10/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1791"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-03"
 ementa: "CIRCULAR 1740, DE 29/05/90 - SALDO MINIMO DIARIO DAS RESERVAS BANCARIAS - PRORROGACAO DO PISO DE 80% ATE 12/10/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1791"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.791
 

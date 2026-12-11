@@ -1,15 +1,20 @@
 ---
-id: "circular-3274"
+id: "bcb:circular:3274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3274"
 titulo: "Circular Nº 3.274"
-data_publicacao: "2005-02-10"
+data: "2005-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine e consolida as regras do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-10"
 ementa: "Redefine e consolida as regras do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.274
 

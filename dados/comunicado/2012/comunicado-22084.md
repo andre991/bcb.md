@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22084"
+id: "bcb:comunicado:22084"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22084"
 titulo: "Comunicado Nº 22.084"
-data_publicacao: "2012-03-05"
+data: "2012-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Maxi Alfa de Livre Admissão de Associados - SICOOB Maxicrédito/SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22084"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Maxi Alfa de Livre Admissão de Associados - SICOOB Maxicrédito/SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22084"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.084
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31502"
+id: "bcb:comunicado:31502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31502"
 titulo: "Comunicado N° 31.502"
-data_publicacao: "2017-12-20"
+data: "2017-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira, o Redutor-R e a Taxa Referencial-TR relativos ao dia 19 de dezembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-20"
 ementa: "Divulga a Taxa Básica Financeira, o Redutor-R e a Taxa Referencial-TR relativos ao dia 19 de dezembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.502
 

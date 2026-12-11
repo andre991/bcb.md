@@ -1,15 +1,20 @@
 ---
-id: "circular-2476"
+id: "bcb:circular:2476"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2476"
 titulo: "Circular Nº 2.476"
-data_publicacao: "1994-09-08"
+data: "1994-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras para efeito do recolhimento compulsório sobre recursos de depósitos e de garantias realizadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2476"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-08"
 ementa: "Redefine regras para efeito do recolhimento compulsório sobre recursos de depósitos e de garantias realizadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2476"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.476
 

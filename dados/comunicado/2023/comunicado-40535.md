@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40535"
+id: "bcb:comunicado:40535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40535"
 titulo: "Comunicado N° 40.535"
-data_publicacao: "2023-08-15"
+data: "2023-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Sociedade de Crédito Direto Sebrae S.A. – Sebraecred."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-15"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Sociedade de Crédito Direto Sebrae S.A. – Sebraecred."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.535
 

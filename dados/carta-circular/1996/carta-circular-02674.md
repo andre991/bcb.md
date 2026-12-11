@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2674"
+id: "bcb:carta-circular:2674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2674"
 titulo: "Carta Circular Nº 2.674"
-data_publicacao: "1996-08-07"
+data: "1996-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a classificacao contabil de recursos recebidos antecipadamente para pagamento de obrigacoes/dividas por conta de terceiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-07"
 ementa: "Esclarece a classificacao contabil de recursos recebidos antecipadamente para pagamento de obrigacoes/dividas por conta de terceiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.674
 

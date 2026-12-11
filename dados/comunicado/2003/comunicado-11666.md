@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11666"
+id: "bcb:comunicado:11666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11666"
 titulo: "COMUNICADO N. 011666"
-data_publicacao: "2003-12-09"
+data: "2003-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização para funcionamento de cooperativa de crédito, em consonância com o disposto no § 2º do artigo 26 da Resolução 3.106, de 25 de junho de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-09"
 ementa: "Divulga intenção de cancelar autorização para funcionamento de cooperativa de crédito, em consonância com o disposto no § 2º do artigo 26 da Resolução 3.106, de 25 de junho de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011666
 

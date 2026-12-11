@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18047"
+id: "bcb:comunicado:18047"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18047"
 titulo: "COMUNICADO N. 018047"
-data_publicacao: "2009-02-06"
+data: "2009-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banif Banco de Investimento (Brasil) S.A. e na Banif Corretora de Valores e Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18047"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-06"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banif Banco de Investimento (Brasil) S.A. e na Banif Corretora de Valores e Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18047"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018047
 

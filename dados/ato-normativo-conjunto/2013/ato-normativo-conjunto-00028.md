@@ -1,15 +1,20 @@
 ---
-id: "ato-normativo-conjunto-28"
+id: "bcb:ato-normativo-conjunto:28"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato Normativo Conjunto"
 numero: "28"
 titulo: "Ato Normativo Conjunto Nº 28"
-data_publicacao: "2013-02-06"
+data: "2013-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a seleção das instituições credenciadas a operar com o Departamento de Operações do Mercado Aberto e com a Coordenação-Geral de Operações da Dívida Pública."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=28"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-06"
 ementa: "Estabelece os procedimentos para a seleção das instituições credenciadas a operar com o Departamento de Operações do Mercado Aberto e com a Coordenação-Geral de Operações da Dívida Pública."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=28"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato Normativo Conjunto Nº 28
 

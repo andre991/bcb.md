@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19001"
+id: "bcb:comunicado:19001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19001"
 titulo: "COMUNICADO N. 019001"
-data_publicacao: "2009-10-22"
+data: "2009-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Informa às instituições financeiras e bolsas de valores situação de ex- administradores da ECONÔMICO S.A. ARRENDAMENTO MERCANTIL - ECONLEASING (CNPJ 15.102.080/0001-63) referente à indisponibilidade de seus bens"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-22"
 ementa: "Informa às instituições financeiras e bolsas de valores situação de ex- administradores da ECONÔMICO S.A. ARRENDAMENTO MERCANTIL - ECONLEASING (CNPJ 15.102.080/0001-63) referente à indisponibilidade de seus bens"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019001
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-143"
+id: "bcb:ato-do-presidente:143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "143"
 titulo: "ATO-PRESI N. 000143"
-data_publicacao: "1994-11-30"
+data: "1994-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da CONVEN CONSORCIO DE VEICULOS NACIONAIS S/C LTDA. (CGC 47.784.913/0001-00), com sede em Goiania (GO); II - nomear liquidante, com amplos poderes de admi- nistracao, o Sr. FELISARDO ALVES COSTA, carteira de identidade n. 41218 - SIJS/AC e CPF n. 003.066.063-72; III - indicar como termo legal da liquidacao extraju- dicial o dia 04 de outubro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-30"
 ementa: "I - decretar a liquidacao extrajudicial da CONVEN CONSORCIO DE VEICULOS NACIONAIS S/C LTDA. (CGC 47.784.913/0001-00), com sede em Goiania (GO); II - nomear liquidante, com amplos poderes de admi- nistracao, o Sr. FELISARDO ALVES COSTA, carteira de identidade n. 41218 - SIJS/AC e CPF n. 003.066.063-72; III - indicar como termo legal da liquidacao extraju- dicial o dia 04 de outubro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000143
 

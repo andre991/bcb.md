@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-381"
+id: "bcb:ato-do-presidente:381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "381"
 titulo: "ATO-PRESI N. 000381"
-data_publicacao: "1995-09-26"
+data: "1995-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE ITAPETINGA RESPONSABILIDADE LTDA. (CGC n. 14.468.151/0001-83), com sede em Itapetinga (BA);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-26"
 ementa: "I - decretar a liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE ITAPETINGA RESPONSABILIDADE LTDA. (CGC n. 14.468.151/0001-83), com sede em Itapetinga (BA);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000381
 

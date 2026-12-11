@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-453"
+id: "bcb:resolucao-bcb:453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "453"
 titulo: "Resolução BCB N° 453"
-data_publicacao: "2025-01-30"
+data: "2025-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Política de Auditoria Interna do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-30"
 ementa: "Altera a Política de Auditoria Interna do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 453
 

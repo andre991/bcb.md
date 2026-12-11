@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3716"
+id: "bcb:comunicado:3716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3716"
 titulo: "COMUNICADO N. 003716"
-data_publicacao: "1994-02-04"
+data: "1994-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Cria o \"Manual de Modelos Utilizados pela Clientela do Sistema FIRCE\", no no ambito do PBCQP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-04"
 ementa: "Cria o \"Manual de Modelos Utilizados pela Clientela do Sistema FIRCE\", no no ambito do PBCQP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003716
 

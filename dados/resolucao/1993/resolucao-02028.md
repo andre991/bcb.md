@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2028"
+id: "bcb:resolucao:2028"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2028"
 titulo: "Resolução Nº 2.028"
-data_publicacao: "1993-11-25"
+data: "1993-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a constituição de Fundos de Renda Fixa - Capital Estrangeiro e veda a aplicação em debêntures de recursos ingressados no País nos termos da Resolução nº 1.289, de 20.03.87 (Anexos I a IV)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2028"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-25"
 ementa: "Autoriza a constituição de Fundos de Renda Fixa - Capital Estrangeiro e veda a aplicação em debêntures de recursos ingressados no País nos termos da Resolução nº 1.289, de 20.03.87 (Anexos I a IV)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2028"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.028
 

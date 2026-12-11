@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2586"
+id: "bcb:carta-circular:2586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2586"
 titulo: "Carta Circular Nº 2.586"
-data_publicacao: "1995-09-28"
+data: "1995-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, no COSIF, titulo contabil para registro de adiantamentos de recursos a fornecedores pelos grupos de consorcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-28"
 ementa: "Cria, no COSIF, titulo contabil para registro de adiantamentos de recursos a fornecedores pelos grupos de consorcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.586
 

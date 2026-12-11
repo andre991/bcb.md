@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2967"
+id: "bcb:resolucao:2967"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2967"
 titulo: "Resolução Nº 2.967"
-data_publicacao: "2002-05-31"
+data: "2002-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas que disciplinam a aplicação dos recursos das reservas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização e das entidades abertas de previdência complementar, bem como a aceitação dos ativos correspondentes como garantidores dos respectivos recursos, na forma da legislação e da regulamentação em vigor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2967"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-31"
 ementa: "Altera e consolida as normas que disciplinam a aplicação dos recursos das reservas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização e das entidades abertas de previdência complementar, bem como a aceitação dos ativos correspondentes como garantidores dos respectivos recursos, na forma da legislação e da regulamentação em vigor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2967"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.967
 

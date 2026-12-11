@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3314"
+id: "bcb:carta-circular:3314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3314"
 titulo: "Carta Circular Nº 3.314"
-data_publicacao: "2008-04-30"
+data: "2008-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca das disposições da Resolução nº 3.518, de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-30"
 ementa: "Esclarece acerca das disposições da Resolução nº 3.518, de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.314
 

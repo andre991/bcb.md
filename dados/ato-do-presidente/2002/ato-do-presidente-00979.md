@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-979"
+id: "bcb:ato-do-presidente:979"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "979"
 titulo: "ATO-PRESI N. 000979"
-data_publicacao: "2002-08-01"
+data: "2002-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da ADMINISTRADORA DE CONSÓRCIO ALBUQUERQUE S/C LTDA. (CNPJ 01.230.473/0001-48), com sede em Anápolis (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=979"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-01"
 ementa: "I - decretar a liquidação extrajudicial da ADMINISTRADORA DE CONSÓRCIO ALBUQUERQUE S/C LTDA. (CNPJ 01.230.473/0001-48), com sede em Anápolis (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=979"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000979
 

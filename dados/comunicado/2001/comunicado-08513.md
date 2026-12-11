@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8513"
+id: "bcb:comunicado:8513"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8513"
 titulo: "COMUNICADO N. 008513"
-data_publicacao: "2001-06-05"
+data: "2001-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Excel Economico S.A. Distribuidora de Titulos e Valores Mobiliarios"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8513"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-05"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Excel Economico S.A. Distribuidora de Titulos e Valores Mobiliarios"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8513"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008513
 

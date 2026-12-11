@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1360"
+id: "bcb:carta-circular:1360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1360"
 titulo: "Carta Circular Nº 1.360"
-data_publicacao: "1986-02-26"
+data: "1986-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O CODES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-02-26"
 ementa: "ALTERA O CODES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.360
 

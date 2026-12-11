@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41369"
+id: "bcb:comunicado:41369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41369"
 titulo: "Comunicado N° 41.369"
-data_publicacao: "2024-03-15"
+data: "2024-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de sociedade de crédito direto, conforme consta do pedido de autorização para funcionamento de 11 de janeiro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-15"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de sociedade de crédito direto, conforme consta do pedido de autorização para funcionamento de 11 de janeiro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.369
 

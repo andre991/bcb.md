@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4654"
+id: "bcb:comunicado:4654"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4654"
 titulo: "COMUNICADO N. 004654"
-data_publicacao: "1995-06-28"
+data: "1995-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica suspensao de impedimento para a pratica de operacoes de credito rural e agroindustrial - Determinacao Judi- cial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4654"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-28"
 ementa: "Comunica suspensao de impedimento para a pratica de operacoes de credito rural e agroindustrial - Determinacao Judi- cial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4654"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004654
 

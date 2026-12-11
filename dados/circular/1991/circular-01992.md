@@ -1,15 +1,20 @@
 ---
-id: "circular-1992"
+id: "bcb:circular:1992"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1992"
 titulo: "Circular Nº 1.992"
-data_publicacao: "1991-07-18"
+data: "1991-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O DOCUMENTO Nº 8 - DEMONSTRAÇÃO DO RESULTADO DO SEMESTRE/EXERCÍCIO DO COSIF A PARTIR DE 31.12.91, INCLUSIVE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1992"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-18"
 ementa: "ALTERA O DOCUMENTO Nº 8 - DEMONSTRAÇÃO DO RESULTADO DO SEMESTRE/EXERCÍCIO DO COSIF A PARTIR DE 31.12.91, INCLUSIVE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1992"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.992
 

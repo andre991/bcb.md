@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16989"
+id: "bcb:comunicado:16989"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16989"
 titulo: "COMUNICADO N. 016989"
-data_publicacao: "2008-06-09"
+data: "2008-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Empresários em Transportes Rodoviários de Francisco Beltrão e Região - RODOCRÉDITO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16989"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Empresários em Transportes Rodoviários de Francisco Beltrão e Região - RODOCRÉDITO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16989"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016989
 

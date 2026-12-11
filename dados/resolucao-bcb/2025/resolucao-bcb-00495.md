@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-495"
+id: "bcb:resolucao-bcb:495"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "495"
 titulo: "Resolução BCB N° 495"
-data_publicacao: "2025-09-05"
+data: "2025-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 81, de 25 de março de 2021, que disciplina os processos de autorização relacionados ao funcionamento das instituições de pagamento e à prestação de serviços de pagamento por parte de outras instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=495"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-05"
 ementa: "Altera a Resolução BCB nº 81, de 25 de março de 2021, que disciplina os processos de autorização relacionados ao funcionamento das instituições de pagamento e à prestação de serviços de pagamento por parte de outras instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=495"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 495
 

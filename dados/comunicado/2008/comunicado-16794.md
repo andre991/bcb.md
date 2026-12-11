@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16794"
+id: "bcb:comunicado:16794"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16794"
 titulo: "COMUNICADO N. 016794"
-data_publicacao: "2008-04-15"
+data: "2008-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de de administração na Cooperativa de Economia e Crédito Mútuo dos Empresários do Comércio da Região Metropolitana, Zona da Mata e Agreste do Estado de Pernambuco Ltda.- Cooplojas"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16794"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de de administração na Cooperativa de Economia e Crédito Mútuo dos Empresários do Comércio da Região Metropolitana, Zona da Mata e Agreste do Estado de Pernambuco Ltda.- Cooplojas"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16794"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016794
 

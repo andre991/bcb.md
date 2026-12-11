@@ -1,15 +1,20 @@
 ---
-id: "circular-1632"
+id: "bcb:circular:1632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1632"
 titulo: "Circular Nº 1.632"
-data_publicacao: "1990-03-29"
+data: "1990-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS A SEREM OBSERVADOS NAS OPERAÇÕES DE CRÉDITO RURAL E AGROINDUSTRIAL CONTRATADAS ANTES DE 15.03.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-29"
 ementa: "ESTABELECE PROCEDIMENTOS A SEREM OBSERVADOS NAS OPERAÇÕES DE CRÉDITO RURAL E AGROINDUSTRIAL CONTRATADAS ANTES DE 15.03.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.632
 

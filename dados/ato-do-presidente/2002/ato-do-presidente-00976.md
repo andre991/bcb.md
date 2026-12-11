@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-976"
+id: "bcb:ato-do-presidente:976"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "976"
 titulo: "ATO-PRESI N. 000976"
-data_publicacao: "2002-08-01"
+data: "2002-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da SHARP ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA. (CNPJ 44.388.429/0001-73), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=976"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-01"
 ementa: "I - decretar a liquidação extrajudicial da SHARP ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA. (CNPJ 44.388.429/0001-73), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=976"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000976
 

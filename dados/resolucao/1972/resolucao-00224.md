@@ -1,15 +1,20 @@
 ---
-id: "resolucao-224"
+id: "bcb:resolucao:224"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "224"
 titulo: "Resolução Nº 224"
-data_publicacao: "1972-06-08"
+data: "1972-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PROGRAMA DE ASSISTENCIA FINANCEIRA A INDUSTRIA DE INSUMOS, MAQUINAS, TRATORES E IMPLEMENTOS AGROPECUARIOS E AGROINDUSTRIAIS NA AREA DO PROTERRA - INCORPORACAO DO PROGRAMA ESPECIAL DE CREDITO RURAL ORIENTADO E PROGRAMA DE INCENTIVO A FATORES TECNICOS DE PRODUTIVIDADE. VER VOTO CMN 244/72."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=224"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-06-08"
 ementa: "CREDITO RURAL - PROGRAMA DE ASSISTENCIA FINANCEIRA A INDUSTRIA DE INSUMOS, MAQUINAS, TRATORES E IMPLEMENTOS AGROPECUARIOS E AGROINDUSTRIAIS NA AREA DO PROTERRA - INCORPORACAO DO PROGRAMA ESPECIAL DE CREDITO RURAL ORIENTADO E PROGRAMA DE INCENTIVO A FATORES TECNICOS DE PRODUTIVIDADE. VER VOTO CMN 244/72."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=224"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 224
 

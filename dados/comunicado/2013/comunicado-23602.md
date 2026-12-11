@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23602"
+id: "bcb:comunicado:23602"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23602"
 titulo: "Comunicado Nº 23.602"
-data_publicacao: "2013-03-13"
+data: "2013-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Rio Grande do Norte S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23602"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Rio Grande do Norte S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23602"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.602
 

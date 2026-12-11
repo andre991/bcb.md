@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18699"
+id: "bcb:comunicado:18699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18699"
 titulo: "COMUNICADO N. 018699"
-data_publicacao: "2009-07-14"
+data: "2009-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Caixa Consórcios S.A. Administradora de Consórcios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Caixa Consórcios S.A. Administradora de Consórcios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018699
 

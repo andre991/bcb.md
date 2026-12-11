@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-316"
+id: "bcb:instrucao-normativa-bcb:316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "316"
 titulo: "Instrução Normativa BCB N° 316"
-data_publicacao: "2022-10-27"
+data: "2022-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções Normativas BCB nrs. 268, 269, 270, 273 e 275, todas de 1° de abril de 2022, que definem rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif) para utilização pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-27"
 ementa: "Altera as Instruções Normativas BCB nrs. 268, 269, 270, 273 e 275, todas de 1° de abril de 2022, que definem rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif) para utilização pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 316
 

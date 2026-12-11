@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-369"
+id: "bcb:ato-do-presidente:369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "369"
 titulo: "ATO-PRESI N. 000369"
-data_publicacao: "1995-09-01"
+data: "1995-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. VANDERLEI LOPES CORREA das funcoes de liquidante da HERCULES DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade de Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-01"
 ementa: "I - dispensar o Sr. VANDERLEI LOPES CORREA das funcoes de liquidante da HERCULES DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade de Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000369
 

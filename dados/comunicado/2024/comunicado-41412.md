@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41412"
+id: "bcb:comunicado:41412"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41412"
 titulo: "Comunicado N° 41.412"
-data_publicacao: "2024-03-26"
+data: "2024-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 23, 24 e 25 de março de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41412"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-26"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 23, 24 e 25 de março de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41412"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.412
 

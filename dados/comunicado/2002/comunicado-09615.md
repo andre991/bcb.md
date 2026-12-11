@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9615"
+id: "bcb:comunicado:9615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9615"
 titulo: "COMUNICADO N. 009615"
-data_publicacao: "2002-06-14"
+data: "2002-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 13 de junho de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-14"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 13 de junho de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009615
 

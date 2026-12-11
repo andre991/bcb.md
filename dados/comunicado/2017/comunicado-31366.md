@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31366"
+id: "bcb:comunicado:31366"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31366"
 titulo: "Comunicado N° 31.366"
-data_publicacao: "2017-11-10"
+data: "2017-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial de S. Hayata Corretora de Câmbio S.A., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens do controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31366"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-10"
 ementa: "Comunica a decretação da liquidação extrajudicial de S. Hayata Corretora de Câmbio S.A., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens do controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31366"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.366
 

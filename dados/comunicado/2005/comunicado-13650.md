@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13650"
+id: "bcb:comunicado:13650"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13650"
 titulo: "COMUNICADO N. 013650"
-data_publicacao: "2005-08-23"
+data: "2005-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda de títulos com compromisso de revenda assumido pelas instituições credenciadas a operar com o Demab."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13650"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-23"
 ementa: "Divulga oferta de venda de títulos com compromisso de revenda assumido pelas instituições credenciadas a operar com o Demab."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13650"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013650
 

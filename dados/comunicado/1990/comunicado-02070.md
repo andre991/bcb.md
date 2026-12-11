@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2070"
+id: "bcb:comunicado:2070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2070"
 titulo: "COMUNICADO N. 002070"
-data_publicacao: "1990-04-03"
+data: "1990-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-03"
 ementa: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002070
 

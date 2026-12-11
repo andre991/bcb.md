@@ -1,15 +1,20 @@
 ---
-id: "circular-842"
+id: "bcb:circular:842"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "842"
 titulo: "Circular Nº 842"
-data_publicacao: "1984-01-19"
+data: "1984-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece que os bancos de investimento poderão efetuar operações ativas de crédito com prazo mínimo de 90 dias, até o montante do saldo dos depósitos a prazo, com ou sem emissão de certificado, captados com correção monetária prefixada, tendo em vista o disposto no item IV da Resolução nº 894/1984."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=842"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-01-19"
 ementa: "Esclarece que os bancos de investimento poderão efetuar operações ativas de crédito com prazo mínimo de 90 dias, até o montante do saldo dos depósitos a prazo, com ou sem emissão de certificado, captados com correção monetária prefixada, tendo em vista o disposto no item IV da Resolução nº 894/1984."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=842"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 842
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32732"
+id: "bcb:comunicado:32732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32732"
 titulo: "Comunicado N° 32.732"
-data_publicacao: "2018-10-31"
+data: "2018-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento de Goiás S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-31"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento de Goiás S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.732
 

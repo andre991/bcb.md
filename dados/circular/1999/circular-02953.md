@@ -1,15 +1,20 @@
 ---
-id: "circular-2953"
+id: "bcb:circular:2953"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2953"
 titulo: "Circular Nº 2.953"
-data_publicacao: "1999-12-01"
+data: "1999-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera fatores de ponderação de risco constantes da Tabela de de Classificação dos Ativos do Regulamento Anexo IV à Resolução nº 2.099, de 1994."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2953"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-01"
 ementa: "Altera fatores de ponderação de risco constantes da Tabela de de Classificação dos Ativos do Regulamento Anexo IV à Resolução nº 2.099, de 1994."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2953"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.953
 

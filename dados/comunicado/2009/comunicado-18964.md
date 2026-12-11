@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18964"
+id: "bcb:comunicado:18964"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18964"
 titulo: "COMUNICADO N. 018964"
-data_publicacao: "2009-10-07"
+data: "2009-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alterações na estrutura do Departamento de Organização do Sistema Financeiro - Deorf"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18964"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-07"
 ementa: "Divulga alterações na estrutura do Departamento de Organização do Sistema Financeiro - Deorf"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18964"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018964
 

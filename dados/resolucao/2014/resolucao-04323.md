@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4323"
+id: "bcb:resolucao:4323"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4323"
 titulo: "Resolução Nº 4.323"
-data_publicacao: "2014-04-25"
+data: "2014-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as normas para renegociação das operações de crédito fundiário contratadas ao amparo do Fundo de Terras e da Reforma Agrária, inclusive as operações do Programa Cédula da Terra contratadas no âmbito do Acordo de Empréstimo 4.147- BR, de que trata o MCR 18-8."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4323"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-25"
 ementa: "Altera as normas para renegociação das operações de crédito fundiário contratadas ao amparo do Fundo de Terras e da Reforma Agrária, inclusive as operações do Programa Cédula da Terra contratadas no âmbito do Acordo de Empréstimo 4.147- BR, de que trata o MCR 18-8."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4323"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.323
 

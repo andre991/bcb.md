@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5450"
+id: "bcb:comunicado:5450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5450"
 titulo: "COMUNICADO N. 005450"
-data_publicacao: "1997-01-14"
+data: "1997-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Informa disponibilizacao do valor-base da linha de em- prestimo de liquidez (Resolu- cao n. 2.308/96)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-14"
 ementa: "Informa disponibilizacao do valor-base da linha de em- prestimo de liquidez (Resolu- cao n. 2.308/96)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005450
 

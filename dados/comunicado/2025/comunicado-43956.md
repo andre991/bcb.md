@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43956"
+id: "bcb:comunicado:43956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43956"
 titulo: "Comunicado N° 43.956"
-data_publicacao: "2025-10-01"
+data: "2025-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-01"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.956
 

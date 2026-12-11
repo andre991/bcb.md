@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19831"
+id: "bcb:comunicado:19831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19831"
 titulo: "COMUNICADO N. 019831"
-data_publicacao: "2010-06-17"
+data: "2010-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de direção em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-17"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de direção em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019831
 

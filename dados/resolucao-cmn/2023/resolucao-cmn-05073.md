@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5073"
+id: "bcb:resolucao-cmn:5073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5073"
 titulo: "Resolução CMN N° 5.073"
-data_publicacao: "2023-05-18"
+data: "2023-05-18"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define limite global anual para contratação de operações de crédito com os órgãos e entidades do setor público em 2022, 2023 e 2024, a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-18"
 ementa: "Define limite global anual para contratação de operações de crédito com os órgãos e entidades do setor público em 2022, 2023 e 2024, a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.073
 

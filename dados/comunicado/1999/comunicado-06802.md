@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6802"
+id: "bcb:comunicado:6802"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6802"
 titulo: "COMUNICADO N. 006802"
-data_publicacao: "1999-06-22"
+data: "1999-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 19, 20 e 21 de junho de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6802"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-22"
 ementa: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 19, 20 e 21 de junho de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6802"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006802
 

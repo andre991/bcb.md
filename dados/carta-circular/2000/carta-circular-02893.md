@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2893"
+id: "bcb:carta-circular:2893"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2893"
 titulo: "Carta Circular Nº 2.893"
-data_publicacao: "2000-01-19"
+data: "2000-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a apuracao do multiplicador dos juros das Notas do Banco Central do Brasil - Serie Especial (NBCE), com prazo definido em dias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2893"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-19"
 ementa: "Dispoe sobre a apuracao do multiplicador dos juros das Notas do Banco Central do Brasil - Serie Especial (NBCE), com prazo definido em dias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2893"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.893
 

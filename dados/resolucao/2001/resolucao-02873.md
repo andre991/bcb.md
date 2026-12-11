@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2873"
+id: "bcb:resolucao:2873"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2873"
 titulo: "Resolução Nº 2.873"
-data_publicacao: "2001-07-26"
+data: "2001-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a realização de operações de swap, a termo e com opções no mercado de balcão, bem como sobre contratos negociados em bolsas de mercadorias e de futuros e entidades autorizadas pelo Banco Central do Brasil ou pela Comissão de Valores Mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2873"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-26"
 ementa: "Dispõe sobre a realização de operações de swap, a termo e com opções no mercado de balcão, bem como sobre contratos negociados em bolsas de mercadorias e de futuros e entidades autorizadas pelo Banco Central do Brasil ou pela Comissão de Valores Mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2873"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.873
 

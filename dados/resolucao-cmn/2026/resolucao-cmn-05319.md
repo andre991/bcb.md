@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5319"
+id: "bcb:resolucao-cmn:5319"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5319"
 titulo: "Resolução CMN N° 5.319"
-data_publicacao: "2026-06-25"
+data: "2026-06-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.304, de 20 de maio de 2026, para vedar a cobrança de tarifa de cadastro nas operações de financiamento realizadas no âmbito das linhas de financiamento para aquisição dos itens de que trata o art. 2º da Medida Provisória nº 1.359, de 19 de maio de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5319"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-25"
 ementa: "Altera a Resolução CMN nº 5.304, de 20 de maio de 2026, para vedar a cobrança de tarifa de cadastro nas operações de financiamento realizadas no âmbito das linhas de financiamento para aquisição dos itens de que trata o art. 2º da Medida Provisória nº 1.359, de 19 de maio de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5319"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.319
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-458"
+id: "bcb:instrucao-normativa-bcb:458"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "458"
 titulo: "Instrução Normativa BCB N° 458"
-data_publicacao: "2024-03-25"
+data: "2024-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 296, de 22 de agosto de 2022, que consolida as instruções para registro de operações no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=458"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-25"
 ementa: "Altera a Instrução Normativa BCB nº 296, de 22 de agosto de 2022, que consolida as instruções para registro de operações no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=458"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 458
 

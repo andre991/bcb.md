@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2464"
+id: "bcb:resolucao:2464"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2464"
 titulo: "Resolução Nº 2.464"
-data_publicacao: "1998-01-28"
+data: "1998-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre crédito rural ao amparo de recursos controlados, destinado ao financiamento de despesas de custeio de lavouras de milheto, milho, soja e sorgo, \"safrinha\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2464"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-28"
 ementa: "Dispõe sobre crédito rural ao amparo de recursos controlados, destinado ao financiamento de despesas de custeio de lavouras de milheto, milho, soja e sorgo, \"safrinha\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2464"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.464
 

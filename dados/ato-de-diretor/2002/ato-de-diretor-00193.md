@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-193"
+id: "bcb:ato-de-diretor:193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "193"
 titulo: "ATO-DE-DIRETOR N. 000193"
-data_publicacao: "2002-03-18"
+data: "2002-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUÉRITO nas empresas CONSÓRCIO NACIONAL LIDERAUTO LTDA. (CNPJ 65.144.404/0001-02) e UNIAUTO ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 21.334.974/0001-81), ambas em liquidação extrajudicial, com sede em Belo Horizonte (MG), COMISSÃO composta por SÉRGIO MONTEIRO DE ANDRADE (matrícula 9.084.630-3), na função de Presidente, FLÁVIO RAMOS TRIBUZI (matrícula 3.312.550-3), RICARDO WAGNER BOYNARD DE VASCONCELOS (matrícula 8.612.588-5), MÁRCIA KIYOKA IDEO (matrícula 6.626.334-4), na função de Relatores, FABRÍCIO SILVA FERREIRA (matrícula 3.166.328-1), LUIZ ANTONIO LANZA (matrícula 6.390.902-2) e MARIA APARECIDA CALZAVARA DE SOUZA (matrícula 6.828.344-X), como Secretários, todos funcionários do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-18"
 ementa: "nomear, para proceder a INQUÉRITO nas empresas CONSÓRCIO NACIONAL LIDERAUTO LTDA. (CNPJ 65.144.404/0001-02) e UNIAUTO ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 21.334.974/0001-81), ambas em liquidação extrajudicial, com sede em Belo Horizonte (MG), COMISSÃO composta por SÉRGIO MONTEIRO DE ANDRADE (matrícula 9.084.630-3), na função de Presidente, FLÁVIO RAMOS TRIBUZI (matrícula 3.312.550-3), RICARDO WAGNER BOYNARD DE VASCONCELOS (matrícula 8.612.588-5), MÁRCIA KIYOKA IDEO (matrícula 6.626.334-4), na função de Relatores, FABRÍCIO SILVA FERREIRA (matrícula 3.166.328-1), LUIZ ANTONIO LANZA (matrícula 6.390.902-2) e MARIA APARECIDA CALZAVARA DE SOUZA (matrícula 6.828.344-X), como Secretários, todos funcionários do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000193
 

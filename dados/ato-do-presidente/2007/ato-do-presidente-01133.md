@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1133"
+id: "bcb:ato-do-presidente:1133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1133"
 titulo: "ATO-PRESI N. 001133"
-data_publicacao: "2007-08-22"
+data: "2007-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da INVESTNORTE CORRETORA DE VALORES MOBILIÁRIOS E CÂMBIO LTDA. (CNPJ 09.493.503/0001 10), com sede em Recife (PE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-22"
 ementa: "I - decretar a liquidação extrajudicial da INVESTNORTE CORRETORA DE VALORES MOBILIÁRIOS E CÂMBIO LTDA. (CNPJ 09.493.503/0001 10), com sede em Recife (PE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001133
 

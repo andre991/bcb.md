@@ -1,15 +1,20 @@
 ---
-id: "circular-4018"
+id: "bcb:circular:4018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4018"
 titulo: "Circular N° 4.018"
-data_publicacao: "2020-05-13"
+data: "2020-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares ns. 3.690 e 3.691, ambas de 16 de dezembro de 2013, para regulamentar a Resolução nº 4.808, de 30 de abril de 2020, que dispõe sobre as operações de câmbio para a alienação de moeda estrangeira em espécie apreendida de que trata o § 1º do art. 60-A da Lei nº 11.343, de 23 de agosto de 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-13"
 ementa: "Altera as Circulares ns. 3.690 e 3.691, ambas de 16 de dezembro de 2013, para regulamentar a Resolução nº 4.808, de 30 de abril de 2020, que dispõe sobre as operações de câmbio para a alienação de moeda estrangeira em espécie apreendida de que trata o § 1º do art. 60-A da Lei nº 11.343, de 23 de agosto de 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.018
 

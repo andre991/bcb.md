@@ -1,15 +1,20 @@
 ---
-id: "circular-3693"
+id: "bcb:circular:3693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3693"
 titulo: "Circular Nº 3.693"
-data_publicacao: "2013-12-20"
+data: "2013-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para contabilização da remuneração de correspondentes no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-20"
 ementa: "Estabelece procedimentos para contabilização da remuneração de correspondentes no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.693
 

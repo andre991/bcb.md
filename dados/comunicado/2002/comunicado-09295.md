@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9295"
+id: "bcb:comunicado:9295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9295"
 titulo: "COMUNICADO N. 009295"
-data_publicacao: "2002-03-04"
+data: "2002-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativo ao dia 01 de marco de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-04"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativo ao dia 01 de marco de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009295
 

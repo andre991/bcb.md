@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4938"
+id: "bcb:comunicado:4938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4938"
 titulo: "COMUNICADO N. 004938"
-data_publicacao: "1995-12-26"
+data: "1995-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o levantamento de restricoes cambiais - Republica Federal da Iugos- lavia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-26"
 ementa: "Comunica o levantamento de restricoes cambiais - Republica Federal da Iugos- lavia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004938
 

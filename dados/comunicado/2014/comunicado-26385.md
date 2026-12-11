@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26385"
+id: "bcb:comunicado:26385"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26385"
 titulo: "Comunicado Nº 26.385"
-data_publicacao: "2014-09-02"
+data: "2014-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeira-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 e 31 de agosto e 01 de setembro de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26385"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-02"
 ementa: "Divulga as Taxas Básicas Financeira-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 e 31 de agosto e 01 de setembro de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26385"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.385
 

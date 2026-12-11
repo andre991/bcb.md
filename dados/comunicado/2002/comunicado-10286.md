@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10286"
+id: "bcb:comunicado:10286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10286"
 titulo: "COMUNICADO N. 010286"
-data_publicacao: "2002-10-18"
+data: "2002-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "RETIFICAÇÃO DA DATA DO LEILÃO DE VENDA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCáRIO DE CâMBIO, VINCULADO À CONCESSãO DE ADIANTAMENTOS SOBRE CONTRATOS DE CâMBIO DE EXPORTACãO, ESPE- CIFICADO NO COMUNICADO 10.285."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-18"
 ementa: "RETIFICAÇÃO DA DATA DO LEILÃO DE VENDA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCáRIO DE CâMBIO, VINCULADO À CONCESSãO DE ADIANTAMENTOS SOBRE CONTRATOS DE CâMBIO DE EXPORTACãO, ESPE- CIFICADO NO COMUNICADO 10.285."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010286
 

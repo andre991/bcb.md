@@ -1,15 +1,20 @@
 ---
-id: "circular-1275"
+id: "bcb:circular:1275"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1275"
 titulo: "Circular Nº 1.275"
-data_publicacao: "1987-12-30"
+data: "1987-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "CONSTITUICAO DE PROVISAO SOBRE CREDITOS DIRECIONADOS PARA PESSOAS FISICAS DEFERIDOS PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E E INVESTIMENTO - PROPOE, COM BASE NO ITEM XIV DA RESOLUCAO 1423, DE DE 27/11/87, SEJA CONSTITUIDA PROVISAO MENSAL DE 20%, A PARTIR DE 60 DIAS DO VENCIMENTO TOTAL OU PARCIAL, DE TAL MODO QUE, COM 180 DIAS DE VENCIDOS, ESSES CREDITOS ESTEJAM 100% COBERTOS PELA PROVISAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1275"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-30"
 ementa: "CONSTITUICAO DE PROVISAO SOBRE CREDITOS DIRECIONADOS PARA PESSOAS FISICAS DEFERIDOS PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E E INVESTIMENTO - PROPOE, COM BASE NO ITEM XIV DA RESOLUCAO 1423, DE DE 27/11/87, SEJA CONSTITUIDA PROVISAO MENSAL DE 20%, A PARTIR DE 60 DIAS DO VENCIMENTO TOTAL OU PARCIAL, DE TAL MODO QUE, COM 180 DIAS DE VENCIDOS, ESSES CREDITOS ESTEJAM 100% COBERTOS PELA PROVISAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1275"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.275
 

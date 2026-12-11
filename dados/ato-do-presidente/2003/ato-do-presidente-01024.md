@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1024"
+id: "bcb:ato-do-presidente:1024"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1024"
 titulo: "ATO-PRESI N. 001024"
-data_publicacao: "2003-04-10"
+data: "2003-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, JOÃO BOSCO MUFFATO das funções de liquidante das empresas BANCO BRASILEIRO COMERCIAL S.A. (CNPJ 13.004.577/0001-13), BBC DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. (CNPJ 62.214.648/0001-18) e BBC LEASING - ARRENDAMENTO MERCANTIL S.A. (CNPJ 37.623.907/0001-17), todas em liquidação extrajudicial, com sede em Goiânia (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1024"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-10"
 ementa: "I - dispensar, a pedido, JOÃO BOSCO MUFFATO das funções de liquidante das empresas BANCO BRASILEIRO COMERCIAL S.A. (CNPJ 13.004.577/0001-13), BBC DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. (CNPJ 62.214.648/0001-18) e BBC LEASING - ARRENDAMENTO MERCANTIL S.A. (CNPJ 37.623.907/0001-17), todas em liquidação extrajudicial, com sede em Goiânia (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1024"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001024
 

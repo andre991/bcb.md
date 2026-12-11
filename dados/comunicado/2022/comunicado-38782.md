@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38782"
+id: "bcb:comunicado:38782"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38782"
 titulo: "Comunicado N° 38.782"
-data_publicacao: "2022-06-20"
+data: "2022-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o calendário das reuniões ordinárias do Comitê de Estabilidade Financeira (Comef) para o ano de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38782"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-20"
 ementa: "Divulga o calendário das reuniões ordinárias do Comitê de Estabilidade Financeira (Comef) para o ano de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38782"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.782
 

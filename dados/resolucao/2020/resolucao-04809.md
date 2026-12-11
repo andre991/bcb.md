@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4809"
+id: "bcb:resolucao:4809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4809"
 titulo: "Resolução N° 4.809"
-data_publicacao: "2020-04-30"
+data: "2020-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.662, 25 de maio de 2018, que dispõe sobre o requerimento de margem bilateral de garantia em operações com instrumentos financeiros derivativos realizadas no País ou no exterior por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, não liquidadas por meio de entidade que se interponha como contraparte central, e a Resolução nº 4.734, de 27 de junho de 2019, que estabelece condições e procedimentos para a realização de operações de desconto de recebíveis de arranjo de pagamento integrante do Sistema de Pagamentos Brasileiro baseado em conta pós-paga e de depósito à vista e de operações de crédito garantidas por esses recebíveis."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-30"
 ementa: "Altera a Resolução nº 4.662, 25 de maio de 2018, que dispõe sobre o requerimento de margem bilateral de garantia em operações com instrumentos financeiros derivativos realizadas no País ou no exterior por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, não liquidadas por meio de entidade que se interponha como contraparte central, e a Resolução nº 4.734, de 27 de junho de 2019, que estabelece condições e procedimentos para a realização de operações de desconto de recebíveis de arranjo de pagamento integrante do Sistema de Pagamentos Brasileiro baseado em conta pós-paga e de depósito à vista e de operações de crédito garantidas por esses recebíveis."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.809
 

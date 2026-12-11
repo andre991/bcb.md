@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-29"
+id: "bcb:resolucao-bcb:29"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "29"
 titulo: "Resolução BCB N° 29"
-data_publicacao: "2020-10-26"
+data: "2020-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as diretrizes para funcionamento do Ambiente Controlado de Testes para Inovações Financeiras e de Pagamento (Sandbox Regulatório) e as condições para o fornecimento de produtos e serviços no contexto desse ambiente no âmbito do Sistema Financeiro Nacional e do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=29"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-26"
 ementa: "Estabelece as diretrizes para funcionamento do Ambiente Controlado de Testes para Inovações Financeiras e de Pagamento (Sandbox Regulatório) e as condições para o fornecimento de produtos e serviços no contexto desse ambiente no âmbito do Sistema Financeiro Nacional e do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=29"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 29
 

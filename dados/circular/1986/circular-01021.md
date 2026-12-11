@@ -1,15 +1,20 @@
 ---
-id: "circular-1021"
+id: "bcb:circular:1021"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1021"
 titulo: "Circular Nº 1.021"
-data_publicacao: "1986-04-07"
+data: "1986-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS REGISTRADOS EM MOEDAS ESTRANGEIRAS - CAMBIO - PRAZOS DE INDISPONIBILIDADE - REVOGA A CIRCULAR 961, DE 02/10/85 E ALTERA ITEM 4 DA CIRCULAR 230, DE 29/08/74, ITEM 13 DA CIRCULAR 600, DE 22/01/81 E ITEM 6 DA CIRCULAR 926, DE 07/05/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1021"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-04-07"
 ementa: "DEPOSITOS REGISTRADOS EM MOEDAS ESTRANGEIRAS - CAMBIO - PRAZOS DE INDISPONIBILIDADE - REVOGA A CIRCULAR 961, DE 02/10/85 E ALTERA ITEM 4 DA CIRCULAR 230, DE 29/08/74, ITEM 13 DA CIRCULAR 600, DE 22/01/81 E ITEM 6 DA CIRCULAR 926, DE 07/05/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1021"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.021
 

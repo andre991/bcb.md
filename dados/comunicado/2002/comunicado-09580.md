@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9580"
+id: "bcb:comunicado:9580"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9580"
 titulo: "COMUNICADO N. 009580"
-data_publicacao: "2002-06-05"
+data: "2002-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para acolhimento de propostas para venda de Letras Financeiras do Tesouro(LFT) com ven- cimentos em 2004, 2005 e 2006, con- jugada com compra de LFT da carteira do Banco Central do Brasil, com ven- cimento em 2003, a cotação preesta- belecida."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9580"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-05"
 ementa: "Divulga condições para acolhimento de propostas para venda de Letras Financeiras do Tesouro(LFT) com ven- cimentos em 2004, 2005 e 2006, con- jugada com compra de LFT da carteira do Banco Central do Brasil, com ven- cimento em 2003, a cotação preesta- belecida."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9580"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009580
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2166"
+id: "bcb:circular:2166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2166"
 titulo: "Circular Nº 2.166"
-data_publicacao: "1992-04-28"
+data: "1992-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE A OBRIGATORIEDADE DE REMESSA MENSAL AO BANCO CENTRAL DE DADOS RELATIVOS AOS GRUPOS DE CONSORCIO DE BENS IMOVEIS POR MEIOS DOS DOCUMENTOS: \"POSICAO DAS OPERACOES DE CONSORCIO - BENS IMOVEIS - DADOS GLOBAIS\" E \"POSICAO DAS OPERACOES DE CONSORCIO - BENS IMOVEIS - DADOS INDIVIDUAIS\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-28"
 ementa: "ESTABELECE A OBRIGATORIEDADE DE REMESSA MENSAL AO BANCO CENTRAL DE DADOS RELATIVOS AOS GRUPOS DE CONSORCIO DE BENS IMOVEIS POR MEIOS DOS DOCUMENTOS: \"POSICAO DAS OPERACOES DE CONSORCIO - BENS IMOVEIS - DADOS GLOBAIS\" E \"POSICAO DAS OPERACOES DE CONSORCIO - BENS IMOVEIS - DADOS INDIVIDUAIS\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.166
 

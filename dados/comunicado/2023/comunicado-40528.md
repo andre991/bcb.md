@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40528"
+id: "bcb:comunicado:40528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40528"
 titulo: "Comunicado N° 40.528"
-data_publicacao: "2023-08-14"
+data: "2023-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a liberação, em ambiente de homologação, da remessa do documento de código 5500 – Poupança – Informações Diárias, de que trata a Instrução Normativa BCB n° 355, de 17 de fevereiro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-14"
 ementa: "Comunica a liberação, em ambiente de homologação, da remessa do documento de código 5500 – Poupança – Informações Diárias, de que trata a Instrução Normativa BCB n° 355, de 17 de fevereiro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.528
 

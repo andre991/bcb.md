@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2810"
+id: "bcb:comunicado:2810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2810"
 titulo: "COMUNICADO N. 002810"
-data_publicacao: "1992-05-05"
+data: "1992-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 06 E 07 DE MAIO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-05"
 ementa: "FIXA A TRD PARA OS DIAS 06 E 07 DE MAIO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002810
 

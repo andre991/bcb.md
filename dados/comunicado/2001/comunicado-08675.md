@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8675"
+id: "bcb:comunicado:8675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8675"
 titulo: "COMUNICADO N. 008675"
-data_publicacao: "2001-07-24"
+data: "2001-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas elei- tas para cargos de orgaos estatutarios de instituicoes financeiras e demais so- ciedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-24"
 ementa: "Divulga nomes aprovados de pessoas elei- tas para cargos de orgaos estatutarios de instituicoes financeiras e demais so- ciedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008675
 

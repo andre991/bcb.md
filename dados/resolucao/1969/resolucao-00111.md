@@ -1,15 +1,20 @@
 ---
-id: "resolucao-111"
+id: "bcb:resolucao:111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "111"
 titulo: "Resolução Nº 111"
-data_publicacao: "1969-02-27"
+data: "1969-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "REDESCONTO ESPECIAL PARA PRODUTOS MANUFATURADOS EXPORTAVEIS - PROPOE A ELEVACAO DE 10% PARA 20% DA PORCENTAGEM REFERIDA NO ITEM I DA RESOLUCAO 71, DE 01/11/67, REFERENTE AO REFINANCIAMENTO DE CONTRATOS VINCULADOS A FABRICACAO DE PRODUTOS MANUFATURADOS DESTINADOS A EXPORTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-02-27"
 ementa: "REDESCONTO ESPECIAL PARA PRODUTOS MANUFATURADOS EXPORTAVEIS - PROPOE A ELEVACAO DE 10% PARA 20% DA PORCENTAGEM REFERIDA NO ITEM I DA RESOLUCAO 71, DE 01/11/67, REFERENTE AO REFINANCIAMENTO DE CONTRATOS VINCULADOS A FABRICACAO DE PRODUTOS MANUFATURADOS DESTINADOS A EXPORTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 111
 

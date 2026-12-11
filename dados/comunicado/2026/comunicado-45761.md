@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45761"
+id: "bcb:comunicado:45761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45761"
 titulo: "Comunicado N° 45.761"
-data_publicacao: "2026-08-17"
+data: "2026-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-17"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.761
 

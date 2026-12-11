@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37076"
+id: "bcb:comunicado:37076"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37076"
 titulo: "Comunicado N° 37.076"
-data_publicacao: "2021-04-30"
+data: "2021-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em maio de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37076"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-30"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em maio de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37076"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.076
 

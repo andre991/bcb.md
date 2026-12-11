@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2209"
+id: "bcb:comunicado:2209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2209"
 titulo: "COMUNICADO N. 002209"
-data_publicacao: "1990-10-22"
+data: "1990-10-22"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-22"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002209
 

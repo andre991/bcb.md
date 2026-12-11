@@ -1,15 +1,20 @@
 ---
-id: "circular-1591"
+id: "bcb:circular:1591"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1591"
 titulo: "Circular Nº 1.591"
-data_publicacao: "1990-03-09"
+data: "1990-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Define modelos relativos ao \"compromisso de pronto acolhimento\" citado no art. 13 do regulamento anexo à Resolução nº 1.631 e presta esclarecimentos sobre conservação de ficha proposta."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1591"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-09"
 ementa: "Define modelos relativos ao \"compromisso de pronto acolhimento\" citado no art. 13 do regulamento anexo à Resolução nº 1.631 e presta esclarecimentos sobre conservação de ficha proposta."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1591"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.591
 

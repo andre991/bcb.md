@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6778"
+id: "bcb:comunicado:6778"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6778"
 titulo: "COMUNICADO N. 006778"
-data_publicacao: "1999-06-08"
+data: "1999-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basicas Financeiras- TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 05, 06 e 07 de junho de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6778"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-08"
 ementa: "Divulga as Taxas Basicas Financeiras- TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 05, 06 e 07 de junho de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6778"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006778
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-700"
+id: "bcb:ato-de-diretor:700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "700"
 titulo: "Ato de Diretor N° 700"
-data_publicacao: "2026-05-18"
+data: "2026-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Designa servidores para compor a Comissão que procederá a inquérito nas instituições do Conglomerado Pleno."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-18"
 ementa: "Designa servidores para compor a Comissão que procederá a inquérito nas instituições do Conglomerado Pleno."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 700
 

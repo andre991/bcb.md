@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3723"
+id: "bcb:carta-circular:3723"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3723"
 titulo: "Carta Circular Nº 3.723"
-data_publicacao: "2015-08-25"
+data: "2015-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o anexo à Carta Circular nº 3.678, de 12 de novembro de 2014, que estabelece procedimentos a serem observados na remessa do documento Informações de Cooperados, de que trata a Circular nº 3.720, de 11 de setembro de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3723"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-25"
 ementa: "Altera o anexo à Carta Circular nº 3.678, de 12 de novembro de 2014, que estabelece procedimentos a serem observados na remessa do documento Informações de Cooperados, de que trata a Circular nº 3.720, de 11 de setembro de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3723"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.723
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-417"
+id: "bcb:ato-do-presidente:417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "417"
 titulo: "ATO-PRESI N. 000417"
-data_publicacao: "1995-12-01"
+data: "1995-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. MARCOS ANTONIO SIQUEIRA LEITE das funcoes de interventor no BANCO MERCANTIL S.A. (CGC n. 10.824.993/0001-70), sob intervencao e com sede em Recife (PE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-01"
 ementa: "I - dispensar o Sr. MARCOS ANTONIO SIQUEIRA LEITE das funcoes de interventor no BANCO MERCANTIL S.A. (CGC n. 10.824.993/0001-70), sob intervencao e com sede em Recife (PE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000417
 

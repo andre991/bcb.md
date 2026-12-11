@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3911"
+id: "bcb:comunicado:3911"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3911"
 titulo: "COMUNICADO N. 003911"
-data_publicacao: "1994-05-20"
+data: "1994-05-20"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3911"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-20"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3911"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003911
 

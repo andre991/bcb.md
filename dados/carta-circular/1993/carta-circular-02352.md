@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2352"
+id: "bcb:carta-circular:2352"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2352"
 titulo: "Carta Circular Nº 2.352"
-data_publicacao: "1993-02-19"
+data: "1993-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE AS INFORMACOES PERTINENTES A RENTABILIDADE DOS FUNDOS DE APLICACAO FINANCEIRA, DOS FUNDOS DE INVESTIMENTO EM QUOTAS DE FUNDOS DE APLICACAO FINANCEIRA E DOS FUNDOS DE INVESTIMENTO EM \"COMMODITIES\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2352"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-02-19"
 ementa: "ESCLARECE SOBRE AS INFORMACOES PERTINENTES A RENTABILIDADE DOS FUNDOS DE APLICACAO FINANCEIRA, DOS FUNDOS DE INVESTIMENTO EM QUOTAS DE FUNDOS DE APLICACAO FINANCEIRA E DOS FUNDOS DE INVESTIMENTO EM \"COMMODITIES\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2352"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.352
 

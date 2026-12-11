@@ -1,15 +1,20 @@
 ---
-id: "circular-267"
+id: "bcb:circular:267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "267"
 titulo: "Circular Nº 267"
-data_publicacao: "1975-08-13"
+data: "1975-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas sobre os depósitos de entidades federais e previdência social em estabelecimentos bancários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-08-13"
 ementa: "Altera normas sobre os depósitos de entidades federais e previdência social em estabelecimentos bancários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 267
 

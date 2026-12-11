@@ -1,15 +1,20 @@
 ---
-id: "circular-1076"
+id: "bcb:circular:1076"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1076"
 titulo: "Circular Nº 1.076"
-data_publicacao: "1986-10-09"
+data: "1986-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "BOLSA DE MERCADORIAS E FUTUROS - CONDICOES PARA NEGOCIACAO DE CONTRATOS FUTUROS RELATIVOS A BOI GORDO E GARROTE - REVOGACAO DA CIRCULAR 1071, DE 17/09/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1076"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-09"
 ementa: "BOLSA DE MERCADORIAS E FUTUROS - CONDICOES PARA NEGOCIACAO DE CONTRATOS FUTUROS RELATIVOS A BOI GORDO E GARROTE - REVOGACAO DA CIRCULAR 1071, DE 17/09/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1076"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.076
 

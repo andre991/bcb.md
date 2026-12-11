@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3540"
+id: "bcb:carta-circular:3540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3540"
 titulo: "Carta Circular Nº 3.540"
-data_publicacao: "2012-02-23"
+data: "2012-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida os procedimentos a serem observados na remessa de informações ao Sistema de Informações de Créditos (SCR), de que trata a Circular nº 3.567, de 12 de dezembro de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-23"
 ementa: "Altera e consolida os procedimentos a serem observados na remessa de informações ao Sistema de Informações de Créditos (SCR), de que trata a Circular nº 3.567, de 12 de dezembro de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.540
 

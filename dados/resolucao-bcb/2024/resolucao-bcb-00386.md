@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-386"
+id: "bcb:resolucao-bcb:386"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "386"
 titulo: "Resolução BCB N° 386"
-data_publicacao: "2024-06-05"
+data: "2024-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Política de Conformidade (Compliance) do Banco Central do Brasil – PCO-BCB."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=386"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-05"
 ementa: "Divulga a Política de Conformidade (Compliance) do Banco Central do Brasil – PCO-BCB."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=386"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 386
 

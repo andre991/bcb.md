@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25051"
+id: "bcb:comunicado:25051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25051"
 titulo: "Comunicado Nº 25.051"
-data_publicacao: "2013-12-30"
+data: "2013-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no HSBC Bank Brasil S.A. - Banco Múltiplo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-30"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no HSBC Bank Brasil S.A. - Banco Múltiplo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.051
 

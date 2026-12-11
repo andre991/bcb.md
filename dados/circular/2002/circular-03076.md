@@ -1,15 +1,20 @@
 ---
-id: "circular-3076"
+id: "bcb:circular:3076"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3076"
 titulo: "Circular Nº 3.076"
-data_publicacao: "2002-01-07"
+data: "2002-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece disposições complementares à Resolução 2.874, de 2001, relativas a autorização para funcionamento, transferência de controle, reorganização societária e auditoria independente de sociedade de crédito ao microempreendedor e instalação de posto de atendimento ao microempreendedor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3076"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-07"
 ementa: "Estabelece disposições complementares à Resolução 2.874, de 2001, relativas a autorização para funcionamento, transferência de controle, reorganização societária e auditoria independente de sociedade de crédito ao microempreendedor e instalação de posto de atendimento ao microempreendedor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3076"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.076
 

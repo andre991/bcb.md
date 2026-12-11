@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8254"
+id: "bcb:comunicado:8254"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8254"
 titulo: "COMUNICADO N. 008254"
-data_publicacao: "2001-03-08"
+data: "2001-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica areas de jurisdicao do Departamento de Capitais Estrangeiros e Cambio _ DECEC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8254"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-08"
 ementa: "Comunica areas de jurisdicao do Departamento de Capitais Estrangeiros e Cambio _ DECEC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8254"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008254
 

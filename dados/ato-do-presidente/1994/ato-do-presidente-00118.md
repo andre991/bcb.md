@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-118"
+id: "bcb:ato-do-presidente:118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "118"
 titulo: "ATO-PRESI N. 000118"
-data_publicacao: "1994-11-09"
+data: "1994-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o Inquerito a que procedeu na ECONOMIA CREDITO IMOBILIARIO S.A. - ECONOMISA, tendo em vista o encerramento da liquidacao extrajudicial e a decisao judicial proferida no Mandado de Seguranca n.806-M/84."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-09"
 ementa: "arquivar o Inquerito a que procedeu na ECONOMIA CREDITO IMOBILIARIO S.A. - ECONOMISA, tendo em vista o encerramento da liquidacao extrajudicial e a decisao judicial proferida no Mandado de Seguranca n.806-M/84."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000118
 

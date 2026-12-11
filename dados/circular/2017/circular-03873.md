@@ -1,15 +1,20 @@
 ---
-id: "circular-3873"
+id: "bcb:circular:3873"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3873"
 titulo: "Circular N° 3.873"
-data_publicacao: "2017-12-26"
+data: "2017-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a definição da expectativa de variação percentual do Índice Nacional de Preços ao Consumidor Amplo (IPCA) para os doze meses subsequentes, componente do cálculo do fator de ajuste \"ak\", de que trata a Resolução nº 4.600, de 25 de setembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3873"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-26"
 ementa: "Dispõe sobre a definição da expectativa de variação percentual do Índice Nacional de Preços ao Consumidor Amplo (IPCA) para os doze meses subsequentes, componente do cálculo do fator de ajuste \"ak\", de que trata a Resolução nº 4.600, de 25 de setembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3873"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.873
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19260"
+id: "bcb:comunicado:19260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19260"
 titulo: "COMUNICADO N. 019260"
-data_publicacao: "2010-01-12"
+data: "2010-01-12"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-12"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019260
 

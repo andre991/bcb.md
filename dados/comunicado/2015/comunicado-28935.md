@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28935"
+id: "bcb:comunicado:28935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28935"
 titulo: "Comunicado N° 28.935"
-data_publicacao: "2015-12-23"
+data: "2015-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Credito de Livre Admissão de Associados do Sul de Mato Grosso."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Credito de Livre Admissão de Associados do Sul de Mato Grosso."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.935
 

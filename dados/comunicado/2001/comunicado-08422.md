@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8422"
+id: "bcb:comunicado:8422"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8422"
 titulo: "COMUNICADO N. 008422"
-data_publicacao: "2001-05-08"
+data: "2001-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga sistema de tramite de soli- citacoes judicias encaminhadas pelo Poder judiciario e repassadas ao Sistema Financeiro Nacional pelo Banco Central do Brasil, por meio da Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8422"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-08"
 ementa: "Divulga sistema de tramite de soli- citacoes judicias encaminhadas pelo Poder judiciario e repassadas ao Sistema Financeiro Nacional pelo Banco Central do Brasil, por meio da Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8422"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008422
 

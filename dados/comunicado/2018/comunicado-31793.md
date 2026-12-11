@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31793"
+id: "bcb:comunicado:31793"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31793"
 titulo: "Comunicado N° 31.793"
-data_publicacao: "2018-03-21"
+data: "2018-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31793"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-21"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31793"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.793
 

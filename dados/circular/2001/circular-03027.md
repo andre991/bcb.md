@@ -1,15 +1,20 @@
 ---
-id: "circular-3027"
+id: "bcb:circular:3027"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3027"
 titulo: "Circular Nº 3.027"
-data_publicacao: "2001-02-22"
+data: "2001-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO Institui e regulamenta o Registro Declaratório Eletrônico (RDE) de empréstimos entre residentes ou domiciliados no País e residentes ou domiciliados no exterior e de captação de recursos no exterior com vínculo a exportações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3027"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-22"
 ementa: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO Institui e regulamenta o Registro Declaratório Eletrônico (RDE) de empréstimos entre residentes ou domiciliados no País e residentes ou domiciliados no exterior e de captação de recursos no exterior com vínculo a exportações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3027"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.027
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25438"
+id: "bcb:comunicado:25438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25438"
 titulo: "Comunicado Nº 25.438"
-data_publicacao: "2014-03-17"
+data: "2014-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação, em caráter extraordinário, da versão 4.02 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-17"
 ementa: "Comunica a publicação, em caráter extraordinário, da versão 4.02 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.438
 

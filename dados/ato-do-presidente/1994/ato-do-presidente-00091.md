@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-91"
+id: "bcb:ato-do-presidente:91"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "91"
 titulo: "ATO-PRESI N. 000091"
-data_publicacao: "1994-09-23"
+data: "1994-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da SATECAR AD- MINISTRACAO DE CONSORCIOS LTDA., CGC n. 30.259.279, com sede na cida- de do Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=91"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-23"
 ementa: "I - decretar a liquidacao extrajudicial da SATECAR AD- MINISTRACAO DE CONSORCIOS LTDA., CGC n. 30.259.279, com sede na cida- de do Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=91"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000091
 

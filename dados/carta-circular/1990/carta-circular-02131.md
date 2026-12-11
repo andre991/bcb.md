@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2131"
+id: "bcb:carta-circular:2131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2131"
 titulo: "Carta Circular Nº 2.131"
-data_publicacao: "1990-12-21"
+data: "1990-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Solicita dados estatísticos a respeito de Cadernetas de Poupança - SBPE e Rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-21"
 ementa: "Solicita dados estatísticos a respeito de Cadernetas de Poupança - SBPE e Rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.131
 

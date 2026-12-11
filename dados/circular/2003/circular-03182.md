@@ -1,15 +1,20 @@
 ---
-id: "circular-3182"
+id: "bcb:circular:3182"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3182"
 titulo: "Circular Nº 3.182"
-data_publicacao: "2003-03-06"
+data: "2003-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos de autorização para funcionamento, transferência de controle societário, reorganização societária e cancelamento da autorização para funcionamento de sociedade de crédito ao microempreendedor, bem como de instalação de posto de atendimento ao microempreendedor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3182"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-06"
 ementa: "Dispõe sobre os procedimentos de autorização para funcionamento, transferência de controle societário, reorganização societária e cancelamento da autorização para funcionamento de sociedade de crédito ao microempreendedor, bem como de instalação de posto de atendimento ao microempreendedor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3182"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.182
 

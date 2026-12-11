@@ -1,15 +1,20 @@
 ---
-id: "circular-2889"
+id: "bcb:circular:2889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2889"
 titulo: "Circular Nº 2.889"
-data_publicacao: "1999-05-20"
+data: "1999-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prestação, ao Banco Central do Brasil, de informações relativas a operações de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-20"
 ementa: "Dispõe sobre a prestação, ao Banco Central do Brasil, de informações relativas a operações de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.889
 

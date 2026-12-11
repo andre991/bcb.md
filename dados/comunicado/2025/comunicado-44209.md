@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44209"
+id: "bcb:comunicado:44209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44209"
 titulo: "Comunicado N° 44.209"
-data_publicacao: "2025-11-13"
+data: "2025-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 13 de dezembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-13"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 13 de dezembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.209
 

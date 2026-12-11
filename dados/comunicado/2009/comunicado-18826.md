@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18826"
+id: "bcb:comunicado:18826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18826"
 titulo: "COMUNICADO N. 018826"
-data_publicacao: "2009-08-20"
+data: "2009-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na ASB S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na ASB S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018826
 

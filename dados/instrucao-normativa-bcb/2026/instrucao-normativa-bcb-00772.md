@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-772"
+id: "bcb:instrucao-normativa-bcb:772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "772"
 titulo: "Instrução Normativa BCB N° 772"
-data_publicacao: "2026-09-03"
+data: "2026-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as tabelas padronizadas para fins da divulgação do Relatório de Riscos e Oportunidades Sociais, Ambientais e Climáticas – Relatório GRSAC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-03"
 ementa: "Estabelece as tabelas padronizadas para fins da divulgação do Relatório de Riscos e Oportunidades Sociais, Ambientais e Climáticas – Relatório GRSAC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 772
 

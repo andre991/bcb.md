@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3334"
+id: "bcb:carta-circular:3334"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3334"
 titulo: "Carta Circular Nº 3.334"
-data_publicacao: "2008-07-31"
+data: "2008-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a remessa das informações relativas a Depósitos de Poupança, Sistema Financeiro da Habitação - SFH, Financiamentos Imobiliários com Recursos do SBPE e Fundo de Compensação de Variações Salariais - FCVS, de que tratam as Circulares nº 2.466, de 1994, nº 2.649, de 1995, e nº 3.239, de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3334"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-31"
 ementa: "Divulga procedimentos para a remessa das informações relativas a Depósitos de Poupança, Sistema Financeiro da Habitação - SFH, Financiamentos Imobiliários com Recursos do SBPE e Fundo de Compensação de Variações Salariais - FCVS, de que tratam as Circulares nº 2.466, de 1994, nº 2.649, de 1995, e nº 3.239, de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3334"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.334
 

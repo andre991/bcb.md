@@ -1,15 +1,20 @@
 ---
-id: "circular-652"
+id: "bcb:circular:652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "652"
 titulo: "Circular Nº 652"
-data_publicacao: "1981-10-15"
+data: "1981-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "PROVARZEAS - PROGRAMA NACIONAL DE APROVEITAMENTO RACIONAL DE VARZEAS IRRIGAVEIS - NOVO REGULAMENTO DE CREDITO RURAL - NORMAS COMPLEMENTARES, CONTEMPLANDO CONDICOES DA CIARCULAR 614, DE 18/03/81 E OUTRAS IMPRESCINDIVEIS AO EXITO DO PROGRAMA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-10-15"
 ementa: "PROVARZEAS - PROGRAMA NACIONAL DE APROVEITAMENTO RACIONAL DE VARZEAS IRRIGAVEIS - NOVO REGULAMENTO DE CREDITO RURAL - NORMAS COMPLEMENTARES, CONTEMPLANDO CONDICOES DA CIARCULAR 614, DE 18/03/81 E OUTRAS IMPRESCINDIVEIS AO EXITO DO PROGRAMA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 652
 

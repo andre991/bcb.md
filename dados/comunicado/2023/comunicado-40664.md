@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40664"
+id: "bcb:comunicado:40664"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40664"
 titulo: "Comunicado N° 40.664"
-data_publicacao: "2023-09-13"
+data: "2023-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40664"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-13"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40664"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.664
 

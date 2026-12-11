@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30941"
+id: "bcb:comunicado:30941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30941"
 titulo: "Comunicado N° 30.941"
-data_publicacao: "2017-07-05"
+data: "2017-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Super Pagamentos e Administração de Meios Eletrônicos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-07-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Super Pagamentos e Administração de Meios Eletrônicos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.941
 

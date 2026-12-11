@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-4"
+id: "bcb:resolucao-bcb:4"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "4"
 titulo: "Resolução BCB N° 4"
-data_publicacao: "2020-08-12"
+data: "2020-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que dispõe sobre o mercado de câmbio e dá outras providências, para promover ajustes em prazos referentes a operações de importação e na prestação de informações sobre as movimentações em contas de depósito em reais de pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=4"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-12"
 ementa: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que dispõe sobre o mercado de câmbio e dá outras providências, para promover ajustes em prazos referentes a operações de importação e na prestação de informações sobre as movimentações em contas de depósito em reais de pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=4"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 4
 

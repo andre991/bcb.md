@@ -1,15 +1,20 @@
 ---
-id: "circular-3214"
+id: "bcb:circular:3214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3214"
 titulo: "Circular Nº 3.214"
-data_publicacao: "2003-12-11"
+data: "2003-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de documentos no âmbito do sistema Central de Risco de Crédito (SCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-11"
 ementa: "Dispõe sobre a remessa de documentos no âmbito do sistema Central de Risco de Crédito (SCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.214
 

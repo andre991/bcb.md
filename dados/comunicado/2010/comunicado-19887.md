@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19887"
+id: "bcb:comunicado:19887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19887"
 titulo: "COMUNICADO N. 019887"
-data_publicacao: "2010-07-05"
+data: "2010-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Crédito de Livre Admissão do Vale do Ivaí - SICREDI Vale do Ivaí PR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Crédito de Livre Admissão do Vale do Ivaí - SICREDI Vale do Ivaí PR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019887
 

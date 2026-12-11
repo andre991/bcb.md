@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20361"
+id: "bcb:comunicado:20361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20361"
 titulo: "COMUNICADO N. 020361"
-data_publicacao: "2010-12-02"
+data: "2010-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a atualização do Manual de Estatísticas de Crédito e de Arrendamento Mercantil, relativo ao documento 3050, de que trata a Carta-Circular nº 3.463, de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-02"
 ementa: "Comunica a atualização do Manual de Estatísticas de Crédito e de Arrendamento Mercantil, relativo ao documento 3050, de que trata a Carta-Circular nº 3.463, de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020361
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-239"
+id: "bcb:circular:239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "239"
 titulo: "Circular Nº 239"
-data_publicacao: "1974-11-19"
+data: "1974-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Institui contas na padronização da contabilidade dos estabelecimentos bancários, objetivando a implantação do sistema de compensação de cobrança registrada em bancos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-11-19"
 ementa: "Institui contas na padronização da contabilidade dos estabelecimentos bancários, objetivando a implantação do sistema de compensação de cobrança registrada em bancos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 239
 

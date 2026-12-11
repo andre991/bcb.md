@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30627"
+id: "bcb:comunicado:30627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30627"
 titulo: "Comunicado N° 30.627"
-data_publicacao: "2017-04-13"
+data: "2017-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 12 de abril de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-13"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 12 de abril de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.627
 

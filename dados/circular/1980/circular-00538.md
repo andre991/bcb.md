@@ -1,15 +1,20 @@
 ---
-id: "circular-538"
+id: "bcb:circular:538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "538"
 titulo: "Circular Nº 538"
-data_publicacao: "1980-05-28"
+data: "1980-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - SISTEMA DE ARRECADACAO - SUBSTITUICAO DOS ANEXOS A CIRCULAR 482, DE 18/12/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-28"
 ementa: "IMPOSTO DE EXPORTACAO - SISTEMA DE ARRECADACAO - SUBSTITUICAO DOS ANEXOS A CIRCULAR 482, DE 18/12/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 538
 

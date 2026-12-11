@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-359"
+id: "bcb:instrucao-normativa-bcb:359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "359"
 titulo: "Instrução Normativa BCB N° 359"
-data_publicacao: "2023-03-03"
+data: "2023-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 3.0 do Manual de Serviços Prestados pela Estrutura Responsável pela Governança do Open Finance."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-03"
 ementa: "Divulga a versão 3.0 do Manual de Serviços Prestados pela Estrutura Responsável pela Governança do Open Finance."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 359
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41615"
+id: "bcb:comunicado:41615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41615"
 titulo: "Comunicado N° 41.615"
-data_publicacao: "2024-05-14"
+data: "2024-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-14"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.615
 

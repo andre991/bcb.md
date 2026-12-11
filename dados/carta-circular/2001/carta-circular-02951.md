@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2951"
+id: "bcb:carta-circular:2951"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2951"
 titulo: "Carta Circular Nº 2.951"
-data_publicacao: "2001-01-12"
+data: "2001-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da contabilização de fiança bancária amparada pelo Programa de Recuperação Fiscal - REFIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2951"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-12"
 ementa: "Esclarece acerca da contabilização de fiança bancária amparada pelo Programa de Recuperação Fiscal - REFIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2951"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.951
 

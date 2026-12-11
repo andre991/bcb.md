@@ -1,15 +1,20 @@
 ---
-id: "circular-3054"
+id: "bcb:circular:3054"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3054"
 titulo: "Circular Nº 3.054"
-data_publicacao: "2001-08-09"
+data: "2001-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o fator de ponderação de risco constante da Tabela de Classificação dos Ativos do Regulamento Anexo IV à Resolução nº 2.099, de 1994."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3054"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-09"
 ementa: "Altera o fator de ponderação de risco constante da Tabela de Classificação dos Ativos do Regulamento Anexo IV à Resolução nº 2.099, de 1994."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3054"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.054
 

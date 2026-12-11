@@ -1,15 +1,20 @@
 ---
-id: "circular-115"
+id: "bcb:circular:115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "115"
 titulo: "Circular Nº 115"
-data_publicacao: "1968-04-09"
+data: "1968-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - IMPOSTO SOBRE OPERACOES FINANCEIRAS - ISENCAO NAS OPERACOES REALIZADAS POR INSTITUICOES FINANCEIRAS COM COOPERATIVAS DE PRODUTORES RURAIS, QUANDO SE REFIRAM A REFINANCIAMENTO AOS ASSOCIADOS DE VALOR ATE 50 VEZES O MAIOR SALARIO MINIMO VIGENTE NO PAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-04-09"
 ementa: "IOF - IMPOSTO SOBRE OPERACOES FINANCEIRAS - ISENCAO NAS OPERACOES REALIZADAS POR INSTITUICOES FINANCEIRAS COM COOPERATIVAS DE PRODUTORES RURAIS, QUANDO SE REFIRAM A REFINANCIAMENTO AOS ASSOCIADOS DE VALOR ATE 50 VEZES O MAIOR SALARIO MINIMO VIGENTE NO PAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 115
 

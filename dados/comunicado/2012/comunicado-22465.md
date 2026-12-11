@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22465"
+id: "bcb:comunicado:22465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22465"
 titulo: "Comunicado Nº 22.465"
-data_publicacao: "2012-05-15"
+data: "2012-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Crédito da Bahia Sicoob Central BA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Crédito da Bahia Sicoob Central BA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.465
 

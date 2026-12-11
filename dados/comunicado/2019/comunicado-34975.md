@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34975"
+id: "bcb:comunicado:34975"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34975"
 titulo: "Comunicado N° 34.975"
-data_publicacao: "2019-12-27"
+data: "2019-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento Valor Sustentável - Sicredi Valor Sustentável PR/SP"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34975"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento Valor Sustentável - Sicredi Valor Sustentável PR/SP"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34975"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.975
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26147"
+id: "bcb:comunicado:26147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26147"
 titulo: "Comunicado Nº 26.147"
-data_publicacao: "2014-07-16"
+data: "2014-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado de Santa Catarina S.A. - BADESC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado de Santa Catarina S.A. - BADESC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.147
 

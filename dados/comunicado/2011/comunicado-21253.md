@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21253"
+id: "bcb:comunicado:21253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21253"
 titulo: "COMUNICADO N. 021253"
-data_publicacao: "2011-07-11"
+data: "2011-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à aquisição do controle societário da Confidence Corretora de Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-11"
 ementa: "Divulga Declaração de Propósito relativa à aquisição do controle societário da Confidence Corretora de Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021253
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3732"
+id: "bcb:circular:3732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3732"
 titulo: "Circular Nº 3.732"
-data_publicacao: "2014-11-20"
+data: "2014-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.709, de 18 de julho de 2014, que altera normas sobre prazo para o registro de títulos e valores mobiliários e sobre a remessa de informações pelos sistemas de registro e de liquidação financeira, nos termos previstos na Resolução nº 3.272, de 24 de março de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-20"
 ementa: "Altera a Circular nº 3.709, de 18 de julho de 2014, que altera normas sobre prazo para o registro de títulos e valores mobiliários e sobre a remessa de informações pelos sistemas de registro e de liquidação financeira, nos termos previstos na Resolução nº 3.272, de 24 de março de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.732
 

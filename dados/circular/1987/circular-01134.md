@@ -1,15 +1,20 @@
 ---
-id: "circular-1134"
+id: "bcb:circular:1134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1134"
 titulo: "Circular Nº 1.134"
-data_publicacao: "1987-02-26"
+data: "1987-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "DEFINICAO DO CRITERIO DE ATUALIZACAO DO VALOR NOMINAL DA OBRIGACAO DO TESOURO NACIONAL - OTN, A PARTIR DE 01.03.87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-02-26"
 ementa: "DEFINICAO DO CRITERIO DE ATUALIZACAO DO VALOR NOMINAL DA OBRIGACAO DO TESOURO NACIONAL - OTN, A PARTIR DE 01.03.87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.134
 

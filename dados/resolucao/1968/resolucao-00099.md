@@ -1,15 +1,20 @@
 ---
-id: "resolucao-99"
+id: "bcb:resolucao:99"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "99"
 titulo: "Resolução Nº 99"
-data_publicacao: "1968-09-19"
+data: "1968-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "COOPERATIVAS DE CREDITO RURAL - AUTORIZACAO PARA FUNCIONAMENTO - REGULAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=99"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-09-19"
 ementa: "COOPERATIVAS DE CREDITO RURAL - AUTORIZACAO PARA FUNCIONAMENTO - REGULAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=99"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 99
 

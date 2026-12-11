@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36136"
+id: "bcb:comunicado:36136"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36136"
 titulo: "Comunicado N° 36.136"
-data_publicacao: "2020-09-02"
+data: "2020-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36136"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-02"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36136"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.136
 

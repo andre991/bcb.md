@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44966"
+id: "bcb:comunicado:44966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44966"
 titulo: "Comunicado N° 44.966"
-data_publicacao: "2026-03-25"
+data: "2026-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 4 de setembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-25"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 4 de setembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.966
 

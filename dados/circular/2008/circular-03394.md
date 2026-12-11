@@ -1,15 +1,20 @@
 ---
-id: "circular-3394"
+id: "bcb:circular:3394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3394"
 titulo: "Circular Nº 3.394"
-data_publicacao: "2008-07-09"
+data: "2008-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa ao Banco Central do Brasil de informações relativas a operações de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-09"
 ementa: "Dispõe sobre a remessa ao Banco Central do Brasil de informações relativas a operações de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.394
 

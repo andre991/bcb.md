@@ -1,15 +1,20 @@
 ---
-id: "circular-2729"
+id: "bcb:circular:2729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2729"
 titulo: "Circular Nº 2.729"
-data_publicacao: "1996-12-04"
+data: "1996-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Capítulo 5 Título 7 Posição Especial do Regulamento de Câmbio de Exportação, divulgado pela Circular nº 2.231, de 25.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-04"
 ementa: "Altera o Capítulo 5 Título 7 Posição Especial do Regulamento de Câmbio de Exportação, divulgado pela Circular nº 2.231, de 25.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.729
 

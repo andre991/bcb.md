@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22194"
+id: "bcb:comunicado:22194"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22194"
 titulo: "Comunicado Nº 22.194"
-data_publicacao: "2012-03-27"
+data: "2012-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário da Financeira Itaú CBD S.A., Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22194"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário da Financeira Itaú CBD S.A., Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22194"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.194
 

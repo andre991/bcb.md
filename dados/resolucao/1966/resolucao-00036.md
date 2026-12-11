@@ -1,15 +1,20 @@
 ---
-id: "resolucao-36"
+id: "bcb:resolucao:36"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "36"
 titulo: "Resolução Nº 36"
-data_publicacao: "1966-09-17"
+data: "1966-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMAS FINANCEIRO E BANCARIO - COMPORTAMENTO DAS EMPRESAS - ESCALONAMENTO DOS DEPOSITOS COMPULSORIOS A ORDEM DO BANCO CENTRAL EM 03 ETAPAS, A FIM DE ALIVIAR SUA REPOSICAO - NOTA A IMPRENSA SOBRE O PROPOSITO DE MELHORAR A LIQUIDEZ GERAL DA ECONOMIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=36"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-09-17"
 ementa: "SISTEMAS FINANCEIRO E BANCARIO - COMPORTAMENTO DAS EMPRESAS - ESCALONAMENTO DOS DEPOSITOS COMPULSORIOS A ORDEM DO BANCO CENTRAL EM 03 ETAPAS, A FIM DE ALIVIAR SUA REPOSICAO - NOTA A IMPRENSA SOBRE O PROPOSITO DE MELHORAR A LIQUIDEZ GERAL DA ECONOMIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=36"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 36
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-58"
+id: "bcb:resolucao:58"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "58"
 titulo: "Resolução Nº 58"
-data_publicacao: "1967-06-02"
+data: "1967-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSA DA EMISSAO DE GUIA DE EMBARQUE NAS EXPORTACOES NEGOCIADAS EM CRUZEIROS DE PRODUTOS NAO INCLUIDOS NAS LISTAS ANEXAS A RESOLUCAO 12, DE 16/03/67, DO CONCEX, DESTINADAS AO PARAGUAI, ATRAVES DE FOZ DO IGUACU (PR), PONTA PORA (MT), E BELA VISTA (MT) - ZONAS DE FRONTEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=58"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-06-02"
 ementa: "DISPENSA DA EMISSAO DE GUIA DE EMBARQUE NAS EXPORTACOES NEGOCIADAS EM CRUZEIROS DE PRODUTOS NAO INCLUIDOS NAS LISTAS ANEXAS A RESOLUCAO 12, DE 16/03/67, DO CONCEX, DESTINADAS AO PARAGUAI, ATRAVES DE FOZ DO IGUACU (PR), PONTA PORA (MT), E BELA VISTA (MT) - ZONAS DE FRONTEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=58"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 58
 

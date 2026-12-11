@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2517"
+id: "bcb:carta-circular:2517"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2517"
 titulo: "Carta Circular Nº 2.517"
-data_publicacao: "1994-12-15"
+data: "1994-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Operações de consórcios - institui novo modelo a ser preenchido em substituição ao anexo a Carta-Circular 2.433, de 10/01/94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2517"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-15"
 ementa: "Operações de consórcios - institui novo modelo a ser preenchido em substituição ao anexo a Carta-Circular 2.433, de 10/01/94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2517"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.517
 

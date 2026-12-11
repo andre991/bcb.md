@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43584"
+id: "bcb:comunicado:43584"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43584"
 titulo: "Comunicado N° 43.584"
-data_publicacao: "2025-07-30"
+data: "2025-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Wirecard Brazil Instituição de Pagamento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43584"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-30"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Wirecard Brazil Instituição de Pagamento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43584"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.584
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31255"
+id: "bcb:comunicado:31255"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31255"
 titulo: "Comunicado N° 31.255"
-data_publicacao: "2017-10-03"
+data: "2017-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Amapá S.A. - AFAP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31255"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Amapá S.A. - AFAP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31255"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.255
 

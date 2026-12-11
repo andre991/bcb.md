@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2238"
+id: "bcb:carta-circular:2238"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2238"
 titulo: "Carta Circular Nº 2.238"
-data_publicacao: "1991-12-10"
+data: "1991-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - DIVULGA ALTERACAO NO VALOR LIMITE DOS CHEQUES TROCADOS NAS SESSOES ESPECIFICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2238"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-10"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - DIVULGA ALTERACAO NO VALOR LIMITE DOS CHEQUES TROCADOS NAS SESSOES ESPECIFICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2238"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.238
 

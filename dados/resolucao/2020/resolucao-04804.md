@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4804"
+id: "bcb:resolucao:4804"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4804"
 titulo: "Resolução N° 4.804"
-data_publicacao: "2020-04-23"
+data: "2020-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.687, de 25 de setembro de 2018, que estabelece normas aplicáveis às operações de equalização de taxas de juros do Programa de Financiamento às Exportações (Proex)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4804"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-23"
 ementa: "Altera a Resolução nº 4.687, de 25 de setembro de 2018, que estabelece normas aplicáveis às operações de equalização de taxas de juros do Programa de Financiamento às Exportações (Proex)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4804"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.804
 

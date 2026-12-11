@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14354"
+id: "bcb:comunicado:14354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14354"
 titulo: "COMUNICADO N. 014354"
-data_publicacao: "2006-04-04"
+data: "2006-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda de títulos com compromisso de revenda assumido pelas instituições credenciadas a operar com o Demab."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-04"
 ementa: "Divulga oferta de venda de títulos com compromisso de revenda assumido pelas instituições credenciadas a operar com o Demab."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014354
 

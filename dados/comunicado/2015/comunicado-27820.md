@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27820"
+id: "bcb:comunicado:27820"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27820"
 titulo: "Comunicado Nº 27.820"
-data_publicacao: "2015-05-08"
+data: "2015-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Guilton S.A. - Crédito, Financiamento e Investimento, em consonância com o disposto no inciso II do artigo 21 do Regulamento Anexo I à Resolução nº 4.122, de 2 de agosto de 2012 e no artigo 21, §1º, inciso I do referido Regulamento Anexo I."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27820"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-08"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Guilton S.A. - Crédito, Financiamento e Investimento, em consonância com o disposto no inciso II do artigo 21 do Regulamento Anexo I à Resolução nº 4.122, de 2 de agosto de 2012 e no artigo 21, §1º, inciso I do referido Regulamento Anexo I."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27820"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.820
 

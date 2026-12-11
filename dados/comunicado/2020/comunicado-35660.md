@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35660"
+id: "bcb:comunicado:35660"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35660"
 titulo: "Comunicado N° 35.660"
-data_publicacao: "2020-05-12"
+data: "2020-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35660"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-12"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35660"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.660
 

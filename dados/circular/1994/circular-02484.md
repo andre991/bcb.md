@@ -1,15 +1,20 @@
 ---
-id: "circular-2484"
+id: "bcb:circular:2484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2484"
 titulo: "Circular Nº 2.484"
-data_publicacao: "1994-09-21"
+data: "1994-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE PRORROGACÃO DO PRAZO ESTABELECIDO PARA RENEGOCIAÇÃO DAS DÍVIDAS OBJETO DA RESOLUÇÃO Nº 2.080, DE 22.06.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-21"
 ementa: "DISPÕE SOBRE PRORROGACÃO DO PRAZO ESTABELECIDO PARA RENEGOCIAÇÃO DAS DÍVIDAS OBJETO DA RESOLUÇÃO Nº 2.080, DE 22.06.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.484
 

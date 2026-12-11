@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5276"
+id: "bcb:resolucao-cmn:5276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5276"
 titulo: "Resolução CMN N° 5.276"
-data_publicacao: "2025-12-18"
+data: "2025-12-18"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.247, de 19 de setembro de 2025, que cria linha de crédito rural com recursos de fontes supervisionadas pelo Ministério da Fazenda ou livres das instituições financeiras para liquidar ou amortizar operações de crédito rural e de Cédula de Produto Rural – CPR de produtores rurais cujas atividades foram prejudicadas por eventos adversos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-18"
 ementa: "Altera a Resolução CMN nº 5.247, de 19 de setembro de 2025, que cria linha de crédito rural com recursos de fontes supervisionadas pelo Ministério da Fazenda ou livres das instituições financeiras para liquidar ou amortizar operações de crédito rural e de Cédula de Produto Rural – CPR de produtores rurais cujas atividades foram prejudicadas por eventos adversos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.276
 

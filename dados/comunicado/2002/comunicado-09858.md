@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9858"
+id: "bcb:comunicado:9858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9858"
 titulo: "COMUNICADO N. 009858"
-data_publicacao: "2002-08-06"
+data: "2002-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores solicitação da Agência Nacional de Saúde Suplementar, referente ao levantamento da indisponibilidade de bens de administradores da SIAM - Serviços à Indústria de Assistência Médica S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-06"
 ementa: "Transmite às instituições financeiras e bolsas de valores solicitação da Agência Nacional de Saúde Suplementar, referente ao levantamento da indisponibilidade de bens de administradores da SIAM - Serviços à Indústria de Assistência Médica S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009858
 

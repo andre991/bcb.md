@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2953"
+id: "bcb:resolucao:2953"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2953"
 titulo: "Resolução Nº 2.953"
-data_publicacao: "2002-04-25"
+data: "2002-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas relativas à abertura, manutenção e movimentação de contas de depósitos e dispõe sobre a contratação de correspondentes no País por parte de instituições financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2953"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-25"
 ementa: "Altera normas relativas à abertura, manutenção e movimentação de contas de depósitos e dispõe sobre a contratação de correspondentes no País por parte de instituições financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2953"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.953
 

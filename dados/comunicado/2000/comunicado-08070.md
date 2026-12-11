@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8070"
+id: "bcb:comunicado:8070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8070"
 titulo: "COMUNICADO N. 008070"
-data_publicacao: "2000-12-12"
+data: "2000-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco do Estado de Sao Paulo S.A. _ Banespa"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-12"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco do Estado de Sao Paulo S.A. _ Banespa"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008070
 

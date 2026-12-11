@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45561"
+id: "bcb:comunicado:45561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45561"
 titulo: "Comunicado N° 45.561"
-data_publicacao: "2026-07-14"
+data: "2026-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-14"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.561
 

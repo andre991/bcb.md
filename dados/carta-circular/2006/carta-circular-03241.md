@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3241"
+id: "bcb:carta-circular:3241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3241"
 titulo: "Carta Circular Nº 3.241"
-data_publicacao: "2006-09-13"
+data: "2006-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o registro contábil de operações sujeitas à atualização com base em cotação de moeda estrangeira não divulgada pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-13"
 ementa: "Esclarece sobre o registro contábil de operações sujeitas à atualização com base em cotação de moeda estrangeira não divulgada pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.241
 

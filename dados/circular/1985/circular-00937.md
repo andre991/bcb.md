@@ -1,15 +1,20 @@
 ---
-id: "circular-937"
+id: "bcb:circular:937"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "937"
 titulo: "Circular Nº 937"
-data_publicacao: "1985-06-20"
+data: "1985-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS SOBRE DEPOSITOS A PRAZO - RECOLHIMENTOS COMPULSORIOS REALIZADOS COM ORTN COM CLAUSULA DE OPCAO DE RESGATE PELA VARIACAO CAMBIAL, SERAO RECEBIDAS EXCLUSIVAMENTE PELO VALOR NOMINAL CAMBIAL NO 15 DIA UTIL DO MES - REVOGA A CIRCULAR 940, DE 28/06/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=937"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-20"
 ementa: "DEPOSITOS COMPULSORIOS SOBRE DEPOSITOS A PRAZO - RECOLHIMENTOS COMPULSORIOS REALIZADOS COM ORTN COM CLAUSULA DE OPCAO DE RESGATE PELA VARIACAO CAMBIAL, SERAO RECEBIDAS EXCLUSIVAMENTE PELO VALOR NOMINAL CAMBIAL NO 15 DIA UTIL DO MES - REVOGA A CIRCULAR 940, DE 28/06/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=937"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 937
 

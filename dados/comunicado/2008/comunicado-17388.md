@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17388"
+id: "bcb:comunicado:17388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17388"
 titulo: "COMUNICADO N. 017388"
-data_publicacao: "2008-09-15"
+data: "2008-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Quero-Quero Financiadora S/A - Crédito, Financiamento e Investimentos"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Quero-Quero Financiadora S/A - Crédito, Financiamento e Investimentos"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017388
 

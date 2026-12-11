@@ -1,15 +1,20 @@
 ---
-id: "circular-2226"
+id: "bcb:circular:2226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2226"
 titulo: "Circular Nº 2.226"
-data_publicacao: "1992-09-09"
+data: "1992-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90. INSTITUI RITO SUMÁRIO PARA APROVAÇÃO DE PROCESSOS DE AUMENTO DE CAPITAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-09"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90. INSTITUI RITO SUMÁRIO PARA APROVAÇÃO DE PROCESSOS DE AUMENTO DE CAPITAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.226
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-150"
+id: "bcb:resolucao:150"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "150"
 titulo: "Resolução Nº 150"
-data_publicacao: "1970-07-22"
+data: "1970-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS SOBRE A EMISSAO, COLOCACAO E RESGATE DAS LETRAS DO TESOURO NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=150"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-07-22"
 ementa: "BAIXA NORMAS SOBRE A EMISSAO, COLOCACAO E RESGATE DAS LETRAS DO TESOURO NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=150"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 150
 

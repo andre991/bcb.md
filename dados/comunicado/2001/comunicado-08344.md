@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8344"
+id: "bcb:comunicado:8344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8344"
 titulo: "COMUNICADO N. 008344"
-data_publicacao: "2001-04-06"
+data: "2001-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA DADOS DAS RESERVAS INTERNACIONAIS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-06"
 ementa: "DIVULGA DADOS DAS RESERVAS INTERNACIONAIS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008344
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28729"
+id: "bcb:comunicado:28729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28729"
 titulo: "Comunicado N° 28.729"
-data_publicacao: "2015-11-13"
+data: "2015-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre situações em que a comunicação de perdas motivada por evento ocorrido durante o período de colheita pode ser considerada como não intempestiva."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-13"
 ementa: "Esclarece sobre situações em que a comunicação de perdas motivada por evento ocorrido durante o período de colheita pode ser considerada como não intempestiva."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.729
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45541"
+id: "bcb:comunicado:45541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45541"
 titulo: "Comunicado N° 45.541"
-data_publicacao: "2026-07-10"
+data: "2026-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador de Distribuidora de Títulos e Valores Mobiliários, conforme consta do pedido de autorização para funcionamento de 2 de setembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-10"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador de Distribuidora de Títulos e Valores Mobiliários, conforme consta do pedido de autorização para funcionamento de 2 de setembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.541
 

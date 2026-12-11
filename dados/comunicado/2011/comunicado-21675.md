@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21675"
+id: "bcb:comunicado:21675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21675"
 titulo: "COMUNICADO N. 021675"
-data_publicacao: "2011-11-09"
+data: "2011-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Administradora de Consórcio Sicoob Paraná Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Administradora de Consórcio Sicoob Paraná Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021675
 

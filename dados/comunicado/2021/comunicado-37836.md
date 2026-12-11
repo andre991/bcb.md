@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37836"
+id: "bcb:comunicado:37836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37836"
 titulo: "Comunicado N° 37.836"
-data_publicacao: "2021-10-20"
+data: "2021-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-20"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.836
 

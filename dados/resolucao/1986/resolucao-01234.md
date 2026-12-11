@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1234"
+id: "bcb:resolucao:1234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1234"
 titulo: "Resolução Nº 1.234"
-data_publicacao: "1986-12-30"
+data: "1986-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO NAS ALIQUOTAS INCIDENTES NAS OPERACOES COM INDICES REPRESENTATIVOS DE CARTEIRA DE ACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-30"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO NAS ALIQUOTAS INCIDENTES NAS OPERACOES COM INDICES REPRESENTATIVOS DE CARTEIRA DE ACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.234
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44225"
+id: "bcb:comunicado:44225"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44225"
 titulo: "Comunicado N° 44.225"
-data_publicacao: "2025-11-17"
+data: "2025-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44225"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-17"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44225"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.225
 

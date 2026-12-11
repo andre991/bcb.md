@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3437"
+id: "bcb:carta-circular:3437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3437"
 titulo: "Carta Circular Nº 3.437"
-data_publicacao: "2010-03-19"
+data: "2010-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados na emissão e liquidação de ordem de transferência de fundos agendada no Sistema de Transferência de Reservas - STR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-19"
 ementa: "Divulga procedimentos a serem observados na emissão e liquidação de ordem de transferência de fundos agendada no Sistema de Transferência de Reservas - STR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.437
 

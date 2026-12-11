@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23652"
+id: "bcb:comunicado:23652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23652"
 titulo: "Comunicado Nº 23.652"
-data_publicacao: "2013-03-25"
+data: "2013-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Terceiro Planalto do Paraná - Sicredi Terceiro Planalto"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Terceiro Planalto do Paraná - Sicredi Terceiro Planalto"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.652
 

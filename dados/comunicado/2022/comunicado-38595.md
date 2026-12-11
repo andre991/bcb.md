@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38595"
+id: "bcb:comunicado:38595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38595"
 titulo: "Comunicado N° 38.595"
-data_publicacao: "2022-04-29"
+data: "2022-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-29"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.595
 

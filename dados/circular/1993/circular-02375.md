@@ -1,15 +1,20 @@
 ---
-id: "circular-2375"
+id: "bcb:circular:2375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2375"
 titulo: "Circular Nº 2.375"
-data_publicacao: "1993-10-21"
+data: "1993-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Mercado de Câmbio de Taxas Flutuantes Operações com ouro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-21"
 ementa: "Mercado de Câmbio de Taxas Flutuantes Operações com ouro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.375
 

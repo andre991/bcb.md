@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4562"
+id: "bcb:comunicado:4562"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4562"
 titulo: "COMUNICADO N. 004562"
-data_publicacao: "1995-04-27"
+data: "1995-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 26 de abril de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4562"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-27"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 26 de abril de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4562"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004562
 

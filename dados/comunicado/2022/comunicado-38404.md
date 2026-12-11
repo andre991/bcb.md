@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38404"
+id: "bcb:comunicado:38404"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38404"
 titulo: "Comunicado N° 38.404"
-data_publicacao: "2022-03-07"
+data: "2022-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38404"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-07"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38404"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.404
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2300"
+id: "bcb:comunicado:2300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2300"
 titulo: "COMUNICADO N. 002300"
-data_publicacao: "1991-02-04"
+data: "1991-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O VALOR A SER UTILIZADO EM SUBSTITUICAO AO VALOR REFERENCIAL DE FINANCIAMENTO - VRF."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-04"
 ementa: "DIVULGA O VALOR A SER UTILIZADO EM SUBSTITUICAO AO VALOR REFERENCIAL DE FINANCIAMENTO - VRF."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002300
 

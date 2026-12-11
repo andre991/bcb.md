@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25578"
+id: "bcb:comunicado:25578"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25578"
 titulo: "Comunicado Nº 25.578"
-data_publicacao: "2014-04-07"
+data: "2014-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 04 de abril de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25578"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-07"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 04 de abril de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25578"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.578
 

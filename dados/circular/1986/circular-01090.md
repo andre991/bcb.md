@@ -1,15 +1,20 @@
 ---
-id: "circular-1090"
+id: "bcb:circular:1090"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1090"
 titulo: "Circular Nº 1.090"
-data_publicacao: "1986-11-13"
+data: "1986-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "CARTEIRA DE CAMBIO - NORMAS CONTABEIS (COCAM) - REFORMULACAO DO DOCUMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1090"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-13"
 ementa: "CARTEIRA DE CAMBIO - NORMAS CONTABEIS (COCAM) - REFORMULACAO DO DOCUMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1090"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.090
 

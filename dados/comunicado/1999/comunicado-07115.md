@@ -1,14 +1,18 @@
 ---
-id: "comunicado-7115"
+id: "bcb:comunicado:7115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7115"
 titulo: "COMUNICADO N. 007115"
-data_publicacao: "1999-12-06"
+data: "1999-12-06"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-06"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007115
 

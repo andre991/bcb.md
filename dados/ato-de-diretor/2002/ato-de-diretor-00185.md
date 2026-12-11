@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-185"
+id: "bcb:ato-de-diretor:185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "185"
 titulo: "ATO-DE-DIRETOR N. 000185"
-data_publicacao: "2002-01-15"
+data: "2002-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa ADMINISTRADORA DE CONSÓRCIOS VARASCHIN S/C LTDA. - Em liquidação extrajudicial - (CNPJ 78.243.441/0001-01), com sede em Pato Branco (PR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-15"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa ADMINISTRADORA DE CONSÓRCIOS VARASCHIN S/C LTDA. - Em liquidação extrajudicial - (CNPJ 78.243.441/0001-01), com sede em Pato Branco (PR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000185
 

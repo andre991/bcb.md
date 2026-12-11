@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2313"
+id: "bcb:resolucao:2313"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2313"
 titulo: "Resolução Nº 2.313"
-data_publicacao: "1996-09-11"
+data: "1996-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de Empréstimo do Governo Federal Sem Opção de Venda (EGF/SOV) para produtos das safras 1995/1996, 1996 e 1996/1997."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2313"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-11"
 ementa: "Dispõe sobre concessão de Empréstimo do Governo Federal Sem Opção de Venda (EGF/SOV) para produtos das safras 1995/1996, 1996 e 1996/1997."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2313"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.313
 

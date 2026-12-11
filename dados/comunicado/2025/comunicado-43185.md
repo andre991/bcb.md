@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43185"
+id: "bcb:comunicado:43185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43185"
 titulo: "Comunicado N° 43.185"
-data_publicacao: "2025-05-15"
+data: "2025-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em exercer o controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-15"
 ementa: "Divulga nome de pessoas com interesse em exercer o controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.185
 

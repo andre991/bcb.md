@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21488"
+id: "bcb:comunicado:21488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21488"
 titulo: "COMUNICADO N. 021488"
-data_publicacao: "2011-09-15"
+data: "2011-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação de liquidação extrajudicial da Motomax Administradora de Consórcios Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-15"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação de liquidação extrajudicial da Motomax Administradora de Consórcios Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021488
 

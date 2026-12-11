@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2694"
+id: "bcb:carta-circular:2694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2694"
 titulo: "Carta Circular Nº 2.694"
-data_publicacao: "1996-10-28"
+data: "1996-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca de disposicoes atinentes aos fundos mutuos de investimento regulamentados pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-28"
 ementa: "Esclarece acerca de disposicoes atinentes aos fundos mutuos de investimento regulamentados pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.694
 

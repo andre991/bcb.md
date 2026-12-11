@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-864"
+id: "bcb:ato-do-presidente:864"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "864"
 titulo: "ATO-PRESI N. 000864"
-data_publicacao: "1999-06-22"
+data: "1999-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da MARVEL ADMINISTRACAO DE CONSORCIOS S/C LTDA.(CGC n. 57.738.270/0001-11), com sede em Santos (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=864"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-22"
 ementa: "I - decretar a liquidacao extrajudicial da MARVEL ADMINISTRACAO DE CONSORCIOS S/C LTDA.(CGC n. 57.738.270/0001-11), com sede em Santos (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=864"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000864
 

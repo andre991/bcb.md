@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3211"
+id: "bcb:resolucao:3211"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3211"
 titulo: "Resolução Nº 3.211"
-data_publicacao: "2004-06-30"
+data: "2004-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas que dispõem sobre a abertura, manutenção e movimentação de contas especiais de depósitos à vista e de depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3211"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-30"
 ementa: "Altera e consolida as normas que dispõem sobre a abertura, manutenção e movimentação de contas especiais de depósitos à vista e de depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3211"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.211
 

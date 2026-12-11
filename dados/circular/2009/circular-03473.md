@@ -1,15 +1,20 @@
 ---
-id: "circular-3473"
+id: "bcb:circular:3473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3473"
 titulo: "Circular Nº 3.473"
-data_publicacao: "2009-10-23"
+data: "2009-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a permissão às instituições financeiras para participar das operações de subvenção econômica com vistas à implementação do Programa Minha Casa, Minha Vida (PMCMV) nos termos da Lei nº 11.977, de 7 de julho de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-23"
 ementa: "Dispõe sobre a permissão às instituições financeiras para participar das operações de subvenção econômica com vistas à implementação do Programa Minha Casa, Minha Vida (PMCMV) nos termos da Lei nº 11.977, de 7 de julho de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.473
 

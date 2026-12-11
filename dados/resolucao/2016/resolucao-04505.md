@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4505"
+id: "bcb:resolucao:4505"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4505"
 titulo: "Resolução N° 4.505"
-data_publicacao: "2016-07-21"
+data: "2016-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Acrescenta os §§ 3º e 4º ao art. 9º-V da Resolução nº 2.827, de 30 de março de 2001, autorizando a assunção de obrigações por entidades da Administração Pública."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4505"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-21"
 ementa: "Acrescenta os §§ 3º e 4º ao art. 9º-V da Resolução nº 2.827, de 30 de março de 2001, autorizando a assunção de obrigações por entidades da Administração Pública."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4505"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.505
 

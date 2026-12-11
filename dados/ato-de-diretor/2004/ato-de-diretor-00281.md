@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-281"
+id: "bcb:ato-de-diretor:281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "281"
 titulo: "ATO-DE-DIRETOR N. 000281"
-data_publicacao: "2004-08-16"
+data: "2004-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - Dispensar, a pedido, Jayme da Silva das funções de liquidante das empresas BANCO PONTUAL S.A. (CNPJ 06.702.112/0001-70) e PONTUAL LEASING S.A. ARRENDAMENTO MERCANTIL (CNPJ 68.271.295/0001- 74), todas em liquidação extrajudicial, com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-16"
 ementa: "I - Dispensar, a pedido, Jayme da Silva das funções de liquidante das empresas BANCO PONTUAL S.A. (CNPJ 06.702.112/0001-70) e PONTUAL LEASING S.A. ARRENDAMENTO MERCANTIL (CNPJ 68.271.295/0001- 74), todas em liquidação extrajudicial, com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000281
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8248"
+id: "bcb:comunicado:8248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8248"
 titulo: "COMUNICADO N. 008248"
-data_publicacao: "2001-03-06"
+data: "2001-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na CSC S.A. Credito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-06"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na CSC S.A. Credito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008248
 

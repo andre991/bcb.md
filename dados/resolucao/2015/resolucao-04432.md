@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4432"
+id: "bcb:resolucao:4432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4432"
 titulo: "Resolução Nº 4.432"
-data_publicacao: "2015-07-23"
+data: "2015-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa a taxa efetiva de juros do Fundo de Financiamento ao Estudante do Ensino Superior (FIES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-23"
 ementa: "Fixa a taxa efetiva de juros do Fundo de Financiamento ao Estudante do Ensino Superior (FIES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.432
 

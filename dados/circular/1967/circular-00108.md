@@ -1,15 +1,20 @@
 ---
-id: "circular-108"
+id: "bcb:circular:108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "108"
 titulo: "Circular Nº 108"
-data_publicacao: "1967-12-26"
+data: "1967-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "PADRONIZACAO DA CONTABILIDADE DOS ESTABELECIMENTOS BANCARIOS - PACEB - INSTITUICAO DE MODELO UNIFORME DE BALANCOS E BALANCETES ANALITICOS DOS ESTABELECIMENTOS BANCARIOS DISPENSANDO A REMESSA DA RELACAO DE ENQUADRAMENTO NAS FAIXAS DE PRIORIDADE. ESTABELECIMENTO DE NORMAS PARA REMESSA DE DOCUMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-12-26"
 ementa: "PADRONIZACAO DA CONTABILIDADE DOS ESTABELECIMENTOS BANCARIOS - PACEB - INSTITUICAO DE MODELO UNIFORME DE BALANCOS E BALANCETES ANALITICOS DOS ESTABELECIMENTOS BANCARIOS DISPENSANDO A REMESSA DA RELACAO DE ENQUADRAMENTO NAS FAIXAS DE PRIORIDADE. ESTABELECIMENTO DE NORMAS PARA REMESSA DE DOCUMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 108
 

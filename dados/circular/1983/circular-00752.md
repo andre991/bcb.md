@@ -1,15 +1,20 @@
 ---
-id: "circular-752"
+id: "bcb:circular:752"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "752"
 titulo: "Circular Nº 752"
-data_publicacao: "1983-01-03"
+data: "1983-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - CREDITO INDUSTRIAL. MNI 29 REVOGACAO DE DIVERSAS CIRCULARES E CARTAS-CIRCULARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=752"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-03"
 ementa: "CREDITO RURAL - CREDITO INDUSTRIAL. MNI 29 REVOGACAO DE DIVERSAS CIRCULARES E CARTAS-CIRCULARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=752"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 752
 

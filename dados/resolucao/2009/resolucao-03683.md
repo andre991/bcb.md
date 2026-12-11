@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3683"
+id: "bcb:resolucao:3683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3683"
 titulo: "Resolução Nº 3.683"
-data_publicacao: "2009-01-29"
+data: "2009-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 2º da Resolução nº 3.622, de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-29"
 ementa: "Altera o art. 2º da Resolução nº 3.622, de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.683
 

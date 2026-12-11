@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3944"
+id: "bcb:carta-circular:3944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3944"
 titulo: "Carta Circular N° 3.944"
-data_publicacao: "2019-04-09"
+data: "2019-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados na remessa do Relatório Geral das Atividades de Auditoria Cooperativa, de que trata a Circular nº 3.799, de 28 de junho de 2016."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-09"
 ementa: "Estabelece procedimentos a serem observados na remessa do Relatório Geral das Atividades de Auditoria Cooperativa, de que trata a Circular nº 3.799, de 28 de junho de 2016."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.944
 

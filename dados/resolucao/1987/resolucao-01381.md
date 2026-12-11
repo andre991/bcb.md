@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1381"
+id: "bcb:resolucao:1381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1381"
 titulo: "Resolução Nº 1.381"
-data_publicacao: "1987-08-27"
+data: "1987-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "OFND - OBRIGACAO DO FUNDO NACIONAL DE DESENVOLVIMENTO - EXCLUSAO DE TRIBUTACAO DE IMPOSTO DE RENDA SOBRE JUROS, COM BASE NO ARTIGO 43, DA LEI 7450, DE 23/12/85, ALTERADO PELO ARTIGO PRIMEIRO DO DECRETO-LEI 2287, DE 23/07/86 - ALTERACAO DA RESOLUCAO 1242, DE 30/12/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-27"
 ementa: "OFND - OBRIGACAO DO FUNDO NACIONAL DE DESENVOLVIMENTO - EXCLUSAO DE TRIBUTACAO DE IMPOSTO DE RENDA SOBRE JUROS, COM BASE NO ARTIGO 43, DA LEI 7450, DE 23/12/85, ALTERADO PELO ARTIGO PRIMEIRO DO DECRETO-LEI 2287, DE 23/07/86 - ALTERACAO DA RESOLUCAO 1242, DE 30/12/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.381
 

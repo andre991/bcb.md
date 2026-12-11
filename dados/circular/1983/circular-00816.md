@@ -1,15 +1,20 @@
 ---
-id: "circular-816"
+id: "bcb:circular:816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "816"
 titulo: "Circular Nº 816"
-data_publicacao: "1983-09-14"
+data: "1983-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE SEGUROS EM MOEDA ESTRANGEIRA REALIZADAS NO PAIS - REMESSAS PARA O EXTERIOR EM PAGAMENTO DE COMPROMISSOS BRASILEIROS. VALOR DAS VENDAS CELEBRADAS PELOS BANCOS AUTORIZADOS DEVERA SER OBJETO DE DEPOSITO NO BACEN NA DATA DE SUA LIQUIDACAO. NORMAS COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-09-14"
 ementa: "OPERACOES DE SEGUROS EM MOEDA ESTRANGEIRA REALIZADAS NO PAIS - REMESSAS PARA O EXTERIOR EM PAGAMENTO DE COMPROMISSOS BRASILEIROS. VALOR DAS VENDAS CELEBRADAS PELOS BANCOS AUTORIZADOS DEVERA SER OBJETO DE DEPOSITO NO BACEN NA DATA DE SUA LIQUIDACAO. NORMAS COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 816
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1217"
+id: "bcb:ato-do-presidente:1217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1217"
 titulo: "Ato-Presi Nº 1.217"
-data_publicacao: "2012-06-04"
+data: "2012-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta Regime de Administração Especial Temporária, pelo prazo de 180 (cento e oitenta) dias, no Banco Cruzeiro do Sul S.A. (CNPJ nº 62.136.254/0001-99), com sede em São Paulo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-04"
 ementa: "Decreta Regime de Administração Especial Temporária, pelo prazo de 180 (cento e oitenta) dias, no Banco Cruzeiro do Sul S.A. (CNPJ nº 62.136.254/0001-99), com sede em São Paulo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-Presi Nº 1.217
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-198"
+id: "bcb:instrucao-normativa-bcb:198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "198"
 titulo: "Instrução Normativa BCB N° 198"
-data_publicacao: "2021-12-09"
+data: "2021-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos necessários para habilitar o agente de saque a disponibilizar os produtos Pix Saque e Pix Troco, a serem observados por provedores de conta transacional e por facilitadores de serviço de saque."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-09"
 ementa: "Dispõe sobre os procedimentos necessários para habilitar o agente de saque a disponibilizar os produtos Pix Saque e Pix Troco, a serem observados por provedores de conta transacional e por facilitadores de serviço de saque."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 198
 

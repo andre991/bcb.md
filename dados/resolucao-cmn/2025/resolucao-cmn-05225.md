@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5225"
+id: "bcb:resolucao-cmn:5225"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5225"
 titulo: "Resolução CMN N° 5.225"
-data_publicacao: "2025-06-26"
+data: "2025-06-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a aplicação dos recursos do Fundo da Marinha Mercante – FMM."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5225"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-26"
 ementa: "Dispõe sobre a aplicação dos recursos do Fundo da Marinha Mercante – FMM."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5225"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.225
 

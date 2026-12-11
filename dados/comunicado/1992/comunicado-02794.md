@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2794"
+id: "bcb:comunicado:2794"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2794"
 titulo: "COMUNICADO N. 002794"
-data_publicacao: "1992-04-08"
+data: "1992-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS CON- FORME ABAIXO INDICADO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2794"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-08"
 ementa: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS CON- FORME ABAIXO INDICADO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2794"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002794
 

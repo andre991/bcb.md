@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2763"
+id: "bcb:resolucao:2763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2763"
 titulo: "Resolução Nº 2.763"
-data_publicacao: "2000-08-09"
+data: "2000-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre Certificados de Depósito de Valores Mobiliários (\"Brazilian Depositary Receipts\" - BDRs), com lastro em valores mobiliários de emissão de companhias abertas, ou assemelhadas, com sede no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-09"
 ementa: "Dispõe sobre Certificados de Depósito de Valores Mobiliários (\"Brazilian Depositary Receipts\" - BDRs), com lastro em valores mobiliários de emissão de companhias abertas, ou assemelhadas, com sede no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.763
 

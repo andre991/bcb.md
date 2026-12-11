@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21670"
+id: "bcb:comunicado:21670"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21670"
 titulo: "COMUNICADO N. 021670"
-data_publicacao: "2011-11-08"
+data: "2011-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição do Intesa Sanpaolo Brasil S.A. - Banco Múltiplo e de pretendente a cargo na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21670"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-08"
 ementa: "Divulga Declaração de Propósito relativa à constituição do Intesa Sanpaolo Brasil S.A. - Banco Múltiplo e de pretendente a cargo na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21670"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021670
 

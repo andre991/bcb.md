@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-859"
+id: "bcb:ato-do-presidente:859"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "859"
 titulo: "ATO-PRESI N. 000859"
-data_publicacao: "1999-06-02"
+data: "1999-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da CAMPANHOLI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 82.668.781/0001-51), com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=859"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-02"
 ementa: "I - decretar a liquidacao extrajudicial da CAMPANHOLI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 82.668.781/0001-51), com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=859"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000859
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12893"
+id: "bcb:comunicado:12893"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12893"
 titulo: "COMUNICADO N. 012893"
-data_publicacao: "2005-01-18"
+data: "2005-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda ao Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12893"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-18"
 ementa: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda ao Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12893"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012893
 

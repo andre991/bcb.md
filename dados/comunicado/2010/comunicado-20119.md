@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20119"
+id: "bcb:comunicado:20119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20119"
 titulo: "COMUNICADO N. 020119"
-data_publicacao: "2010-09-09"
+data: "2010-09-09"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-09"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020119
 

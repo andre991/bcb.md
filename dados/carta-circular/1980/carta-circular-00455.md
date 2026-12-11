@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-455"
+id: "bcb:carta-circular:455"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "455"
 titulo: "Carta Circular Nº 455"
-data_publicacao: "1980-06-25"
+data: "1980-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=455"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-06-25"
 ementa: "ALTERA O MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=455"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 455
 

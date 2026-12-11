@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24459"
+id: "bcb:comunicado:24459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24459"
 titulo: "Comunicado Nº 24.459"
-data_publicacao: "2013-09-06"
+data: "2013-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex-administradores da Diferencial Corretora de Títulos e Valores Mobiliários S.A. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-06"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex-administradores da Diferencial Corretora de Títulos e Valores Mobiliários S.A. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.459
 

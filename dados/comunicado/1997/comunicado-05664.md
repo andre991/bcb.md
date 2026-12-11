@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5664"
+id: "bcb:comunicado:5664"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5664"
 titulo: "COMUNICADO N. 005664"
-data_publicacao: "1997-06-10"
+data: "1997-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 07, 08 e 09 de ju- nho de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5664"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-10"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 07, 08 e 09 de ju- nho de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5664"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005664
 

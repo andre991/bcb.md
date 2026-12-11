@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12675"
+id: "bcb:comunicado:12675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12675"
 titulo: "COMUNICADO N. 012675"
-data_publicacao: "2004-11-18"
+data: "2004-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores, em aditamento ao Comunicado n. 012664, de 13.11.2004, a incidência de indisponibilidade sobre os bens de empresa controladora do Banco Santos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-18"
 ementa: "Comunica às instituições financeiras e bolsas de valores, em aditamento ao Comunicado n. 012664, de 13.11.2004, a incidência de indisponibilidade sobre os bens de empresa controladora do Banco Santos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012675
 

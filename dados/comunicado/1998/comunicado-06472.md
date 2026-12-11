@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6472"
+id: "bcb:comunicado:6472"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6472"
 titulo: "COMUNICADO N. 006472"
-data_publicacao: "1998-11-17"
+data: "1998-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 14, 15 e 16 de novembro de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6472"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-17"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 14, 15 e 16 de novembro de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6472"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006472
 

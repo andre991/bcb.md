@@ -1,15 +1,20 @@
 ---
-id: "circular-3405"
+id: "bcb:circular:3405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3405"
 titulo: "Circular Nº 3.405"
-data_publicacao: "2008-09-24"
+data: "2008-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares nºs. 3.144, de 2002, e 3.375, de 2008, que tratam da exigibilidade adicional sobre depósitos e do recolhimento compulsório e encaixe obrigatório sobre recursos de depósitos interfinanceiros de sociedades de arrendamento mercantil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-24"
 ementa: "Altera as Circulares nºs. 3.144, de 2002, e 3.375, de 2008, que tratam da exigibilidade adicional sobre depósitos e do recolhimento compulsório e encaixe obrigatório sobre recursos de depósitos interfinanceiros de sociedades de arrendamento mercantil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.405
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1463"
+id: "bcb:circular:1463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1463"
 titulo: "Circular Nº 1.463"
-data_publicacao: "1989-03-22"
+data: "1989-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a correção monetária dos saldos devedores de crédito rural e agroindustrial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-22"
 ementa: "Dispõe sobre a correção monetária dos saldos devedores de crédito rural e agroindustrial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.463
 

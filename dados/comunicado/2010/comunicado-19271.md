@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19271"
+id: "bcb:comunicado:19271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19271"
 titulo: "COMUNICADO N. 019271"
-data_publicacao: "2010-01-15"
+data: "2010-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito dos Médicos, Profissionais da Saúde, Contabilistas, Professores e Empresários do Litoral e Norte Catarinense Ltda. - Unicred Litoral e Norte Catarinense."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito dos Médicos, Profissionais da Saúde, Contabilistas, Professores e Empresários do Litoral e Norte Catarinense Ltda. - Unicred Litoral e Norte Catarinense."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019271
 

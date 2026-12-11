@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31867"
+id: "bcb:comunicado:31867"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31867"
 titulo: "Comunicado N° 31.867"
-data_publicacao: "2018-04-09"
+data: "2018-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 4.11 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31867"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-09"
 ementa: "Comunica atualização na versão 4.11 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31867"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.867
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2945"
+id: "bcb:circular:2945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2945"
 titulo: "Circular Nº 2.945"
-data_publicacao: "1999-10-21"
+data: "1999-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Regulamento sobre Países com Disposições Cambiais Especiais e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-21"
 ementa: "Divulga o Regulamento sobre Países com Disposições Cambiais Especiais e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.945
 

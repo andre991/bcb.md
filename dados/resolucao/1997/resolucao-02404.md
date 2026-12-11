@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2404"
+id: "bcb:resolucao:2404"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2404"
 titulo: "Resolução Nº 2.404"
-data_publicacao: "1997-06-25"
+data: "1997-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa a transferência para Créditos em Atraso ou em Liquidação de créditos objeto de aquisição pela Caixa Econômica Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2404"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-25"
 ementa: "Dispensa a transferência para Créditos em Atraso ou em Liquidação de créditos objeto de aquisição pela Caixa Econômica Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2404"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.404
 

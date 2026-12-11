@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8158"
+id: "bcb:comunicado:8158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8158"
 titulo: "COMUNICADO N. 008158"
-data_publicacao: "2001-01-23"
+data: "2001-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Citibank S.A.; Citibank Corretora de Cambio, Titulos e Valores Mobiliarios S.A.; Citibank Distribuidora de Titulos e Valores Mobiliarios S.A.; Citibank Companhia Hipotecaria e Citibank Leasing S.A.- Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-23"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Citibank S.A.; Citibank Corretora de Cambio, Titulos e Valores Mobiliarios S.A.; Citibank Distribuidora de Titulos e Valores Mobiliarios S.A.; Citibank Companhia Hipotecaria e Citibank Leasing S.A.- Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008158
 

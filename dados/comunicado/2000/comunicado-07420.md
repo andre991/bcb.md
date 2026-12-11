@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7420"
+id: "bcb:comunicado:7420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7420"
 titulo: "COMUNICADO N. 007420"
-data_publicacao: "2000-04-04"
+data: "2000-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01, 02 e 03 de abril de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-04"
 ementa: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01, 02 e 03 de abril de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007420
 

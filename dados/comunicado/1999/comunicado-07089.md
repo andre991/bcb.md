@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7089"
+id: "bcb:comunicado:7089"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7089"
 titulo: "COMUNICADO N. 007089"
-data_publicacao: "1999-11-25"
+data: "1999-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Informa o funcionamento, em regime de plantao, das mesas de operacoes do De- partamento de Operacoes das Reservas In- ternacionais - DEPIN, no feriado distri- tal de 30.11.1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7089"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-25"
 ementa: "Informa o funcionamento, em regime de plantao, das mesas de operacoes do De- partamento de Operacoes das Reservas In- ternacionais - DEPIN, no feriado distri- tal de 30.11.1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7089"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007089
 

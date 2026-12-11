@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2843"
+id: "bcb:carta-circular:2843"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2843"
 titulo: "Carta Circular Nº 2.843"
-data_publicacao: "1999-03-25"
+data: "1999-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece percentuais aplicaveis a modalidade de equalizacao de taxas de juros no ambito do Programa de Financiamento as Exportacoes - PROEX."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2843"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-25"
 ementa: "Estabelece percentuais aplicaveis a modalidade de equalizacao de taxas de juros no ambito do Programa de Financiamento as Exportacoes - PROEX."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2843"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.843
 

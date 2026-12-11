@@ -1,15 +1,20 @@
 ---
-id: "resolucao-385"
+id: "bcb:resolucao:385"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "385"
 titulo: "Resolução Nº 385"
-data_publicacao: "1976-07-21"
+data: "1976-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS FISCAIS DE INVESTIMENTOS - DECRETO-LEI 157, DE 10/02/67 - PERCENTUAL MINIMO DE APLICACOES EM SOCIEDADES ANONIMAS DE CAPITAL ABERTO CONTROLADAS POR CAPITAIS PRIVADOS NACIONAIS - DIVERSIFICACAO - TAXAS MAXIMAS DE ADMINISTRACAO EM FUNCAO DO PATRIMONIO LIQUIDO DO FUNDO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=385"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-07-21"
 ementa: "FUNDOS FISCAIS DE INVESTIMENTOS - DECRETO-LEI 157, DE 10/02/67 - PERCENTUAL MINIMO DE APLICACOES EM SOCIEDADES ANONIMAS DE CAPITAL ABERTO CONTROLADAS POR CAPITAIS PRIVADOS NACIONAIS - DIVERSIFICACAO - TAXAS MAXIMAS DE ADMINISTRACAO EM FUNCAO DO PATRIMONIO LIQUIDO DO FUNDO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=385"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 385
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-219"
+id: "bcb:resolucao-bcb:219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "219"
 titulo: "Resolução BCB N° 219"
-data_publicacao: "2022-03-30"
+data: "2022-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os conceitos e os critérios contábeis aplicáveis a instrumentos financeiros, bem como para a designação e o reconhecimento das relações de proteção (contabilidade de hedge) pelas administradoras de consórcio e pelas instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-30"
 ementa: "Dispõe sobre os conceitos e os critérios contábeis aplicáveis a instrumentos financeiros, bem como para a designação e o reconhecimento das relações de proteção (contabilidade de hedge) pelas administradoras de consórcio e pelas instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 219
 

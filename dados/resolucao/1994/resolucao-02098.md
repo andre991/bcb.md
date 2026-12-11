@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2098"
+id: "bcb:resolucao:2098"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2098"
 titulo: "Resolução Nº 2.098"
-data_publicacao: "1994-07-27"
+data: "1994-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Central do Brasil a instituir linha de crédito de liquidez."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2098"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-27"
 ementa: "Autoriza o Banco Central do Brasil a instituir linha de crédito de liquidez."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2098"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.098
 

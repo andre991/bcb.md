@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34743"
+id: "bcb:comunicado:34743"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34743"
 titulo: "Comunicado N° 34.743"
-data_publicacao: "2019-11-25"
+data: "2019-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34743"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-25"
 ementa: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34743"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.743
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-185"
+id: "bcb:ato-do-presidente:185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "185"
 titulo: "ATO-PRESI N. 000185"
-data_publicacao: "1995-01-17"
+data: "1995-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liqui- dacao extrajudicial a que foi submetida, por Ato de 27.01.93, publi- cado no Diario Oficial da Uniao de 28.01.93, FBC DISTRIBUIDORA DE TI- TULOS E VALORES MOBILIARIOS LTDA., com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-17"
 ementa: "I - declarar cessada, a partir desta data, a liqui- dacao extrajudicial a que foi submetida, por Ato de 27.01.93, publi- cado no Diario Oficial da Uniao de 28.01.93, FBC DISTRIBUIDORA DE TI- TULOS E VALORES MOBILIARIOS LTDA., com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000185
 

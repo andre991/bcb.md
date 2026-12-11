@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-86"
+id: "bcb:ato-do-presidente:86"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "86"
 titulo: "ATO-PRESI N. 000086"
-data_publicacao: "1994-09-16"
+data: "1994-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da BRAS- BANCO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 69.249.449), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=86"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-16"
 ementa: "I - decretar a liquidacao extrajudicial da BRAS- BANCO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 69.249.449), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=86"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000086
 

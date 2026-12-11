@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45331"
+id: "bcb:comunicado:45331"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45331"
 titulo: "Comunicado N° 45.331"
-data_publicacao: "2026-06-02"
+data: "2026-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 30 e 31 de maio e 1 de junho de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45331"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-02"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 30 e 31 de maio e 1 de junho de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45331"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.331
 

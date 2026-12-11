@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3298"
+id: "bcb:resolucao:3298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3298"
 titulo: "Resolução Nº 3.298"
-data_publicacao: "2005-07-13"
+data: "2005-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições do \"Proagro Mais\", criado no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro), para a safra 2005/2006 e dispõe acerca de remanejamento das disponibilidades financeiras do Proagro Tradicional, para dar continuidade aos pagamentos relativos ao \"Proagro Mais\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-13"
 ementa: "Altera condições do \"Proagro Mais\", criado no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro), para a safra 2005/2006 e dispõe acerca de remanejamento das disponibilidades financeiras do Proagro Tradicional, para dar continuidade aos pagamentos relativos ao \"Proagro Mais\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.298
 

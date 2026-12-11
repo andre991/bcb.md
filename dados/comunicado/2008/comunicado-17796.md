@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17796"
+id: "bcb:comunicado:17796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17796"
 titulo: "COMUNICADO N. 017796"
-data_publicacao: "2008-12-12"
+data: "2008-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-12"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017796
 

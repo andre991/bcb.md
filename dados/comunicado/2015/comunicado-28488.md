@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28488"
+id: "bcb:comunicado:28488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28488"
 titulo: "Comunicado N° 28.488"
-data_publicacao: "2015-09-21"
+data: "2015-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica errata na versão 4.06 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-21"
 ementa: "Comunica errata na versão 4.06 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.488
 

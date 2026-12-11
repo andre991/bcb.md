@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4395"
+id: "bcb:resolucao:4395"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4395"
 titulo: "Resolução Nº 4.395"
-data_publicacao: "2014-12-30"
+data: "2014-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Define os encargos financeiros e o bônus de adimplência das operações realizadas com recursos dos Fundos Constitucionais de Financiamento de que trata o art. 1º da Lei nº 10.177, de 12 de janeiro de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4395"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-30"
 ementa: "Define os encargos financeiros e o bônus de adimplência das operações realizadas com recursos dos Fundos Constitucionais de Financiamento de que trata o art. 1º da Lei nº 10.177, de 12 de janeiro de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4395"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.395
 

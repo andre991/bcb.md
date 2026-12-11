@@ -1,15 +1,20 @@
 ---
-id: "circular-958"
+id: "bcb:circular:958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "958"
 titulo: "Circular Nº 958"
-data_publicacao: "1985-09-23"
+data: "1985-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "PROIBE A INSTALACAO DE MAIS DE UMA DEPENDENCIA TRANSITORIA (STANDS) INSTALADOS PELOS BANCOS EM FEIRAS, EXPOSICOES, CONGRESSOS E OUTROS CERTAMES DE NATUREZA SEMELHANTE, PARA A PRATICA DE RECEBIMENTO DE DEPOSITOS, PAGAMENTO DE CHEQUE, EMISSAO E LIQUIDACAO DE VALORES DE PAGAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-09-23"
 ementa: "PROIBE A INSTALACAO DE MAIS DE UMA DEPENDENCIA TRANSITORIA (STANDS) INSTALADOS PELOS BANCOS EM FEIRAS, EXPOSICOES, CONGRESSOS E OUTROS CERTAMES DE NATUREZA SEMELHANTE, PARA A PRATICA DE RECEBIMENTO DE DEPOSITOS, PAGAMENTO DE CHEQUE, EMISSAO E LIQUIDACAO DE VALORES DE PAGAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 958
 

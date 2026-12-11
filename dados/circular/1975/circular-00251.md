@@ -1,15 +1,20 @@
 ---
-id: "circular-251"
+id: "bcb:circular:251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "251"
 titulo: "Circular Nº 251"
-data_publicacao: "1975-05-05"
+data: "1975-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga prazo para a aplicação de isenção de encargos bancários nas operações de crédito rural para aquisição de insumos subsidiáveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-05-05"
 ementa: "Prorroga prazo para a aplicação de isenção de encargos bancários nas operações de crédito rural para aquisição de insumos subsidiáveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 251
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29466"
+id: "bcb:comunicado:29466"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29466"
 titulo: "Comunicado N° 29.466"
-data_publicacao: "2016-05-06"
+data: "2016-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento Do Rio Grande do Norte S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29466"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento Do Rio Grande do Norte S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29466"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.466
 

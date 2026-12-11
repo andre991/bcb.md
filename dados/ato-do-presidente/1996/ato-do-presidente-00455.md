@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-455"
+id: "bcb:ato-do-presidente:455"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "455"
 titulo: "ATO-PRESI N. 000455"
-data_publicacao: "1996-01-05"
+data: "1996-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. VANDERLEI MARTINS FRANCA das funcoes de liquidante da BRASICON BRASIL ADMINISTRADORA DE SISTE- MA CONSORCIO LTDA. (CGC n. 25.105.933/0001-74), em liquidacao extra- judicial e com sede em Goiania (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=455"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-05"
 ementa: "I - dispensar o Sr. VANDERLEI MARTINS FRANCA das funcoes de liquidante da BRASICON BRASIL ADMINISTRADORA DE SISTE- MA CONSORCIO LTDA. (CGC n. 25.105.933/0001-74), em liquidacao extra- judicial e com sede em Goiania (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=455"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000455
 

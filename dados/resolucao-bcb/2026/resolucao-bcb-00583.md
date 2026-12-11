@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-583"
+id: "bcb:resolucao-bcb:583"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "583"
 titulo: "Resolução BCB N° 583"
-data_publicacao: "2026-07-23"
+data: "2026-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Institui grupo de trabalho executivo para a organização, o acompanhamento e a execução do concurso público para os cargos de Auditor e Técnico da Carreira de Especialista do Banco Central do Brasil de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=583"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-23"
 ementa: "Institui grupo de trabalho executivo para a organização, o acompanhamento e a execução do concurso público para os cargos de Auditor e Técnico da Carreira de Especialista do Banco Central do Brasil de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=583"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 583
 

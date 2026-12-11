@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6147"
+id: "bcb:comunicado:6147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6147"
 titulo: "COMUNICADO N. 006147"
-data_publicacao: "1998-08-20"
+data: "1998-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores soli- citacao de autoridade judiciaria referente a ex-administradores do Banco Comercial de Sao Paulo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-20"
 ementa: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores soli- citacao de autoridade judiciaria referente a ex-administradores do Banco Comercial de Sao Paulo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006147
 

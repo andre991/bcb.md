@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35890"
+id: "bcb:comunicado:35890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35890"
 titulo: "Comunicado N° 35.890"
-data_publicacao: "2020-07-03"
+data: "2020-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-03"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.890
 

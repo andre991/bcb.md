@@ -1,15 +1,20 @@
 ---
-id: "resolucao-80"
+id: "bcb:resolucao:80"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "80"
 titulo: "Resolução Nº 80"
-data_publicacao: "1967-12-26"
+data: "1967-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO OU DESENVOLVIMENTO PRIVADOS E SOCIEDADES DE CREDITO, FINANCIAMENTO E MISTAS - LIMITACAO DE SUAS OPERACOES ATIVAS AOS NIVEIS DE 05/12/67, EXCETO AS OPERACOES BASEADAS NA RESOLUCAO 63, DE 21/08/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=80"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-12-26"
 ementa: "BANCOS DE INVESTIMENTO OU DESENVOLVIMENTO PRIVADOS E SOCIEDADES DE CREDITO, FINANCIAMENTO E MISTAS - LIMITACAO DE SUAS OPERACOES ATIVAS AOS NIVEIS DE 05/12/67, EXCETO AS OPERACOES BASEADAS NA RESOLUCAO 63, DE 21/08/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=80"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 80
 

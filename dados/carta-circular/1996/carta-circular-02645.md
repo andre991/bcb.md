@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2645"
+id: "bcb:carta-circular:2645"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2645"
 titulo: "Carta Circular Nº 2.645"
-data_publicacao: "1996-05-09"
+data: "1996-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito da incidencia da aliquota de adicional do PROAGRO, de que trata a Resolucao no 2.223, de 19.12.95, em operacoes de credito com recursos dos Fundos Constitucionais, sob a egide do Programa da Terra."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2645"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-09"
 ementa: "Esclarece a respeito da incidencia da aliquota de adicional do PROAGRO, de que trata a Resolucao no 2.223, de 19.12.95, em operacoes de credito com recursos dos Fundos Constitucionais, sob a egide do Programa da Terra."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2645"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.645
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2665"
+id: "bcb:circular:2665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2665"
 titulo: "Circular Nº 2.665"
-data_publicacao: "1996-02-16"
+data: "1996-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para apresentação das informações relativas ao Fundo de Compensação de Variações Salariais (FCVS) referente ao 4º trimestre de 1995."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-16"
 ementa: "Prorroga o prazo para apresentação das informações relativas ao Fundo de Compensação de Variações Salariais (FCVS) referente ao 4º trimestre de 1995."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.665
 

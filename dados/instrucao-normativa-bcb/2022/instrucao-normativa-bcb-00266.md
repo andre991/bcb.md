@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-266"
+id: "bcb:instrucao-normativa-bcb:266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "266"
 titulo: "Instrução Normativa BCB N° 266"
-data_publicacao: "2022-03-31"
+data: "2022-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os termos finais que incidam sobre dias não úteis para os convênios SML com o Banco Central da República Argentina (BCRA) e com o Banco Central do Uruguai (BCU)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-31"
 ementa: "Dispõe sobre os termos finais que incidam sobre dias não úteis para os convênios SML com o Banco Central da República Argentina (BCRA) e com o Banco Central do Uruguai (BCU)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 266
 

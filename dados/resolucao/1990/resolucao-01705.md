@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1705"
+id: "bcb:resolucao:1705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1705"
 titulo: "Resolução Nº 1.705"
-data_publicacao: "1990-05-09"
+data: "1990-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA FINANCIAMENTO DE LAVOURAS DE FEIJÃO IRRIGADO DA SAFRA DE 1990."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-09"
 ementa: "DIVULGA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA FINANCIAMENTO DE LAVOURAS DE FEIJÃO IRRIGADO DA SAFRA DE 1990."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.705
 

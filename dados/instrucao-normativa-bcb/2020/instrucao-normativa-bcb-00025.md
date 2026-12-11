@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-25"
+id: "bcb:instrucao-normativa-bcb:25"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "25"
 titulo: "Instrução Normativa BCB N° 25"
-data_publicacao: "2020-10-08"
+data: "2020-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de operações de pagamentos instantâneos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=25"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-08"
 ementa: "Cria rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de operações de pagamentos instantâneos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=25"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 25
 

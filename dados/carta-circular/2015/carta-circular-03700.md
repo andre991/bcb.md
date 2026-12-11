@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3700"
+id: "bcb:carta-circular:3700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3700"
 titulo: "Carta Circular Nº 3.700"
-data_publicacao: "2015-04-06"
+data: "2015-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de Preenchimento dos documentos de código 2061 e 2071 - Demonstrativo de Limites Operacionais (DLO), de que tratam as Circulares ns. 3.398, de 23 de julho de 2008, e 3.726, de 6 de novembro de 2014, e as Cartas Circulares ns. 3.663, de 27 de junho de 2014, e 3.681, de 24 de novembro de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-06"
 ementa: "Altera as Instruções de Preenchimento dos documentos de código 2061 e 2071 - Demonstrativo de Limites Operacionais (DLO), de que tratam as Circulares ns. 3.398, de 23 de julho de 2008, e 3.726, de 6 de novembro de 2014, e as Cartas Circulares ns. 3.663, de 27 de junho de 2014, e 3.681, de 24 de novembro de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.700
 

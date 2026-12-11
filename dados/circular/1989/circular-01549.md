@@ -1,15 +1,20 @@
 ---
-id: "circular-1549"
+id: "bcb:circular:1549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1549"
 titulo: "Circular Nº 1.549"
-data_publicacao: "1989-11-30"
+data: "1989-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a Resolução nº 1.669/1989, estabelecendo requisitos para a linha especial de assistência financeira de liquidez as instituições financeiras com carteira imobiliária ou autorizadas a operar com caderneta de poupança rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-11-30"
 ementa: "Regulamenta a Resolução nº 1.669/1989, estabelecendo requisitos para a linha especial de assistência financeira de liquidez as instituições financeiras com carteira imobiliária ou autorizadas a operar com caderneta de poupança rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.549
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39684"
+id: "bcb:comunicado:39684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39684"
 titulo: "Comunicado N° 39.684"
-data_publicacao: "2023-01-17"
+data: "2023-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 14, 15 e 16 de janeiro de 2023."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-17"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 14, 15 e 16 de janeiro de 2023."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.684
 

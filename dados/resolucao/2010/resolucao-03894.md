@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3894"
+id: "bcb:resolucao:3894"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3894"
 titulo: "Resolução Nº 3.894"
-data_publicacao: "2010-07-29"
+data: "2010-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Amplia o limite para concessão de garantia por empresas do setor de energia elétrica, no âmbito federal, estadual, municipal e distrital, à sociedade de propósito específico por elas constituída, limitada ao percentual de sua participação na referida sociedade, exclusivamente para realização de investimentos vinculados ao Programa de Geração e Transmissão de Energia Elétrica, no âmbito do Programa de Aceleração do Crescimento (PAC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3894"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-29"
 ementa: "Amplia o limite para concessão de garantia por empresas do setor de energia elétrica, no âmbito federal, estadual, municipal e distrital, à sociedade de propósito específico por elas constituída, limitada ao percentual de sua participação na referida sociedade, exclusivamente para realização de investimentos vinculados ao Programa de Geração e Transmissão de Energia Elétrica, no âmbito do Programa de Aceleração do Crescimento (PAC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3894"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.894
 

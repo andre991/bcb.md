@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10829"
+id: "bcb:comunicado:10829"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10829"
 titulo: "COMUNICADO N. 010829"
-data_publicacao: "2003-03-14"
+data: "2003-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco do Estado de São Paulo S.A. - Banespa"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10829"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-14"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco do Estado de São Paulo S.A. - Banespa"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10829"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010829
 

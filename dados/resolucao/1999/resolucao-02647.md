@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2647"
+id: "bcb:resolucao:2647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2647"
 titulo: "Resolução Nº 2.647"
-data_publicacao: "1999-09-22"
+data: "1999-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta dispositivos da Medida Provisória nº 1.865-4, de 1999, que trata do Fundo de Financiamento ao Estudante do Ensino Superior - FIES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-22"
 ementa: "Regulamenta dispositivos da Medida Provisória nº 1.865-4, de 1999, que trata do Fundo de Financiamento ao Estudante do Ensino Superior - FIES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.647
 

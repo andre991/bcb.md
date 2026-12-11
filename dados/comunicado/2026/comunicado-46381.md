@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46381"
+id: "bcb:comunicado:46381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46381"
 titulo: "Comunicado N° 46.381"
-data_publicacao: "2026-11-27"
+data: "2026-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-27"
 ementa: "Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.381
 

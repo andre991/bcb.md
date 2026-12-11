@@ -1,15 +1,20 @@
 ---
-id: "circular-1360"
+id: "bcb:circular:1360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1360"
 titulo: "Circular Nº 1.360"
-data_publicacao: "1988-09-30"
+data: "1988-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "UNIDADE PADRAO DE VALOR (UPC) - DIVULGACAO DO VALOR A VIGORAR DIVULGACAO DO VALOR DA UPC PARA O TRIMESTRE DE 01/10/88 A 31/12/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-09-30"
 ementa: "UNIDADE PADRAO DE VALOR (UPC) - DIVULGACAO DO VALOR A VIGORAR DIVULGACAO DO VALOR DA UPC PARA O TRIMESTRE DE 01/10/88 A 31/12/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.360
 

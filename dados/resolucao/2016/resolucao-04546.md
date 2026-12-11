@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4546"
+id: "bcb:resolucao:4546"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4546"
 titulo: "Resolução N° 4.546"
-data_publicacao: "2016-12-21"
+data: "2016-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o cumprimento, com operações de investimento rural, do subdirecionamento a taxas favorecidas da Letra de Crédito do Agronegócio (LCA), disciplinado na Seção 6-7 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4546"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-21"
 ementa: "Autoriza o cumprimento, com operações de investimento rural, do subdirecionamento a taxas favorecidas da Letra de Crédito do Agronegócio (LCA), disciplinado na Seção 6-7 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4546"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.546
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33412"
+id: "bcb:comunicado:33412"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33412"
 titulo: "Comunicado N° 33.412"
-data_publicacao: "2019-04-15"
+data: "2019-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Indusval S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33412"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Indusval S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33412"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.412
 

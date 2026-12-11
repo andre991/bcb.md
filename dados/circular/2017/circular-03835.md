@@ -1,15 +1,20 @@
 ---
-id: "circular-3835"
+id: "bcb:circular:3835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3835"
 titulo: "Circular N° 3.835"
-data_publicacao: "2017-06-14"
+data: "2017-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga as Circulares ns. 3.655, de 27 de março de 2013, e 3.755, de 28 de maio de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-14"
 ementa: "Revoga as Circulares ns. 3.655, de 27 de março de 2013, e 3.755, de 28 de maio de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.835
 

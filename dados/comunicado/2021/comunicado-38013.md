@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38013"
+id: "bcb:comunicado:38013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38013"
 titulo: "Comunicado N° 38.013"
-data_publicacao: "2021-12-07"
+data: "2021-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-07"
 ementa: "Divulga nomes de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.013
 

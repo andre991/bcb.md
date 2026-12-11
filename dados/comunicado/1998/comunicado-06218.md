@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6218"
+id: "bcb:comunicado:6218"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6218"
 titulo: "COMUNICADO N. 006218"
-data_publicacao: "1998-06-15"
+data: "1998-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 11 e 12 de junho de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6218"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-15"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 11 e 12 de junho de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6218"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006218
 

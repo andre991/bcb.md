@@ -1,15 +1,20 @@
 ---
-id: "circular-1767"
+id: "bcb:circular:1767"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1767"
 titulo: "Circular Nº 1.767"
-data_publicacao: "1990-07-02"
+data: "1990-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "TRANSFERENCIA DE TITULARIDADE ENTRE CONTAS INDIVIDUAIS OU ENTRE CONTAS CONJUNTAS MANTIDAS EM INSTITUICOES FINANCEIRAS DISTINTAS, CUJOS TITULARES SEJAM OS MESMOS - ALTERACAO DA REDACAO DO INCISO II DO ARTIGO 2 DA CIRCULAR 1758, 13/06/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1767"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-02"
 ementa: "TRANSFERENCIA DE TITULARIDADE ENTRE CONTAS INDIVIDUAIS OU ENTRE CONTAS CONJUNTAS MANTIDAS EM INSTITUICOES FINANCEIRAS DISTINTAS, CUJOS TITULARES SEJAM OS MESMOS - ALTERACAO DA REDACAO DO INCISO II DO ARTIGO 2 DA CIRCULAR 1758, 13/06/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1767"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.767
 

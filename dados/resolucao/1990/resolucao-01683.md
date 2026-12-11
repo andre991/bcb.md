@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1683"
+id: "bcb:resolucao:1683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1683"
 titulo: "Resolução Nº 1.683"
-data_publicacao: "1990-01-31"
+data: "1990-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A ALÍQUOTA DO IMPOSTO DE EXPORTAÇÃO FIXADA PARA AS EXPORTAÇÕES DE MOTORES ELÉTRICOS TRIFÁSICOS, DESTINADOS AO CANADÁ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-31"
 ementa: "ALTERA A ALÍQUOTA DO IMPOSTO DE EXPORTAÇÃO FIXADA PARA AS EXPORTAÇÕES DE MOTORES ELÉTRICOS TRIFÁSICOS, DESTINADOS AO CANADÁ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.683
 

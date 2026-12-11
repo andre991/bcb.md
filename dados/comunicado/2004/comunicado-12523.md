@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12523"
+id: "bcb:comunicado:12523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12523"
 titulo: "COMUNICADO N. 012523"
-data_publicacao: "2004-09-20"
+data: "2004-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Informa o procedimento para liquidação antecipada de obrigações relativas a ope- rações de crédito externo e arrendamento mercantil registradas no sistema Registro Declaratório Eletrônico, módulo Registro de Operações Financeiras - ROF."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-20"
 ementa: "Informa o procedimento para liquidação antecipada de obrigações relativas a ope- rações de crédito externo e arrendamento mercantil registradas no sistema Registro Declaratório Eletrônico, módulo Registro de Operações Financeiras - ROF."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012523
 

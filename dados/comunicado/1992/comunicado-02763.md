@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2763"
+id: "bcb:comunicado:2763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2763"
 titulo: "COMUNICADO N. 002763"
-data_publicacao: "1992-03-24"
+data: "1992-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "PROAGRO-DEC. 175 - PRESTA ESCLARECIMEN- TOS SOBRE A OPERACIONALIZACAO DO PRO- GRAMA, NA FORMA EM QUE CONFIGURADO PELA RESOLUCAO N. 1.855, DE 14.08.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-24"
 ementa: "PROAGRO-DEC. 175 - PRESTA ESCLARECIMEN- TOS SOBRE A OPERACIONALIZACAO DO PRO- GRAMA, NA FORMA EM QUE CONFIGURADO PELA RESOLUCAO N. 1.855, DE 14.08.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002763
 

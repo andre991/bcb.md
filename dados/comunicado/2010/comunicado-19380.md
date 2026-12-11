@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19380"
+id: "bcb:comunicado:19380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19380"
 titulo: "COMUNICADO N. 019380"
-data_publicacao: "2010-02-25"
+data: "2010-02-25"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-25"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019380
 

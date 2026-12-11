@@ -1,15 +1,20 @@
 ---
-id: "circular-2980"
+id: "bcb:circular:2980"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2980"
 titulo: "Circular Nº 2.980"
-data_publicacao: "2000-04-26"
+data: "2000-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Introduz alteração nos objetivos e competências do Comitê de Política Monetária (COPOM), divulga seu novo Regulamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2980"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-26"
 ementa: "Introduz alteração nos objetivos e competências do Comitê de Política Monetária (COPOM), divulga seu novo Regulamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2980"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.980
 

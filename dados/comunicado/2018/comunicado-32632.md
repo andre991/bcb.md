@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32632"
+id: "bcb:comunicado:32632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32632"
 titulo: "Comunicado N° 32.632"
-data_publicacao: "2018-10-05"
+data: "2018-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Pilla Corretora de Valores Mobiliários e Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Pilla Corretora de Valores Mobiliários e Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.632
 

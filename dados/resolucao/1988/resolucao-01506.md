@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1506"
+id: "bcb:resolucao:1506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1506"
 titulo: "Resolução Nº 1.506"
-data_publicacao: "1988-08-04"
+data: "1988-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS PARA FINANCIAMENTO DO CUSTEIO AGRICOLA DE DIVERSOS PRODUTOS - SAFRA DAS AGUAS - 1988 1989 - ESTABELECIMENTOS DE NOVOS LIMITES DE FINANCIAMENTO, PARA OS CREDITOS DESTINADOS AO CUSTEIO DE ALGODAO, AMENDOIM, ARROZ, CASTANHA DE CAJU, CERA CARNAUBA, GIRASSOL, JUTA/MALVA, MAMONA, MILHO, SISAL, SOJA E TRIGO MOURISCO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-08-04"
 ementa: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS PARA FINANCIAMENTO DO CUSTEIO AGRICOLA DE DIVERSOS PRODUTOS - SAFRA DAS AGUAS - 1988 1989 - ESTABELECIMENTOS DE NOVOS LIMITES DE FINANCIAMENTO, PARA OS CREDITOS DESTINADOS AO CUSTEIO DE ALGODAO, AMENDOIM, ARROZ, CASTANHA DE CAJU, CERA CARNAUBA, GIRASSOL, JUTA/MALVA, MAMONA, MILHO, SISAL, SOJA E TRIGO MOURISCO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.506
 

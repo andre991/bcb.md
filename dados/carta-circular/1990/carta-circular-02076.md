@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2076"
+id: "bcb:carta-circular:2076"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2076"
 titulo: "Carta Circular Nº 2.076"
-data_publicacao: "1990-04-27"
+data: "1990-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza documento relacionado com a conversão de cruzados novos para cruzeiros - Lei nº 8.024, de 12.04.90 e Circulares nºs 1.656, de 06.04.90 e 1.680, de 19.04.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2076"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-27"
 ementa: "Atualiza documento relacionado com a conversão de cruzados novos para cruzeiros - Lei nº 8.024, de 12.04.90 e Circulares nºs 1.656, de 06.04.90 e 1.680, de 19.04.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2076"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.076
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25634"
+id: "bcb:comunicado:25634"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25634"
 titulo: "Comunicado Nº 25.634"
-data_publicacao: "2014-04-11"
+data: "2014-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25634"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-11"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25634"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.634
 

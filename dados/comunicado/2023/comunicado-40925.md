@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40925"
+id: "bcb:comunicado:40925"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40925"
 titulo: "Comunicado N° 40.925"
-data_publicacao: "2023-11-20"
+data: "2023-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de banco múltiplo, conforme consta do pedido de autorização para alteração de controle de 30 de maio de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40925"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-20"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de banco múltiplo, conforme consta do pedido de autorização para alteração de controle de 30 de maio de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40925"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.925
 

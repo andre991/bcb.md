@@ -1,15 +1,20 @@
 ---
-id: "circular-1063"
+id: "bcb:circular:1063"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1063"
 titulo: "Circular Nº 1.063"
-data_publicacao: "1986-08-27"
+data: "1986-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE ESTABILIZACAO ECONOMICA - PLANO CRUZADO. SOCIEDADES DE CREDITO IMOBILIARIO. CONVERSAO MONETARIA DAS OPERACOES COM OU SEM CLAUSULA DE REAJUSTE MONETARIO. ADIAMENTO DO PRAZO PREVISTO NA CIRCULAR 1009, DE 20/03/86. PROPOSTA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1063"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-08-27"
 ementa: "PROGRAMA DE ESTABILIZACAO ECONOMICA - PLANO CRUZADO. SOCIEDADES DE CREDITO IMOBILIARIO. CONVERSAO MONETARIA DAS OPERACOES COM OU SEM CLAUSULA DE REAJUSTE MONETARIO. ADIAMENTO DO PRAZO PREVISTO NA CIRCULAR 1009, DE 20/03/86. PROPOSTA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1063"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.063
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3562"
+id: "bcb:carta-circular:3562"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3562"
 titulo: "Carta Circular Nº 3.562"
-data_publicacao: "2012-08-07"
+data: "2012-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a respeito da prestação de informações de que trata a Circular nº 3.569, de 22 de dezembro de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3562"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-07"
 ementa: "Divulga procedimentos a respeito da prestação de informações de que trata a Circular nº 3.569, de 22 de dezembro de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3562"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.562
 

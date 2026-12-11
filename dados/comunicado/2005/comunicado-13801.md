@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13801"
+id: "bcb:comunicado:13801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13801"
 titulo: "COMUNICADO N. 013801"
-data_publicacao: "2005-10-25"
+data: "2005-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-10-25"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013801
 

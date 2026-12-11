@@ -1,15 +1,20 @@
 ---
-id: "circular-891"
+id: "bcb:circular:891"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "891"
 titulo: "Circular Nº 891"
-data_publicacao: "1984-10-03"
+data: "1984-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas referentes ao controle do crescimento do saldo das operações das instituições financeiras e sociedades de arrendamento mercantil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=891"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-10-03"
 ementa: "Baixa normas referentes ao controle do crescimento do saldo das operações das instituições financeiras e sociedades de arrendamento mercantil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=891"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 891
 

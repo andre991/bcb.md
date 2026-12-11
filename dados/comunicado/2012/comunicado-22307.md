@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22307"
+id: "bcb:comunicado:22307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22307"
 titulo: "Comunicado Nº 22.307"
-data_publicacao: "2012-04-16"
+data: "2012-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado de Roraima S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado de Roraima S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.307
 

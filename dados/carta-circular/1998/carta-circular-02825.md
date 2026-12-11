@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2825"
+id: "bcb:carta-circular:2825"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2825"
 titulo: "Carta Circular Nº 2.825"
-data_publicacao: "1998-12-02"
+data: "1998-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera valor limite dos cheques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis (SCCOP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2825"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-02"
 ementa: "Altera valor limite dos cheques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis (SCCOP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2825"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.825
 

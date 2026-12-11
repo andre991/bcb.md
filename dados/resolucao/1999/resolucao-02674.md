@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2674"
+id: "bcb:resolucao:2674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2674"
 titulo: "Resolução Nº 2.674"
-data_publicacao: "1999-12-21"
+data: "1999-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas, condições e procedimentos para a instalação de dependências, no exterior, e para a participação societária, direta ou indireta, no País e no exterior, por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-21"
 ementa: "Estabelece normas, condições e procedimentos para a instalação de dependências, no exterior, e para a participação societária, direta ou indireta, no País e no exterior, por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.674
 

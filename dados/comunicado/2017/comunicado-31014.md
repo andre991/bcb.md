@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31014"
+id: "bcb:comunicado:31014"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31014"
 titulo: "Comunicado N° 31.014"
-data_publicacao: "2017-07-24"
+data: "2017-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31014"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-07-24"
 ementa: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31014"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.014
 

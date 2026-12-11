@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-485"
+id: "bcb:ato-de-diretor:485"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "485"
 titulo: "Ato de Diretor Nº 485"
-data_publicacao: "2013-05-24"
+data: "2013-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia interventor."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=485"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-24"
 ementa: "Dispensa e nomeia interventor."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=485"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 485
 

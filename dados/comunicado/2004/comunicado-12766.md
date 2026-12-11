@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12766"
+id: "bcb:comunicado:12766"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12766"
 titulo: "COMUNICADO N. 012766"
-data_publicacao: "2004-12-15"
+data: "2004-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuação do Banco Central do Brasil no Mercado de Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12766"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-15"
 ementa: "Divulga a atuação do Banco Central do Brasil no Mercado de Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12766"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012766
 

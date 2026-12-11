@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3161"
+id: "bcb:resolucao:3161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3161"
 titulo: "Resolução Nº 3.161"
-data_publicacao: "2003-12-18"
+data: "2003-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos da Resolução 3.024, de 2002, e de seus Anexos I e II, que dispõem sobre o estatuto e o regulamento do Fundo Garantidor de Créditos - FGC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-18"
 ementa: "Altera dispositivos da Resolução 3.024, de 2002, e de seus Anexos I e II, que dispõem sobre o estatuto e o regulamento do Fundo Garantidor de Créditos - FGC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.161
 

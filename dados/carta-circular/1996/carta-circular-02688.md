@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2688"
+id: "bcb:carta-circular:2688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2688"
 titulo: "Carta Circular Nº 2.688"
-data_publicacao: "1996-10-10"
+data: "1996-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de municipios dos Estados de Goias, Parana e Tocantins, para os efeitos das Resolucoes n. 2.294, de 28.06.96, e 2.320, de 01.10.96 (zoneamento agricola)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-10"
 ementa: "Divulga relacao de municipios dos Estados de Goias, Parana e Tocantins, para os efeitos das Resolucoes n. 2.294, de 28.06.96, e 2.320, de 01.10.96 (zoneamento agricola)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.688
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32085"
+id: "bcb:comunicado:32085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32085"
 titulo: "Comunicado N° 32.085"
-data_publicacao: "2018-05-24"
+data: "2018-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Monetar Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-24"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Monetar Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.085
 

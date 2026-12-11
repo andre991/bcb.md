@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15004"
+id: "bcb:comunicado:15004"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15004"
 titulo: "COMUNICADO N. 015004"
-data_publicacao: "2006-10-27"
+data: "2006-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de novos even- tos a serem anexados à versão 2.02 do Catálogo de Mensagens do Siste- ma de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15004"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-27"
 ementa: "Comunica publicação de novos even- tos a serem anexados à versão 2.02 do Catálogo de Mensagens do Siste- ma de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15004"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015004
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2564"
+id: "bcb:carta-circular:2564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2564"
 titulo: "Carta Circular Nº 2.564"
-data_publicacao: "1995-07-28"
+data: "1995-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a remessa das informacoes requeridas pelo art. 30 do Regulamento Anexo a Circular n. 2.594, de 21.07.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-28"
 ementa: "Dispoe sobre a remessa das informacoes requeridas pelo art. 30 do Regulamento Anexo a Circular n. 2.594, de 21.07.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.564
 

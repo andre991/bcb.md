@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-56"
+id: "bcb:instrucao-normativa-bcb:56"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "56"
 titulo: "Instrução Normativa BCB N° 56"
-data_publicacao: "2020-12-09"
+data: "2020-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de Preenchimento dos documentos 5401 - Informações sobre Cotistas de Fundos - Dados enviados pelos administradores dos fundos de investimento e 5402 - Informações sobre Cotistas de Fundos - Dados enviados pelas instituições financeiras distribuidoras de cotas de fundos, de que trata a Resolução BCB nº 38, de 11 de novembro de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=56"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-09"
 ementa: "Altera as Instruções de Preenchimento dos documentos 5401 - Informações sobre Cotistas de Fundos - Dados enviados pelos administradores dos fundos de investimento e 5402 - Informações sobre Cotistas de Fundos - Dados enviados pelas instituições financeiras distribuidoras de cotas de fundos, de que trata a Resolução BCB nº 38, de 11 de novembro de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=56"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 56
 

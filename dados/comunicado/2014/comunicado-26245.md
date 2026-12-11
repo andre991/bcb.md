@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26245"
+id: "bcb:comunicado:26245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26245"
 titulo: "Comunicado Nº 26.245"
-data_publicacao: "2014-08-04"
+data: "2014-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Eurodivisas do Brasil Sociedade Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Eurodivisas do Brasil Sociedade Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.245
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-81"
+id: "bcb:carta-circular:81"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "81"
 titulo: "Carta Circular Nº 81"
-data_publicacao: "1973-02-15"
+data: "1973-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "RECOMENDA AS INSTITUICOES FINANCEIRAS A NAO CONCEDER FINANCIAMENTO A CITRICULTURA NAS AREAS INTERDITADAS PELA PORTARIA 8/1972, DO MINISTRO DA AGRICULTURA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=81"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-02-15"
 ementa: "RECOMENDA AS INSTITUICOES FINANCEIRAS A NAO CONCEDER FINANCIAMENTO A CITRICULTURA NAS AREAS INTERDITADAS PELA PORTARIA 8/1972, DO MINISTRO DA AGRICULTURA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=81"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 81
 

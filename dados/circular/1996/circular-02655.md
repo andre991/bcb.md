@@ -1,15 +1,20 @@
 ---
-id: "circular-2655"
+id: "bcb:circular:2655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2655"
 titulo: "Circular Nº 2.655"
-data_publicacao: "1996-01-17"
+data: "1996-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Cria novos motivos de devolução de cheques pelo Serviço de Compensação de Cheques e Outros Papéis e altera normas relacionadas com cheques."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-17"
 ementa: "Cria novos motivos de devolução de cheques pelo Serviço de Compensação de Cheques e Outros Papéis e altera normas relacionadas com cheques."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.655
 

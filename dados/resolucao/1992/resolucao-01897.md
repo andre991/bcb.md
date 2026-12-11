@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1897"
+id: "bcb:resolucao:1897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1897"
 titulo: "Resolução Nº 1.897"
-data_publicacao: "1992-01-29"
+data: "1992-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A REMUNERAÇÃO DE PERÍCIAS DO PROAGRO E DE MEDIÇÃO DE LAVOURAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-29"
 ementa: "ALTERA A REMUNERAÇÃO DE PERÍCIAS DO PROAGRO E DE MEDIÇÃO DE LAVOURAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.897
 

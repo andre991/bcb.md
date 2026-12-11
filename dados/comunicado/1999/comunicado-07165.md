@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7165"
+id: "bcb:comunicado:7165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7165"
 titulo: "COMUNICADO N. 007165"
-data_publicacao: "1999-12-21"
+data: "1999-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A RELACAO DOS ESTADOS CUJAS DIVIDAS FORAM OBJETO DE ASSUNCAO E REFINANCIAMENTO PELA UNIAO, NO AMBITO DO PROGRAMA DE APOIO A REESTRUTURACAO E AO AJUSTE FISCAL DOS ESTADOS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-21"
 ementa: "ALTERA A RELACAO DOS ESTADOS CUJAS DIVIDAS FORAM OBJETO DE ASSUNCAO E REFINANCIAMENTO PELA UNIAO, NO AMBITO DO PROGRAMA DE APOIO A REESTRUTURACAO E AO AJUSTE FISCAL DOS ESTADOS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007165
 

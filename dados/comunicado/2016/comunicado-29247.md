@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29247"
+id: "bcb:comunicado:29247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29247"
 titulo: "Comunicado N° 29.247"
-data_publicacao: "2016-03-18"
+data: "2016-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito Rural de Rio Branco Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito Rural de Rio Branco Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.247
 

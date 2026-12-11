@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2812"
+id: "bcb:resolucao:2812"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2812"
 titulo: "Resolução Nº 2.812"
-data_publicacao: "2000-12-28"
+data: "2000-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ampliação da finalidade do Programa de Modernização da Frota de Tratores Agrícolas e Implementos Associados e Colheitadeiras, instituído pela Resolução nº 2.699, de 2000, e sobre prorrogação do prazo para contratação de financiamentos ao amparo da Resolução nº 2.662, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2812"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-28"
 ementa: "Dispõe sobre ampliação da finalidade do Programa de Modernização da Frota de Tratores Agrícolas e Implementos Associados e Colheitadeiras, instituído pela Resolução nº 2.699, de 2000, e sobre prorrogação do prazo para contratação de financiamentos ao amparo da Resolução nº 2.662, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2812"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.812
 

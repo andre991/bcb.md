@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7966"
+id: "bcb:comunicado:7966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7966"
 titulo: "COMUNICADO N. 007966"
-data_publicacao: "2000-11-01"
+data: "2000-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Itau S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-01"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Itau S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007966
 

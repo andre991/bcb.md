@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8239"
+id: "bcb:comunicado:8239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8239"
 titulo: "COMUNICADO N. 008239"
-data_publicacao: "2001-03-01"
+data: "2001-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 24, 25, 26, 27 e 28 de fevereiro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-01"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 24, 25, 26, 27 e 28 de fevereiro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008239
 

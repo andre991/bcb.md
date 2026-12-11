@@ -1,15 +1,20 @@
 ---
-id: "circular-1197"
+id: "bcb:circular:1197"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1197"
 titulo: "Circular Nº 1.197"
-data_publicacao: "1987-06-25"
+data: "1987-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "REFINANCIAMENTO INSTITUIDO PELA RESOLUCAO 1335, DE 10/06/87 - DETERMINA QUE A MOVIMENTACAO DE RECURSOS ENTRE O BANCO CENTRAL E AS INSTITUICOES FINANCEIRAS QUE NAO POSSUEM CONTA \"RESERVAS BANCARIAS\" SERA EFETUADA, NECESSARIAMENTE, POR INTERMEDIO DA CONTA RESERVAS BANCARIAS DE UM BANCO COMERCIAL, MEDIANTE CONVENIO ENTRE AS PARTES E SUBMETIDO A ESTE ORGAO. PROCEDIMENTOS OPERACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1197"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-25"
 ementa: "REFINANCIAMENTO INSTITUIDO PELA RESOLUCAO 1335, DE 10/06/87 - DETERMINA QUE A MOVIMENTACAO DE RECURSOS ENTRE O BANCO CENTRAL E AS INSTITUICOES FINANCEIRAS QUE NAO POSSUEM CONTA \"RESERVAS BANCARIAS\" SERA EFETUADA, NECESSARIAMENTE, POR INTERMEDIO DA CONTA RESERVAS BANCARIAS DE UM BANCO COMERCIAL, MEDIANTE CONVENIO ENTRE AS PARTES E SUBMETIDO A ESTE ORGAO. PROCEDIMENTOS OPERACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1197"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.197
 

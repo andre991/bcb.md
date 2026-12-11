@@ -1,15 +1,20 @@
 ---
-id: "circular-1143"
+id: "bcb:circular:1143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1143"
 titulo: "Circular Nº 1.143"
-data_publicacao: "1987-03-19"
+data: "1987-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta normas de depósitos de poupança para efeito de apuração do saldo mínimo da conta para fins de remuneração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-19"
 ementa: "Regulamenta normas de depósitos de poupança para efeito de apuração do saldo mínimo da conta para fins de remuneração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.143
 

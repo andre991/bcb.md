@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-444"
+id: "bcb:ato-do-presidente:444"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "444"
 titulo: "ATO-PRESI N. 000444"
-data_publicacao: "1996-01-02"
+data: "1996-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar os Srs. ALUIZIO DE MATTOS ALVES DE LIMA, IVO JORGE COSTA RODRIGUES, JOSE EMILIO PASSOS CARVALHO QUIN- TAS, LUIZ BRESSAN FILHO, LUIZ PEREGRINO FERNANDES VIEIRA DA CUNHA, NELSON QUARESMA BRANDAO, PAULO ROBERTO FRANCO FERREIRA, ROBERTO MAURO AZEVEDO DE CARVALHO e SERGIO CARUSO do Conselho Diretor do BANCO DO ESTADO DO RIO DE JANEIRO S.A. (CGC n. 33.147.315/0001-15), sob regime de administracao especial temporaria e com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=444"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-02"
 ementa: "I - dispensar os Srs. ALUIZIO DE MATTOS ALVES DE LIMA, IVO JORGE COSTA RODRIGUES, JOSE EMILIO PASSOS CARVALHO QUIN- TAS, LUIZ BRESSAN FILHO, LUIZ PEREGRINO FERNANDES VIEIRA DA CUNHA, NELSON QUARESMA BRANDAO, PAULO ROBERTO FRANCO FERREIRA, ROBERTO MAURO AZEVEDO DE CARVALHO e SERGIO CARUSO do Conselho Diretor do BANCO DO ESTADO DO RIO DE JANEIRO S.A. (CGC n. 33.147.315/0001-15), sob regime de administracao especial temporaria e com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=444"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000444
 

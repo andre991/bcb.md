@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36238"
+id: "bcb:comunicado:36238"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36238"
 titulo: "Comunicado N° 36.238"
-data_publicacao: "2020-10-01"
+data: "2020-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novos tipos de arquivos para remessa de informações relativas ao documento 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital e dos Limites Operacionais (DDR) no Sistema de Transferência de Arquivos (STA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36238"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-01"
 ementa: "Divulga novos tipos de arquivos para remessa de informações relativas ao documento 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital e dos Limites Operacionais (DDR) no Sistema de Transferência de Arquivos (STA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36238"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.238
 

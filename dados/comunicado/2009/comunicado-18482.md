@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18482"
+id: "bcb:comunicado:18482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18482"
 titulo: "COMUNICADO N. 018482"
-data_publicacao: "2009-05-20"
+data: "2009-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Decyseo Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Decyseo Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018482
 

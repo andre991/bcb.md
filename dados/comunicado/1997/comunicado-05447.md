@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5447"
+id: "bcb:comunicado:5447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5447"
 titulo: "COMUNICADO N. 005447"
-data_publicacao: "1997-01-10"
+data: "1997-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes finan- ceiras para compra de Bonus do Ban- co Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-10"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes finan- ceiras para compra de Bonus do Ban- co Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005447
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1033"
+id: "bcb:circular:1033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1033"
 titulo: "Circular Nº 1.033"
-data_publicacao: "1986-05-21"
+data: "1986-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "BOLETIM DE RECOLHIMENTO DE ARRECADACAO (BRA) - APERFEICOAMENTO A SER IMPLANTADO NO SISTEMA DE RECOLHIMENTO DE RECEITAS FEDERAIS PELA REDE BANCARIA ARRECADADORA JUNTO AO BANCO DO BRASIL S/A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-21"
 ementa: "BOLETIM DE RECOLHIMENTO DE ARRECADACAO (BRA) - APERFEICOAMENTO A SER IMPLANTADO NO SISTEMA DE RECOLHIMENTO DE RECEITAS FEDERAIS PELA REDE BANCARIA ARRECADADORA JUNTO AO BANCO DO BRASIL S/A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.033
 

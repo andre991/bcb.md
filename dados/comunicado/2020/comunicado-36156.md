@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36156"
+id: "bcb:comunicado:36156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36156"
 titulo: "Comunicado N° 36.156"
-data_publicacao: "2020-09-09"
+data: "2020-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 5, 6, 7 e 8 de setembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-09"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 5, 6, 7 e 8 de setembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.156
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2459"
+id: "bcb:resolucao:2459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2459"
 titulo: "Resolução Nº 2.459"
-data_publicacao: "1997-12-18"
+data: "1997-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a fórmula de cálculo do redutor \"R\" da Taxa Referencial (TR) e redefine antecedência mínima para alterações posteriores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-18"
 ementa: "Altera a fórmula de cálculo do redutor \"R\" da Taxa Referencial (TR) e redefine antecedência mínima para alterações posteriores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.459
 

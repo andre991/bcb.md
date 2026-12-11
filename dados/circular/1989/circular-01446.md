@@ -1,15 +1,20 @@
 ---
-id: "circular-1446"
+id: "bcb:circular:1446"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1446"
 titulo: "Circular Nº 1.446"
-data_publicacao: "1989-02-16"
+data: "1989-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os percentuais dos encargos financeiros para as linhas especiais de financiamento do Banco Central do Brasil às sociedades de crédito, financiamento e investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1446"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-16"
 ementa: "Altera os percentuais dos encargos financeiros para as linhas especiais de financiamento do Banco Central do Brasil às sociedades de crédito, financiamento e investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1446"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.446
 

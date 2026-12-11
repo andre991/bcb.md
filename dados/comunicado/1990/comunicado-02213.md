@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2213"
+id: "bcb:comunicado:2213"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2213"
 titulo: "COMUNICADO N. 002213"
-data_publicacao: "1990-10-31"
+data: "1990-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS SOBRE OS ENCAR- GOS FINANCEIROS APLICAVEIS AS OPERACOES DO PRONAGRI, PNDA E PNDR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2213"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-31"
 ementa: "PRESTA ESCLARECIMENTOS SOBRE OS ENCAR- GOS FINANCEIROS APLICAVEIS AS OPERACOES DO PRONAGRI, PNDA E PNDR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2213"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002213
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-5367"
+id: "bcb:comunicado:5367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5367"
 titulo: "COMUNICADO N. 005367"
-data_publicacao: "1996-11-08"
+data: "1996-11-08"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-08"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005367
 

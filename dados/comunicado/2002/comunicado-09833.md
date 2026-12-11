@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9833"
+id: "bcb:comunicado:9833"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9833"
 titulo: "COMUNICADO N. 009833"
-data_publicacao: "2002-08-01"
+data: "2002-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Assorede Administradora de Consórcios S/C Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9833"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-01"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Assorede Administradora de Consórcios S/C Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9833"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009833
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3375"
+id: "bcb:resolucao:3375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3375"
 titulo: "Resolução Nº 3.375"
-data_publicacao: "2006-06-19"
+data: "2006-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e outros dispositivos do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-19"
 ementa: "Altera o Regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e outros dispositivos do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.375
 

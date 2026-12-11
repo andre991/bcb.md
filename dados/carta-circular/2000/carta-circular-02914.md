@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2914"
+id: "bcb:carta-circular:2914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2914"
 titulo: "Carta Circular Nº 2.914"
-data_publicacao: "2000-05-29"
+data: "2000-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a divulgação dos parâmetros calculados pelo Banco Central do Brasil, conforme disposto na Circular nº 2.972, de 2000, e na Resolução nº 2.692, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-29"
 ementa: "Esclarece sobre a divulgação dos parâmetros calculados pelo Banco Central do Brasil, conforme disposto na Circular nº 2.972, de 2000, e na Resolução nº 2.692, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.914
 

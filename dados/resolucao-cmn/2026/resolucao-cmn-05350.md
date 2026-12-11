@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5350"
+id: "bcb:resolucao-cmn:5350"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5350"
 titulo: "Resolução CMN N° 5.350"
-data_publicacao: "2026-11-25"
+data: "2026-11-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.004, de 24 de março de 2022, que dispõe sobre os requisitos a serem observados na oferta, na contratação e na prestação de serviços de operações de crédito e de arrendamento mercantil financeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5350"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-25"
 ementa: "Altera a Resolução CMN nº 5.004, de 24 de março de 2022, que dispõe sobre os requisitos a serem observados na oferta, na contratação e na prestação de serviços de operações de crédito e de arrendamento mercantil financeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5350"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.350
 

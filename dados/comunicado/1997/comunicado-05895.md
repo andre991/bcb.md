@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5895"
+id: "bcb:comunicado:5895"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5895"
 titulo: "COMUNICADO N. 005895"
-data_publicacao: "1997-11-10"
+data: "1997-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 07 de novembro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5895"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-10"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 07 de novembro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5895"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005895
 

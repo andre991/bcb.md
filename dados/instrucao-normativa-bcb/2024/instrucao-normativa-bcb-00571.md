@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-571"
+id: "bcb:instrucao-normativa-bcb:571"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "571"
 titulo: "Instrução Normativa BCB N° 571"
-data_publicacao: "2024-12-20"
+data: "2024-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 524, de 18 de setembro de 2024, que estabelece os procedimentos para a remessa de informações diárias ao Banco Central do Brasil referentes aos saldos contábeis de natureza ativa e passiva e ao volume financeiro das transações de pagamento realizadas no dia, de que trata o art. 2º, incisos I e III, da Resolução BCB nº 208, de 22 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=571"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-20"
 ementa: "Altera a Instrução Normativa BCB nº 524, de 18 de setembro de 2024, que estabelece os procedimentos para a remessa de informações diárias ao Banco Central do Brasil referentes aos saldos contábeis de natureza ativa e passiva e ao volume financeiro das transações de pagamento realizadas no dia, de que trata o art. 2º, incisos I e III, da Resolução BCB nº 208, de 22 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=571"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 571
 

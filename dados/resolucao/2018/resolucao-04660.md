@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4660"
+id: "bcb:resolucao:4660"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4660"
 titulo: "Resolução N° 4.660"
-data_publicacao: "2018-05-17"
+data: "2018-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o art. 36 da Lei nº 13.606, de 9 de janeiro de 2018, que permite a renegociação de operações de crédito rural de custeio e de investimento contratadas por produtores rurais e suas cooperativas de produção agropecuária em municípios da área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene) e do Estado do Espírito Santo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4660"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-17"
 ementa: "Regulamenta o art. 36 da Lei nº 13.606, de 9 de janeiro de 2018, que permite a renegociação de operações de crédito rural de custeio e de investimento contratadas por produtores rurais e suas cooperativas de produção agropecuária em municípios da área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene) e do Estado do Espírito Santo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4660"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.660
 

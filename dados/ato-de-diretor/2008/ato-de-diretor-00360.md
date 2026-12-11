@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-360"
+id: "bcb:ato-de-diretor:360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "360"
 titulo: "ATO-DE-DIRETOR N. 000360"
-data_publicacao: "2008-07-08"
+data: "2008-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, VALDOR FACCIO, carteira de identidade 559.807 - SSP/PR e CPF 157.313.759-68, das funções de liquidante do BANCO INTERIOR DE SÃO PAULO S.A. - Em liquidação extrajudicial - (CNPJ 69.057.453/0001-50), com sede em São José do Rio Preto (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-08"
 ementa: "I - dispensar, a pedido, VALDOR FACCIO, carteira de identidade 559.807 - SSP/PR e CPF 157.313.759-68, das funções de liquidante do BANCO INTERIOR DE SÃO PAULO S.A. - Em liquidação extrajudicial - (CNPJ 69.057.453/0001-50), com sede em São José do Rio Preto (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000360
 

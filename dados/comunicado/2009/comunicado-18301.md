@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18301"
+id: "bcb:comunicado:18301"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18301"
 titulo: "COMUNICADO N. 018301"
-data_publicacao: "2009-04-07"
+data: "2009-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em Administradoras de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18301"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-07"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em Administradoras de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18301"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018301
 

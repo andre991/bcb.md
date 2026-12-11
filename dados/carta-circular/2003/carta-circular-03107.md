@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3107"
+id: "bcb:carta-circular:3107"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3107"
 titulo: "Carta Circular Nº 3.107"
-data_publicacao: "2003-11-26"
+data: "2003-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para o cadastramento no Sistema de Informações de Crédito do Banco Central - SCR das medidas judiciais registradas na Central de Risco de Crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3107"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-26"
 ementa: "Estabelece procedimentos para o cadastramento no Sistema de Informações de Crédito do Banco Central - SCR das medidas judiciais registradas na Central de Risco de Crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3107"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.107
 

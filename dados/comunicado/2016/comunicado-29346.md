@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29346"
+id: "bcb:comunicado:29346"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29346"
 titulo: "Comunicado N° 29.346"
-data_publicacao: "2016-04-12"
+data: "2016-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 09, 10 e 11 de abril de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29346"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-12"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 09, 10 e 11 de abril de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29346"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.346
 

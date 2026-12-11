@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-523"
+id: "bcb:ato-do-presidente:523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "523"
 titulo: "ATO-PRESI N. 000523"
-data_publicacao: "1996-05-13"
+data: "1996-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a intervencao a que foi submetida, por Ato de 11.08.95, publicado no Diario Oficial da Uniao de 15.08.95, a ECONOMICO S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 45.022.548/0001-70), com sede em Salvador (BA);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-13"
 ementa: "I - declarar cessada, a partir desta data, a intervencao a que foi submetida, por Ato de 11.08.95, publicado no Diario Oficial da Uniao de 15.08.95, a ECONOMICO S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 45.022.548/0001-70), com sede em Salvador (BA);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000523
 

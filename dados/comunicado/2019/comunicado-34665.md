@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34665"
+id: "bcb:comunicado:34665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34665"
 titulo: "Comunicado N° 34.665"
-data_publicacao: "2019-11-12"
+data: "2019-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 9, 10 e 11 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-12"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 9, 10 e 11 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.665
 

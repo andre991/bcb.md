@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30453"
+id: "bcb:comunicado:30453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30453"
 titulo: "Comunicado N° 30.453"
-data_publicacao: "2017-02-20"
+data: "2017-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Qualinvest Administradora de Consórcios Ltda.(em constituição)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Qualinvest Administradora de Consórcios Ltda.(em constituição)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.453
 

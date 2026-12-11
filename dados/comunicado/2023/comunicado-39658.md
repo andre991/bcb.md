@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39658"
+id: "bcb:comunicado:39658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39658"
 titulo: "Comunicado N° 39.658"
-data_publicacao: "2023-01-11"
+data: "2023-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 10 de janeiro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-11"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 10 de janeiro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.658
 

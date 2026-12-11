@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7621"
+id: "bcb:comunicado:7621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7621"
 titulo: "COMUNICADO N. 007621"
-data_publicacao: "2000-06-13"
+data: "2000-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 10, 11 e 12 de junho de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-13"
 ementa: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 10, 11 e 12 de junho de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007621
 

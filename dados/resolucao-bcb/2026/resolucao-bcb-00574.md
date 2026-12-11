@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-574"
+id: "bcb:resolucao-bcb:574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "574"
 titulo: "Resolução BCB N° 574"
-data_publicacao: "2026-06-18"
+data: "2026-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 277, de 31 de dezembro de 2022, que regulamenta o mercado de câmbio, para dispor sobre a prestação de informações relativas a operações com ativos virtuais nesse mercado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-18"
 ementa: "Altera a Resolução BCB nº 277, de 31 de dezembro de 2022, que regulamenta o mercado de câmbio, para dispor sobre a prestação de informações relativas a operações com ativos virtuais nesse mercado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 574
 

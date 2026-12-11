@@ -1,15 +1,20 @@
 ---
-id: "circular-856"
+id: "bcb:circular:856"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "856"
 titulo: "Circular Nº 856"
-data_publicacao: "1984-04-17"
+data: "1984-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "CEDULAS HIPOTECARIAS - OPERACOES VEDADAS A INSTITUICOES FINANCEIRAS NAO INTEGRANTES DO SISTEMA FINANCEIRO DA HABITACAO - EMITIR, ENDOSSAR OU ADQUIRIR CEDULAS HIPOTECARIAS ORIUNDAS DE HIPOTECAS VINCULADAS A EMPREENDIMENTOS DESTINADOS A URBANIZACAO LOTEAMENTO OU COM FINS RESIDENCIAIS - VER ITENS I E IV DA RESOLUCAO 228, DE 04/07/72."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=856"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-04-17"
 ementa: "CEDULAS HIPOTECARIAS - OPERACOES VEDADAS A INSTITUICOES FINANCEIRAS NAO INTEGRANTES DO SISTEMA FINANCEIRO DA HABITACAO - EMITIR, ENDOSSAR OU ADQUIRIR CEDULAS HIPOTECARIAS ORIUNDAS DE HIPOTECAS VINCULADAS A EMPREENDIMENTOS DESTINADOS A URBANIZACAO LOTEAMENTO OU COM FINS RESIDENCIAIS - VER ITENS I E IV DA RESOLUCAO 228, DE 04/07/72."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=856"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 856
 

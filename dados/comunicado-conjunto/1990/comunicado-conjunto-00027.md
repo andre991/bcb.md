@@ -1,15 +1,20 @@
 ---
-id: "comunicado-conjunto-27"
+id: "bcb:comunicado-conjunto:27"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado Conjunto"
 numero: "27"
 titulo: "COMUNICADO-CONJUNTO N. 000027"
-data_publicacao: "1990-05-03"
+data: "1990-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS RELATIVAMENTE AOS FUNDOS MUTUOS DE ACOES, CLUBES DE INVESTIMENTO E FUNDOS E SOCIEDADES DE INVESTIMENTO - CAPITAL ESTRANGEIRO, EM FACE DA LEI N. 8.024, DE 12.04.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado%20Conjunto&numero=27"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-03"
 ementa: "ESTABELECE PROCEDIMENTOS RELATIVAMENTE AOS FUNDOS MUTUOS DE ACOES, CLUBES DE INVESTIMENTO E FUNDOS E SOCIEDADES DE INVESTIMENTO - CAPITAL ESTRANGEIRO, EM FACE DA LEI N. 8.024, DE 12.04.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado%20Conjunto&numero=27"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO-CONJUNTO N. 000027
 

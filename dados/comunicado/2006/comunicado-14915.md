@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14915"
+id: "bcb:comunicado:14915"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14915"
 titulo: "COMUNICADO N. 014915"
-data_publicacao: "2006-09-27"
+data: "2006-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14915"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-27"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14915"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014915
 

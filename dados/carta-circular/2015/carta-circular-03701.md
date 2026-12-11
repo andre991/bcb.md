@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3701"
+id: "bcb:carta-circular:3701"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3701"
 titulo: "Carta Circular Nº 3.701"
-data_publicacao: "2015-04-08"
+data: "2015-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados na remessa de informações relativas a captações de recursos no exterior, de que trata a Circular nº 3.737, de 4 de dezembro de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3701"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-08"
 ementa: "Estabelece procedimentos a serem observados na remessa de informações relativas a captações de recursos no exterior, de que trata a Circular nº 3.737, de 4 de dezembro de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3701"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.701
 

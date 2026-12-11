@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10271"
+id: "bcb:comunicado:10271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10271"
 titulo: "COMUNICADO N. 010271"
-data_publicacao: "2002-10-16"
+data: "2002-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Ideal Administração de Consórcios Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e do ex- administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-16"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Ideal Administração de Consórcios Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e do ex- administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010271
 

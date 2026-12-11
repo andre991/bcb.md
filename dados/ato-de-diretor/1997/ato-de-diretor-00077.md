@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-77"
+id: "bcb:ato-de-diretor:77"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "77"
 titulo: "ATO-DE-DIRETOR N. 000077"
-data_publicacao: "1997-12-10"
+data: "1997-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "designar CARLOS AUGUSTO DOS SANTOS FAIAS (matr. n. 1.777.444-6), fun- cionario do Banco Central do Brasil, para compor as Comissoes nomea- das para proceder a INQUERITO nas empresas BANFORT - BANCO FORTALEZA S.A. (CGC n. 07.216.674/0001-77), com sede em Sao Paulo (SP), e BANCO EMPRESARIAL S.A. (CGC n. 32.067.787/0001-03), com sede em Sao Jose do Rio Preto (SP), ambas em liquidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=77"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-10"
 ementa: "designar CARLOS AUGUSTO DOS SANTOS FAIAS (matr. n. 1.777.444-6), fun- cionario do Banco Central do Brasil, para compor as Comissoes nomea- das para proceder a INQUERITO nas empresas BANFORT - BANCO FORTALEZA S.A. (CGC n. 07.216.674/0001-77), com sede em Sao Paulo (SP), e BANCO EMPRESARIAL S.A. (CGC n. 32.067.787/0001-03), com sede em Sao Jose do Rio Preto (SP), ambas em liquidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=77"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000077
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1604"
+id: "bcb:resolucao:1604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1604"
 titulo: "Resolução Nº 1.604"
-data_publicacao: "1989-05-11"
+data: "1989-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE VALORES BASICOS DE CUSTEIO PARA O FINANCIAMENTO DE TRIGO DE SEQUEIRO DA REGIAO DO CERRADO - SAFRA 1989."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-05-11"
 ementa: "CREDITO RURAL - ESTABELECE VALORES BASICOS DE CUSTEIO PARA O FINANCIAMENTO DE TRIGO DE SEQUEIRO DA REGIAO DO CERRADO - SAFRA 1989."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.604
 

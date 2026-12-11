@@ -1,15 +1,20 @@
 ---
-id: "circular-639"
+id: "bcb:circular:639"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "639"
 titulo: "Circular Nº 639"
-data_publicacao: "1981-06-05"
+data: "1981-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "ARRENDAMENTO MERCANTIL DE BENS PRODUZIDOS NO EXTERIOR - RESOLUCAO 666."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=639"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-06-05"
 ementa: "ARRENDAMENTO MERCANTIL DE BENS PRODUZIDOS NO EXTERIOR - RESOLUCAO 666."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=639"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 639
 

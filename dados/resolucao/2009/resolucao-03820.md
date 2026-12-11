@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3820"
+id: "bcb:resolucao:3820"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3820"
 titulo: "Resolução Nº 3.820"
-data_publicacao: "2009-12-16"
+data: "2009-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo de contratação e redistribui recursos para as operações de financiamento destinadas à aquisição e produção de bens de capital e à inovação tecnológica, passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3820"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-16"
 ementa: "Prorroga o prazo de contratação e redistribui recursos para as operações de financiamento destinadas à aquisição e produção de bens de capital e à inovação tecnológica, passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3820"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.820
 

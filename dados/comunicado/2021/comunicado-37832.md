@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37832"
+id: "bcb:comunicado:37832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37832"
 titulo: "Comunicado N° 37.832"
-data_publicacao: "2021-10-20"
+data: "2021-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-20"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.832
 

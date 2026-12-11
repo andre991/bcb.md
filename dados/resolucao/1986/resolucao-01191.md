@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1191"
+id: "bcb:resolucao:1191"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1191"
 titulo: "Resolução Nº 1.191"
-data_publicacao: "1986-09-19"
+data: "1986-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IMPORTACAO, PELA INICIATIVA PRIVADA, DE PEIXES DE QUALQUER ESPECIE PARA ALIMENTACAO HUMANA - REDUCAO A ZERO DA ALIQUOTA DO IOF - DISPENSA DO PRAZO MINIMO DE QUE TRATA A RESOLUCAO 767, DE 06/10/82, E DO DEPOSITO RELATIVO AO COMUNICADO GECAM 312, DE 04/06/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1191"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-19"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IMPORTACAO, PELA INICIATIVA PRIVADA, DE PEIXES DE QUALQUER ESPECIE PARA ALIMENTACAO HUMANA - REDUCAO A ZERO DA ALIQUOTA DO IOF - DISPENSA DO PRAZO MINIMO DE QUE TRATA A RESOLUCAO 767, DE 06/10/82, E DO DEPOSITO RELATIVO AO COMUNICADO GECAM 312, DE 04/06/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1191"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.191
 

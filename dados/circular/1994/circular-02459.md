@@ -1,15 +1,20 @@
 ---
-id: "circular-2459"
+id: "bcb:circular:2459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2459"
 titulo: "Circular Nº 2.459"
-data_publicacao: "1994-08-04"
+data: "1994-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios e condições para conversão de créditos e títulos da dívida externa brasileira em investimento no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-04"
 ementa: "Estabelece critérios e condições para conversão de créditos e títulos da dívida externa brasileira em investimento no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.459
 

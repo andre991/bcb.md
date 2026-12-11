@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4717"
+id: "bcb:resolucao:4717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4717"
 titulo: "Resolução N° 4.717"
-data_publicacao: "2019-04-25"
+data: "2019-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas em decorrência da edição da Resolução nº 4.709, de 31 de janeiro de 2019."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-25"
 ementa: "Ajusta normas em decorrência da edição da Resolução nº 4.709, de 31 de janeiro de 2019."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.717
 

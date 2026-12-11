@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3048"
+id: "bcb:resolucao:3048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3048"
 titulo: "Resolução Nº 3.048"
-data_publicacao: "2002-11-28"
+data: "2002-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações nas condições operacionais da linha de crédito destinada ao financiamento de estocagem de café das safras 2000/2001 e 2001/2002, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-28"
 ementa: "Dispõe sobre alterações nas condições operacionais da linha de crédito destinada ao financiamento de estocagem de café das safras 2000/2001 e 2001/2002, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.048
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1818"
+id: "bcb:resolucao:1818"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1818"
 titulo: "Resolução Nº 1.818"
-data_publicacao: "1991-04-24"
+data: "1991-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O ART. 31 DO REGULAMENTO ANEXO À RESOLUÇÃO Nº 1.656, DE 26.10.89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1818"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-24"
 ementa: "ALTERA O ART. 31 DO REGULAMENTO ANEXO À RESOLUÇÃO Nº 1.656, DE 26.10.89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1818"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.818
 

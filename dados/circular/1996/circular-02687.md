@@ -1,15 +1,20 @@
 ---
-id: "circular-2687"
+id: "bcb:circular:2687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2687"
 titulo: "Circular Nº 2.687"
-data_publicacao: "1996-05-28"
+data: "1996-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o disposto na Resolução nº 2.280, de 28.05.96, quanto aos critérios para credenciamento de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos Municípios, de suas autarquias, fundações e empresas, sem garantia da União, e dá nova redação ao art. 4º da Circular nº 2.384, de 26.11.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-28"
 ementa: "Regulamenta o disposto na Resolução nº 2.280, de 28.05.96, quanto aos critérios para credenciamento de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos Municípios, de suas autarquias, fundações e empresas, sem garantia da União, e dá nova redação ao art. 4º da Circular nº 2.384, de 26.11.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.687
 

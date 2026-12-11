@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23396"
+id: "bcb:comunicado:23396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23396"
 titulo: "Comunicado Nº 23.396"
-data_publicacao: "2013-01-22"
+data: "2013-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Sagres Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-22"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Sagres Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.396
 

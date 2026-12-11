@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2072"
+id: "bcb:carta-circular:2072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2072"
 titulo: "Carta Circular Nº 2.072"
-data_publicacao: "1990-04-24"
+data: "1990-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o disposto no artigo 7º da Circular n° 1.687, de 20.04.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-24"
 ementa: "Esclarece sobre o disposto no artigo 7º da Circular n° 1.687, de 20.04.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.072
 

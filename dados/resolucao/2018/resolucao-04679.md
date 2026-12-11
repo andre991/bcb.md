@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4679"
+id: "bcb:resolucao:4679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4679"
 titulo: "Resolução N° 4.679"
-data_publicacao: "2018-07-31"
+data: "2018-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a utilização de recursos captados dos fundos de que tratam a Lei nº 7.827, de 27 de setembro de 1989, o art. 10 da Lei nº 7.998, de 11 de janeiro de 1990, e a Lei nº 8.036, de 11 de maio de 1990, para composição do Patrimônio de Referência (PR) até 30 de junho de 2018, e altera disposições relativas à apuração do Nível II do PR, de que trata a Resolução nº 4.192, de 1º de março de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-31"
 ementa: "Disciplina a utilização de recursos captados dos fundos de que tratam a Lei nº 7.827, de 27 de setembro de 1989, o art. 10 da Lei nº 7.998, de 11 de janeiro de 1990, e a Lei nº 8.036, de 11 de maio de 1990, para composição do Patrimônio de Referência (PR) até 30 de junho de 2018, e altera disposições relativas à apuração do Nível II do PR, de que trata a Resolução nº 4.192, de 1º de março de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.679
 

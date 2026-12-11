@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1556"
+id: "bcb:resolucao:1556"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1556"
 titulo: "Resolução Nº 1.556"
-data_publicacao: "1988-12-22"
+data: "1988-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA O LIMITE DE ENDIVIDAMENTO PARA AS INSTITUICOES FINANCEIRAS QUE RELACIONA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1556"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-22"
 ementa: "FIXA O LIMITE DE ENDIVIDAMENTO PARA AS INSTITUICOES FINANCEIRAS QUE RELACIONA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1556"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.556
 

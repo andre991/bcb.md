@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-618"
+id: "bcb:ato-do-presidente:618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "618"
 titulo: "ATO-PRESI N. 000618"
-data_publicacao: "1997-01-29"
+data: "1997-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a partir desta data, os Srs. AUGUSTO JOSE CAVALCANTI BRENNAND, FABIO MENEZES DE SA e SERGIO AUGUS- TO ARAGAO FERREIRA CHAVES do Conselho Diretor do BANCO DO ESTADO DE ALAGOAS S.A. (CGC n. 12.275.749/0001-20), em regime de administracao especial temporaria, com sede em Maceio (AL)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-29"
 ementa: "I - dispensar, a partir desta data, os Srs. AUGUSTO JOSE CAVALCANTI BRENNAND, FABIO MENEZES DE SA e SERGIO AUGUS- TO ARAGAO FERREIRA CHAVES do Conselho Diretor do BANCO DO ESTADO DE ALAGOAS S.A. (CGC n. 12.275.749/0001-20), em regime de administracao especial temporaria, com sede em Maceio (AL)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000618
 

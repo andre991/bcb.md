@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13708"
+id: "bcb:comunicado:13708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13708"
 titulo: "COMUNICADO N. 013708"
-data_publicacao: "2005-09-13"
+data: "2005-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 10, 11 e 12 de setembro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-13"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 10, 11 e 12 de setembro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013708
 

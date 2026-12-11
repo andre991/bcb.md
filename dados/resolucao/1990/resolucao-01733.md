@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1733"
+id: "bcb:resolucao:1733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1733"
 titulo: "Resolução Nº 1.733"
-data_publicacao: "1990-07-31"
+data: "1990-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dá nova redação ao parágrafo 2º do art. 2º da Resolução nº. 1.718, de 29.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-31"
 ementa: "Dá nova redação ao parágrafo 2º do art. 2º da Resolução nº. 1.718, de 29.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.733
 

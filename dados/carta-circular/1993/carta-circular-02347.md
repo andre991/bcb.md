@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2347"
+id: "bcb:carta-circular:2347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2347"
 titulo: "Carta Circular Nº 2.347"
-data_publicacao: "1993-01-29"
+data: "1993-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE OS PRAZOS DE PERMANENCIA NO PAIS DOS RECURSOS ORIUNDOS DE OPERACOES DE CREDITO EXTERNO MEDIANTE LANCAMENTO, NO MERCADO INTERNACIONAL, DE TITULOS CONVERSIVEIS OU PERMUTAVEIS EM ACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-29"
 ementa: "ESCLARECE SOBRE OS PRAZOS DE PERMANENCIA NO PAIS DOS RECURSOS ORIUNDOS DE OPERACOES DE CREDITO EXTERNO MEDIANTE LANCAMENTO, NO MERCADO INTERNACIONAL, DE TITULOS CONVERSIVEIS OU PERMUTAVEIS EM ACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.347
 

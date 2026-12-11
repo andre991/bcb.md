@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41599"
+id: "bcb:comunicado:41599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41599"
 titulo: "Comunicado N° 41.599"
-data_publicacao: "2024-05-09"
+data: "2024-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de sociedade Corretora de Câmbio, conforme consta do pedido de autorização para alteração de controle de 1º de abril de 2024 (PE 266643)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-09"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de sociedade Corretora de Câmbio, conforme consta do pedido de autorização para alteração de controle de 1º de abril de 2024 (PE 266643)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.599
 

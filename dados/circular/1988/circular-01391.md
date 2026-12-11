@@ -1,15 +1,20 @@
 ---
-id: "circular-1391"
+id: "bcb:circular:1391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1391"
 titulo: "Circular Nº 1.391"
-data_publicacao: "1988-12-07"
+data: "1988-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "CESSAO DE CREDITOS ORIUNDOS DE OPERACOES DE ARRENDAMENTO MERCANTIL SEM CLAUSULA DE COOBRIGACAO - CONTABILIZACAO - DETERMINA QUE OS CREDITOS ORIUNDOS DE OPERACOES DE ARRENDAMENTO MERCANTIL CEDIDOS SEM CLAUSULA DE COOBRIGACAO DEVERAO SER REGISTRADOS NA FORMA DO DISPOSTO NO ITEM 1-8-2 DO PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL (COSIF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-07"
 ementa: "CESSAO DE CREDITOS ORIUNDOS DE OPERACOES DE ARRENDAMENTO MERCANTIL SEM CLAUSULA DE COOBRIGACAO - CONTABILIZACAO - DETERMINA QUE OS CREDITOS ORIUNDOS DE OPERACOES DE ARRENDAMENTO MERCANTIL CEDIDOS SEM CLAUSULA DE COOBRIGACAO DEVERAO SER REGISTRADOS NA FORMA DO DISPOSTO NO ITEM 1-8-2 DO PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL (COSIF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.391
 

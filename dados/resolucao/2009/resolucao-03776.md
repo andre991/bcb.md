@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3776"
+id: "bcb:resolucao:3776"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3776"
 titulo: "Resolução Nº 3.776"
-data_publicacao: "2009-08-26"
+data: "2009-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Acrescenta parágrafo único ao art. 1º-A da Resolução nº 3.714, de 16 de abril de 2009, que institui linha de financiamento com recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), destinada a capital de giro das agroindústrias, indústrias de máquinas e equipamentos agrícolas e cooperativas agropecuárias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3776"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-26"
 ementa: "Acrescenta parágrafo único ao art. 1º-A da Resolução nº 3.714, de 16 de abril de 2009, que institui linha de financiamento com recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), destinada a capital de giro das agroindústrias, indústrias de máquinas e equipamentos agrícolas e cooperativas agropecuárias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3776"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.776
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3446"
+id: "bcb:circular:3446"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3446"
 titulo: "Circular Nº 3.446"
-data_publicacao: "2009-03-26"
+data: "2009-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares nº 3.434, de 4 de fevereiro de 2009, e 3.443, de 6 de março de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3446"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-26"
 ementa: "Altera as Circulares nº 3.434, de 4 de fevereiro de 2009, e 3.443, de 6 de março de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3446"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.446
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3565"
+id: "bcb:resolucao:3565"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3565"
 titulo: "Resolução Nº 3.565"
-data_publicacao: "2008-05-29"
+data: "2008-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relativos ao registro contábil de reavaliação de imóveis de uso próprio por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3565"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-29"
 ementa: "Estabelece procedimentos relativos ao registro contábil de reavaliação de imóveis de uso próprio por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3565"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.565
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2759"
+id: "bcb:circular:2759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2759"
 titulo: "Circular Nº 2.759"
-data_publicacao: "1997-06-04"
+data: "1997-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine as regras para o recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas pignoratícias de debêntures e títulos de emissão própria."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-04"
 ementa: "Redefine as regras para o recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas pignoratícias de debêntures e títulos de emissão própria."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.759
 

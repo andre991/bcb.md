@@ -1,15 +1,20 @@
 ---
-id: "resolucao-675"
+id: "bcb:resolucao:675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "675"
 titulo: "Resolução Nº 675"
-data_publicacao: "1981-01-22"
+data: "1981-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - NAO INCIDENCIA SOBRE ERVA MATE CANCHEADA, HEMATITAS E COUROS CURTIDOS. REVOGACAO DA RESOLUCAO 642, DE 22/10/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-01-22"
 ementa: "IMPOSTO DE EXPORTACAO - NAO INCIDENCIA SOBRE ERVA MATE CANCHEADA, HEMATITAS E COUROS CURTIDOS. REVOGACAO DA RESOLUCAO 642, DE 22/10/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 675
 

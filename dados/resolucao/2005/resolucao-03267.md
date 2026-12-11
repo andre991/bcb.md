@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3267"
+id: "bcb:resolucao:3267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3267"
 titulo: "Resolução Nº 3.267"
-data_publicacao: "2005-03-10"
+data: "2005-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de disponibilidades das empresas públicas e das sociedades de economia mista integrantes da Administração Federal Indireta."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-10"
 ementa: "Dispõe sobre a aplicação de disponibilidades das empresas públicas e das sociedades de economia mista integrantes da Administração Federal Indireta."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.267
 

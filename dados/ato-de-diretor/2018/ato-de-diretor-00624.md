@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-624"
+id: "bcb:ato-de-diretor:624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "624"
 titulo: "Ato de Diretor N° 624"
-data_publicacao: "2018-01-23"
+data: "2018-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Nomeia Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-23"
 ementa: "Nomeia Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 624
 

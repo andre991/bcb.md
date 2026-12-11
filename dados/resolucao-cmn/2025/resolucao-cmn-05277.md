@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5277"
+id: "bcb:resolucao-cmn:5277"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5277"
 titulo: "Resolução CMN N° 5.277"
-data_publicacao: "2025-12-19"
+data: "2025-12-19"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras aplicáveis às linhas de financiamento para aquisição de caminhões novos ou seminovos para renovação de frota, de que trata o art. 2º da Medida Provisória nº 1.328, de 16 de dezembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5277"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-19"
 ementa: "Estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras aplicáveis às linhas de financiamento para aquisição de caminhões novos ou seminovos para renovação de frota, de que trata o art. 2º da Medida Provisória nº 1.328, de 16 de dezembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5277"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.277
 

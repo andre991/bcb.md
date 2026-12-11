@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4775"
+id: "bcb:resolucao:4775"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4775"
 titulo: "Resolução N° 4.775"
-data_publicacao: "2020-01-29"
+data: "2020-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.427, de 21 de dezembro de 2006, para definir a atualização do Plano Bienal de Supervisão da Comissão de Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4775"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-29"
 ementa: "Altera a Resolução nº 3.427, de 21 de dezembro de 2006, para definir a atualização do Plano Bienal de Supervisão da Comissão de Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4775"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.775
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3456"
+id: "bcb:carta-circular:3456"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3456"
 titulo: "Carta Circular Nº 3.456"
-data_publicacao: "2010-06-29"
+data: "2010-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para registros no sistema RECOR das operações enquadradas no Proagro Mais, de que trata a Resolução nº 3.867, de 10 de junho de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3456"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-29"
 ementa: "Divulga procedimentos para registros no sistema RECOR das operações enquadradas no Proagro Mais, de que trata a Resolução nº 3.867, de 10 de junho de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3456"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.456
 

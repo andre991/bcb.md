@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1032"
+id: "bcb:resolucao:1032"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1032"
 titulo: "Resolução Nº 1.032"
-data_publicacao: "1985-06-28"
+data: "1985-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "ADEQUACAO DA TAXA DE RENDIMENTO REAL PRODUZIDO POR APLICACOES FINANCEIRAS COM CORRECAO MONETARIA PREFIXADA. SUBSTITUICAO DA TABELA DE QUE TRATA A RESOLUCAO 772, DE 03/11/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1032"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-28"
 ementa: "ADEQUACAO DA TAXA DE RENDIMENTO REAL PRODUZIDO POR APLICACOES FINANCEIRAS COM CORRECAO MONETARIA PREFIXADA. SUBSTITUICAO DA TABELA DE QUE TRATA A RESOLUCAO 772, DE 03/11/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1032"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.032
 

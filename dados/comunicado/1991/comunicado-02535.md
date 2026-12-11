@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2535"
+id: "bcb:comunicado:2535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2535"
 titulo: "COMUNICADO N. 002535"
-data_publicacao: "1991-09-13"
+data: "1991-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ESCLARECIMENTOS A RESPEITO DA PRESTACAO DE INFORMACOES VIA TRANSACAO PREN700 DO SISBACEN - CIRCULAR N. 2.002, DE 06.08.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-13"
 ementa: "DIVULGA ESCLARECIMENTOS A RESPEITO DA PRESTACAO DE INFORMACOES VIA TRANSACAO PREN700 DO SISBACEN - CIRCULAR N. 2.002, DE 06.08.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002535
 

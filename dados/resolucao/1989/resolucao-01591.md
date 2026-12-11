@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1591"
+id: "bcb:resolucao:1591"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1591"
 titulo: "Resolução Nº 1.591"
-data_publicacao: "1989-03-29"
+data: "1989-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA O BANCO CENTRAL A CONCEDER, MEDIANTE SOLICITACAO FORMAL, PRORROGACAO, POR ATE 90 DIAS, DO PRAZO PREVISTO NA ALINEA \"B\" DO ITEM XVI DA RESOLUCAO 1339, DE 15/06/87, PARA ADAPTACAO DE INSTITUICOES LIGADAS A AREA DE MERCADO DE CAPITAIS AOS LIMITES MINIMOS DE CAPITAL REALIZADO E DE PATRIMONIO LIQUIDO FIXADOS NA MENCIONADA RESOLUCAO, COM AS MODIFICACOES INTRODUZIDAS PELA RESOLUCAO 1409, DE 29/10/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1591"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-29"
 ementa: "AUTORIZA O BANCO CENTRAL A CONCEDER, MEDIANTE SOLICITACAO FORMAL, PRORROGACAO, POR ATE 90 DIAS, DO PRAZO PREVISTO NA ALINEA \"B\" DO ITEM XVI DA RESOLUCAO 1339, DE 15/06/87, PARA ADAPTACAO DE INSTITUICOES LIGADAS A AREA DE MERCADO DE CAPITAIS AOS LIMITES MINIMOS DE CAPITAL REALIZADO E DE PATRIMONIO LIQUIDO FIXADOS NA MENCIONADA RESOLUCAO, COM AS MODIFICACOES INTRODUZIDAS PELA RESOLUCAO 1409, DE 29/10/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1591"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.591
 

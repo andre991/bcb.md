@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1948"
+id: "bcb:resolucao:1948"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1948"
 titulo: "Resolução Nº 1.948"
-data_publicacao: "1992-07-29"
+data: "1992-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE LIMITE DE DIVERSIFICAÇÃO DE RISCO PARA AS SOCIEDADES CORRETORAS E DISTRIBUIDORAS DE TÍTULOS E VALORES MOBILIÁRIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1948"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-29"
 ementa: "ESTABELECE LIMITE DE DIVERSIFICAÇÃO DE RISCO PARA AS SOCIEDADES CORRETORAS E DISTRIBUIDORAS DE TÍTULOS E VALORES MOBILIÁRIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1948"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.948
 

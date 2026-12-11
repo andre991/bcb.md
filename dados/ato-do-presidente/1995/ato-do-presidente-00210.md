@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-210"
+id: "bcb:ato-do-presidente:210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "210"
 titulo: "ATO-PRESI N. 000210"
-data_publicacao: "1995-02-02"
+data: "1995-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. RUI FIGUEIREDO DE MORAES das funcoes de liquidante da CAIXA ECONOMICA DO ESTADO DE GOIAS - CAIXEGO - Em Liquidacao Extrajudicial, com sede na cidade de Goiania (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-02"
 ementa: "I - dispensar o Sr. RUI FIGUEIREDO DE MORAES das funcoes de liquidante da CAIXA ECONOMICA DO ESTADO DE GOIAS - CAIXEGO - Em Liquidacao Extrajudicial, com sede na cidade de Goiania (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000210
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-503"
+id: "bcb:circular:503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "503"
 titulo: "Circular Nº 503"
-data_publicacao: "1980-02-13"
+data: "1980-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - LIBERACAO DOS DEPOSITOS EM MOEDA ESTRANGEIRA - RESOLUCAO 595, DE 16/01/80 - NORMAS COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-02-13"
 ementa: "EMPRESTIMOS EXTERNOS - LIBERACAO DOS DEPOSITOS EM MOEDA ESTRANGEIRA - RESOLUCAO 595, DE 16/01/80 - NORMAS COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 503
 

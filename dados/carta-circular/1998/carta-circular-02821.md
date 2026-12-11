@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2821"
+id: "bcb:carta-circular:2821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2821"
 titulo: "Carta Circular Nº 2.821"
-data_publicacao: "1998-11-03"
+data: "1998-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da antecipacao voluntaria das contribuicoes ordinarias ao Fundo Garantidor de Credito (FGC) de que trata a Circular n. 2.846, de 30.10.98."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-03"
 ementa: "Esclarece acerca da antecipacao voluntaria das contribuicoes ordinarias ao Fundo Garantidor de Credito (FGC) de que trata a Circular n. 2.846, de 30.10.98."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.821
 

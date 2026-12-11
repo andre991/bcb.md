@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35796"
+id: "bcb:comunicado:35796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35796"
 titulo: "Comunicado N° 35.796"
-data_publicacao: "2020-06-10"
+data: "2020-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-10"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.796
 

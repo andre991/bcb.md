@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38208"
+id: "bcb:comunicado:38208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38208"
 titulo: "Comunicado N° 38.208"
-data_publicacao: "2022-01-19"
+data: "2022-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da CREDZ S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da CREDZ S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.208
 

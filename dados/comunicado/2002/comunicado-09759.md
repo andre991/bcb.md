@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9759"
+id: "bcb:comunicado:9759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9759"
 titulo: "COMUNICADO N. 009759"
-data_publicacao: "2002-07-16"
+data: "2002-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 13, 14 e 15 de julho de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-16"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 13, 14 e 15 de julho de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009759
 

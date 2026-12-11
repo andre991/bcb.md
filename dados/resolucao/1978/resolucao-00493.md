@@ -1,15 +1,20 @@
 ---
-id: "resolucao-493"
+id: "bcb:resolucao:493"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "493"
 titulo: "Resolução Nº 493"
-data_publicacao: "1978-10-19"
+data: "1978-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - CRIACAO DOS POSTOS AVANCADOS DE CREDITO RURAL (PACRE) - ESTAO REGISTRADOS EM ATA VARIOS DEBATES SOBRE O ASSUNTO, TENDO O CONSELHO APROVADO O VOTO E DETERMINADO ALTERACOES NA MINUTA DE RESOLUCAO APRESENTADA NA REUNIAO (ITENS IV, V E XI). ESTE VOTO INCORPORA O CMN 279/78."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=493"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-10-19"
 ementa: "CREDITO RURAL - CRIACAO DOS POSTOS AVANCADOS DE CREDITO RURAL (PACRE) - ESTAO REGISTRADOS EM ATA VARIOS DEBATES SOBRE O ASSUNTO, TENDO O CONSELHO APROVADO O VOTO E DETERMINADO ALTERACOES NA MINUTA DE RESOLUCAO APRESENTADA NA REUNIAO (ITENS IV, V E XI). ESTE VOTO INCORPORA O CMN 279/78."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=493"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 493
 

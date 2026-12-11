@@ -1,15 +1,20 @@
 ---
-id: "circular-1859"
+id: "bcb:circular:1859"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1859"
 titulo: "Circular Nº 1.859"
-data_publicacao: "1990-12-14"
+data: "1990-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA O DIA 02.01.91 PARA INÍCIO DA VIGÊNCIA DO REGULAMENTO DO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA SELIC, APROVADO PELA CIRCULAR Nº 1.594, DE 09.03.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1859"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-14"
 ementa: "FIXA O DIA 02.01.91 PARA INÍCIO DA VIGÊNCIA DO REGULAMENTO DO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA SELIC, APROVADO PELA CIRCULAR Nº 1.594, DE 09.03.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1859"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.859
 

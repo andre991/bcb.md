@@ -1,15 +1,20 @@
 ---
-id: "resolucao-926"
+id: "bcb:resolucao:926"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "926"
 titulo: "Resolução Nº 926"
-data_publicacao: "1984-06-07"
+data: "1984-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DA RESOLUCAO 923, DE 17/05/84 - ABONO DE JUROS SOBRE O DEPOSITO EM MOEDA ESTRANGEIRA NO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=926"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-06-07"
 ementa: "ALTERACAO DA RESOLUCAO 923, DE 17/05/84 - ABONO DE JUROS SOBRE O DEPOSITO EM MOEDA ESTRANGEIRA NO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=926"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 926
 

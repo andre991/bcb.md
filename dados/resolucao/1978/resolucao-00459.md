@@ -1,15 +1,20 @@
 ---
-id: "resolucao-459"
+id: "bcb:resolucao:459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "459"
 titulo: "Resolução Nº 459"
-data_publicacao: "1978-01-30"
+data: "1978-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "ELEVACAO DO VALOR DO RECOLHIMENTO RESTITUIVEL PARA VIAGENS AO EXTERIOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-01-30"
 ementa: "ELEVACAO DO VALOR DO RECOLHIMENTO RESTITUIVEL PARA VIAGENS AO EXTERIOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 459
 

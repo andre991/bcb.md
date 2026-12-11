@@ -1,15 +1,20 @@
 ---
-id: "circular-623"
+id: "bcb:circular:623"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "623"
 titulo: "Circular Nº 623"
-data_publicacao: "1981-03-31"
+data: "1981-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta aos fundos de investimento, mútuos e fiscais, bem como as sociedades de investimento, substituírem, em sua escrituração contábil, o livro \"diário\", pelo de \"balancetes diários e balanços\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=623"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-31"
 ementa: "Faculta aos fundos de investimento, mútuos e fiscais, bem como as sociedades de investimento, substituírem, em sua escrituração contábil, o livro \"diário\", pelo de \"balancetes diários e balanços\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=623"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 623
 

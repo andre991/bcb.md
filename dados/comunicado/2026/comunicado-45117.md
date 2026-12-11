@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45117"
+id: "bcb:comunicado:45117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45117"
 titulo: "Comunicado N° 45.117"
-data_publicacao: "2026-04-23"
+data: "2026-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 22 de setembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-23"
 ementa: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 22 de setembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.117
 

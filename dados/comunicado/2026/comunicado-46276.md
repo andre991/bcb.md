@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46276"
+id: "bcb:comunicado:46276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46276"
 titulo: "Comunicado N° 46.276"
-data_publicacao: "2026-11-12"
+data: "2026-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o arquivamento do inquérito e o levantamento da indisponibilidade dos bens dos controladores e dos ex-administradores da CBSF Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-12"
 ementa: "Comunica o arquivamento do inquérito e o levantamento da indisponibilidade dos bens dos controladores e dos ex-administradores da CBSF Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.276
 

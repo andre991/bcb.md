@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1082"
+id: "bcb:ato-do-presidente:1082"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1082"
 titulo: "ATO-PRESI N. 001082"
-data_publicacao: "2004-11-12"
+data: "2004-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar intervenção no BANCO SANTOS S.A. (CNPJ 58.257.619/0001-66), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1082"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-12"
 ementa: "I - decretar intervenção no BANCO SANTOS S.A. (CNPJ 58.257.619/0001-66), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1082"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001082
 

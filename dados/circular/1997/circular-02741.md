@@ -1,15 +1,20 @@
 ---
-id: "circular-2741"
+id: "bcb:circular:2741"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2741"
 titulo: "Circular Nº 2.741"
-data_publicacao: "1997-02-27"
+data: "1997-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para registro de investimentos brasileiros no exterior em \"Depositary Receipts\" - (DR's), com lastro em valores mobiliários de emissão de empresas com sede no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2741"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-27"
 ementa: "Estabelece condições para registro de investimentos brasileiros no exterior em \"Depositary Receipts\" - (DR's), com lastro em valores mobiliários de emissão de empresas com sede no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2741"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.741
 

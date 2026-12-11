@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7818"
+id: "bcb:comunicado:7818"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7818"
 titulo: "COMUNICADO N. 007818"
-data_publicacao: "2000-08-31"
+data: "2000-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os criterios adotados para a expressao da taxa de rentabilidade associada ao preco ou a cotacao de titulos federais registrados no Sistema Especial de Liquidacao e de Custodia (SELIC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7818"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-31"
 ementa: "Divulga os criterios adotados para a expressao da taxa de rentabilidade associada ao preco ou a cotacao de titulos federais registrados no Sistema Especial de Liquidacao e de Custodia (SELIC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7818"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007818
 

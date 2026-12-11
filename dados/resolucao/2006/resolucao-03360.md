@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3360"
+id: "bcb:resolucao:3360"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3360"
 titulo: "Resolução Nº 3.360"
-data_publicacao: "2006-04-05"
+data: "2006-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Institui, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), linhas de crédito destinadas ao financiamento da colheita e estocagem de café do período agrícola 2005/2006 e para Financiamento para Aquisição de Café (FAC) pelas indústrias, e dispõe sobre comercialização dos cafés arábica e robusta da safra 2005/2006, ao amparo da Linha Especial de Crédito (LEC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3360"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-05"
 ementa: "Institui, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), linhas de crédito destinadas ao financiamento da colheita e estocagem de café do período agrícola 2005/2006 e para Financiamento para Aquisição de Café (FAC) pelas indústrias, e dispõe sobre comercialização dos cafés arábica e robusta da safra 2005/2006, ao amparo da Linha Especial de Crédito (LEC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3360"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.360
 

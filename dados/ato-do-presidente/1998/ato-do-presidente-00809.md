@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-809"
+id: "bcb:ato-do-presidente:809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "809"
 titulo: "ATO-PRESI N. 000809"
-data_publicacao: "1998-06-19"
+data: "1998-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao extrajudicial da BMD S.A. SERVICOS TECNICOS E ADMINISTRATIVOS (CGC n. 48.251.722), com sede em Sao Caetano do Sul (SP); II - nomear liquidante, com amplos poderes de administracao e liquidacao, o Sr. FLAVIO FERNANDES, carteira de identidade n. 4981859 - SSP/SP e CPF n. 288.768.308-04; III - indicar como termo legal da liquidacao extrajudicial o dia 16 de marco de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-19"
 ementa: "I - decretar, por extensao, a liquidacao extrajudicial da BMD S.A. SERVICOS TECNICOS E ADMINISTRATIVOS (CGC n. 48.251.722), com sede em Sao Caetano do Sul (SP); II - nomear liquidante, com amplos poderes de administracao e liquidacao, o Sr. FLAVIO FERNANDES, carteira de identidade n. 4981859 - SSP/SP e CPF n. 288.768.308-04; III - indicar como termo legal da liquidacao extrajudicial o dia 16 de marco de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000809
 

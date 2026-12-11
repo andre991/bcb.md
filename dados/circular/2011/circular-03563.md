@@ -1,15 +1,20 @@
 ---
-id: "circular-3563"
+id: "bcb:circular:3563"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3563"
 titulo: "Circular Nº 3.563"
-data_publicacao: "2011-11-11"
+data: "2011-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.360, de 12 de setembro de 2007, que estabelece os procedimentos para o cálculo da parcela do Patrimônio de Referência Exigido (PRE) referente às exposições ponderadas por fator de risco (PEPR), e a Circular nº 3.512, de 25 de novembro de 2010, que dispõe sobre o pagamento do valor mínimo da fatura de cartão de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3563"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-11"
 ementa: "Altera a Circular nº 3.360, de 12 de setembro de 2007, que estabelece os procedimentos para o cálculo da parcela do Patrimônio de Referência Exigido (PRE) referente às exposições ponderadas por fator de risco (PEPR), e a Circular nº 3.512, de 25 de novembro de 2010, que dispõe sobre o pagamento do valor mínimo da fatura de cartão de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3563"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.563
 

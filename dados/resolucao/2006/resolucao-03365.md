@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3365"
+id: "bcb:resolucao:3365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3365"
 titulo: "Resolução Nº 3.365"
-data_publicacao: "2006-04-26"
+data: "2006-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui o art. 9º-F na Resolução nº 2.827, de 30 de março de 2001. Programa de Intervenções Viárias (Provias)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-26"
 ementa: "Inclui o art. 9º-F na Resolução nº 2.827, de 30 de março de 2001. Programa de Intervenções Viárias (Provias)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.365
 

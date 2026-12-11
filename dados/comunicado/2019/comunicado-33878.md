@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33878"
+id: "bcb:comunicado:33878"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33878"
 titulo: "Comunicado N° 33.878"
-data_publicacao: "2019-07-19"
+data: "2019-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Coimex Administradora de Consórcios LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33878"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Coimex Administradora de Consórcios LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33878"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.878
 

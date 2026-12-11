@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8962"
+id: "bcb:comunicado:8962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8962"
 titulo: "COMUNICADO N. 008962"
-data_publicacao: "2001-10-22"
+data: "2001-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no periodo de 22/10 a 26/10/2001"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-22"
 ementa: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no periodo de 22/10 a 26/10/2001"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008962
 

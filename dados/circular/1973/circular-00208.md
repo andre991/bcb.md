@@ -1,15 +1,20 @@
 ---
-id: "circular-208"
+id: "bcb:circular:208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "208"
 titulo: "Circular Nº 208"
-data_publicacao: "1973-06-12"
+data: "1973-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "PADRONIZACAO DO CHEQUE - CIRCULAR 131, DE 17/10/69 - PROPOSTA ALTERACAO DO ITEM VIII DA CIRCULAR 211, DE 24/07/73, RELATIVO AO DIMENSIONAMENTO DO CARATER CMC-7, PADRONIZADO PELA EUROPEAN COMPUTER MANUFACTURERS ASSOCIATION (ECMA) - DIMENSIONAMENTO DOS CARACTERES DO CHEQUE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-06-12"
 ementa: "PADRONIZACAO DO CHEQUE - CIRCULAR 131, DE 17/10/69 - PROPOSTA ALTERACAO DO ITEM VIII DA CIRCULAR 211, DE 24/07/73, RELATIVO AO DIMENSIONAMENTO DO CARATER CMC-7, PADRONIZADO PELA EUROPEAN COMPUTER MANUFACTURERS ASSOCIATION (ECMA) - DIMENSIONAMENTO DOS CARACTERES DO CHEQUE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 208
 

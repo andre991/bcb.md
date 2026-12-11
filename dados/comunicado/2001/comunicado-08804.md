@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8804"
+id: "bcb:comunicado:8804"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8804"
 titulo: "COMUNICADO N. 008804"
-data_publicacao: "2001-08-31"
+data: "2001-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a inclusao do tipo de conta \"69 - Corretagem\" e expede instru- coes para o registro de operacoes com intermediacao no Sistema Espe- cial de Liquidacao e de Custodia (Selic)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8804"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-31"
 ementa: "Divulga a inclusao do tipo de conta \"69 - Corretagem\" e expede instru- coes para o registro de operacoes com intermediacao no Sistema Espe- cial de Liquidacao e de Custodia (Selic)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8804"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008804
 

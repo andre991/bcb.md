@@ -1,15 +1,20 @@
 ---
-id: "resolucao-421"
+id: "bcb:resolucao:421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "421"
 titulo: "Resolução Nº 421"
-data_publicacao: "1977-03-23"
+data: "1977-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE QUOTA DE CONTRIBUICAO AD VALOREM INCIDENTE SOBRE OS PRECOS FOB DE EXPORTACAO DE SOJA EM GRAO, OLEO, FARELO E TORTA DE SOJA RECOLHIMENTO E APLICACAO DESSES RECURSOS - MINUTA DE COMUNICADO GECAM."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-03-23"
 ementa: "ESTABELECE QUOTA DE CONTRIBUICAO AD VALOREM INCIDENTE SOBRE OS PRECOS FOB DE EXPORTACAO DE SOJA EM GRAO, OLEO, FARELO E TORTA DE SOJA RECOLHIMENTO E APLICACAO DESSES RECURSOS - MINUTA DE COMUNICADO GECAM."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 421
 

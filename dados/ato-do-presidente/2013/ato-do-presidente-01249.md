@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1249"
+id: "bcb:ato-do-presidente:1249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1249"
 titulo: "Ato do Presidente Nº 1.249"
-data_publicacao: "2013-06-13"
+data: "2013-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Oboé Tecnologia e Serviços Financeiros S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-13"
 ementa: "Declara cessada a liquidação extrajudicial da Oboé Tecnologia e Serviços Financeiros S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.249
 

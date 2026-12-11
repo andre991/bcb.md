@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-853"
+id: "bcb:ato-do-presidente:853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "853"
 titulo: "ATO-PRESI N. 000853"
-data_publicacao: "1999-04-29"
+data: "1999-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado pelo Ato PRESI n. 837, de 30.10.98, publicado no Diario Oficial da Uniao de 04.11.98, no BANCO MARTINELLI S.A. (CGC n. 61.083.697/0001-04), com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-29"
 ementa: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado pelo Ato PRESI n. 837, de 30.10.98, publicado no Diario Oficial da Uniao de 04.11.98, no BANCO MARTINELLI S.A. (CGC n. 61.083.697/0001-04), com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000853
 

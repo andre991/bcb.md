@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30517"
+id: "bcb:comunicado:30517"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30517"
 titulo: "Comunicado N° 30.517"
-data_publicacao: "2017-03-15"
+data: "2017-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 14 de março de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30517"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-15"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 14 de março de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30517"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.517
 

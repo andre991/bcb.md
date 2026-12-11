@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5560"
+id: "bcb:comunicado:5560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5560"
 titulo: "COMUNICADO N. 005560"
-data_publicacao: "1997-03-18"
+data: "1997-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financei- ras e Bolsas de Valores a inciden- cia de indisponibilidade sobre os bens de ex-administrador da CAVESA ADMINISTRADORA DE CONSORCIO S/C LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-18"
 ementa: "Comunica as Instituicoes Financei- ras e Bolsas de Valores a inciden- cia de indisponibilidade sobre os bens de ex-administrador da CAVESA ADMINISTRADORA DE CONSORCIO S/C LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005560
 

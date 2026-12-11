@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16969"
+id: "bcb:comunicado:16969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16969"
 titulo: "COMUNICADO N. 016969"
-data_publicacao: "2008-06-03"
+data: "2008-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-03"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016969
 

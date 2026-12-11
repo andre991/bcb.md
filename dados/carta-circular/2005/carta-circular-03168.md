@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3168"
+id: "bcb:carta-circular:3168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3168"
 titulo: "Carta Circular Nº 3.168"
-data_publicacao: "2005-02-23"
+data: "2005-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a contabilização de operações de financiamento à importação sem risco cambial para o tomador."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-23"
 ementa: "Esclarece sobre a contabilização de operações de financiamento à importação sem risco cambial para o tomador."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.168
 

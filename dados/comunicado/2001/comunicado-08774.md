@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8774"
+id: "bcb:comunicado:8774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8774"
 titulo: "COMUNICADO N. 008774"
-data_publicacao: "2001-08-23"
+data: "2001-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Momento Distribuidora de Titulos e Valores Mobiliarios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-23"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Momento Distribuidora de Titulos e Valores Mobiliarios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008774
 

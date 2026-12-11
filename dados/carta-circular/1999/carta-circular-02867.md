@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2867"
+id: "bcb:carta-circular:2867"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2867"
 titulo: "Carta Circular Nº 2.867"
-data_publicacao: "1999-08-17"
+data: "1999-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtitulo no COSIF e esclarece acerca da negociacao e contabilizacao de operacoes de compra ou recompra de titulos de renda fixa de emissao ou aceite proprio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2867"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-17"
 ementa: "Cria subtitulo no COSIF e esclarece acerca da negociacao e contabilizacao de operacoes de compra ou recompra de titulos de renda fixa de emissao ou aceite proprio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2867"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.867
 

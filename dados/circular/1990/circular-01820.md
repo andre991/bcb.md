@@ -1,15 +1,20 @@
 ---
-id: "circular-1820"
+id: "bcb:circular:1820"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1820"
 titulo: "Circular Nº 1.820"
-data_publicacao: "1990-09-21"
+data: "1990-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "APLICACOES NO CREDITO RURAL DE RECURSOS CAPTADOS EM DEPOSITOS DE POUPANCA - INSTITUICAO DO DEMONSTRATIVO DAS APLICACOES E DEFINICAO DAS PENALIDADES PELA NAO OBSERVANCIA DO DIRECIONAMENTO DETERMINADO PELA RESOLUCAO 1745, DE 30/08/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1820"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-21"
 ementa: "APLICACOES NO CREDITO RURAL DE RECURSOS CAPTADOS EM DEPOSITOS DE POUPANCA - INSTITUICAO DO DEMONSTRATIVO DAS APLICACOES E DEFINICAO DAS PENALIDADES PELA NAO OBSERVANCIA DO DIRECIONAMENTO DETERMINADO PELA RESOLUCAO 1745, DE 30/08/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1820"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.820
 

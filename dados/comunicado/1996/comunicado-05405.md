@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5405"
+id: "bcb:comunicado:5405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5405"
 titulo: "COMUNICADO N. 005405"
-data_publicacao: "1996-12-05"
+data: "1996-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica, as Instituicoes Finan- ceiras e Bolsas de Valores, a exclusao de nome de ex-adminis- trador incluido no Comunicado n. 005179."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-05"
 ementa: "Comunica, as Instituicoes Finan- ceiras e Bolsas de Valores, a exclusao de nome de ex-adminis- trador incluido no Comunicado n. 005179."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005405
 

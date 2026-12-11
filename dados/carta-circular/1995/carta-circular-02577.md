@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2577"
+id: "bcb:carta-circular:2577"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2577"
 titulo: "Carta Circular Nº 2.577"
-data_publicacao: "1995-09-06"
+data: "1995-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Institui demonstrativo para acompanhamento das operacoes formalizadas com recursos externos, de que trata a Resolucao n. 2.148, de 16.03.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2577"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-06"
 ementa: "Institui demonstrativo para acompanhamento das operacoes formalizadas com recursos externos, de que trata a Resolucao n. 2.148, de 16.03.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2577"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.577
 

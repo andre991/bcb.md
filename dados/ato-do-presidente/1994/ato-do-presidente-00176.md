@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-176"
+id: "bcb:ato-do-presidente:176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "176"
 titulo: "ATO-PRESI N. 000176"
-data_publicacao: "1994-12-30"
+data: "1994-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. EDUARDO MARTINHO das funcoes de liquidante da CAIXA ECONOMICA DO ESTADO DE GOIAS - CAIXEGO - Em Li- quidacao Extrajudicial, com sede na cidade de Goiania (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-30"
 ementa: "I - dispensar o Sr. EDUARDO MARTINHO das funcoes de liquidante da CAIXA ECONOMICA DO ESTADO DE GOIAS - CAIXEGO - Em Li- quidacao Extrajudicial, com sede na cidade de Goiania (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000176
 

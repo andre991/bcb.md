@@ -1,15 +1,20 @@
 ---
-id: "circular-4006"
+id: "bcb:circular:4006"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4006"
 titulo: "Circular N° 4.006"
-data_publicacao: "2020-04-22"
+data: "2020-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares ns. 3.644, de 4 de março de 2013, e 3.748, de 27 de fevereiro de 2015, relativas ao procedimento para cálculo do requerimento de capital das exposições sujeitas a risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWACPAD) e à metodologia de apuração da Razão de Alavancagem, respectivamente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4006"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-22"
 ementa: "Altera as Circulares ns. 3.644, de 4 de março de 2013, e 3.748, de 27 de fevereiro de 2015, relativas ao procedimento para cálculo do requerimento de capital das exposições sujeitas a risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWACPAD) e à metodologia de apuração da Razão de Alavancagem, respectivamente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4006"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.006
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3815"
+id: "bcb:circular:3815"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3815"
 titulo: "Circular N° 3.815"
-data_publicacao: "2016-12-07"
+data: "2016-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Circular nº 3.682, de 4 de novembro de 2013, que disciplina a prestação de serviço de pagamento no âmbito dos arranjos de pagamentos integrantes do Sistema de Pagamentos Brasileiro (SPB), estabelece os critérios segundo os quais os arranjos de pagamento não integrarão o SPB e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3815"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-07"
 ementa: "Altera o Regulamento anexo à Circular nº 3.682, de 4 de novembro de 2013, que disciplina a prestação de serviço de pagamento no âmbito dos arranjos de pagamentos integrantes do Sistema de Pagamentos Brasileiro (SPB), estabelece os critérios segundo os quais os arranjos de pagamento não integrarão o SPB e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3815"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.815
 

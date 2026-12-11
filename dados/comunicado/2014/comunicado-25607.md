@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25607"
+id: "bcb:comunicado:25607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25607"
 titulo: "Comunicado Nº 25.607"
-data_publicacao: "2014-04-09"
+data: "2014-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa Crédito de Livre Admissão de Associados do Noroeste de Mato Grosso - Sicredi Noroeste MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa Crédito de Livre Admissão de Associados do Noroeste de Mato Grosso - Sicredi Noroeste MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.607
 

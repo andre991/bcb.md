@@ -1,15 +1,20 @@
 ---
-id: "circular-1317"
+id: "bcb:circular:1317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1317"
 titulo: "Circular Nº 1.317"
-data_publicacao: "1988-05-27"
+data: "1988-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "OTN - OBRIGACAO DO TESOURO NACIONAL - DIVULGACAO DO COEFICIENTE DE ATUALIZACAO MENSAL, CONFORME DETERMINA A RESOLUCAO 1338, DE 15/06/87, PARA O MES DE JUNHO DE 1988 E 1,17780157. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-05-27"
 ementa: "OTN - OBRIGACAO DO TESOURO NACIONAL - DIVULGACAO DO COEFICIENTE DE ATUALIZACAO MENSAL, CONFORME DETERMINA A RESOLUCAO 1338, DE 15/06/87, PARA O MES DE JUNHO DE 1988 E 1,17780157. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.317
 

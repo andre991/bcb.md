@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27422"
+id: "bcb:comunicado:27422"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27422"
 titulo: "Comunicado Nº 27.422"
-data_publicacao: "2015-03-11"
+data: "2015-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27422"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-11"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27422"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.422
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2305"
+id: "bcb:resolucao:2305"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2305"
 titulo: "Resolução Nº 2.305"
-data_publicacao: "1996-08-08"
+data: "1996-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições da Resolução nº 2.295, de 28.06.96, e autoriza prorrogação de prazo de parcela de financiamento de custeio de arroz irrigado da safra 1995/96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2305"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-08"
 ementa: "Altera disposições da Resolução nº 2.295, de 28.06.96, e autoriza prorrogação de prazo de parcela de financiamento de custeio de arroz irrigado da safra 1995/96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2305"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.305
 

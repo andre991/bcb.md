@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40097"
+id: "bcb:comunicado:40097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40097"
 titulo: "Comunicado N° 40.097"
-data_publicacao: "2023-04-27"
+data: "2023-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração do endereço IP do host sta.bcb.gov.br."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-27"
 ementa: "Comunica a alteração do endereço IP do host sta.bcb.gov.br."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.097
 

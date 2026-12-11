@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-72"
+id: "bcb:instrucao-normativa-bcb:72"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "72"
 titulo: "Instrução Normativa BCB N° 72"
-data_publicacao: "2021-01-25"
+data: "2021-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções de preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que trata a Carta Circular nº 3.663, de 27 de junho de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=72"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-25"
 ementa: "Altera o Leiaute e as Instruções de preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que trata a Carta Circular nº 3.663, de 27 de junho de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=72"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 72
 

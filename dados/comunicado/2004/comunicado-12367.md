@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12367"
+id: "bcb:comunicado:12367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12367"
 titulo: "COMUNICADO N. 012367"
-data_publicacao: "2004-07-21"
+data: "2004-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Agência de Fomento do Estado de Santa Catarina S.A. - BADESC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-21"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Agência de Fomento do Estado de Santa Catarina S.A. - BADESC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012367
 

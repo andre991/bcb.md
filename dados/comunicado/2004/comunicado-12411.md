@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12411"
+id: "bcb:comunicado:12411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12411"
 titulo: "COMUNICADO N. 012411"
-data_publicacao: "2004-08-05"
+data: "2004-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 04 de agosto de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-05"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 04 de agosto de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012411
 

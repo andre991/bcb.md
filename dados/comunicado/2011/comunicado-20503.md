@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20503"
+id: "bcb:comunicado:20503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20503"
 titulo: "COMUNICADO N. 020503"
-data_publicacao: "2011-01-18"
+data: "2011-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa a vinculação de contratos de câmbio a Declarações de Despachos de Exportação (DDE) e a Declarações de Importação (DI) e estabelece outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-18"
 ementa: "Dispensa a vinculação de contratos de câmbio a Declarações de Despachos de Exportação (DDE) e a Declarações de Importação (DI) e estabelece outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020503
 

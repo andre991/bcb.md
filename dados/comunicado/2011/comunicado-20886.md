@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20886"
+id: "bcb:comunicado:20886"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20886"
 titulo: "COMUNICADO N. 020886"
-data_publicacao: "2011-04-11"
+data: "2011-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Mútuo dos Empresários de Franca e Região Cred- Acif."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20886"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-11"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Mútuo dos Empresários de Franca e Região Cred- Acif."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20886"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020886
 

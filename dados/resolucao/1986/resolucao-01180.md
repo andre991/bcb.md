@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1180"
+id: "bcb:resolucao:1180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1180"
 titulo: "Resolução Nº 1.180"
-data_publicacao: "1986-09-04"
+data: "1986-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE FIO DE NAILON, LUSTROSO, (TRILOBOL), NBM, PELO PRAZO DE SEIS MESES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-04"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE FIO DE NAILON, LUSTROSO, (TRILOBOL), NBM, PELO PRAZO DE SEIS MESES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.180
 

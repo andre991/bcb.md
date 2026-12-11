@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11609"
+id: "bcb:comunicado:11609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11609"
 titulo: "COMUNICADO N. 011609"
-data_publicacao: "2003-11-19"
+data: "2003-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções de Pará de Minas Ltda.- ASCICRED, em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-19"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções de Pará de Minas Ltda.- ASCICRED, em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011609
 

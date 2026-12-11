@@ -1,15 +1,20 @@
 ---
-id: "circular-991"
+id: "bcb:circular:991"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "991"
 titulo: "Circular Nº 991"
-data_publicacao: "1986-01-16"
+data: "1986-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "REDUCAO A ZERO DO RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A PRAZO DOS BANCOS COMERCIAIS, DE DESENVOLVIMENTO E DE INVESTIMENTO, A PARTIR DA POSICAO DE 31/12/85 - OS EXCESSOS APURADOS SERAO DEVOLVIDOS NO PRAZO E NA FORMA PREVISTOS NO ITEM IV DA RESOLUCAO 1030, DE 28/06/85 - REVOGA A CIRCULAR 979, DE 19/12/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=991"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-16"
 ementa: "REDUCAO A ZERO DO RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A PRAZO DOS BANCOS COMERCIAIS, DE DESENVOLVIMENTO E DE INVESTIMENTO, A PARTIR DA POSICAO DE 31/12/85 - OS EXCESSOS APURADOS SERAO DEVOLVIDOS NO PRAZO E NA FORMA PREVISTOS NO ITEM IV DA RESOLUCAO 1030, DE 28/06/85 - REVOGA A CIRCULAR 979, DE 19/12/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=991"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 991
 

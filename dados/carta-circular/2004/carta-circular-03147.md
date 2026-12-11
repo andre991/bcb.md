@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3147"
+id: "bcb:carta-circular:3147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3147"
 titulo: "Carta Circular Nº 3.147"
-data_publicacao: "2004-09-29"
+data: "2004-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida procedimentos contábeis aplicáveis aos grupos de consórcio e atualiza função de títulos contábeis de uso das administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-29"
 ementa: "Altera e consolida procedimentos contábeis aplicáveis aos grupos de consórcio e atualiza função de títulos contábeis de uso das administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.147
 

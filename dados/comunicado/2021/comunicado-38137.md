@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38137"
+id: "bcb:comunicado:38137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38137"
 titulo: "Comunicado N° 38.137"
-data_publicacao: "2021-12-31"
+data: "2021-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-31"
 ementa: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.137
 

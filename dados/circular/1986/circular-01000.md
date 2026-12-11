@@ -1,15 +1,20 @@
 ---
-id: "circular-1000"
+id: "bcb:circular:1000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1000"
 titulo: "Circular Nº 1.000"
-data_publicacao: "1986-02-27"
+data: "1986-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Determina que não haverá expediente bancário para o público no dia 28/2/86 e será considerado dia não-útil para fins de recolhimento compulsório."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-02-27"
 ementa: "Determina que não haverá expediente bancário para o público no dia 28/2/86 e será considerado dia não-útil para fins de recolhimento compulsório."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.000
 

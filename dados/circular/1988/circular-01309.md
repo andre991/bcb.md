@@ -1,15 +1,20 @@
 ---
-id: "circular-1309"
+id: "bcb:circular:1309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1309"
 titulo: "Circular Nº 1.309"
-data_publicacao: "1988-03-30"
+data: "1988-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - RESOLUCAO 1131, DE 15/06/86 - FIXACAO DE ENCARGOS FINANCEIROS PARA O PERIODO DE 01/03/88 A 31/08/88, PARA AS OPERACOES DE CREDITO RURAL DE INVESTIMENTO AINDA REGIDAS PELA RESOLUCAO 1131, PARA A EXPLORACAO DE CAFE, CACAU, CANA-DE-ACUCAR E SERINGA, NA REGIAO DA SUDAM / SUDENE, VALE DO JEQUITINHONHA E ESPIRITO SANTO, INDEPENDENTE DO PORTE DO PRODUTOR OU COOPERATIVA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-03-30"
 ementa: "CREDITO RURAL - RESOLUCAO 1131, DE 15/06/86 - FIXACAO DE ENCARGOS FINANCEIROS PARA O PERIODO DE 01/03/88 A 31/08/88, PARA AS OPERACOES DE CREDITO RURAL DE INVESTIMENTO AINDA REGIDAS PELA RESOLUCAO 1131, PARA A EXPLORACAO DE CAFE, CACAU, CANA-DE-ACUCAR E SERINGA, NA REGIAO DA SUDAM / SUDENE, VALE DO JEQUITINHONHA E ESPIRITO SANTO, INDEPENDENTE DO PORTE DO PRODUTOR OU COOPERATIVA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.309
 

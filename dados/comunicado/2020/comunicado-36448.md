@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36448"
+id: "bcb:comunicado:36448"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36448"
 titulo: "Comunicado N° 36.448"
-data_publicacao: "2020-11-27"
+data: "2020-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Mogno Capital DTVM Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36448"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Mogno Capital DTVM Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36448"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.448
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2756"
+id: "bcb:carta-circular:2756"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2756"
 titulo: "Carta Circular Nº 2.756"
-data_publicacao: "1997-08-08"
+data: "1997-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para autorização de remessas ao exterior decorrentes de operações registradas ao amparo do regulamento anexo à Circular nº 2.731, de 13.12.96, não incluídas em esquema de pagamento"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2756"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-08"
 ementa: "Estabelece procedimentos para autorização de remessas ao exterior decorrentes de operações registradas ao amparo do regulamento anexo à Circular nº 2.731, de 13.12.96, não incluídas em esquema de pagamento"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2756"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.756
 

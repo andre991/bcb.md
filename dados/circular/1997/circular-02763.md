@@ -1,15 +1,20 @@
 ---
-id: "circular-2763"
+id: "bcb:circular:2763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2763"
 titulo: "Circular Nº 2.763"
-data_publicacao: "1997-06-25"
+data: "1997-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento de Câmbio de Exportação, divulgado pela Circular nº 2.231, de 25.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-25"
 ementa: "Altera o Regulamento de Câmbio de Exportação, divulgado pela Circular nº 2.231, de 25.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.763
 

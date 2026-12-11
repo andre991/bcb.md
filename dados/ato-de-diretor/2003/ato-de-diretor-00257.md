@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-257"
+id: "bcb:ato-de-diretor:257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "257"
 titulo: "ATO-DE-DIRETOR N. 000257"
-data_publicacao: "2003-07-30"
+data: "2003-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na ADMINISTRADORA DE CONSÓRCIO ELDORADO LTDA. - Em liquidação extrajudicial - (CNPJ 29.225.166/0001-98), com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-30"
 ementa: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na ADMINISTRADORA DE CONSÓRCIO ELDORADO LTDA. - Em liquidação extrajudicial - (CNPJ 29.225.166/0001-98), com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000257
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-678"
+id: "bcb:ato-de-diretor:678"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "678"
 titulo: "Ato de Diretor N° 678"
-data_publicacao: "2022-02-11"
+data: "2022-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Designa membros de Comissão para proceder a inquérito e fixa prazo para conclusão dos trabalhos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=678"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-11"
 ementa: "Designa membros de Comissão para proceder a inquérito e fixa prazo para conclusão dos trabalhos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=678"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 678
 

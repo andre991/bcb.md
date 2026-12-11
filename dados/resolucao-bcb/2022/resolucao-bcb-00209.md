@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-209"
+id: "bcb:resolucao-bcb:209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "209"
 titulo: "Resolução BCB N° 209"
-data_publicacao: "2022-03-22"
+data: "2022-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-22"
 ementa: "Dispõe sobre o Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 209
 

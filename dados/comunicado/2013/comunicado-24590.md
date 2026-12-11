@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24590"
+id: "bcb:comunicado:24590"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24590"
 titulo: "Comunicado Nº 24.590"
-data_publicacao: "2013-10-01"
+data: "2013-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações nas Instruções de preenchimento do documento de código 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital (DDR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24590"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-01"
 ementa: "Comunica alterações nas Instruções de preenchimento do documento de código 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital (DDR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24590"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.590
 

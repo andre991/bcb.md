@@ -1,15 +1,20 @@
 ---
-id: "resolucao-704"
+id: "bcb:resolucao:704"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "704"
 titulo: "Resolução Nº 704"
-data_publicacao: "1981-08-26"
+data: "1981-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTO DE CAPITAL DE GIRO A MICRO, E PEQUENAS E MEDIAS EMPRESAS INDUSTRIAIS, COMERCIAIS E DE PRESTACAO DE SERVICOS - EXTENSAO DO CRITERIO DE CLASSIFICACAO DOS BENEFICIARIOS AOS PROGRAMAS AGROINDUSTRIAIS - ALTERACAO DAS NORMAS OPERACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=704"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-08-26"
 ementa: "FINANCIAMENTO DE CAPITAL DE GIRO A MICRO, E PEQUENAS E MEDIAS EMPRESAS INDUSTRIAIS, COMERCIAIS E DE PRESTACAO DE SERVICOS - EXTENSAO DO CRITERIO DE CLASSIFICACAO DOS BENEFICIARIOS AOS PROGRAMAS AGROINDUSTRIAIS - ALTERACAO DAS NORMAS OPERACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=704"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 704
 

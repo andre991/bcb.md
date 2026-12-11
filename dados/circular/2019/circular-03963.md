@@ -1,15 +1,20 @@
 ---
-id: "circular-3963"
+id: "bcb:circular:3963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3963"
 titulo: "Circular N° 3.963"
-data_publicacao: "2019-09-24"
+data: "2019-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o depósito de Letras Financeiras em entidade autorizada pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-24"
 ementa: "Dispõe sobre o depósito de Letras Financeiras em entidade autorizada pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.963
 

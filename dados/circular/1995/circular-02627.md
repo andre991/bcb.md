@@ -1,15 +1,20 @@
 ---
-id: "circular-2627"
+id: "bcb:circular:2627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2627"
 titulo: "Circular Nº 2.627"
-data_publicacao: "1995-10-05"
+data: "1995-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa prazos mínimo e máximo de duração de grupos de consórcio de automóveis, camionetas e utilitários, cancela cotas não comercializadas que especifica, e estabelece novas condições para a aquisição de bens usados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-05"
 ementa: "Fixa prazos mínimo e máximo de duração de grupos de consórcio de automóveis, camionetas e utilitários, cancela cotas não comercializadas que especifica, e estabelece novas condições para a aquisição de bens usados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.627
 

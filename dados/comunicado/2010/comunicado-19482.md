@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19482"
+id: "bcb:comunicado:19482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19482"
 titulo: "COMUNICADO N. 019482"
-data_publicacao: "2010-03-24"
+data: "2010-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação do documento FAQ - Perguntas e Respostas, referente ao do - cumento 3050 - Estatísticas Agregadas de Crédito e de Arrendamento Mercantil, de que trata a Carta-Circular n° 3.418, de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-24"
 ementa: "Comunica a publicação do documento FAQ - Perguntas e Respostas, referente ao do - cumento 3050 - Estatísticas Agregadas de Crédito e de Arrendamento Mercantil, de que trata a Carta-Circular n° 3.418, de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019482
 

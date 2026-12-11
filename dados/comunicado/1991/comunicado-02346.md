@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2346"
+id: "bcb:comunicado:2346"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2346"
 titulo: "COMUNICADO N. 002346"
-data_publicacao: "1991-03-27"
+data: "1991-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 1. E 02.04.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2346"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-27"
 ementa: "FIXA A TRD PARA OS DIAS 1. E 02.04.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2346"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002346
 

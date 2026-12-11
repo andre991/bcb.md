@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1782"
+id: "bcb:resolucao:1782"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1782"
 titulo: "Resolução Nº 1.782"
-data_publicacao: "1990-12-27"
+data: "1990-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "INCLUI OS BÔNUS DO BANCO CENTRAL DO BRASIL (BBC) NO LIMITE DAS OPERAÇÕES DA LINHA ESPECIAL DE LIQUIDEZ INSTITUÍDA PELA RESOLUÇÃO Nº 1717, DE 29.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1782"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-27"
 ementa: "INCLUI OS BÔNUS DO BANCO CENTRAL DO BRASIL (BBC) NO LIMITE DAS OPERAÇÕES DA LINHA ESPECIAL DE LIQUIDEZ INSTITUÍDA PELA RESOLUÇÃO Nº 1717, DE 29.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1782"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.782
 

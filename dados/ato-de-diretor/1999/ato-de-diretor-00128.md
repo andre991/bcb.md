@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-128"
+id: "bcb:ato-de-diretor:128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "128"
 titulo: "ATO-DE-DIRETOR N. 000128"
-data_publicacao: "1999-07-07"
+data: "1999-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa BREEDING PARTICIPACOES S.A. (CGC n. 57.067.589/0001-62), sob intervencao, com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-07"
 ementa: "arquivar o INQUERITO a que procedeu na empresa BREEDING PARTICIPACOES S.A. (CGC n. 57.067.589/0001-62), sob intervencao, com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000128
 

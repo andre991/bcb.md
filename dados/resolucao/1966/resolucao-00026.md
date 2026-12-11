@@ -1,15 +1,20 @@
 ---
-id: "resolucao-26"
+id: "bcb:resolucao:26"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "26"
 titulo: "Resolução Nº 26"
-data_publicacao: "1966-06-23"
+data: "1966-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES ANONIMAS DE CAPITAL ABERTO - NEGOCIACAO DE ACOES - ALTERACAO DOS ITENS III E IV E ACRESCIMO DO ITEM XIV DA RESOLUCAO 16, DE 16/02/66."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=26"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-06-23"
 ementa: "SOCIEDADES ANONIMAS DE CAPITAL ABERTO - NEGOCIACAO DE ACOES - ALTERACAO DOS ITENS III E IV E ACRESCIMO DO ITEM XIV DA RESOLUCAO 16, DE 16/02/66."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=26"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 26
 

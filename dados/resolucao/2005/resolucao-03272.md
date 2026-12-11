@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3272"
+id: "bcb:resolucao:3272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3272"
 titulo: "Resolução Nº 3.272"
-data_publicacao: "2005-03-24"
+data: "2005-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro de títulos e valores mobiliários de emissão, aceite ou garantia, exceto ações, de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil em sistemas de registro e de liquidação financeira autorizados pelo Banco Central do Brasil ou pela Comissão de Valores Mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-24"
 ementa: "Dispõe sobre o registro de títulos e valores mobiliários de emissão, aceite ou garantia, exceto ações, de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil em sistemas de registro e de liquidação financeira autorizados pelo Banco Central do Brasil ou pela Comissão de Valores Mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.272
 

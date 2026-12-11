@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44774"
+id: "bcb:comunicado:44774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44774"
 titulo: "Comunicado N° 44.774"
-data_publicacao: "2026-02-25"
+data: "2026-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta e divulga o calendário das reuniões ordinárias do Comitê de Estabilidade Financeira (Comef) para o ano de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-25"
 ementa: "Ajusta e divulga o calendário das reuniões ordinárias do Comitê de Estabilidade Financeira (Comef) para o ano de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.774
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3572"
+id: "bcb:resolucao:3572"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3572"
 titulo: "Resolução Nº 3.572"
-data_publicacao: "2008-05-29"
+data: "2008-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos e disposições complementares para a efetivação do contido nos arts. 1°, 2°, 5°, 6º e 7º da Medida Provisória nº 432, de 27 de maio de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3572"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-29"
 ementa: "Estabelece prazos e disposições complementares para a efetivação do contido nos arts. 1°, 2°, 5°, 6º e 7º da Medida Provisória nº 432, de 27 de maio de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3572"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.572
 

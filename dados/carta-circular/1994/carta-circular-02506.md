@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2506"
+id: "bcb:carta-circular:2506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2506"
 titulo: "Carta Circular Nº 2.506"
-data_publicacao: "1994-11-03"
+data: "1994-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para contratacao de emprestimos externos, de que trata a Circular n. 2.491, de 19.10.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-03"
 ementa: "Divulga procedimentos para contratacao de emprestimos externos, de que trata a Circular n. 2.491, de 19.10.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.506
 

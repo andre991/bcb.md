@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29677"
+id: "bcb:comunicado:29677"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29677"
 titulo: "Comunicado N° 29.677"
-data_publicacao: "2016-07-06"
+data: "2016-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de Santa Catarina S.A. Badesc."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29677"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de Santa Catarina S.A. Badesc."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29677"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.677
 

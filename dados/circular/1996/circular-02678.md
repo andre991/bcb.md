@@ -1,15 +1,20 @@
 ---
-id: "circular-2678"
+id: "bcb:circular:2678"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2678"
 titulo: "Circular Nº 2.678"
-data_publicacao: "1996-04-11"
+data: "1996-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial TR e da Taxa Básica Financeira - TBF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2678"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-11"
 ementa: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial TR e da Taxa Básica Financeira - TBF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2678"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.678
 

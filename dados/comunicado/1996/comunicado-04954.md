@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4954"
+id: "bcb:comunicado:4954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4954"
 titulo: "COMUNICADO N. 004954"
-data_publicacao: "1996-01-04"
+data: "1996-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da remuneracao dos re- colhimentos compulsorios sobre os Depo- sitos Especiais Remunerados (DER) rela- tiva ao mes de dezembro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-04"
 ementa: "Esclarece acerca da remuneracao dos re- colhimentos compulsorios sobre os Depo- sitos Especiais Remunerados (DER) rela- tiva ao mes de dezembro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004954
 

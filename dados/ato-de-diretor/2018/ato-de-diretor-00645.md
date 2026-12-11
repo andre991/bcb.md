@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-645"
+id: "bcb:ato-de-diretor:645"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "645"
 titulo: "Ato de Diretor N° 645"
-data_publicacao: "2018-12-03"
+data: "2018-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=645"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-03"
 ementa: "Prorroga o prazo para conclusão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=645"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 645
 

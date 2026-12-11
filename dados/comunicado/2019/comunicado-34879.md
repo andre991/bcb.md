@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34879"
+id: "bcb:comunicado:34879"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34879"
 titulo: "Comunicado N° 34.879"
-data_publicacao: "2019-12-12"
+data: "2019-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 3/1/2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34879"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-12"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 3/1/2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34879"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.879
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3734"
+id: "bcb:carta-circular:3734"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3734"
 titulo: "Carta Circular N° 3.734"
-data_publicacao: "2015-10-29"
+data: "2015-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Trata do registro de coordenadas geodésicas no Sistema de Operações do Crédito Rural e do Proagro, a partir de janeiro de 2016."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3734"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-29"
 ementa: "Trata do registro de coordenadas geodésicas no Sistema de Operações do Crédito Rural e do Proagro, a partir de janeiro de 2016."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3734"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.734
 

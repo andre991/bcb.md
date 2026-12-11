@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17230"
+id: "bcb:comunicado:17230"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17230"
 titulo: "COMUNICADO N. 017230"
-data_publicacao: "2008-08-12"
+data: "2008-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Ticket S.A. - Crédito, Financiamento e Investimento, e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17230"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-12"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Ticket S.A. - Crédito, Financiamento e Investimento, e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17230"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017230
 

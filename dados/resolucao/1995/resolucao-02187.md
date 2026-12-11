@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2187"
+id: "bcb:resolucao:2187"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2187"
 titulo: "Resolução Nº 2.187"
-data_publicacao: "1995-08-09"
+data: "1995-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre crédito rural ao amparo de recursos controlados e renegociação de dívidas (ajustes à Resolução nº 2.164, de 19.06.95)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2187"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-09"
 ementa: "Dispõe sobre crédito rural ao amparo de recursos controlados e renegociação de dívidas (ajustes à Resolução nº 2.164, de 19.06.95)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2187"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.187
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38118"
+id: "bcb:comunicado:38118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38118"
 titulo: "Comunicado N° 38.118"
-data_publicacao: "2021-12-28"
+data: "2021-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 25, 26 e 27 de dezembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-28"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 25, 26 e 27 de dezembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.118
 

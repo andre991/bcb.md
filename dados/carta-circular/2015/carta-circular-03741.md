@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3741"
+id: "bcb:carta-circular:3741"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3741"
 titulo: "Carta Circular N° 3.741"
-data_publicacao: "2015-12-17"
+data: "2015-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a remessa de informações relativas às operações de que trata a Circular nº 3.745, de 23 de janeiro de 2015, com as alterações da Circular nº 3.775, de 16 de dezembro de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3741"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-17"
 ementa: "Divulga procedimentos para a remessa de informações relativas às operações de que trata a Circular nº 3.745, de 23 de janeiro de 2015, com as alterações da Circular nº 3.775, de 16 de dezembro de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3741"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.741
 

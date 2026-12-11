@@ -1,15 +1,20 @@
 ---
-id: "circular-3037"
+id: "bcb:circular:3037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3037"
 titulo: "Circular Nº 3.037"
-data_publicacao: "2001-05-31"
+data: "2001-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Mercado de Câmbio de Taxas Flutuantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-31"
 ementa: "Altera o Regulamento do Mercado de Câmbio de Taxas Flutuantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.037
 

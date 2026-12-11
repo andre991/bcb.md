@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3900"
+id: "bcb:carta-circular:3900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3900"
 titulo: "Carta Circular N° 3.900"
-data_publicacao: "2018-08-14"
+data: "2018-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para remessa de informações sobre o detalhamento de cálculo do Indicador Liquidez de Longo Prazo (NSFR), de que trata a Resolução nº 4.616, de 30 de novembro de 2017, e a Circular nº 3.869, de 19 de dezembro de 2017, por meio do documento 2170 - Demonstrativo do Indicador de Liquidez de Longo Prazo (DLP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-14"
 ementa: "Estabelece procedimentos para remessa de informações sobre o detalhamento de cálculo do Indicador Liquidez de Longo Prazo (NSFR), de que trata a Resolução nº 4.616, de 30 de novembro de 2017, e a Circular nº 3.869, de 19 de dezembro de 2017, por meio do documento 2170 - Demonstrativo do Indicador de Liquidez de Longo Prazo (DLP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.900
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-384"
+id: "bcb:resolucao-bcb:384"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "384"
 titulo: "Resolução BCB N° 384"
-data_publicacao: "2024-06-05"
+data: "2024-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 229, de 12 de maio de 2022, que estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco – RWA referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada – RWACPAD, de que tratam a Resolução CMN nº 4.958, de 21 de outubro de 2021, e a Resolução BCB nº 200, de 11 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=384"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-05"
 ementa: "Altera a Resolução BCB nº 229, de 12 de maio de 2022, que estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco – RWA referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada – RWACPAD, de que tratam a Resolução CMN nº 4.958, de 21 de outubro de 2021, e a Resolução BCB nº 200, de 11 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=384"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 384
 

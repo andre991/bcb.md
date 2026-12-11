@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4337"
+id: "bcb:resolucao:4337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4337"
 titulo: "Resolução Nº 4.337"
-data_publicacao: "2014-06-20"
+data: "2014-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece alteração na forma de apuração da base de cálculo da exigibilidade de aplicação dos recursos obrigatórios, define fatores de ponderação para fins de cumprimento da exigibilidade e das subexigibilidades, previstos na Seção 6-2 do Manual de Crédito Rural (MCR), mantém, para o período 2014/2015, os percentuais de direcionamento de recursos da poupança rural para a exigibilidade, a subexigibilidade, a faculdade e o encaixe obrigatório previstos na Seção 6-4 do MCR e introduz ajustes no Capítulo 6 do MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-20"
 ementa: "Estabelece alteração na forma de apuração da base de cálculo da exigibilidade de aplicação dos recursos obrigatórios, define fatores de ponderação para fins de cumprimento da exigibilidade e das subexigibilidades, previstos na Seção 6-2 do Manual de Crédito Rural (MCR), mantém, para o período 2014/2015, os percentuais de direcionamento de recursos da poupança rural para a exigibilidade, a subexigibilidade, a faculdade e o encaixe obrigatório previstos na Seção 6-4 do MCR e introduz ajustes no Capítulo 6 do MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.337
 

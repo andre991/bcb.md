@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2176"
+id: "bcb:resolucao:2176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2176"
 titulo: "Resolução Nº 2.176"
-data_publicacao: "1995-07-19"
+data: "1995-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece encargos financeiros para créditos ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-19"
 ementa: "Estabelece encargos financeiros para créditos ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.176
 

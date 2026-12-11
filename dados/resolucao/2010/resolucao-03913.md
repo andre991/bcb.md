@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3913"
+id: "bcb:resolucao:3913"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3913"
 titulo: "Resolução Nº 3.913"
-data_publicacao: "2010-10-19"
+data: "2010-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Contingenciamento de Crédito ao Setor Público - Acrescenta o art. 9º-V à Resolução nº 2.827, de 30 de março de 2001, e autoriza a contratação de financiamento por empresas estatais de energia elétrica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3913"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-19"
 ementa: "Contingenciamento de Crédito ao Setor Público - Acrescenta o art. 9º-V à Resolução nº 2.827, de 30 de março de 2001, e autoriza a contratação de financiamento por empresas estatais de energia elétrica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3913"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.913
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31646"
+id: "bcb:comunicado:31646"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31646"
 titulo: "Comunicado N° 31.646"
-data_publicacao: "2018-02-08"
+data: "2018-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a disponibilização de ambiente para registro da opção de uso da metodologia simplificada para apuração do requerimento mínimo de Patrimônio de Referência Simplificado (PRS5)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31646"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-08"
 ementa: "Comunica a disponibilização de ambiente para registro da opção de uso da metodologia simplificada para apuração do requerimento mínimo de Patrimônio de Referência Simplificado (PRS5)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31646"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.646
 

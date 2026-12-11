@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9215"
+id: "bcb:comunicado:9215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9215"
 titulo: "COMUNICADO N. 009215"
-data_publicacao: "2002-01-25"
+data: "2002-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Citibank Leasing S.A. _ Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-25"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Citibank Leasing S.A. _ Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009215
 

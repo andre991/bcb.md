@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5322"
+id: "bcb:resolucao-cmn:5322"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5322"
 titulo: "Resolução CMN N° 5.322"
-data_publicacao: "2026-06-30"
+data: "2026-06-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre ajustes nas normas gerais do crédito rural, do Programa Nacional de Apoio ao Médio Produtor Rural – Pronamp, do Fundo de Defesa da Economia Cafeeira – Funcafé e do Programa de Investimento Agropecuário – InvestAgro a serem aplicadas a partir do ano agrícola 2026/2027."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5322"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-30"
 ementa: "Dispõe sobre ajustes nas normas gerais do crédito rural, do Programa Nacional de Apoio ao Médio Produtor Rural – Pronamp, do Fundo de Defesa da Economia Cafeeira – Funcafé e do Programa de Investimento Agropecuário – InvestAgro a serem aplicadas a partir do ano agrícola 2026/2027."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5322"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.322
 

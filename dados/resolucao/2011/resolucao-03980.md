@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3980"
+id: "bcb:resolucao:3980"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3980"
 titulo: "Resolução Nº 3.980"
-data_publicacao: "2011-05-31"
+data: "2011-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Vincula a contratação das linhas de financiamento PROCOPA e Mobilidade Urbana para COPA 2014 às ações listadas na Matriz de Responsabilidades."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3980"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-31"
 ementa: "Vincula a contratação das linhas de financiamento PROCOPA e Mobilidade Urbana para COPA 2014 às ações listadas na Matriz de Responsabilidades."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3980"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.980
 

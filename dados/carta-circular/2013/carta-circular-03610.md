@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3610"
+id: "bcb:carta-circular:3610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3610"
 titulo: "Carta Circular Nº 3.610"
-data_publicacao: "2013-08-21"
+data: "2013-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Informa sobre a dispensa de elaboração e remessa das Informações Complementares ao Balancete (ICB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-21"
 ementa: "Informa sobre a dispensa de elaboração e remessa das Informações Complementares ao Balancete (ICB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.610
 

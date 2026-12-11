@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-36"
+id: "bcb:carta-circular:36"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "36"
 titulo: "Carta Circular Nº 36"
-data_publicacao: "1971-02-02"
+data: "1971-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE OS FINANCIAMENTOS DE INSUMOS AS COOPERATIVAS AGROPECUARIAS OU MISTAS, ATRAVES DO CREDITO RURAL, E A TRANSFERENCIA DESSES BENEFICIOS AOS COOPERADOS OU FILIADOS, COM VISTAS A EVITAR A DUPLICIDADE DE FINANCIAMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=36"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-02-02"
 ementa: "DISPOE SOBRE OS FINANCIAMENTOS DE INSUMOS AS COOPERATIVAS AGROPECUARIAS OU MISTAS, ATRAVES DO CREDITO RURAL, E A TRANSFERENCIA DESSES BENEFICIOS AOS COOPERADOS OU FILIADOS, COM VISTAS A EVITAR A DUPLICIDADE DE FINANCIAMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=36"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 36
 

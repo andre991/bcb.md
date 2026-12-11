@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-872"
+id: "bcb:ato-do-presidente:872"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "872"
 titulo: "ATO-PRESI N. 000872"
-data_publicacao: "1999-10-15"
+data: "1999-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da CONAUTO ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CNPJ n. 58.720.228/0001-36), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=872"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-15"
 ementa: "I - decretar a liquidacao extrajudicial da CONAUTO ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CNPJ n. 58.720.228/0001-36), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=872"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000872
 

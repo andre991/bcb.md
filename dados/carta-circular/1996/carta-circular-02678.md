@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2678"
+id: "bcb:carta-circular:2678"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2678"
 titulo: "Carta Circular Nº 2.678"
-data_publicacao: "1996-09-04"
+data: "1996-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de municipios dos Estados de Mato Grosso, Minas Gerais, Rio Grande do Sul, Santa Catarina e Sao Paulo, para os efeitos das Resolucoes n. 2.294, de 28.06.96, e 2.311, de 29.08.96 (zoneamento agricola)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2678"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-04"
 ementa: "Divulga relacao de municipios dos Estados de Mato Grosso, Minas Gerais, Rio Grande do Sul, Santa Catarina e Sao Paulo, para os efeitos das Resolucoes n. 2.294, de 28.06.96, e 2.311, de 29.08.96 (zoneamento agricola)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2678"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.678
 

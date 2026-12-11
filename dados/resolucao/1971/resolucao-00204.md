@@ -1,15 +1,20 @@
 ---
-id: "resolucao-204"
+id: "bcb:resolucao:204"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "204"
 titulo: "Resolução Nº 204"
-data_publicacao: "1971-12-20"
+data: "1971-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "CAPITAL MINIMO DOS ESTABELECIMENTOS BANCARIOS COMERCIAIS - CAPTACAO DE DEPOSITOS A VISTA E A PRAZO PELOS BANCOS COMERCIAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=204"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-12-20"
 ementa: "CAPITAL MINIMO DOS ESTABELECIMENTOS BANCARIOS COMERCIAIS - CAPTACAO DE DEPOSITOS A VISTA E A PRAZO PELOS BANCOS COMERCIAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=204"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 204
 

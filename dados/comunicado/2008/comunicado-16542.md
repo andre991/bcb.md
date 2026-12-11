@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16542"
+id: "bcb:comunicado:16542"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16542"
 titulo: "COMUNICADO N. 016542"
-data_publicacao: "2008-02-21"
+data: "2008-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes na participação do controle societário da Rede Oeste Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16542"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-21"
 ementa: "Divulga Declaração de Propósito de pretendentes na participação do controle societário da Rede Oeste Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16542"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016542
 

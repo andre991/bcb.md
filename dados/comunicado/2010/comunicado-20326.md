@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20326"
+id: "bcb:comunicado:20326"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20326"
 titulo: "COMUNICADO N. 020326"
-data_publicacao: "2010-11-19"
+data: "2010-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à transferência de controle societário da Marsam Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20326"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-19"
 ementa: "Divulga Declaração de Propósito relativa à transferência de controle societário da Marsam Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20326"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020326
 

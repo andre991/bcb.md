@@ -1,15 +1,20 @@
 ---
-id: "circular-2666"
+id: "bcb:circular:2666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2666"
 titulo: "Circular Nº 2.666"
-data_publicacao: "1996-02-28"
+data: "1996-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta as disposições da Resolução nº 2.237, de 31.01.96, que limita as operações de crédito por Antecipação de Receita Orçamentária - ARO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-28"
 ementa: "Regulamenta as disposições da Resolução nº 2.237, de 31.01.96, que limita as operações de crédito por Antecipação de Receita Orçamentária - ARO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.666
 

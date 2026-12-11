@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30821"
+id: "bcb:comunicado:30821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30821"
 titulo: "Comunicado N° 30.821"
-data_publicacao: "2017-06-02"
+data: "2017-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa Central de Economia e Crédito Mutuo Sicoob UniMais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa Central de Economia e Crédito Mutuo Sicoob UniMais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.821
 

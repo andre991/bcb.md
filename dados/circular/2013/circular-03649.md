@@ -1,15 +1,20 @@
 ---
-id: "circular-3649"
+id: "bcb:circular:3649"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3649"
 titulo: "Circular Nº 3.649"
-data_publicacao: "2013-03-11"
+data: "2013-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para instrução de processos de constituição, autorização para funcionamento, alterações de controle societário, reorganização societária, bem como para o cancelamento da autorização para funcionamento das instituições que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3649"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-11"
 ementa: "Dispõe sobre os procedimentos para instrução de processos de constituição, autorização para funcionamento, alterações de controle societário, reorganização societária, bem como para o cancelamento da autorização para funcionamento das instituições que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3649"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.649
 

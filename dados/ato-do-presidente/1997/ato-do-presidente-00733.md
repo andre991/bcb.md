@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-733"
+id: "bcb:ato-do-presidente:733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "733"
 titulo: "ATO-PRESI N. 000733"
-data_publicacao: "1997-09-10"
+data: "1997-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, o Sr. ARTHUR CAMPOS TAVARES do Conselho Diretor do BANCO DO ESTADO DE SAO PAULO S.A. (CGC n. 61.411.633/0001-87), em regime de administracao especial tempora- ria, com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-10"
 ementa: "I - dispensar, a pedido, o Sr. ARTHUR CAMPOS TAVARES do Conselho Diretor do BANCO DO ESTADO DE SAO PAULO S.A. (CGC n. 61.411.633/0001-87), em regime de administracao especial tempora- ria, com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000733
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2102"
+id: "bcb:carta-circular:2102"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2102"
 titulo: "Carta Circular Nº 2.102"
-data_publicacao: "1990-07-23"
+data: "1990-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Substitui documento relacionado com a conversão de cruzados novos para cruzeiros - Lei nº 8.024, de 12.04.90 e Circular nº 1.749, de 07.06.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2102"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-23"
 ementa: "Substitui documento relacionado com a conversão de cruzados novos para cruzeiros - Lei nº 8.024, de 12.04.90 e Circular nº 1.749, de 07.06.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2102"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.102
 

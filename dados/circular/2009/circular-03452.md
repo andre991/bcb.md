@@ -1,15 +1,20 @@
 ---
-id: "circular-3452"
+id: "bcb:circular:3452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3452"
 titulo: "Circular Nº 3.452"
-data_publicacao: "2009-04-17"
+data: "2009-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.418, de 4 de novembro de 2008, com a redação dada pela Circular nº 3.444, de 25 de março de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-17"
 ementa: "Altera a Circular nº 3.418, de 4 de novembro de 2008, com a redação dada pela Circular nº 3.444, de 25 de março de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.452
 

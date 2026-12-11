@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1173"
+id: "bcb:resolucao:1173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1173"
 titulo: "Resolução Nº 1.173"
-data_publicacao: "1986-09-04"
+data: "1986-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "REDUZ PARA ZERO A ALIQUOTA DO IMPOSTO SOBRE OPERACOES, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIAS (IOF) - INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE FIO DE RAION ACETADO, ALVEJADO, BRANQUEADO OU DE COR NATURAL E FIO DE RAION ACETADO, TINTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-04"
 ementa: "REDUZ PARA ZERO A ALIQUOTA DO IMPOSTO SOBRE OPERACOES, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIAS (IOF) - INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE FIO DE RAION ACETADO, ALVEJADO, BRANQUEADO OU DE COR NATURAL E FIO DE RAION ACETADO, TINTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.173
 

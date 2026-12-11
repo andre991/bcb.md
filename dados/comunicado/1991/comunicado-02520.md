@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2520"
+id: "bcb:comunicado:2520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2520"
 titulo: "COMUNICADO N. 002520"
-data_publicacao: "1991-08-30"
+data: "1991-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS DAS CONTAS DE DEPOSITO DECORRENTES DA CONVERSAO DOS CRUZADOS NOVOS EM CRUZEIROS DE QUE TRATA A CIR- CULAR N. 2.001, DE 06.08.91, PARA OS DIAS 03, 04 E 05 DE SETEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-30"
 ementa: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS DAS CONTAS DE DEPOSITO DECORRENTES DA CONVERSAO DOS CRUZADOS NOVOS EM CRUZEIROS DE QUE TRATA A CIR- CULAR N. 2.001, DE 06.08.91, PARA OS DIAS 03, 04 E 05 DE SETEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002520
 

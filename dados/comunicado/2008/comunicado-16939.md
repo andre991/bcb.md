@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16939"
+id: "bcb:comunicado:16939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16939"
 titulo: "COMUNICADO N. 016939"
-data_publicacao: "2008-05-27"
+data: "2008-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 24, 25 e 26 de maio de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-27"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 24, 25 e 26 de maio de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016939
 

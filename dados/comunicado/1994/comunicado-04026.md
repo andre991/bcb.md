@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4026"
+id: "bcb:comunicado:4026"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4026"
 titulo: "COMUNICADO N. 004026"
-data_publicacao: "1994-07-06"
+data: "1994-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a constituicao/libera- cao, junto ao Banco Central, dos depo- sitos compulsorios sobre os recursos dos Fundos de Aplicacao Financeira (FAF) e dos Fundos de Renda Fixa - Cur- to Prazo processada em 06.07.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4026"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-06"
 ementa: "Esclarece sobre a constituicao/libera- cao, junto ao Banco Central, dos depo- sitos compulsorios sobre os recursos dos Fundos de Aplicacao Financeira (FAF) e dos Fundos de Renda Fixa - Cur- to Prazo processada em 06.07.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4026"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004026
 

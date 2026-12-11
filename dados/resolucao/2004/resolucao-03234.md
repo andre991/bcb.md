@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3234"
+id: "bcb:resolucao:3234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3234"
 titulo: "Resolução Nº 3.234"
-data_publicacao: "2004-08-31"
+data: "2004-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições do Proagro, constituindo no seu âmbito o \"Proagro Mais\", para atender aos pequenos produtores vinculados ao Pronaf."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-31"
 ementa: "Altera disposições do Proagro, constituindo no seu âmbito o \"Proagro Mais\", para atender aos pequenos produtores vinculados ao Pronaf."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.234
 

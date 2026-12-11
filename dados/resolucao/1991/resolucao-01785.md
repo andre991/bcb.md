@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1785"
+id: "bcb:resolucao:1785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1785"
 titulo: "Resolução Nº 1.785"
-data_publicacao: "1991-01-30"
+data: "1991-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "REMESSAS DESTINADAS À REALIZAÇÃO DE INVESTIMENTOS BRASILEIROS NO EXTERIOR POR ENTIDADES CONTROLADAS PELO PODER PÚBLICO FEDERAL-ISENÇÃO DE COMPENSAÇÃO CAMBIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-30"
 ementa: "REMESSAS DESTINADAS À REALIZAÇÃO DE INVESTIMENTOS BRASILEIROS NO EXTERIOR POR ENTIDADES CONTROLADAS PELO PODER PÚBLICO FEDERAL-ISENÇÃO DE COMPENSAÇÃO CAMBIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.785
 

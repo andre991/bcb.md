@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-12"
+id: "bcb:instrucao-normativa-bcb:12"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "12"
 titulo: "Instrução Normativa BCB N° 12"
-data_publicacao: "2020-09-01"
+data: "2020-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 3.968, de 7 de agosto de 2019, que dispõe sobre as regras de formação do identificador padronizado para as operações de crédito, de que trata a Circular nº 3.953, de 10 de julho de 2019, bem como o cronograma e demais condições para sua implantação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=12"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-01"
 ementa: "Altera a Carta Circular nº 3.968, de 7 de agosto de 2019, que dispõe sobre as regras de formação do identificador padronizado para as operações de crédito, de que trata a Circular nº 3.953, de 10 de julho de 2019, bem como o cronograma e demais condições para sua implantação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=12"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 12
 

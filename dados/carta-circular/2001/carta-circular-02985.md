@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2985"
+id: "bcb:carta-circular:2985"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2985"
 titulo: "Carta Circular Nº 2.985"
-data_publicacao: "2001-11-28"
+data: "2001-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Operações de créditos externos Divulgação de procedimentos referentes à migração para o sistema Registro Declaratório Eletrônico - RDE, módulo Registro de Operações Financeiras - ROF, dos registros referentes aos certificados de autorização e de registro emitidos em papel."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2985"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-28"
 ementa: "Operações de créditos externos Divulgação de procedimentos referentes à migração para o sistema Registro Declaratório Eletrônico - RDE, módulo Registro de Operações Financeiras - ROF, dos registros referentes aos certificados de autorização e de registro emitidos em papel."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2985"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.985
 

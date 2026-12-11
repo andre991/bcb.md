@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8253"
+id: "bcb:comunicado:8253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8253"
 titulo: "COMUNICADO N. 008253"
-data_publicacao: "2001-03-07"
+data: "2001-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Intra S/A Corretora de Cambio e Valores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-07"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Intra S/A Corretora de Cambio e Valores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008253
 

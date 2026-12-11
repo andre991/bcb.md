@@ -1,15 +1,20 @@
 ---
-id: "resolucao-665"
+id: "bcb:resolucao:665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "665"
 titulo: "Resolução Nº 665"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "POSICAO DE CAMBIO - ALTERACAO DOS LIMITES A SEREM OBSERVADOS PELOS ESTABELECIMENTOS BANCARIOS AUTORIZADOS A OPERAR EM CAMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "POSICAO DE CAMBIO - ALTERACAO DOS LIMITES A SEREM OBSERVADOS PELOS ESTABELECIMENTOS BANCARIOS AUTORIZADOS A OPERAR EM CAMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 665
 

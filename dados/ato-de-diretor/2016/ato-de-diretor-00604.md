@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-604"
+id: "bcb:ato-de-diretor:604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "604"
 titulo: "Ato de Diretor N° 604"
-data_publicacao: "2016-08-18"
+data: "2016-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão dos trabalhos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-18"
 ementa: "Prorroga o prazo para conclusão dos trabalhos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 604
 

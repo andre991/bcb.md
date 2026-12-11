@@ -1,15 +1,20 @@
 ---
-id: "circular-3482"
+id: "bcb:circular:3482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3482"
 titulo: "Circular Nº 3.482"
-data_publicacao: "2010-01-21"
+data: "2010-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.467, de 14 de setembro de 2009, que estabelece critérios para elaboração do relatório de avaliação da qualidade e adequação do sistema de controles internos e de descumprimento de dispositivos legais e regulamentares."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-21"
 ementa: "Altera a Circular nº 3.467, de 14 de setembro de 2009, que estabelece critérios para elaboração do relatório de avaliação da qualidade e adequação do sistema de controles internos e de descumprimento de dispositivos legais e regulamentares."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.482
 

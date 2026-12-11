@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2050"
+id: "bcb:resolucao:2050"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2050"
 titulo: "Resolução Nº 2.050"
-data_publicacao: "1994-02-10"
+data: "1994-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 9º do Regulamento anexo à Resolução nº 1.980, de 30.04.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2050"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-10"
 ementa: "Altera o art. 9º do Regulamento anexo à Resolução nº 1.980, de 30.04.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2050"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.050
 

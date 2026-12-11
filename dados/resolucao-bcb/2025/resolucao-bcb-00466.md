@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-466"
+id: "bcb:resolucao-bcb:466"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "466"
 titulo: "Resolução BCB N° 466"
-data_publicacao: "2025-04-30"
+data: "2025-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 3, de 12 de agosto de 2020, que dispõe sobre informações e procedimentos para autorização para instalação de agências no país e sobre o fornecimento de informações de dependências das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=466"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-30"
 ementa: "Altera a Resolução BCB nº 3, de 12 de agosto de 2020, que dispõe sobre informações e procedimentos para autorização para instalação de agências no país e sobre o fornecimento de informações de dependências das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=466"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 466
 

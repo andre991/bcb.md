@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6492"
+id: "bcb:comunicado:6492"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6492"
 titulo: "COMUNICADO N. 006492"
-data_publicacao: "1998-12-02"
+data: "1998-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Redutor \"R\", da Taxa Referencial - TR, para o mes de dezembro de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6492"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-02"
 ementa: "Divulga o Redutor \"R\", da Taxa Referencial - TR, para o mes de dezembro de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6492"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006492
 

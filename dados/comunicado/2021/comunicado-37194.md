@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37194"
+id: "bcb:comunicado:37194"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37194"
 titulo: "Comunicado N° 37.194"
-data_publicacao: "2021-05-27"
+data: "2021-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37194"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-27"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37194"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.194
 

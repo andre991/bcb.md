@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4000"
+id: "bcb:carta-circular:4000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4000"
 titulo: "Carta Circular N° 4.000"
-data_publicacao: "2020-01-28"
+data: "2020-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de Preenchimento do Documento 3050 - Estatísticas Agregadas de Crédito e Arrendamento Mercantil, de que tratam a Circular nº 3.870, de 19 de dezembro de 2017, e a Carta Circular nº 3.869, de 19 de março de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-28"
 ementa: "Altera as Instruções de Preenchimento do Documento 3050 - Estatísticas Agregadas de Crédito e Arrendamento Mercantil, de que tratam a Circular nº 3.870, de 19 de dezembro de 2017, e a Carta Circular nº 3.869, de 19 de março de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.000
 

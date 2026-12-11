@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11824"
+id: "bcb:comunicado:11824"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11824"
 titulo: "COMUNICADO N. 011824"
-data_publicacao: "2004-01-26"
+data: "2004-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Lloyds TSB Leasing S.A.- Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11824"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Lloyds TSB Leasing S.A.- Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11824"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011824
 

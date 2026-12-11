@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6367"
+id: "bcb:comunicado:6367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6367"
 titulo: "COMUNICADO N. 006367"
-data_publicacao: "1998-09-11"
+data: "1998-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Taxa Basica do Banco Central (TBC) e a Taxa de Assistencia do Banco Central (TBAN) a partir de 11.09.1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-11"
 ementa: "Altera a Taxa Basica do Banco Central (TBC) e a Taxa de Assistencia do Banco Central (TBAN) a partir de 11.09.1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006367
 

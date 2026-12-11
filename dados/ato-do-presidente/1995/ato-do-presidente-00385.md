@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-385"
+id: "bcb:ato-do-presidente:385"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "385"
 titulo: "ATO-PRESI N. 000385"
-data_publicacao: "1995-09-28"
+data: "1995-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na ADOLPHO OLIVEIRA & ASSOCIADOS CORRETORA DE VALORES E CAMBIO S.A. (CGC n. 35.937.283), ora sob regi- me de liquidacao extrajudicial e com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=385"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-28"
 ementa: "arquivar o INQUERITO a que procedeu na ADOLPHO OLIVEIRA & ASSOCIADOS CORRETORA DE VALORES E CAMBIO S.A. (CGC n. 35.937.283), ora sob regi- me de liquidacao extrajudicial e com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=385"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000385
 

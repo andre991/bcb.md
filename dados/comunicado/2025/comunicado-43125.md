@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43125"
+id: "bcb:comunicado:43125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43125"
 titulo: "Comunicado N° 43.125"
-data_publicacao: "2025-04-29"
+data: "2025-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 2/6/2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-29"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 2/6/2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.125
 

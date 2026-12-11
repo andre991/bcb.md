@@ -1,15 +1,20 @@
 ---
-id: "circular-604"
+id: "bcb:circular:604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "604"
 titulo: "Circular Nº 604"
-data_publicacao: "1981-02-12"
+data: "1981-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares necessárias à execução do programa de financiamento às empresas comercial-exportadoras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-02-12"
 ementa: "Baixa normas complementares necessárias à execução do programa de financiamento às empresas comercial-exportadoras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 604
 

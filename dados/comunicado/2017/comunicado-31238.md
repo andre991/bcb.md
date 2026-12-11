@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31238"
+id: "bcb:comunicado:31238"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31238"
 titulo: "Comunicado N° 31.238"
-data_publicacao: "2017-09-28"
+data: "2017-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Santander Corretora de Câmbio e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31238"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Santander Corretora de Câmbio e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31238"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.238
 

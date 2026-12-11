@@ -1,15 +1,20 @@
 ---
-id: "circular-1267"
+id: "bcb:circular:1267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1267"
 titulo: "Circular Nº 1.267"
-data_publicacao: "1987-12-22"
+data: "1987-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "CADERNETA DE POUPANCA - CALCULO DOS SALDOS MEDIOS ANUAIS PARA FINS DE REDUCAO DO IMPOSTO DE RENDA. PESSOA FISICA, DE QUE TRATA O DECRETO-LEI 1841, DE 29/12/80. REVOGACAO DA CIRCULAR 1107, DE 14/01/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-22"
 ementa: "CADERNETA DE POUPANCA - CALCULO DOS SALDOS MEDIOS ANUAIS PARA FINS DE REDUCAO DO IMPOSTO DE RENDA. PESSOA FISICA, DE QUE TRATA O DECRETO-LEI 1841, DE 29/12/80. REVOGACAO DA CIRCULAR 1107, DE 14/01/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.267
 

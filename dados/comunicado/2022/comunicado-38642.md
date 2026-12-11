@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38642"
+id: "bcb:comunicado:38642"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38642"
 titulo: "Comunicado N° 38.642"
-data_publicacao: "2022-05-11"
+data: "2022-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/07/2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38642"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-05-11"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/07/2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38642"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.642
 

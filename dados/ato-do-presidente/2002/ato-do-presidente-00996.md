@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-996"
+id: "bcb:ato-do-presidente:996"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "996"
 titulo: "ATO-PRESI N. 000996"
-data_publicacao: "2002-11-20"
+data: "2002-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 871 de 15.10.99, publicado no Diário Oficial da União de 18.10.99, a ASSAHI SERVIÇOS S/C LTDA. (CNPJ 24.132.722/0001-68), com sede em Recife (PE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=996"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-20"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 871 de 15.10.99, publicado no Diário Oficial da União de 18.10.99, a ASSAHI SERVIÇOS S/C LTDA. (CNPJ 24.132.722/0001-68), com sede em Recife (PE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=996"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000996
 

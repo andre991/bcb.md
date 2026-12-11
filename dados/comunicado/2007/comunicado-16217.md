@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16217"
+id: "bcb:comunicado:16217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16217"
 titulo: "COMUNICADO N. 016217"
-data_publicacao: "2007-10-26"
+data: "2007-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Banrisul S/A Administradora de Consórcios"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Banrisul S/A Administradora de Consórcios"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016217
 

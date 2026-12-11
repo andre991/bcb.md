@@ -1,15 +1,20 @@
 ---
-id: "circular-336"
+id: "bcb:circular:336"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "336"
 titulo: "Circular Nº 336"
-data_publicacao: "1977-01-28"
+data: "1977-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas contábeis referentes às carteiras de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=336"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-01-28"
 ementa: "Altera normas contábeis referentes às carteiras de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=336"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 336
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3737"
+id: "bcb:circular:3737"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3737"
 titulo: "Circular Nº 3.737"
-data_publicacao: "2014-12-04"
+data: "2014-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações relativas a captações de recursos no exterior ao Banco Central do Brasil e revoga a Circular nº 3.518, de 22 de dezembro de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3737"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-04"
 ementa: "Dispõe sobre a remessa de informações relativas a captações de recursos no exterior ao Banco Central do Brasil e revoga a Circular nº 3.518, de 22 de dezembro de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3737"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.737
 

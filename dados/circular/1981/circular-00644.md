@@ -1,15 +1,20 @@
 ---
-id: "circular-644"
+id: "bcb:circular:644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "644"
 titulo: "Circular Nº 644"
-data_publicacao: "1981-07-03"
+data: "1981-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DA CIRCULAR 482 - PRODUTOS NAO SUJEITOS AO IMPOSTO DE EXPORTACAO - RESOLUCAO 592, DE 07/12/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-07-03"
 ementa: "ALTERACAO DA CIRCULAR 482 - PRODUTOS NAO SUJEITOS AO IMPOSTO DE EXPORTACAO - RESOLUCAO 592, DE 07/12/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 644
 

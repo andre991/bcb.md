@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6243"
+id: "bcb:comunicado:6243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6243"
 titulo: "COMUNICADO N. 006243"
-data_publicacao: "1998-06-30"
+data: "1998-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA CONDICOES PARA ACOLHIMENTO DE PROPOSTAS PARA COMPRA DE LETRAS DO BANCO CENTRAL DO BRASIL (LBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-30"
 ementa: "DIVULGA CONDICOES PARA ACOLHIMENTO DE PROPOSTAS PARA COMPRA DE LETRAS DO BANCO CENTRAL DO BRASIL (LBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006243
 

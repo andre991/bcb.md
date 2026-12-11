@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31874"
+id: "bcb:comunicado:31874"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31874"
 titulo: "Comunicado N° 31.874"
-data_publicacao: "2018-04-10"
+data: "2018-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31874"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-10"
 ementa: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31874"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.874
 

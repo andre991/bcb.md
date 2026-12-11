@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1406"
+id: "bcb:resolucao:1406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1406"
 titulo: "Resolução Nº 1.406"
-data_publicacao: "1987-10-29"
+data: "1987-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 1397, DE 22/09/87 - PROIBE AS INSTITUICOES FINANCEIRAS DE CONTRATACAO DE OPERACOES ATIVAS E PASSIVAS VINCULADAS AOS RENDIMENTOS DAS LETRAS DO BANCO CENTRAL - EXCLUSAO DAS OPERACOES DE ASSISTENCIA FINANCEIRA - ALTERACAO DO ITEM VII DA RESOLUCAO 1397."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-29"
 ementa: "RESOLUCAO 1397, DE 22/09/87 - PROIBE AS INSTITUICOES FINANCEIRAS DE CONTRATACAO DE OPERACOES ATIVAS E PASSIVAS VINCULADAS AOS RENDIMENTOS DAS LETRAS DO BANCO CENTRAL - EXCLUSAO DAS OPERACOES DE ASSISTENCIA FINANCEIRA - ALTERACAO DO ITEM VII DA RESOLUCAO 1397."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.406
 

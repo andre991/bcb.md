@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34538"
+id: "bcb:comunicado:34538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34538"
 titulo: "Comunicado N° 34.538"
-data_publicacao: "2019-10-29"
+data: "2019-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 26, 27 e 28 de outubro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-29"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 26, 27 e 28 de outubro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.538
 

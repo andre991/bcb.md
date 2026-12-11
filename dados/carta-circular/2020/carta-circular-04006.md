@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4006"
+id: "bcb:carta-circular:4006"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4006"
 titulo: "Carta Circular N° 4.006"
-data_publicacao: "2020-02-20"
+data: "2020-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a forma de cadastro dos participantes para o processo de adesão ao arranjo de pagamentos instantâneos (Pix) e ao Sistema de Pagamentos Instantâneos (SPI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4006"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-20"
 ementa: "Estabelece a forma de cadastro dos participantes para o processo de adesão ao arranjo de pagamentos instantâneos (Pix) e ao Sistema de Pagamentos Instantâneos (SPI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4006"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.006
 

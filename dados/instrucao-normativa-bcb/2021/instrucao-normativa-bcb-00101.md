@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-101"
+id: "bcb:instrucao-normativa-bcb:101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "101"
 titulo: "Instrução Normativa BCB N° 101"
-data_publicacao: "2021-04-26"
+data: "2021-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para a remessa das informações relativas às exposições ao risco de mercado, ao risco de variação das taxas de juros em instrumentos classificados na carteira bancária (IRRBB) e às exposições referentes à apuração dos Ativos Ponderados pelo Risco (RWA) para risco de mercado, utilizados para fins de cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I, de Capital Principal e do Adicional de Capital Principal, de que trata a Resolução BCB nº 84, de 31 de março 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-26"
 ementa: "Dispõe sobre os procedimentos para a remessa das informações relativas às exposições ao risco de mercado, ao risco de variação das taxas de juros em instrumentos classificados na carteira bancária (IRRBB) e às exposições referentes à apuração dos Ativos Ponderados pelo Risco (RWA) para risco de mercado, utilizados para fins de cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I, de Capital Principal e do Adicional de Capital Principal, de que trata a Resolução BCB nº 84, de 31 de março 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 101
 

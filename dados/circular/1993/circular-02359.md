@@ -1,15 +1,20 @@
 ---
-id: "circular-2359"
+id: "bcb:circular:2359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2359"
 titulo: "Circular Nº 2.359"
-data_publicacao: "1993-08-19"
+data: "1993-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE ATUALIZAÇÃO DE OPERAÇÕES REALIZADAS NO MERCADO FINANCEIRO COM REMUNERAÇÃO CALCULADA COM BASE NA TAXA REFERENCIAL - TR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-19"
 ementa: "DISPÕE SOBRE ATUALIZAÇÃO DE OPERAÇÕES REALIZADAS NO MERCADO FINANCEIRO COM REMUNERAÇÃO CALCULADA COM BASE NA TAXA REFERENCIAL - TR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.359
 

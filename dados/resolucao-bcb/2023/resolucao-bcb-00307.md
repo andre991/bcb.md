@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-307"
+id: "bcb:resolucao-bcb:307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "307"
 titulo: "Resolução BCB N° 307"
-data_publicacao: "2023-03-23"
+data: "2023-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece o limite máximo para o montante das operações de crédito com órgãos e entidades do setor público a ser observado por conglomerado prudencial classificado como Tipo 3, nos termos do art. 2º, inciso III, da Resolução BCB nº 197, de 11 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-23"
 ementa: "Estabelece o limite máximo para o montante das operações de crédito com órgãos e entidades do setor público a ser observado por conglomerado prudencial classificado como Tipo 3, nos termos do art. 2º, inciso III, da Resolução BCB nº 197, de 11 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 307
 

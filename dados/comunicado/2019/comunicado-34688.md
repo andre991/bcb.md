@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34688"
+id: "bcb:comunicado:34688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34688"
 titulo: "Comunicado N° 34.688"
-data_publicacao: "2019-11-14"
+data: "2019-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Banco Votorantim S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-14"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Banco Votorantim S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.688
 

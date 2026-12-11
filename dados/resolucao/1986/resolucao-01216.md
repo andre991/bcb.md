@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1216"
+id: "bcb:resolucao:1216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1216"
 titulo: "Resolução Nº 1.216"
-data_publicacao: "1986-11-24"
+data: "1986-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "OBRIGACAO DO TESOURO NACIONAL (OTN) - CRITERIO DE REAJUSTE - PROPOE A ATUALIZACAO MENSAL DAS OTN TENDO POR BASE OS RENDIMENTOS PRODUZIDOS PELAS LETRAS DO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-24"
 ementa: "OBRIGACAO DO TESOURO NACIONAL (OTN) - CRITERIO DE REAJUSTE - PROPOE A ATUALIZACAO MENSAL DAS OTN TENDO POR BASE OS RENDIMENTOS PRODUZIDOS PELAS LETRAS DO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.216
 

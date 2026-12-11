@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6345"
+id: "bcb:comunicado:6345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6345"
 titulo: "COMUNICADO N. 006345"
-data_publicacao: "1998-09-01"
+data: "1998-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Informa sobre o calculo dos limites e/ou excessos referidos na Resolucao n. 2443, de 14/11/97."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-01"
 ementa: "Informa sobre o calculo dos limites e/ou excessos referidos na Resolucao n. 2443, de 14/11/97."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006345
 

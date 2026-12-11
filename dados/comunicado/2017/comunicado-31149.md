@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31149"
+id: "bcb:comunicado:31149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31149"
 titulo: "Comunicado N° 31.149"
-data_publicacao: "2017-08-31"
+data: "2017-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga autorização de alteração de regulamentos de câmaras e prestadores de serviços de compensação e liquidação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-31"
 ementa: "Divulga autorização de alteração de regulamentos de câmaras e prestadores de serviços de compensação e liquidação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.149
 

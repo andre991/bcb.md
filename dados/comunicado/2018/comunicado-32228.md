@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32228"
+id: "bcb:comunicado:32228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32228"
 titulo: "Comunicado N° 32.228"
-data_publicacao: "2018-06-25"
+data: "2018-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga orientações sobre a abertura, a movimentação e o encerramento de contas de depósitos à vista de partidos políticos e de candidatos, bem como sobre os extratos eletrônicos dessas contas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-25"
 ementa: "Divulga orientações sobre a abertura, a movimentação e o encerramento de contas de depósitos à vista de partidos políticos e de candidatos, bem como sobre os extratos eletrônicos dessas contas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.228
 

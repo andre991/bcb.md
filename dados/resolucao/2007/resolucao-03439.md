@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3439"
+id: "bcb:resolucao:3439"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3439"
 titulo: "Resolução Nº 3.439"
-data_publicacao: "2007-01-30"
+data: "2007-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do inciso VIII e inclui o inciso IX ao parágrafo 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3439"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-01-30"
 ementa: "Altera a redação do inciso VIII e inclui o inciso IX ao parágrafo 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3439"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.439
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26482"
+id: "bcb:comunicado:26482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26482"
 titulo: "Comunicado Nº 26.482"
-data_publicacao: "2014-09-22"
+data: "2014-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2014."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-22"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2014."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.482
 

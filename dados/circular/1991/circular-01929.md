@@ -1,15 +1,20 @@
 ---
-id: "circular-1929"
+id: "bcb:circular:1929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1929"
 titulo: "Circular Nº 1.929"
-data_publicacao: "1991-04-03"
+data: "1991-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSA AOS TITULOS DA DIVIDA PUBLICA DE EMISSAO DOS ESTADOS DA BAHIA E DE MINAS GERAIS, QUANDO INTEGRANTES DE CARTEIRA DE FUNDOS DE APLICACAO FINANCEIRA, O TRATAMENTO PREVISTO NA CIRCULAR 1912, DE 06/03/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-03"
 ementa: "DISPENSA AOS TITULOS DA DIVIDA PUBLICA DE EMISSAO DOS ESTADOS DA BAHIA E DE MINAS GERAIS, QUANDO INTEGRANTES DE CARTEIRA DE FUNDOS DE APLICACAO FINANCEIRA, O TRATAMENTO PREVISTO NA CIRCULAR 1912, DE 06/03/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.929
 

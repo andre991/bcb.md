@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3277"
+id: "bcb:resolucao:3277"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3277"
 titulo: "Resolução Nº 3.277"
-data_publicacao: "2005-03-31"
+data: "2005-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre medidas especiais no âmbito do \"Proagro Mais\" para empreendimentos atingidos pela seca em municípios dos Estados do Rio Grande do Sul, do Paraná e de Santa Catarina, sobre prorrogação de parcelas de investimentos de agricultores do grupo \"E\" do Pronaf e sobre concessão de prazo adicional para pagamento dos financiamentos de custeio para produtores que desistirem do pedido de cobertura do Proagro ou do \"Proagro Mais\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3277"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-31"
 ementa: "Dispõe sobre medidas especiais no âmbito do \"Proagro Mais\" para empreendimentos atingidos pela seca em municípios dos Estados do Rio Grande do Sul, do Paraná e de Santa Catarina, sobre prorrogação de parcelas de investimentos de agricultores do grupo \"E\" do Pronaf e sobre concessão de prazo adicional para pagamento dos financiamentos de custeio para produtores que desistirem do pedido de cobertura do Proagro ou do \"Proagro Mais\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3277"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.277
 

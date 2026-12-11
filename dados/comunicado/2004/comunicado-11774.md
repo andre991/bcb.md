@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11774"
+id: "bcb:comunicado:11774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11774"
 titulo: "COMUNICADO N. 011774"
-data_publicacao: "2004-01-14"
+data: "2004-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga resultado de leilão de compra de moeda estrangeira no mercado interbancário de câmbio para liquidação pronta."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-14"
 ementa: "Divulga resultado de leilão de compra de moeda estrangeira no mercado interbancário de câmbio para liquidação pronta."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011774
 

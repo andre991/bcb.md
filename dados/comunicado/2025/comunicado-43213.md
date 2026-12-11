@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43213"
+id: "bcb:comunicado:43213"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43213"
 titulo: "Comunicado N° 43.213"
-data_publicacao: "2025-05-23"
+data: "2025-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43213"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-23"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43213"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.213
 

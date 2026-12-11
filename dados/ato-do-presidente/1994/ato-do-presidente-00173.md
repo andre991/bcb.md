@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-173"
+id: "bcb:ato-do-presidente:173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "173"
 titulo: "ATO-PRESI N. 000173"
-data_publicacao: "1994-12-30"
+data: "1994-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ZENOBIO LINS ARAGAO das funcoes de liquidante da ADMINISTRADORA DE CONSORCIOS NORDESTE S/C LTDA. - Em Liquidacao Extrajudicial, com sede na cidade de Natal (RN);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-30"
 ementa: "I - dispensar o Sr. ZENOBIO LINS ARAGAO das funcoes de liquidante da ADMINISTRADORA DE CONSORCIOS NORDESTE S/C LTDA. - Em Liquidacao Extrajudicial, com sede na cidade de Natal (RN);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000173
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-662"
+id: "bcb:circular:662"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "662"
 titulo: "Circular Nº 662"
-data_publicacao: "1981-12-09"
+data: "1981-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - ULTRAPASSAGEM DO PERCENTUAL MAXIMO FIXADO PARA AS OPERACOES SOB CONTROLE - RESTRICOES DE QUE TRATA A RESOLUCAO 711, DE 04/12/81 - COMPOSICAO DA PARCELA DE RECOLHIMENTO COMPULSORIO COM TITULOS FEDERAIS E MANUTENCAO NA CONTA RESERVAS BANCARIAS DE SALDO MINIMO DIARIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=662"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-09"
 ementa: "BANCOS COMERCIAIS - ULTRAPASSAGEM DO PERCENTUAL MAXIMO FIXADO PARA AS OPERACOES SOB CONTROLE - RESTRICOES DE QUE TRATA A RESOLUCAO 711, DE 04/12/81 - COMPOSICAO DA PARCELA DE RECOLHIMENTO COMPULSORIO COM TITULOS FEDERAIS E MANUTENCAO NA CONTA RESERVAS BANCARIAS DE SALDO MINIMO DIARIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=662"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 662
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43269"
+id: "bcb:comunicado:43269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43269"
 titulo: "Comunicado N° 43.269"
-data_publicacao: "2025-06-04"
+data: "2025-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-04"
 ementa: "Divulga o resultado de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.269
 

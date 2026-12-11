@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13240"
+id: "bcb:comunicado:13240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13240"
 titulo: "COMUNICADO N. 013240"
-data_publicacao: "2005-04-15"
+data: "2005-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito de Livre Admissão de Associados da Região de Palmeira das Missões - Sicredi Grande Palmeira"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito de Livre Admissão de Associados da Região de Palmeira das Missões - Sicredi Grande Palmeira"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013240
 

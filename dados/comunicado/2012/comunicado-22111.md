@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22111"
+id: "bcb:comunicado:22111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22111"
 titulo: "Comunicado Nº 22.111"
-data_publicacao: "2012-03-12"
+data: "2012-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão do Nordeste de Minas Gerais e Sul da Bahia Ltda. - SICOOB CREDINORTE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-12"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão do Nordeste de Minas Gerais e Sul da Bahia Ltda. - SICOOB CREDINORTE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.111
 

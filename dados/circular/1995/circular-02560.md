@@ -1,15 +1,20 @@
 ---
-id: "circular-2560"
+id: "bcb:circular:2560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2560"
 titulo: "Circular Nº 2.560"
-data_publicacao: "1995-04-20"
+data: "1995-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dá nova redação ao parágrafo único do art. 1º da Circular nº 2.389, de 17.12.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-20"
 ementa: "Dá nova redação ao parágrafo único do art. 1º da Circular nº 2.389, de 17.12.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.560
 

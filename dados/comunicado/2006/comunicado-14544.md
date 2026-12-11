@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14544"
+id: "bcb:comunicado:14544"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14544"
 titulo: "COMUNICADO N. 014544"
-data_publicacao: "2006-05-30"
+data: "2006-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14544"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-30"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14544"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014544
 

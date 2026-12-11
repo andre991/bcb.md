@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4176"
+id: "bcb:comunicado:4176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4176"
 titulo: "COMUNICADO N. 004176"
-data_publicacao: "1994-09-16"
+data: "1994-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa a remessa das informacoes re- lativas a aplicacao de recursos nos termos da Resolucao n. 1.981, de 30.04.93, por parte das instituicoes que especifica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-16"
 ementa: "Dispensa a remessa das informacoes re- lativas a aplicacao de recursos nos termos da Resolucao n. 1.981, de 30.04.93, por parte das instituicoes que especifica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004176
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2871"
+id: "bcb:resolucao:2871"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2871"
 titulo: "Resolução Nº 2.871"
-data_publicacao: "2001-07-03"
+data: "2001-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), destinada ao financiamento de Cédulas de Produto Rural (CPR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2871"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-03"
 ementa: "Institui linha de crédito, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), destinada ao financiamento de Cédulas de Produto Rural (CPR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2871"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.871
 

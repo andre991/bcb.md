@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-386"
+id: "bcb:ato-de-diretor:386"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "386"
 titulo: "ATO-DE-DIRETOR N. 000386"
-data_publicacao: "2009-05-27"
+data: "2009-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 30 (trinta) dias, a contar do dia 31.05.2009, o prazo para conclusão do inquérito instaurado na empresa CBN ADMINISTRADORA DE CONSÓRCIOS LTDA. - Em liquidação extrajudicial (CNPJ 02.661.197/0001-35), com sede em Brasília (DF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=386"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-27"
 ementa: "prorrogar, por 30 (trinta) dias, a contar do dia 31.05.2009, o prazo para conclusão do inquérito instaurado na empresa CBN ADMINISTRADORA DE CONSÓRCIOS LTDA. - Em liquidação extrajudicial (CNPJ 02.661.197/0001-35), com sede em Brasília (DF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=386"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000386
 

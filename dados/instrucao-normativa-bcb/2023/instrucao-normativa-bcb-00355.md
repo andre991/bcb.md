@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-355"
+id: "bcb:instrucao-normativa-bcb:355"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "355"
 titulo: "Instrução Normativa BCB N° 355"
-data_publicacao: "2023-02-17"
+data: "2023-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a remessa de informações diárias ao Banco Central do Brasil referentes aos depósitos de poupança, de que trata o art. 2º, inciso II, da Resolução BCB nº 208, de 22 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=355"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-17"
 ementa: "Estabelece os procedimentos para a remessa de informações diárias ao Banco Central do Brasil referentes aos depósitos de poupança, de que trata o art. 2º, inciso II, da Resolução BCB nº 208, de 22 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=355"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 355
 

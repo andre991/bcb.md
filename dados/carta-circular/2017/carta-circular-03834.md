@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3834"
+id: "bcb:carta-circular:3834"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3834"
 titulo: "Carta Circular N° 3.834"
-data_publicacao: "2017-08-04"
+data: "2017-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Modelo de Cálculo e as Instruções de Preenchimento do Documento de código 2160 - Demonstrativo de Risco de Liquidez (DRL), de que trata a Carta Circular nº 3.775, de 14 de julho de 2016, para as instituições que se enquadram no disposto no art. 3º da Resolução nº 4.401, de 27 de fevereiro de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3834"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-04"
 ementa: "Altera o Modelo de Cálculo e as Instruções de Preenchimento do Documento de código 2160 - Demonstrativo de Risco de Liquidez (DRL), de que trata a Carta Circular nº 3.775, de 14 de julho de 2016, para as instituições que se enquadram no disposto no art. 3º da Resolução nº 4.401, de 27 de fevereiro de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3834"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.834
 

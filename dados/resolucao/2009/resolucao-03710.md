@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3710"
+id: "bcb:resolucao:3710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3710"
 titulo: "Resolução Nº 3.710"
-data_publicacao: "2009-04-16"
+data: "2009-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o repasse de recursos pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) à Caixa Econômica Federal para aplicação no PROGRAMA MINHA CASA, MINHA VIDA (PMCMV), de que trata a Medida Provisória nº 459, de 25 de março de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-16"
 ementa: "Dispõe sobre o repasse de recursos pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) à Caixa Econômica Federal para aplicação no PROGRAMA MINHA CASA, MINHA VIDA (PMCMV), de que trata a Medida Provisória nº 459, de 25 de março de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.710
 

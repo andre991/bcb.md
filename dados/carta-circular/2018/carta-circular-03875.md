@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3875"
+id: "bcb:carta-circular:3875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3875"
 titulo: "Carta Circular N° 3.875"
-data_publicacao: "2018-04-03"
+data: "2018-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Define o conteúdo e a forma de divulgação do Demonstrativo da Carteira de Ativos (DCA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-03"
 ementa: "Define o conteúdo e a forma de divulgação do Demonstrativo da Carteira de Ativos (DCA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.875
 

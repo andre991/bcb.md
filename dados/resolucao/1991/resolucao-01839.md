@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1839"
+id: "bcb:resolucao:1839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1839"
 titulo: "Resolução Nº 1.839"
-data_publicacao: "1991-06-26"
+data: "1991-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "PERMITE A PARTICIPAÇÃO DE BANCOS BRASILEIROS COM AGÊNCIA NO EXTERIOR NO PROGRAMA NACIONAL DE DESESTATIZACAO (PND), QUANTO À CONVERSÃO EM INVESTIMENTO DE CRÉDITOS EXTERNOS CORRESPONDENTES A DÍVIDAS DE ENTIDADES DO SETOR PÚBLICO FEDERAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-26"
 ementa: "PERMITE A PARTICIPAÇÃO DE BANCOS BRASILEIROS COM AGÊNCIA NO EXTERIOR NO PROGRAMA NACIONAL DE DESESTATIZACAO (PND), QUANTO À CONVERSÃO EM INVESTIMENTO DE CRÉDITOS EXTERNOS CORRESPONDENTES A DÍVIDAS DE ENTIDADES DO SETOR PÚBLICO FEDERAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.839
 

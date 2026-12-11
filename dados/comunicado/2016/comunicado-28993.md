@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28993"
+id: "bcb:comunicado:28993"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28993"
 titulo: "Comunicado N° 28.993"
-data_publicacao: "2016-01-13"
+data: "2016-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Boncred Leasing S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28993"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-13"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Boncred Leasing S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28993"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.993
 

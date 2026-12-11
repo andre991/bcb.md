@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4655"
+id: "bcb:resolucao:4655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4655"
 titulo: "Resolução N° 4.655"
-data_publicacao: "2018-04-26"
+data: "2018-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a cobrança de encargos em decorrência de atraso no pagamento ou na liquidação de obrigações relacionadas com faturas de cartão de crédito e de demais instrumentos de pagamento pós-pagos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-26"
 ementa: "Dispõe sobre a cobrança de encargos em decorrência de atraso no pagamento ou na liquidação de obrigações relacionadas com faturas de cartão de crédito e de demais instrumentos de pagamento pós-pagos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.655
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-376"
+id: "bcb:circular:376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "376"
 titulo: "Circular Nº 376"
-data_publicacao: "1978-06-14"
+data: "1978-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "PADRONIZACAO DA CONTABILIDADE DOS ESTABELECIMENTOS BANCARIOS - DESDOBRAMENTO DO ATIVO FIXO FINANCEIRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-06-14"
 ementa: "PADRONIZACAO DA CONTABILIDADE DOS ESTABELECIMENTOS BANCARIOS - DESDOBRAMENTO DO ATIVO FIXO FINANCEIRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 376
 

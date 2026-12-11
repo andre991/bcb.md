@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3981"
+id: "bcb:resolucao:3981"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3981"
 titulo: "Resolução Nº 3.981"
-data_publicacao: "2011-06-01"
+data: "2011-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Determina recolhimento de cédulas consideradas inadequadas à circulação em razão de dano supostamente provocado por dispositivo antifurto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3981"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-01"
 ementa: "Determina recolhimento de cédulas consideradas inadequadas à circulação em razão de dano supostamente provocado por dispositivo antifurto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3981"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.981
 

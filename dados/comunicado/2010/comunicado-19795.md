@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19795"
+id: "bcb:comunicado:19795"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19795"
 titulo: "COMUNICADO N. 019795"
-data_publicacao: "2010-06-09"
+data: "2010-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Desenbahia - Agência de Fomento do Estado da Bahia S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19795"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Desenbahia - Agência de Fomento do Estado da Bahia S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19795"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019795
 

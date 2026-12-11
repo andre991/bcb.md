@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31264"
+id: "bcb:comunicado:31264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31264"
 titulo: "Comunicado N° 31.264"
-data_publicacao: "2017-10-04"
+data: "2017-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Amapá S.A. - AFAP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-04"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Amapá S.A. - AFAP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.264
 

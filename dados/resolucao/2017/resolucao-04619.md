@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4619"
+id: "bcb:resolucao:4619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4619"
 titulo: "Resolução N° 4.619"
-data_publicacao: "2017-12-21"
+data: "2017-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos a serem observados pelo Banco Central do Brasil, no âmbito dos processos relativos aos pedidos de autorização para constituição e funcionamento, alteração de controle e alteração estatutária ou contratual de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, exceto administradoras de consórcios e instituições de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-21"
 ementa: "Estabelece prazos a serem observados pelo Banco Central do Brasil, no âmbito dos processos relativos aos pedidos de autorização para constituição e funcionamento, alteração de controle e alteração estatutária ou contratual de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, exceto administradoras de consórcios e instituições de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.619
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2130"
+id: "bcb:resolucao:2130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2130"
 titulo: "Resolução Nº 2.130"
-data_publicacao: "1994-12-21"
+data: "1994-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos dos Regulamentos anexos às Resoluções nºs 1.922, de 30.04.92, e 1.980, de 30.04.93, extinguindo a Unidade Padrão de Financiamento (UPF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-21"
 ementa: "Altera dispositivos dos Regulamentos anexos às Resoluções nºs 1.922, de 30.04.92, e 1.980, de 30.04.93, extinguindo a Unidade Padrão de Financiamento (UPF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.130
 

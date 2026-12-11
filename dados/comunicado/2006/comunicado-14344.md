@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14344"
+id: "bcb:comunicado:14344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14344"
 titulo: "COMUNICADO N. 014344"
-data_publicacao: "2006-04-03"
+data: "2006-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Crédito de Empresários de Ji-Paraná/RO - Emprecred"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-03"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Crédito de Empresários de Ji-Paraná/RO - Emprecred"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014344
 

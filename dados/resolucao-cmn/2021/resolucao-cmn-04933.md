@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4933"
+id: "bcb:resolucao-cmn:4933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4933"
 titulo: "Resolução CMN N° 4.933"
-data_publicacao: "2021-07-29"
+data: "2021-07-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Aprova o Estatuto e o Regulamento do Fundo Garantidor do Cooperativismo de Crédito (FGCoop) e estabelece a forma de contribuição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-29"
 ementa: "Aprova o Estatuto e o Regulamento do Fundo Garantidor do Cooperativismo de Crédito (FGCoop) e estabelece a forma de contribuição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.933
 

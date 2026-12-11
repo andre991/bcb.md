@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22225"
+id: "bcb:comunicado:22225"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22225"
 titulo: "Comunicado Nº 22.225"
-data_publicacao: "2012-04-02"
+data: "2012-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão Centro Leste do Paraná - SICOOB CENTRO LESTE"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22225"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão Centro Leste do Paraná - SICOOB CENTRO LESTE"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22225"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.225
 

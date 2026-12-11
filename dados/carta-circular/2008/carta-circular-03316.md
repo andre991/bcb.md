@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3316"
+id: "bcb:carta-circular:3316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3316"
 titulo: "Carta Circular Nº 3.316"
-data_publicacao: "2008-04-30"
+data: "2008-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Detalha a composição do Indicador de Exposição ao Risco Operacional (IE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-30"
 ementa: "Detalha a composição do Indicador de Exposição ao Risco Operacional (IE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.316
 

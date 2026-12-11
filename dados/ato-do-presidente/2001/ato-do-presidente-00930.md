@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-930"
+id: "bcb:ato-do-presidente:930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "930"
 titulo: "ATO-PRESI N. 000930"
-data_publicacao: "2001-06-21"
+data: "2001-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, pelo Ato PRESI 188, de 23.01.95, publicado no Diario Oficial da Uniao de 24.01.95, a OPEN S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CNPJ 35.902.295/0001-76), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-21"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, pelo Ato PRESI 188, de 23.01.95, publicado no Diario Oficial da Uniao de 24.01.95, a OPEN S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS (CNPJ 35.902.295/0001-76), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000930
 

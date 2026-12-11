@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28338"
+id: "bcb:comunicado:28338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28338"
 titulo: "Comunicado Nº 28.338"
-data_publicacao: "2015-08-21"
+data: "2015-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga suspensão do cancelamento da autorização da América Exchange Tur Agência de Turismo Ltda. para operar no mercado de câmbio, por decisão do Tribunal Regional da 1ª Região, que deferiu, em parte, pedido de antecipação dos efeitos da tutela recursal no Agravo de Instrumento(AI) nº 0010458-86.2015.4.01.0000/DF."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-21"
 ementa: "Divulga suspensão do cancelamento da autorização da América Exchange Tur Agência de Turismo Ltda. para operar no mercado de câmbio, por decisão do Tribunal Regional da 1ª Região, que deferiu, em parte, pedido de antecipação dos efeitos da tutela recursal no Agravo de Instrumento(AI) nº 0010458-86.2015.4.01.0000/DF."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.338
 

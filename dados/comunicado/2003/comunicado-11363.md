@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11363"
+id: "bcb:comunicado:11363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11363"
 titulo: "COMUNICADO N. 011363"
-data_publicacao: "2003-09-01"
+data: "2003-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-01"
 ementa: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011363
 

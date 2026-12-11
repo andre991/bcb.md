@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5462"
+id: "bcb:comunicado:5462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5462"
 titulo: "COMUNICADO N. 005462"
-data_publicacao: "1997-01-22"
+data: "1997-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-22"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005462
 

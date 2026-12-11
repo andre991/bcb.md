@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31830"
+id: "bcb:comunicado:31830"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31830"
 titulo: "Comunicado N° 31.830"
-data_publicacao: "2018-03-29"
+data: "2018-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o segundo trimestre de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31830"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-29"
 ementa: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o segundo trimestre de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31830"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.830
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23733"
+id: "bcb:comunicado:23733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23733"
 titulo: "Comunicado Nº 23.733"
-data_publicacao: "2013-04-08"
+data: "2013-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito do Vale do Gorutuba Ltda. - SICOOB CREDIVAG."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito do Vale do Gorutuba Ltda. - SICOOB CREDIVAG."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.733
 

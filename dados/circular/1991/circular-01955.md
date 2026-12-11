@@ -1,15 +1,20 @@
 ---
-id: "circular-1955"
+id: "bcb:circular:1955"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1955"
 titulo: "Circular Nº 1.955"
-data_publicacao: "1991-05-10"
+data: "1991-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS COMPLEMENTARES PARA O CONTINGENCIAMENTO DE CRÉDITO DETERMINADO PELAS RESOLUÇÕES Nº 1.715 E 1.718, AMBAS DE 29.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1955"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-10"
 ementa: "ESTABELECE NORMAS COMPLEMENTARES PARA O CONTINGENCIAMENTO DE CRÉDITO DETERMINADO PELAS RESOLUÇÕES Nº 1.715 E 1.718, AMBAS DE 29.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1955"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.955
 

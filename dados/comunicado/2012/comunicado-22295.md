@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22295"
+id: "bcb:comunicado:22295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22295"
 titulo: "Comunicado Nº 22.295"
-data_publicacao: "2012-04-12"
+data: "2012-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no HSBC FINANCE BRASIL S.A. - Banco Múltiplo"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no HSBC FINANCE BRASIL S.A. - Banco Múltiplo"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.295
 

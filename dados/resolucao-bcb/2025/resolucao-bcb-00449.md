@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-449"
+id: "bcb:resolucao-bcb:449"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "449"
 titulo: "Resolução BCB N° 449"
-data_publicacao: "2025-01-15"
+data: "2025-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os efeitos financeiros da alteração promovida pela Resolução BCB nº 446, de 17 de dezembro de 2024, no Regulamento do Programa de Assistência à Saúde dos Servidores do Banco Central – PASBC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=449"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-15"
 ementa: "Dispõe sobre os efeitos financeiros da alteração promovida pela Resolução BCB nº 446, de 17 de dezembro de 2024, no Regulamento do Programa de Assistência à Saúde dos Servidores do Banco Central – PASBC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=449"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 449
 

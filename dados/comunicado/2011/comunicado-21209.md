@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21209"
+id: "bcb:comunicado:21209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21209"
 titulo: "COMUNICADO N. 021209"
-data_publicacao: "2011-06-28"
+data: "2011-06-28"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-28"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021209
 

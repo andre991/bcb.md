@@ -1,15 +1,20 @@
 ---
-id: "circular-2191"
+id: "bcb:circular:2191"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2191"
 titulo: "Circular Nº 2.191"
-data_publicacao: "1992-06-26"
+data: "1992-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA VALORES BÁSICOS DE CUSTEIO (VBC) DAS SAFRAS 1991/1992 E 1992 E DE REMUNERAÇÃO DE DESPESAS COM MEDIÇÃO DE LAVOURAS OU PASTAGENS E DISPÕE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2191"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-26"
 ementa: "ALTERA VALORES BÁSICOS DE CUSTEIO (VBC) DAS SAFRAS 1991/1992 E 1992 E DE REMUNERAÇÃO DE DESPESAS COM MEDIÇÃO DE LAVOURAS OU PASTAGENS E DISPÕE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2191"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.191
 

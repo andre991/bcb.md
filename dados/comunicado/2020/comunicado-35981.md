@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35981"
+id: "bcb:comunicado:35981"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35981"
 titulo: "Comunicado N° 35.981"
-data_publicacao: "2020-07-28"
+data: "2020-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os procedimentos necessários para o registro do aditamento contratual de operações de crédito de que trata o art. 4º da Lei Complementar nº 173, de 27 de maio de 2020, no Sistema de Registro de Operações de Crédito com o Setor Público (CADIP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35981"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-28"
 ementa: "Comunica os procedimentos necessários para o registro do aditamento contratual de operações de crédito de que trata o art. 4º da Lei Complementar nº 173, de 27 de maio de 2020, no Sistema de Registro de Operações de Crédito com o Setor Público (CADIP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35981"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.981
 

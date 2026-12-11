@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20600"
+id: "bcb:comunicado:20600"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20600"
 titulo: "COMUNICADO N. 020600"
-data_publicacao: "2011-02-11"
+data: "2011-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Hoya Corretora de Valores e Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20600"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Hoya Corretora de Valores e Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20600"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020600
 

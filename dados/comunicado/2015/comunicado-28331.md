@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28331"
+id: "bcb:comunicado:28331"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28331"
 titulo: "Comunicado Nº 28.331"
-data_publicacao: "2015-08-20"
+data: "2015-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito do Futebol - 2015, do Senado Federal (CPI do Futebol-2015)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28331"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-20"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito do Futebol - 2015, do Senado Federal (CPI do Futebol-2015)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28331"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.331
 

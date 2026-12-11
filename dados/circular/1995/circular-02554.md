@@ -1,15 +1,20 @@
 ---
-id: "circular-2554"
+id: "bcb:circular:2554"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2554"
 titulo: "Circular Nº 2.554"
-data_publicacao: "1995-04-17"
+data: "1995-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das instituições financeiras integrantes da nova amostra constituída para fins de cálculo da TR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2554"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-17"
 ementa: "Divulga relação das instituições financeiras integrantes da nova amostra constituída para fins de cálculo da TR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2554"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.554
 

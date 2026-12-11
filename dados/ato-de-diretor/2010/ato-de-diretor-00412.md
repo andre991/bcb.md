@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-412"
+id: "bcb:ato-de-diretor:412"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "412"
 titulo: "ATO-DE-DIRETOR N. 000412"
-data_publicacao: "2010-09-23"
+data: "2010-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Fica prorrogado por 30 (trinta) dias, a contar do dia 28.9.2010, o prazo para conclusão do inquérito instaurado na Cooperativa de Crédito Rural do Vale do Subaé Ltda. - Em liquidação extrajudicial (CNPJ 04.287.631/0001-94), com sede em Feira de Santana (BA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=412"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-23"
 ementa: "Fica prorrogado por 30 (trinta) dias, a contar do dia 28.9.2010, o prazo para conclusão do inquérito instaurado na Cooperativa de Crédito Rural do Vale do Subaé Ltda. - Em liquidação extrajudicial (CNPJ 04.287.631/0001-94), com sede em Feira de Santana (BA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=412"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000412
 

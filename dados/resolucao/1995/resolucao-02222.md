@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2222"
+id: "bcb:resolucao:2222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2222"
 titulo: "Resolução Nº 2.222"
-data_publicacao: "1995-12-12"
+data: "1995-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito emergencial, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), destinada ao financiamento de despesas de custeio de cafezais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-12"
 ementa: "Institui linha de crédito emergencial, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), destinada ao financiamento de despesas de custeio de cafezais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.222
 

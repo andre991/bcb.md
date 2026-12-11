@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3244"
+id: "bcb:resolucao:3244"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3244"
 titulo: "Resolução Nº 3.244"
-data_publicacao: "2004-10-28"
+data: "2004-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as aplicações dos recursos dos regimes próprios de previdência social instituídos pela União, pelos Estados, pelo Distrito Federal ou por Municípios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3244"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-28"
 ementa: "Dispõe sobre as aplicações dos recursos dos regimes próprios de previdência social instituídos pela União, pelos Estados, pelo Distrito Federal ou por Municípios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3244"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.244
 

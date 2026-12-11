@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29380"
+id: "bcb:comunicado:29380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29380"
 titulo: "Comunicado N° 29.380"
-data_publicacao: "2016-04-15"
+data: "2016-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-15"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.380
 

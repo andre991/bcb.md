@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2144"
+id: "bcb:comunicado:2144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2144"
 titulo: "COMUNICADO N. 002144"
-data_publicacao: "1990-07-20"
+data: "1990-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS TIPOS DE TRANSFERENCIAS AO EXTERIOR SUJEITAS A DEPOSITO NO BANCO CENTRAL SOB O REGIME DA RESOLUCAO N. 1.564, DE 16.01.89, E CIRCULAR N. 1.686, DE 20.04.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-20"
 ementa: "DIVULGA OS TIPOS DE TRANSFERENCIAS AO EXTERIOR SUJEITAS A DEPOSITO NO BANCO CENTRAL SOB O REGIME DA RESOLUCAO N. 1.564, DE 16.01.89, E CIRCULAR N. 1.686, DE 20.04.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002144
 

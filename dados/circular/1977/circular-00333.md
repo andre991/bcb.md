@@ -1,15 +1,20 @@
 ---
-id: "circular-333"
+id: "bcb:circular:333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "333"
 titulo: "Circular Nº 333"
-data_publicacao: "1977-01-26"
+data: "1977-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL DE INVESTIMENTO E DE CUSTEIO - PARTICIPACAO DE RECURSOS PROPRIOS DOS MUTUARIOS. AQUISICAO DE COLHEITADEIRAS. TAXA DE JUROS VARIAVEIS E LIMITES DOS FINANCIAMENTOS. REVOGACAO DA CIRCULAR 327, DE 30/12/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-01-26"
 ementa: "CREDITO RURAL DE INVESTIMENTO E DE CUSTEIO - PARTICIPACAO DE RECURSOS PROPRIOS DOS MUTUARIOS. AQUISICAO DE COLHEITADEIRAS. TAXA DE JUROS VARIAVEIS E LIMITES DOS FINANCIAMENTOS. REVOGACAO DA CIRCULAR 327, DE 30/12/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 333
 

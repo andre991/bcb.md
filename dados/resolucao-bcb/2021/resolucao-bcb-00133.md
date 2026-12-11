@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-133"
+id: "bcb:resolucao-bcb:133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "133"
 titulo: "Resolução BCB N° 133"
-data_publicacao: "2021-08-27"
+data: "2021-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 109, de 24 de junho de 2021, que dispõe sobre os cronogramas de implementação do Open Banking no País."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-27"
 ementa: "Altera a Resolução BCB nº 109, de 24 de junho de 2021, que dispõe sobre os cronogramas de implementação do Open Banking no País."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 133
 

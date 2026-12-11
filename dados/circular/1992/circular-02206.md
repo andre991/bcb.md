@@ -1,15 +1,20 @@
 ---
-id: "circular-2206"
+id: "bcb:circular:2206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2206"
 titulo: "Circular Nº 2.206"
-data_publicacao: "1992-07-27"
+data: "1992-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A FORMA DE ATUALIZAR AS OPERAÇÕES CONTINGENCIADAS DE QUE TRATA A RESOLUÇÃO Nº 1.718, DE 29.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-27"
 ementa: "ALTERA A FORMA DE ATUALIZAR AS OPERAÇÕES CONTINGENCIADAS DE QUE TRATA A RESOLUÇÃO Nº 1.718, DE 29.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.206
 

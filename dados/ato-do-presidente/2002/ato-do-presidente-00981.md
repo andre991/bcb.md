@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-981"
+id: "bcb:ato-do-presidente:981"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "981"
 titulo: "ATO-PRESI N. 000981"
-data_publicacao: "2002-08-01"
+data: "2002-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da ADEC ADMINISTRADORA ESPIRITOSSANTENSE DE CONSÓRCIOS LTDA. (CNPJ 27.314.129/0001-20), com sede em Vitória (ES);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=981"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-01"
 ementa: "I - decretar a liquidação extrajudicial da ADEC ADMINISTRADORA ESPIRITOSSANTENSE DE CONSÓRCIOS LTDA. (CNPJ 27.314.129/0001-20), com sede em Vitória (ES);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=981"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000981
 

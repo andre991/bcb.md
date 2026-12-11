@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12353"
+id: "bcb:comunicado:12353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12353"
 titulo: "COMUNICADO N. 012353"
-data_publicacao: "2004-07-16"
+data: "2004-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os horários e os prazos previstos no Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-16"
 ementa: "Divulga os horários e os prazos previstos no Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012353
 

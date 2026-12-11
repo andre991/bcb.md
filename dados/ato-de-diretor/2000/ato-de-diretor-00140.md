@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-140"
+id: "bcb:ato-de-diretor:140"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "140"
 titulo: "ATO-DE-DIRETOR N. 000140"
-data_publicacao: "2000-02-08"
+data: "2000-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa GIROBANK ADMINISTRADO- RA DE CONSORCIOS LTDA. - Em Liquidacao Extrajudicial (CNPJ n. 66.650.425/0001-54), com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=140"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-08"
 ementa: "arquivar o INQUERITO a que procedeu na empresa GIROBANK ADMINISTRADO- RA DE CONSORCIOS LTDA. - Em Liquidacao Extrajudicial (CNPJ n. 66.650.425/0001-54), com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=140"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000140
 

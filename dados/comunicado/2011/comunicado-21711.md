@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21711"
+id: "bcb:comunicado:21711"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21711"
 titulo: "COMUNICADO N. 021711"
-data_publicacao: "2011-11-22"
+data: "2011-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de agência de turismo cuja autorização para operar no mercado de câmbio expirará em 16 de dezembro de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21711"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-22"
 ementa: "Divulga nome de agência de turismo cuja autorização para operar no mercado de câmbio expirará em 16 de dezembro de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21711"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021711
 

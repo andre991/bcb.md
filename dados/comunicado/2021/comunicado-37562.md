@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37562"
+id: "bcb:comunicado:37562"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37562"
 titulo: "Comunicado N° 37.562"
-data_publicacao: "2021-08-24"
+data: "2021-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 21, 22 e 23 de agosto de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37562"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-24"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 21, 22 e 23 de agosto de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37562"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.562
 

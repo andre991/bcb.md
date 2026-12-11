@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18322"
+id: "bcb:comunicado:18322"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18322"
 titulo: "COMUNICADO N. 018322"
-data_publicacao: "2009-04-09"
+data: "2009-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Crédito de Livre Admissão de Associados Sorriso - SICREDI Celeiro do MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18322"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Crédito de Livre Admissão de Associados Sorriso - SICREDI Celeiro do MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18322"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018322
 

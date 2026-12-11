@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2380"
+id: "bcb:carta-circular:2380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2380"
 titulo: "Carta Circular Nº 2.380"
-data_publicacao: "1993-07-13"
+data: "1993-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulo contábeis, no COSIF, para registro das aplicações temporárias em ouro e dos contratos de mútuo de ouro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-13"
 ementa: "Cria títulos e subtítulo contábeis, no COSIF, para registro das aplicações temporárias em ouro e dos contratos de mútuo de ouro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.380
 

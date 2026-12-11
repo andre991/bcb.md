@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-conjunta-2"
+id: "bcb:instrucao-normativa-conjunta:2"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa Conjunta"
 numero: "2"
 titulo: "Instrução Normativa Conjunta N° 2"
-data_publicacao: "2021-10-08"
+data: "2021-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de Preenchimento e o Leiaute do documento 3050 - Estatísticas Agregadas de Crédito e Arrendamento Mercantil, do Sistema de Informações de Créditos (SCR), de que tratam a Circular nº 3.870, de 19 de dezembro de 2017, e a Carta Circular nº 3.869, de 19 de março de 2018."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20Conjunta&numero=2"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-08"
 ementa: "Altera as Instruções de Preenchimento e o Leiaute do documento 3050 - Estatísticas Agregadas de Crédito e Arrendamento Mercantil, do Sistema de Informações de Créditos (SCR), de que tratam a Circular nº 3.870, de 19 de dezembro de 2017, e a Carta Circular nº 3.869, de 19 de março de 2018."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20Conjunta&numero=2"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa Conjunta N° 2
 

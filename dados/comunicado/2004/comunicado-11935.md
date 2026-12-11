@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11935"
+id: "bcb:comunicado:11935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11935"
 titulo: "COMUNICADO N. 011935"
-data_publicacao: "2004-03-02"
+data: "2004-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 28 e 29 de fevereiro e 01 de março de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-02"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 28 e 29 de fevereiro e 01 de março de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011935
 

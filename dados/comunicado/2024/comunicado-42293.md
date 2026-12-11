@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42293"
+id: "bcb:comunicado:42293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42293"
 titulo: "Comunicado N° 42.293"
-data_publicacao: "2024-10-17"
+data: "2024-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 8 de abril de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-17"
 ementa: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 8 de abril de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.293
 

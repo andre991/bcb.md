@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42335"
+id: "bcb:comunicado:42335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42335"
 titulo: "Comunicado N° 42.335"
-data_publicacao: "2024-10-29"
+data: "2024-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 2/12/2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-29"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 2/12/2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.335
 

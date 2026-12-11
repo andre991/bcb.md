@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-911"
+id: "bcb:carta-circular:911"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "911"
 titulo: "Carta Circular Nº 911"
-data_publicacao: "1983-07-26"
+data: "1983-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=911"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-26"
 ementa: "Atualiza o MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=911"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 911
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3049"
+id: "bcb:comunicado:3049"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3049"
 titulo: "COMUNICADO N. 003049"
-data_publicacao: "1992-10-13"
+data: "1992-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE OUTUBRO DE 1992 E A TRD PARA OS DIAS 14, 15, 16, 19, 20, 21, 22, 23, 26, 27, 28, 29 E 30 DE OUTUBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3049"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-13"
 ementa: "FIXA A TR PARA O MES DE OUTUBRO DE 1992 E A TRD PARA OS DIAS 14, 15, 16, 19, 20, 21, 22, 23, 26, 27, 28, 29 E 30 DE OUTUBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3049"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003049
 

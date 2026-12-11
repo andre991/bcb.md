@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-3"
+id: "bcb:resolucao-bcb:3"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "3"
 titulo: "Resolução BCB N° 3"
-data_publicacao: "2020-08-12"
+data: "2020-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre informações e procedimentos para autorização para instalação de agências no País e sobre o fornecimento de informações de dependências das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=3"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-12"
 ementa: "Dispõe sobre informações e procedimentos para autorização para instalação de agências no País e sobre o fornecimento de informações de dependências das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=3"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 3
 

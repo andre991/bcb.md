@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31956"
+id: "bcb:comunicado:31956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31956"
 titulo: "Comunicado N° 31.956"
-data_publicacao: "2018-04-30"
+data: "2018-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Simpala S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Simpala S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.956
 

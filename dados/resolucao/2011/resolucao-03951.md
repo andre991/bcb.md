@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3951"
+id: "bcb:resolucao:3951"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3951"
 titulo: "Resolução Nº 3.951"
-data_publicacao: "2011-02-24"
+data: "2011-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estende os períodos de formalização das composições de dívidas de hortifruticultores, suas cooperativas e empresas de produção hortifrutícolas, e o de contratação da linha emergencial de crédito destinada a agricultores familiares com empreendimentos afetados por seca na região do semiárido dos estados do Nordeste e de Minas Gerais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3951"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-24"
 ementa: "Estende os períodos de formalização das composições de dívidas de hortifruticultores, suas cooperativas e empresas de produção hortifrutícolas, e o de contratação da linha emergencial de crédito destinada a agricultores familiares com empreendimentos afetados por seca na região do semiárido dos estados do Nordeste e de Minas Gerais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3951"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.951
 

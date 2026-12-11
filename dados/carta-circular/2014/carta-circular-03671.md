@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3671"
+id: "bcb:carta-circular:3671"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3671"
 titulo: "Carta Circular Nº 3.671"
-data_publicacao: "2014-09-22"
+data: "2014-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre os procedimentos para devolução dos saldos remanescentes no fundo comum e no fundo de reserva após a realização da última assembleia de contemplação de grupo de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3671"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-22"
 ementa: "Esclarece sobre os procedimentos para devolução dos saldos remanescentes no fundo comum e no fundo de reserva após a realização da última assembleia de contemplação de grupo de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3671"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.671
 

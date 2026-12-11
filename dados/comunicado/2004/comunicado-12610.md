@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12610"
+id: "bcb:comunicado:12610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12610"
 titulo: "COMUNICADO N. 012610"
-data_publicacao: "2004-10-22"
+data: "2004-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-22"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012610
 

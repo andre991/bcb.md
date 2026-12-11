@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2104"
+id: "bcb:resolucao:2104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2104"
 titulo: "Resolução Nº 2.104"
-data_publicacao: "1994-08-31"
+data: "1994-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece que as operações de compra e venda de moeda estrangeira podem ser contratadas para liquidação pronta ou futura."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-31"
 ementa: "Estabelece que as operações de compra e venda de moeda estrangeira podem ser contratadas para liquidação pronta ou futura."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.104
 

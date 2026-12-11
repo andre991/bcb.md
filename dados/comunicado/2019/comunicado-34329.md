@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34329"
+id: "bcb:comunicado:34329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34329"
 titulo: "Comunicado N° 34.329"
-data_publicacao: "2019-09-30"
+data: "2019-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o quarto trimestre de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-30"
 ementa: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o quarto trimestre de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.329
 

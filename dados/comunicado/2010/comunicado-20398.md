@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20398"
+id: "bcb:comunicado:20398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20398"
 titulo: "COMUNICADO N. 020398"
-data_publicacao: "2010-12-13"
+data: "2010-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Informa a disponibilização, no Sisorf, de subseção contendo instruções para registro da área geográfica de atuação das cooperativas de crédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-13"
 ementa: "Informa a disponibilização, no Sisorf, de subseção contendo instruções para registro da área geográfica de atuação das cooperativas de crédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020398
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3064"
+id: "bcb:carta-circular:3064"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3064"
 titulo: "Carta Circular Nº 3.064"
-data_publicacao: "2002-12-13"
+data: "2002-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulos no Cosif."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3064"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-13"
 ementa: "Cria títulos e subtítulos no Cosif."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3064"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.064
 

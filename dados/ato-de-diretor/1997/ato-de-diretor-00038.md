@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-38"
+id: "bcb:ato-de-diretor:38"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "38"
 titulo: "ATO-DE-DIRETOR N. 000038"
-data_publicacao: "1997-04-28"
+data: "1997-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar os Srs. FLAVIO FERNANDES e JOSE RODRIGUES DA SILVA da Co- missao nomeada para proceder a INQUERITO nas empresas BANCO BAMERIN- DUS DO BRASIL S.A. (CGC n. 76.543.115/0001-94), BAMERINDUS S.A. PAR- TICIPACOES EMPREENDIMENTOS (CGC n. 76.543.156/0001-80), BASTEC TECNO- LOGIA E SERVICOS LTDA. (CGC n. 80.572.944/0001-72) e FUNDACAO BAME- RINDUS DE ASSISTENCIA SOCIAL (CGC n. 75.058.990/0001-18), todas sob regime de intervencao, com sede em Curitiba (PR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=38"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-28"
 ementa: "dispensar os Srs. FLAVIO FERNANDES e JOSE RODRIGUES DA SILVA da Co- missao nomeada para proceder a INQUERITO nas empresas BANCO BAMERIN- DUS DO BRASIL S.A. (CGC n. 76.543.115/0001-94), BAMERINDUS S.A. PAR- TICIPACOES EMPREENDIMENTOS (CGC n. 76.543.156/0001-80), BASTEC TECNO- LOGIA E SERVICOS LTDA. (CGC n. 80.572.944/0001-72) e FUNDACAO BAME- RINDUS DE ASSISTENCIA SOCIAL (CGC n. 75.058.990/0001-18), todas sob regime de intervencao, com sede em Curitiba (PR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=38"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000038
 

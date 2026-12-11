@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29333"
+id: "bcb:comunicado:29333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29333"
 titulo: "Comunicado N° 29.333"
-data_publicacao: "2016-04-08"
+data: "2016-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados Ouro Verde do Mato Grosso - Sicredi Ouro Verde MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados Ouro Verde do Mato Grosso - Sicredi Ouro Verde MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.333
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2644"
+id: "bcb:resolucao:2644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2644"
 titulo: "Resolução Nº 2.644"
-data_publicacao: "1999-09-10"
+data: "1999-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Permite a abertura e a movimentação de contas em moedas estrangeiras, no País, para as pessoas e nas condições que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-10"
 ementa: "Permite a abertura e a movimentação de contas em moedas estrangeiras, no País, para as pessoas e nas condições que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.644
 

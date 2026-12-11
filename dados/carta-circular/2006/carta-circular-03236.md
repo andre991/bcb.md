@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3236"
+id: "bcb:carta-circular:3236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3236"
 titulo: "Carta Circular Nº 3.236"
-data_publicacao: "2006-06-08"
+data: "2006-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da abertura, da movimentação e do encerramento de contas de depósitos à vista específicas para a campanha eleitoral de 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-08"
 ementa: "Esclarece acerca da abertura, da movimentação e do encerramento de contas de depósitos à vista específicas para a campanha eleitoral de 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.236
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25300"
+id: "bcb:comunicado:25300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25300"
 titulo: "Comunicado Nº 25.300"
-data_publicacao: "2014-02-19"
+data: "2014-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a participar do controle societário do Banco Indusval S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a participar do controle societário do Banco Indusval S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.300
 

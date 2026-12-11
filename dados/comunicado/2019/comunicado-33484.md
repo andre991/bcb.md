@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33484"
+id: "bcb:comunicado:33484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33484"
 titulo: "Comunicado N° 33.484"
-data_publicacao: "2019-04-30"
+data: "2019-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a1\" vigentes em maio de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-30"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a1\" vigentes em maio de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.484
 

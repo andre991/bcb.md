@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30002"
+id: "bcb:comunicado:30002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30002"
 titulo: "Comunicado N° 30.002"
-data_publicacao: "2016-10-04"
+data: "2016-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do BR Partners Banco de Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-04"
 ementa: "Divulga Declaração de Propósito de responsabilidade do BR Partners Banco de Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.002
 

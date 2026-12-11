@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3371"
+id: "bcb:resolucao:3371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3371"
 titulo: "Resolução Nº 3.371"
-data_publicacao: "2006-06-16"
+data: "2006-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de bônus de adimplência para os agricultores familiares do Pronaf em financiamento de custeio de algodão, arroz, feijão, mandioca, milho, soja e da atividade leiteira, com vencimento em 2006, e alteração dos prazos de vencimento dessas operações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-16"
 ementa: "Dispõe sobre concessão de bônus de adimplência para os agricultores familiares do Pronaf em financiamento de custeio de algodão, arroz, feijão, mandioca, milho, soja e da atividade leiteira, com vencimento em 2006, e alteração dos prazos de vencimento dessas operações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.371
 

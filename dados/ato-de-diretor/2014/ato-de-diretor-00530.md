@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-530"
+id: "bcb:ato-de-diretor:530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "530"
 titulo: "Ato de Diretor Nº 530"
-data_publicacao: "2014-09-29"
+data: "2014-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "LC Administradora de Consórcios Ltda. - Em liquidação extrajudicial. Prorroga prazo para conclusão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-29"
 ementa: "LC Administradora de Consórcios Ltda. - Em liquidação extrajudicial. Prorroga prazo para conclusão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 530
 

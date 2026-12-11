@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-45"
+id: "bcb:ato-de-diretor:45"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "45"
 titulo: "ATO-DE-DIRETOR N. 000045"
-data_publicacao: "1997-06-13"
+data: "1997-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa SEQUEVEL ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CGC n. 77.107.100/0001-46), em liquidacao extrajudicial, com sede em Aracatuba (SP), COMISSAO composta pelo Sr. LUIZ ANTONIO BERNARDES (matricula n. 6.387.430-X), na funcao de Pre- sidente, e pelos Srs. EDISON BENEDITO ALEXANDRE (matricula n. 2.644.714-2) e THERESE EL KHOURI (matricula n. 9.324.404-5), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=45"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-13"
 ementa: "nomear, para proceder a INQUERITO na empresa SEQUEVEL ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CGC n. 77.107.100/0001-46), em liquidacao extrajudicial, com sede em Aracatuba (SP), COMISSAO composta pelo Sr. LUIZ ANTONIO BERNARDES (matricula n. 6.387.430-X), na funcao de Pre- sidente, e pelos Srs. EDISON BENEDITO ALEXANDRE (matricula n. 2.644.714-2) e THERESE EL KHOURI (matricula n. 9.324.404-5), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=45"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000045
 

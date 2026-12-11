@@ -1,15 +1,20 @@
 ---
-id: "circular-803"
+id: "bcb:circular:803"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "803"
 titulo: "Circular Nº 803"
-data_publicacao: "1983-07-28"
+data: "1983-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Faz esclarecimentos sobre a alínea \"p\" do item 1 da Circular nº 791/1983, o qual dispõe sobre encargos financeiros em programas especiais de crédito rural e agroindustrial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=803"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-28"
 ementa: "Faz esclarecimentos sobre a alínea \"p\" do item 1 da Circular nº 791/1983, o qual dispõe sobre encargos financeiros em programas especiais de crédito rural e agroindustrial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=803"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 803
 

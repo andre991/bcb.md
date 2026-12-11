@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30394"
+id: "bcb:comunicado:30394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30394"
 titulo: "Comunicado N° 30.394"
-data_publicacao: "2017-02-02"
+data: "2017-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 1 de fevereiro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-02"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 1 de fevereiro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.394
 

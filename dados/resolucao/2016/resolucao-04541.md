@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4541"
+id: "bcb:resolucao:4541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4541"
 titulo: "Resolução N° 4.541"
-data_publicacao: "2016-11-24"
+data: "2016-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 2º da Resolução nº 2.939, de 26 de março de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-24"
 ementa: "Altera o art. 2º da Resolução nº 2.939, de 26 de março de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.541
 

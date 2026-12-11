@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-650"
+id: "bcb:ato-de-diretor:650"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "650"
 titulo: "Ato de Diretor N° 650"
-data_publicacao: "2019-02-27"
+data: "2019-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Encerra a liquidação extrajudicial da Agraben Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=650"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-27"
 ementa: "Encerra a liquidação extrajudicial da Agraben Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=650"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 650
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2576"
+id: "bcb:comunicado:2576"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2576"
 titulo: "COMUNICADO N. 002576"
-data_publicacao: "1991-11-04"
+data: "1991-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS SOBRE CAPTACAO DE DEPOSITOS VINCULADOS AO FINANCIAMEN- TO DA ATIVIDADE RURAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2576"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-04"
 ementa: "PRESTA ESCLARECIMENTOS SOBRE CAPTACAO DE DEPOSITOS VINCULADOS AO FINANCIAMEN- TO DA ATIVIDADE RURAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2576"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002576
 

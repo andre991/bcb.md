@@ -1,15 +1,20 @@
 ---
-id: "circular-3594"
+id: "bcb:circular:3594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3594"
 titulo: "Circular Nº 3.594"
-data_publicacao: "2012-05-21"
+data: "2012-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.569, de 22 de dezembro de 2011, que trata do recolhimento compulsório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-21"
 ementa: "Altera a Circular nº 3.569, de 22 de dezembro de 2011, que trata do recolhimento compulsório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.594
 

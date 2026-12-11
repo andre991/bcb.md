@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27576"
+id: "bcb:comunicado:27576"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27576"
 titulo: "Comunicado Nº 27.576"
-data_publicacao: "2015-04-01"
+data: "2015-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Vale do Araguaia Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27576"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-01"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Vale do Araguaia Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27576"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.576
 

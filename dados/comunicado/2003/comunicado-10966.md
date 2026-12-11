@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10966"
+id: "bcb:comunicado:10966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10966"
 titulo: "COMUNICADO N. 010966"
-data_publicacao: "2003-04-25"
+data: "2003-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Virtual Corretora de Câmbio Ltda., em constituição"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Virtual Corretora de Câmbio Ltda., em constituição"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010966
 

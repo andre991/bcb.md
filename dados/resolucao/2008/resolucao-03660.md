@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3660"
+id: "bcb:resolucao:3660"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3660"
 titulo: "Resolução Nº 3.660"
-data_publicacao: "2008-12-17"
+data: "2008-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Define critérios para aplicação de penalidades pelo não-fornecimento, ao Banco Central do Brasil, nas condições e nos prazos regulamentares, de informações sobre operações de crédito rural sem adesão ao Programa de Garantia da Atividade Agropecuária (Proagro), por meio do cadastramento no Registro Comum de Operações Rurais (Recor)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3660"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-17"
 ementa: "Define critérios para aplicação de penalidades pelo não-fornecimento, ao Banco Central do Brasil, nas condições e nos prazos regulamentares, de informações sobre operações de crédito rural sem adesão ao Programa de Garantia da Atividade Agropecuária (Proagro), por meio do cadastramento no Registro Comum de Operações Rurais (Recor)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3660"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.660
 

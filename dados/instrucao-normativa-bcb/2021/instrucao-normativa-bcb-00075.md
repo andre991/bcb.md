@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-75"
+id: "bcb:instrucao-normativa-bcb:75"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "75"
 titulo: "Instrução Normativa BCB N° 75"
-data_publicacao: "2021-02-03"
+data: "2021-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 41, de 5 de novembro de 2020, que estabelece cronograma de testes homologatórios de integração que deve ser observado pelas instituições financeiras, instituições credenciadoras e subcredenciadoras e entidades registradoras para a realização das operações e atividades de que tratam a Resolução nº 4.734 e a Circular nº 3.952, ambas de 27 de junho de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=75"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-03"
 ementa: "Altera a Instrução Normativa BCB nº 41, de 5 de novembro de 2020, que estabelece cronograma de testes homologatórios de integração que deve ser observado pelas instituições financeiras, instituições credenciadoras e subcredenciadoras e entidades registradoras para a realização das operações e atividades de que tratam a Resolução nº 4.734 e a Circular nº 3.952, ambas de 27 de junho de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=75"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 75
 

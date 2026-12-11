@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23376"
+id: "bcb:comunicado:23376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23376"
 titulo: "Comunicado Nº 23.376"
-data_publicacao: "2013-01-16"
+data: "2013-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo de Pequeno Empresário, Microempresário e ou Micro-Empreendedor de Concórdia e Região - SICOOB TRANSCREDI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo de Pequeno Empresário, Microempresário e ou Micro-Empreendedor de Concórdia e Região - SICOOB TRANSCREDI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.376
 

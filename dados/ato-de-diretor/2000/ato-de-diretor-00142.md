@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-142"
+id: "bcb:ato-de-diretor:142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "142"
 titulo: "ATO-DE-DIRETOR N. 000142"
-data_publicacao: "2000-02-08"
+data: "2000-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa CONSORCIO NACIONAL OURO FINO S/C LTDA. - Em Liquidacao Extrajudicial (CNPJ n. 81.104.028/0001-70), com sede em Curitiba(PR), COMISSAO composta por NADJA LIMA MENEZES (matricula n. 7.306.719-9), na funcao de Presidente, IVONIL GUIMARAES DIAS DE CARVALHO (matricula n. 4.535.565-7) e TYRSO MEIRELES NETO (matricula n. 9.377.629-2), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-08"
 ementa: "nomear, para proceder a INQUERITO na empresa CONSORCIO NACIONAL OURO FINO S/C LTDA. - Em Liquidacao Extrajudicial (CNPJ n. 81.104.028/0001-70), com sede em Curitiba(PR), COMISSAO composta por NADJA LIMA MENEZES (matricula n. 7.306.719-9), na funcao de Presidente, IVONIL GUIMARAES DIAS DE CARVALHO (matricula n. 4.535.565-7) e TYRSO MEIRELES NETO (matricula n. 9.377.629-2), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000142
 

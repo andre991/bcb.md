@@ -1,15 +1,20 @@
 ---
-id: "circular-621"
+id: "bcb:circular:621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "621"
 titulo: "Circular Nº 621"
-data_publicacao: "1981-03-31"
+data: "1981-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO A EXPORTACAO - RESOLUCOES 330, DE 23/07/80, 643, DE 22/10/80 E 674, DE 22/01/81 - PROGRAMA DE FINANCIAMENTO AS EMPRESAS COMERCIAIS EXPORTADORAS (PROECEX); PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO - PROGRAMA DE FINANCIAMENTO DE PRODUTOS EXPORTAVEIS DEPOSITADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-31"
 ementa: "PROGRAMA DE FINANCIAMENTO A EXPORTACAO - RESOLUCOES 330, DE 23/07/80, 643, DE 22/10/80 E 674, DE 22/01/81 - PROGRAMA DE FINANCIAMENTO AS EMPRESAS COMERCIAIS EXPORTADORAS (PROECEX); PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO - PROGRAMA DE FINANCIAMENTO DE PRODUTOS EXPORTAVEIS DEPOSITADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 621
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-174"
+id: "bcb:resolucao-bcb:174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "174"
 titulo: "Resolução BCB N° 174"
-data_publicacao: "2021-12-14"
+data: "2021-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os controles internos e a prestação de serviços de auditoria independente para as câmaras e os prestadores de serviços de compensação e de liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-14"
 ementa: "Dispõe sobre os controles internos e a prestação de serviços de auditoria independente para as câmaras e os prestadores de serviços de compensação e de liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 174
 

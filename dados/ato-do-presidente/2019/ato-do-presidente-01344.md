@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1344"
+id: "bcb:ato-do-presidente:1344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1344"
 titulo: "Ato do Presidente N° 1.344"
-data_publicacao: "2019-10-10"
+data: "2019-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da JN-Maxi Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-10"
 ementa: "Decreta a liquidação extrajudicial da JN-Maxi Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.344
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31712"
+id: "bcb:comunicado:31712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31712"
 titulo: "Comunicado N° 31.712"
-data_publicacao: "2018-02-28"
+data: "2018-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os novos endereços para acesso ao Sistema de Correio Eletrônico do Banco Central do Brasil (BC Correio)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-28"
 ementa: "Divulga os novos endereços para acesso ao Sistema de Correio Eletrônico do Banco Central do Brasil (BC Correio)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.712
 

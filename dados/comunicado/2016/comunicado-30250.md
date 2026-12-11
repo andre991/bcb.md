@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30250"
+id: "bcb:comunicado:30250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30250"
 titulo: "Comunicado N° 30.250"
-data_publicacao: "2016-12-15"
+data: "2016-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-15"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.250
 

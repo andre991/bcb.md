@@ -1,15 +1,20 @@
 ---
-id: "circular-3475"
+id: "bcb:circular:3475"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3475"
 titulo: "Circular Nº 3.475"
-data_publicacao: "2009-12-11"
+data: "2009-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Anexo ao Regulamento do Sistema de Informações Banco Central (Sisbacen), divulgado pela Circular nº 3.232, de 6 de abril de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3475"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-11"
 ementa: "Altera o Anexo ao Regulamento do Sistema de Informações Banco Central (Sisbacen), divulgado pela Circular nº 3.232, de 6 de abril de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3475"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.475
 

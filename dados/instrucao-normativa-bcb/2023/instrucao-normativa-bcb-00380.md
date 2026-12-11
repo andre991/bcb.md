@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-380"
+id: "bcb:instrucao-normativa-bcb:380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "380"
 titulo: "Instrução Normativa BCB N° 380"
-data_publicacao: "2023-05-15"
+data: "2023-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os procedimentos para a prestação de informação ao Banco Central do Brasil de movimentações em contas de não residentes em reais tituladas por embaixada, repartição consular ou representação de organismo internacional reconhecido pelo Governo brasileiro, de que trata a Resolução BCB nº 277, de 31 de dezembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-15"
 ementa: "Consolida os procedimentos para a prestação de informação ao Banco Central do Brasil de movimentações em contas de não residentes em reais tituladas por embaixada, repartição consular ou representação de organismo internacional reconhecido pelo Governo brasileiro, de que trata a Resolução BCB nº 277, de 31 de dezembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 380
 

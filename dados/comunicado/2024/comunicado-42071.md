@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42071"
+id: "bcb:comunicado:42071"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42071"
 titulo: "Comunicado N° 42.071"
-data_publicacao: "2024-09-02"
+data: "2024-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a setembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42071"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-02"
 ementa: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a setembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42071"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.071
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1166"
+id: "bcb:ato-do-presidente:1166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1166"
 titulo: "ATO-PRESI N. 001166"
-data_publicacao: "2010-03-04"
+data: "2010-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "I) declarar cessada a liquidação extrajudicial a que a COOPERATIVA DE CRÉDITO POPULAR DE OLÍMPIA LTDA.(CNPJ 53.224.630/0001- 06), com sede na cidade de Olímpia (SP), foi submetida pelo Ato PRESI 1.061, de 08 de abril de 2004, publicado no Diário Oficial da União de 12 de abril de 2004;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-04"
 ementa: "I) declarar cessada a liquidação extrajudicial a que a COOPERATIVA DE CRÉDITO POPULAR DE OLÍMPIA LTDA.(CNPJ 53.224.630/0001- 06), com sede na cidade de Olímpia (SP), foi submetida pelo Ato PRESI 1.061, de 08 de abril de 2004, publicado no Diário Oficial da União de 12 de abril de 2004;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001166
 

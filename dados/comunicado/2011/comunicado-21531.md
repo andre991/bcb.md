@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21531"
+id: "bcb:comunicado:21531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21531"
 titulo: "COMUNICADO N. 021531"
-data_publicacao: "2011-09-27"
+data: "2011-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de agência de turismo cuja autorização para operar no mercado de câmbio expirará em 27 de outubro de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-27"
 ementa: "Divulga nome de agência de turismo cuja autorização para operar no mercado de câmbio expirará em 27 de outubro de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021531
 

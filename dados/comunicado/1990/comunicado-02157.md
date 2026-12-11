@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2157"
+id: "bcb:comunicado:2157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2157"
 titulo: "COMUNICADO N. 002157"
-data_publicacao: "1990-08-07"
+data: "1990-08-07"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-07"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002157
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42648"
+id: "bcb:comunicado:42648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42648"
 titulo: "Comunicado N° 42.648"
-data_publicacao: "2025-01-02"
+data: "2025-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Fido Sociedade de Empréstimo Entre Pessoas S.A."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-02"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Fido Sociedade de Empréstimo Entre Pessoas S.A."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.648
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1124"
+id: "bcb:resolucao:1124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1124"
 titulo: "Resolução Nº 1.124"
-data_publicacao: "1986-05-15"
+data: "1986-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "CRIACAO DE TITULOS DE RESPONSABILIDADE DO BANCO CENTRAL - LETRA DO BANCO CENTRAL DO BRASIL (LBC), NOS TERMOS DO INCISO V DO ARTIGO 11 DA LEI 4595, DE 31/12/64. CARACTERISTICAS DO TITULO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-15"
 ementa: "CRIACAO DE TITULOS DE RESPONSABILIDADE DO BANCO CENTRAL - LETRA DO BANCO CENTRAL DO BRASIL (LBC), NOS TERMOS DO INCISO V DO ARTIGO 11 DA LEI 4595, DE 31/12/64. CARACTERISTICAS DO TITULO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.124
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-277"
+id: "bcb:ato-do-presidente:277"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "277"
 titulo: "ATO-PRESI N. 000277"
-data_publicacao: "1995-05-18"
+data: "1995-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar a Sr. FLORA VALLADARES COELHO do Con- selho Diretor;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=277"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-18"
 ementa: "I - dispensar a Sr. FLORA VALLADARES COELHO do Con- selho Diretor;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=277"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000277
 

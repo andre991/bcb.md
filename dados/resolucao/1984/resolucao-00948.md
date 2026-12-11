@@ -1,15 +1,20 @@
 ---
-id: "resolucao-948"
+id: "bcb:resolucao:948"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "948"
 titulo: "Resolução Nº 948"
-data_publicacao: "1984-08-21"
+data: "1984-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS (COMEC) - AMPLIACAO - PARTICIPACAO DE REPRESENTANTE DO INSTITUTO BRASILEIRO DE CONTADORES (IBRACON)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=948"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-21"
 ementa: "COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS (COMEC) - AMPLIACAO - PARTICIPACAO DE REPRESENTANTE DO INSTITUTO BRASILEIRO DE CONTADORES (IBRACON)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=948"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 948
 

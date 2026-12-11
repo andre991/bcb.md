@@ -1,15 +1,20 @@
 ---
-id: "circular-2691"
+id: "bcb:circular:2691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2691"
 titulo: "Circular Nº 2.691"
-data_publicacao: "1996-06-19"
+data: "1996-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazo mínimo para os Depósitos Interfinanceiros Vinculados a Dívidas Renegociadas - DIDR captados pelas sociedades de arrendamento mercantil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-19"
 ementa: "Estabelece prazo mínimo para os Depósitos Interfinanceiros Vinculados a Dívidas Renegociadas - DIDR captados pelas sociedades de arrendamento mercantil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.691
 

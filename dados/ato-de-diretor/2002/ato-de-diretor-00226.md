@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-226"
+id: "bcb:ato-de-diretor:226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "226"
 titulo: "ATO-DE-DIRETOR N. 000226"
-data_publicacao: "2002-12-27"
+data: "2002-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na RODOLAR ADMINISTRADORA DE CONSÓRCIO LTDA. - Em liquidação extrajudicial - (CNPJ 88.231.444/0001-89), com sede em Santa Cruz do Sul (RS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-27"
 ementa: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na RODOLAR ADMINISTRADORA DE CONSÓRCIO LTDA. - Em liquidação extrajudicial - (CNPJ 88.231.444/0001-89), com sede em Santa Cruz do Sul (RS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000226
 

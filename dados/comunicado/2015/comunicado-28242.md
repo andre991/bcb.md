@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28242"
+id: "bcb:comunicado:28242"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28242"
 titulo: "Comunicado Nº 28.242"
-data_publicacao: "2015-08-03"
+data: "2015-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 31 de julho de 2015"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28242"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-03"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 31 de julho de 2015"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28242"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.242
 

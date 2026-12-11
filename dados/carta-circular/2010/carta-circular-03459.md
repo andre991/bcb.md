@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3459"
+id: "bcb:carta-circular:3459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3459"
 titulo: "Carta Circular Nº 3.459"
-data_publicacao: "2010-07-12"
+data: "2010-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga orientação a respeito do enquadramento normativo de operações de adiantamento sobre contrato de câmbio (ACC) e de recebimento antecipado de exportação, em vista do disposto no art. 34 da Lei nº 4.595, de 31 de dezembro de 1964, e no art. 17 da Lei nº 7.492, de 16 de junho de 1986."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-12"
 ementa: "Divulga orientação a respeito do enquadramento normativo de operações de adiantamento sobre contrato de câmbio (ACC) e de recebimento antecipado de exportação, em vista do disposto no art. 34 da Lei nº 4.595, de 31 de dezembro de 1964, e no art. 17 da Lei nº 7.492, de 16 de junho de 1986."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.459
 

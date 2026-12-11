@@ -1,15 +1,20 @@
 ---
-id: "circular-2070"
+id: "bcb:circular:2070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2070"
 titulo: "Circular Nº 2.070"
-data_publicacao: "1991-10-31"
+data: "1991-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "LIBERA OS PRAZOS MÁXIMOS FIXADOS PELA RESOLUÇÃO Nº 1.567, DE 16.01.89, PARA AS OPERAÇÕES DE FINANCIAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-31"
 ementa: "LIBERA OS PRAZOS MÁXIMOS FIXADOS PELA RESOLUÇÃO Nº 1.567, DE 16.01.89, PARA AS OPERAÇÕES DE FINANCIAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.070
 

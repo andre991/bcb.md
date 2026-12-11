@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44174"
+id: "bcb:comunicado:44174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44174"
 titulo: "Comunicado N° 44.174"
-data_publicacao: "2025-11-07"
+data: "2025-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-07"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.174
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6349"
+id: "bcb:comunicado:6349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6349"
 titulo: "COMUNICADO N. 006349"
-data_publicacao: "1998-09-02"
+data: "1998-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga transacao do Sisbacen para restituicao de recursos correspondentes ao recadastramento de contas de depositos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-02"
 ementa: "Divulga transacao do Sisbacen para restituicao de recursos correspondentes ao recadastramento de contas de depositos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006349
 

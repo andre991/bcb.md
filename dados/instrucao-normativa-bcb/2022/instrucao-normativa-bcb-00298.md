@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-298"
+id: "bcb:instrucao-normativa-bcb:298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "298"
 titulo: "Instrução Normativa BCB N° 298"
-data_publicacao: "2022-08-23"
+data: "2022-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 4.0 do Manual de Experiência do Cliente no Open Finance."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-23"
 ementa: "Divulga a versão 4.0 do Manual de Experiência do Cliente no Open Finance."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 298
 

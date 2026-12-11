@@ -1,15 +1,20 @@
 ---
-id: "circular-570"
+id: "bcb:circular:570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "570"
 titulo: "Circular Nº 570"
-data_publicacao: "1980-09-19"
+data: "1980-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica modificações introduzidas no MCR e a inclusão do capítulo \"Política de Garantia de Preços Mínimos\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-09-19"
 ementa: "Comunica modificações introduzidas no MCR e a inclusão do capítulo \"Política de Garantia de Preços Mínimos\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 570
 

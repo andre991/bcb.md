@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4927"
+id: "bcb:comunicado:4927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4927"
 titulo: "COMUNICADO N. 004927"
-data_publicacao: "1995-12-18"
+data: "1995-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 15 de dezembro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-18"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 15 de dezembro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004927
 

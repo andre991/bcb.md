@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27133"
+id: "bcb:comunicado:27133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27133"
 titulo: "Comunicado Nº 27.133"
-data_publicacao: "2015-01-21"
+data: "2015-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 22 de janeiro de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-21"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 22 de janeiro de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.133
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-222"
+id: "bcb:instrucao-normativa-bcb:222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "222"
 titulo: "Instrução Normativa BCB N° 222"
-data_publicacao: "2021-12-28"
+data: "2021-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a remessa das informações relativas aos riscos social, ambiental e climático de exposições em operações de crédito e títulos e valores mobiliários de que trata a Resolução BCB nº 151, de 6 de outubro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-28"
 ementa: "Estabelece os procedimentos para a remessa das informações relativas aos riscos social, ambiental e climático de exposições em operações de crédito e títulos e valores mobiliários de que trata a Resolução BCB nº 151, de 6 de outubro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 222
 

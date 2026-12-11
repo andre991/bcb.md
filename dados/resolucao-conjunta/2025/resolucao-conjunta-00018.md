@@ -1,15 +1,20 @@
 ---
-id: "resolucao-conjunta-18"
+id: "bcb:resolucao-conjunta:18"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Conjunta"
 numero: "18"
 titulo: "Resolução Conjunta N° 18"
-data_publicacao: "2025-11-28"
+data: "2025-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a política de qualidade das informações prestadas na esfera de atuação do Banco Central do Brasil pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=18"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-28"
 ementa: "Dispõe sobre a política de qualidade das informações prestadas na esfera de atuação do Banco Central do Brasil pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=18"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Conjunta N° 18
 

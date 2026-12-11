@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8202"
+id: "bcb:comunicado:8202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8202"
 titulo: "COMUNICADO N. 008202"
-data_publicacao: "2001-02-09"
+data: "2001-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 08 de fevereiro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-09"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 08 de fevereiro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008202
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2841"
+id: "bcb:carta-circular:2841"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2841"
 titulo: "Carta Circular Nº 2.841"
-data_publicacao: "1999-03-09"
+data: "1999-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Elimina subtítulo contábil do COSIF e estabelece procedimentos contábeis relativos as operações de compra ou recompra de títulos de emissão ou aceite próprio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2841"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-09"
 ementa: "Elimina subtítulo contábil do COSIF e estabelece procedimentos contábeis relativos as operações de compra ou recompra de títulos de emissão ou aceite próprio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2841"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.841
 

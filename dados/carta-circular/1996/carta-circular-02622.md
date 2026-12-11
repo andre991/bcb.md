@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2622"
+id: "bcb:carta-circular:2622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2622"
 titulo: "Carta Circular Nº 2.622"
-data_publicacao: "1996-02-14"
+data: "1996-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga criterios para registro de recursos novos (\"fresh funds\") ingressados no Pais, para aplicacao em Fundos de Privatizacao - Capital Estrangeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-14"
 ementa: "Divulga criterios para registro de recursos novos (\"fresh funds\") ingressados no Pais, para aplicacao em Fundos de Privatizacao - Capital Estrangeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.622
 

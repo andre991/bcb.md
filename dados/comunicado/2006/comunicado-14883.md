@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14883"
+id: "bcb:comunicado:14883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14883"
 titulo: "COMUNICADO N. 014883"
-data_publicacao: "2006-09-18"
+data: "2006-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Rabobank Internacional Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Rabobank Internacional Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014883
 

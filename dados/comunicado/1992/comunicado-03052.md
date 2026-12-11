@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3052"
+id: "bcb:comunicado:3052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3052"
 titulo: "COMUNICADO N. 003052"
-data_publicacao: "1992-10-13"
+data: "1992-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA O VALOR DA UNIDADE DE REFERENCIA RURAL E AGROINDUSTRIAL (UREF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-13"
 ementa: "FIXA O VALOR DA UNIDADE DE REFERENCIA RURAL E AGROINDUSTRIAL (UREF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003052
 

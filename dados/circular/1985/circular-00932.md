@@ -1,15 +1,20 @@
 ---
-id: "circular-932"
+id: "bcb:circular:932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "932"
 titulo: "Circular Nº 932"
-data_publicacao: "1985-05-23"
+data: "1985-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "REMESSA DE BALANCOS E BALANCETES AO BANCO CENTRAL - REMESSA DE INFORMACOES SOBRE OPERACOES A PRECOS FIXOS - ALTERACAO DOS PRAZOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-23"
 ementa: "REMESSA DE BALANCOS E BALANCETES AO BANCO CENTRAL - REMESSA DE INFORMACOES SOBRE OPERACOES A PRECOS FIXOS - ALTERACAO DOS PRAZOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 932
 

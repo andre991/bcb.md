@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36194"
+id: "bcb:comunicado:36194"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36194"
 titulo: "Comunicado N° 36.194"
-data_publicacao: "2020-09-21"
+data: "2020-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 18 de setembro de 2020."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36194"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-21"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 18 de setembro de 2020."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36194"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.194
 

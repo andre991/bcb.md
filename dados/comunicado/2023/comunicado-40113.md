@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40113"
+id: "bcb:comunicado:40113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40113"
 titulo: "Comunicado N° 40.113"
-data_publicacao: "2023-05-02"
+data: "2023-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a liberação, em ambiente de homologação, da remessa do documento de código 4111 - Saldos Contábeis Diários, de que trata a Instrução Normativa BCB n° 354, de 16 de fevereiro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-02"
 ementa: "Comunica a liberação, em ambiente de homologação, da remessa do documento de código 4111 - Saldos Contábeis Diários, de que trata a Instrução Normativa BCB n° 354, de 16 de fevereiro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.113
 

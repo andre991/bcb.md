@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5187"
+id: "bcb:resolucao-cmn:5187"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5187"
 titulo: "Resolução CMN N° 5.187"
-data_publicacao: "2024-11-28"
+data: "2024-11-28"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre o processo de planejamento da recuperação e da resolução de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5187"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-28"
 ementa: "Dispõe sobre o processo de planejamento da recuperação e da resolução de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5187"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.187
 

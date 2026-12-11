@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-686"
+id: "bcb:ato-do-presidente:686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "686"
 titulo: "ATO-PRESI N. 000686"
-data_publicacao: "1997-05-30"
+data: "1997-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - DISPENSAR OS SRS. FRANCISCO JOSE BIZER- RA DE CARVALHO E LEONARDO LIMA E SA DA COMISSAO NOMEADA PARA PROCEDER A INQUERITO NA EMPRESA QUINAN ADMINISTRADORA DE CONSORCIOS LTDA. (CGC N. 33.637.547/0001-51), EM LIQUIDACAO EXTRAJUDICIAL, COM SEDE EM GOIANIA (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-30"
 ementa: "I - DISPENSAR OS SRS. FRANCISCO JOSE BIZER- RA DE CARVALHO E LEONARDO LIMA E SA DA COMISSAO NOMEADA PARA PROCEDER A INQUERITO NA EMPRESA QUINAN ADMINISTRADORA DE CONSORCIOS LTDA. (CGC N. 33.637.547/0001-51), EM LIQUIDACAO EXTRAJUDICIAL, COM SEDE EM GOIANIA (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000686
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5719"
+id: "bcb:comunicado:5719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5719"
 titulo: "COMUNICADO N. 005719"
-data_publicacao: "1997-07-22"
+data: "1997-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 19, 20 e 21 de julho de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-22"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 19, 20 e 21 de julho de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005719
 

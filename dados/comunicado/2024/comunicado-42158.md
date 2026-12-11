@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42158"
+id: "bcb:comunicado:42158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42158"
 titulo: "Comunicado N° 42.158"
-data_publicacao: "2024-09-19"
+data: "2024-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em assumir a condição de controlador(es) de Sociedade de Crédito Direto"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-19"
 ementa: "Divulga nomes de pessoas com interesse em assumir a condição de controlador(es) de Sociedade de Crédito Direto"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.158
 

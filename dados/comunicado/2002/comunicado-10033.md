@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10033"
+id: "bcb:comunicado:10033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10033"
 titulo: "COMUNICADO N. 010033"
-data_publicacao: "2002-09-06"
+data: "2002-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA BÁSICA FINANCEIRA-TBF, O REDUTOR-R E A TAXA REFERENCIAL-TR RELATIVOS AO DIA 05 DE SETEMBRO DE 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-06"
 ementa: "DIVULGA A TAXA BÁSICA FINANCEIRA-TBF, O REDUTOR-R E A TAXA REFERENCIAL-TR RELATIVOS AO DIA 05 DE SETEMBRO DE 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010033
 

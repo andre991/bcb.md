@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33932"
+id: "bcb:comunicado:33932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33932"
 titulo: "Comunicado N° 33.932"
-data_publicacao: "2019-07-31"
+data: "2019-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga às instituições participantes do Sistema Bacen Jud 2.0 problemas ocorridos e providências extraordinárias referente aos arquivos AJUD301 e AJUD308, no período de 26 de julho até 1º de agosto de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-31"
 ementa: "Divulga às instituições participantes do Sistema Bacen Jud 2.0 problemas ocorridos e providências extraordinárias referente aos arquivos AJUD301 e AJUD308, no período de 26 de julho até 1º de agosto de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.932
 

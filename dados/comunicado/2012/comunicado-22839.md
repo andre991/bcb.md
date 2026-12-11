@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22839"
+id: "bcb:comunicado:22839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22839"
 titulo: "Comunicado Nº 22.839"
-data_publicacao: "2012-08-16"
+data: "2012-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações sobre o Sistema de Transferência de Arquivos - STA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-16"
 ementa: "Divulga informações sobre o Sistema de Transferência de Arquivos - STA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.839
 

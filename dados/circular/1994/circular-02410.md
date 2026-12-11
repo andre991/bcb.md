@@ -1,15 +1,20 @@
 ---
-id: "circular-2410"
+id: "bcb:circular:2410"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2410"
 titulo: "Circular Nº 2.410"
-data_publicacao: "1994-03-02"
+data: "1994-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as disposições que regem a autorização prévia e registro das operações de créditos externos mediante lançamentos de títulos no mercado internacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2410"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-02"
 ementa: "Altera as disposições que regem a autorização prévia e registro das operações de créditos externos mediante lançamentos de títulos no mercado internacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2410"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.410
 

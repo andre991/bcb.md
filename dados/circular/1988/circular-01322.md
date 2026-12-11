@@ -1,15 +1,20 @@
 ---
-id: "circular-1322"
+id: "bcb:circular:1322"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1322"
 titulo: "Circular Nº 1.322"
-data_publicacao: "1988-06-15"
+data: "1988-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICOS DE INFORMATICA - PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL (COSIF). DETERMINA QUE OS DOCUMENTOS RELACIONADOS NO ANEXO I DESTE VOTO, PREVISTOS NO COSIF, DEVERAO SER ENTREGUES NO BANCO CENTRAL JA GRAVADOS EM MEIO MAGNETICO, OBSERVADAS AS INSTRUCOES CONSTANTES DO ANEXO II DESTE VOTO. PROCEDIMENTOS OPERACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1322"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-06-15"
 ementa: "SERVICOS DE INFORMATICA - PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL (COSIF). DETERMINA QUE OS DOCUMENTOS RELACIONADOS NO ANEXO I DESTE VOTO, PREVISTOS NO COSIF, DEVERAO SER ENTREGUES NO BANCO CENTRAL JA GRAVADOS EM MEIO MAGNETICO, OBSERVADAS AS INSTRUCOES CONSTANTES DO ANEXO II DESTE VOTO. PROCEDIMENTOS OPERACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1322"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.322
 

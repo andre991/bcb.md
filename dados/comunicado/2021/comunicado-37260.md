@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37260"
+id: "bcb:comunicado:37260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37260"
 titulo: "Comunicado N° 37.260"
-data_publicacao: "2021-06-11"
+data: "2021-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito criada pelos Requerimentos nºs 1371 e 1372, de 2021, do Senado Federal (CPI - Pandemia)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-11"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito criada pelos Requerimentos nºs 1371 e 1372, de 2021, do Senado Federal (CPI - Pandemia)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.260
 

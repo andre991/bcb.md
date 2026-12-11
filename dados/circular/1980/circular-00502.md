@@ -1,15 +1,20 @@
 ---
-id: "circular-502"
+id: "bcb:circular:502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "502"
 titulo: "Circular Nº 502"
-data_publicacao: "1980-02-13"
+data: "1980-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MNI, na parte referente ao regulamento das operações rurais do Programa Nacional do Álcool, codificada no título 4."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-02-13"
 ementa: "Atualiza o MNI, na parte referente ao regulamento das operações rurais do Programa Nacional do Álcool, codificada no título 4."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 502
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2648"
+id: "bcb:circular:2648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2648"
 titulo: "Circular Nº 2.648"
-data_publicacao: "1995-12-20"
+data: "1995-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece novas regras para a renegociação de dívidas vencidas e cria, no COSIF, título contábil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-20"
 ementa: "Estabelece novas regras para a renegociação de dívidas vencidas e cria, no COSIF, título contábil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.648
 

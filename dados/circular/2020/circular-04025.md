@@ -1,15 +1,20 @@
 ---
-id: "circular-4025"
+id: "bcb:circular:4025"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4025"
 titulo: "Circular N° 4.025"
-data_publicacao: "2020-06-10"
+data: "2020-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, em relação à divulgação da taxa Libor pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4025"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-10"
 ementa: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, em relação à divulgação da taxa Libor pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4025"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.025
 

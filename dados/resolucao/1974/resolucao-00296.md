@@ -1,15 +1,20 @@
 ---
-id: "resolucao-296"
+id: "bcb:resolucao:296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "296"
 titulo: "Resolução Nº 296"
-data_publicacao: "1974-07-23"
+data: "1974-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "REDESCONTO DE PRODUTOS MANUFATURADOS PARA EXPORTACAO - RESOLUCAO 71, DE 01/11/67. VERBA ESPECIAL DE CR$10 MILHOES. FICAM REVOGADA AS RESOLUCAO 111, DE 27/02/69, A RESOLUCAO 122, DE 18/08/69, A RESOLUCAO 182, DE 22/04/71, A RESOLUCAO 215, DE 02/02/72 E O ITEM I DA RESOLUCAO 135, DE 18/02/70."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-07-23"
 ementa: "REDESCONTO DE PRODUTOS MANUFATURADOS PARA EXPORTACAO - RESOLUCAO 71, DE 01/11/67. VERBA ESPECIAL DE CR$10 MILHOES. FICAM REVOGADA AS RESOLUCAO 111, DE 27/02/69, A RESOLUCAO 122, DE 18/08/69, A RESOLUCAO 182, DE 22/04/71, A RESOLUCAO 215, DE 02/02/72 E O ITEM I DA RESOLUCAO 135, DE 18/02/70."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 296
 

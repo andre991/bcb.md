@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-442"
+id: "bcb:resolucao-bcb:442"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "442"
 titulo: "Resolução BCB N° 442"
-data_publicacao: "2024-12-09"
+data: "2024-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a autorização para participação de servidores da carreira de Especialista do Banco Central do Brasil em evento de interesse institucional, com custeio de despesas de hospitalidade por ente privado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=442"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-09"
 ementa: "Disciplina a autorização para participação de servidores da carreira de Especialista do Banco Central do Brasil em evento de interesse institucional, com custeio de despesas de hospitalidade por ente privado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=442"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 442
 

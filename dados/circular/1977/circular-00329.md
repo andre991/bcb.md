@@ -1,15 +1,20 @@
 ---
-id: "circular-329"
+id: "bcb:circular:329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "329"
 titulo: "Circular Nº 329"
-data_publicacao: "1977-01-10"
+data: "1977-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre a extinção, a partir de 1º/1/1977, dos subsídios de encargos bancários em financiamentos rurais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-01-10"
 ementa: "Baixa normas sobre a extinção, a partir de 1º/1/1977, dos subsídios de encargos bancários em financiamentos rurais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 329
 

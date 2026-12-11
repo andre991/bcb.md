@@ -1,15 +1,20 @@
 ---
-id: "circular-1813"
+id: "bcb:circular:1813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1813"
 titulo: "Circular Nº 1.813"
-data_publicacao: "1990-09-12"
+data: "1990-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE REPASSES DE RECURSOS EM CRUZADOS NOVOS ACOLHIDOS ATÉ 12.09.90, COMPENSAÇÃO DE DOCUMENTOS DE TRANSFERÊNCIA DE TITULARIDADE RECEBIDOS POR MEIO DE DARF E DE CARTÓRIO DE PROTESTO DE TÍTULOS E TRANSFERÊNCIA DE DOMICÍLIO BANCÁRIO DE SALDOS EM CRUZADOS NOVOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-12"
 ementa: "DISPÕE SOBRE REPASSES DE RECURSOS EM CRUZADOS NOVOS ACOLHIDOS ATÉ 12.09.90, COMPENSAÇÃO DE DOCUMENTOS DE TRANSFERÊNCIA DE TITULARIDADE RECEBIDOS POR MEIO DE DARF E DE CARTÓRIO DE PROTESTO DE TÍTULOS E TRANSFERÊNCIA DE DOMICÍLIO BANCÁRIO DE SALDOS EM CRUZADOS NOVOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.813
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-15"
+id: "bcb:resolucao:15"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "15"
 titulo: "Resolução Nº 15"
-data_publicacao: "1966-01-28"
+data: "1966-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "REDUCAO DA TAXA DE JUROS DOS DEPOSITOS BANCARIOS PARA OBTER REDUCAO DE DESPESAS OPERACIONAIS DOS BANCOS E CUSTO DO DINHEIRO PARA O TOMADOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=15"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-01-28"
 ementa: "REDUCAO DA TAXA DE JUROS DOS DEPOSITOS BANCARIOS PARA OBTER REDUCAO DE DESPESAS OPERACIONAIS DOS BANCOS E CUSTO DO DINHEIRO PARA O TOMADOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=15"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 15
 

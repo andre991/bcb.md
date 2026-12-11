@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19135"
+id: "bcb:comunicado:19135"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19135"
 titulo: "COMUNICADO N. 019135"
-data_publicacao: "2009-12-02"
+data: "2009-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Agiplan Financeira S.A. - C.F.I. e de pretendentes a cargos de direção na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19135"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-02"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Agiplan Financeira S.A. - C.F.I. e de pretendentes a cargos de direção na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19135"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019135
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4651"
+id: "bcb:resolucao:4651"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4651"
 titulo: "Resolução N° 4.651"
-data_publicacao: "2018-04-26"
+data: "2018-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera regras do crédito rural para compatibilizar a regulamentação sobre cobrança de encargos, multas e juros de mora por inadimplemento com a Resolução nº 4.558, de 23 de fevereiro de 2017, e ajustar regras sobre renegociações de operações de crédito rural em curso irregular."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4651"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-26"
 ementa: "Altera regras do crédito rural para compatibilizar a regulamentação sobre cobrança de encargos, multas e juros de mora por inadimplemento com a Resolução nº 4.558, de 23 de fevereiro de 2017, e ajustar regras sobre renegociações de operações de crédito rural em curso irregular."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4651"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.651
 

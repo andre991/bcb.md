@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8991"
+id: "bcb:comunicado:8991"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8991"
 titulo: "COMUNICADO N. 008991"
-data_publicacao: "2001-11-01"
+data: "2001-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Quero Quero Financiadora S.A. _ Credito, Financiamento e Investimento, em constituicao"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8991"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-01"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Quero Quero Financiadora S.A. _ Credito, Financiamento e Investimento, em constituicao"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8991"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008991
 

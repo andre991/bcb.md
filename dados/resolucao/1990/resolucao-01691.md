@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1691"
+id: "bcb:resolucao:1691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1691"
 titulo: "Resolução Nº 1.691"
-data_publicacao: "1990-03-18"
+data: "1990-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGA DISPOSIÇÕES SOBRE CONSTITUIÇÃO DE DEPÓSITOS REGISTRADOS EM MOEDAS ESTRANGEIRAS E DÁ OUTRAS PROVIDÊNCIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-18"
 ementa: "REVOGA DISPOSIÇÕES SOBRE CONSTITUIÇÃO DE DEPÓSITOS REGISTRADOS EM MOEDAS ESTRANGEIRAS E DÁ OUTRAS PROVIDÊNCIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.691
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12931"
+id: "bcb:comunicado:12931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12931"
 titulo: "COMUNICADO N. 012931"
-data_publicacao: "2005-01-28"
+data: "2005-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Ibi S/A - Banco Mútiplo"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Ibi S/A - Banco Mútiplo"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012931
 

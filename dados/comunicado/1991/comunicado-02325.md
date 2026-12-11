@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2325"
+id: "bcb:comunicado:2325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2325"
 titulo: "COMUNICADO N. 002325"
-data_publicacao: "1991-02-28"
+data: "1991-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O CANCELAMENTO DE CERTIFICADO DE REGISTRO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-28"
 ementa: "COMUNICA O CANCELAMENTO DE CERTIFICADO DE REGISTRO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002325
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2471"
+id: "bcb:circular:2471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2471"
 titulo: "Circular Nº 2.471"
-data_publicacao: "1994-12-14"
+data: "1994-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera prazos de troca de cédulas e moedas de cruzeiros reais por cédulas e moedas de reais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-14"
 ementa: "Altera prazos de troca de cédulas e moedas de cruzeiros reais por cédulas e moedas de reais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.471
 

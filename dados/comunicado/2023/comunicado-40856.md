@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40856"
+id: "bcb:comunicado:40856"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40856"
 titulo: "Comunicado N° 40.856"
-data_publicacao: "2023-10-31"
+data: "2023-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a substituição de certificado digital wildcard dos sistemas disponíveis na Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40856"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-31"
 ementa: "Divulga a substituição de certificado digital wildcard dos sistemas disponíveis na Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40856"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.856
 

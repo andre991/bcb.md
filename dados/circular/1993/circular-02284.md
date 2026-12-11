@@ -1,15 +1,20 @@
 ---
-id: "circular-2284"
+id: "bcb:circular:2284"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2284"
 titulo: "Circular Nº 2.284"
-data_publicacao: "1993-03-01"
+data: "1993-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE APLICAÇÕES COM RECURSOS DOS DEPÓSITOS ESPECIAIS REMUNERADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2284"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-01"
 ementa: "DISPÕE SOBRE APLICAÇÕES COM RECURSOS DOS DEPÓSITOS ESPECIAIS REMUNERADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2284"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.284
 

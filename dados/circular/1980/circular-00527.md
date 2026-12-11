@@ -1,15 +1,20 @@
 ---
-id: "circular-527"
+id: "bcb:circular:527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "527"
 titulo: "Circular Nº 527"
-data_publicacao: "1980-05-02"
+data: "1980-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "CUSTEIO SINGULAR E CUSTEIO INTEGRAL - REVISAO DOS CRITERIOS - AUTORIZA A CONCESSAO DE CREDITOS DE CUSTEIO SINGULAR, DESDE QUE SEJA DE INTERESSE DO PROPONENTE E NAO EXISTAM CONTRA INDICACOES TECNICAS, SEM PREJUIZO DA OBRIGATORIEDADE DE ENQUADRAMENTO NO PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-02"
 ementa: "CUSTEIO SINGULAR E CUSTEIO INTEGRAL - REVISAO DOS CRITERIOS - AUTORIZA A CONCESSAO DE CREDITOS DE CUSTEIO SINGULAR, DESDE QUE SEJA DE INTERESSE DO PROPONENTE E NAO EXISTAM CONTRA INDICACOES TECNICAS, SEM PREJUIZO DA OBRIGATORIEDADE DE ENQUADRAMENTO NO PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 527
 

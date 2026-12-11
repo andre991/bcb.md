@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23681"
+id: "bcb:comunicado:23681"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23681"
 titulo: "Comunicado Nº 23.681"
-data_publicacao: "2013-04-01"
+data: "2013-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão de Goiânia e Região Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23681"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-01"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão de Goiânia e Região Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23681"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.681
 

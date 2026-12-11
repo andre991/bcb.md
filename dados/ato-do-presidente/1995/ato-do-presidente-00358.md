@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-358"
+id: "bcb:ato-do-presidente:358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "358"
 titulo: "ATO-PRESI N. 000358"
-data_publicacao: "1995-08-11"
+data: "1995-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a intervencao no BANCO COMERCIAL DE SAO PAULO S.A. (CGC n. 71.705.719/0001-76), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-11"
 ementa: "I - decretar a intervencao no BANCO COMERCIAL DE SAO PAULO S.A. (CGC n. 71.705.719/0001-76), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000358
 

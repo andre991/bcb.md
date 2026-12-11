@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-100"
+id: "bcb:ato-de-diretor:100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "100"
 titulo: "ATO-DE-DIRETOR N. 000100"
-data_publicacao: "1998-05-27"
+data: "1998-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido nas empresas MILBANCO S.A. (CGC n. 17.346.222/0001-63), MILBANCO CORRETORA DE CAMBIO E VALORES S.A. (CGC n. 17.830.340/0001-42) e MILBANCO LEASING S.A. - ARRENDAMENTO MERCAN- TIL (CGC n. 25.707.993/0001-67), todas em liquidacao extrajudicial, com sede em Belo Horizonte (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-27"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido nas empresas MILBANCO S.A. (CGC n. 17.346.222/0001-63), MILBANCO CORRETORA DE CAMBIO E VALORES S.A. (CGC n. 17.830.340/0001-42) e MILBANCO LEASING S.A. - ARRENDAMENTO MERCAN- TIL (CGC n. 25.707.993/0001-67), todas em liquidacao extrajudicial, com sede em Belo Horizonte (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000100
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20637"
+id: "bcb:comunicado:20637"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20637"
 titulo: "COMUNICADO N. 020637"
-data_publicacao: "2011-02-22"
+data: "2011-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20637"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-22"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20637"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020637
 

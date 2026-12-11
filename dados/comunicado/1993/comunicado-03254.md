@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3254"
+id: "bcb:comunicado:3254"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3254"
 titulo: "COMUNICADO N. 003254"
-data_publicacao: "1993-03-31"
+data: "1993-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 01 DE ABRIL DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3254"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-31"
 ementa: "FIXA A TRD PARA O DIA 01 DE ABRIL DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3254"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003254
 

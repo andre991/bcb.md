@@ -1,15 +1,20 @@
 ---
-id: "circular-2489"
+id: "bcb:circular:2489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2489"
 titulo: "Circular Nº 2.489"
-data_publicacao: "1994-10-11"
+data: "1994-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a sistemática de cálculo, colocação e resgate de quotas de Fundos de Investimento no Exterior e estabelece procedimentos para o registro e a avaliação dos títulos integrantes da carteira desses condomínios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-11"
 ementa: "Altera a sistemática de cálculo, colocação e resgate de quotas de Fundos de Investimento no Exterior e estabelece procedimentos para o registro e a avaliação dos títulos integrantes da carteira desses condomínios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.489
 

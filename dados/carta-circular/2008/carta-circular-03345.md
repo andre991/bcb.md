@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3345"
+id: "bcb:carta-circular:3345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3345"
 titulo: "Carta Circular Nº 3.345"
-data_publicacao: "2008-10-15"
+data: "2008-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a reclassificação de operações de crédito rural, renegociadas ou prorrogadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-15"
 ementa: "Esclarece sobre a reclassificação de operações de crédito rural, renegociadas ou prorrogadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.345
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2056"
+id: "bcb:resolucao:2056"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2056"
 titulo: "Resolução Nº 2.056"
-data_publicacao: "1994-03-17"
+data: "1994-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA A NEGOCIAÇÃO DE CONTRATOS DE LIQUIDAÇÃO FUTURA COTADOS EM UNIDADE REAL DE VALOR - URV."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2056"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-17"
 ementa: "AUTORIZA A NEGOCIAÇÃO DE CONTRATOS DE LIQUIDAÇÃO FUTURA COTADOS EM UNIDADE REAL DE VALOR - URV."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2056"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.056
 

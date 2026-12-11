@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8128"
+id: "bcb:comunicado:8128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8128"
 titulo: "COMUNICADO N. 008128"
-data_publicacao: "2001-01-08"
+data: "2001-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores solicitacao do Diretor Fiscal nomeado pela Agencia Nacional de Saude Suplementar, na empresa ADRESS ADMI- NISTRACAO, REPRESENTACAO DE SISTEMAS DE SAUDE LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-08"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores solicitacao do Diretor Fiscal nomeado pela Agencia Nacional de Saude Suplementar, na empresa ADRESS ADMI- NISTRACAO, REPRESENTACAO DE SISTEMAS DE SAUDE LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008128
 

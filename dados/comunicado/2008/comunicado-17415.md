@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17415"
+id: "bcb:comunicado:17415"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17415"
 titulo: "COMUNICADO N. 017415"
-data_publicacao: "2008-09-22"
+data: "2008-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Flex Corretora de Câmbio Ltda. e de pretendentes a cargos de diretores na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17415"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-22"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Flex Corretora de Câmbio Ltda. e de pretendentes a cargos de diretores na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17415"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017415
 

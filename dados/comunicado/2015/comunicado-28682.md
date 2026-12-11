@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28682"
+id: "bcb:comunicado:28682"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28682"
 titulo: "Comunicado N° 28.682"
-data_publicacao: "2015-11-03"
+data: "2015-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Goiânia e Região Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28682"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Goiânia e Região Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28682"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.682
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3649"
+id: "bcb:resolucao:3649"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3649"
 titulo: "Resolução Nº 3.649"
-data_publicacao: "2008-11-26"
+data: "2008-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Insere o penhor florestal entre as garantias convencionais de operações de crédito rural e promove ajustes nas normas referentes às condições básicas do crédito rural (MCR 2-3)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3649"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-26"
 ementa: "Insere o penhor florestal entre as garantias convencionais de operações de crédito rural e promove ajustes nas normas referentes às condições básicas do crédito rural (MCR 2-3)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3649"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.649
 

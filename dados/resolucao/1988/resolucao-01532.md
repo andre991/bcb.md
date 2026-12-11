@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1532"
+id: "bcb:resolucao:1532"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1532"
 titulo: "Resolução Nº 1.532"
-data_publicacao: "1988-11-30"
+data: "1988-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA O BCB A INCLUIR NA BASE DE CALCULO DOS LIMITES OPERACIONAIS PARA EMPRESTIMOS DE LIQUIDEZ OS DEPOSITOS A PRAZO, AS CAPTACOES NO MERCADO ABERTO E EM DEPOSITOS INTERFINANCEIROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1532"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-30"
 ementa: "AUTORIZA O BCB A INCLUIR NA BASE DE CALCULO DOS LIMITES OPERACIONAIS PARA EMPRESTIMOS DE LIQUIDEZ OS DEPOSITOS A PRAZO, AS CAPTACOES NO MERCADO ABERTO E EM DEPOSITOS INTERFINANCEIROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1532"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.532
 

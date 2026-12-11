@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24804"
+id: "bcb:comunicado:24804"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24804"
 titulo: "Comunicado Nº 24.804"
-data_publicacao: "2013-11-11"
+data: "2013-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Rio Grande do Norte S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24804"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Rio Grande do Norte S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24804"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.804
 

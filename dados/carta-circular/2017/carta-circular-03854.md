@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3854"
+id: "bcb:carta-circular:3854"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3854"
 titulo: "Carta Circular N° 3.854"
-data_publicacao: "2017-12-19"
+data: "2017-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Detalha rubricas contábeis a serem utilizadas na apuração da parcela dos ativos ponderados pelo risco na forma simplificada (RWAS5) referente ao cálculo do requerimento de capital para cobertura do risco operacional mediante abordagem padronizada simplificada (RWAROSimp)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3854"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-19"
 ementa: "Detalha rubricas contábeis a serem utilizadas na apuração da parcela dos ativos ponderados pelo risco na forma simplificada (RWAS5) referente ao cálculo do requerimento de capital para cobertura do risco operacional mediante abordagem padronizada simplificada (RWAROSimp)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3854"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.854
 

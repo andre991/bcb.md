@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-73"
+id: "bcb:resolucao-bcb:73"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "73"
 titulo: "Resolução BCB N° 73"
-data_publicacao: "2021-02-18"
+data: "2021-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.057, de 31 de agosto de 2001, e o Regulamento anexo à Circular nº 3.743, de 8 de janeiro de 2015, para estabelecer as fases do processo de autorização e disciplinar o processo de cancelamento de autorização, a pedido e de ofício, aplicáveis ao funcionamento dos sistemas operados pelas câmaras e prestadores de serviços de compensação e de liquidação e ao exercício das atividades de registro e de depósito centralizado de ativos financeiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=73"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-18"
 ementa: "Altera a Circular nº 3.057, de 31 de agosto de 2001, e o Regulamento anexo à Circular nº 3.743, de 8 de janeiro de 2015, para estabelecer as fases do processo de autorização e disciplinar o processo de cancelamento de autorização, a pedido e de ofício, aplicáveis ao funcionamento dos sistemas operados pelas câmaras e prestadores de serviços de compensação e de liquidação e ao exercício das atividades de registro e de depósito centralizado de ativos financeiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=73"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 73
 

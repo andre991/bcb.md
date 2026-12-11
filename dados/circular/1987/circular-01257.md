@@ -1,15 +1,20 @@
 ---
-id: "circular-1257"
+id: "bcb:circular:1257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1257"
 titulo: "Circular Nº 1.257"
-data_publicacao: "1987-11-19"
+data: "1987-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE APOIO AO PEQUENO PRODUTOR RURAL (PAPP), SOB A EGIDE DA RESOLUCAO 1131, DE 15/05/86 - FIXACAO DE ENCARGOS FINANCEIROS PARA O PERIODO DE 01/09/87 A 29/02/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-11-19"
 ementa: "PROGRAMA DE APOIO AO PEQUENO PRODUTOR RURAL (PAPP), SOB A EGIDE DA RESOLUCAO 1131, DE 15/05/86 - FIXACAO DE ENCARGOS FINANCEIROS PARA O PERIODO DE 01/09/87 A 29/02/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.257
 

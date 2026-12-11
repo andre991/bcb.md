@@ -1,15 +1,20 @@
 ---
-id: "resolucao-886"
+id: "bcb:resolucao:886"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "886"
 titulo: "Resolução Nº 886"
-data_publicacao: "1983-12-22"
+data: "1983-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTO DE CAPITAL DE GIRO A MICRO, PEQUENAS E MEDIAS EMPRESAS - ALTERACAO DAS TAXAS DE REMUNERACAO DOS BANCOS COMERCIAIS DE QUE TRATA A RESOLUCAO 695, DE 17/06/81."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=886"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-22"
 ementa: "FINANCIAMENTO DE CAPITAL DE GIRO A MICRO, PEQUENAS E MEDIAS EMPRESAS - ALTERACAO DAS TAXAS DE REMUNERACAO DOS BANCOS COMERCIAIS DE QUE TRATA A RESOLUCAO 695, DE 17/06/81."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=886"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 886
 

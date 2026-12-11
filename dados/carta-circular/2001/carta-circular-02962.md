@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2962"
+id: "bcb:carta-circular:2962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2962"
 titulo: "Carta Circular Nº 2.962"
-data_publicacao: "2001-05-23"
+data: "2001-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Cria titulos no COSIF para o registro dos valores de ativos de responsabilidade ou garantia de outras instituicoes financeiras e outras instituicoes autorizadas a funcionar pelo Banco Central do Brasil e altera o CONEF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-23"
 ementa: "Cria titulos no COSIF para o registro dos valores de ativos de responsabilidade ou garantia de outras instituicoes financeiras e outras instituicoes autorizadas a funcionar pelo Banco Central do Brasil e altera o CONEF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.962
 

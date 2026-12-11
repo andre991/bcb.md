@@ -1,15 +1,20 @@
 ---
-id: "resolucao-712"
+id: "bcb:resolucao:712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "712"
 titulo: "Resolução Nº 712"
-data_publicacao: "1981-12-22"
+data: "1981-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES FINANCEIRAS (IOF) - INCLUSAO DOS FINANCIAMENTOS REALIZADOS COM RECURSOS DO FUNDO DE APOIO AO DESENVOLVIMENTO SOCIAL (FAS), ENTRE AS OPERACOES DE CREDITO COM ALIQUOTA \"NIHIL\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-22"
 ementa: "IMPOSTO SOBRE OPERACOES FINANCEIRAS (IOF) - INCLUSAO DOS FINANCIAMENTOS REALIZADOS COM RECURSOS DO FUNDO DE APOIO AO DESENVOLVIMENTO SOCIAL (FAS), ENTRE AS OPERACOES DE CREDITO COM ALIQUOTA \"NIHIL\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 712
 

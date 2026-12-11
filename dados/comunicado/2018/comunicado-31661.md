@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31661"
+id: "bcb:comunicado:31661"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31661"
 titulo: "Comunicado N° 31.661"
-data_publicacao: "2018-02-14"
+data: "2018-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado do Tocantins S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31661"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-14"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado do Tocantins S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31661"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.661
 

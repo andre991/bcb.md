@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19237"
+id: "bcb:comunicado:19237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19237"
 titulo: "COMUNICADO N. 019237"
-data_publicacao: "2009-12-31"
+data: "2009-12-31"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-31"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019237
 

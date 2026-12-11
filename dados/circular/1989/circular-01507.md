@@ -1,15 +1,20 @@
 ---
-id: "circular-1507"
+id: "bcb:circular:1507"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1507"
 titulo: "Circular Nº 1.507"
-data_publicacao: "1989-07-07"
+data: "1989-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que, além dos documentos citados na Circular nº 1.503/1989, as instituições financeiras deverão remeter ao Banco Central do Brasil o Balancete Geral Analítico Consolidado (Documento 4 - CADOC 4040), data base de 30/6/89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1507"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-07"
 ementa: "Dispõe que, além dos documentos citados na Circular nº 1.503/1989, as instituições financeiras deverão remeter ao Banco Central do Brasil o Balancete Geral Analítico Consolidado (Documento 4 - CADOC 4040), data base de 30/6/89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1507"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.507
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34404"
+id: "bcb:comunicado:34404"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34404"
 titulo: "Comunicado N° 34.404"
-data_publicacao: "2019-10-10"
+data: "2019-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da JN-MAXI CORRETORA DE CÂMBIO LTDA., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores daquela instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34404"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-10"
 ementa: "Comunica a decretação da liquidação extrajudicial da JN-MAXI CORRETORA DE CÂMBIO LTDA., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores daquela instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34404"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.404
 

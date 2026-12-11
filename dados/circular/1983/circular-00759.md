@@ -1,15 +1,20 @@
 ---
-id: "circular-759"
+id: "bcb:circular:759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "759"
 titulo: "Circular Nº 759"
-data_publicacao: "1983-01-24"
+data: "1983-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO DOS BANCOS COMERCIAIS - LINHA ESPECIAL PARA SUBSCRICAO DE ACOES E OU DEBENTURES DE EMPRESAS PRIVADAS NACIONAIS MEDIANTE LIBERACAO DE RECURSOS DO DEPOSITOS COMPULSORIO - RESOLUCAO 796, DE 08/01/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-24"
 ementa: "RECOLHIMENTO COMPULSORIO DOS BANCOS COMERCIAIS - LINHA ESPECIAL PARA SUBSCRICAO DE ACOES E OU DEBENTURES DE EMPRESAS PRIVADAS NACIONAIS MEDIANTE LIBERACAO DE RECURSOS DO DEPOSITOS COMPULSORIO - RESOLUCAO 796, DE 08/01/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 759
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-56"
+id: "bcb:resolucao-bcb:56"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "56"
 titulo: "Resolução BCB N° 56"
-data_publicacao: "2020-12-16"
+data: "2020-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina o processo de preparação e elaboração do Relatório de Economia Bancária (REB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=56"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-16"
 ementa: "Disciplina o processo de preparação e elaboração do Relatório de Economia Bancária (REB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=56"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 56
 

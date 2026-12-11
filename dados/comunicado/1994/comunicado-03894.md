@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3894"
+id: "bcb:comunicado:3894"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3894"
 titulo: "COMUNICADO N. 003894"
-data_publicacao: "1994-05-13"
+data: "1994-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 11 DE MAIO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3894"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-13"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 11 DE MAIO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3894"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003894
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30236"
+id: "bcb:comunicado:30236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30236"
 titulo: "Comunicado N° 30.236"
-data_publicacao: "2016-12-13"
+data: "2016-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-13"
 ementa: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.236
 

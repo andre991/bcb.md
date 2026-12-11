@@ -1,15 +1,20 @@
 ---
-id: "circular-3516"
+id: "bcb:circular:3516"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3516"
 titulo: "Circular Nº 3.516"
-data_publicacao: "2010-12-03"
+data: "2010-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para a divulgação das demonstrações contábeis consolidadas, elaboradas com base no padrão contábil internacional, referentes à data-base de 31 de dezembro de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3516"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-03"
 ementa: "Prorroga o prazo para a divulgação das demonstrações contábeis consolidadas, elaboradas com base no padrão contábil internacional, referentes à data-base de 31 de dezembro de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3516"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.516
 

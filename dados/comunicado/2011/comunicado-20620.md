@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20620"
+id: "bcb:comunicado:20620"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20620"
 titulo: "COMUNICADO N. 020620"
-data_publicacao: "2011-02-17"
+data: "2011-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Confiança Administradora de Consórcio Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e da ex- administradora."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20620"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-17"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Confiança Administradora de Consórcio Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e da ex- administradora."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20620"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020620
 

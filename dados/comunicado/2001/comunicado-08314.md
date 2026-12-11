@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8314"
+id: "bcb:comunicado:8314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8314"
 titulo: "COMUNICADO N. 008314"
-data_publicacao: "2001-03-28"
+data: "2001-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liqui- dacao extrajudicial da empresa Multplan Administradora Nacional de Consorcios S/C Ltda., a nomeacao do respectivo li- quidante e a incidencia de indisponibi- lidade sobre os bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-28"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liqui- dacao extrajudicial da empresa Multplan Administradora Nacional de Consorcios S/C Ltda., a nomeacao do respectivo li- quidante e a incidencia de indisponibi- lidade sobre os bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008314
 

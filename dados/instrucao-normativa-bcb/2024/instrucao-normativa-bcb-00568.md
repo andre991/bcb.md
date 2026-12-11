@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-568"
+id: "bcb:instrucao-normativa-bcb:568"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "568"
 titulo: "Instrução Normativa BCB N° 568"
-data_publicacao: "2024-12-19"
+data: "2024-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta disposição do MCR - Documento 1 do Manual de Crédito Rural (MCR) para alterar período em que o Sistema de Operações do Crédito Rural e do Proagro (Sicor) não receberá registros de informações relativas ao Programa de Garantia da Atividade Agropecuária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=568"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-19"
 ementa: "Ajusta disposição do MCR - Documento 1 do Manual de Crédito Rural (MCR) para alterar período em que o Sistema de Operações do Crédito Rural e do Proagro (Sicor) não receberá registros de informações relativas ao Programa de Garantia da Atividade Agropecuária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=568"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 568
 

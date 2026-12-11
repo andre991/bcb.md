@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2120"
+id: "bcb:resolucao:2120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2120"
 titulo: "Resolução Nº 2.120"
-data_publicacao: "1994-11-23"
+data: "1994-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteração do anexo à Resolução nº 2.112, de 13.10.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-23"
 ementa: "Divulga alteração do anexo à Resolução nº 2.112, de 13.10.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.120
 

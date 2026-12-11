@@ -1,15 +1,20 @@
 ---
-id: "circular-3945"
+id: "bcb:circular:3945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3945"
 titulo: "Circular N° 3.945"
-data_publicacao: "2019-06-12"
+data: "2019-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações sobre cotistas de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-12"
 ementa: "Dispõe sobre a remessa de informações sobre cotistas de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.945
 

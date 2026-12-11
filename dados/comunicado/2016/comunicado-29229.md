@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29229"
+id: "bcb:comunicado:29229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29229"
 titulo: "Comunicado N° 29.229"
-data_publicacao: "2016-03-15"
+data: "2016-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do HSBC Brasil S.A. Banco de Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade do HSBC Brasil S.A. Banco de Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.229
 

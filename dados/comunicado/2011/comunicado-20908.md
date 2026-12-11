@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20908"
+id: "bcb:comunicado:20908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20908"
 titulo: "COMUNICADO N. 020908"
-data_publicacao: "2011-04-14"
+data: "2011-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Fibra S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Fibra S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020908
 

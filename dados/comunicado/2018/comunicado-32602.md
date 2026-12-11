@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32602"
+id: "bcb:comunicado:32602"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32602"
 titulo: "Comunicado N° 32.602"
-data_publicacao: "2018-09-28"
+data: "2018-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Cooperativo do Brasil S.A. Bancoob."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32602"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Cooperativo do Brasil S.A. Bancoob."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32602"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.602
 

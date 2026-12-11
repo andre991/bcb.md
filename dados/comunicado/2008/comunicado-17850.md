@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17850"
+id: "bcb:comunicado:17850"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17850"
 titulo: "COMUNICADO N. 017850"
-data_publicacao: "2008-12-26"
+data: "2008-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores, determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de controladora e ex-administradora da VALOR CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS LTDA. (CNPJ 62.065.578/0001-83)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17850"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-26"
 ementa: "Transmite às instituições financeiras e bolsas de valores, determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de controladora e ex-administradora da VALOR CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS LTDA. (CNPJ 62.065.578/0001-83)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17850"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017850
 

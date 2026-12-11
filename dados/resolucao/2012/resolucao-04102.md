@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4102"
+id: "bcb:resolucao:4102"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4102"
 titulo: "Resolução Nº 4.102"
-data_publicacao: "2012-06-28"
+data: "2012-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Eleva o teto de enquadramento de recursos próprios no Programa de Garantia da Atividade Agropecuária da Agricultura Familiar (Proagro Mais)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4102"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-28"
 ementa: "Eleva o teto de enquadramento de recursos próprios no Programa de Garantia da Atividade Agropecuária da Agricultura Familiar (Proagro Mais)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4102"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.102
 

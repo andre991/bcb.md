@@ -1,15 +1,20 @@
 ---
-id: "circular-2327"
+id: "bcb:circular:2327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2327"
 titulo: "Circular Nº 2.327"
-data_publicacao: "1993-07-07"
+data: "1993-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA O NÚMERO DE COTAS DE BILHETES DE PASSAGEM AÉREA POR ADMINISTRADORA DE CONSÓRCIO, DE QUE TRATA A CIRCULAR Nº 2.312, DE 26.05.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-07"
 ementa: "FIXA O NÚMERO DE COTAS DE BILHETES DE PASSAGEM AÉREA POR ADMINISTRADORA DE CONSÓRCIO, DE QUE TRATA A CIRCULAR Nº 2.312, DE 26.05.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.327
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4059"
+id: "bcb:resolucao:4059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4059"
 titulo: "Resolução Nº 4.059"
-data_publicacao: "2012-03-21"
+data: "2012-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.759, de 9 de julho de 2009, para redistribuir recursos para a concessão de financiamentos passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-21"
 ementa: "Altera a Resolução nº 3.759, de 9 de julho de 2009, para redistribuir recursos para a concessão de financiamentos passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.059
 

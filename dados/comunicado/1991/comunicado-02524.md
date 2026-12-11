@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2524"
+id: "bcb:comunicado:2524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2524"
 titulo: "COMUNICADO N. 002524"
-data_publicacao: "1991-09-04"
+data: "1991-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 06 A 10 DE SETEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-04"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NO PERIODO DE 06 A 10 DE SETEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002524
 

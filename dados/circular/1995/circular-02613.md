@@ -1,15 +1,20 @@
 ---
-id: "circular-2613"
+id: "bcb:circular:2613"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2613"
 titulo: "Circular Nº 2.613"
-data_publicacao: "1995-09-06"
+data: "1995-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina os depósitos de poupança instituídos pela Resolução nº 2.173, de 30.06.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2613"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-06"
 ementa: "Disciplina os depósitos de poupança instituídos pela Resolução nº 2.173, de 30.06.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2613"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.613
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2532"
+id: "bcb:carta-circular:2532"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2532"
 titulo: "Carta Circular Nº 2.532"
-data_publicacao: "1995-03-14"
+data: "1995-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre descontos de instrumentos mediante emissão ou aval de \"pagares\" dentro do CCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2532"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-14"
 ementa: "Esclarece sobre descontos de instrumentos mediante emissão ou aval de \"pagares\" dentro do CCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2532"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.532
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2539"
+id: "bcb:carta-circular:2539"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2539"
 titulo: "Carta Circular Nº 2.539"
-data_publicacao: "1995-05-02"
+data: "1995-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca do alcance do disposto no art. 1º da Circular nº 2.563, de 27.04.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2539"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-02"
 ementa: "Esclarece acerca do alcance do disposto no art. 1º da Circular nº 2.563, de 27.04.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2539"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.539
 

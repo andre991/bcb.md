@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26929"
+id: "bcb:comunicado:26929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26929"
 titulo: "Comunicado Nº 26.929"
-data_publicacao: "2014-12-15"
+data: "2014-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o arquivamento do inquérito e o levantamento do gravame de indisponibilidade sobre os bens dos controladores indiretos e ex-administradores do Banco Mais S.A. - Em Liquidação Extrajudicial, do Banco Simples S.A. - Em Liquidação Extrajudicial e do Banco Rural de Investimentos S.A. - Em Liquidação Extrajudicial, bem como a permanência da indisponibilidade de seus bens em relação às demais instituições do Conglomerado Rural, nos termos do Comunicado nº 24.284, de 2 de agosto de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-15"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o arquivamento do inquérito e o levantamento do gravame de indisponibilidade sobre os bens dos controladores indiretos e ex-administradores do Banco Mais S.A. - Em Liquidação Extrajudicial, do Banco Simples S.A. - Em Liquidação Extrajudicial e do Banco Rural de Investimentos S.A. - Em Liquidação Extrajudicial, bem como a permanência da indisponibilidade de seus bens em relação às demais instituições do Conglomerado Rural, nos termos do Comunicado nº 24.284, de 2 de agosto de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.929
 

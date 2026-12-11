@@ -1,15 +1,20 @@
 ---
-id: "circular-676"
+id: "bcb:circular:676"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "676"
 titulo: "Circular Nº 676"
-data_publicacao: "1982-02-08"
+data: "1982-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui municípios na relação das áreas beneficiadas pela Circular nº 653/1981."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=676"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-02-08"
 ementa: "Inclui municípios na relação das áreas beneficiadas pela Circular nº 653/1981."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=676"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 676
 

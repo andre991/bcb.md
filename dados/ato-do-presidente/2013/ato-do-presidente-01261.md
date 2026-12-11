@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1261"
+id: "bcb:ato-do-presidente:1261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1261"
 titulo: "Ato do Presidente Nº 1.261"
-data_publicacao: "2013-09-18"
+data: "2013-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Marcos Marcelino Administradora de Consórcios S/S Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-18"
 ementa: "Declara cessada a liquidação extrajudicial da Marcos Marcelino Administradora de Consórcios S/S Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.261
 

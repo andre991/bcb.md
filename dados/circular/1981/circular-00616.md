@@ -1,15 +1,20 @@
 ---
-id: "circular-616"
+id: "bcb:circular:616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "616"
 titulo: "Circular Nº 616"
-data_publicacao: "1981-03-26"
+data: "1981-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA NOVA DISTRIBUICAO GEOGRAFICA A SER OBSERVADA NA APLICACAO DOS RECURSOS OBRIGATORIOS DE QUE TRATA O MCR-18, FICANDO REVOGADO O ITEM I DA CIRCULAR 517, DE 01/04/80 - ESTENDE AO ESTADO DO ESPIRITO SANTO E AO VALE DO JEQUITINHONHA, EM MINAS GERAIS, A APLICACAO DAS TAXAS ESTABELECIDAS PARA OS FINANCIAMENTOS RURAIS NAS AREAS DA SUDENE E SUDAM, FIXADAS PELA RESOLUCAO 671, DE 17/12/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-26"
 ementa: "COMUNICA NOVA DISTRIBUICAO GEOGRAFICA A SER OBSERVADA NA APLICACAO DOS RECURSOS OBRIGATORIOS DE QUE TRATA O MCR-18, FICANDO REVOGADO O ITEM I DA CIRCULAR 517, DE 01/04/80 - ESTENDE AO ESTADO DO ESPIRITO SANTO E AO VALE DO JEQUITINHONHA, EM MINAS GERAIS, A APLICACAO DAS TAXAS ESTABELECIDAS PARA OS FINANCIAMENTOS RURAIS NAS AREAS DA SUDENE E SUDAM, FIXADAS PELA RESOLUCAO 671, DE 17/12/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 616
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2770"
+id: "bcb:carta-circular:2770"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2770"
 titulo: "Carta Circular Nº 2.770"
-data_publicacao: "1997-11-14"
+data: "1997-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Define criterios para fins de constituicao, junto ao Banco Central do Brasil, do deposito previsto no inciso IV do art. 1. da Circular n. 2.781, de 12.11.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2770"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-14"
 ementa: "Define criterios para fins de constituicao, junto ao Banco Central do Brasil, do deposito previsto no inciso IV do art. 1. da Circular n. 2.781, de 12.11.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2770"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.770
 

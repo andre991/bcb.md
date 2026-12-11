@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4069"
+id: "bcb:resolucao:4069"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4069"
 titulo: "Resolução Nº 4.069"
-data_publicacao: "2012-04-26"
+data: "2012-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o limite de crédito por tomador nas operações ao amparo do Programa de Capitalização de Cooperativas de Crédito (Procapcred)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4069"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-26"
 ementa: "Altera o limite de crédito por tomador nas operações ao amparo do Programa de Capitalização de Cooperativas de Crédito (Procapcred)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4069"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.069
 

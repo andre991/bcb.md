@@ -1,15 +1,20 @@
 ---
-id: "circular-3238"
+id: "bcb:circular:3238"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3238"
 titulo: "Circular Nº 3.238"
-data_publicacao: "2004-05-17"
+data: "2004-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Cria desdobramentos de subgrupos e títulos no Cosif para registro da centralização financeira por cooperativas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3238"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-17"
 ementa: "Cria desdobramentos de subgrupos e títulos no Cosif para registro da centralização financeira por cooperativas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3238"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.238
 

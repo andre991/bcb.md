@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41539"
+id: "bcb:comunicado:41539"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41539"
 titulo: "Comunicado N° 41.539"
-data_publicacao: "2024-04-24"
+data: "2024-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 22 de dezembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41539"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-24"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 22 de dezembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41539"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.539
 

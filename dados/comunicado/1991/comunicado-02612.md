@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2612"
+id: "bcb:comunicado:2612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2612"
 titulo: "COMUNICADO N. 002612"
-data_publicacao: "1991-12-03"
+data: "1991-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 04 E 05 DE DE- ZEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-03"
 ementa: "FIXA A TRD PARA OS DIAS 04 E 05 DE DE- ZEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002612
 

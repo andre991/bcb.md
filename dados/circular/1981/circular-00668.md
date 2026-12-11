@@ -1,15 +1,20 @@
 ---
-id: "circular-668"
+id: "bcb:circular:668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "668"
 titulo: "Circular Nº 668"
-data_publicacao: "1981-12-29"
+data: "1981-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO CONTABIL DAS SOCIEDADES CORRETORAS (CODIC) - IMPLANTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-29"
 ementa: "PLANO CONTABIL DAS SOCIEDADES CORRETORAS (CODIC) - IMPLANTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 668
 

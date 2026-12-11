@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5267"
+id: "bcb:resolucao-cmn:5267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5267"
 titulo: "Resolução CMN N° 5.267"
-data_publicacao: "2025-11-28"
+data: "2025-11-28"
 orgao: "Conselho Monetário Nacional"
+resumo: "Atualiza regras aplicáveis ao monitoramento e à fiscalização por sensoriamento remoto das operações de crédito rural pelas instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-28"
 ementa: "Atualiza regras aplicáveis ao monitoramento e à fiscalização por sensoriamento remoto das operações de crédito rural pelas instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.267
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4889"
+id: "bcb:resolucao-cmn:4889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4889"
 titulo: "Resolução CMN N° 4.889"
-data_publicacao: "2021-02-26"
+data: "2021-02-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a consolidação do Capítulo 8 (Programa Nacional de Apoio ao Médio Produtor Rural - Pronamp), do Capítulo 9 (Fundo de Defesa da Economia Cafeeira - Funcafé), do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) e do Capítulo 11 (Programas com Recursos do BNDES) do Manual de Crédito Rural (MCR), em conformidade com o disposto no art. 5º do Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-26"
 ementa: "Dispõe sobre a consolidação do Capítulo 8 (Programa Nacional de Apoio ao Médio Produtor Rural - Pronamp), do Capítulo 9 (Fundo de Defesa da Economia Cafeeira - Funcafé), do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) e do Capítulo 11 (Programas com Recursos do BNDES) do Manual de Crédito Rural (MCR), em conformidade com o disposto no art. 5º do Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.889
 

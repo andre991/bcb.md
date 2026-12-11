@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40811"
+id: "bcb:comunicado:40811"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40811"
 titulo: "Comunicado N° 40.811"
-data_publicacao: "2023-10-20"
+data: "2023-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários decisão judicial de levantamento de indisponibilidade de bens."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40811"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-20"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários decisão judicial de levantamento de indisponibilidade de bens."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40811"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.811
 

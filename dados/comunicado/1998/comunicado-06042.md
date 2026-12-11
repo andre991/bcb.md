@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6042"
+id: "bcb:comunicado:6042"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6042"
 titulo: "COMUNICADO N. 006042"
-data_publicacao: "1998-02-19"
+data: "1998-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca do ajuste do deposito obrigatorio sobre o patrimonio liquido dos Fundos de Investimento Financeiro- Curto Prazo a ser efetuado em 25.02.98."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6042"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-19"
 ementa: "Esclarece acerca do ajuste do deposito obrigatorio sobre o patrimonio liquido dos Fundos de Investimento Financeiro- Curto Prazo a ser efetuado em 25.02.98."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6042"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006042
 

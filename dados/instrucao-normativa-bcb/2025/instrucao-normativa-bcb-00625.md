@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-625"
+id: "bcb:instrucao-normativa-bcb:625"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "625"
 titulo: "Instrução Normativa BCB N° 625"
-data_publicacao: "2025-05-29"
+data: "2025-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a versão 7.1 do documento “Requisitos Mínimos para a Experiência do Usuário”, divulgada pela Instrução Normativa BCB nº 589, de 4 de fevereiro de 2025."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=625"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-29"
 ementa: "Altera a versão 7.1 do documento “Requisitos Mínimos para a Experiência do Usuário”, divulgada pela Instrução Normativa BCB nº 589, de 4 de fevereiro de 2025."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=625"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 625
 

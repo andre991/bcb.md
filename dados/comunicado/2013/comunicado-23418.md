@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23418"
+id: "bcb:comunicado:23418"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23418"
 titulo: "Comunicado Nº 23.418"
-data_publicacao: "2013-01-29"
+data: "2013-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 26, 27 e 28 de janeiro de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23418"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-29"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 26, 27 e 28 de janeiro de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23418"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.418
 

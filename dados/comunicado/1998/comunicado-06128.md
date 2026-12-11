@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6128"
+id: "bcb:comunicado:6128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6128"
 titulo: "COMUNICADO N. 006128"
-data_publicacao: "1998-04-22"
+data: "1998-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 18, 19 e 20 de abril de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-22"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 18, 19 e 20 de abril de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006128
 

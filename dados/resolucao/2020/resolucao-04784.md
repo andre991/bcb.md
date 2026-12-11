@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4784"
+id: "bcb:resolucao:4784"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4784"
 titulo: "Resolução N° 4.784"
-data_publicacao: "2020-03-18"
+data: "2020-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.680, de 31 de julho de 2018, que dispõe sobre a metodologia para apuração do Patrimônio de Referência (PR), de que trata a Resolução nº 4.192, de 1º de março de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4784"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-18"
 ementa: "Altera a Resolução nº 4.680, de 31 de julho de 2018, que dispõe sobre a metodologia para apuração do Patrimônio de Referência (PR), de que trata a Resolução nº 4.192, de 1º de março de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4784"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.784
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42216"
+id: "bcb:comunicado:42216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42216"
 titulo: "Comunicado N° 42.216"
-data_publicacao: "2024-10-02"
+data: "2024-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1 de outubro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-02"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1 de outubro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.216
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-389"
+id: "bcb:resolucao:389"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "389"
 titulo: "Resolução Nº 389"
-data_publicacao: "1976-09-15"
+data: "1976-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - LIBERACAO DA TAXA DE JUROS NAS OPERACOES ATIVAS - REVOGACAO DA RESOLUCAO 368, DE 09/04/76 E DAS CIRCULARES 173, DE 23/02/72 E 298, DE 22/04/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=389"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-09-15"
 ementa: "BANCOS COMERCIAIS - LIBERACAO DA TAXA DE JUROS NAS OPERACOES ATIVAS - REVOGACAO DA RESOLUCAO 368, DE 09/04/76 E DAS CIRCULARES 173, DE 23/02/72 E 298, DE 22/04/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=389"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 389
 

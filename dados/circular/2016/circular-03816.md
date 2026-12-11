@@ -1,15 +1,20 @@
 ---
-id: "circular-3816"
+id: "bcb:circular:3816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3816"
 titulo: "Circular N° 3.816"
-data_publicacao: "2016-12-14"
+data: "2016-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro contábil dos efeitos das variações cambiais resultantes da conversão de demonstrações financeiras de dependências e de investimentos em coligada ou controlada no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-14"
 ementa: "Dispõe sobre o registro contábil dos efeitos das variações cambiais resultantes da conversão de demonstrações financeiras de dependências e de investimentos em coligada ou controlada no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.816
 

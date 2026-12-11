@@ -1,15 +1,20 @@
 ---
-id: "circular-185"
+id: "bcb:circular:185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "185"
 titulo: "Circular Nº 185"
-data_publicacao: "1972-08-09"
+data: "1972-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE MERCADO ABERTO - NORMAS COMPLEMENTARES FIXADAS PELO BANCO CENTRAL PARA QUE AS INSTITUICOES FINANCEIRAS NEGOCIEM LETRAS DO TESOURO NACIONAL EM MERCADO ABERTO. SUGERE QUE AS NORMAS CONTRIBUAM PARA FACILITAR A MOVIMENTACAO DOS TITULOS A ENTRAREM EM CIRCULACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-08-09"
 ementa: "OPERACOES DE MERCADO ABERTO - NORMAS COMPLEMENTARES FIXADAS PELO BANCO CENTRAL PARA QUE AS INSTITUICOES FINANCEIRAS NEGOCIEM LETRAS DO TESOURO NACIONAL EM MERCADO ABERTO. SUGERE QUE AS NORMAS CONTRIBUAM PARA FACILITAR A MOVIMENTACAO DOS TITULOS A ENTRAREM EM CIRCULACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 185
 

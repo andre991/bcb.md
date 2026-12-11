@@ -1,15 +1,20 @@
 ---
-id: "circular-3593"
+id: "bcb:circular:3593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3593"
 titulo: "Circular Nº 3.593"
-data_publicacao: "2012-05-16"
+data: "2012-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novo regulamento do Comitê de Política Monetária (Copom)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-16"
 ementa: "Divulga novo regulamento do Comitê de Política Monetária (Copom)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.593
 

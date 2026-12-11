@@ -1,15 +1,20 @@
 ---
-id: "circular-3064"
+id: "bcb:circular:3064"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3064"
 titulo: "Circular Nº 3.064"
-data_publicacao: "2001-09-27"
+data: "2001-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a apuração e a remessa de informações relativas ao limite de exposição em ouro e em ativos e passivos referenciados em variação cambial, de que tratam a Resolução 2.606 e a Circular 2.894, ambas de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3064"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-27"
 ementa: "Dispõe sobre a apuração e a remessa de informações relativas ao limite de exposição em ouro e em ativos e passivos referenciados em variação cambial, de que tratam a Resolução 2.606 e a Circular 2.894, ambas de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3064"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.064
 

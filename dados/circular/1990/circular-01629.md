@@ -1,15 +1,20 @@
 ---
-id: "circular-1629"
+id: "bcb:circular:1629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1629"
 titulo: "Circular Nº 1.629"
-data_publicacao: "1990-03-28"
+data: "1990-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - DEPOSITOS DE POUPANCA DE PENSIONISTAS E APOSENTADOS - CONVERSAO EM CRUZEIROS - PORTARIA DO MINISTERIO DA ECONOMICA, FAZENDA E PLANEJAMENTO 063, DE 23/03/90 E CIRCULAR 1623, DE 26/03/90 - NORMAS COMPLEMENTARES (CONTA CONJUNTA)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-28"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - DEPOSITOS DE POUPANCA DE PENSIONISTAS E APOSENTADOS - CONVERSAO EM CRUZEIROS - PORTARIA DO MINISTERIO DA ECONOMICA, FAZENDA E PLANEJAMENTO 063, DE 23/03/90 E CIRCULAR 1623, DE 26/03/90 - NORMAS COMPLEMENTARES (CONTA CONJUNTA)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.629
 

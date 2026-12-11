@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-482"
+id: "bcb:resolucao-bcb:482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "482"
 titulo: "Resolução BCB N° 482"
-data_publicacao: "2025-06-05"
+data: "2025-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 1, de 12 de agosto de 2020, que institui o arranjo de pagamentos Pix e aprova o seu regulamento, para estabelecer novas obrigações para os participantes sem autorização para funcionamento, e altera o regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, para aprimorar mecanismos de segurança relacionados ao Pix Automático e para introduzir a forma de iniciação por aproximação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-05"
 ementa: "Altera a Resolução BCB nº 1, de 12 de agosto de 2020, que institui o arranjo de pagamentos Pix e aprova o seu regulamento, para estabelecer novas obrigações para os participantes sem autorização para funcionamento, e altera o regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, para aprimorar mecanismos de segurança relacionados ao Pix Automático e para introduzir a forma de iniciação por aproximação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 482
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11718"
+id: "bcb:comunicado:11718"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11718"
 titulo: "COMUNICADO N. 011718"
-data_publicacao: "2003-12-26"
+data: "2003-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na BANESTES Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11718"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na BANESTES Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11718"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011718
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-374"
+id: "bcb:ato-de-diretor:374"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "374"
 titulo: "ATO-DE-DIRETOR N. 000374"
-data_publicacao: "2009-03-31"
+data: "2009-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 60 (sessenta) dias, a contar do dia 01.04.2009, o prazo para conclusão do inquérito instaurado na empresa CBN ADMINISTRADORA DE CONSÓRCIOS LTDA. - Em liquidação extrajudicial (CNPJ 02.661.197/0001-35), com sede em Brasília (DF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=374"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-31"
 ementa: "prorrogar, por 60 (sessenta) dias, a contar do dia 01.04.2009, o prazo para conclusão do inquérito instaurado na empresa CBN ADMINISTRADORA DE CONSÓRCIOS LTDA. - Em liquidação extrajudicial (CNPJ 02.661.197/0001-35), com sede em Brasília (DF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=374"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000374
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2599"
+id: "bcb:circular:2599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2599"
 titulo: "Circular Nº 2.599"
-data_publicacao: "1995-08-03"
+data: "1995-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo fixado no art. 1º da Resolução nº 2.118, de 19.10.94, para o financiamento de automóveis, camionetas e utilitários e libera referido prazo para os bens especificados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-03"
 ementa: "Altera o prazo fixado no art. 1º da Resolução nº 2.118, de 19.10.94, para o financiamento de automóveis, camionetas e utilitários e libera referido prazo para os bens especificados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.599
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3808"
+id: "bcb:circular:3808"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3808"
 titulo: "Circular N° 3.808"
-data_publicacao: "2016-08-10"
+data: "2016-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic), anexo à Circular nº 3.587, de 26 de março de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3808"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-10"
 ementa: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic), anexo à Circular nº 3.587, de 26 de março de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3808"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.808
 

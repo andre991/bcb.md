@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23073"
+id: "bcb:comunicado:23073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23073"
 titulo: "Comunicado Nº 23.073"
-data_publicacao: "2012-10-26"
+data: "2012-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento de moedas de prata comemorativas alusivas ao Ano Internacional das Cooperativas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-26"
 ementa: "Divulga o lançamento de moedas de prata comemorativas alusivas ao Ano Internacional das Cooperativas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.073
 

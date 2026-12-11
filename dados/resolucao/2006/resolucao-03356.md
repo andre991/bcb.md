@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3356"
+id: "bcb:resolucao:3356"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3356"
 titulo: "Resolução Nº 3.356"
-data_publicacao: "2006-03-31"
+data: "2006-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução 3.265, de 2005, que dispõe sobre o Mercado de Câmbio e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3356"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-31"
 ementa: "Altera a Resolução 3.265, de 2005, que dispõe sobre o Mercado de Câmbio e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3356"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.356
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1210"
+id: "bcb:resolucao:1210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1210"
 titulo: "Resolução Nº 1.210"
-data_publicacao: "1986-11-06"
+data: "1986-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE FIBRAS DE JUTA, OBSERVADO O LIMITE DE 30000 TONELADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-06"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE FIBRAS DE JUTA, OBSERVADO O LIMITE DE 30000 TONELADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.210
 

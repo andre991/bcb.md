@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2257"
+id: "bcb:comunicado:2257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2257"
 titulo: "COMUNICADO N. 002257"
-data_publicacao: "1990-12-18"
+data: "1990-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES PARA CALCULO DOS EN- CARGOS FINANCEIROS DAS OPERACOES AO AM- PARO DA LINHA ESPECIAL DE LIQUIDEZ - RESOLUCAO N. 1.717, DE 29.05.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-18"
 ementa: "DIVULGA OS FATORES PARA CALCULO DOS EN- CARGOS FINANCEIROS DAS OPERACOES AO AM- PARO DA LINHA ESPECIAL DE LIQUIDEZ - RESOLUCAO N. 1.717, DE 29.05.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002257
 

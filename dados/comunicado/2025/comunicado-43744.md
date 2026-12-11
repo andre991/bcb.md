@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43744"
+id: "bcb:comunicado:43744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43744"
 titulo: "Comunicado N° 43.744"
-data_publicacao: "2025-08-26"
+data: "2025-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 23, 24 e 25 de agosto de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-26"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 23, 24 e 25 de agosto de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.744
 

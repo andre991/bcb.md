@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19937"
+id: "bcb:comunicado:19937"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19937"
 titulo: "COMUNICADO N. 019937"
-data_publicacao: "2010-07-20"
+data: "2010-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de nova versão do Manual de Acesso ao STR via Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19937"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-20"
 ementa: "Comunica a publicação de nova versão do Manual de Acesso ao STR via Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19937"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019937
 

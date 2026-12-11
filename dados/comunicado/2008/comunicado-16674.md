@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16674"
+id: "bcb:comunicado:16674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16674"
 titulo: "COMUNICADO N. 016674"
-data_publicacao: "2008-03-20"
+data: "2008-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa Crédito de Livre Admissão de Associados Norte Mato- Grossense - SICREDI Norte - MT"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa Crédito de Livre Admissão de Associados Norte Mato- Grossense - SICREDI Norte - MT"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016674
 

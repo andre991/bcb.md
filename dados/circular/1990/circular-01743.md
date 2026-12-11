@@ -1,15 +1,20 @@
 ---
-id: "circular-1743"
+id: "bcb:circular:1743"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1743"
 titulo: "Circular Nº 1.743"
-data_publicacao: "1990-05-29"
+data: "1990-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS DE APLICACOES DE CURTO PRAZO - QUOTAS EMITIDAS SOB A FORMA AO PORTADOR, NAO RESGATADAS - RECOLHIMENTO, AO BANCO CENTRAL, DOS RECURSOS CORRESPONDENTES, DE QUE TRATA A RESOLUCAO 1711, DE 15/05/90 - CONDICOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1743"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-29"
 ementa: "FUNDOS DE APLICACOES DE CURTO PRAZO - QUOTAS EMITIDAS SOB A FORMA AO PORTADOR, NAO RESGATADAS - RECOLHIMENTO, AO BANCO CENTRAL, DOS RECURSOS CORRESPONDENTES, DE QUE TRATA A RESOLUCAO 1711, DE 15/05/90 - CONDICOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1743"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.743
 

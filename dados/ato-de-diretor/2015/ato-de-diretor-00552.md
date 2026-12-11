@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-552"
+id: "bcb:ato-de-diretor:552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "552"
 titulo: "Ato de Diretor Nº 552"
-data_publicacao: "2015-06-12"
+data: "2015-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e substitui função de integrante de comissão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-12"
 ementa: "Dispensa e substitui função de integrante de comissão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 552
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14831"
+id: "bcb:comunicado:14831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14831"
 titulo: "COMUNICADO N. 014831"
-data_publicacao: "2006-09-05"
+data: "2006-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 02, 03 e 04 de setembro de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-05"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 02, 03 e 04 de setembro de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014831
 

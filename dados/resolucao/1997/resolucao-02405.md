@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2405"
+id: "bcb:resolucao:2405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2405"
 titulo: "Resolução Nº 2.405"
-data_publicacao: "1997-06-25"
+data: "1997-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos por parte das instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil, entidades de previdência privada, sociedades seguradoras, sociedades de capitalização e fundos de investimento financeiro na aquisição de certificados representativos de contratos mercantis de compra e venda a termo de energia elétrica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-25"
 ementa: "Dispõe sobre a aplicação de recursos por parte das instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil, entidades de previdência privada, sociedades seguradoras, sociedades de capitalização e fundos de investimento financeiro na aquisição de certificados representativos de contratos mercantis de compra e venda a termo de energia elétrica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.405
 

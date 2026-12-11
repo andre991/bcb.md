@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31540"
+id: "bcb:comunicado:31540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31540"
 titulo: "Comunicado N° 31.540"
-data_publicacao: "2018-01-02"
+data: "2018-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-02"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.540
 

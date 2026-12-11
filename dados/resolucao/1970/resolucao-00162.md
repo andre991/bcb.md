@@ -1,15 +1,20 @@
 ---
-id: "resolucao-162"
+id: "bcb:resolucao:162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "162"
 titulo: "Resolução Nº 162"
-data_publicacao: "1970-11-24"
+data: "1970-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "PADRONIZACAO CONTABIL PARA USO DAS SOCIEDADES DE CREDITO E FINANCIAMENTO E DO TIPO MISTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-11-24"
 ementa: "PADRONIZACAO CONTABIL PARA USO DAS SOCIEDADES DE CREDITO E FINANCIAMENTO E DO TIPO MISTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 162
 

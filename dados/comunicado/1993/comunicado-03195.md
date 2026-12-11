@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3195"
+id: "bcb:comunicado:3195"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3195"
 titulo: "COMUNICADO N. 003195"
-data_publicacao: "1993-02-09"
+data: "1993-02-09"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3195"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-02-09"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3195"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003195
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2067"
+id: "bcb:circular:2067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2067"
 titulo: "Circular Nº 2.067"
-data_publicacao: "1991-10-24"
+data: "1991-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS COMPLEMENTARES À RESOLUÇÃO Nº 1.872, DE 25.09.91, PARA O REPASSE DE RECURSOS EXTERNOS A SEREM UTILIZADOS NO CUSTEIO E NA COMERCIALIZAÇÃO DE PRODUTOS AGRÍCOLAS DESTINADOS À EXPORTAÇÃO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-24"
 ementa: "ESTABELECE NORMAS COMPLEMENTARES À RESOLUÇÃO Nº 1.872, DE 25.09.91, PARA O REPASSE DE RECURSOS EXTERNOS A SEREM UTILIZADOS NO CUSTEIO E NA COMERCIALIZAÇÃO DE PRODUTOS AGRÍCOLAS DESTINADOS À EXPORTAÇÃO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.067
 

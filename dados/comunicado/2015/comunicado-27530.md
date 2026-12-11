@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27530"
+id: "bcb:comunicado:27530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27530"
 titulo: "Comunicado Nº 27.530"
-data_publicacao: "2015-03-26"
+data: "2015-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Santa Fé Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Santa Fé Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.530
 

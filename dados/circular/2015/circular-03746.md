@@ -1,15 +1,20 @@
 ---
-id: "circular-3746"
+id: "bcb:circular:3746"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3746"
 titulo: "Circular Nº 3.746"
-data_publicacao: "2015-01-27"
+data: "2015-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as instituições credenciadas a operar como \"dealers\" com o Departamento de Operações do Mercado Aberto (Demab)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3746"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-27"
 ementa: "Dispõe sobre as instituições credenciadas a operar como \"dealers\" com o Departamento de Operações do Mercado Aberto (Demab)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3746"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.746
 

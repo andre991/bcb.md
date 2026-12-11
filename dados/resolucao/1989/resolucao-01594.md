@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1594"
+id: "bcb:resolucao:1594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1594"
 titulo: "Resolução Nº 1.594"
-data_publicacao: "1989-03-29"
+data: "1989-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "ADIANTAMENTO A COOPERADOS - AMPLIACAO, DE 60 DIAS PARA 120 DIAS, DO PRAZO ESTABELECIDO PELA RESOLUCAO 1574, DE 25/01/89, DOS CREDITO DESTINADOS A ADIANTAMENTOS A COOPERADOS, VINCULADOS RESPECIFICAMENTE A COBERTURA DE HORTIFRUTIGRANJEIROS, E DE LEITE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-29"
 ementa: "ADIANTAMENTO A COOPERADOS - AMPLIACAO, DE 60 DIAS PARA 120 DIAS, DO PRAZO ESTABELECIDO PELA RESOLUCAO 1574, DE 25/01/89, DOS CREDITO DESTINADOS A ADIANTAMENTOS A COOPERADOS, VINCULADOS RESPECIFICAMENTE A COBERTURA DE HORTIFRUTIGRANJEIROS, E DE LEITE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.594
 

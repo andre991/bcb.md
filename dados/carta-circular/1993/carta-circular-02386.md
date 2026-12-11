@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2386"
+id: "bcb:carta-circular:2386"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2386"
 titulo: "Carta Circular Nº 2.386"
-data_publicacao: "1993-07-29"
+data: "1993-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS ENCARGOS FINANCEIROS APLICAVEIS AOS FINANCIAMENTOS DO PRONAGRI NO PERIODO DE 01.07.93 A 31.12.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2386"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-29"
 ementa: "DIVULGA OS ENCARGOS FINANCEIROS APLICAVEIS AOS FINANCIAMENTOS DO PRONAGRI NO PERIODO DE 01.07.93 A 31.12.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2386"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.386
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-401"
+id: "bcb:circular:401"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "401"
 titulo: "Circular Nº 401"
-data_publicacao: "1978-11-06"
+data: "1978-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO CENTRAL - SERVICOS DE ADMINISTRACAO DO MECIR. CAMPANHA DE LANCAMENTO DA CEDULA DE CR$1.000,00 (MIL CRUZEIROS). REFORMULACAO DA FAMILIA DE CEDULAS E MOEDAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=401"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-11-06"
 ementa: "BANCO CENTRAL - SERVICOS DE ADMINISTRACAO DO MECIR. CAMPANHA DE LANCAMENTO DA CEDULA DE CR$1.000,00 (MIL CRUZEIROS). REFORMULACAO DA FAMILIA DE CEDULAS E MOEDAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=401"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 401
 

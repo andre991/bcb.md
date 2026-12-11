@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4269"
+id: "bcb:resolucao:4269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4269"
 titulo: "Resolução Nº 4.269"
-data_publicacao: "2013-09-30"
+data: "2013-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as normas para contratação das operações de crédito fundiário ao amparo do Fundo de Terras e da Reforma Agrária, de que trata o Manual de Crédito Rural (MCR) 12-1, e as normas para renegociação das operações de crédito fundiário contratadas ao amparo do Fundo de Terras e da Reforma Agrária, inclusive as operações do Programa Cédula da Terra contratadas no âmbito do Acordo de Empréstimo 4.147- BR, de que trata o MCR 18-8."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-30"
 ementa: "Altera as normas para contratação das operações de crédito fundiário ao amparo do Fundo de Terras e da Reforma Agrária, de que trata o Manual de Crédito Rural (MCR) 12-1, e as normas para renegociação das operações de crédito fundiário contratadas ao amparo do Fundo de Terras e da Reforma Agrária, inclusive as operações do Programa Cédula da Terra contratadas no âmbito do Acordo de Empréstimo 4.147- BR, de que trata o MCR 18-8."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.269
 

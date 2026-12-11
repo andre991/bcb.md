@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2189"
+id: "bcb:comunicado:2189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2189"
 titulo: "COMUNICADO N. 002189"
-data_publicacao: "1990-09-19"
+data: "1990-09-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002189
 

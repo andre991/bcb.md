@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17553"
+id: "bcb:comunicado:17553"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17553"
 titulo: "COMUNICADO N. 017553"
-data_publicacao: "2008-10-21"
+data: "2008-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Nobless Corretora de Câmbio S.A. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17553"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-21"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Nobless Corretora de Câmbio S.A. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17553"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017553
 

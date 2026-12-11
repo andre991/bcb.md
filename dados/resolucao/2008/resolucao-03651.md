@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3651"
+id: "bcb:resolucao:3651"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3651"
 titulo: "Resolução Nº 3.651"
-data_publicacao: "2008-11-26"
+data: "2008-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece novas condições para a concessão de empréstimos e financiamentos passíveis de subvenção econômica pela União no âmbito do Revitaliza e revoga a Resolução n° 3.630, de 30 de outubro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3651"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-26"
 ementa: "Estabelece novas condições para a concessão de empréstimos e financiamentos passíveis de subvenção econômica pela União no âmbito do Revitaliza e revoga a Resolução n° 3.630, de 30 de outubro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3651"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.651
 

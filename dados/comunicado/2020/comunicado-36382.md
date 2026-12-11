@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36382"
+id: "bcb:comunicado:36382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36382"
 titulo: "Comunicado N° 36.382"
-data_publicacao: "2020-11-12"
+data: "2020-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 11 de novembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-12"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 11 de novembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.382
 

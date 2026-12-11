@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1915"
+id: "bcb:resolucao:1915"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1915"
 titulo: "Resolução Nº 1.915"
-data_publicacao: "1992-03-12"
+data: "1992-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A FORMALIZAÇÃO DE FINANCIAMENTO DE CUSTEIO E DE COMERCIALIZAÇÃO AGRÍCOLA EM UM ÚNICO INSTRUMENTO DE CRÉDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1915"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-12"
 ementa: "DISPÕE SOBRE A FORMALIZAÇÃO DE FINANCIAMENTO DE CUSTEIO E DE COMERCIALIZAÇÃO AGRÍCOLA EM UM ÚNICO INSTRUMENTO DE CRÉDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1915"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.915
 

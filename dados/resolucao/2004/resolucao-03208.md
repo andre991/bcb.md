@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3208"
+id: "bcb:resolucao:3208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3208"
 titulo: "Resolução Nº 3.208"
-data_publicacao: "2004-06-24"
+data: "2004-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre direcionamento dos recursos controlados do crédito rural, sobre prazos e vencimentos dos Empréstimos do Governo Federal (EGF) e sobre outras condições para o crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-24"
 ementa: "Dispõe sobre direcionamento dos recursos controlados do crédito rural, sobre prazos e vencimentos dos Empréstimos do Governo Federal (EGF) e sobre outras condições para o crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.208
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18814"
+id: "bcb:comunicado:18814"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18814"
 titulo: "COMUNICADO N. 018814"
-data_publicacao: "2009-08-18"
+data: "2009-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novos códigos de programas e empreendimentos para registro de operações de crédito rural no Recor."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18814"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-18"
 ementa: "Divulga novos códigos de programas e empreendimentos para registro de operações de crédito rural no Recor."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18814"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018814
 

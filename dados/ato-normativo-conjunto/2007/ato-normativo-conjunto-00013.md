@@ -1,14 +1,18 @@
 ---
-id: "ato-normativo-conjunto-13"
+id: "bcb:ato-normativo-conjunto:13"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato Normativo Conjunto"
 numero: "13"
 titulo: "ATO NORMATIVO CONJUNTO 000013"
-data_publicacao: "2007-08-07"
+data: "2007-08-07"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=13"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-07"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20Normativo%20Conjunto&numero=13"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO NORMATIVO CONJUNTO 000013
 

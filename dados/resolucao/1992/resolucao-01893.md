@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1893"
+id: "bcb:resolucao:1893"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1893"
 titulo: "Resolução Nº 1.893"
-data_publicacao: "1992-01-09"
+data: "1992-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE ACERCA DE REQUISITOS DE DIVERSIFICAÇÃO DAS APLICAÇÕES DAS ENTIDADES FECHADAS DE PREVIDÊNCIA PRIVADA, SOCIEDADES SEGURADORAS, SOCIEDADES DE CAPITALIZAÇÃO E ENTIDADES ABERTAS DE PREVIDÊNCIA PRIVADA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1893"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-09"
 ementa: "DISPÕE ACERCA DE REQUISITOS DE DIVERSIFICAÇÃO DAS APLICAÇÕES DAS ENTIDADES FECHADAS DE PREVIDÊNCIA PRIVADA, SOCIEDADES SEGURADORAS, SOCIEDADES DE CAPITALIZAÇÃO E ENTIDADES ABERTAS DE PREVIDÊNCIA PRIVADA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1893"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.893
 

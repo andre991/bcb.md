@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3657"
+id: "bcb:resolucao:3657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3657"
 titulo: "Resolução Nº 3.657"
-data_publicacao: "2008-12-17"
+data: "2008-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução n° 3.389, de 4 de agosto de 2006, que dispõe sobre o recebimento do valor das exportações brasileiras, e a Resolução n° 3.568, de 29 de maio de 2008, que dispõe sobre o mercado de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-17"
 ementa: "Altera a Resolução n° 3.389, de 4 de agosto de 2006, que dispõe sobre o recebimento do valor das exportações brasileiras, e a Resolução n° 3.568, de 29 de maio de 2008, que dispõe sobre o mercado de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.657
 

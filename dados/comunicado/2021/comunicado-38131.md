@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38131"
+id: "bcb:comunicado:38131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38131"
 titulo: "Comunicado N° 38.131"
-data_publicacao: "2021-12-30"
+data: "2021-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o cancelamento da autorização dos arranjos de pagamento que deixaram de integrar o Sistema de Pagamentos Brasileiro (SPB), em conformidade com o art. 53 do Anexo I à Resolução BCB nº 150, de 6 de outubro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-30"
 ementa: "Comunica o cancelamento da autorização dos arranjos de pagamento que deixaram de integrar o Sistema de Pagamentos Brasileiro (SPB), em conformidade com o art. 53 do Anexo I à Resolução BCB nº 150, de 6 de outubro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.131
 

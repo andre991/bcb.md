@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3484"
+id: "bcb:resolucao:3484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3484"
 titulo: "Resolução Nº 3.484"
-data_publicacao: "2007-08-01"
+data: "2007-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre novo cronograma e reprogramação de financiamentos ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-01"
 ementa: "Dispõe sobre novo cronograma e reprogramação de financiamentos ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.484
 

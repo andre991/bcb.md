@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1019"
+id: "bcb:ato-do-presidente:1019"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1019"
 titulo: "ATO-PRESI N. 001019"
-data_publicacao: "2003-03-05"
+data: "2003-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar ANTONIO DA SILVA das funções de liquidante da empresa BURI ADMINISTRADORA DE CONSÓRCIOS S/C LTDA - Em liquidação extrajudicial - (CNPJ 38.890.653/0001-66), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1019"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-05"
 ementa: "I - dispensar ANTONIO DA SILVA das funções de liquidante da empresa BURI ADMINISTRADORA DE CONSÓRCIOS S/C LTDA - Em liquidação extrajudicial - (CNPJ 38.890.653/0001-66), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1019"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001019
 

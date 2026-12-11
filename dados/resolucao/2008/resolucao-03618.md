@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3618"
+id: "bcb:resolucao:3618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3618"
 titulo: "Resolução Nº 3.618"
-data_publicacao: "2008-09-30"
+data: "2008-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Promove ajustes nas condições básicas do Crédito Rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-30"
 ementa: "Promove ajustes nas condições básicas do Crédito Rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.618
 

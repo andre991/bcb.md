@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-130"
+id: "bcb:resolucao-bcb:130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "130"
 titulo: "Resolução BCB N° 130"
-data_publicacao: "2021-08-20"
+data: "2021-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prestação de serviços de auditoria independente para as administradoras de consórcio e as instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil e estabelece os procedimentos específicos para elaboração dos relatórios resultantes do trabalho de auditoria independente realizado nas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-20"
 ementa: "Dispõe sobre a prestação de serviços de auditoria independente para as administradoras de consórcio e as instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil e estabelece os procedimentos específicos para elaboração dos relatórios resultantes do trabalho de auditoria independente realizado nas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 130
 

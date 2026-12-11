@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2040"
+id: "bcb:comunicado:2040"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2040"
 titulo: "COMUNICADO N. 002040"
-data_publicacao: "1990-03-05"
+data: "1990-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ASPECTOS RELATIVOS A INTERME- DIACAO DE SOCIEDADES CORRETORAS EM OPE- RACOES DE CAMBIO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2040"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-05"
 ementa: "ESCLARECE ASPECTOS RELATIVOS A INTERME- DIACAO DE SOCIEDADES CORRETORAS EM OPE- RACOES DE CAMBIO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2040"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002040
 

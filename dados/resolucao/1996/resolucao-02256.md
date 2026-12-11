@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2256"
+id: "bcb:resolucao:2256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2256"
 titulo: "Resolução Nº 2.256"
-data_publicacao: "1996-03-11"
+data: "1996-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre crédito rural ao amparo de recursos obrigatórios (MCR 6-2), destinado ao financiamento de despesas de custeio de lavouras de inverno, safra de 1996, e de aquisição, transporte e aplicação de calcário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-11"
 ementa: "Dispõe sobre crédito rural ao amparo de recursos obrigatórios (MCR 6-2), destinado ao financiamento de despesas de custeio de lavouras de inverno, safra de 1996, e de aquisição, transporte e aplicação de calcário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.256
 

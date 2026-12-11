@@ -1,15 +1,20 @@
 ---
-id: "circular-2057"
+id: "bcb:circular:2057"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2057"
 titulo: "Circular Nº 2.057"
-data_publicacao: "1991-10-09"
+data: "1991-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA E CONSOLIDA NORMAS SOBRE A EXIGIBILIDADE DO CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2057"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-09"
 ementa: "ALTERA E CONSOLIDA NORMAS SOBRE A EXIGIBILIDADE DO CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2057"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.057
 

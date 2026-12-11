@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-19"
+id: "bcb:ato-de-diretor:19"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "19"
 titulo: "ATO-DE-DIRETOR N. 000019"
-data_publicacao: "1997-01-23"
+data: "1997-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa CONSORCIO NACIONAL TAPA- JOS LTDA. (CGC n. 25.459.272/0001-85), em liquidacao extrajudicial, com sede em Goiania (GO), COMISSAO composta pelo Sr. JOSE REYNALDO ANGOTTI (matricula n. 5.810.000-8), na funcao de Presidente, e pelos Srs. VANDERLEI MARTINS FRANCA (matricula n. 9.456.204-0) e LEONARDO LIMA E SA (matricula n. 6.208.383-X), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=19"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-23"
 ementa: "nomear, para proceder a INQUERITO na empresa CONSORCIO NACIONAL TAPA- JOS LTDA. (CGC n. 25.459.272/0001-85), em liquidacao extrajudicial, com sede em Goiania (GO), COMISSAO composta pelo Sr. JOSE REYNALDO ANGOTTI (matricula n. 5.810.000-8), na funcao de Presidente, e pelos Srs. VANDERLEI MARTINS FRANCA (matricula n. 9.456.204-0) e LEONARDO LIMA E SA (matricula n. 6.208.383-X), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=19"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000019
 

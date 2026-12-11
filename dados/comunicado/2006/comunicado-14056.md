@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14056"
+id: "bcb:comunicado:14056"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14056"
 titulo: "COMUNICADO N. 014056"
-data_publicacao: "2006-01-10"
+data: "2006-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14056"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-01-10"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14056"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014056
 

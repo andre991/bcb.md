@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4129"
+id: "bcb:resolucao:4129"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4129"
 titulo: "Resolução Nº 4.129"
-data_publicacao: "2012-08-23"
+data: "2012-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos do Regulamento Anexo à Resolução nº 1.660, de 26 de outubro de 1989, que disciplina a conversão em valores mobiliários dos certificados de investimento dos fundos de investimento regionais: Fundo de Investimentos da Amazônia (Finam), Fundo de Investimentos do Nordeste (Finor), Fundo de Investimentos Setoriais (Fiset) e Fundo de Recuperação do Estado do Espírito Santo (Funres)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4129"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-23"
 ementa: "Altera dispositivos do Regulamento Anexo à Resolução nº 1.660, de 26 de outubro de 1989, que disciplina a conversão em valores mobiliários dos certificados de investimento dos fundos de investimento regionais: Fundo de Investimentos da Amazônia (Finam), Fundo de Investimentos do Nordeste (Finor), Fundo de Investimentos Setoriais (Fiset) e Fundo de Recuperação do Estado do Espírito Santo (Funres)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4129"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.129
 

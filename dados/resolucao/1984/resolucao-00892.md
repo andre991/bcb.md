@@ -1,15 +1,20 @@
 ---
-id: "resolucao-892"
+id: "bcb:resolucao:892"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "892"
 titulo: "Resolução Nº 892"
-data_publicacao: "1984-01-09"
+data: "1984-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS(IOF), INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO REFERENTES A IMPORTACAO DE OLEO DE SOJA DEGOMADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=892"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-01-09"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS(IOF), INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO REFERENTES A IMPORTACAO DE OLEO DE SOJA DEGOMADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=892"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 892
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2292"
+id: "bcb:resolucao:2292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2292"
 titulo: "Resolução Nº 2.292"
-data_publicacao: "1996-06-27"
+data: "1996-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prorrogação dos prazos estabelecidos nos arts. 3º e 5º da Resolução nº. 2.238, de 31.01.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-27"
 ementa: "Dispõe sobre a prorrogação dos prazos estabelecidos nos arts. 3º e 5º da Resolução nº. 2.238, de 31.01.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.292
 

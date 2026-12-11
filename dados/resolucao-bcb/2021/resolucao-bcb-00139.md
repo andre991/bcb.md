@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-139"
+id: "bcb:resolucao-bcb:139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "139"
 titulo: "Resolução BCB N° 139"
-data_publicacao: "2021-09-15"
+data: "2021-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a divulgação do Relatório de Riscos e Oportunidades Sociais, Ambientais e Climáticas (Relatório GRSAC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-15"
 ementa: "Dispõe sobre a divulgação do Relatório de Riscos e Oportunidades Sociais, Ambientais e Climáticas (Relatório GRSAC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 139
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-103"
+id: "bcb:circular:103"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "103"
 titulo: "Circular Nº 103"
-data_publicacao: "1967-11-29"
+data: "1967-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o regulamento para utilização de assinatura impressa por processo mecânico em cheques."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=103"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-11-29"
 ementa: "Aprova o regulamento para utilização de assinatura impressa por processo mecânico em cheques."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=103"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 103
 

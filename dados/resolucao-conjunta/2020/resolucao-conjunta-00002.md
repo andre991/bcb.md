@@ -1,15 +1,20 @@
 ---
-id: "resolucao-conjunta-2"
+id: "bcb:resolucao-conjunta:2"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Conjunta"
 numero: "2"
 titulo: "Resolução Conjunta N° 2"
-data_publicacao: "2020-11-27"
+data: "2020-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução Conjunta nº 1, de 4 de maio de 2020, que dispõe sobre a implementação do Sistema Financeiro Aberto (Open Banking)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=2"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-27"
 ementa: "Altera a Resolução Conjunta nº 1, de 4 de maio de 2020, que dispõe sobre a implementação do Sistema Financeiro Aberto (Open Banking)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=2"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Conjunta N° 2
 

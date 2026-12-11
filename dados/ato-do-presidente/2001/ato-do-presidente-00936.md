@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-936"
+id: "bcb:ato-do-presidente:936"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "936"
 titulo: "ATO-PRESI N. 000936"
-data_publicacao: "2001-08-02"
+data: "2001-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial da MARLIN S.A. CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS (CNPJ 28.317.501/0001-15), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=936"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-02"
 ementa: "I _ decretar a liquidacao extrajudicial da MARLIN S.A. CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS (CNPJ 28.317.501/0001-15), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=936"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000936
 

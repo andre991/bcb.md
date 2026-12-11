@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3184"
+id: "bcb:resolucao:3184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3184"
 titulo: "Resolução Nº 3.184"
-data_publicacao: "2004-03-29"
+data: "2004-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a linha de crédito destinada ao financiamento de colheita e de estocagem de café do período agrícola 2003/2004, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-29"
 ementa: "Dispõe sobre a linha de crédito destinada ao financiamento de colheita e de estocagem de café do período agrícola 2003/2004, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.184
 

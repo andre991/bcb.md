@@ -1,15 +1,20 @@
 ---
-id: "circular-2235"
+id: "bcb:circular:2235"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2235"
 titulo: "Circular Nº 2.235"
-data_publicacao: "1992-09-30"
+data: "1992-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE CONVERSÃO DO LIMITE DE RISCO DO PROAGRO EM UREF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2235"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-30"
 ementa: "DISPÕE SOBRE CONVERSÃO DO LIMITE DE RISCO DO PROAGRO EM UREF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2235"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.235
 

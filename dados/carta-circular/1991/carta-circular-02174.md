@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2174"
+id: "bcb:carta-circular:2174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2174"
 titulo: "Carta Circular Nº 2.174"
-data_publicacao: "1991-06-04"
+data: "1991-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ALTERACAO NO GRUPO CONSULTIVO PARA ASSUNTOS DE COMPENSACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-04"
 ementa: "DIVULGA ALTERACAO NO GRUPO CONSULTIVO PARA ASSUNTOS DE COMPENSACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.174
 

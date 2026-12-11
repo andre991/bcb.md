@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-233"
+id: "bcb:ato-do-presidente:233"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "233"
 titulo: "ATO-PRESI N. 000233"
-data_publicacao: "1995-03-03"
+data: "1995-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO ROSA S.A. (CGC n. 33.812.322-0001-94), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=233"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-03"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO ROSA S.A. (CGC n. 33.812.322-0001-94), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=233"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000233
 

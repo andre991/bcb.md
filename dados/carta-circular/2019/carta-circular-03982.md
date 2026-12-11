@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3982"
+id: "bcb:carta-circular:3982"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3982"
 titulo: "Carta Circular N° 3.982"
-data_publicacao: "2019-10-29"
+data: "2019-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o cadastramento das pessoas Jurídicas não financeiras e dos fundos de investimentos pertencentes a conglomerados prudenciais no Sistema de Informações sobre Entidades de Interesse do Banco Central - Unicad."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3982"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-29"
 ementa: "Dispõe sobre o cadastramento das pessoas Jurídicas não financeiras e dos fundos de investimentos pertencentes a conglomerados prudenciais no Sistema de Informações sobre Entidades de Interesse do Banco Central - Unicad."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3982"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.982
 

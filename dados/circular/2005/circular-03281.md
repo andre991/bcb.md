@@ -1,15 +1,20 @@
 ---
-id: "circular-3281"
+id: "bcb:circular:3281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3281"
 titulo: "Circular Nº 3.281"
-data_publicacao: "2005-04-04"
+data: "2005-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Institui obrigatoriedade de indicação de responsável por assuntos relativos ao Sistema de Pagamentos Brasileiro - SPB"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-04"
 ementa: "Institui obrigatoriedade de indicação de responsável por assuntos relativos ao Sistema de Pagamentos Brasileiro - SPB"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.281
 

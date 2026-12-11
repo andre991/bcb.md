@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3356"
+id: "bcb:carta-circular:3356"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3356"
 titulo: "Carta Circular Nº 3.356"
-data_publicacao: "2008-12-03"
+data: "2008-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e exclui título no Cosif relativo ao registro de reservas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3356"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-03"
 ementa: "Cria e exclui título no Cosif relativo ao registro de reservas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3356"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.356
 

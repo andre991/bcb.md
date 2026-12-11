@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6768"
+id: "bcb:comunicado:6768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6768"
 titulo: "COMUNICADO N. 006768"
-data_publicacao: "1999-06-01"
+data: "1999-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 29, 30 e 31 de maio de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-01"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 29, 30 e 31 de maio de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006768
 

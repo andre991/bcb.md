@@ -1,15 +1,20 @@
 ---
-id: "resolucao-992"
+id: "bcb:resolucao:992"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "992"
 titulo: "Resolução Nº 992"
-data_publicacao: "1984-12-13"
+data: "1984-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS EM MOEDA ESTRANGEIRA - ESQUEMA DE LIBERACAO DOS DEPOSITOS QUE VENHAM A SER EFETIVADOS ATE 31/12/84, SOB A CIRCULAR 230, DE 29/08/74, A PEDIDO DA INSTITUICAO DEPOSITANTE, E EM MONTANTES QUE, CONSIDERADOS GLOBALMENTE, NAO EXCEDAM A 20%, OBSERVADOS PERCENTUAIS CUMULATIVOS DO SALDO APRESENTADO NA CONTA DE DEPOSITO EM 31/12/84 - REVOGACAO DA RESOLUCAO 957, DE 12/09/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=992"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-13"
 ementa: "DEPOSITOS EM MOEDA ESTRANGEIRA - ESQUEMA DE LIBERACAO DOS DEPOSITOS QUE VENHAM A SER EFETIVADOS ATE 31/12/84, SOB A CIRCULAR 230, DE 29/08/74, A PEDIDO DA INSTITUICAO DEPOSITANTE, E EM MONTANTES QUE, CONSIDERADOS GLOBALMENTE, NAO EXCEDAM A 20%, OBSERVADOS PERCENTUAIS CUMULATIVOS DO SALDO APRESENTADO NA CONTA DE DEPOSITO EM 31/12/84 - REVOGACAO DA RESOLUCAO 957, DE 12/09/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=992"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 992
 

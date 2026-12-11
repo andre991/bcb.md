@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2775"
+id: "bcb:carta-circular:2775"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2775"
 titulo: "Carta Circular Nº 2.775"
-data_publicacao: "1997-12-16"
+data: "1997-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo a Circular N. 2.717, de 03.09.1996."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2775"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-16"
 ementa: "Altera o Regulamento anexo a Circular N. 2.717, de 03.09.1996."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2775"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.775
 

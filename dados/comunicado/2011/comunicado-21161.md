@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21161"
+id: "bcb:comunicado:21161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21161"
 titulo: "COMUNICADO N. 021161"
-data_publicacao: "2011-06-10"
+data: "2011-06-10"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-10"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021161
 

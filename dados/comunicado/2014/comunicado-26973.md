@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26973"
+id: "bcb:comunicado:26973"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26973"
 titulo: "Comunicado Nº 26.973"
-data_publicacao: "2014-12-19"
+data: "2014-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito e Investimentos de Livre Admissão Agroempresarial - Sicredi Agroempresarial PR/SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26973"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-19"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito e Investimentos de Livre Admissão Agroempresarial - Sicredi Agroempresarial PR/SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26973"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.973
 

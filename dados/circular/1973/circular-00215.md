@@ -1,15 +1,20 @@
 ---
-id: "circular-215"
+id: "bcb:circular:215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "215"
 titulo: "Circular Nº 215"
-data_publicacao: "1973-08-23"
+data: "1973-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "CORRECAO MONETARIA - NORMAS PARA CAPTACAO DE RECURSOS POR INSTITUICOES FINANCEIRAS. ALTERACAO DA CIRCULAR 200, DE 07/02/73 QUE REGULAMENTOU A RESOLUCAO 235, DE 14/09/72. DECRETO-LEI 1281, DE 24/07/73. DETERMINA QUE PARA EFEITO DO DISPOSTO NA ALINEA \"A\" DO ITEM I, DA REFERIDA RESOLUCAO, SERAO ADOTADOS OS REAJUSTAMENTOS MENSAIS CORRESPONDENTES AS OBRIGACOES REAJUSTAVEIS DO TESOURO NACIONAL (ORTN)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-08-23"
 ementa: "CORRECAO MONETARIA - NORMAS PARA CAPTACAO DE RECURSOS POR INSTITUICOES FINANCEIRAS. ALTERACAO DA CIRCULAR 200, DE 07/02/73 QUE REGULAMENTOU A RESOLUCAO 235, DE 14/09/72. DECRETO-LEI 1281, DE 24/07/73. DETERMINA QUE PARA EFEITO DO DISPOSTO NA ALINEA \"A\" DO ITEM I, DA REFERIDA RESOLUCAO, SERAO ADOTADOS OS REAJUSTAMENTOS MENSAIS CORRESPONDENTES AS OBRIGACOES REAJUSTAVEIS DO TESOURO NACIONAL (ORTN)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 215
 

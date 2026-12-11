@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36778"
+id: "bcb:comunicado:36778"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36778"
 titulo: "Comunicado N° 36.778"
-data_publicacao: "2021-02-22"
+data: "2021-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36778"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-22"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36778"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.778
 

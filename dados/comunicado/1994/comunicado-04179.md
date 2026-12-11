@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4179"
+id: "bcb:comunicado:4179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4179"
 titulo: "COMUNICADO N. 004179"
-data_publicacao: "1994-09-19"
+data: "1994-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 16 DE SETEMBRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-19"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 16 DE SETEMBRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004179
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2131"
+id: "bcb:circular:2131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2131"
 titulo: "Circular Nº 2.131"
-data_publicacao: "1992-02-06"
+data: "1992-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA OS VALORES BÁSICOS DE CUSTEIO (VBC) DA SAFRA DE VERÃO 1991/1992, DA SAFRA 1992 DA REGIÃO NORDESTE, ESTADOS DE RORAIMA E PARÁ E DISPÕE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-06"
 ementa: "ATUALIZA OS VALORES BÁSICOS DE CUSTEIO (VBC) DA SAFRA DE VERÃO 1991/1992, DA SAFRA 1992 DA REGIÃO NORDESTE, ESTADOS DE RORAIMA E PARÁ E DISPÕE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.131
 

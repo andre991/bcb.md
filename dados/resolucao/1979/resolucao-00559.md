@@ -1,15 +1,20 @@
 ---
-id: "resolucao-559"
+id: "bcb:resolucao:559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "559"
 titulo: "Resolução Nº 559"
-data_publicacao: "1979-07-26"
+data: "1979-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "DECRETO-LEI 1688, DE 26/07/79 - LIMITACAO DO BENEFICIO PREVISTO NO ARTIGO NONO DO DECRETO-LEI 1351, DE 24/10/74 COM A REDACAO DADA PELO ARTIGO PRIMEIRO DO DECRETO-LEI 1411, DE 31/07/75, EM 50% (CINQUENTA POR CENTO) DO IMPOSTO DE RENDA INCIDENTE SOBRE JUROS, COMISSOES, DESPESAS E DESCONTOS REMETIDOS, CREDITADOS, PAGOS OU ENTREGUES A RESIDENTES OU DOMICILIADOS NO EXTERIOR - ALTERACAO DOS PERCENTUAIS FIXADOS PELA RESOLUCAO 335, DE 05/08/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-07-26"
 ementa: "DECRETO-LEI 1688, DE 26/07/79 - LIMITACAO DO BENEFICIO PREVISTO NO ARTIGO NONO DO DECRETO-LEI 1351, DE 24/10/74 COM A REDACAO DADA PELO ARTIGO PRIMEIRO DO DECRETO-LEI 1411, DE 31/07/75, EM 50% (CINQUENTA POR CENTO) DO IMPOSTO DE RENDA INCIDENTE SOBRE JUROS, COMISSOES, DESPESAS E DESCONTOS REMETIDOS, CREDITADOS, PAGOS OU ENTREGUES A RESIDENTES OU DOMICILIADOS NO EXTERIOR - ALTERACAO DOS PERCENTUAIS FIXADOS PELA RESOLUCAO 335, DE 05/08/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 559
 

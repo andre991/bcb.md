@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43128"
+id: "bcb:comunicado:43128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43128"
 titulo: "Comunicado N° 43.128"
-data_publicacao: "2025-04-30"
+data: "2025-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-30"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.128
 

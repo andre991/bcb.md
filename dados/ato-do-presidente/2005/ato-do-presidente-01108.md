@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1108"
+id: "bcb:ato-do-presidente:1108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1108"
 titulo: "ATO-PRESI N. 001108"
-data_publicacao: "2005-11-30"
+data: "2005-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 922, de 28.3.2001, publicado no Diário Oficial da União de 29.3.2001, a URUGUAIANA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 90.796.871/0001-56), com sede em Uruguaiana (RS);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-30"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 922, de 28.3.2001, publicado no Diário Oficial da União de 29.3.2001, a URUGUAIANA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 90.796.871/0001-56), com sede em Uruguaiana (RS);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001108
 

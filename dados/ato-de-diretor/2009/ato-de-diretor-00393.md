@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-393"
+id: "bcb:ato-de-diretor:393"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "393"
 titulo: "ATO-DE-DIRETOR N. 000393"
-data_publicacao: "2009-10-09"
+data: "2009-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 30 (trinta) dias, a contar do dia 16.10.2009, o prazo para conclusão do inquérito procedido na COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS COMERCIÁRIOS DE IGUATAMA LTDA. (CREDICOM) - Em liquidação extrajudicial (CNPJ 66.455.718/0001-80), com sede em Iguatama (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=393"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-09"
 ementa: "prorrogar, por 30 (trinta) dias, a contar do dia 16.10.2009, o prazo para conclusão do inquérito procedido na COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS COMERCIÁRIOS DE IGUATAMA LTDA. (CREDICOM) - Em liquidação extrajudicial (CNPJ 66.455.718/0001-80), com sede em Iguatama (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=393"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000393
 

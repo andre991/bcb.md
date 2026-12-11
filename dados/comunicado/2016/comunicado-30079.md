@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30079"
+id: "bcb:comunicado:30079"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30079"
 titulo: "Comunicado N° 30.079"
-data_publicacao: "2016-10-27"
+data: "2016-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Standard Chartered Bank (Brasil) S.A. Banco de Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30079"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Standard Chartered Bank (Brasil) S.A. Banco de Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30079"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.079
 

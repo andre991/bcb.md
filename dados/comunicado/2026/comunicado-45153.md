@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45153"
+id: "bcb:comunicado:45153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45153"
 titulo: "Comunicado N° 45.153"
-data_publicacao: "2026-04-30"
+data: "2026-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da Frente Corretora de Câmbio S.A., a nomeação da liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-30"
 ementa: "Comunica a decretação da liquidação extrajudicial da Frente Corretora de Câmbio S.A., a nomeação da liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.153
 

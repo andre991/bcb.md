@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11703"
+id: "bcb:comunicado:11703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11703"
 titulo: "COMUNICADO N. 011703"
-data_publicacao: "2003-12-22"
+data: "2003-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Modifica o horário de divulgação dos parâmetros de que tratam a Circular 2.972, de 2000, e a Carta-Circular 2.914, de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-22"
 ementa: "Modifica o horário de divulgação dos parâmetros de que tratam a Circular 2.972, de 2000, e a Carta-Circular 2.914, de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011703
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37454"
+id: "bcb:comunicado:37454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37454"
 titulo: "Comunicado N° 37.454"
-data_publicacao: "2021-07-27"
+data: "2021-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-27"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.454
 

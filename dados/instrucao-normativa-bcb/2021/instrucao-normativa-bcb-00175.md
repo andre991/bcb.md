@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-175"
+id: "bcb:instrucao-normativa-bcb:175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "175"
 titulo: "Instrução Normativa BCB N° 175"
-data_publicacao: "2021-10-19"
+data: "2021-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece datas para solução de pendências e para o envio do contrato de abertura de limite de crédito referentes ao processo de adesão às Linhas Financeiras de Liquidez (LFL) de que tratam a Resolução BCB nº 110, de 1º de julho de 2021, e a Instrução Normativa BCB nº 143, de 19 de agosto de 2021."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-19"
 ementa: "Estabelece datas para solução de pendências e para o envio do contrato de abertura de limite de crédito referentes ao processo de adesão às Linhas Financeiras de Liquidez (LFL) de que tratam a Resolução BCB nº 110, de 1º de julho de 2021, e a Instrução Normativa BCB nº 143, de 19 de agosto de 2021."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 175
 

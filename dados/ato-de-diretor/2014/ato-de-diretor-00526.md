@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-526"
+id: "bcb:ato-de-diretor:526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "526"
 titulo: "Ato de Diretor Nº 526"
-data_publicacao: "2014-07-30"
+data: "2014-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Nomeia Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-30"
 ementa: "Nomeia Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 526
 

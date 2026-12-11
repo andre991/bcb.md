@@ -1,15 +1,20 @@
 ---
-id: "circular-1537"
+id: "bcb:circular:1537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1537"
 titulo: "Circular Nº 1.537"
-data_publicacao: "1989-10-04"
+data: "1989-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que o feriado bancário de 2 de novembro/1989 (feriado Religioso/Finados) não será antecipado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-04"
 ementa: "Dispõe que o feriado bancário de 2 de novembro/1989 (feriado Religioso/Finados) não será antecipado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.537
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8610"
+id: "bcb:comunicado:8610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8610"
 titulo: "COMUNICADO N. 008610"
-data_publicacao: "2001-07-05"
+data: "2001-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 04 de julho de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-05"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 04 de julho de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008610
 

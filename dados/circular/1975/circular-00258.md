@@ -1,15 +1,20 @@
 ---
-id: "circular-258"
+id: "bcb:circular:258"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "258"
 titulo: "Circular Nº 258"
-data_publicacao: "1975-06-18"
+data: "1975-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende o desconto de notas promissórias relativas a operações de comercialização de arroz nas regiões sudeste, sul e centro-oeste, mediante utilização de recursos da Resolução nº 69/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=258"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-06-18"
 ementa: "Suspende o desconto de notas promissórias relativas a operações de comercialização de arroz nas regiões sudeste, sul e centro-oeste, mediante utilização de recursos da Resolução nº 69/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=258"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 258
 

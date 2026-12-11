@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22843"
+id: "bcb:comunicado:22843"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22843"
 titulo: "Comunicado Nº 22.843"
-data_publicacao: "2012-08-16"
+data: "2012-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Agência de Fomento do Estado do Amazonas S.A. - AFEAM"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22843"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Agência de Fomento do Estado do Amazonas S.A. - AFEAM"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22843"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.843
 

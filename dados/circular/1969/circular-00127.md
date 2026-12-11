@@ -1,15 +1,20 @@
 ---
-id: "circular-127"
+id: "bcb:circular:127"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "127"
 titulo: "Circular Nº 127"
-data_publicacao: "1969-07-04"
+data: "1969-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as normas pelas quais deverão reger-se tanto a captação de depósitos a prazo fixo com cláusula de correção monetária, como a emissão de certificados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=127"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-07-04"
 ementa: "Divulga as normas pelas quais deverão reger-se tanto a captação de depósitos a prazo fixo com cláusula de correção monetária, como a emissão de certificados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=127"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 127
 

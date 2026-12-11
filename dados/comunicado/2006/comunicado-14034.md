@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14034"
+id: "bcb:comunicado:14034"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14034"
 titulo: "COMUNICADO N. 014034"
-data_publicacao: "2006-01-04"
+data: "2006-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização de funcionamento de corretora de câmbio e valores mobiliários, em consonância com o disposto no parágrafo único do artigo 18 do Regulamento Anexo à Resolução 3.040, de 28 de novembro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14034"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-01-04"
 ementa: "Divulga intenção de cancelar autorização de funcionamento de corretora de câmbio e valores mobiliários, em consonância com o disposto no parágrafo único do artigo 18 do Regulamento Anexo à Resolução 3.040, de 28 de novembro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14034"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014034
 

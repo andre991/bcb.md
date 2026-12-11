@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2769"
+id: "bcb:comunicado:2769"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2769"
 titulo: "COMUNICADO N. 002769"
-data_publicacao: "1992-03-26"
+data: "1992-03-26"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2769"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-26"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2769"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002769
 

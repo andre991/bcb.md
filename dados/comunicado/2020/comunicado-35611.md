@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35611"
+id: "bcb:comunicado:35611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35611"
 titulo: "Comunicado N° 35.611"
-data_publicacao: "2020-04-30"
+data: "2020-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a2\" vigentes em maio de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-30"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a2\" vigentes em maio de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.611
 

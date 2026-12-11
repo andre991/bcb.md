@@ -1,15 +1,20 @@
 ---
-id: "circular-191"
+id: "bcb:circular:191"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "191"
 titulo: "Circular Nº 191"
-data_publicacao: "1972-11-23"
+data: "1972-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "VEDA A CONSTITUICAO DE GARANTIAS COM LETRAS IMOBILIARIAS DE EMISSAO DAS SOCIEDADES DE CREDITO IMOBILIARIO, SEM ANUENCIA DO BANCO NACIONAL DA HABITACAO, NAS OPERACOES DE REPASSE DE EMPRESTIMOS EXTERNOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=191"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-11-23"
 ementa: "VEDA A CONSTITUICAO DE GARANTIAS COM LETRAS IMOBILIARIAS DE EMISSAO DAS SOCIEDADES DE CREDITO IMOBILIARIO, SEM ANUENCIA DO BANCO NACIONAL DA HABITACAO, NAS OPERACOES DE REPASSE DE EMPRESTIMOS EXTERNOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=191"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 191
 

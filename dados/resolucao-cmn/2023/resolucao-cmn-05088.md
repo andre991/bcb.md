@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5088"
+id: "bcb:resolucao-cmn:5088"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5088"
 titulo: "Resolução CMN N° 5.088"
-data_publicacao: "2023-06-29"
+data: "2023-06-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.051, de 25 de novembro de 2022, que dispõe sobre a organização e o funcionamento de cooperativas de crédito, para permitir o exercício simultâneo de cargos por integrantes de órgãos estatutários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5088"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-29"
 ementa: "Altera a Resolução CMN nº 5.051, de 25 de novembro de 2022, que dispõe sobre a organização e o funcionamento de cooperativas de crédito, para permitir o exercício simultâneo de cargos por integrantes de órgãos estatutários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5088"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.088
 

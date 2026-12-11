@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32072"
+id: "bcb:comunicado:32072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32072"
 titulo: "Comunicado N° 32.072"
-data_publicacao: "2018-05-22"
+data: "2018-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da Gradual Corretora de Câmbio, Títulos e Valores Mobiliários S.A., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores daquela instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-22"
 ementa: "Comunica a decretação da liquidação extrajudicial da Gradual Corretora de Câmbio, Títulos e Valores Mobiliários S.A., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores daquela instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.072
 

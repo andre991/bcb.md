@@ -1,15 +1,20 @@
 ---
-id: "circular-3253"
+id: "bcb:circular:3253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3253"
 titulo: "Circular Nº 3.253"
-data_publicacao: "2004-08-30"
+data: "2004-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Define critérios para aferição do cumprimento da exigibilidade de aplicação dos depósitos à vista em operações de microfinanças e estabelece procedimentos para o registro contábil e para a remessa de informações relativamente às mencionadas operações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-30"
 ementa: "Define critérios para aferição do cumprimento da exigibilidade de aplicação dos depósitos à vista em operações de microfinanças e estabelece procedimentos para o registro contábil e para a remessa de informações relativamente às mencionadas operações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.253
 

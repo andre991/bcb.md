@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-502"
+id: "bcb:ato-de-diretor:502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "502"
 titulo: "Ato de Diretor Nº 502"
-data_publicacao: "2013-08-19"
+data: "2013-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Designa membros de Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-19"
 ementa: "Designa membros de Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 502
 

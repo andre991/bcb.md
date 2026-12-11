@@ -1,15 +1,20 @@
 ---
-id: "resolucao-12"
+id: "bcb:resolucao:12"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "12"
 titulo: "Resolução Nº 12"
-data_publicacao: "1965-12-21"
+data: "1965-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTACAO DA LEI 4728, DE 14/07/65, ARTIGOS 45 E 68 - SUBSCRICAO DE ACOES DAS SOCIEDADES ANONIMAS. PERMISSAO AS EMPRESAS DE TRATAMENTO ESPECIAL DE QUE TRATA O PARAGRAFO 3 DO ARTIGO, 68, DA MESMA LEI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=12"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-12-21"
 ementa: "REGULAMENTACAO DA LEI 4728, DE 14/07/65, ARTIGOS 45 E 68 - SUBSCRICAO DE ACOES DAS SOCIEDADES ANONIMAS. PERMISSAO AS EMPRESAS DE TRATAMENTO ESPECIAL DE QUE TRATA O PARAGRAFO 3 DO ARTIGO, 68, DA MESMA LEI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=12"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 12
 

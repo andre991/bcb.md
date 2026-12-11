@@ -1,15 +1,20 @@
 ---
-id: "circular-1643"
+id: "bcb:circular:1643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1643"
 titulo: "Circular Nº 1.643"
-data_publicacao: "1990-03-30"
+data: "1990-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - ALTERACAO DAS DISPOSICOES CONTIDAS NA RESOLUCAO 1692, DE 18/03/90, E NAS CIRCULARES 1636, DE 29/03/90, E 1637, DE 23/03/90 - LINHA ESPECIAL DE CREDITO A INSTITUICOES FINANCEIRAS COM CARTEIRA COMERCIAL, DESTINADA A FINANCIAR RECURSOS DAS FOLHAS DEPAGAMENTO - REVOGACAO DO ITEM VIII DO ARTIGO 1 DAS MENCIONADAS CIRCULARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-30"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - ALTERACAO DAS DISPOSICOES CONTIDAS NA RESOLUCAO 1692, DE 18/03/90, E NAS CIRCULARES 1636, DE 29/03/90, E 1637, DE 23/03/90 - LINHA ESPECIAL DE CREDITO A INSTITUICOES FINANCEIRAS COM CARTEIRA COMERCIAL, DESTINADA A FINANCIAR RECURSOS DAS FOLHAS DEPAGAMENTO - REVOGACAO DO ITEM VIII DO ARTIGO 1 DAS MENCIONADAS CIRCULARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.643
 

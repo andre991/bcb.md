@@ -1,15 +1,20 @@
 ---
-id: "resolucao-682"
+id: "bcb:resolucao:682"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "682"
 titulo: "Resolução Nº 682"
-data_publicacao: "1981-01-28"
+data: "1981-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "SUCO DE LARANJA - LIBERALIZACAO, FIXACAO DE PRECOS MINIMOS E ELEVACAO DA ALIQUOTA DO IMPOSTO - SUBSTITUI RELACAO ANEXA A RESOLUCAO 675, DE 22/01/81, ALEM DE REVOGA-LA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=682"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-01-28"
 ementa: "SUCO DE LARANJA - LIBERALIZACAO, FIXACAO DE PRECOS MINIMOS E ELEVACAO DA ALIQUOTA DO IMPOSTO - SUBSTITUI RELACAO ANEXA A RESOLUCAO 675, DE 22/01/81, ALEM DE REVOGA-LA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=682"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 682
 

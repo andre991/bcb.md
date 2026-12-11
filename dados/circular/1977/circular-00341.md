@@ -1,15 +1,20 @@
 ---
-id: "circular-341"
+id: "bcb:circular:341"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "341"
 titulo: "Circular Nº 341"
-data_publicacao: "1977-03-29"
+data: "1977-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DO ALCOOL - PROALCOOL. PENALIDADES PARA INFRATORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=341"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-03-29"
 ementa: "PROGRAMA NACIONAL DO ALCOOL - PROALCOOL. PENALIDADES PARA INFRATORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=341"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 341
 

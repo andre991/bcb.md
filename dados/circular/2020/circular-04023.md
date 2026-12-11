@@ -1,15 +1,20 @@
 ---
-id: "circular-4023"
+id: "bcb:circular:4023"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4023"
 titulo: "Circular N° 4.023"
-data_publicacao: "2020-06-03"
+data: "2020-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.929, de 13 de fevereiro de 2019, que altera e consolida as normas relativas à apuração da base de cálculo e ao recolhimento das contribuições das instituições associadas ao Fundo Garantidor de Créditos (FGC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4023"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-03"
 ementa: "Altera a Circular nº 3.929, de 13 de fevereiro de 2019, que altera e consolida as normas relativas à apuração da base de cálculo e ao recolhimento das contribuições das instituições associadas ao Fundo Garantidor de Créditos (FGC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4023"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.023
 

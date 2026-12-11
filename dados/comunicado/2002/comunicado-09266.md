@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9266"
+id: "bcb:comunicado:9266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9266"
 titulo: "COMUNICADO N. 009266"
-data_publicacao: "2002-02-19"
+data: "2002-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco BNL do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-19"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco BNL do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009266
 

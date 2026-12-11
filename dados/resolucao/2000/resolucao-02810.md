@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2810"
+id: "bcb:resolucao:2810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2810"
 titulo: "Resolução Nº 2.810"
-data_publicacao: "2000-12-28"
+data: "2000-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos das entidades fechadas de previdência privada em fundos de investimento ou por meio de carteiras administradas de títulos e valores mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-28"
 ementa: "Dispõe sobre a aplicação de recursos das entidades fechadas de previdência privada em fundos de investimento ou por meio de carteiras administradas de títulos e valores mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.810
 

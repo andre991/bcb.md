@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1367"
+id: "bcb:resolucao:1367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1367"
 titulo: "Resolução Nº 1.367"
-data_publicacao: "1987-07-30"
+data: "1987-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE APOIO AO PEQUENO PRODUTOR RURAL (PAPP) - FIXACAO DA TAXA DE JUROS DE 3% - ESTABELECIMENTO DA ATUALIZACAO MONETARIA CORRESPONDENTE A VARIACAO NOMINAL DAS OBRIGACOES DO TESOURO NACIONAL PARA AS OPERACOES DE CREDITO RURAL - FIXACAO DOS LIMITES DE FINANCIAMENTO - DA OUTRAS PROVIDENCIAS - REVOGACAO DA RESOLUCAO 1329, DE 02/06/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-30"
 ementa: "PROGRAMA DE APOIO AO PEQUENO PRODUTOR RURAL (PAPP) - FIXACAO DA TAXA DE JUROS DE 3% - ESTABELECIMENTO DA ATUALIZACAO MONETARIA CORRESPONDENTE A VARIACAO NOMINAL DAS OBRIGACOES DO TESOURO NACIONAL PARA AS OPERACOES DE CREDITO RURAL - FIXACAO DOS LIMITES DE FINANCIAMENTO - DA OUTRAS PROVIDENCIAS - REVOGACAO DA RESOLUCAO 1329, DE 02/06/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.367
 

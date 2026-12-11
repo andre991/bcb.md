@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1188"
+id: "bcb:ato-do-presidente:1188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1188"
 titulo: "ATO-PRESI N. 001188"
-data_publicacao: "2011-04-28"
+data: "2011-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensão, a intervenção na Morada Informática e Serviços Técnicos Ltda. (CNPJ 27.839.869/0001-80), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-28"
 ementa: "I - decretar, por extensão, a intervenção na Morada Informática e Serviços Técnicos Ltda. (CNPJ 27.839.869/0001-80), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001188
 

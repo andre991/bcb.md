@@ -1,15 +1,20 @@
 ---
-id: "circular-3680"
+id: "bcb:circular:3680"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3680"
 titulo: "Circular Nº 3.680"
-data_publicacao: "2013-11-04"
+data: "2013-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a conta de pagamento utilizada pelas instituições de pagamento para registros de transações de pagamento de usuários finais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3680"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-04"
 ementa: "Dispõe sobre a conta de pagamento utilizada pelas instituições de pagamento para registros de transações de pagamento de usuários finais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3680"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.680
 

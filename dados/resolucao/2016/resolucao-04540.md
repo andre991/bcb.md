@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4540"
+id: "bcb:resolucao:4540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4540"
 titulo: "Resolução N° 4.540"
-data_publicacao: "2016-11-24"
+data: "2016-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação dos arts. 1º, 6º e 7º da Resolução nº 3.284, de 25 de maio de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-24"
 ementa: "Altera a redação dos arts. 1º, 6º e 7º da Resolução nº 3.284, de 25 de maio de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.540
 

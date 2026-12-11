@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28286"
+id: "bcb:comunicado:28286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28286"
 titulo: "Comunicado Nº 28.286"
-data_publicacao: "2015-08-11"
+data: "2015-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Finansinos S/A - Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Finansinos S/A - Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.286
 

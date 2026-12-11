@@ -1,15 +1,20 @@
 ---
-id: "circular-3034"
+id: "bcb:circular:3034"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3034"
 titulo: "Circular Nº 3.034"
-data_publicacao: "2001-05-11"
+data: "2001-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a obrigatoriedade de elaboração e remessa do documento Estatísticas Bancárias Internacionais - EBI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3034"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-11"
 ementa: "Estabelece a obrigatoriedade de elaboração e remessa do documento Estatísticas Bancárias Internacionais - EBI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3034"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.034
 

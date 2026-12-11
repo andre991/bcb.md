@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2618"
+id: "bcb:carta-circular:2618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2618"
 titulo: "Carta Circular Nº 2.618"
-data_publicacao: "1996-02-13"
+data: "1996-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e elimina, do COSIF, titulo e subtitulos contabeis, face a constituicao do Fundo Garantidor de Creditos - FGC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-13"
 ementa: "Cria e elimina, do COSIF, titulo e subtitulos contabeis, face a constituicao do Fundo Garantidor de Creditos - FGC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.618
 

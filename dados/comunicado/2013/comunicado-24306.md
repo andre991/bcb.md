@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24306"
+id: "bcb:comunicado:24306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24306"
 titulo: "Comunicado Nº 24.306"
-data_publicacao: "2013-08-09"
+data: "2013-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Catálogo de Serviços do SFN e do Dicionário de Domínios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-09"
 ementa: "Comunica publicação de nova versão do Catálogo de Serviços do SFN e do Dicionário de Domínios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.306
 

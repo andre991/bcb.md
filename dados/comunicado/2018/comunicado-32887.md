@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32887"
+id: "bcb:comunicado:32887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32887"
 titulo: "Comunicado N° 32.887"
-data_publicacao: "2018-12-13"
+data: "2018-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Tática S.A. Distribuidora de Títulos e Valores Mobiliários, em consonância com o disposto no artigo 21, §1º, inciso I, do Regulamento Anexo I à Resolução nº 4.122, de 2 de agosto de 2012, pelos motivos constantes nos incisos I e II do referido artigo 21. PE 145435."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-13"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Tática S.A. Distribuidora de Títulos e Valores Mobiliários, em consonância com o disposto no artigo 21, §1º, inciso I, do Regulamento Anexo I à Resolução nº 4.122, de 2 de agosto de 2012, pelos motivos constantes nos incisos I e II do referido artigo 21. PE 145435."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.887
 

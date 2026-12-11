@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3942"
+id: "bcb:comunicado:3942"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3942"
 titulo: "COMUNICADO N. 003942"
-data_publicacao: "1994-06-03"
+data: "1994-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O INDICE DE REMUNERACAO MEDIA DE QUE TRATA A RESOLUCAO N. 2.075, DE 26.05.94, RELATIVO AO DIA 03.06.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3942"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-03"
 ementa: "DIVULGA O INDICE DE REMUNERACAO MEDIA DE QUE TRATA A RESOLUCAO N. 2.075, DE 26.05.94, RELATIVO AO DIA 03.06.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3942"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003942
 

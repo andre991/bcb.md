@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19768"
+id: "bcb:comunicado:19768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19768"
 titulo: "COMUNICADO N. 019768"
-data_publicacao: "2010-05-31"
+data: "2010-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Crédito de Minas Gerais Ltda. - SICOOB CENTRAL CREDIMINAS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-31"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Crédito de Minas Gerais Ltda. - SICOOB CENTRAL CREDIMINAS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019768
 

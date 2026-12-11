@@ -1,15 +1,20 @@
 ---
-id: "circular-488"
+id: "bcb:circular:488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "488"
 titulo: "Circular Nº 488"
-data_publicacao: "1979-12-26"
+data: "1979-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ALTERACAO DE NORMAS DO CREDITO RURAL, RELATIVO AO CUSTEIO INTEGRAL E SINGULAR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-26"
 ementa: "CREDITO RURAL - ALTERACAO DE NORMAS DO CREDITO RURAL, RELATIVO AO CUSTEIO INTEGRAL E SINGULAR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 488
 

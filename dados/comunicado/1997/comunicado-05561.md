@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5561"
+id: "bcb:comunicado:5561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5561"
 titulo: "COMUNICADO N. 005561"
-data_publicacao: "1997-03-18"
+data: "1997-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Finan- ceiras e Bolsas de Valores a de- cretacao da liquidacao extrajudi- cial da QUINAN ADMINISTRADORA DE CONSORCIOS LTDA., a nomeacao do respectivo liquidante e a inci- dencia de indisponibilidade sobre o s bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-18"
 ementa: "Comunica as Instituicoes Finan- ceiras e Bolsas de Valores a de- cretacao da liquidacao extrajudi- cial da QUINAN ADMINISTRADORA DE CONSORCIOS LTDA., a nomeacao do respectivo liquidante e a inci- dencia de indisponibilidade sobre o s bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005561
 

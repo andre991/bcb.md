@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-697"
+id: "bcb:ato-do-presidente:697"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "697"
 titulo: "ATO-PRESI N. 000697"
-data_publicacao: "1997-06-19"
+data: "1997-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOSE ALBERTO VEIGA DE ALENCAR das funcoes de liquidante das empresas BIG S.A. - BANCO IR- MAOS GUIMARAES (CGC n. 62.199.039/0001-37), IRMAOS GUIMARAES - CORRE- TORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 59.312.306/0001-26), LOJICRED ADMINISTRACAO E PARTICIPACAO LTDA. (CGC n. 62.132.162/0001-30), LOJICRED CORRETORA DE CAMBIO E TITULOS S.A. (CGC n. 61.957.254/0001-97), LOJICRED DISTRIBUIDORA DE TITULOS E VA- LORES MOBILIARIOS S.A. (CGC n. 43.652.882/0001-82), LOJICRED FINAN- CEIRA S.A. - CREDITO, FINANCIAMENTO E INVESTIMENTO (CGC n. 61.5 33.600/0001-00) e LOJICRED SERVICOS LTDA. (CGC n. 52.167.566/0001-06), todas em liquidacao extrajudicial, com sede em Sao Paulo;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=697"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-19"
 ementa: "I - dispensar o Sr. JOSE ALBERTO VEIGA DE ALENCAR das funcoes de liquidante das empresas BIG S.A. - BANCO IR- MAOS GUIMARAES (CGC n. 62.199.039/0001-37), IRMAOS GUIMARAES - CORRE- TORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 59.312.306/0001-26), LOJICRED ADMINISTRACAO E PARTICIPACAO LTDA. (CGC n. 62.132.162/0001-30), LOJICRED CORRETORA DE CAMBIO E TITULOS S.A. (CGC n. 61.957.254/0001-97), LOJICRED DISTRIBUIDORA DE TITULOS E VA- LORES MOBILIARIOS S.A. (CGC n. 43.652.882/0001-82), LOJICRED FINAN- CEIRA S.A. - CREDITO, FINANCIAMENTO E INVESTIMENTO (CGC n. 61.5 33.600/0001-00) e LOJICRED SERVICOS LTDA. (CGC n. 52.167.566/0001-06), todas em liquidacao extrajudicial, com sede em Sao Paulo;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=697"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000697
 

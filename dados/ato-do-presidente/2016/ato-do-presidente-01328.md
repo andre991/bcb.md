@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1328"
+id: "bcb:ato-do-presidente:1328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1328"
 titulo: "Ato do Presidente N° 1.328"
-data_publicacao: "2016-10-14"
+data: "2016-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Cooperativa de Crédito Rural do Vale do Paraíba Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-14"
 ementa: "Declara cessada a liquidação extrajudicial da Cooperativa de Crédito Rural do Vale do Paraíba Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.328
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35658"
+id: "bcb:comunicado:35658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35658"
 titulo: "Comunicado N° 35.658"
-data_publicacao: "2020-05-11"
+data: "2020-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-11"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.658
 

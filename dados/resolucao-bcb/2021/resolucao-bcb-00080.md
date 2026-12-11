@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-80"
+id: "bcb:resolucao-bcb:80"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "80"
 titulo: "Resolução BCB N° 80"
-data_publicacao: "2021-03-25"
+data: "2021-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a constituição e o funcionamento das instituições de pagamento, estabelece os parâmetros para ingressar com pedidos de autorização de funcionamento por parte dessas instituições e dispõe sobre a prestação de serviços de pagamento por outras instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=80"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-25"
 ementa: "Disciplina a constituição e o funcionamento das instituições de pagamento, estabelece os parâmetros para ingressar com pedidos de autorização de funcionamento por parte dessas instituições e dispõe sobre a prestação de serviços de pagamento por outras instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=80"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 80
 

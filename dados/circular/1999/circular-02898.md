@@ -1,15 +1,20 @@
 ---
-id: "circular-2898"
+id: "bcb:circular:2898"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2898"
 titulo: "Circular Nº 2.898"
-data_publicacao: "1999-06-23"
+data: "1999-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento que rege o pagamento das importações brasileiras a aprazo de até 360 dias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2898"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-23"
 ementa: "Altera o regulamento que rege o pagamento das importações brasileiras a aprazo de até 360 dias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2898"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.898
 

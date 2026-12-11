@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12348"
+id: "bcb:comunicado:12348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12348"
 titulo: "COMUNICADO N. 012348"
-data_publicacao: "2004-07-16"
+data: "2004-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Lira S.A. Corretora de Câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Lira S.A. Corretora de Câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012348
 

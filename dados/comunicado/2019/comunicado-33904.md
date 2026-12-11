@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33904"
+id: "bcb:comunicado:33904"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33904"
 titulo: "Comunicado N° 33.904"
-data_publicacao: "2019-07-25"
+data: "2019-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga às instituições participantes do sistema Bacen Jud 2.0 novo calendário da homologação da versão 1.10 do \"Leiaute dos arquivos trocados com as instituições participantes\", além de nova data de implantação em produção."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33904"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-25"
 ementa: "Divulga às instituições participantes do sistema Bacen Jud 2.0 novo calendário da homologação da versão 1.10 do \"Leiaute dos arquivos trocados com as instituições participantes\", além de nova data de implantação em produção."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33904"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.904
 

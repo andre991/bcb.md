@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2971"
+id: "bcb:carta-circular:2971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2971"
 titulo: "Carta Circular Nº 2.971"
-data_publicacao: "2001-08-16"
+data: "2001-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera denominação e função de título contábil no Cosif para registro de depósitos de ações de consignação em pagamento extrajudiciais e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-16"
 ementa: "Altera denominação e função de título contábil no Cosif para registro de depósitos de ações de consignação em pagamento extrajudiciais e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.971
 

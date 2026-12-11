@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3646"
+id: "bcb:carta-circular:3646"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3646"
 titulo: "Carta Circular Nº 3.646"
-data_publicacao: "2014-03-28"
+data: "2014-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a sistemática de substituição de documentos do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif), de que trata a Circular nº 3.510, de 26 de outubro de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3646"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-28"
 ementa: "Altera a sistemática de substituição de documentos do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif), de que trata a Circular nº 3.510, de 26 de outubro de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3646"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.646
 

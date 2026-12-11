@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26547"
+id: "bcb:comunicado:26547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26547"
 titulo: "Comunicado Nº 26.547"
-data_publicacao: "2014-10-06"
+data: "2014-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários decisão judicial que determina o cancelamento da indisponibilidade de bens da pessoa que especifica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-06"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários decisão judicial que determina o cancelamento da indisponibilidade de bens da pessoa que especifica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.547
 

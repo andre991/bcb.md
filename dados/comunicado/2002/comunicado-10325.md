@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10325"
+id: "bcb:comunicado:10325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10325"
 titulo: "COMUNICADO N. 010325"
-data_publicacao: "2002-10-25"
+data: "2002-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para informação de créditos passíveis de renegociação referentes a exportações brasileiras para a República Argentina."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-25"
 ementa: "Divulga procedimentos para informação de créditos passíveis de renegociação referentes a exportações brasileiras para a República Argentina."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010325
 

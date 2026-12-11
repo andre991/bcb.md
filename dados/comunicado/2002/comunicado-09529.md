@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9529"
+id: "bcb:comunicado:9529"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9529"
 titulo: "COMUNICADO N. 009529"
-data_publicacao: "2002-05-17"
+data: "2002-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Consorvale Realizacoes _ Administradora de Consorcios S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9529"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-17"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Consorvale Realizacoes _ Administradora de Consorcios S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9529"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009529
 

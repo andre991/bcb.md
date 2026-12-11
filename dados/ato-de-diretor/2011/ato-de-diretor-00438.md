@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-438"
+id: "bcb:ato-de-diretor:438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "438"
 titulo: "ATO-DE-DIRETOR N. 000438"
-data_publicacao: "2011-11-21"
+data: "2011-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica dispensado o servidor Roberto Serrão Cezar Filho, matrícula 8.686.687-7, da função de secretário da Comissão de Inquérito instaurada nas empresas OBOÉ CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A., OBOÉ DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., OBOÉ TECNOLOGIA E SERVIÇOS FINANCEIROS S.A. e CIA. INVESTIMENTO OBOÉ, todas sob intervenção, com sede em Fortaleza (CE), para a qual foi nomeado pelo Ato de Diretor nº 432, de 28.9.2011, publicado no Diário Oficial da União de 29.9.2011, seção 2, página 37."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-21"
 ementa: "Art. 1º Fica dispensado o servidor Roberto Serrão Cezar Filho, matrícula 8.686.687-7, da função de secretário da Comissão de Inquérito instaurada nas empresas OBOÉ CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A., OBOÉ DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., OBOÉ TECNOLOGIA E SERVIÇOS FINANCEIROS S.A. e CIA. INVESTIMENTO OBOÉ, todas sob intervenção, com sede em Fortaleza (CE), para a qual foi nomeado pelo Ato de Diretor nº 432, de 28.9.2011, publicado no Diário Oficial da União de 29.9.2011, seção 2, página 37."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000438
 

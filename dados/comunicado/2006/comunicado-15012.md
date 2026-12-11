@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15012"
+id: "bcb:comunicado:15012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15012"
 titulo: "COMUNICADO N. 015012"
-data_publicacao: "2006-11-01"
+data: "2006-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial do Consórcio Nacional Cidadela Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e/ou ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-01"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial do Consórcio Nacional Cidadela Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e/ou ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015012
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-117"
+id: "bcb:ato-do-presidente:117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "117"
 titulo: "ATO-PRESI N. 000117"
-data_publicacao: "1994-11-09"
+data: "1994-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 02.07.92, publicado no Diario Oficial da Uniao de 03.07.92, a SPREAD DISTRIBUIDORA DE TI- TULOS E VALORES MOBILIARIOS LTDA, com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-09"
 ementa: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 02.07.92, publicado no Diario Oficial da Uniao de 03.07.92, a SPREAD DISTRIBUIDORA DE TI- TULOS E VALORES MOBILIARIOS LTDA, com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000117
 

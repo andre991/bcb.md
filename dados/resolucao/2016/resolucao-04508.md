@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4508"
+id: "bcb:resolucao:4508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4508"
 titulo: "Resolução N° 4.508"
-data_publicacao: "2016-07-28"
+data: "2016-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de operações de crédito rural relacionadas à cultura da soja em município do estado do Rio Grande do Sul onde tenha sido decretada situação de emergência ou estado de calamidade pública."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-28"
 ementa: "Autoriza a renegociação de operações de crédito rural relacionadas à cultura da soja em município do estado do Rio Grande do Sul onde tenha sido decretada situação de emergência ou estado de calamidade pública."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.508
 

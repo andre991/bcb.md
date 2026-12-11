@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44648"
+id: "bcb:comunicado:44648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44648"
 titulo: "Comunicado N° 44.648"
-data_publicacao: "2026-02-02"
+data: "2026-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-02"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.648
 

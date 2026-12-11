@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1120"
+id: "bcb:ato-do-presidente:1120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1120"
 titulo: "ATO-PRESI N. 001120"
-data_publicacao: "2006-09-12"
+data: "2006-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "I) declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 935, de 02.08.2001, publicado no Diário Oficial da União de 08.08.2001, a MASTER ADMINISTRADORA DE CONSÓRCIO S/C LTDA. (CNPJ 55.049.043/0001-53) com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-12"
 ementa: "I) declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 935, de 02.08.2001, publicado no Diário Oficial da União de 08.08.2001, a MASTER ADMINISTRADORA DE CONSÓRCIO S/C LTDA. (CNPJ 55.049.043/0001-53) com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001120
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1088"
+id: "bcb:circular:1088"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1088"
 titulo: "Circular Nº 1.088"
-data_publicacao: "1986-11-06"
+data: "1986-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "DEMONSTRACOES FINANCEIRAS - DETERMINA QUE, NAS DEMONSTRACOES FINANCEIRAS DESTINADAS A PUBLICACAO OBRIGATORIA OU FACULTATIVA, DEVERAO AS INSTITUICOES DA AREA DE MERCADO DE CAPITAIS SEGREGAR OS VALORES REPRESENTADOS DE DIREITOS E OBRIGACOES SEGUNDO O GRAU DE LIQUIDEZ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1088"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-06"
 ementa: "DEMONSTRACOES FINANCEIRAS - DETERMINA QUE, NAS DEMONSTRACOES FINANCEIRAS DESTINADAS A PUBLICACAO OBRIGATORIA OU FACULTATIVA, DEVERAO AS INSTITUICOES DA AREA DE MERCADO DE CAPITAIS SEGREGAR OS VALORES REPRESENTADOS DE DIREITOS E OBRIGACOES SEGUNDO O GRAU DE LIQUIDEZ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1088"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.088
 

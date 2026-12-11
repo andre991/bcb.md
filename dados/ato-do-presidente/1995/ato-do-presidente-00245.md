@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-245"
+id: "bcb:ato-do-presidente:245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "245"
 titulo: "ATO-PRESI N. 000245"
-data_publicacao: "1995-03-17"
+data: "1995-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ODACIR PEREIRA DA SILVA das funcoes de liquidante da DANDAUTO ADMINISTRADORA DE CONSORCIOS S/C LTDA. - Em Liquidacao Extrajudicial, com sede em Cianorte (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-17"
 ementa: "I - dispensar o Sr. ODACIR PEREIRA DA SILVA das funcoes de liquidante da DANDAUTO ADMINISTRADORA DE CONSORCIOS S/C LTDA. - Em Liquidacao Extrajudicial, com sede em Cianorte (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000245
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-517"
+id: "bcb:circular:517"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "517"
 titulo: "Circular Nº 517"
-data_publicacao: "1980-04-01"
+data: "1980-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "RECURSOS OBRIGATORIOS - MCR 18 - REGIONALIZACAO DAS APLICACOES - CRITERIOS PARA DIVISAO DO TERRITORIO NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=517"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-04-01"
 ementa: "RECURSOS OBRIGATORIOS - MCR 18 - REGIONALIZACAO DAS APLICACOES - CRITERIOS PARA DIVISAO DO TERRITORIO NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=517"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 517
 

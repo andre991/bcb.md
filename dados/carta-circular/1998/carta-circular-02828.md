@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2828"
+id: "bcb:carta-circular:2828"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2828"
 titulo: "Carta Circular Nº 2.828"
-data_publicacao: "1998-12-16"
+data: "1998-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca do deposito voluntario remunerado no Banco Central do Brasil, de que trata a Circular n. 2.851, de 02.12.98."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2828"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-16"
 ementa: "Esclarece acerca do deposito voluntario remunerado no Banco Central do Brasil, de que trata a Circular n. 2.851, de 02.12.98."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2828"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.828
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12250"
+id: "bcb:comunicado:12250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12250"
 titulo: "COMUNICADO N. 012250"
-data_publicacao: "2004-06-15"
+data: "2004-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores do Norte de Minas Ltda - Sicoob Credinosso"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores do Norte de Minas Ltda - Sicoob Credinosso"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012250
 

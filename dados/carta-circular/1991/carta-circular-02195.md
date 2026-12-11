@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2195"
+id: "bcb:carta-circular:2195"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2195"
 titulo: "Carta Circular Nº 2.195"
-data_publicacao: "1991-08-08"
+data: "1991-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE OS CREDITOS A SEREM CONSIDERADOS NA APURACAO DOS SALDOS EM 15.08.91 E A UTILIZACAO DE CARTAO MAGNETICO PARA AS FINALIDADES DE APLICACAO DE QUE TRATA A CIRCULAR N. 2.001, DE 06.08.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2195"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-08"
 ementa: "ESCLARECE SOBRE OS CREDITOS A SEREM CONSIDERADOS NA APURACAO DOS SALDOS EM 15.08.91 E A UTILIZACAO DE CARTAO MAGNETICO PARA AS FINALIDADES DE APLICACAO DE QUE TRATA A CIRCULAR N. 2.001, DE 06.08.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2195"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.195
 

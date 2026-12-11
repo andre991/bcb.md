@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1808"
+id: "bcb:resolucao:1808"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1808"
 titulo: "Resolução Nº 1.808"
-data_publicacao: "1991-02-27"
+data: "1991-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA ÀS ENTIDADES FECHADAS DE PREVIDÊNCIA PRIVADA A UTILIZAÇÃO DE OBRIGAÇÕES DO FUNDO NACIONAL DE DESENVOLVIMENTO PARA FINS DE AQUISIÇÃO DE AÇÕES DE EMPRESAS QUE VIEREM A SER DESESTATIZADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1808"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-27"
 ementa: "FACULTA ÀS ENTIDADES FECHADAS DE PREVIDÊNCIA PRIVADA A UTILIZAÇÃO DE OBRIGAÇÕES DO FUNDO NACIONAL DE DESENVOLVIMENTO PARA FINS DE AQUISIÇÃO DE AÇÕES DE EMPRESAS QUE VIEREM A SER DESESTATIZADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1808"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.808
 

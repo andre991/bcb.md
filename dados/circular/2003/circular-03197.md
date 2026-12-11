@@ -1,15 +1,20 @@
 ---
-id: "circular-3197"
+id: "bcb:circular:3197"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3197"
 titulo: "Circular Nº 3.197"
-data_publicacao: "2003-07-31"
+data: "2003-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a realização de depósitos interfinanceiros vinculados a operações de microfinanças, de que trata a Resolução 3.109, de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3197"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-31"
 ementa: "Dispõe sobre a realização de depósitos interfinanceiros vinculados a operações de microfinanças, de que trata a Resolução 3.109, de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3197"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.197
 

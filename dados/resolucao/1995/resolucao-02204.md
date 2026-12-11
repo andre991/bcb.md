@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2204"
+id: "bcb:resolucao:2204"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2204"
 titulo: "Resolução Nº 2.204"
-data_publicacao: "1995-10-13"
+data: "1995-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a Companhia Nacional de Abastecimento (CONAB) a implementar operação especial de compras de soja para entrega futura (safra 1995/96), via Cédulas de Produto Rural (CPR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2204"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-13"
 ementa: "Autoriza a Companhia Nacional de Abastecimento (CONAB) a implementar operação especial de compras de soja para entrega futura (safra 1995/96), via Cédulas de Produto Rural (CPR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2204"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.204
 

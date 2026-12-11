@@ -1,15 +1,20 @@
 ---
-id: "resolucao-5"
+id: "bcb:resolucao:5"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "5"
 titulo: "Resolução Nº 5"
-data_publicacao: "1965-08-26"
+data: "1965-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "LIBERACAO DE PARCELAS DO DEPOSITO COMPULSORIO DE OPERACOES DE FINANCIAMENTO RURAL EM OPERACOES DE CREDITO BANCARIO REFERENTES A DESCONTO - CAUCAO DE DUPLICATAS REPRESENTATIVAS DE VENDAS A PRODUTOR RURAL - AQUISICAO DE BONUS AGRICOLA EM VALORES EQUIVALENTES AOS QUE HAJAM SIDO EFETIVAMENTE APLICADOS EM CADA UMA DAS OPERACOES - REVOGACAO DAS INSTRUCOES SUMOC 247 E 273."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=5"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-08-26"
 ementa: "LIBERACAO DE PARCELAS DO DEPOSITO COMPULSORIO DE OPERACOES DE FINANCIAMENTO RURAL EM OPERACOES DE CREDITO BANCARIO REFERENTES A DESCONTO - CAUCAO DE DUPLICATAS REPRESENTATIVAS DE VENDAS A PRODUTOR RURAL - AQUISICAO DE BONUS AGRICOLA EM VALORES EQUIVALENTES AOS QUE HAJAM SIDO EFETIVAMENTE APLICADOS EM CADA UMA DAS OPERACOES - REVOGACAO DAS INSTRUCOES SUMOC 247 E 273."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=5"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 5
 

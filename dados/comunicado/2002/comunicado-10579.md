@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10579"
+id: "bcb:comunicado:10579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10579"
 titulo: "COMUNICADO N. 010579"
-data_publicacao: "2002-12-27"
+data: "2002-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-27"
 ementa: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010579
 

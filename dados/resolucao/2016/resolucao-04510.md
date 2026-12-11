@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4510"
+id: "bcb:resolucao:4510"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4510"
 titulo: "Resolução N° 4.510"
-data_publicacao: "2016-07-28"
+data: "2016-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas do Programa de Garantia da Atividade Agropecuária (Proagro) de que trata o Capítulo 16 do Manual de Crédito Rural (MCR), referentes à documentação para enquadramento no programa e para solicitação de cobertura, à cobertura de cultivos irrigados e de lavouras de base agroecológica ou orgânica, ao cálculo da parcela de garantia de renda mínima e à base de cálculo de cobertura do programa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4510"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-28"
 ementa: "Altera normas do Programa de Garantia da Atividade Agropecuária (Proagro) de que trata o Capítulo 16 do Manual de Crédito Rural (MCR), referentes à documentação para enquadramento no programa e para solicitação de cobertura, à cobertura de cultivos irrigados e de lavouras de base agroecológica ou orgânica, ao cálculo da parcela de garantia de renda mínima e à base de cálculo de cobertura do programa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4510"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.510
 

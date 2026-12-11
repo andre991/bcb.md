@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31508"
+id: "bcb:comunicado:31508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31508"
 titulo: "Comunicado N° 31.508"
-data_publicacao: "2017-12-22"
+data: "2017-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 22 de janeiro de 2018, a autorização para operar no mercado de câmbio detida pela Safira Turismo e Câmbio Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-22"
 ementa: "Divulga que, em 22 de janeiro de 2018, a autorização para operar no mercado de câmbio detida pela Safira Turismo e Câmbio Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.508
 

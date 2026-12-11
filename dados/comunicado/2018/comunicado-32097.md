@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32097"
+id: "bcb:comunicado:32097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32097"
 titulo: "Comunicado N° 32.097"
-data_publicacao: "2018-05-28"
+data: "2018-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Creditas Sociedade de Crédito Direto S.A."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Creditas Sociedade de Crédito Direto S.A."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.097
 

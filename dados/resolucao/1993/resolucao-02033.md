@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2033"
+id: "bcb:resolucao:2033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2033"
 titulo: "Resolução Nº 2.033"
-data_publicacao: "1993-12-09"
+data: "1993-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o parcelamento de resíduos de saldos devedores de operações incluídas no Programa de Refinanciamento instituído pela Lei nº 8.727, de 05.11.93 Resolução nº 2.008, de 28.07.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-09"
 ementa: "Autoriza o parcelamento de resíduos de saldos devedores de operações incluídas no Programa de Refinanciamento instituído pela Lei nº 8.727, de 05.11.93 Resolução nº 2.008, de 28.07.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.033
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-413"
+id: "bcb:instrucao-normativa-bcb:413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "413"
 titulo: "Instrução Normativa BCB N° 413"
-data_publicacao: "2023-10-05"
+data: "2023-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 85, de 10 de março de 2021, que estabelece os procedimentos para a remessa das informações relativas às apurações de limites e padrões regulamentares de que trata o art. 3º da Resolução BCB nº 69, de 10 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-05"
 ementa: "Altera a Instrução Normativa BCB nº 85, de 10 de março de 2021, que estabelece os procedimentos para a remessa das informações relativas às apurações de limites e padrões regulamentares de que trata o art. 3º da Resolução BCB nº 69, de 10 de fevereiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 413
 

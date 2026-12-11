@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2499"
+id: "bcb:resolucao:2499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2499"
 titulo: "Resolução Nº 2.499"
-data_publicacao: "1998-05-28"
+data: "1998-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-28"
 ementa: "Altera o direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.499
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33499"
+id: "bcb:comunicado:33499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33499"
 titulo: "Comunicado N° 33.499"
-data_publicacao: "2019-05-03"
+data: "2019-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1 e 2 de maio de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-03"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1 e 2 de maio de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.499
 

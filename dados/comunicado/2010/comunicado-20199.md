@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20199"
+id: "bcb:comunicado:20199"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20199"
 titulo: "COMUNICADO N. 020199"
-data_publicacao: "2010-10-05"
+data: "2010-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde de Rio Claro Ltda. - Unicred Rio Claro, em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20199"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-05"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde de Rio Claro Ltda. - Unicred Rio Claro, em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20199"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020199
 

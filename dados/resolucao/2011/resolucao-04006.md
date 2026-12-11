@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4006"
+id: "bcb:resolucao:4006"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4006"
 titulo: "Resolução Nº 4.006"
-data_publicacao: "2011-08-25"
+data: "2011-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as condições para apresentação da documentação comprobatória de regularidade fundiária, de que trata o Manual de Crédito Rural - MCR 2-1-18."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4006"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-25"
 ementa: "Altera as condições para apresentação da documentação comprobatória de regularidade fundiária, de que trata o Manual de Crédito Rural - MCR 2-1-18."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4006"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.006
 

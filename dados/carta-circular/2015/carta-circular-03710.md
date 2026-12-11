@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3710"
+id: "bcb:carta-circular:3710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3710"
 titulo: "Carta Circular Nº 3.710"
-data_publicacao: "2015-06-08"
+data: "2015-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre procedimentos para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança, de que trata a Resolução nº 3.932, de 16 de dezembro de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-08"
 ementa: "Esclarece sobre procedimentos para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança, de que trata a Resolução nº 3.932, de 16 de dezembro de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.710
 

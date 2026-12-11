@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2132"
+id: "bcb:carta-circular:2132"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2132"
 titulo: "Carta Circular Nº 2.132"
-data_publicacao: "1990-12-27"
+data: "1990-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera título contábil no COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2132"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-27"
 ementa: "Altera título contábil no COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2132"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.132
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21139"
+id: "bcb:comunicado:21139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21139"
 titulo: "COMUNICADO N. 021139"
-data_publicacao: "2011-06-03"
+data: "2011-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão da Região Leste da Bacia do Rio Doce Ltda. - Sicoob Credileste."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-03"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão da Região Leste da Bacia do Rio Doce Ltda. - Sicoob Credileste."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021139
 

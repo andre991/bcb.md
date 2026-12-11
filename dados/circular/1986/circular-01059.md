@@ -1,15 +1,20 @@
 ---
-id: "circular-1059"
+id: "bcb:circular:1059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1059"
 titulo: "Circular Nº 1.059"
-data_publicacao: "1986-08-21"
+data: "1986-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 1147, DE 26/06/86 - MINUTA DE CIRCULAR ESTABELECENDO NORMAS COMPLEMENTARES AS DAQUELA RESOLUCAO, DISPENSANDO TRATAMENTO ESPECIAL AS OPERACOES DA FINAME E AOS FINANCIAMENTOS AS PESSOAS JURIDICAS, BEM COMO EXCLUINDO DA RESTRICAO IMPOSTA PELO ITEM V DO CITADO NORMATIVO AS OPERACOES AMPARADAS EM REGULAMENTOS DE PROGRAMAS PREVISTOS NO MCA E NO MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-08-21"
 ementa: "RESOLUCAO 1147, DE 26/06/86 - MINUTA DE CIRCULAR ESTABELECENDO NORMAS COMPLEMENTARES AS DAQUELA RESOLUCAO, DISPENSANDO TRATAMENTO ESPECIAL AS OPERACOES DA FINAME E AOS FINANCIAMENTOS AS PESSOAS JURIDICAS, BEM COMO EXCLUINDO DA RESTRICAO IMPOSTA PELO ITEM V DO CITADO NORMATIVO AS OPERACOES AMPARADAS EM REGULAMENTOS DE PROGRAMAS PREVISTOS NO MCA E NO MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.059
 

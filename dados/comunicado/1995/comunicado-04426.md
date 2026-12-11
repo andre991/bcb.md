@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4426"
+id: "bcb:comunicado:4426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4426"
 titulo: "COMUNICADO N. 004426"
-data_publicacao: "1995-01-27"
+data: "1995-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica suspensao de impedimento para a pratica de operacoes de credito rural e agroindustrial - Determinacao judi- cial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-27"
 ementa: "Comunica suspensao de impedimento para a pratica de operacoes de credito rural e agroindustrial - Determinacao judi- cial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004426
 

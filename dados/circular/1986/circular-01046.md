@@ -1,15 +1,20 @@
 ---
-id: "circular-1046"
+id: "bcb:circular:1046"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1046"
 titulo: "Circular Nº 1.046"
-data_publicacao: "1986-07-09"
+data: "1986-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "LETRAS DO BANCO CENTRAL (LBC) - TITULOS DE CREDITO - MINUTA DE CIRCULAR ESTABELECENDO QUE TAIS TITULOS NAO INTEGRAM A CATEGORIA PARA EFEITO DO RECOLHIMENTO COMPULSORIO DOS BANCOS COMERCIAIS, DO ENCAIXE OBRIGATORIO DAS CAIXAS ECONOMICAS E DO DIRECIONAMENTO COMPULSORIO DAS APLICACOES DAS RESERVAS DAS SOCIEDADES SEGURADORAS E DAS ENTIDADES DE PREVIDENCIA PRIVADA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1046"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-09"
 ementa: "LETRAS DO BANCO CENTRAL (LBC) - TITULOS DE CREDITO - MINUTA DE CIRCULAR ESTABELECENDO QUE TAIS TITULOS NAO INTEGRAM A CATEGORIA PARA EFEITO DO RECOLHIMENTO COMPULSORIO DOS BANCOS COMERCIAIS, DO ENCAIXE OBRIGATORIO DAS CAIXAS ECONOMICAS E DO DIRECIONAMENTO COMPULSORIO DAS APLICACOES DAS RESERVAS DAS SOCIEDADES SEGURADORAS E DAS ENTIDADES DE PREVIDENCIA PRIVADA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1046"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.046
 

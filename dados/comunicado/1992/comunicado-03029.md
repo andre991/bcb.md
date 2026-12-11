@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3029"
+id: "bcb:comunicado:3029"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3029"
 titulo: "COMUNICADO N. 003029"
-data_publicacao: "1992-10-02"
+data: "1992-10-02"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3029"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-02"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3029"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003029
 

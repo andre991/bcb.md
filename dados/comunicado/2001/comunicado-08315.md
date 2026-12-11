@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8315"
+id: "bcb:comunicado:8315"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8315"
 titulo: "COMUNICADO N. 008315"
-data_publicacao: "2001-03-28"
+data: "2001-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liqui- dacao extrajudicial da empresa Adcom Ad- ministradora de Consorcio Manata Martins Ltda., a nomeacao do respectivo liqui- dante e a incidencia de indisponibilida- de sobre os bens do controlador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8315"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-28"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liqui- dacao extrajudicial da empresa Adcom Ad- ministradora de Consorcio Manata Martins Ltda., a nomeacao do respectivo liqui- dante e a incidencia de indisponibilida- de sobre os bens do controlador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8315"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008315
 

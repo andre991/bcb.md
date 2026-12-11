@@ -1,15 +1,20 @@
 ---
-id: "circular-921"
+id: "bcb:circular:921"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "921"
 titulo: "Circular Nº 921"
-data_publicacao: "1985-03-14"
+data: "1985-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas de esclarecimento para os financiamentos concedidos a taxas inferiores à variação das ORTNs."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=921"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-03-14"
 ementa: "Baixa normas de esclarecimento para os financiamentos concedidos a taxas inferiores à variação das ORTNs."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=921"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 921
 

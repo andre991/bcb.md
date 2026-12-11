@@ -1,15 +1,20 @@
 ---
-id: "circular-1276"
+id: "bcb:circular:1276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1276"
 titulo: "Circular Nº 1.276"
-data_publicacao: "1987-12-30"
+data: "1987-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "UPC - DIVULGACAO DO VALOR - ARTIGO TERCEIRO DO DECRETO 94548, DE 02/07/87 - QUE AUTORIZA O BANCO CENTRAL A DIVULGAR, TRIMESTRALMENTE, O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC), PARA VIGORAR NO PERIODO DE 01 DE JANEIRO A 31 DE MARCO DE 1988."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-30"
 ementa: "UPC - DIVULGACAO DO VALOR - ARTIGO TERCEIRO DO DECRETO 94548, DE 02/07/87 - QUE AUTORIZA O BANCO CENTRAL A DIVULGAR, TRIMESTRALMENTE, O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC), PARA VIGORAR NO PERIODO DE 01 DE JANEIRO A 31 DE MARCO DE 1988."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.276
 

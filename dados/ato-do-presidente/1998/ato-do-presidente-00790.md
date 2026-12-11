@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-790"
+id: "bcb:ato-do-presidente:790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "790"
 titulo: "ATO-PRESI N. 000790"
-data_publicacao: "1998-03-25"
+data: "1998-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida pelo Ato PRESI N. 685, de 26.05.97, publica- do no Diario Oficial da Uniao de 27.05.97, a CONVICTA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA (CGC n. 31.591.225/0001-93), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-25"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida pelo Ato PRESI N. 685, de 26.05.97, publica- do no Diario Oficial da Uniao de 27.05.97, a CONVICTA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA (CGC n. 31.591.225/0001-93), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000790
 

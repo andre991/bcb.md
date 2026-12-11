@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24435"
+id: "bcb:comunicado:24435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24435"
 titulo: "Comunicado Nº 24.435"
-data_publicacao: "2013-09-03"
+data: "2013-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-03"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.435
 

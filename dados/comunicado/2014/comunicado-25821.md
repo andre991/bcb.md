@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25821"
+id: "bcb:comunicado:25821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25821"
 titulo: "Comunicado Nº 25.821"
-data_publicacao: "2014-05-12"
+data: "2014-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento de Minas Gerais S.A. - BDMG."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento de Minas Gerais S.A. - BDMG."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.821
 

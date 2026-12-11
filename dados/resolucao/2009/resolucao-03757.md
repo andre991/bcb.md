@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3757"
+id: "bcb:resolucao:3757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3757"
 titulo: "Resolução Nº 3.757"
-data_publicacao: "2009-07-01"
+data: "2009-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 2.828, de 30 de março 2001, que dispõe sobre a constituição e o funcionamento de agências de fomento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-01"
 ementa: "Altera a Resolução nº 2.828, de 30 de março 2001, que dispõe sobre a constituição e o funcionamento de agências de fomento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.757
 

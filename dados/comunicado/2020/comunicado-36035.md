@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36035"
+id: "bcb:comunicado:36035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36035"
 titulo: "Comunicado N° 36.035"
-data_publicacao: "2020-08-12"
+data: "2020-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga orientações sobre agendamento, registro e realização de reuniões de membros da Diretoria Colegiada do Banco Central com investidores ou audientes externos para tratar de conjuntura econômica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-12"
 ementa: "Divulga orientações sobre agendamento, registro e realização de reuniões de membros da Diretoria Colegiada do Banco Central com investidores ou audientes externos para tratar de conjuntura econômica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.035
 

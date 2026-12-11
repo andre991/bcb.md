@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4870"
+id: "bcb:comunicado:4870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4870"
 titulo: "COMUNICADO N. 004870"
-data_publicacao: "1995-11-07"
+data: "1995-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da liberacao dos re- cursos de Depositos Especiais Remunera- dos (DER) recolhidos ao Banco Central do Brasil por insuficiencia de aplica- cao nas operacoes relacionadas no inci- so II do art. 2. da Circular n. 2.369, de 29.09.93."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-07"
 ementa: "Esclarece acerca da liberacao dos re- cursos de Depositos Especiais Remunera- dos (DER) recolhidos ao Banco Central do Brasil por insuficiencia de aplica- cao nas operacoes relacionadas no inci- so II do art. 2. da Circular n. 2.369, de 29.09.93."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004870
 

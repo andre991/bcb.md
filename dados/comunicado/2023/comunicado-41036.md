@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41036"
+id: "bcb:comunicado:41036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41036"
 titulo: "Comunicado N° 41.036"
-data_publicacao: "2023-12-18"
+data: "2023-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-18"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.036
 

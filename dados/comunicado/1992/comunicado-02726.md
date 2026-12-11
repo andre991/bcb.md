@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2726"
+id: "bcb:comunicado:2726"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2726"
 titulo: "COMUNICADO N. 002726"
-data_publicacao: "1992-03-04"
+data: "1992-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 4, 5, 6 E 9 DE MARCO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2726"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-04"
 ementa: "FIXA A TRD PARA OS DIAS 4, 5, 6 E 9 DE MARCO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2726"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002726
 

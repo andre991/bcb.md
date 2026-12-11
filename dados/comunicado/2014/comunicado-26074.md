@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26074"
+id: "bcb:comunicado:26074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26074"
 titulo: "Comunicado Nº 26.074"
-data_publicacao: "2014-07-01"
+data: "2014-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da DRE Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-01"
 ementa: "Divulga Declaração de Propósito relativa à constituição da DRE Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.074
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-574"
+id: "bcb:ato-de-diretor:574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "574"
 titulo: "Ato de Diretor N° 574"
-data_publicacao: "2015-11-19"
+data: "2015-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Substitui membro da comissão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-19"
 ementa: "Substitui membro da comissão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 574
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-203"
+id: "bcb:instrucao-normativa-bcb:203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "203"
 titulo: "Instrução Normativa BCB N° 203"
-data_publicacao: "2021-12-10"
+data: "2021-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos necessários para a adesão ao Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-10"
 ementa: "Estabelece os procedimentos necessários para a adesão ao Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 203
 

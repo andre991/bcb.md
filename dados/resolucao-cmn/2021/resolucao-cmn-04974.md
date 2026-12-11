@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4974"
+id: "bcb:resolucao-cmn:4974"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4974"
 titulo: "Resolução CMN N° 4.974"
-data_publicacao: "2021-12-16"
+data: "2021-12-16"
 orgao: "Conselho Monetário Nacional"
+resumo: "Consolida as normas que regulamentam o inciso II do art. 5º e o inciso II do art. 5º-C da Lei nº 10.260, de 12 de julho de 2001, que trata do Fundo de Financiamento Estudantil (Fies), com a finalidade de estabelecer a forma de definição da taxa efetiva de juros dos financiamentos, e revoga expressamente as Resoluções que tratam do assunto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4974"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-16"
 ementa: "Consolida as normas que regulamentam o inciso II do art. 5º e o inciso II do art. 5º-C da Lei nº 10.260, de 12 de julho de 2001, que trata do Fundo de Financiamento Estudantil (Fies), com a finalidade de estabelecer a forma de definição da taxa efetiva de juros dos financiamentos, e revoga expressamente as Resoluções que tratam do assunto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4974"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.974
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16194"
+id: "bcb:comunicado:16194"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16194"
 titulo: "COMUNICADO N. 016194"
-data_publicacao: "2007-10-17"
+data: "2007-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na XP Investimentos Corretora de Câmbio, Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16194"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-17"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na XP Investimentos Corretora de Câmbio, Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16194"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016194
 

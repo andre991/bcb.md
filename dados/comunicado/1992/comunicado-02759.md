@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2759"
+id: "bcb:comunicado:2759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2759"
 titulo: "COMUNICADO N. 002759"
-data_publicacao: "1992-03-19"
+data: "1992-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO- COMUNICA A DESCENTRALIZACAO DOS SERVI- COS DE AUTORIZACAO E REGISTRO DE OPERA- COES DE EMPRESTIMOS EXTERNOS MEDIANTE A COLOCACAO NO EXTERIOR DE \"COMMERCIAL PAPER\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-19"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO- COMUNICA A DESCENTRALIZACAO DOS SERVI- COS DE AUTORIZACAO E REGISTRO DE OPERA- COES DE EMPRESTIMOS EXTERNOS MEDIANTE A COLOCACAO NO EXTERIOR DE \"COMMERCIAL PAPER\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002759
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-173"
+id: "bcb:circular:173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "173"
 titulo: "Circular Nº 173"
-data_publicacao: "1972-02-23"
+data: "1972-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "TAXAS DE JUROS - PUBLICIDADE PERIODICA OBRIGATORIA - COMUNICA QUE PUBLICIDADE SOBRE AS TAXAS MAXIMAS UTILIZADAS EM TODAS AS MODALIDADES DEVERA SER FEITA MENSALMENTE, REMETENDO-SE EXEMPLARES DAS PUBLICACOES A INSPETORIA DE BANCOS OU INSPETORIA DE MERCADO DE CAPITAIS DO BANCO CENTRAL - MINUTA ANEXA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-02-23"
 ementa: "TAXAS DE JUROS - PUBLICIDADE PERIODICA OBRIGATORIA - COMUNICA QUE PUBLICIDADE SOBRE AS TAXAS MAXIMAS UTILIZADAS EM TODAS AS MODALIDADES DEVERA SER FEITA MENSALMENTE, REMETENDO-SE EXEMPLARES DAS PUBLICACOES A INSPETORIA DE BANCOS OU INSPETORIA DE MERCADO DE CAPITAIS DO BANCO CENTRAL - MINUTA ANEXA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 173
 

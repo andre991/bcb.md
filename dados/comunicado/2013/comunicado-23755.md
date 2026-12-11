@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23755"
+id: "bcb:comunicado:23755"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23755"
 titulo: "Comunicado Nº 23.755"
-data_publicacao: "2013-04-12"
+data: "2013-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão de Associados Campos Novos - SICOOB Credicampos SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23755"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão de Associados Campos Novos - SICOOB Credicampos SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23755"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.755
 

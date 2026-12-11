@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3873"
+id: "bcb:carta-circular:3873"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3873"
 titulo: "Carta Circular N° 3.873"
-data_publicacao: "2018-04-03"
+data: "2018-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Cartas Circulares ns. 3.616, de 12 de novembro de 2013, 3.687, de 26 de dezembro de 2014, e 3.694, de 6 de fevereiro de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3873"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-03"
 ementa: "Altera as Cartas Circulares ns. 3.616, de 12 de novembro de 2013, 3.687, de 26 de dezembro de 2014, e 3.694, de 6 de fevereiro de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3873"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.873
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2757"
+id: "bcb:carta-circular:2757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2757"
 titulo: "Carta Circular Nº 2.757"
-data_publicacao: "1997-08-12"
+data: "1997-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre o fornecimento de dados no ambito do zoneamento agricola, de conformidade com o disposto nos arts. 1. e 2. da Resolucao n. 2.403, de 25.06.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-12"
 ementa: "Dispoe sobre o fornecimento de dados no ambito do zoneamento agricola, de conformidade com o disposto nos arts. 1. e 2. da Resolucao n. 2.403, de 25.06.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.757
 

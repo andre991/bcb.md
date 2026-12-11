@@ -1,15 +1,20 @@
 ---
-id: "circular-2495"
+id: "bcb:circular:2495"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2495"
 titulo: "Circular Nº 2.495"
-data_publicacao: "1994-10-19"
+data: "1994-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Define a sistemática de operações de compra e de venda de moeda estrangeira, pelo Banco Central do Brasil, no mercado interbancário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2495"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-19"
 ementa: "Define a sistemática de operações de compra e de venda de moeda estrangeira, pelo Banco Central do Brasil, no mercado interbancário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2495"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.495
 

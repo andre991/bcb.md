@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44396"
+id: "bcb:comunicado:44396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44396"
 titulo: "Comunicado N° 44.396"
-data_publicacao: "2025-12-16"
+data: "2025-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de testes de mensagens no Sistema de Transferência de Reservas - STR. no Sistema de Pagamentos Instantâneos - SPI e no Sistema Especial de Liquidação e de Custódia - Selic, com uso de CNPJ e ISPB alfanuméricos em ambiente de homologação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-16"
 ementa: "Divulga a realização de testes de mensagens no Sistema de Transferência de Reservas - STR. no Sistema de Pagamentos Instantâneos - SPI e no Sistema Especial de Liquidação e de Custódia - Selic, com uso de CNPJ e ISPB alfanuméricos em ambiente de homologação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.396
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-517"
+id: "bcb:resolucao-bcb:517"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "517"
 titulo: "Resolução BCB N° 517"
-data_publicacao: "2025-11-03"
+data: "2025-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil na apuração do limite mínimo de capital social integralizado e de patrimônio líquido."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=517"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-03"
 ementa: "Dispõe sobre os procedimentos a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil na apuração do limite mínimo de capital social integralizado e de patrimônio líquido."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=517"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 517
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-81"
+id: "bcb:resolucao:81"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "81"
 titulo: "Resolução Nº 81"
-data_publicacao: "1968-01-03"
+data: "1968-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS APLICAVEIS AOS PEDIDOS DE AUTORIZACAO PARA OPERAR EM CAMBIO - CONDICOES BASICAS PARA O CAPITAL EXIGIDO - CONSTITUICAO DE UM FUNDO DE RESERVA DE RISCO EM OPERACOES DE CAMBIO - REVOGACAO DAS INSTRUCOES SUMOC 43, DE DE 27/05/52, 46, DE 20/02/53, 68, DE 04/09/53."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=81"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-01-03"
 ementa: "NORMAS APLICAVEIS AOS PEDIDOS DE AUTORIZACAO PARA OPERAR EM CAMBIO - CONDICOES BASICAS PARA O CAPITAL EXIGIDO - CONSTITUICAO DE UM FUNDO DE RESERVA DE RISCO EM OPERACOES DE CAMBIO - REVOGACAO DAS INSTRUCOES SUMOC 43, DE DE 27/05/52, 46, DE 20/02/53, 68, DE 04/09/53."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=81"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 81
 

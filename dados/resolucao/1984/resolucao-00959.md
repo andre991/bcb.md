@@ -1,15 +1,20 @@
 ---
-id: "resolucao-959"
+id: "bcb:resolucao:959"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "959"
 titulo: "Resolução Nº 959"
-data_publicacao: "1984-09-12"
+data: "1984-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS PRIVADOS - CRIACAO DE ESQUEMA PERMANENTE DE REDISTRIBUICAO DA REDE DE AGENCIAS BANCARIAS DOS BANCOS COMERCIAIS PRIVADOS, EM FUNCIONAMENTO NO TERRITORIO NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=959"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-12"
 ementa: "BANCOS COMERCIAIS PRIVADOS - CRIACAO DE ESQUEMA PERMANENTE DE REDISTRIBUICAO DA REDE DE AGENCIAS BANCARIAS DOS BANCOS COMERCIAIS PRIVADOS, EM FUNCIONAMENTO NO TERRITORIO NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=959"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 959
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35725"
+id: "bcb:comunicado:35725"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35725"
 titulo: "Comunicado N° 35.725"
-data_publicacao: "2020-05-26"
+data: "2020-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35725"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-26"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35725"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.725
 

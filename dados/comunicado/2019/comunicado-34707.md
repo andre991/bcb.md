@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34707"
+id: "bcb:comunicado:34707"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34707"
 titulo: "Comunicado N° 34.707"
-data_publicacao: "2019-11-19"
+data: "2019-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Cancela os leilões relativos à oferta de dólar à vista e de contratos de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34707"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-19"
 ementa: "Cancela os leilões relativos à oferta de dólar à vista e de contratos de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34707"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.707
 

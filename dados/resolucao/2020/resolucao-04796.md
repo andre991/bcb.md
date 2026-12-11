@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4796"
+id: "bcb:resolucao:4796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4796"
 titulo: "Resolução N° 4.796"
-data_publicacao: "2020-04-02"
+data: "2020-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece medidas de caráter emergencial para os procedimentos de comunicação de perdas, de comprovação de perdas e de cálculo de coberturas para as operações enquadradas no Programa de Garantia da Atividade Agropecuária (Proagro) de que trata o Capítulo 16 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-02"
 ementa: "Estabelece medidas de caráter emergencial para os procedimentos de comunicação de perdas, de comprovação de perdas e de cálculo de coberturas para as operações enquadradas no Programa de Garantia da Atividade Agropecuária (Proagro) de que trata o Capítulo 16 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.796
 

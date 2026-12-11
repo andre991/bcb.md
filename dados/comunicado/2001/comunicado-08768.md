@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8768"
+id: "bcb:comunicado:8768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8768"
 titulo: "COMUNICADO N. 008768"
-data_publicacao: "2001-08-21"
+data: "2001-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca de formalizacao de consultas sobre interpretacao de normas e de pedidos relacionados a procedimentos previstos em normativos editados pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-21"
 ementa: "Esclarece acerca de formalizacao de consultas sobre interpretacao de normas e de pedidos relacionados a procedimentos previstos em normativos editados pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008768
 

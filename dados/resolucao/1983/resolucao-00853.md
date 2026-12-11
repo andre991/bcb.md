@@ -1,15 +1,20 @@
 ---
-id: "resolucao-853"
+id: "bcb:resolucao:853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "853"
 titulo: "Resolução Nº 853"
-data_publicacao: "1983-08-23"
+data: "1983-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - AUTORIZACAO PARA IMPORTACAO DE ARROZ BENEFICIADO - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NAS OPERACOES DE CAMBIO DA IMPORTACAO DE ARROZ PARA COMPLEMENTACAO DA OFERTA NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-08-23"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - AUTORIZACAO PARA IMPORTACAO DE ARROZ BENEFICIADO - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NAS OPERACOES DE CAMBIO DA IMPORTACAO DE ARROZ PARA COMPLEMENTACAO DA OFERTA NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 853
 

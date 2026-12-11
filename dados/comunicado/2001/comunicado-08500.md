@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8500"
+id: "bcb:comunicado:8500"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8500"
 titulo: "COMUNICADO N. 008500"
-data_publicacao: "2001-05-31"
+data: "2001-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas/nomeadas para cargos de orgaos estatutarios de instituicoes financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8500"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-31"
 ementa: "Divulga nomes aprovados de pessoas eleitas/nomeadas para cargos de orgaos estatutarios de instituicoes financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8500"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008500
 

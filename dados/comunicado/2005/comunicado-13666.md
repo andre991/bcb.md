@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13666"
+id: "bcb:comunicado:13666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13666"
 titulo: "COMUNICADO N. 013666"
-data_publicacao: "2005-08-30"
+data: "2005-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Agência de Fomento do Estado de Mato Grosso S.A. - MT Fomento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-30"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Agência de Fomento do Estado de Mato Grosso S.A. - MT Fomento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013666
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3019"
+id: "bcb:carta-circular:3019"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3019"
 titulo: "Carta Circular Nº 3.019"
-data_publicacao: "2002-05-16"
+data: "2002-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento sobre Países com Disposições Cambiais Especiais, divulgado pela Circular 2.945, de 1999 e o Regulamento de Importação, divulgado pela Circular 2.730, de 1996."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3019"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-16"
 ementa: "Altera o Regulamento sobre Países com Disposições Cambiais Especiais, divulgado pela Circular 2.945, de 1999 e o Regulamento de Importação, divulgado pela Circular 2.730, de 1996."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3019"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.019
 

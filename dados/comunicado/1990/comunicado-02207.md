@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2207"
+id: "bcb:comunicado:2207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2207"
 titulo: "COMUNICADO N. 002207"
-data_publicacao: "1990-10-11"
+data: "1990-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-11"
 ementa: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002207
 

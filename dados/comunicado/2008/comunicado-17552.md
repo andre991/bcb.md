@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17552"
+id: "bcb:comunicado:17552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17552"
 titulo: "COMUNICADO N. 017552"
-data_publicacao: "2008-10-21"
+data: "2008-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera prazo para repasse dos recursos referentes a empréstimo em moeda estrangeira de que trata os Comunicados nº 17.540 e 17.546."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-21"
 ementa: "Altera prazo para repasse dos recursos referentes a empréstimo em moeda estrangeira de que trata os Comunicados nº 17.540 e 17.546."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017552
 

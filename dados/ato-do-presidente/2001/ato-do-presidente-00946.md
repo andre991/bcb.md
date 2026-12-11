@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-946"
+id: "bcb:ato-do-presidente:946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "946"
 titulo: "ATO-PRESI N. 000946"
-data_publicacao: "2001-10-25"
+data: "2001-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar JOSÉ CARLOS BRITO LUCAS das funções de liquidante da PLANAUTO ADMINISTRADORA DE CONSÓRCIOS LTDA. - Em liquidação extrajudicial - (CNPJ 87.853.636/0001-64), com sede em Gramado (RS);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-25"
 ementa: "I - dispensar JOSÉ CARLOS BRITO LUCAS das funções de liquidante da PLANAUTO ADMINISTRADORA DE CONSÓRCIOS LTDA. - Em liquidação extrajudicial - (CNPJ 87.853.636/0001-64), com sede em Gramado (RS);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000946
 

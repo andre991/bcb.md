@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24611"
+id: "bcb:comunicado:24611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24611"
 titulo: "Comunicado Nº 24.611"
-data_publicacao: "2013-10-04"
+data: "2013-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-04"
 ementa: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.611
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-280"
+id: "bcb:resolucao:280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "280"
 titulo: "Resolução Nº 280"
-data_publicacao: "1974-02-11"
+data: "1974-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "EXPORTACAO DE SOJA EM GRAO E FARELO - FIXACAO DE PRECOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-02-11"
 ementa: "EXPORTACAO DE SOJA EM GRAO E FARELO - FIXACAO DE PRECOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 280
 

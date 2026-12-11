@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7684"
+id: "bcb:comunicado:7684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7684"
 titulo: "COMUNICADO N. 007684"
-data_publicacao: "2000-07-11"
+data: "2000-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a adocao de padrao para a expressao de taxas de juros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-11"
 ementa: "Comunica a adocao de padrao para a expressao de taxas de juros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007684
 

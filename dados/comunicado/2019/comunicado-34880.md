@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34880"
+id: "bcb:comunicado:34880"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34880"
 titulo: "Comunicado N° 34.880"
-data_publicacao: "2019-12-12"
+data: "2019-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/02/2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34880"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-12"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/02/2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34880"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.880
 

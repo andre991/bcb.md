@@ -1,15 +1,20 @@
 ---
-id: "resolucao-455"
+id: "bcb:resolucao:455"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "455"
 titulo: "Resolução Nº 455"
-data_publicacao: "1977-11-16"
+data: "1977-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE INTEGRACAO SOCIAL (PIS) - ALTERACAO DO REGULAMENTO DO FUNDO DE PARTICIPACAO PARA SUA EXECUCAO - AS EMPRESAS E ENTIDADES DE FINS NAO LUCRATIVOS E OS EMPREGADORES QUE OMITIREM INFORMACOES DESTINADAS AO CADASTRAMENTO DE EMPREGADO NO PIS, SERAO INTIMADAS PELA CEF - CAIXA ECONOMICA FEDERAL A RECOLHER QUANTIA NECESSARIA AO RESSARCIMENTO AO PREJUDICADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=455"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-11-16"
 ementa: "PROGRAMA DE INTEGRACAO SOCIAL (PIS) - ALTERACAO DO REGULAMENTO DO FUNDO DE PARTICIPACAO PARA SUA EXECUCAO - AS EMPRESAS E ENTIDADES DE FINS NAO LUCRATIVOS E OS EMPREGADORES QUE OMITIREM INFORMACOES DESTINADAS AO CADASTRAMENTO DE EMPREGADO NO PIS, SERAO INTIMADAS PELA CEF - CAIXA ECONOMICA FEDERAL A RECOLHER QUANTIA NECESSARIA AO RESSARCIMENTO AO PREJUDICADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=455"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 455
 

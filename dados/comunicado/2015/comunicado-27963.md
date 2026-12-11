@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27963"
+id: "bcb:comunicado:27963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27963"
 titulo: "Comunicado Nº 27.963"
-data_publicacao: "2015-06-03"
+data: "2015-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Mata Mineira Ltda Sicoob Credimata."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Mata Mineira Ltda Sicoob Credimata."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.963
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19576"
+id: "bcb:comunicado:19576"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19576"
 titulo: "COMUNICADO N. 019576"
-data_publicacao: "2010-04-13"
+data: "2010-04-13"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19576"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-13"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19576"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019576
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3136"
+id: "bcb:carta-circular:3136"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3136"
 titulo: "Carta Circular Nº 3.136"
-data_publicacao: "2004-05-17"
+data: "2004-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os títulos referentes ao Iraque e ao Afeganistão constantes do Regulamento sobre Países com Disposições Cambiais Especiais da Consolidação das Normas Cambiais CNC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3136"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-17"
 ementa: "Altera os títulos referentes ao Iraque e ao Afeganistão constantes do Regulamento sobre Países com Disposições Cambiais Especiais da Consolidação das Normas Cambiais CNC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3136"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.136
 

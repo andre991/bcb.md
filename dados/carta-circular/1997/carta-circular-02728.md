@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2728"
+id: "bcb:carta-circular:2728"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2728"
 titulo: "Carta Circular Nº 2.728"
-data_publicacao: "1997-04-04"
+data: "1997-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da aplicacao das disposicoes da Circular n. 2.740, de 19.02.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2728"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-04"
 ementa: "Esclarece acerca da aplicacao das disposicoes da Circular n. 2.740, de 19.02.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2728"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.728
 

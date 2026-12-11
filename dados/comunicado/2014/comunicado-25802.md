@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25802"
+id: "bcb:comunicado:25802"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25802"
 titulo: "Comunicado Nº 25.802"
-data_publicacao: "2014-05-08"
+data: "2014-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de São Francisco de Sales Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25802"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de São Francisco de Sales Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25802"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.802
 

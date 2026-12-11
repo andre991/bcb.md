@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39417"
+id: "bcb:comunicado:39417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39417"
 titulo: "Comunicado N° 39.417"
-data_publicacao: "2022-11-16"
+data: "2022-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 12, 13 e 14 de novembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-16"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 12, 13 e 14 de novembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.417
 

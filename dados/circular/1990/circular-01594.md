@@ -1,15 +1,20 @@
 ---
-id: "circular-1594"
+id: "bcb:circular:1594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1594"
 titulo: "Circular Nº 1.594"
-data_publicacao: "1990-03-09"
+data: "1990-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O REGULAMENTO DO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA DE LTN."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-09"
 ementa: "ALTERA O REGULAMENTO DO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA DE LTN."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.594
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-87"
+id: "bcb:ato-de-diretor:87"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "87"
 titulo: "ATO-DE-DIRETOR N. 000087"
-data_publicacao: "1998-03-10"
+data: "1998-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa CONVICTA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC N. 31.591.225/0001-93), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=87"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-10"
 ementa: "arquivar o INQUERITO a que procedeu na empresa CONVICTA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC N. 31.591.225/0001-93), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=87"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000087
 

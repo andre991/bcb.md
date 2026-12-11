@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-442"
+id: "bcb:carta-circular:442"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "442"
 titulo: "Carta Circular Nº 442"
-data_publicacao: "1980-05-29"
+data: "1980-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Atera o MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=442"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-29"
 ementa: "Atera o MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=442"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 442
 

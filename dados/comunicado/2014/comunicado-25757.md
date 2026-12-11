@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25757"
+id: "bcb:comunicado:25757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25757"
 titulo: "Comunicado Nº 25.757"
-data_publicacao: "2014-05-02"
+data: "2014-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados Itaquiense - Sicredi Itaqui RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados Itaquiense - Sicredi Itaqui RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.757
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2739"
+id: "bcb:carta-circular:2739"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2739"
 titulo: "Carta Circular Nº 2.739"
-data_publicacao: "1997-06-11"
+data: "1997-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o demonstrativo \"SFH - CONTRATOS COM COBERTURA DO FCVS\", instituido pela Circular n. 2.649, de 27.12.95 destinado a avaliar e acompanhar a divida vencida e vincenda do Fundo de Compensacao de Variacoes Salariais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2739"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-11"
 ementa: "Altera o demonstrativo \"SFH - CONTRATOS COM COBERTURA DO FCVS\", instituido pela Circular n. 2.649, de 27.12.95 destinado a avaliar e acompanhar a divida vencida e vincenda do Fundo de Compensacao de Variacoes Salariais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2739"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.739
 

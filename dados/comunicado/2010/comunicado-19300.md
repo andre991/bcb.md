@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19300"
+id: "bcb:comunicado:19300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19300"
 titulo: "COMUNICADO N. 019300"
-data_publicacao: "2010-01-26"
+data: "2010-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na BTG Asset Management S.A. Distribuidora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na BTG Asset Management S.A. Distribuidora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019300
 

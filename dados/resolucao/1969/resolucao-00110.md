@@ -1,15 +1,20 @@
 ---
-id: "resolucao-110"
+id: "bcb:resolucao:110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "110"
 titulo: "Resolução Nº 110"
-data_publicacao: "1969-02-13"
+data: "1969-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "DIRETRIZES PARA APLICACAO DAS RESERVAS TECNICAS DAS COMPANHIAS SEGURADORAS - ALTERACAO DO ITEM II DA RESOLUCAO 92, DE 26/06/68 - DEBENTURES NEGOCIAVEIS EM BOLSA DE VALORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-02-13"
 ementa: "DIRETRIZES PARA APLICACAO DAS RESERVAS TECNICAS DAS COMPANHIAS SEGURADORAS - ALTERACAO DO ITEM II DA RESOLUCAO 92, DE 26/06/68 - DEBENTURES NEGOCIAVEIS EM BOLSA DE VALORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 110
 

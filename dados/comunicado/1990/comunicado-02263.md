@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2263"
+id: "bcb:comunicado:2263"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2263"
 titulo: "COMUNICADO N. 002263"
-data_publicacao: "1990-12-21"
+data: "1990-12-21"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2263"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-21"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2263"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002263
 

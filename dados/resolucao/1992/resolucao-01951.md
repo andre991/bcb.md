@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1951"
+id: "bcb:resolucao:1951"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1951"
 titulo: "Resolução Nº 1.951"
-data_publicacao: "1992-08-07"
+data: "1992-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 INSTITUI A UNIDADE DE REFERÊNCIA RURAL E AGROINDUSTRIAL (UREF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1951"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-07"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 INSTITUI A UNIDADE DE REFERÊNCIA RURAL E AGROINDUSTRIAL (UREF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1951"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.951
 

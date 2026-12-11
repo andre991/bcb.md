@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23683"
+id: "bcb:comunicado:23683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23683"
 titulo: "Comunicado Nº 23.683"
-data_publicacao: "2013-04-01"
+data: "2013-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banestes S.A. - Banco do Estado do Espírito Santo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-01"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banestes S.A. - Banco do Estado do Espírito Santo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.683
 

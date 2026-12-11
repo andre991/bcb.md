@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-294"
+id: "bcb:instrucao-normativa-bcb:294"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "294"
 titulo: "Instrução Normativa BCB N° 294"
-data_publicacao: "2022-08-08"
+data: "2022-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Documento 6 (Demonstrativo das Exigibilidades e das Aplicações de Crédito Rural) do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=294"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-08"
 ementa: "Altera o Documento 6 (Demonstrativo das Exigibilidades e das Aplicações de Crédito Rural) do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=294"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 294
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-163"
+id: "bcb:resolucao-bcb:163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "163"
 titulo: "Resolução BCB N° 163"
-data_publicacao: "2021-11-10"
+data: "2021-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Constitui grupos de trabalho encarregados de coordenar o acompanhamento do Financial Sector Assessment Program (FSAP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-10"
 ementa: "Constitui grupos de trabalho encarregados de coordenar o acompanhamento do Financial Sector Assessment Program (FSAP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 163
 

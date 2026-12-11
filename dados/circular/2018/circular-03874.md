@@ -1,15 +1,20 @@
 ---
-id: "circular-3874"
+id: "bcb:circular:3874"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3874"
 titulo: "Circular N° 3.874"
-data_publicacao: "2018-01-03"
+data: "2018-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a divulgação da Taxa de Juros dos Fundos Constitucionais (TFC), de que tratam a Medida Provisória nº 812, de 26 de dezembro de 2017, e a Resolução nº 4.622, de 2 de janeiro de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3874"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-03"
 ementa: "Dispõe sobre a divulgação da Taxa de Juros dos Fundos Constitucionais (TFC), de que tratam a Medida Provisória nº 812, de 26 de dezembro de 2017, e a Resolução nº 4.622, de 2 de janeiro de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3874"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.874
 

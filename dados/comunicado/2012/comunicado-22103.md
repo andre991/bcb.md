@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22103"
+id: "bcb:comunicado:22103"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22103"
 titulo: "Comunicado Nº 22.103"
-data_publicacao: "2012-03-09"
+data: "2012-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Companhia de Arrendamento Mercantil RCI Brasil e na Companhia de Crédito, Financiamento e Investimento RCI Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22103"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Companhia de Arrendamento Mercantil RCI Brasil e na Companhia de Crédito, Financiamento e Investimento RCI Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22103"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.103
 

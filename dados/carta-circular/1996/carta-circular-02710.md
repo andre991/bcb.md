@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2710"
+id: "bcb:carta-circular:2710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2710"
 titulo: "Carta Circular Nº 2.710"
-data_publicacao: "1996-12-31"
+data: "1996-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre prazo de validade de certificados e esquemas de pagamento, altera dispositivo do zoneamento geografico e revoga a Carta-Circular n. 1.443/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-31"
 ementa: "Esclarece sobre prazo de validade de certificados e esquemas de pagamento, altera dispositivo do zoneamento geografico e revoga a Carta-Circular n. 1.443/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.710
 

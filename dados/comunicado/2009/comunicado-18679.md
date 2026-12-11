@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18679"
+id: "bcb:comunicado:18679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18679"
 titulo: "COMUNICADO N. 018679"
-data_publicacao: "2009-07-08"
+data: "2009-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Corval Corretora de Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Corval Corretora de Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018679
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3918"
+id: "bcb:comunicado:3918"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3918"
 titulo: "COMUNICADO N. 003918"
-data_publicacao: "1994-05-25"
+data: "1994-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATI- VAS AOS DIAS 21, 22 E 23 DE MAIO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3918"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-25"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATI- VAS AOS DIAS 21, 22 E 23 DE MAIO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3918"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003918
 

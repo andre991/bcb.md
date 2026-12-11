@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13585"
+id: "bcb:comunicado:13585"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13585"
 titulo: "COMUNICADO N. 013585"
-data_publicacao: "2005-08-01"
+data: "2005-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Crédito dos Empresários de Arapongas - Sicoob Arapongas"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13585"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-01"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Crédito dos Empresários de Arapongas - Sicoob Arapongas"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13585"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013585
 

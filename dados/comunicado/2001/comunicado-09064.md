@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9064"
+id: "bcb:comunicado:9064"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9064"
 titulo: "COMUNICADO N. 009064"
-data_publicacao: "2001-12-03"
+data: "2001-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargos de direcao no Banco General Motors S.A. e GM Leasing S.A. _ Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9064"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-03"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargos de direcao no Banco General Motors S.A. e GM Leasing S.A. _ Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9064"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009064
 

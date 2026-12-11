@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3619"
+id: "bcb:resolucao:3619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3619"
 titulo: "Resolução Nº 3.619"
-data_publicacao: "2008-09-30"
+data: "2008-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre critérios aplicáveis na avaliação de investimentos em coligadas e controladas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-30"
 ementa: "Dispõe sobre critérios aplicáveis na avaliação de investimentos em coligadas e controladas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.619
 

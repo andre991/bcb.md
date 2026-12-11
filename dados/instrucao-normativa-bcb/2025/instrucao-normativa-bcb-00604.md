@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-604"
+id: "bcb:instrucao-normativa-bcb:604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "604"
 titulo: "Instrução Normativa BCB N° 604"
-data_publicacao: "2025-03-31"
+data: "2025-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções de Preenchimento do documento 2080 - Posição de Cotas e de Grupos das Operações de Consórcio - Bens Imóveis e Móveis, de que trata a Instrução Normativa BCB nº 525, de 19 de setembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-31"
 ementa: "Altera o Leiaute e as Instruções de Preenchimento do documento 2080 - Posição de Cotas e de Grupos das Operações de Consórcio - Bens Imóveis e Móveis, de que trata a Instrução Normativa BCB nº 525, de 19 de setembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 604
 

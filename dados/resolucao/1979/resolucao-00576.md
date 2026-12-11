@@ -1,15 +1,20 @@
 ---
-id: "resolucao-576"
+id: "bcb:resolucao:576"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "576"
 titulo: "Resolução Nº 576"
-data_publicacao: "1979-11-29"
+data: "1979-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "CARACTERIZACAO DE VEICULO USADO, PARA FINS DE FINANCIAMENTO - RESOLUCAO 567, DE 20/09/79 - VEICULO USADO E AQUELE LICENCIADO EM NOME DO PRIMEIRO ADQUIRENTE FINAL HA MAIS DE CENTO E OITENTA DIAS. VER VOTO CMN 327/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=576"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-11-29"
 ementa: "CARACTERIZACAO DE VEICULO USADO, PARA FINS DE FINANCIAMENTO - RESOLUCAO 567, DE 20/09/79 - VEICULO USADO E AQUELE LICENCIADO EM NOME DO PRIMEIRO ADQUIRENTE FINAL HA MAIS DE CENTO E OITENTA DIAS. VER VOTO CMN 327/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=576"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 576
 

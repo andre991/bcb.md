@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-884"
+id: "bcb:ato-do-presidente:884"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "884"
 titulo: "ATO-PRESI N. 000884"
-data_publicacao: "2000-01-20"
+data: "2000-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "I _ declarar cessada a liquidacao extrajudicial a que foi submetido pelo Ato PRESI N. 166, de 30.12.94, publicado no Diario Oficial da Uniao de 02.01.95, o BANCO DE DESENVOLVIMENTO DO RIO GRANDE DO NORTE S.A. (CNPJ n. 08.328.247/0001-43), com sede em Natal (RN);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=884"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-20"
 ementa: "I _ declarar cessada a liquidacao extrajudicial a que foi submetido pelo Ato PRESI N. 166, de 30.12.94, publicado no Diario Oficial da Uniao de 02.01.95, o BANCO DE DESENVOLVIMENTO DO RIO GRANDE DO NORTE S.A. (CNPJ n. 08.328.247/0001-43), com sede em Natal (RN);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=884"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000884
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1516"
+id: "bcb:circular:1516"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1516"
 titulo: "Circular Nº 1.516"
-data_publicacao: "1989-07-26"
+data: "1989-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "OPERAÇÕES COMPROMISSADAS - BASE DE CÁLCULO PARA OS LIMITES OPERACIONAIS - CORREÇÃO MONETÁRIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1516"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-26"
 ementa: "OPERAÇÕES COMPROMISSADAS - BASE DE CÁLCULO PARA OS LIMITES OPERACIONAIS - CORREÇÃO MONETÁRIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1516"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.516
 

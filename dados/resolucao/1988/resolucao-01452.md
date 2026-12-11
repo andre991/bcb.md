@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1452"
+id: "bcb:resolucao:1452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1452"
 titulo: "Resolução Nº 1.452"
-data_publicacao: "1988-01-15"
+data: "1988-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DO CREDITO A PESSOAS FISICAS - PERMITE A REALIZACAO DE OPERACOES DE ARRENDAMENTO MERCANTIL COM PESSOAS FISICAS - EXIGENCIA DE AMORTIZACAO DE, NO MINIMO, 25% DAS FATURAS MENSAIS DOS USUARIOS DE CARTAO DE CREDITO - ALTERACAO DA REDACAO DO ITEM VII DA RESOLUCAO 1094, DE 20/02/86 - REVOGACAO DA RESOLUCAO 1095, DE 20/02/86 E DO ITEM V DA RESOLUCAO 2359, DE 22/07/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-01-15"
 ementa: "CONTINGENCIAMENTO DO CREDITO A PESSOAS FISICAS - PERMITE A REALIZACAO DE OPERACOES DE ARRENDAMENTO MERCANTIL COM PESSOAS FISICAS - EXIGENCIA DE AMORTIZACAO DE, NO MINIMO, 25% DAS FATURAS MENSAIS DOS USUARIOS DE CARTAO DE CREDITO - ALTERACAO DA REDACAO DO ITEM VII DA RESOLUCAO 1094, DE 20/02/86 - REVOGACAO DA RESOLUCAO 1095, DE 20/02/86 E DO ITEM V DA RESOLUCAO 2359, DE 22/07/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.452
 

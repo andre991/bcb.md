@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-72"
+id: "bcb:ato-de-diretor:72"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "72"
 titulo: "ATO-DE-DIRETOR N. 000072"
-data_publicacao: "1997-11-28"
+data: "1997-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do i n q uerito procedido no BANCO DO ESTADO AMAPA S.A. (CGC n. 34.943.654/0001-70), em liquidacao extrajudicial, com sede em Macapa (AP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=72"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-28"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do i n q uerito procedido no BANCO DO ESTADO AMAPA S.A. (CGC n. 34.943.654/0001-70), em liquidacao extrajudicial, com sede em Macapa (AP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=72"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000072
 

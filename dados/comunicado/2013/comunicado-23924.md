@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23924"
+id: "bcb:comunicado:23924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23924"
 titulo: "Comunicado Nº 23.924"
-data_publicacao: "2013-05-10"
+data: "2013-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão das Matas de Minas Ltda. - Sicoob Credisudeste."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-10"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão das Matas de Minas Ltda. - Sicoob Credisudeste."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.924
 

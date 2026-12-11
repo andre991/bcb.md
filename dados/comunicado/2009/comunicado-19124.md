@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19124"
+id: "bcb:comunicado:19124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19124"
 titulo: "COMUNICADO N. 019124"
-data_publicacao: "2009-12-02"
+data: "2009-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização concedida à empresa Veigrande Administradora de Consórcios S/C Ltda., para administrar grupos de consórcio, em consonância com o disposto no parágrafo único do artigo 19 da Circular 3.433, de 3 de fevereiro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-02"
 ementa: "Divulga intenção de cancelar autorização concedida à empresa Veigrande Administradora de Consórcios S/C Ltda., para administrar grupos de consórcio, em consonância com o disposto no parágrafo único do artigo 19 da Circular 3.433, de 3 de fevereiro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019124
 

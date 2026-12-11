@@ -1,15 +1,20 @@
 ---
-id: "circular-1448"
+id: "bcb:circular:1448"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1448"
 titulo: "Circular Nº 1.448"
-data_publicacao: "1989-02-17"
+data: "1989-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que os financiamentos habitacionais, a taxas de mercado, não estão limitados aos saldos das operações de crédito existentes em 31/12/88, de que trata a Resolução nº 1.566/1989."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1448"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-17"
 ementa: "Dispõe que os financiamentos habitacionais, a taxas de mercado, não estão limitados aos saldos das operações de crédito existentes em 31/12/88, de que trata a Resolução nº 1.566/1989."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1448"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.448
 

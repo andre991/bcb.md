@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2691"
+id: "bcb:carta-circular:2691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2691"
 titulo: "Carta Circular Nº 2.691"
-data_publicacao: "1996-10-17"
+data: "1996-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a remessa de informacoes complementares pelas instituic o es financeiras componentes da amostra constituida para fins de calculo da Taxa Referencial - TR e da Taxa Basica Financeira - TBF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-17"
 ementa: "Dispoe sobre a remessa de informacoes complementares pelas instituic o es financeiras componentes da amostra constituida para fins de calculo da Taxa Referencial - TR e da Taxa Basica Financeira - TBF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.691
 

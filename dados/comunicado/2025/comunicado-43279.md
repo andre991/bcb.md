@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43279"
+id: "bcb:comunicado:43279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43279"
 titulo: "Comunicado N° 43.279"
-data_publicacao: "2025-06-05"
+data: "2025-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-05"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.279
 

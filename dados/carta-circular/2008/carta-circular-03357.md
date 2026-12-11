@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3357"
+id: "bcb:carta-circular:3357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3357"
 titulo: "Carta Circular Nº 3.357"
-data_publicacao: "2008-12-03"
+data: "2008-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubricas no Cosif para registro de ativo intangível."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-03"
 ementa: "Cria rubricas no Cosif para registro de ativo intangível."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.357
 

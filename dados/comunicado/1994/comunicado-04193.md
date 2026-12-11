@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4193"
+id: "bcb:comunicado:4193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4193"
 titulo: "COMUNICADO N. 004193"
-data_publicacao: "1994-09-26"
+data: "1994-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o recolhimento/encaixe obrigatorio sobre os recursos dos depo- sitos de poupanca captados pelas insti- tuicoes integrantes do SBPE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-26"
 ementa: "Esclarece sobre o recolhimento/encaixe obrigatorio sobre os recursos dos depo- sitos de poupanca captados pelas insti- tuicoes integrantes do SBPE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004193
 

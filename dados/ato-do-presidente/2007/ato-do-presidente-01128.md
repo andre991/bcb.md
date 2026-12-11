@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1128"
+id: "bcb:ato-do-presidente:1128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1128"
 titulo: "ATO-PRESI N. 001128"
-data_publicacao: "2007-02-26"
+data: "2007-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "retificar a denominação social do \"CONSÓRCIO NACIONAL CIDADELA LTDA.\" para \"CONSÓRCIO NACIONAL CIDADELA SC LTDA.\", CNPJ 82.282.401/0001-46, com sede em Curitiba (PR), cuja liquidação extrajudicial foi decretada pelo ATO PRESI 1.122, de 01 de novembro de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-26"
 ementa: "retificar a denominação social do \"CONSÓRCIO NACIONAL CIDADELA LTDA.\" para \"CONSÓRCIO NACIONAL CIDADELA SC LTDA.\", CNPJ 82.282.401/0001-46, com sede em Curitiba (PR), cuja liquidação extrajudicial foi decretada pelo ATO PRESI 1.122, de 01 de novembro de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001128
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-119"
+id: "bcb:ato-do-presidente:119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "119"
 titulo: "ATO-PRESI N. 000119"
-data_publicacao: "1994-11-11"
+data: "1994-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. WILSON JANUARIO IENO das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-11"
 ementa: "dispensar o Sr. WILSON JANUARIO IENO das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000119
 

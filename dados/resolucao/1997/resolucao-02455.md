@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2455"
+id: "bcb:resolucao:2455"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2455"
 titulo: "Resolução Nº 2.455"
-data_publicacao: "1997-12-18"
+data: "1997-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de Empréstimo do Governo Federal Sem Opção de Venda (EGF/SOV) e critérios sobre crédito de custeio para a safra Norte/Nordeste 1998."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2455"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-18"
 ementa: "Dispõe sobre concessão de Empréstimo do Governo Federal Sem Opção de Venda (EGF/SOV) e critérios sobre crédito de custeio para a safra Norte/Nordeste 1998."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2455"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.455
 

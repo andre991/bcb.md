@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3539"
+id: "bcb:comunicado:3539"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3539"
 titulo: "COMUNICADO N. 003539"
-data_publicacao: "1993-10-06"
+data: "1993-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 02, 03 E 04 DE OUTU- BRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3539"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-06"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 02, 03 E 04 DE OUTU- BRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3539"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003539
 

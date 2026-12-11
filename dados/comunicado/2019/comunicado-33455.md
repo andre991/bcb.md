@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33455"
+id: "bcb:comunicado:33455"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33455"
 titulo: "Comunicado N° 33.455"
-data_publicacao: "2019-04-24"
+data: "2019-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os requisitos fundamentais para a implementação, no Brasil, do Sistema Financeiro Aberto (Open Banking)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33455"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-24"
 ementa: "Divulga os requisitos fundamentais para a implementação, no Brasil, do Sistema Financeiro Aberto (Open Banking)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33455"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.455
 

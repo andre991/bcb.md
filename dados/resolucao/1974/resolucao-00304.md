@@ -1,15 +1,20 @@
 ---
-id: "resolucao-304"
+id: "bcb:resolucao:304"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "304"
 titulo: "Resolução Nº 304"
-data_publicacao: "1974-10-24"
+data: "1974-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE CREDITO AO CONSUMIDOR A PRAZOS SUPERIORES A 24 MESES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=304"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-10-24"
 ementa: "OPERACOES DE CREDITO AO CONSUMIDOR A PRAZOS SUPERIORES A 24 MESES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=304"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 304
 

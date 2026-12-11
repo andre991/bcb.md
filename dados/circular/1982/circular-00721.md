@@ -1,15 +1,20 @@
 ---
-id: "circular-721"
+id: "bcb:circular:721"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "721"
 titulo: "Circular Nº 721"
-data_publicacao: "1982-08-11"
+data: "1982-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que as disposições da Resolução nº 731/1982 não mais se aplicam às operações realizadas, por sociedades de crédito, financiamento e investimento na qualidade de agente financeiro da Agência Especial de Financiamento Industrial (FINAME)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=721"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-08-11"
 ementa: "Comunica que as disposições da Resolução nº 731/1982 não mais se aplicam às operações realizadas, por sociedades de crédito, financiamento e investimento na qualidade de agente financeiro da Agência Especial de Financiamento Industrial (FINAME)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=721"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 721
 

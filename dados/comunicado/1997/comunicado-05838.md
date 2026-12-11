@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5838"
+id: "bcb:comunicado:5838"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5838"
 titulo: "COMUNICADO N. 005838"
-data_publicacao: "1997-10-07"
+data: "1997-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 04, 05 e 06 de outubro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5838"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-07"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 04, 05 e 06 de outubro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5838"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005838
 

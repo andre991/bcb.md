@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35871"
+id: "bcb:comunicado:35871"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35871"
 titulo: "Comunicado N° 35.871"
-data_publicacao: "2020-06-30"
+data: "2020-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 27, 28 e 29 de junho de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35871"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-30"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 27, 28 e 29 de junho de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35871"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.871
 

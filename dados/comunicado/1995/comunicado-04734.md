@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4734"
+id: "bcb:comunicado:4734"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4734"
 titulo: "COMUNICADO N. 004734"
-data_publicacao: "1995-08-18"
+data: "1995-08-18"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4734"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-18"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4734"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004734
 

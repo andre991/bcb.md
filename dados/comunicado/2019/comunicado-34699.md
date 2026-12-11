@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34699"
+id: "bcb:comunicado:34699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34699"
 titulo: "Comunicado N° 34.699"
-data_publicacao: "2019-11-18"
+data: "2019-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-18"
 ementa: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.699
 

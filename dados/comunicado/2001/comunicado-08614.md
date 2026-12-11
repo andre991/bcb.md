@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8614"
+id: "bcb:comunicado:8614"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8614"
 titulo: "COMUNICADO N. 008614"
-data_publicacao: "2001-07-06"
+data: "2001-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA DADOS DAS RESERVAS INTERNACIONAIS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8614"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-06"
 ementa: "DIVULGA DADOS DAS RESERVAS INTERNACIONAIS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8614"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008614
 

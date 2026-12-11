@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2478"
+id: "bcb:carta-circular:2478"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2478"
 titulo: "Carta Circular Nº 2.478"
-data_publicacao: "1994-07-13"
+data: "1994-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Demonstrativo do Saldo Exigivel - Depositos a Prazo de que trata a Circular n. 2.447, de 13.07.94, e esclarece sobre os procedimentos a serem observados na apuracao dos saldos diarios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2478"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-13"
 ementa: "Divulga o Demonstrativo do Saldo Exigivel - Depositos a Prazo de que trata a Circular n. 2.447, de 13.07.94, e esclarece sobre os procedimentos a serem observados na apuracao dos saldos diarios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2478"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.478
 

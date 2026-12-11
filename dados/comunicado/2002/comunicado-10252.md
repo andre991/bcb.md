@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10252"
+id: "bcb:comunicado:10252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10252"
 titulo: "COMUNICADO N. 010252"
-data_publicacao: "2002-10-14"
+data: "2002-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A REALIZACãO DE LEILãO DE VENDA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCáRIO DE CâMBIO, VINCULADO À CONCESSãO DE ADIANTAMENTOS SOBRE CONTRATOS DE CâMBIO DE EXPORTACãO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-14"
 ementa: "DIVULGA A REALIZACãO DE LEILãO DE VENDA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCáRIO DE CâMBIO, VINCULADO À CONCESSãO DE ADIANTAMENTOS SOBRE CONTRATOS DE CâMBIO DE EXPORTACãO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010252
 

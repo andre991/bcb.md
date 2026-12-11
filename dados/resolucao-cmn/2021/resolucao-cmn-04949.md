@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4949"
+id: "bcb:resolucao-cmn:4949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4949"
 titulo: "Resolução CMN N° 4.949"
-data_publicacao: "2021-09-30"
+data: "2021-09-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre princípios e procedimentos a serem adotados no relacionamento com clientes e usuários de produtos e de serviços."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-30"
 ementa: "Dispõe sobre princípios e procedimentos a serem adotados no relacionamento com clientes e usuários de produtos e de serviços."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.949
 

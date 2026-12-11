@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-753"
+id: "bcb:ato-do-presidente:753"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "753"
 titulo: "ATO-PRESI N. 000753"
-data_publicacao: "1997-10-24"
+data: "1997-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, pelo prazo de 45 (quarenta e cinco) dias, o regime de ad- ministracao especial temporaria, decretado pelo Ato PRESI N. 264, de 28.04.95, publicado no D.O.U. de 02.05.95, e prorrogado pelos Atos PRESI N.s 516, de 25.04.96 (D.O.U. de 29.04.96), 668, de 28.04.97 (D.O.U. de 30.04.97), 691, de 12.06.97 (D.O.U. de 16.06.97), 708, de 28.07.97 (D.O.U. de 01.08.97) e 734, de 10.09.97 (D.O.U. de 12.09.97), na RONDONIA CREDITO IMOBILIARIO S.A. (CGC n. 04.924.130/0001-71), com sede em Porto Velho (RO)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=753"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-24"
 ementa: "prorrogar, pelo prazo de 45 (quarenta e cinco) dias, o regime de ad- ministracao especial temporaria, decretado pelo Ato PRESI N. 264, de 28.04.95, publicado no D.O.U. de 02.05.95, e prorrogado pelos Atos PRESI N.s 516, de 25.04.96 (D.O.U. de 29.04.96), 668, de 28.04.97 (D.O.U. de 30.04.97), 691, de 12.06.97 (D.O.U. de 16.06.97), 708, de 28.07.97 (D.O.U. de 01.08.97) e 734, de 10.09.97 (D.O.U. de 12.09.97), na RONDONIA CREDITO IMOBILIARIO S.A. (CGC n. 04.924.130/0001-71), com sede em Porto Velho (RO)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=753"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000753
 

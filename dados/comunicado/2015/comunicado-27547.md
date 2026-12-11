@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27547"
+id: "bcb:comunicado:27547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27547"
 titulo: "Comunicado Nº 27.547"
-data_publicacao: "2015-03-27"
+data: "2015-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento da moeda comemorativa bimetálica, em alusão ao Cinquentenário do Banco Central do Brasil (BC 50 anos)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-27"
 ementa: "Divulga o lançamento da moeda comemorativa bimetálica, em alusão ao Cinquentenário do Banco Central do Brasil (BC 50 anos)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.547
 

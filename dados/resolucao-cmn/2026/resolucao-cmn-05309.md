@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5309"
+id: "bcb:resolucao-cmn:5309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5309"
 titulo: "Resolução CMN N° 5.309"
-data_publicacao: "2026-06-19"
+data: "2026-06-19"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras aplicáveis às linhas de financiamento para investimentos de que trata o art. 8º-A da Lei nº 14.947, de 2 de agosto de 2024, conforme o art. 3º da Medida Provisória nº 1.366, de 12 de junho de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-19"
 ementa: "Estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras aplicáveis às linhas de financiamento para investimentos de que trata o art. 8º-A da Lei nº 14.947, de 2 de agosto de 2024, conforme o art. 3º da Medida Provisória nº 1.366, de 12 de junho de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.309
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1659"
+id: "bcb:resolucao:1659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1659"
 titulo: "Resolução Nº 1.659"
-data_publicacao: "1989-10-26"
+data: "1989-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE TITULOS E VALORES MOBILIARIOS - ALTERACAO DO REGULAMENTO ANEXO A RESOLUCAO 1280, DE 20/03/87, QUE DISPOE SOBRE A ADMINISTRACAO E O FUNCIONAMENTO DOS FUNDOS MUTUOS DE ACOES - CONDOMINIO ABERTO. VER VOTO CMN 266/89-A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-26"
 ementa: "MERCADO DE TITULOS E VALORES MOBILIARIOS - ALTERACAO DO REGULAMENTO ANEXO A RESOLUCAO 1280, DE 20/03/87, QUE DISPOE SOBRE A ADMINISTRACAO E O FUNCIONAMENTO DOS FUNDOS MUTUOS DE ACOES - CONDOMINIO ABERTO. VER VOTO CMN 266/89-A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.659
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6535"
+id: "bcb:comunicado:6535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6535"
 titulo: "COMUNICADO N. 006535"
-data_publicacao: "1998-12-23"
+data: "1998-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga notificacao do Banco Central da Malasia - Perda do curso legal das cedulas de RM500 e RM1000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-23"
 ementa: "Divulga notificacao do Banco Central da Malasia - Perda do curso legal das cedulas de RM500 e RM1000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006535
 

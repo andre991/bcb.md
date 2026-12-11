@@ -1,15 +1,20 @@
 ---
-id: "circular-2545"
+id: "bcb:circular:2545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2545"
 titulo: "Circular Nº 2.545"
-data_publicacao: "1995-03-10"
+data: "1995-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o item IX da Circular nº 180, de 29.05.72."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-10"
 ementa: "Altera o item IX da Circular nº 180, de 29.05.72."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.545
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-91"
+id: "bcb:resolucao:91"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "91"
 titulo: "Resolução Nº 91"
-data_publicacao: "1968-05-21"
+data: "1968-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "IMPORTACAO - FIXACAO DE PRAZOS PARA CONTRATACAO DE IMPORTACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=91"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-05-21"
 ementa: "IMPORTACAO - FIXACAO DE PRAZOS PARA CONTRATACAO DE IMPORTACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=91"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 91
 

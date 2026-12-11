@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-399"
+id: "bcb:instrucao-normativa-bcb:399"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "399"
 titulo: "Instrução Normativa BCB N° 399"
-data_publicacao: "2023-06-29"
+data: "2023-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os procedimentos para remessa de informações sobre o controle da exposição ao risco de liquidez e sobre o indicador Liquidez de Curto Prazo (LCR), de que trata a Resolução BCB nº 207, de 22 de março de 2022, por meio do documento 2160 - Demonstrativo de Risco de Liquidez (DRL)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=399"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-29"
 ementa: "Consolida os procedimentos para remessa de informações sobre o controle da exposição ao risco de liquidez e sobre o indicador Liquidez de Curto Prazo (LCR), de que trata a Resolução BCB nº 207, de 22 de março de 2022, por meio do documento 2160 - Demonstrativo de Risco de Liquidez (DRL)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=399"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 399
 

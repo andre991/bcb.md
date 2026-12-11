@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5310"
+id: "bcb:comunicado:5310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5310"
 titulo: "COMUNICADO N. 005310"
-data_publicacao: "1996-09-27"
+data: "1996-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Fi- nanceiras e Bolsas de Valores solicitacao do interventor da BANORTE - FUNDACAO BAPTISTA DA SILVA sobre indisponibilidade de bens."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-27"
 ementa: "Transmite as Instituicoes Fi- nanceiras e Bolsas de Valores solicitacao do interventor da BANORTE - FUNDACAO BAPTISTA DA SILVA sobre indisponibilidade de bens."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005310
 

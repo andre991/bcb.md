@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38633"
+id: "bcb:comunicado:38633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38633"
 titulo: "Comunicado N° 38.633"
-data_publicacao: "2022-05-10"
+data: "2022-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-05-10"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.633
 

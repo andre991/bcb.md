@@ -1,15 +1,20 @@
 ---
-id: "circular-537"
+id: "bcb:circular:537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "537"
 titulo: "Circular Nº 537"
-data_publicacao: "1980-05-28"
+data: "1980-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS FISCAIS DE INVESTIMENTO - ATUALIZACAO DOS INTERVALOS DE PATRIMONIO LIQUIDO PARA APLICACAO DA TAXA DE ADMINISTRACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-28"
 ementa: "FUNDOS FISCAIS DE INVESTIMENTO - ATUALIZACAO DOS INTERVALOS DE PATRIMONIO LIQUIDO PARA APLICACAO DA TAXA DE ADMINISTRACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 537
 

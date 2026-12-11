@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-570"
+id: "bcb:ato-do-presidente:570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "570"
 titulo: "ATO-PRESI N. 000570"
-data_publicacao: "1996-09-06"
+data: "1996-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, por Ato de 09.02.96, publicado no Diario Oficial da Uniao de 12.02.96, a LASTRO S.A. DISTRIBUIDORA DE VALORES MOBILIARIOS (CGC n. 33.259.607/0001-40), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-06"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, por Ato de 09.02.96, publicado no Diario Oficial da Uniao de 12.02.96, a LASTRO S.A. DISTRIBUIDORA DE VALORES MOBILIARIOS (CGC n. 33.259.607/0001-40), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000570
 

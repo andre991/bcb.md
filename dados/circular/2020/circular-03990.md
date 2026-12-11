@@ -1,15 +1,20 @@
 ---
-id: "circular-3990"
+id: "bcb:circular:3990"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3990"
 titulo: "Circular N° 3.990"
-data_publicacao: "2020-03-18"
+data: "2020-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios e as condições para a prática de operações compromissadas em moeda estrangeira pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3990"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-18"
 ementa: "Dispõe sobre os critérios e as condições para a prática de operações compromissadas em moeda estrangeira pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3990"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.990
 

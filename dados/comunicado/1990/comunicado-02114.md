@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2114"
+id: "bcb:comunicado:2114"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2114"
 titulo: "COMUNICADO N. 002114"
-data_publicacao: "1990-06-05"
+data: "1990-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ESCLARECIMENTOS SOBRE O RELA- CIONAMENTO DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL COM O BANCO CENTRAL NO QUE SE REFERE AO ESQUEMA INSTITUIDO PELA CIRCULAR N. 1.663, DE 11.04.90, E PRESTA OUTRAS INFORMACOES SOBRE A MOVI- MENTACAO DA CONTA 6110.01.10-6 - DEP. MP 168 - RESERVAS BANCARIAS - EM ESPE- CIE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2114"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-05"
 ementa: "DIVULGA ESCLARECIMENTOS SOBRE O RELA- CIONAMENTO DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL COM O BANCO CENTRAL NO QUE SE REFERE AO ESQUEMA INSTITUIDO PELA CIRCULAR N. 1.663, DE 11.04.90, E PRESTA OUTRAS INFORMACOES SOBRE A MOVI- MENTACAO DA CONTA 6110.01.10-6 - DEP. MP 168 - RESERVAS BANCARIAS - EM ESPE- CIE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2114"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002114
 

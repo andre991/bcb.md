@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-10"
+id: "bcb:ato-do-presidente:10"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "10"
 titulo: "ATO-PRESI N. 000010"
-data_publicacao: "1994-03-18"
+data: "1994-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 20.09.90, publicado no Diario Oficial da Uniao de 24.09.90, PARAIBAN CREDITO IMOBILIARIO S.A., com sede em Joao Pessoa (PB);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=10"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-18"
 ementa: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 20.09.90, publicado no Diario Oficial da Uniao de 24.09.90, PARAIBAN CREDITO IMOBILIARIO S.A., com sede em Joao Pessoa (PB);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=10"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000010
 

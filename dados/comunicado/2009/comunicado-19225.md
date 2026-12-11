@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19225"
+id: "bcb:comunicado:19225"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19225"
 titulo: "COMUNICADO N. 019225"
-data_publicacao: "2009-12-29"
+data: "2009-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das agências de turismo e meios de hospedagem de turismo cujas autorizações para operar no mercado de câmbio expirarão em 31 de dezembro de 2009 e das agências de turismo que poderão continuar operando, até a conclusão dos processos de constituição de instituição autorizada a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19225"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-29"
 ementa: "Divulga relação das agências de turismo e meios de hospedagem de turismo cujas autorizações para operar no mercado de câmbio expirarão em 31 de dezembro de 2009 e das agências de turismo que poderão continuar operando, até a conclusão dos processos de constituição de instituição autorizada a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19225"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019225
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39018"
+id: "bcb:comunicado:39018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39018"
 titulo: "Comunicado N° 39.018"
-data_publicacao: "2022-08-16"
+data: "2022-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 13, 14 e 15 de agosto de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-16"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 13, 14 e 15 de agosto de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.018
 

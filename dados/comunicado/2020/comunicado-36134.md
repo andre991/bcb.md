@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36134"
+id: "bcb:comunicado:36134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36134"
 titulo: "Comunicado N° 36.134"
-data_publicacao: "2020-09-02"
+data: "2020-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o arquivamento do inquérito e o levantamento da indisponibilidade dos bens dos controladores e dos ex-administradores da Albatross Corretora de Câmbio e Valores S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-02"
 ementa: "Comunica o arquivamento do inquérito e o levantamento da indisponibilidade dos bens dos controladores e dos ex-administradores da Albatross Corretora de Câmbio e Valores S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.134
 

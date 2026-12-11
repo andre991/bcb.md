@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-416"
+id: "bcb:resolucao-bcb:416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "416"
 titulo: "Resolução BCB N° 416"
-data_publicacao: "2024-09-27"
+data: "2024-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para a apuração das taxas prefixadas “Pm” e “PMm”, de que trata o art. 2º da Resolução CMN nº 5.180, de 27 de setembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-27"
 ementa: "Dispõe sobre os procedimentos para a apuração das taxas prefixadas “Pm” e “PMm”, de que trata o art. 2º da Resolução CMN nº 5.180, de 27 de setembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 416
 

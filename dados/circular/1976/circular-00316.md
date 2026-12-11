@@ -1,15 +1,20 @@
 ---
-id: "circular-316"
+id: "bcb:circular:316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "316"
 titulo: "Circular Nº 316"
-data_publicacao: "1976-11-19"
+data: "1976-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "CERTITIFICADOS DE PARTICIPACOES EM REFLORESTAMENTO - RESOLUCAO 381 - ARTIGO 26 - REGULAMENTACAO - REGISTRO ESPECIAL NO BANCO CENTRAL DAS SOCIEDADES BENEFICIADAS COM OS RECURSOS DO FINAM, FINOR E FISET."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-11-19"
 ementa: "CERTITIFICADOS DE PARTICIPACOES EM REFLORESTAMENTO - RESOLUCAO 381 - ARTIGO 26 - REGULAMENTACAO - REGISTRO ESPECIAL NO BANCO CENTRAL DAS SOCIEDADES BENEFICIADAS COM OS RECURSOS DO FINAM, FINOR E FISET."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 316
 

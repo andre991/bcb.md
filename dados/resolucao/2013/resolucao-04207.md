@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4207"
+id: "bcb:resolucao:4207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4207"
 titulo: "Resolução Nº 4.207"
-data_publicacao: "2013-03-28"
+data: "2013-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Concede novo prazo para contratação da linha especial de crédito, com recursos do Fundo Constitucional de Financiamento do Norte (FNO), para atender empreendedores afetados pelas enchentes ou enxurradas na região Norte, de que trata a Resolução nº 4.080, de 22 de maio de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-28"
 ementa: "Concede novo prazo para contratação da linha especial de crédito, com recursos do Fundo Constitucional de Financiamento do Norte (FNO), para atender empreendedores afetados pelas enchentes ou enxurradas na região Norte, de que trata a Resolução nº 4.080, de 22 de maio de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.207
 

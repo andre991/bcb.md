@@ -1,15 +1,20 @@
 ---
-id: "circular-560"
+id: "bcb:circular:560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "560"
 titulo: "Circular Nº 560"
-data_publicacao: "1980-08-05"
+data: "1980-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Relaciona municípios do Estado da Bahia incluídos entre os amparados pelas medidas divulgadas pela Circular nº 536/1980."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-08-05"
 ementa: "Relaciona municípios do Estado da Bahia incluídos entre os amparados pelas medidas divulgadas pela Circular nº 536/1980."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 560
 

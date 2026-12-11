@@ -1,15 +1,20 @@
 ---
-id: "circular-2784"
+id: "bcb:circular:2784"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2784"
 titulo: "Circular Nº 2.784"
-data_publicacao: "1997-11-27"
+data: "1997-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novos fatores de risco dos referenciais objeto de operações de \"swap\" e respectivos coeficientes de correlação para fins de determinação dos riscos de derivativos (RCD) e altera os fatores \"F\" e \"F'\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2784"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-27"
 ementa: "Divulga novos fatores de risco dos referenciais objeto de operações de \"swap\" e respectivos coeficientes de correlação para fins de determinação dos riscos de derivativos (RCD) e altera os fatores \"F\" e \"F'\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2784"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.784
 

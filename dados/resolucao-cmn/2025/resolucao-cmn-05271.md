@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5271"
+id: "bcb:resolucao-cmn:5271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5271"
 titulo: "Resolução CMN N° 5.271"
-data_publicacao: "2025-12-18"
+data: "2025-12-18"
 orgao: "Conselho Monetário Nacional"
+resumo: "Propõe alterar os sublimites autorizados para contratação de operações de crédito com os órgãos e entidades do setor público para o exercício de 2025, por meio da modificação do anexo à Resolução CMN nº 4.995, de 24 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-18"
 ementa: "Propõe alterar os sublimites autorizados para contratação de operações de crédito com os órgãos e entidades do setor público para o exercício de 2025, por meio da modificação do anexo à Resolução CMN nº 4.995, de 24 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.271
 

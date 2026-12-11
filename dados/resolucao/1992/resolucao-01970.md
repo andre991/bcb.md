@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1970"
+id: "bcb:resolucao:1970"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1970"
 titulo: "Resolução Nº 1.970"
-data_publicacao: "1992-10-02"
+data: "1992-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazo para apresentação de defesa em processo administrativo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1970"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-02"
 ementa: "Estabelece prazo para apresentação de defesa em processo administrativo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1970"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.970
 

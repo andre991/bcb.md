@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44836"
+id: "bcb:comunicado:44836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44836"
 titulo: "Comunicado N° 44.836"
-data_publicacao: "2026-03-06"
+data: "2026-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a inclusão do tipo de normativo Resolução Coseg no sistema BC Correio e atualização de descritor de interface Web Services."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-06"
 ementa: "Comunica a inclusão do tipo de normativo Resolução Coseg no sistema BC Correio e atualização de descritor de interface Web Services."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.836
 

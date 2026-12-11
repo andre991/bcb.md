@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5635"
+id: "bcb:comunicado:5635"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5635"
 titulo: "COMUNICADO N. 005635"
-data_publicacao: "1997-05-15"
+data: "1997-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 14 de maio de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5635"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-15"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 14 de maio de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5635"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005635
 

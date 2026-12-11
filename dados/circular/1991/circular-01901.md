@@ -1,15 +1,20 @@
 ---
-id: "circular-1901"
+id: "bcb:circular:1901"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1901"
 titulo: "Circular Nº 1.901"
-data_publicacao: "1991-02-26"
+data: "1991-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA DECISÃO DA DIRETORIA RELACIONADA A OPERAÇÕES DE CRÉDITOS EXTERNOS COM RECURSOS NOVOS - EXCLUSÃO DE RESTRIÇÕES ADVINDAS DE ACORDOS DE REESTRUTURAÇÃO DA DÍVIDA EXTERNA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1901"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-26"
 ementa: "DIVULGA DECISÃO DA DIRETORIA RELACIONADA A OPERAÇÕES DE CRÉDITOS EXTERNOS COM RECURSOS NOVOS - EXCLUSÃO DE RESTRIÇÕES ADVINDAS DE ACORDOS DE REESTRUTURAÇÃO DA DÍVIDA EXTERNA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1901"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.901
 

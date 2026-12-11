@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18509"
+id: "bcb:comunicado:18509"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18509"
 titulo: "COMUNICADO N. 018509"
-data_publicacao: "2009-05-27"
+data: "2009-05-27"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18509"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-27"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18509"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018509
 

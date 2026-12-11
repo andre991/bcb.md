@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43946"
+id: "bcb:comunicado:43946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43946"
 titulo: "Comunicado N° 43.946"
-data_publicacao: "2025-09-30"
+data: "2025-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-30"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.946
 

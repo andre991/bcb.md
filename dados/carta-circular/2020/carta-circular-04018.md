@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4018"
+id: "bcb:carta-circular:4018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4018"
 titulo: "Carta Circular N° 4.018"
-data_publicacao: "2020-03-25"
+data: "2020-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de preenchimento do documento de código 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital e dos Limites Operacionais (DDR), de que tratam a Circular nº 3.742, de 8 de janeiro de 2015, e as Cartas Circulares ns. 3.694, de 6 de fevereiro de 2015, e 3.989, de 6 de dezembro de 2019."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-25"
 ementa: "Altera as Instruções de preenchimento do documento de código 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital e dos Limites Operacionais (DDR), de que tratam a Circular nº 3.742, de 8 de janeiro de 2015, e as Cartas Circulares ns. 3.694, de 6 de fevereiro de 2015, e 3.989, de 6 de dezembro de 2019."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.018
 

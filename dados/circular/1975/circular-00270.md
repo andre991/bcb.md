@@ -1,15 +1,20 @@
 ---
-id: "circular-270"
+id: "bcb:circular:270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "270"
 titulo: "Circular Nº 270"
-data_publicacao: "1975-08-13"
+data: "1975-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ENCHENTE OCORRIDA NAS REGIOES NORTE E NORDESTE. ASSISTENCIA FINANCEIRA ESPECIAL AOS PRODUTORES RURAIS PREJUDICADOS NOS ESTADOS DE PERNAMBUCO, SERGIPE, ALAGOAS, AMAZONAS E PARA. EM ANEXO, PLANILHA CONTENDO AS CONDICOES FINANCEIRAS DO PLANO DE EMERGENCIA PARA ASSISTENCIA FINANCEIRA AOS PRODUTORES RURAIS PREJUDICADOS PELAS ENCHENTES NA REGIAO NORTE E NORDESTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-08-13"
 ementa: "CREDITO RURAL - ENCHENTE OCORRIDA NAS REGIOES NORTE E NORDESTE. ASSISTENCIA FINANCEIRA ESPECIAL AOS PRODUTORES RURAIS PREJUDICADOS NOS ESTADOS DE PERNAMBUCO, SERGIPE, ALAGOAS, AMAZONAS E PARA. EM ANEXO, PLANILHA CONTENDO AS CONDICOES FINANCEIRAS DO PLANO DE EMERGENCIA PARA ASSISTENCIA FINANCEIRA AOS PRODUTORES RURAIS PREJUDICADOS PELAS ENCHENTES NA REGIAO NORTE E NORDESTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 270
 

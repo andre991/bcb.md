@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37713"
+id: "bcb:comunicado:37713"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37713"
 titulo: "Comunicado N° 37.713"
-data_publicacao: "2021-09-24"
+data: "2021-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Regulamento do Conselho Técnico de Custódia de Numerário."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37713"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-24"
 ementa: "Divulga o Regulamento do Conselho Técnico de Custódia de Numerário."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37713"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.713
 

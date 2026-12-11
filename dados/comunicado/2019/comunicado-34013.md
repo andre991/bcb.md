@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34013"
+id: "bcb:comunicado:34013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34013"
 titulo: "Comunicado N° 34.013"
-data_publicacao: "2019-08-16"
+data: "2019-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de nova versão do Catálogo de Serviços do SFN e de alterações no Dicionário de Domínios e na Relação de Códigos de Erros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-16"
 ementa: "Comunica a publicação de nova versão do Catálogo de Serviços do SFN e de alterações no Dicionário de Domínios e na Relação de Códigos de Erros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.013
 

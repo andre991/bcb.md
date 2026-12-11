@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35968"
+id: "bcb:comunicado:35968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35968"
 titulo: "Comunicado N° 35.968"
-data_publicacao: "2020-07-24"
+data: "2020-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga às instituições participantes do Sistema Bacen Jud 2.0 problemas ocorridos e providências extraordinárias referentes aos arquivos AJUD301, no dia 23 de julho de 2020"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-24"
 ementa: "Divulga às instituições participantes do Sistema Bacen Jud 2.0 problemas ocorridos e providências extraordinárias referentes aos arquivos AJUD301, no dia 23 de julho de 2020"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.968
 

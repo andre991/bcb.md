@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34033"
+id: "bcb:comunicado:34033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34033"
 titulo: "Comunicado N° 34.033"
-data_publicacao: "2019-08-21"
+data: "2019-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-21"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.033
 

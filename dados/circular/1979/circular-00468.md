@@ -1,15 +1,20 @@
 ---
-id: "circular-468"
+id: "bcb:circular:468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "468"
 titulo: "Circular Nº 468"
-data_publicacao: "1979-10-26"
+data: "1979-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "GUIA DE EXPORTACAO - DESVINCULACAO DO CONTRATO DE CAMBIO NA CACEX."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-10-26"
 ementa: "GUIA DE EXPORTACAO - DESVINCULACAO DO CONTRATO DE CAMBIO NA CACEX."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 468
 

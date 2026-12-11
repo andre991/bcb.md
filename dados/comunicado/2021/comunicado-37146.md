@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37146"
+id: "bcb:comunicado:37146"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37146"
 titulo: "Comunicado N° 37.146"
-data_publicacao: "2021-05-17"
+data: "2021-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em exercer o controle de Sociedade de Crédito Direto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37146"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-17"
 ementa: "Divulga nome de pessoa com interesse em exercer o controle de Sociedade de Crédito Direto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37146"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.146
 

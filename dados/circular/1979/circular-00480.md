@@ -1,15 +1,20 @@
 ---
-id: "circular-480"
+id: "bcb:circular:480"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "480"
 titulo: "Circular Nº 480"
-data_publicacao: "1979-12-10"
+data: "1979-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares às Resoluções ns. 588/1979 e 432/1977, relativamente à liberação de depósitos em moeda estrangeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=480"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-10"
 ementa: "Baixa normas complementares às Resoluções ns. 588/1979 e 432/1977, relativamente à liberação de depósitos em moeda estrangeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=480"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 480
 

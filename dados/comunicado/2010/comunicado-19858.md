@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19858"
+id: "bcb:comunicado:19858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19858"
 titulo: "COMUNICADO N. 019858"
-data_publicacao: "2010-06-24"
+data: "2010-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras partici- pantes do módulo Oferta Pública Formal Eletrônica (OFPUB)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-24"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras partici- pantes do módulo Oferta Pública Formal Eletrônica (OFPUB)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019858
 

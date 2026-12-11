@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4352"
+id: "bcb:comunicado:4352"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4352"
 titulo: "COMUNICADO N. 004352"
-data_publicacao: "1994-12-21"
+data: "1994-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o levantamento de restricoes cambiais impostas ao Haiti."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4352"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-21"
 ementa: "Comunica o levantamento de restricoes cambiais impostas ao Haiti."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4352"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004352
 

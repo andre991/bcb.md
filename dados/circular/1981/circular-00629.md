@@ -1,15 +1,20 @@
 ---
-id: "circular-629"
+id: "bcb:circular:629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "629"
 titulo: "Circular Nº 629"
-data_publicacao: "1981-04-27"
+data: "1981-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - FERTILIZANTES - ALTERACAO DAS NORMAS DE FINANCIAMENTO - LIBERACAO PELO CONSELHO INTERMINISTERIAL DE PRECOS DOS FERTILIZANTES SIMPLES E DAS MISTURAS NPK - ALTERACAO DO MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-04-27"
 ementa: "CREDITO RURAL - FERTILIZANTES - ALTERACAO DAS NORMAS DE FINANCIAMENTO - LIBERACAO PELO CONSELHO INTERMINISTERIAL DE PRECOS DOS FERTILIZANTES SIMPLES E DAS MISTURAS NPK - ALTERACAO DO MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 629
 

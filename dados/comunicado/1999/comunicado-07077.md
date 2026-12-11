@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7077"
+id: "bcb:comunicado:7077"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7077"
 titulo: "COMUNICADO N. 007077"
-data_publicacao: "1999-11-19"
+data: "1999-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA CONDICOES PARA ACOLHIMENTO DE PROPOSTAS PARA COMPRA DE LETRAS DO BANCO CENTRAL DO BRASIL (LBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7077"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-19"
 ementa: "DIVULGA CONDICOES PARA ACOLHIMENTO DE PROPOSTAS PARA COMPRA DE LETRAS DO BANCO CENTRAL DO BRASIL (LBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7077"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007077
 

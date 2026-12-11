@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3099"
+id: "bcb:carta-circular:3099"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3099"
 titulo: "Carta Circular Nº 3.099"
-data_publicacao: "2003-06-17"
+data: "2003-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa das informações relativas à Circular nº 2.889, de 1.999 - Operações de Consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3099"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-17"
 ementa: "Esclarece sobre a remessa das informações relativas à Circular nº 2.889, de 1.999 - Operações de Consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3099"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.099
 

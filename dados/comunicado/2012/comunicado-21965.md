@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21965"
+id: "bcb:comunicado:21965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21965"
 titulo: "Comunicado Nº 21.965"
-data_publicacao: "2012-02-07"
+data: "2012-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Modal S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-07"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Modal S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.965
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1928"
+id: "bcb:circular:1928"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1928"
 titulo: "Circular Nº 1.928"
-data_publicacao: "1991-04-03"
+data: "1991-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS DE APLICACAO FINANCEIRA (FUNDAO) - AQUISICAO DE QUOTAS DO FUNDO DE DESENVOLVIMENTO SOCIAL - ALTERACAO DA DATA PARA A TERCEIRA QUARTA FEIRA DO MES DE ABRIL DE 1991 PARA O INICIO DA AQUISICAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1928"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-03"
 ementa: "FUNDOS DE APLICACAO FINANCEIRA (FUNDAO) - AQUISICAO DE QUOTAS DO FUNDO DE DESENVOLVIMENTO SOCIAL - ALTERACAO DA DATA PARA A TERCEIRA QUARTA FEIRA DO MES DE ABRIL DE 1991 PARA O INICIO DA AQUISICAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1928"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.928
 

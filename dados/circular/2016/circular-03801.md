@@ -1,15 +1,20 @@
 ---
-id: "circular-3801"
+id: "bcb:circular:3801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3801"
 titulo: "Circular N° 3.801"
-data_publicacao: "2016-07-07"
+data: "2016-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Sistema de Exigibilidades do Crédito Rural (Sisex)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-07"
 ementa: "Institui o Sistema de Exigibilidades do Crédito Rural (Sisex)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.801
 

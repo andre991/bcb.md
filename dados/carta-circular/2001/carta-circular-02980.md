@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2980"
+id: "bcb:carta-circular:2980"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2980"
 titulo: "Carta Circular Nº 2.980"
-data_publicacao: "2001-09-20"
+data: "2001-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento sobre Contrato de Cambio e Classificacao de Operacoes do Mercado de Cambio de Taxas Livres."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2980"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-20"
 ementa: "Altera o Regulamento sobre Contrato de Cambio e Classificacao de Operacoes do Mercado de Cambio de Taxas Livres."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2980"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.980
 

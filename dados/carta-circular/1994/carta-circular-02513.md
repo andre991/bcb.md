@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2513"
+id: "bcb:carta-circular:2513"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2513"
 titulo: "Carta Circular Nº 2.513"
-data_publicacao: "1994-12-02"
+data: "1994-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracao no valor-limite dos cheques trocados nas sessoes especificas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2513"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-02"
 ementa: "Divulga alteracao no valor-limite dos cheques trocados nas sessoes especificas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2513"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.513
 

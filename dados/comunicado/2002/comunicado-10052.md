@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10052"
+id: "bcb:comunicado:10052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10052"
 titulo: "COMUNICADO N. 010052"
-data_publicacao: "2002-09-10"
+data: "2002-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Solidus S.A. Corretora de Câmbio e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-10"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Solidus S.A. Corretora de Câmbio e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010052
 

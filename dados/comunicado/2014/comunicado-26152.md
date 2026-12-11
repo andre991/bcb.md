@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26152"
+id: "bcb:comunicado:26152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26152"
 titulo: "Comunicado Nº 26.152"
-data_publicacao: "2014-07-17"
+data: "2014-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa de informações solicitadas pela Comissão Parlamentar Mista de Inquérito (CPMI) da Petrobras (CPMIPETRO), em meio eletrônico."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-17"
 ementa: "Divulga os procedimentos para a remessa de informações solicitadas pela Comissão Parlamentar Mista de Inquérito (CPMI) da Petrobras (CPMIPETRO), em meio eletrônico."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.152
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8939"
+id: "bcb:comunicado:8939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8939"
 titulo: "COMUNICADO N. 008939"
-data_publicacao: "2001-10-13"
+data: "2001-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no periodo de 15/10 a 19/10/2001"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-13"
 ementa: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no periodo de 15/10 a 19/10/2001"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008939
 

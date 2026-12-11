@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20286"
+id: "bcb:comunicado:20286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20286"
 titulo: "COMUNICADO N. 020286"
-data_publicacao: "2010-11-05"
+data: "2010-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-05"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020286
 

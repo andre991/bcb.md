@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2636"
+id: "bcb:carta-circular:2636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2636"
 titulo: "Carta Circular Nº 2.636"
-data_publicacao: "1996-03-25"
+data: "1996-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece procedimentos contábeis relativos a despesas de atualização de valor residual garantido e reintegração de posse de bem arrendado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-25"
 ementa: "Esclarece procedimentos contábeis relativos a despesas de atualização de valor residual garantido e reintegração de posse de bem arrendado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.636
 

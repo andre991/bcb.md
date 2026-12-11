@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2176"
+id: "bcb:carta-circular:2176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2176"
 titulo: "Carta Circular Nº 2.176"
-data_publicacao: "1991-07-06"
+data: "1991-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NOVOS PROCEDIMENTOS PARA O SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-06"
 ementa: "ESTABELECE NOVOS PROCEDIMENTOS PARA O SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.176
 

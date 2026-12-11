@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3351"
+id: "bcb:carta-circular:3351"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3351"
 titulo: "Carta Circular Nº 3.351"
-data_publicacao: "2008-11-14"
+data: "2008-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados na entrega do contrato, garantias correspondentes e na liquidação financeira, relativos aos Comunicados que tratam de leilão de taxa para concessão de empréstimo em moeda estrangeira pelo Banco Central do Brasil"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3351"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-14"
 ementa: "Divulga procedimentos a serem observados na entrega do contrato, garantias correspondentes e na liquidação financeira, relativos aos Comunicados que tratam de leilão de taxa para concessão de empréstimo em moeda estrangeira pelo Banco Central do Brasil"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3351"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.351
 

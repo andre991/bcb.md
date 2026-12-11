@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3222"
+id: "bcb:comunicado:3222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3222"
 titulo: "COMUNICADO N. 003222"
-data_publicacao: "1993-03-04"
+data: "1993-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE A RESPEITO DE QUESTOES LEVAN- TADAS SOBRE A APLICABILIDADE DA CIRCU- LAR N. 2.280, DE 16.02.93."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-04"
 ementa: "ESCLARECE A RESPEITO DE QUESTOES LEVAN- TADAS SOBRE A APLICABILIDADE DA CIRCU- LAR N. 2.280, DE 16.02.93."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003222
 

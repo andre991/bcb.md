@@ -1,15 +1,20 @@
 ---
-id: "circular-3899"
+id: "bcb:circular:3899"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3899"
 titulo: "Circular N° 3.899"
-data_publicacao: "2018-05-17"
+data: "2018-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.862, de 7 de dezembro de 2017, que estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco na forma simplificada (RWAS5) referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWACSimp)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3899"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-17"
 ementa: "Altera a Circular nº 3.862, de 7 de dezembro de 2017, que estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco na forma simplificada (RWAS5) referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWACSimp)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3899"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.899
 

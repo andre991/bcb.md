@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1039"
+id: "bcb:ato-do-presidente:1039"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1039"
 titulo: "ATO-PRESI N. 001039"
-data_publicacao: "2003-09-02"
+data: "2003-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 979, de 01.08.2002, publicado no Diário Oficial da União de 02.08.2002, a ADMINISTRADORA DE CONSÓRCIO ALBUQUERQUE S/C LTDA. (CNPJ 01.230.473/0001-48), com sede em Anápolis (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1039"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-02"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 979, de 01.08.2002, publicado no Diário Oficial da União de 02.08.2002, a ADMINISTRADORA DE CONSÓRCIO ALBUQUERQUE S/C LTDA. (CNPJ 01.230.473/0001-48), com sede em Anápolis (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1039"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001039
 

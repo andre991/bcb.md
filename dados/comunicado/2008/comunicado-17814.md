@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17814"
+id: "bcb:comunicado:17814"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17814"
 titulo: "COMUNICADO N. 017814"
-data_publicacao: "2008-12-16"
+data: "2008-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banestes S.A. - Banco do Estado do Espírito Santo"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17814"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banestes S.A. - Banco do Estado do Espírito Santo"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17814"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017814
 

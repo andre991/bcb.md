@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1178"
+id: "bcb:ato-do-presidente:1178"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1178"
 titulo: "ATO-PRESI N. 001178"
-data_publicacao: "2010-12-02"
+data: "2010-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que o CONSÓRCIO NACIONAL SANTA IGNEZ S/C LTDA. (CNPJ 03.658.697/0001-80), com sede em Brasília (DF), foi submetido pelo Ato-Presi nº 1.146, de 10 de julho de 2008, publicado no Diário Oficial da União de 11 de julho de 2008;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1178"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-02"
 ementa: "I - declarar cessada a liquidação extrajudicial a que o CONSÓRCIO NACIONAL SANTA IGNEZ S/C LTDA. (CNPJ 03.658.697/0001-80), com sede em Brasília (DF), foi submetido pelo Ato-Presi nº 1.146, de 10 de julho de 2008, publicado no Diário Oficial da União de 11 de julho de 2008;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1178"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001178
 

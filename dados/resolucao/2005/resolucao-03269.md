@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3269"
+id: "bcb:resolucao:3269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3269"
 titulo: "Resolução Nº 3.269"
-data_publicacao: "2005-03-17"
+data: "2005-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de prazo adicional para pagamento de parcelas dos financiamentos de custeio de trigo e sobre a concessão de prazo, na forma do MCR 2-6-9, para pagamento de prestações relativas a financiamentos ao amparo de Programas de Investimentos Agropecuários com recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), equalizados pelo Tesouro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-17"
 ementa: "Dispõe sobre concessão de prazo adicional para pagamento de parcelas dos financiamentos de custeio de trigo e sobre a concessão de prazo, na forma do MCR 2-6-9, para pagamento de prestações relativas a financiamentos ao amparo de Programas de Investimentos Agropecuários com recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), equalizados pelo Tesouro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.269
 

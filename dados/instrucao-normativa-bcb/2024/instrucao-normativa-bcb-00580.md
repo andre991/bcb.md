@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-580"
+id: "bcb:instrucao-normativa-bcb:580"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "580"
 titulo: "Instrução Normativa BCB N° 580"
-data_publicacao: "2024-12-30"
+data: "2024-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 508, de 30 de agosto de 2024, que estabelece os procedimentos necessários para os testes formais de homologação no Pix, para ajustar dispositivos referentes à instituição usuária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=580"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-30"
 ementa: "Altera a Instrução Normativa BCB nº 508, de 30 de agosto de 2024, que estabelece os procedimentos necessários para os testes formais de homologação no Pix, para ajustar dispositivos referentes à instituição usuária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=580"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 580
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4633"
+id: "bcb:resolucao:4633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4633"
 titulo: "Resolução N° 4.633"
-data_publicacao: "2018-02-22"
+data: "2018-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.444, de 13 de novembro de 2015, que dispõe sobre as normas que disciplinam a aplicação dos recursos das reservas técnicas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização, das entidades abertas de previdência complementar e dos resseguradores locais, sobre as aplicações dos recursos exigidos no País para a garantia das obrigações de ressegurador admitido e sobre a carteira dos Fundos de Aposentadoria Programada Individual (Fapi)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-22"
 ementa: "Altera a Resolução nº 4.444, de 13 de novembro de 2015, que dispõe sobre as normas que disciplinam a aplicação dos recursos das reservas técnicas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização, das entidades abertas de previdência complementar e dos resseguradores locais, sobre as aplicações dos recursos exigidos no País para a garantia das obrigações de ressegurador admitido e sobre a carteira dos Fundos de Aposentadoria Programada Individual (Fapi)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.633
 

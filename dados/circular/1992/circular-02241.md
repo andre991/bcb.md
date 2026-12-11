@@ -1,15 +1,20 @@
 ---
-id: "circular-2241"
+id: "bcb:circular:2241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2241"
 titulo: "Circular Nº 2.241"
-data_publicacao: "1992-10-07"
+data: "1992-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a formalização de financiamento de custeio e de comercialização agrícola em um único instrumento de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-07"
 ementa: "Dispõe sobre a formalização de financiamento de custeio e de comercialização agrícola em um único instrumento de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.241
 

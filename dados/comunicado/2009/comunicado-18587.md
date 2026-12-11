@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18587"
+id: "bcb:comunicado:18587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18587"
 titulo: "COMUNICADO N. 018587"
-data_publicacao: "2009-06-17"
+data: "2009-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Santander (Brasil) S.A., Banco de Pernambuco S.A. - BANDEPE e Banco Comercial e de Investimento Sudameris S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Santander (Brasil) S.A., Banco de Pernambuco S.A. - BANDEPE e Banco Comercial e de Investimento Sudameris S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018587
 

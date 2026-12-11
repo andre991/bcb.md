@@ -1,15 +1,20 @@
 ---
-id: "resolucao-846"
+id: "bcb:resolucao:846"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "846"
 titulo: "Resolução Nº 846"
-data_publicacao: "1983-07-20"
+data: "1983-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - ALTERACAO DA RESOLUCAO 811, DE 29/03/83 - CASTANHAS DO BRASIL (CASTANHA DO PARA) E CERAS ARTIFICIAIS DE OLEO DE MAMONA (RICINO) HIDROGENADO - EXCLUSAO DA RELACAO ANEXA A RESOLUCAO 811, DE 29/03/83 - REDUCAO PARA 1% DA ALIQUOTA INCIDENTE SOBRE AS EXPORTACOES DE SUCO DE TANGERINA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=846"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-20"
 ementa: "IMPOSTO DE EXPORTACAO - ALTERACAO DA RESOLUCAO 811, DE 29/03/83 - CASTANHAS DO BRASIL (CASTANHA DO PARA) E CERAS ARTIFICIAIS DE OLEO DE MAMONA (RICINO) HIDROGENADO - EXCLUSAO DA RELACAO ANEXA A RESOLUCAO 811, DE 29/03/83 - REDUCAO PARA 1% DA ALIQUOTA INCIDENTE SOBRE AS EXPORTACOES DE SUCO DE TANGERINA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=846"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 846
 

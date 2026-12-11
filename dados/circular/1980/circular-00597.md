@@ -1,15 +1,20 @@
 ---
-id: "circular-597"
+id: "bcb:circular:597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "597"
 titulo: "Circular Nº 597"
-data_publicacao: "1980-12-31"
+data: "1980-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "ABERTURA, MOVIMENTACAO E ENCERRAMENTO DE CONTAS DE DEPOSITOS A VISTA E CADASTRO DE EMITENTES DE CHEQUES SEM FUNDOS - CIRCULAR 559, DE 29/07/80 - COMPLEMENTACAO DAS NORMAS QUE DISCIPLINAM A MATERIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-31"
 ementa: "ABERTURA, MOVIMENTACAO E ENCERRAMENTO DE CONTAS DE DEPOSITOS A VISTA E CADASTRO DE EMITENTES DE CHEQUES SEM FUNDOS - CIRCULAR 559, DE 29/07/80 - COMPLEMENTACAO DAS NORMAS QUE DISCIPLINAM A MATERIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 597
 

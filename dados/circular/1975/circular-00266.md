@@ -1,15 +1,20 @@
 ---
-id: "circular-266"
+id: "bcb:circular:266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "266"
 titulo: "Circular Nº 266"
-data_publicacao: "1975-08-05"
+data: "1975-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "APRESENTA MINUTA DE CIRCULAR COM NORMAS COMPLEMENTARES PARA A RESOLUCAO 335, DE 05/08/75, QUE TRATA DA CONCESSAO DE BENEFICIO PECUNIARIO AOS TOMADORES DE FINANCIAMENTOS E EMPRESTIMOS EXTERNOS SOBRE JUROS, COMISSOES E DESPESAS DECORRENTES DESSES FINANCIAMENTOS E EMPRESTIMOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-08-05"
 ementa: "APRESENTA MINUTA DE CIRCULAR COM NORMAS COMPLEMENTARES PARA A RESOLUCAO 335, DE 05/08/75, QUE TRATA DA CONCESSAO DE BENEFICIO PECUNIARIO AOS TOMADORES DE FINANCIAMENTOS E EMPRESTIMOS EXTERNOS SOBRE JUROS, COMISSOES E DESPESAS DECORRENTES DESSES FINANCIAMENTOS E EMPRESTIMOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 266
 

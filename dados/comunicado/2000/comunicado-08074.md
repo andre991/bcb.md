@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8074"
+id: "bcb:comunicado:8074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8074"
 titulo: "COMUNICADO N. 008074"
-data_publicacao: "2000-12-13"
+data: "2000-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Define procedimentos a serem observados no dia 29 de dezembro de 2000, relativamente as operacoes de cambio e respectivos registros no SISBACEN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-13"
 ementa: "Define procedimentos a serem observados no dia 29 de dezembro de 2000, relativamente as operacoes de cambio e respectivos registros no SISBACEN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008074
 

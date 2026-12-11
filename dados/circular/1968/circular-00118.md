@@ -1,15 +1,20 @@
 ---
-id: "circular-118"
+id: "bcb:circular:118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "118"
 titulo: "Circular Nº 118"
-data_publicacao: "1968-06-17"
+data: "1968-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica aos estabelecimentos bancários normas para o cumprimento da Resolução nº 69/1967, relativamente à utilização de crédito rural para aquisição de bovinos destinados à engorda, e para atividade pesqueira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-06-17"
 ementa: "Comunica aos estabelecimentos bancários normas para o cumprimento da Resolução nº 69/1967, relativamente à utilização de crédito rural para aquisição de bovinos destinados à engorda, e para atividade pesqueira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 118
 

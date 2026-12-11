@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1876"
+id: "bcb:resolucao:1876"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1876"
 titulo: "Resolução Nº 1.876"
-data_publicacao: "1991-10-10"
+data: "1991-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A FORMALIZAÇÃO DE FINANCIAMENTO DE CUSTEIO E DE COMERCIALIZAÇÃO AGRÍCOLA EM UM ÚNICO INSTRUMENTO DE CRÉDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1876"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-10"
 ementa: "DISPÕE SOBRE A FORMALIZAÇÃO DE FINANCIAMENTO DE CUSTEIO E DE COMERCIALIZAÇÃO AGRÍCOLA EM UM ÚNICO INSTRUMENTO DE CRÉDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1876"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.876
 

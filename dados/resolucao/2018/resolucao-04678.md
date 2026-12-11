@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4678"
+id: "bcb:resolucao:4678"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4678"
 titulo: "Resolução N° 4.678"
-data_publicacao: "2018-07-31"
+data: "2018-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a apuração dos limites de exposição por cliente pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4678"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-31"
 ementa: "Dispõe sobre a apuração dos limites de exposição por cliente pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4678"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.678
 

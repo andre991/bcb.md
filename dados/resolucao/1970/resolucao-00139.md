@@ -1,15 +1,20 @@
 ---
-id: "resolucao-139"
+id: "bcb:resolucao:139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "139"
 titulo: "Resolução Nº 139"
-data_publicacao: "1970-02-18"
+data: "1970-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "INVESTIMENTOS BRASILEIROS NO EXTERIOR - ESTABELECE NORMAS SOBRE O CONTROLE DAS DECLARACOES DE BENS E VALORES NO EXTERIOR A QUE ESTAO SUJEITAS AS PESSOAS FISICAS OU JURIDICAS RESIDENTES, DOMICILIADAS OU COM SEDE NO BRASIL - PROPOE A CENTRALIZACAO NO MINISTERIO DA FAZENDA DO RECEBIMENTO E CONTROLE DAS DECLARACOES DE BENS E VALORES TRATADAS NO DECRETO-LEI 1060."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-02-18"
 ementa: "INVESTIMENTOS BRASILEIROS NO EXTERIOR - ESTABELECE NORMAS SOBRE O CONTROLE DAS DECLARACOES DE BENS E VALORES NO EXTERIOR A QUE ESTAO SUJEITAS AS PESSOAS FISICAS OU JURIDICAS RESIDENTES, DOMICILIADAS OU COM SEDE NO BRASIL - PROPOE A CENTRALIZACAO NO MINISTERIO DA FAZENDA DO RECEBIMENTO E CONTROLE DAS DECLARACOES DE BENS E VALORES TRATADAS NO DECRETO-LEI 1060."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 139
 

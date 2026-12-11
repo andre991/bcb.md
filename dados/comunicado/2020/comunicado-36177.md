@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36177"
+id: "bcb:comunicado:36177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36177"
 titulo: "Comunicado N° 36.177"
-data_publicacao: "2020-09-16"
+data: "2020-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica estabelecimento de cronograma específico para a implementação em ambiente de homologação e produção dos serviços da versão 5.01 do Catálogo de Serviços do SFN relacionados às Linhas Financeiras de Liquidez (LFL)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-16"
 ementa: "Comunica estabelecimento de cronograma específico para a implementação em ambiente de homologação e produção dos serviços da versão 5.01 do Catálogo de Serviços do SFN relacionados às Linhas Financeiras de Liquidez (LFL)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.177
 

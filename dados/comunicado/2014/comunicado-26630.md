@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26630"
+id: "bcb:comunicado:26630"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26630"
 titulo: "Comunicado Nº 26.630"
-data_publicacao: "2014-10-21"
+data: "2014-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Empresarial do Vale São Patrício Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26630"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-21"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Empresarial do Vale São Patrício Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26630"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.630
 

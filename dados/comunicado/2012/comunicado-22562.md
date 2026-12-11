@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22562"
+id: "bcb:comunicado:22562"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22562"
 titulo: "Comunicado Nº 22.562"
-data_publicacao: "2012-05-30"
+data: "2012-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural dos Plantadores de Cana da Zona de Guariba -Coopecredi, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22562"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-30"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural dos Plantadores de Cana da Zona de Guariba -Coopecredi, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22562"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.562
 

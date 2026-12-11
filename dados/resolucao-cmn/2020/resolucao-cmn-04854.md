@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4854"
+id: "bcb:resolucao-cmn:4854"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4854"
 titulo: "Resolução CMN N° 4.854"
-data_publicacao: "2020-09-24"
+data: "2020-09-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre as operações de microcrédito, inclusive as de microcrédito produtivo orientado, realizadas pelas instituições financeiras e sobre o direcionamento de recursos para essas operações."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4854"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-24"
 ementa: "Dispõe sobre as operações de microcrédito, inclusive as de microcrédito produtivo orientado, realizadas pelas instituições financeiras e sobre o direcionamento de recursos para essas operações."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4854"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.854
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8099"
+id: "bcb:comunicado:8099"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8099"
 titulo: "COMUNICADO N. 008099"
-data_publicacao: "2000-12-26"
+data: "2000-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos pertinentes a autorizacao para funcionamento de dependencia de instituicao financeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8099"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-26"
 ementa: "Divulga esclarecimentos pertinentes a autorizacao para funcionamento de dependencia de instituicao financeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8099"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008099
 

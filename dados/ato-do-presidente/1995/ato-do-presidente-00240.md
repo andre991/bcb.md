@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-240"
+id: "bcb:ato-do-presidente:240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "240"
 titulo: "ATO-PRESI N. 000240"
-data_publicacao: "1995-03-09"
+data: "1995-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ANTONIO ROBERTO NOBREGA TELLES DE MENEZES das funcoes de liquidante da OPEN S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS, ora sob regime de liquidacao extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-09"
 ementa: "I - dispensar o Sr. ANTONIO ROBERTO NOBREGA TELLES DE MENEZES das funcoes de liquidante da OPEN S.A. CORRETORA DE CAMBIO E VALORES MOBILIARIOS, ora sob regime de liquidacao extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000240
 

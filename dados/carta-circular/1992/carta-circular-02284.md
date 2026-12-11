@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2284"
+id: "bcb:carta-circular:2284"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2284"
 titulo: "Carta Circular Nº 2.284"
-data_publicacao: "1992-06-10"
+data: "1992-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a classificação contábil de depósitos a prazo de que trata a Circular n. 1.245/87 e cria subtítulo no Cosif."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2284"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-10"
 ementa: "Altera a classificação contábil de depósitos a prazo de que trata a Circular n. 1.245/87 e cria subtítulo no Cosif."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2284"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.284
 

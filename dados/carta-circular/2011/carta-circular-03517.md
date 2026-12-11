@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3517"
+id: "bcb:carta-circular:3517"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3517"
 titulo: "Carta Circular Nº 3.517"
-data_publicacao: "2011-07-27"
+data: "2011-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida os procedimentos a serem observados na remessa de informações ao Sistema de Informações de Créditos (SCR), de que trata a Circular nº 3.445, de 26 de março de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3517"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-27"
 ementa: "Altera e consolida os procedimentos a serem observados na remessa de informações ao Sistema de Informações de Créditos (SCR), de que trata a Circular nº 3.445, de 26 de março de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3517"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.517
 

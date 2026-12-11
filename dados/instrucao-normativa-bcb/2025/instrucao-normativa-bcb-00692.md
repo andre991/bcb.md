@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-692"
+id: "bcb:instrucao-normativa-bcb:692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "692"
 titulo: "Instrução Normativa BCB N° 692"
-data_publicacao: "2025-12-19"
+data: "2025-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança e para a contratação de financiamento imobiliário, de que trata a Resolução nº 4.676, de 31 de julho de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-19"
 ementa: "Estabelece os procedimentos para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança e para a contratação de financiamento imobiliário, de que trata a Resolução nº 4.676, de 31 de julho de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 692
 

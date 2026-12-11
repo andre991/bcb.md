@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3143"
+id: "bcb:carta-circular:3143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3143"
 titulo: "Carta Circular Nº 3.143"
-data_publicacao: "2004-08-13"
+data: "2004-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos quanto à apuração e à prestação de informações do direcionamento de depósitos à vista para operações de microfinanças, relativas ao período de julho de 2003 a julho de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-13"
 ementa: "Divulga esclarecimentos quanto à apuração e à prestação de informações do direcionamento de depósitos à vista para operações de microfinanças, relativas ao período de julho de 2003 a julho de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.143
 

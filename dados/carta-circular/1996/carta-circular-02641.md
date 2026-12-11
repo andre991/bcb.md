@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2641"
+id: "bcb:carta-circular:2641"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2641"
 titulo: "Carta Circular Nº 2.641"
-data_publicacao: "1996-04-19"
+data: "1996-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para preenchimento do Documento nº 5 do MCR (RECOR) para efeito de registro de operações de crédito rural alongadas ou renegociadas ao amparo da Lei nº 9.138, de 29.11.95, e da Resolução nº 2.238, de 31.01.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2641"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-19"
 ementa: "Divulga instruções para preenchimento do Documento nº 5 do MCR (RECOR) para efeito de registro de operações de crédito rural alongadas ou renegociadas ao amparo da Lei nº 9.138, de 29.11.95, e da Resolução nº 2.238, de 31.01.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2641"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.641
 

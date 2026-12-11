@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6426"
+id: "bcb:comunicado:6426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6426"
 titulo: "COMUNICADO N. 006426"
-data_publicacao: "1998-10-19"
+data: "1998-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil - Serie A (BBCA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-19"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil - Serie A (BBCA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006426
 

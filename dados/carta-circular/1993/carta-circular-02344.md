@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2344"
+id: "bcb:carta-circular:2344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2344"
 titulo: "Carta Circular Nº 2.344"
-data_publicacao: "1993-01-14"
+data: "1993-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a classificação contábil de despesas decorrentes de saldos credores em reservas, no Cosif."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-14"
 ementa: "Altera a classificação contábil de despesas decorrentes de saldos credores em reservas, no Cosif."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.344
 

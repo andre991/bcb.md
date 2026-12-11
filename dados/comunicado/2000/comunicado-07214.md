@@ -1,14 +1,18 @@
 ---
-id: "comunicado-7214"
+id: "bcb:comunicado:7214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7214"
 titulo: "COMUNICADO N. 007214"
-data_publicacao: "2000-01-14"
+data: "2000-01-14"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-14"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007214
 

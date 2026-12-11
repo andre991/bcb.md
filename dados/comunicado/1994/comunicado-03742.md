@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3742"
+id: "bcb:comunicado:3742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3742"
 titulo: "COMUNICADO N. 003742"
-data_publicacao: "1994-03-01"
+data: "1994-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "INFORMA A LIBERACAO DO ACESSO A TRANSACAO SISBACEN A QUE SE RE- FERE O ART. 37 DO REGULAMENTO ANEXO A CIRCULAR NR. 2.388, DE 17.12.93."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-01"
 ementa: "INFORMA A LIBERACAO DO ACESSO A TRANSACAO SISBACEN A QUE SE RE- FERE O ART. 37 DO REGULAMENTO ANEXO A CIRCULAR NR. 2.388, DE 17.12.93."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003742
 

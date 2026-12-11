@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3306"
+id: "bcb:carta-circular:3306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3306"
 titulo: "Carta Circular Nº 3.306"
-data_publicacao: "2008-03-17"
+data: "2008-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa das informações de que tratam a Resolução nº 3.518, de 2007, Circulares nº 3.371, de 2007 e nº 3.377, de 2008 - Serviços Tarifados e respectivos valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-17"
 ementa: "Esclarece sobre a remessa das informações de que tratam a Resolução nº 3.518, de 2007, Circulares nº 3.371, de 2007 e nº 3.377, de 2008 - Serviços Tarifados e respectivos valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.306
 

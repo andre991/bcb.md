@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2727"
+id: "bcb:resolucao:2727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2727"
 titulo: "Resolução Nº 2.727"
-data_publicacao: "2000-06-08"
+data: "2000-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera redação dos artigos 3º e 7º da Resolução nº 2.653/99, alterada pela Resolução nº 2.668/99, relacionados com operações de crédito com empresas públicas e sociedades de economia mista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-08"
 ementa: "Altera redação dos artigos 3º e 7º da Resolução nº 2.653/99, alterada pela Resolução nº 2.668/99, relacionados com operações de crédito com empresas públicas e sociedades de economia mista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.727
 

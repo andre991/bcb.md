@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2230"
+id: "bcb:comunicado:2230"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2230"
 titulo: "COMUNICADO N. 002230"
-data_publicacao: "1990-11-14"
+data: "1990-11-14"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2230"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-14"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2230"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002230
 

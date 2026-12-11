@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4010"
+id: "bcb:resolucao:4010"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4010"
 titulo: "Resolução Nº 4.010"
-data_publicacao: "2011-09-14"
+data: "2011-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para linha de crédito com subvenção econômica pela União, para financiamentos a empresas dos setores de pedras ornamentais, beneficiamento de madeira, beneficiamento de couro, calçados e artefatos de couro, de têxteis, de confecção, inclusive linha lar, de móveis de madeira, frutas (in natura e processadas), cerâmicas, software e prestação de serviços de tecnologia da informação, autopeças e bens de capital, exceto veículos automotores para transporte de cargas e passageiros, embarcações, aeronaves, vagões e locomotivas ferroviários e metroviários, tratores, colheitadeiras e máquinas rodoviárias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4010"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-14"
 ementa: "Estabelece condições para linha de crédito com subvenção econômica pela União, para financiamentos a empresas dos setores de pedras ornamentais, beneficiamento de madeira, beneficiamento de couro, calçados e artefatos de couro, de têxteis, de confecção, inclusive linha lar, de móveis de madeira, frutas (in natura e processadas), cerâmicas, software e prestação de serviços de tecnologia da informação, autopeças e bens de capital, exceto veículos automotores para transporte de cargas e passageiros, embarcações, aeronaves, vagões e locomotivas ferroviários e metroviários, tratores, colheitadeiras e máquinas rodoviárias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4010"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.010
 

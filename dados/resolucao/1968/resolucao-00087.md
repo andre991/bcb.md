@@ -1,15 +1,20 @@
 ---
-id: "resolucao-87"
+id: "bcb:resolucao:87"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "87"
 titulo: "Resolução Nº 87"
-data_publicacao: "1968-01-24"
+data: "1968-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS PRIVADOS DE INVESTIMENTO - NORMAS PARA ASSUNCAO DE NOVAS RESPONSABILIDADES POR ACEITE EM TITULOS CAMBIARIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=87"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-01-24"
 ementa: "BANCOS PRIVADOS DE INVESTIMENTO - NORMAS PARA ASSUNCAO DE NOVAS RESPONSABILIDADES POR ACEITE EM TITULOS CAMBIARIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=87"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 87
 

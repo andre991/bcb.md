@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4726"
+id: "bcb:comunicado:4726"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4726"
 titulo: "COMUNICADO N. 004726"
-data_publicacao: "1995-08-15"
+data: "1995-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF refe- rentes aos dias 12, 13 e 14 de agosto de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4726"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-15"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF refe- rentes aos dias 12, 13 e 14 de agosto de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4726"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004726
 

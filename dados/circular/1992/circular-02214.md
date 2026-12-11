@@ -1,15 +1,20 @@
 ---
-id: "circular-2214"
+id: "bcb:circular:2214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2214"
 titulo: "Circular Nº 2.214"
-data_publicacao: "1992-08-07"
+data: "1992-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre aplicações com recursos dos depósitos especiais remunerados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-07"
 ementa: "Dispõe sobre aplicações com recursos dos depósitos especiais remunerados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.214
 

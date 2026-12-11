@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2036"
+id: "bcb:comunicado:2036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2036"
 titulo: "COMUNICADO N. 002036"
-data_publicacao: "1990-02-22"
+data: "1990-02-22"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-22"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002036
 

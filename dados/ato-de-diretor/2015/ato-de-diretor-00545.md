@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-545"
+id: "bcb:ato-de-diretor:545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "545"
 titulo: "Ato de Diretor Nº 545"
-data_publicacao: "2015-04-23"
+data: "2015-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Guarumoto Administração de Consórcios S/C Ltda. - Em liquidação extrajudicial - prorrogação do prazo para conclusão dos trabalhos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-23"
 ementa: "Guarumoto Administração de Consórcios S/C Ltda. - Em liquidação extrajudicial - prorrogação do prazo para conclusão dos trabalhos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 545
 

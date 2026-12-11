@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1283"
+id: "bcb:carta-circular:1283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1283"
 titulo: "Carta Circular Nº 1.283"
-data_publicacao: "1985-09-25"
+data: "1985-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-09-25"
 ementa: "ALTERA O MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.283
 

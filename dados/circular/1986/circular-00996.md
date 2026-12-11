@@ -1,15 +1,20 @@
 ---
-id: "circular-996"
+id: "bcb:circular:996"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "996"
 titulo: "Circular Nº 996"
-data_publicacao: "1986-01-31"
+data: "1986-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA O LIMITE OPERACIONAL ESTABELECIDO NA RES CMN 366/76, ART/10, ITEM/II (DO REGULAMENTO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=996"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-31"
 ementa: "FIXA O LIMITE OPERACIONAL ESTABELECIDO NA RES CMN 366/76, ART/10, ITEM/II (DO REGULAMENTO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=996"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 996
 

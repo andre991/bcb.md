@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3141"
+id: "bcb:carta-circular:3141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3141"
 titulo: "Carta Circular Nº 3.141"
-data_publicacao: "2004-07-09"
+data: "2004-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa das informações relativas à Circular 3.239, de 27 de maio de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-09"
 ementa: "Esclarece sobre a remessa das informações relativas à Circular 3.239, de 27 de maio de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.141
 

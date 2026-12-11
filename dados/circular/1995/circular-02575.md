@@ -1,15 +1,20 @@
 ---
-id: "circular-2575"
+id: "bcb:circular:2575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2575"
 titulo: "Circular Nº 2.575"
-data_publicacao: "1995-05-25"
+data: "1995-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Especifica operações não sujeitas ao disposto nos arts. 1º da Resolução nº 2.118, de 19.10.94, e 1º e 2º da Circular nº 2.499, de 20.10.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-25"
 ementa: "Especifica operações não sujeitas ao disposto nos arts. 1º da Resolução nº 2.118, de 19.10.94, e 1º e 2º da Circular nº 2.499, de 20.10.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.575
 

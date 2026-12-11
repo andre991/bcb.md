@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2858"
+id: "bcb:carta-circular:2858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2858"
 titulo: "Carta Circular Nº 2.858"
-data_publicacao: "1999-06-30"
+data: "1999-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece relativamente ao envio de relatorios gerenciais diarios para o cumprimento do estabelecido na Circular n. 2.894, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-30"
 ementa: "Esclarece relativamente ao envio de relatorios gerenciais diarios para o cumprimento do estabelecido na Circular n. 2.894, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.858
 

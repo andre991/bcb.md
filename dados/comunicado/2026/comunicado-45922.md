@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45922"
+id: "bcb:comunicado:45922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45922"
 titulo: "Comunicado N° 45.922"
-data_publicacao: "2026-09-11"
+data: "2026-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 5.13 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-11"
 ementa: "Comunica atualização na versão 5.13 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.922
 

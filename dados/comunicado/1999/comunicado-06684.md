@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6684"
+id: "bcb:comunicado:6684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6684"
 titulo: "COMUNICADO N. 006684"
-data_publicacao: "1999-04-06"
+data: "1999-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administradores do Banco Vetor S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-06"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administradores do Banco Vetor S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006684
 

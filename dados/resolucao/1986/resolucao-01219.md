@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1219"
+id: "bcb:resolucao:1219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1219"
 titulo: "Resolução Nº 1.219"
-data_publicacao: "1986-11-24"
+data: "1986-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - FUNDO DE ASSISTENCIA DE LIQUIDEZ (FAL) - FUNDO DE GARANTIA DE DEPOSITOS E LETRAS IMOBILIARIAS (FGDLI). TRANSFERENCIA DA GESTAO PARA O BANCO CENTRAL DENTRO DO PRAZO DE 120 DIAS, FACE A EXTINCAO DO BANCO NACIONAL DA HABITACAO PELO DECRETO-LEI 2291, DE 21/11/86 - ATE QUE SEJA EFETUADA A TRANSFERENCIA NO PRAZO PREVISTO, A GESTAO DOS FUNDOS FICA A CARGO DA CAIXA ECONOMICA FEDERAL (CEF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-24"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - FUNDO DE ASSISTENCIA DE LIQUIDEZ (FAL) - FUNDO DE GARANTIA DE DEPOSITOS E LETRAS IMOBILIARIAS (FGDLI). TRANSFERENCIA DA GESTAO PARA O BANCO CENTRAL DENTRO DO PRAZO DE 120 DIAS, FACE A EXTINCAO DO BANCO NACIONAL DA HABITACAO PELO DECRETO-LEI 2291, DE 21/11/86 - ATE QUE SEJA EFETUADA A TRANSFERENCIA NO PRAZO PREVISTO, A GESTAO DOS FUNDOS FICA A CARGO DA CAIXA ECONOMICA FEDERAL (CEF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.219
 

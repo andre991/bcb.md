@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37570"
+id: "bcb:comunicado:37570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37570"
 titulo: "Comunicado N° 37.570"
-data_publicacao: "2021-08-25"
+data: "2021-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a intenção da Serasa S.A., inscrita no CNPJ/MF sob o nº 62.173.620/0001-80, de cancelar a autorização para exercício da atividade de registro de ativos financeiros, realizada por meio do Sistema de Registro da Serasa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-25"
 ementa: "Divulga a intenção da Serasa S.A., inscrita no CNPJ/MF sob o nº 62.173.620/0001-80, de cancelar a autorização para exercício da atividade de registro de ativos financeiros, realizada por meio do Sistema de Registro da Serasa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.570
 

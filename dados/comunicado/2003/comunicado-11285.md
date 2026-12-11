@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11285"
+id: "bcb:comunicado:11285"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11285"
 titulo: "COMUNICADO N. 011285"
-data_publicacao: "2003-08-06"
+data: "2003-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco de Desenvolvimento do Espírito Santo S/A - Bandes"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11285"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-08-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco de Desenvolvimento do Espírito Santo S/A - Bandes"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11285"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011285
 

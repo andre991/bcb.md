@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18659"
+id: "bcb:comunicado:18659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18659"
 titulo: "COMUNICADO N. 018659"
-data_publicacao: "2009-07-03"
+data: "2009-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Iatto Empreendimentos Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-03"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Iatto Empreendimentos Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018659
 

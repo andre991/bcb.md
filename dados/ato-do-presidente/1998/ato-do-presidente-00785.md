@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-785"
+id: "bcb:ato-do-presidente:785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "785"
 titulo: "ATO-PRESI N. 000785"
-data_publicacao: "1998-02-16"
+data: "1998-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao ex- trajudicial da MILBANCO LEASING S.A. - ARRENDAMENTO MERCANTIL (CGC n. 25.707.993/0001-67), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-16"
 ementa: "I - decretar, por extensao, a liquidacao ex- trajudicial da MILBANCO LEASING S.A. - ARRENDAMENTO MERCANTIL (CGC n. 25.707.993/0001-67), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000785
 

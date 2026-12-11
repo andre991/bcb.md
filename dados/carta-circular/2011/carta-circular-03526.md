@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3526"
+id: "bcb:carta-circular:3526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3526"
 titulo: "Carta Circular Nº 3.526"
-data_publicacao: "2011-12-14"
+data: "2011-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados para a realização de testes de homologação do novo Sistema Integrado de Registro de Operações de Câmbio - Mercado Interbancário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-14"
 ementa: "Divulga procedimentos a serem observados para a realização de testes de homologação do novo Sistema Integrado de Registro de Operações de Câmbio - Mercado Interbancário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.526
 

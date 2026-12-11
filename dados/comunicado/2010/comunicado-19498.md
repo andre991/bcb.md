@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19498"
+id: "bcb:comunicado:19498"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19498"
 titulo: "COMUNICADO N. 019498"
-data_publicacao: "2010-03-26"
+data: "2010-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural do Meio Oeste Catarinense - SICOOB/SC CREDIMOC, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19498"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-26"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural do Meio Oeste Catarinense - SICOOB/SC CREDIMOC, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19498"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019498
 

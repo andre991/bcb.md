@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4298"
+id: "bcb:resolucao:4298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4298"
 titulo: "Resolução Nº 4.298"
-data_publicacao: "2013-12-30"
+data: "2013-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a concessão de rebate para a liquidação e a renegociação das operações contratadas ao amparo das linhas de crédito para os Grupos “A” e “A/C” do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-30"
 ementa: "Autoriza a concessão de rebate para a liquidação e a renegociação das operações contratadas ao amparo das linhas de crédito para os Grupos “A” e “A/C” do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.298
 

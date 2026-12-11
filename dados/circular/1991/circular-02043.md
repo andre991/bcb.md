@@ -1,15 +1,20 @@
 ---
-id: "circular-2043"
+id: "bcb:circular:2043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2043"
 titulo: "Circular Nº 2.043"
-data_publicacao: "1991-09-23"
+data: "1991-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "CONDENSA NORMAS DO RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE RECURSOS A VISTA E DISPOE SOBRE OS MEIOS PARA INFORMACAO DOS DADOS PARA APURACAO DA EXIGIBILIDADE DE RECOLHIMENTO VIA SISBACEN."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-23"
 ementa: "CONDENSA NORMAS DO RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE RECURSOS A VISTA E DISPOE SOBRE OS MEIOS PARA INFORMACAO DOS DADOS PARA APURACAO DA EXIGIBILIDADE DE RECOLHIMENTO VIA SISBACEN."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.043
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5213"
+id: "bcb:comunicado:5213"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5213"
 titulo: "COMUNICADO N. 005213"
-data_publicacao: "1996-07-19"
+data: "1996-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica, as Instituicoes Financei- ras e Bolsas de Valores, a decreta- cao da liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE CAM- POS LTDA. - CREDICAMPOS, nomeacao do respectivo liquidante e incidencia de indisponibilidade sobre os bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5213"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-19"
 ementa: "Comunica, as Instituicoes Financei- ras e Bolsas de Valores, a decreta- cao da liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE CAM- POS LTDA. - CREDICAMPOS, nomeacao do respectivo liquidante e incidencia de indisponibilidade sobre os bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5213"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005213
 

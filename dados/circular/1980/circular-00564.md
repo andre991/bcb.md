@@ -1,15 +1,20 @@
 ---
-id: "circular-564"
+id: "bcb:circular:564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "564"
 titulo: "Circular Nº 564"
-data_publicacao: "1980-08-29"
+data: "1980-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - APURACAO DE IRREGULARIDADES - TRANSFERE PARA AS INSTITUICOES FINANCEIRAS A COMPETENCIA PARA PROMOVER EX OFFICIO A INTERPELACAO DOS INFRATORES - AS SANCOES REGULAMENTARES SERAO APLICADAS PELO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-08-29"
 ementa: "CREDITO RURAL - APURACAO DE IRREGULARIDADES - TRANSFERE PARA AS INSTITUICOES FINANCEIRAS A COMPETENCIA PARA PROMOVER EX OFFICIO A INTERPELACAO DOS INFRATORES - AS SANCOES REGULAMENTARES SERAO APLICADAS PELO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 564
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16468"
+id: "bcb:comunicado:16468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16468"
 titulo: "COMUNICADO N. 016468"
-data_publicacao: "2008-01-25"
+data: "2008-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa E.UM - Corretora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-25"
 ementa: "Divulga Declaração de Propósito de constituição da empresa E.UM - Corretora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016468
 

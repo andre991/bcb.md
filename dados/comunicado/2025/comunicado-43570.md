@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43570"
+id: "bcb:comunicado:43570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43570"
 titulo: "Comunicado N° 43.570"
-data_publicacao: "2025-07-28"
+data: "2025-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-28"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.570
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9609"
+id: "bcb:comunicado:9609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9609"
 titulo: "COMUNICADO N. 009609"
-data_publicacao: "2002-06-12"
+data: "2002-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga entendimento de que a formação e o funcionamento de grupos para aquisição de bens por meio de sociedades em contas de participação não tem respaldo legal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-12"
 ementa: "Divulga entendimento de que a formação e o funcionamento de grupos para aquisição de bens por meio de sociedades em contas de participação não tem respaldo legal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009609
 

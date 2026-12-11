@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-617"
+id: "bcb:ato-de-diretor:617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "617"
 titulo: "Ato de Diretor N° 617"
-data_publicacao: "2017-05-23"
+data: "2017-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Cooperativa de Crédito Rural de Rio Bonito Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-23"
 ementa: "Declara cessada a liquidação extrajudicial da Cooperativa de Crédito Rural de Rio Bonito Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 617
 

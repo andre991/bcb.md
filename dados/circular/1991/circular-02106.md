@@ -1,15 +1,20 @@
 ---
-id: "circular-2106"
+id: "bcb:circular:2106"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2106"
 titulo: "Circular Nº 2.106"
-data_publicacao: "1991-12-20"
+data: "1991-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Programa Federal de Desregulamentação - Decreto nº 99.179, de 15.03.90 - Extingue o documento Carteira de Câmbio Normas Contábeis - COCAM e altera o Plano Contábil das Instituições do Sistema Financeiro Nacional - COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2106"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-20"
 ementa: "Programa Federal de Desregulamentação - Decreto nº 99.179, de 15.03.90 - Extingue o documento Carteira de Câmbio Normas Contábeis - COCAM e altera o Plano Contábil das Instituições do Sistema Financeiro Nacional - COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2106"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.106
 

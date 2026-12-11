@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4448"
+id: "bcb:comunicado:4448"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4448"
 titulo: "COMUNICADO N. 004448"
-data_publicacao: "1995-02-14"
+data: "1995-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 11, 12 e 13 de fevereiro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4448"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-14"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 11, 12 e 13 de fevereiro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4448"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004448
 

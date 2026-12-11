@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38484"
+id: "bcb:comunicado:38484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38484"
 titulo: "Comunicado N° 38.484"
-data_publicacao: "2022-03-25"
+data: "2022-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Aposição de assinatura digital em documentos de instrução de processo de autorização conduzido pelo Departamento de Organização do Sistema Financeiro (Deorf), nos termos da Instrução Normativa BCB nº 77, de 11 de fevereiro de 2021, alterada pela Instrução Normativa BCB nº 231, de 25 de janeiro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-25"
 ementa: "Aposição de assinatura digital em documentos de instrução de processo de autorização conduzido pelo Departamento de Organização do Sistema Financeiro (Deorf), nos termos da Instrução Normativa BCB nº 77, de 11 de fevereiro de 2021, alterada pela Instrução Normativa BCB nº 231, de 25 de janeiro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.484
 

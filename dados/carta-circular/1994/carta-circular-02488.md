@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2488"
+id: "bcb:carta-circular:2488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2488"
 titulo: "Carta Circular Nº 2.488"
-data_publicacao: "1994-09-01"
+data: "1994-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os encargos financeiros aplicaveis aos financiamentos do PRONAGRI no periodo de 01.07.94 a 31.12.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-01"
 ementa: "Divulga os encargos financeiros aplicaveis aos financiamentos do PRONAGRI no periodo de 01.07.94 a 31.12.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.488
 

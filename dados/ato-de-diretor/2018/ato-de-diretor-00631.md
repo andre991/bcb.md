@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-631"
+id: "bcb:ato-de-diretor:631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "631"
 titulo: "Ato de Diretor N° 631"
-data_publicacao: "2018-04-26"
+data: "2018-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta o encerramento da liquidação extrajudicial da Marcas Reunidas Administradora de Consórcios S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-26"
 ementa: "Decreta o encerramento da liquidação extrajudicial da Marcas Reunidas Administradora de Consórcios S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 631
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18597"
+id: "bcb:comunicado:18597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18597"
 titulo: "COMUNICADO N. 018597"
-data_publicacao: "2009-06-18"
+data: "2009-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito dos Médicos, Profissionais da Área da Saúde e de Contabilistas da Grande Florianópolis Ltda. - Unicred Florianópolis, em transformação para cooperativa de crédito de empresários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-18"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito dos Médicos, Profissionais da Área da Saúde e de Contabilistas da Grande Florianópolis Ltda. - Unicred Florianópolis, em transformação para cooperativa de crédito de empresários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018597
 

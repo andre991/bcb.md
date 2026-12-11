@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2273"
+id: "bcb:carta-circular:2273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2273"
 titulo: "Carta Circular Nº 2.273"
-data_publicacao: "1992-05-06"
+data: "1992-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "CONDICIONA A PREVIO CREDENCIAMENTO NO SISBACEN O REGISTRO DE OPERACOES REALIZADAS NO MERCADO DE CAMBIO DE TAXAS FLUTUANTES, PELAS INSTITUICOES QUE MENCIONA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-06"
 ementa: "CONDICIONA A PREVIO CREDENCIAMENTO NO SISBACEN O REGISTRO DE OPERACOES REALIZADAS NO MERCADO DE CAMBIO DE TAXAS FLUTUANTES, PELAS INSTITUICOES QUE MENCIONA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.273
 

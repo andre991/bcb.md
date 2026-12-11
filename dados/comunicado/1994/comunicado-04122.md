@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4122"
+id: "bcb:comunicado:4122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4122"
 titulo: "COMUNICADO N. 004122"
-data_publicacao: "1994-08-22"
+data: "1994-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 19 DE AGOSTO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-22"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 19 DE AGOSTO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004122
 

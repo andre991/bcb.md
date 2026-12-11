@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2600"
+id: "bcb:carta-circular:2600"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2600"
 titulo: "Carta Circular Nº 2.600"
-data_publicacao: "1995-11-29"
+data: "1995-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito da exigencia de certidao negativa perante o Fundo de Garantia de Tempo de Servico (FGTS) para fins de obtencao de assistencia financeira do Banco Central."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2600"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-29"
 ementa: "Esclarece a respeito da exigencia de certidao negativa perante o Fundo de Garantia de Tempo de Servico (FGTS) para fins de obtencao de assistencia financeira do Banco Central."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2600"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.600
 

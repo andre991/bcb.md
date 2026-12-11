@@ -1,15 +1,20 @@
 ---
-id: "circular-481"
+id: "bcb:circular:481"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "481"
 titulo: "Circular Nº 481"
-data_publicacao: "1979-12-18"
+data: "1979-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "ANALISE E APROVACAO DE PROJETOS - PROGRAMA NACIONAL DE DESENVOLVIMENTO DA PECUARIA, PROGRAMA DE DESENVOLVIMENTO DOS CERRADOS (PRODEC), (POLOCENTRO), PROGRAMA ESPECIAL DA REGIAO GEO-ECONOMICA DE BRASILIA (POLOBRASILIA) E PROGRAMA NACIONAL DE ARMAZENAGEM (PRONAZEM)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=481"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-18"
 ementa: "ANALISE E APROVACAO DE PROJETOS - PROGRAMA NACIONAL DE DESENVOLVIMENTO DA PECUARIA, PROGRAMA DE DESENVOLVIMENTO DOS CERRADOS (PRODEC), (POLOCENTRO), PROGRAMA ESPECIAL DA REGIAO GEO-ECONOMICA DE BRASILIA (POLOBRASILIA) E PROGRAMA NACIONAL DE ARMAZENAGEM (PRONAZEM)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=481"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 481
 

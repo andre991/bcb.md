@@ -1,15 +1,20 @@
 ---
-id: "circular-1227"
+id: "bcb:circular:1227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1227"
 titulo: "Circular Nº 1.227"
-data_publicacao: "1987-09-09"
+data: "1987-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES COMPROMISSADAS - QUADRO DEMONSTRATIVO DO SALDO DIARIO - PROPOSTA DE ALTERACAO DO QUADRO DEMONSTRATIVO DO SALDO DIARIO DE OPERACOES COMPROMISSADAS DE QUE TRATA O MODELO 1 DO REGULAMENTO ANEXO A RESOLUCAO 1088, DE 30/01/86, QUE A PARTIR DE 01/09/87, DEVERA SER ELABORADO NA FORMA DO MODELO ANEXO AO VOTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-09"
 ementa: "OPERACOES COMPROMISSADAS - QUADRO DEMONSTRATIVO DO SALDO DIARIO - PROPOSTA DE ALTERACAO DO QUADRO DEMONSTRATIVO DO SALDO DIARIO DE OPERACOES COMPROMISSADAS DE QUE TRATA O MODELO 1 DO REGULAMENTO ANEXO A RESOLUCAO 1088, DE 30/01/86, QUE A PARTIR DE 01/09/87, DEVERA SER ELABORADO NA FORMA DO MODELO ANEXO AO VOTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.227
 

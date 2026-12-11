@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2894"
+id: "bcb:resolucao:2894"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2894"
 titulo: "Resolução Nº 2.894"
-data_publicacao: "2001-10-24"
+data: "2001-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Contingenciamento de Crédito ao Setor Público - Programa Emergencial de Aumento da Oferta de Energia Elétrica no período 2001-2003. Financiamento à Eletrobrás Alteração do art. 9º da Resolução nº 2.827, de 30 de março de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2894"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-24"
 ementa: "Contingenciamento de Crédito ao Setor Público - Programa Emergencial de Aumento da Oferta de Energia Elétrica no período 2001-2003. Financiamento à Eletrobrás Alteração do art. 9º da Resolução nº 2.827, de 30 de março de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2894"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.894
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13645"
+id: "bcb:comunicado:13645"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13645"
 titulo: "COMUNICADO N. 013645"
-data_publicacao: "2005-08-22"
+data: "2005-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de liquidante por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13645"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-22"
 ementa: "Designa substituto de liquidante por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13645"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013645
 

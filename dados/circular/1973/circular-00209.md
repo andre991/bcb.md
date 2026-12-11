@@ -1,15 +1,20 @@
 ---
-id: "circular-209"
+id: "bcb:circular:209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "209"
 titulo: "Circular Nº 209"
-data_publicacao: "1973-06-26"
+data: "1973-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMO A DEPOSITANTES, INSTITUIDO PELA CIRCULAR 201 - PRORROGACAO PARA 03/09/73, DO PRAZO PREVISTO PARA A ENTRADA EM VIGOR DAS DISPOSICOES DA CIRCULAR 201, DE 12/02/73, QUE INSTITUIU O SISTEMA DE EMPRESTIMOS A DEPOSITANTES. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-06-26"
 ementa: "EMPRESTIMO A DEPOSITANTES, INSTITUIDO PELA CIRCULAR 201 - PRORROGACAO PARA 03/09/73, DO PRAZO PREVISTO PARA A ENTRADA EM VIGOR DAS DISPOSICOES DA CIRCULAR 201, DE 12/02/73, QUE INSTITUIU O SISTEMA DE EMPRESTIMOS A DEPOSITANTES. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 209
 

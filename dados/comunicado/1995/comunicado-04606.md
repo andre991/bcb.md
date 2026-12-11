@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4606"
+id: "bcb:comunicado:4606"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4606"
 titulo: "COMUNICADO N. 004606"
-data_publicacao: "1995-05-29"
+data: "1995-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "LANCAMENTO EM CIRCULACAO DE MOEDAS COMEMO RATIVAS DOS 50 ANOS DA F.A.O."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4606"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-29"
 ementa: "LANCAMENTO EM CIRCULACAO DE MOEDAS COMEMO RATIVAS DOS 50 ANOS DA F.A.O."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4606"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004606
 

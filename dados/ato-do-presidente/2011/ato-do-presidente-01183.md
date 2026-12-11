@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1183"
+id: "bcb:ato-do-presidente:1183"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1183"
 titulo: "ATO-PRESI N. 001183"
-data_publicacao: "2011-03-04"
+data: "2011-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensão, a liquidação extrajudicial da ATRIUM PARTICIPAÇÕES, CONSULTORIA E ADMINISTRAÇÃO LTDA. (CNPJ 00.861.397/0001-06), com sede na cidade de São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1183"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-04"
 ementa: "I - decretar, por extensão, a liquidação extrajudicial da ATRIUM PARTICIPAÇÕES, CONSULTORIA E ADMINISTRAÇÃO LTDA. (CNPJ 00.861.397/0001-06), com sede na cidade de São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1183"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001183
 

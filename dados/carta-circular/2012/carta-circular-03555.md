@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3555"
+id: "bcb:carta-circular:3555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3555"
 titulo: "Carta Circular Nº 3.555"
-data_publicacao: "2012-05-21"
+data: "2012-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a respeito da prestação de informações de que trata a Circular nº 3.093, de 1º de março de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-21"
 ementa: "Divulga procedimentos a respeito da prestação de informações de que trata a Circular nº 3.093, de 1º de março de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.555
 

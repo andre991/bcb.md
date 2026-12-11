@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-481"
+id: "bcb:instrucao-normativa-bcb:481"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "481"
 titulo: "Instrução Normativa BCB N° 481"
-data_publicacao: "2024-06-28"
+data: "2024-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções Normativas BCB ns. 268, 270 e 275, todas de 1º de abril de 2022, e a Instrução Normativa BCB nº 315, de 27 de outubro de 2022, para criar e alterar rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=481"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-28"
 ementa: "Altera as Instruções Normativas BCB ns. 268, 270 e 275, todas de 1º de abril de 2022, e a Instrução Normativa BCB nº 315, de 27 de outubro de 2022, para criar e alterar rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=481"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 481
 

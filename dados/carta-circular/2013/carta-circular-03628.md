@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3628"
+id: "bcb:carta-circular:3628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3628"
 titulo: "Carta Circular Nº 3.628"
-data_publicacao: "2013-12-27"
+data: "2013-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para a remessa das informações relativas às exposições ao risco de mercado e à apuração das respectivas parcelas no cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e de Capital Adicional, de que trata a Circular nº 3.429, de 14 de janeiro de 2009, com a redação dada pela Circular nº 3.687, de 6 de dezembro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-27"
 ementa: "Dispõe sobre os procedimentos para a remessa das informações relativas às exposições ao risco de mercado e à apuração das respectivas parcelas no cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e de Capital Adicional, de que trata a Circular nº 3.429, de 14 de janeiro de 2009, com a redação dada pela Circular nº 3.687, de 6 de dezembro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.628
 

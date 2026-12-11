@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1145"
+id: "bcb:resolucao:1145"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1145"
 titulo: "Resolução Nº 1.145"
-data_publicacao: "1986-06-26"
+data: "1986-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "COMBUSTIVEIS LIQUIDOS E DERIVADOS DE PETROLEO - AQUISICAO COM CARTOES DE CREDITO. VEDACAO A UTILIZACAO DE CARTAO DE CREDITO EM POSTOS DE REVENDA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1145"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-06-26"
 ementa: "COMBUSTIVEIS LIQUIDOS E DERIVADOS DE PETROLEO - AQUISICAO COM CARTOES DE CREDITO. VEDACAO A UTILIZACAO DE CARTAO DE CREDITO EM POSTOS DE REVENDA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1145"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.145
 

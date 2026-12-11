@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2359"
+id: "bcb:resolucao:2359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2359"
 titulo: "Resolução Nº 2.359"
-data_publicacao: "1997-02-28"
+data: "1997-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de Empréstimo do Governo Federal Sem Opção de Venda (EGF/SOV) de milho para beneficiadores, indústrias e cooperativas de produtores que beneficiem ou industrializem o produto."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-28"
 ementa: "Dispõe sobre concessão de Empréstimo do Governo Federal Sem Opção de Venda (EGF/SOV) de milho para beneficiadores, indústrias e cooperativas de produtores que beneficiem ou industrializem o produto."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.359
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2656"
+id: "bcb:carta-circular:2656"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2656"
 titulo: "Carta Circular Nº 2.656"
-data_publicacao: "1996-06-12"
+data: "1996-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a utilizacao das Notas do Tesouro Nacional, serie D (NTN-D), adquiridas para a finalidade de que trata o art. 1. da Circular n. 2.670, de 01.03.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2656"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-12"
 ementa: "Esclarece sobre a utilizacao das Notas do Tesouro Nacional, serie D (NTN-D), adquiridas para a finalidade de que trata o art. 1. da Circular n. 2.670, de 01.03.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2656"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.656
 

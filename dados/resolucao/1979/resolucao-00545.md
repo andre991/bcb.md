@@ -1,15 +1,20 @@
 ---
-id: "resolucao-545"
+id: "bcb:resolucao:545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "545"
 titulo: "Resolução Nº 545"
-data_publicacao: "1979-05-23"
+data: "1979-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "PEQUENOS E MINIPRODUTORES - AUTORIZACAO PARA QUE, NOS FINANCIAMENTOS PARA INVESTIMENTOS FIXOS E SERVICOS, OS MINIPRODUTORES E PEQUENOS PRODUTORES POSSAM RETIRAR O VALOR DOS CREDITOS E EFETUAR OS PAGAMENTOS CORRESPONDENTES, ADMITINDO-SE A COMPROVACAO DA APLICACAO DOS EMPRESTIMOS ATRAVES DOS SERVICOS DE FISCALIZACAO E DE ASSISTENCIA TECNICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-05-23"
 ementa: "PEQUENOS E MINIPRODUTORES - AUTORIZACAO PARA QUE, NOS FINANCIAMENTOS PARA INVESTIMENTOS FIXOS E SERVICOS, OS MINIPRODUTORES E PEQUENOS PRODUTORES POSSAM RETIRAR O VALOR DOS CREDITOS E EFETUAR OS PAGAMENTOS CORRESPONDENTES, ADMITINDO-SE A COMPROVACAO DA APLICACAO DOS EMPRESTIMOS ATRAVES DOS SERVICOS DE FISCALIZACAO E DE ASSISTENCIA TECNICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 545
 

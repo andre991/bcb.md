@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1796"
+id: "bcb:resolucao:1796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1796"
 titulo: "Resolução Nº 1.796"
-data_publicacao: "1991-02-27"
+data: "1991-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O REGULAMENTO ANEXO À RESOLUÇÃO Nº 1.280, DE 20.03.87, QUE DISCIPLINA A CONSTITUIÇÃO, A ADMINISTRAÇÃO E O FUNCIONAMENTO DOS FUNDOS MÚTUOS DE AÇÕES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-27"
 ementa: "ALTERA O REGULAMENTO ANEXO À RESOLUÇÃO Nº 1.280, DE 20.03.87, QUE DISCIPLINA A CONSTITUIÇÃO, A ADMINISTRAÇÃO E O FUNCIONAMENTO DOS FUNDOS MÚTUOS DE AÇÕES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.796
 

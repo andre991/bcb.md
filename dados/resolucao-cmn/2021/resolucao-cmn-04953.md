@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4953"
+id: "bcb:resolucao-cmn:4953"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4953"
 titulo: "Resolução CMN N° 4.953"
-data_publicacao: "2021-09-30"
+data: "2021-09-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Revoga a Resolução nº 4.786, de 23 de março de 2020, que autoriza o Banco Central do Brasil a conceder operações de empréstimo por meio de Linha Temporária Especial de Liquidez, e a Resolução nº 4.795, de 2 de abril de 2020, que autoriza o Banco Central do Brasil a conceder operações de empréstimo por meio de Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4953"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-30"
 ementa: "Revoga a Resolução nº 4.786, de 23 de março de 2020, que autoriza o Banco Central do Brasil a conceder operações de empréstimo por meio de Linha Temporária Especial de Liquidez, e a Resolução nº 4.795, de 2 de abril de 2020, que autoriza o Banco Central do Brasil a conceder operações de empréstimo por meio de Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4953"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.953
 

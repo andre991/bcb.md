@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25097"
+id: "bcb:comunicado:25097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25097"
 titulo: "Comunicado Nº 25.097"
-data_publicacao: "2014-01-10"
+data: "2014-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a utilização, pelo Departamento de Operações Bancárias e de Sistema de Pagamentos, dos Princípios para Infraestruturas do Mercado Financeiro no monitoramento e na avaliação do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-10"
 ementa: "Comunica a utilização, pelo Departamento de Operações Bancárias e de Sistema de Pagamentos, dos Princípios para Infraestruturas do Mercado Financeiro no monitoramento e na avaliação do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.097
 

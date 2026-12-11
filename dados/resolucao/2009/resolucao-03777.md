@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3777"
+id: "bcb:resolucao:3777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3777"
 titulo: "Resolução Nº 3.777"
-data_publicacao: "2009-08-26"
+data: "2009-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o inciso II do art. 5º da Lei nº 10.260, de 12 de julho de 2001, de que trata o Fundo de Financiamento ao Estudante do Ensino Superior (FIES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-26"
 ementa: "Regulamenta o inciso II do art. 5º da Lei nº 10.260, de 12 de julho de 2001, de que trata o Fundo de Financiamento ao Estudante do Ensino Superior (FIES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.777
 

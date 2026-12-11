@@ -1,15 +1,20 @@
 ---
-id: "circular-1125"
+id: "bcb:circular:1125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1125"
 titulo: "Circular Nº 1.125"
-data_publicacao: "1987-02-05"
+data: "1987-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DO CREDITO A PESSOAS FISICAS - BANCOS COMERCIAIS E CAIXAS ECONOMICAS. ALTERACAO NO PRAZO DE RETENCAO DOS RECOLHIMENTOS DE EXCESSOS. ALTERACAO DA CIRCULAR 1119, DE 30/01/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-02-05"
 ementa: "CONTINGENCIAMENTO DO CREDITO A PESSOAS FISICAS - BANCOS COMERCIAIS E CAIXAS ECONOMICAS. ALTERACAO NO PRAZO DE RETENCAO DOS RECOLHIMENTOS DE EXCESSOS. ALTERACAO DA CIRCULAR 1119, DE 30/01/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.125
 

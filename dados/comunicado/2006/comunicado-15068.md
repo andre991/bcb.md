@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15068"
+id: "bcb:comunicado:15068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15068"
 titulo: "COMUNICADO N. 015068"
-data_publicacao: "2006-11-21"
+data: "2006-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 18, 19 e 20 de novembro de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-21"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 18, 19 e 20 de novembro de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015068
 

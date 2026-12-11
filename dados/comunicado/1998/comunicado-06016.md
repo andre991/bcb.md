@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6016"
+id: "bcb:comunicado:6016"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6016"
 titulo: "COMUNICADO N. 006016"
-data_publicacao: "1998-01-30"
+data: "1998-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracoes na relacao de agencias de turismo e meios de hospedagem de turismo credenciados a operar no Mercado de Cambio de Taxas Flutuantes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6016"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-30"
 ementa: "Divulga alteracoes na relacao de agencias de turismo e meios de hospedagem de turismo credenciados a operar no Mercado de Cambio de Taxas Flutuantes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6016"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006016
 

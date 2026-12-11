@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14832"
+id: "bcb:comunicado:14832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14832"
 titulo: "COMUNICADO N. 014832"
-data_publicacao: "2006-09-11"
+data: "2006-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-11"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014832
 

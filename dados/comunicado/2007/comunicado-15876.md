@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15876"
+id: "bcb:comunicado:15876"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15876"
 titulo: "COMUNICADO N. 015876"
-data_publicacao: "2007-07-13"
+data: "2007-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Contempla Consórcio Nacional S/C Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e/ou ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15876"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-13"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Contempla Consórcio Nacional S/C Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e/ou ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15876"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015876
 

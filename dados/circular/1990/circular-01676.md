@@ -1,15 +1,20 @@
 ---
-id: "circular-1676"
+id: "bcb:circular:1676"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1676"
 titulo: "Circular Nº 1.676"
-data_publicacao: "1990-04-18"
+data: "1990-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A CONTRATAÇÃO DE VENDA DE CÂMBIO AO AMPARO DE GUIAS DE IMPORTAÇÃO EMITIDAS NO PERÍODO DE 07.03.90 A 13.3.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1676"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-18"
 ementa: "DISPÕE SOBRE A CONTRATAÇÃO DE VENDA DE CÂMBIO AO AMPARO DE GUIAS DE IMPORTAÇÃO EMITIDAS NO PERÍODO DE 07.03.90 A 13.3.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1676"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.676
 

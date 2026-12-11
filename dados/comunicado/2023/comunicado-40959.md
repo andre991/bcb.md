@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40959"
+id: "bcb:comunicado:40959"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40959"
 titulo: "Comunicado N° 40.959"
-data_publicacao: "2023-11-28"
+data: "2023-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 25, 26 e 27 de novembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40959"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-28"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 25, 26 e 27 de novembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40959"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.959
 

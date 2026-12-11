@@ -1,15 +1,20 @@
 ---
-id: "circular-716"
+id: "bcb:circular:716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "716"
 titulo: "Circular Nº 716"
-data_publicacao: "1982-07-21"
+data: "1982-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Manual do Crédito Rural (MCR) e revoga os normativos que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-07-21"
 ementa: "Altera o Manual do Crédito Rural (MCR) e revoga os normativos que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 716
 

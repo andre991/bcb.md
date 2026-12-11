@@ -1,15 +1,20 @@
 ---
-id: "circular-2848"
+id: "bcb:circular:2848"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2848"
 titulo: "Circular Nº 2.848"
-data_publicacao: "1998-11-11"
+data: "1998-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas aplicáveis a repasses interbancários de recursos captados nos termos da Resolução nº 63, de 21.08.67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2848"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-11"
 ementa: "Altera e consolida as normas aplicáveis a repasses interbancários de recursos captados nos termos da Resolução nº 63, de 21.08.67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2848"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.848
 

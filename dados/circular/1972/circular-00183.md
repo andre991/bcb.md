@@ -1,15 +1,20 @@
 ---
-id: "circular-183"
+id: "bcb:circular:183"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "183"
 titulo: "Circular Nº 183"
-data_publicacao: "1972-06-28"
+data: "1972-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE QUE OS PRAZOS ESTABELECIDOS PARA TRANSFERENCIA DOS RECURSOS ARRECADADOS PELAS DEPENDENCIAS DOS BANCOS QUE MANTENHAM CONVENIO DE PRESTACAO DE SERVICOS DE ARRECADACAO E PAGAMENTO COM O INSTITUTO NACIONAL DE PREVIDENIA SOCIAL - INPS, SE ESTENDERAO ATE O PRIMEIRO DIA UTIL SUBSEQUENTE, CASO NAO HAJA EXPEDIENTE BANCARIO NO ULTIMO DIA DOS PERIODOS FIXADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=183"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-06-28"
 ementa: "ESCLARECE QUE OS PRAZOS ESTABELECIDOS PARA TRANSFERENCIA DOS RECURSOS ARRECADADOS PELAS DEPENDENCIAS DOS BANCOS QUE MANTENHAM CONVENIO DE PRESTACAO DE SERVICOS DE ARRECADACAO E PAGAMENTO COM O INSTITUTO NACIONAL DE PREVIDENIA SOCIAL - INPS, SE ESTENDERAO ATE O PRIMEIRO DIA UTIL SUBSEQUENTE, CASO NAO HAJA EXPEDIENTE BANCARIO NO ULTIMO DIA DOS PERIODOS FIXADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=183"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 183
 

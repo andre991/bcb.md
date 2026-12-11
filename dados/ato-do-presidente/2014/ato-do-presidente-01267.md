@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1267"
+id: "bcb:ato-do-presidente:1267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1267"
 titulo: "Ato do Presidente Nº 1.267"
-data_publicacao: "2014-01-29"
+data: "2014-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da LC Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-29"
 ementa: "Decreta a liquidação extrajudicial da LC Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.267
 

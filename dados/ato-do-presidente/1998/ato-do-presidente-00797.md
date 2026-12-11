@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-797"
+id: "bcb:ato-do-presidente:797"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "797"
 titulo: "ATO-PRESI N. 000797"
-data_publicacao: "1998-04-20"
+data: "1998-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar JOSE EMILIO PASSOS CARVALHO QUINTAS das funcoes de liquidante das empresas BANCO NACIONAL S.A. (CGC n. 17.157.777/0001-67), com sede em Belo Horizonte (MG), BANCO NACIONAL DE INVESTIMENTOS S.A. (CGC n. 33.222.241/0001-34), NACIONAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 33.695.750/0001-84) e SINAL S.A. SOCIEDADE CORRETORA DE VALORES (CGC n. 33.747.221/0001-87), com sede no Rio de Janeiro (RJ), todas em liquidacao extrajudicial;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=797"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-20"
 ementa: "I - dispensar JOSE EMILIO PASSOS CARVALHO QUINTAS das funcoes de liquidante das empresas BANCO NACIONAL S.A. (CGC n. 17.157.777/0001-67), com sede em Belo Horizonte (MG), BANCO NACIONAL DE INVESTIMENTOS S.A. (CGC n. 33.222.241/0001-34), NACIONAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 33.695.750/0001-84) e SINAL S.A. SOCIEDADE CORRETORA DE VALORES (CGC n. 33.747.221/0001-87), com sede no Rio de Janeiro (RJ), todas em liquidacao extrajudicial;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=797"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000797
 

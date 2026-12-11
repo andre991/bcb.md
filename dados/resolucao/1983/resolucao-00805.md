@@ -1,15 +1,20 @@
 ---
-id: "resolucao-805"
+id: "bcb:resolucao:805"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "805"
 titulo: "Resolução Nº 805"
-data_publicacao: "1983-03-10"
+data: "1983-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO - LIMITA EM 20% (VINTE POR CENTO), O CRESCIMENTO BRUTO DAS APLICACOES NO SEGUNDO TRIMESTRE DO ANO DE 1983."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=805"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-03-10"
 ementa: "BANCOS DE INVESTIMENTO - LIMITA EM 20% (VINTE POR CENTO), O CRESCIMENTO BRUTO DAS APLICACOES NO SEGUNDO TRIMESTRE DO ANO DE 1983."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=805"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 805
 

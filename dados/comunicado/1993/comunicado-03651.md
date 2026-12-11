@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3651"
+id: "bcb:comunicado:3651"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3651"
 titulo: "COMUNICADO N. 003651"
-data_publicacao: "1993-12-27"
+data: "1993-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 22 E 23 DE DEZEMBRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3651"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-27"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 22 E 23 DE DEZEMBRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3651"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003651
 

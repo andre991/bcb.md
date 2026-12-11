@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-593"
+id: "bcb:carta-circular:593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "593"
 titulo: "Carta Circular Nº 593"
-data_publicacao: "1981-04-20"
+data: "1981-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A APLICACAO DOS FINANCIAMENTOS RURAIS NAS AREAS DA SUDENE E SUDAM, RELACIONANDO OS MUNICIPIOS DO VALE DO JEQUITINHONHA, MG."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-04-20"
 ementa: "DISPOE SOBRE A APLICACAO DOS FINANCIAMENTOS RURAIS NAS AREAS DA SUDENE E SUDAM, RELACIONANDO OS MUNICIPIOS DO VALE DO JEQUITINHONHA, MG."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 593
 

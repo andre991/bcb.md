@@ -1,15 +1,20 @@
 ---
-id: "circular-1075"
+id: "bcb:circular:1075"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1075"
 titulo: "Circular Nº 1.075"
-data_publicacao: "1986-10-01"
+data: "1986-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PROJETO NORDESTE - PROGRAMA DE DESENVOLVIMENTO DA REGIAO NORDESTE (PAPP). PROGRAMA DE APOIO AO PEQUENO PRODUTOR RURAL (PAPP). FINANCIAMENTO DAS DESPESAS DE CUSTEIO DO PRIMEIRO ANO. VER VOTO CMN 014/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1075"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-01"
 ementa: "CREDITO RURAL - PROJETO NORDESTE - PROGRAMA DE DESENVOLVIMENTO DA REGIAO NORDESTE (PAPP). PROGRAMA DE APOIO AO PEQUENO PRODUTOR RURAL (PAPP). FINANCIAMENTO DAS DESPESAS DE CUSTEIO DO PRIMEIRO ANO. VER VOTO CMN 014/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1075"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.075
 

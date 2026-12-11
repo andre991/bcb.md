@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32123"
+id: "bcb:comunicado:32123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32123"
 titulo: "Comunicado N° 32.123"
-data_publicacao: "2018-06-05"
+data: "2018-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 2, 3 e 4 de junho de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-05"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 2, 3 e 4 de junho de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.123
 

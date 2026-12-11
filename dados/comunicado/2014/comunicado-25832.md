@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25832"
+id: "bcb:comunicado:25832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25832"
 titulo: "Comunicado Nº 25.832"
-data_publicacao: "2014-05-13"
+data: "2014-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa Central de Crédito e Investimento dos Estados do Paraná, São Paulo e Rio de Janeiro - Central PR/SP/RJ."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa Central de Crédito e Investimento dos Estados do Paraná, São Paulo e Rio de Janeiro - Central PR/SP/RJ."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.832
 

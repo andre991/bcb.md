@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27264"
+id: "bcb:comunicado:27264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27264"
 titulo: "Comunicado Nº 27.264"
-data_publicacao: "2015-02-13"
+data: "2015-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados Sul Catarinense."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados Sul Catarinense."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.264
 

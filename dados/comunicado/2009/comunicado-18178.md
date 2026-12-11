@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18178"
+id: "bcb:comunicado:18178"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18178"
 titulo: "COMUNICADO N. 018178"
-data_publicacao: "2009-03-13"
+data: "2009-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de liquidante por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18178"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-13"
 ementa: "Designa substituto de liquidante por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18178"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018178
 

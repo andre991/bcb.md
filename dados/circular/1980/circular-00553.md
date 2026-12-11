@@ -1,15 +1,20 @@
 ---
-id: "circular-553"
+id: "bcb:circular:553"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "553"
 titulo: "Circular Nº 553"
-data_publicacao: "1980-07-18"
+data: "1980-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "LINHA DE CREDITO ESPECIAL DESTINADA AO FINANCIAMENTO DE INVESTIMENTOS EM PROPRIEDADES RURAIS NO NORDESTE SEMI ARIDO - AJUSTAMENTOS - MINUTA DA CIRCULAR INSTITUINDO O CAPITULO 25 DO TITULO 4 DO MANUAL DE NORMAS E INSTRUCOES - MNI - RESOLUCAO 570, DE 20/09/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=553"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-07-18"
 ementa: "LINHA DE CREDITO ESPECIAL DESTINADA AO FINANCIAMENTO DE INVESTIMENTOS EM PROPRIEDADES RURAIS NO NORDESTE SEMI ARIDO - AJUSTAMENTOS - MINUTA DA CIRCULAR INSTITUINDO O CAPITULO 25 DO TITULO 4 DO MANUAL DE NORMAS E INSTRUCOES - MNI - RESOLUCAO 570, DE 20/09/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=553"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 553
 

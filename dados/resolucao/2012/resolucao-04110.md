@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4110"
+id: "bcb:resolucao:4110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4110"
 titulo: "Resolução Nº 4.110"
-data_publicacao: "2012-07-10"
+data: "2012-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo de contratação previsto na Resolução nº 4.028, de 18 de novembro de 2011, e dispensa, para fins da renegociação ao amparo da Resolução nº 4.047, de 26 de janeiro de 2012, o cumprimento do limite previsto para as operações contratadas com recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-10"
 ementa: "Altera o prazo de contratação previsto na Resolução nº 4.028, de 18 de novembro de 2011, e dispensa, para fins da renegociação ao amparo da Resolução nº 4.047, de 26 de janeiro de 2012, o cumprimento do limite previsto para as operações contratadas com recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.110
 

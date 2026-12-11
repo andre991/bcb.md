@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36660"
+id: "bcb:comunicado:36660"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36660"
 titulo: "Comunicado N° 36.660"
-data_publicacao: "2021-01-20"
+data: "2021-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36660"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-20"
 ementa: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36660"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.660
 

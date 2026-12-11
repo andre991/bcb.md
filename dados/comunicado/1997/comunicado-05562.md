@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5562"
+id: "bcb:comunicado:5562"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5562"
 titulo: "COMUNICADO N. 005562"
-data_publicacao: "1997-03-18"
+data: "1997-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da SPLIT CM LTDA., a nomeacao do respectivo li- quidante e a incidencia de indispo- nibilidade sobre os bens do contro- lador e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5562"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-18"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da SPLIT CM LTDA., a nomeacao do respectivo li- quidante e a incidencia de indispo- nibilidade sobre os bens do contro- lador e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5562"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005562
 

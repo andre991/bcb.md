@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2547"
+id: "bcb:resolucao:2547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2547"
 titulo: "Resolução Nº 2.547"
-data_publicacao: "1998-09-09"
+data: "1998-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha especial de crédito destinada a financiamentos de investimentos agropecuários ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-09"
 ementa: "Institui linha especial de crédito destinada a financiamentos de investimentos agropecuários ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.547
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2758"
+id: "bcb:carta-circular:2758"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2758"
 titulo: "Carta Circular Nº 2.758"
-data_publicacao: "1997-08-13"
+data: "1997-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de municipios dos Estados do Parana, Rio Grande do Sul e Sao Paulo, para os efeitos do zoneamento agricola das lavouras de algodao, feijao e milho, de que trata a Resolucao n. 2.403, de 25.06.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2758"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-13"
 ementa: "Divulga relacao de municipios dos Estados do Parana, Rio Grande do Sul e Sao Paulo, para os efeitos do zoneamento agricola das lavouras de algodao, feijao e milho, de que trata a Resolucao n. 2.403, de 25.06.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2758"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.758
 

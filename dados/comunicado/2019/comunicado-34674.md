@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34674"
+id: "bcb:comunicado:34674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34674"
 titulo: "Comunicado N° 34.674"
-data_publicacao: "2019-11-12"
+data: "2019-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/01/2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-12"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/01/2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.674
 

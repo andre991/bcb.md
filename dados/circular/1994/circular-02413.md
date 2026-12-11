@@ -1,15 +1,20 @@
 ---
-id: "circular-2413"
+id: "bcb:circular:2413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2413"
 titulo: "Circular Nº 2.413"
-data_publicacao: "1994-03-16"
+data: "1994-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a adoção das normas contábeis estabelecidas pela Circular nº 2.387, de 14.12.93, somente a partir de 1º.01.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-16"
 ementa: "Faculta a adoção das normas contábeis estabelecidas pela Circular nº 2.387, de 14.12.93, somente a partir de 1º.01.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.413
 

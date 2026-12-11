@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10963"
+id: "bcb:comunicado:10963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10963"
 titulo: "COMUNICADO N. 010963"
-data_publicacao: "2003-04-25"
+data: "2003-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Finangold- Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Finangold- Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010963
 

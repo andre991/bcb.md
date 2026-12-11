@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1206"
+id: "bcb:resolucao:1206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1206"
 titulo: "Resolução Nº 1.206"
-data_publicacao: "1986-10-30"
+data: "1986-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NAS IMPORTACOES DE PELES EM BRUTO E DOS COUROS DE BEZERRO E DE OUTROS BOVINOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-30"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NAS IMPORTACOES DE PELES EM BRUTO E DOS COUROS DE BEZERRO E DE OUTROS BOVINOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.206
 

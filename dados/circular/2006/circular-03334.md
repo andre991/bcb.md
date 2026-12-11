@@ -1,15 +1,20 @@
 ---
-id: "circular-3334"
+id: "bcb:circular:3334"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3334"
 titulo: "Circular Nº 3.334"
-data_publicacao: "2006-12-05"
+data: "2006-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a inclusão e a exclusão, no Cadastro de Emitentes de Cheques sem Fundos (CCF), de ocorrências relativas a cheques emitidos contra contas conjuntas e contra contas tituladas por pessoa jurídica, de direito privado ou de direito público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3334"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-05"
 ementa: "Dispõe sobre a inclusão e a exclusão, no Cadastro de Emitentes de Cheques sem Fundos (CCF), de ocorrências relativas a cheques emitidos contra contas conjuntas e contra contas tituladas por pessoa jurídica, de direito privado ou de direito público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3334"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.334
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-455"
+id: "bcb:circular:455"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "455"
 titulo: "Circular Nº 455"
-data_publicacao: "1979-09-05"
+data: "1979-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITOS DE CUSTEIO AGRICOLA E PECUARIO A PEQUENOS PRODUTORES E MINIPRODUTORES - REVOGACAO DOS CONCEITOS DE CUSTEIO SINGULAR E CUSTEIO INTEGRAL E DA EXIGENCIA DE APLICACAO DE PERCENTUAL MINIMO COM INSUMOS AGRICOLAS E PECUARIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=455"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-05"
 ementa: "CREDITOS DE CUSTEIO AGRICOLA E PECUARIO A PEQUENOS PRODUTORES E MINIPRODUTORES - REVOGACAO DOS CONCEITOS DE CUSTEIO SINGULAR E CUSTEIO INTEGRAL E DA EXIGENCIA DE APLICACAO DE PERCENTUAL MINIMO COM INSUMOS AGRICOLAS E PECUARIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=455"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 455
 

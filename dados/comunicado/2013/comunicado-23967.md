@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23967"
+id: "bcb:comunicado:23967"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23967"
 titulo: "Comunicado Nº 23.967"
-data_publicacao: "2013-05-20"
+data: "2013-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 17 de maio de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23967"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-20"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 17 de maio de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23967"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.967
 

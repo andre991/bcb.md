@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32885"
+id: "bcb:comunicado:32885"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32885"
 titulo: "Comunicado N° 32.885"
-data_publicacao: "2018-12-12"
+data: "2018-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 13 de dezembro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32885"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-12"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 13 de dezembro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32885"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.885
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2893"
+id: "bcb:resolucao:2893"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2893"
 titulo: "Resolução Nº 2.893"
-data_publicacao: "2001-10-17"
+data: "2001-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as condições gerais de alienação das ações de propriedade da UNIÃO, de emissão do Banco do Estado de Goiás S.A. – BEG."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2893"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-17"
 ementa: "Estabelece as condições gerais de alienação das ações de propriedade da UNIÃO, de emissão do Banco do Estado de Goiás S.A. – BEG."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2893"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.893
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3193"
+id: "bcb:carta-circular:3193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3193"
 titulo: "Carta Circular Nº 3.193"
-data_publicacao: "2005-07-05"
+data: "2005-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados no âmbito do Sistema de Transferência de Reservas - STR no dia 24 de dezembro, se dia útil para fins de operações realizadas no mercado financeiro, no último dia útil do ano e na quarta-feira de cinzas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-05"
 ementa: "Divulga procedimentos a serem observados no âmbito do Sistema de Transferência de Reservas - STR no dia 24 de dezembro, se dia útil para fins de operações realizadas no mercado financeiro, no último dia útil do ano e na quarta-feira de cinzas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.193
 

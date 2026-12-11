@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15826"
+id: "bcb:comunicado:15826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15826"
 titulo: "COMUNICADO N. 015826"
-data_publicacao: "2007-06-27"
+data: "2007-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração e de participação do controle na Gradual Corretora de Câmbio, Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração e de participação do controle na Gradual Corretora de Câmbio, Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015826
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33837"
+id: "bcb:comunicado:33837"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33837"
 titulo: "Comunicado N° 33.837"
-data_publicacao: "2019-07-09"
+data: "2019-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a disponibilização de funcionalidade no sistema CRD - Controle de Remessa de Documentos - a ser utilizada nas situações onde todos os saldos apresentarem valor zero, disponível para os documentos de código 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital e dos Limites Operacionais (DDR) e 2060 - Demonstrativo de Risco de Mercado (DRM)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33837"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-09"
 ementa: "Comunica a disponibilização de funcionalidade no sistema CRD - Controle de Remessa de Documentos - a ser utilizada nas situações onde todos os saldos apresentarem valor zero, disponível para os documentos de código 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital e dos Limites Operacionais (DDR) e 2060 - Demonstrativo de Risco de Mercado (DRM)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33837"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.837
 

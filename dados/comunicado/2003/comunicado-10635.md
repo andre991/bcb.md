@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10635"
+id: "bcb:comunicado:10635"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10635"
 titulo: "COMUNICADO N. 010635"
-data_publicacao: "2003-01-15"
+data: "2003-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Confia Empreendimentos S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10635"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Confia Empreendimentos S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10635"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010635
 

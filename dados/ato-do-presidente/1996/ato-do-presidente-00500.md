@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-500"
+id: "bcb:ato-do-presidente:500"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "500"
 titulo: "ATO-PRESI N. 000500"
-data_publicacao: "1996-04-03"
+data: "1996-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. FRANCISCO JOSE BIZERRA DE CARVALHO do Conselho Diretor do BANCO DO ESTADO DE ALAGOAS S.A. (CGC n. 12.275.749/0001-20), ora sob regime de administracao especial tem- poraria e com sede em Maceio (AL)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=500"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-03"
 ementa: "I - dispensar o Sr. FRANCISCO JOSE BIZERRA DE CARVALHO do Conselho Diretor do BANCO DO ESTADO DE ALAGOAS S.A. (CGC n. 12.275.749/0001-20), ora sob regime de administracao especial tem- poraria e com sede em Maceio (AL)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=500"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000500
 

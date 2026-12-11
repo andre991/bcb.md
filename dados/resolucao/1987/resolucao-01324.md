@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1324"
+id: "bcb:resolucao:1324"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1324"
 titulo: "Resolução Nº 1.324"
-data_publicacao: "1987-05-26"
+data: "1987-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ADENDO AOS VOTOS QUE PROPUSERAM REVISOES NOS VBC - VALORES BASICOS DE CUSTEIO PARA ALHO NOBRE E COMUM, AVEIA, CENTEIO, CEVADA, TRIGO E TRITICALE - SAFRA 1987 - PROPOE ESTENDER OS REAJUSTES DOS VALORES BASICOS DE CUSTEIO (VBC) DE QUE TRATAM AS RESOLUCOES 1319, 1320 E 1321, DE 13/05/87, AS PARCELAS DE FINANCIAMENTO LIBERADAS ANTES DAQUELA DATA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1324"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-05-26"
 ementa: "CREDITO RURAL - ADENDO AOS VOTOS QUE PROPUSERAM REVISOES NOS VBC - VALORES BASICOS DE CUSTEIO PARA ALHO NOBRE E COMUM, AVEIA, CENTEIO, CEVADA, TRIGO E TRITICALE - SAFRA 1987 - PROPOE ESTENDER OS REAJUSTES DOS VALORES BASICOS DE CUSTEIO (VBC) DE QUE TRATAM AS RESOLUCOES 1319, 1320 E 1321, DE 13/05/87, AS PARCELAS DE FINANCIAMENTO LIBERADAS ANTES DAQUELA DATA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1324"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.324
 

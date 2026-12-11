@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3687"
+id: "bcb:comunicado:3687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3687"
 titulo: "COMUNICADO N. 003687"
-data_publicacao: "1994-01-14"
+data: "1994-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Informa sobre o registro, na CETIP, das operacoes de \"swap\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-14"
 ementa: "Informa sobre o registro, na CETIP, das operacoes de \"swap\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003687
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32474"
+id: "bcb:comunicado:32474"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32474"
 titulo: "Comunicado N° 32.474"
-data_publicacao: "2018-08-28"
+data: "2018-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Manual de Redes do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32474"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-28"
 ementa: "Comunica publicação de nova versão do Manual de Redes do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32474"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.474
 

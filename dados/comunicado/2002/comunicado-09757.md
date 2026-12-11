@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9757"
+id: "bcb:comunicado:9757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9757"
 titulo: "COMUNICADO N. 009757"
-data_publicacao: "2002-07-15"
+data: "2002-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pre- tendente a cargo de direcao na CIT Bra- sil Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-15"
 ementa: "Divulga Declaracao de Proposito de pre- tendente a cargo de direcao na CIT Bra- sil Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009757
 

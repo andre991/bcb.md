@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-710"
+id: "bcb:instrucao-normativa-bcb:710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "710"
 titulo: "Instrução Normativa BCB N° 710"
-data_publicacao: "2026-02-23"
+data: "2026-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MCR Documento 3 - Relatório de Comprovação de Perdas (RCP) do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-23"
 ementa: "Altera o MCR Documento 3 - Relatório de Comprovação de Perdas (RCP) do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 710
 

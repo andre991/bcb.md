@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4230"
+id: "bcb:resolucao:4230"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4230"
 titulo: "Resolução Nº 4.230"
-data_publicacao: "2013-06-18"
+data: "2013-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os prazos para manifestação de interesse e formalização da renegociação de dívidas de crédito rural contratadas por produtores rurais de arroz, de que trata a Seção 14 (Operações de Custeio e Investimento Contratadas por Produtores de Arroz) do Capítulo 18 (Renegociação de Dívidas Originárias de Operações de Crédito Rural) do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4230"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-18"
 ementa: "Altera os prazos para manifestação de interesse e formalização da renegociação de dívidas de crédito rural contratadas por produtores rurais de arroz, de que trata a Seção 14 (Operações de Custeio e Investimento Contratadas por Produtores de Arroz) do Capítulo 18 (Renegociação de Dívidas Originárias de Operações de Crédito Rural) do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4230"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.230
 

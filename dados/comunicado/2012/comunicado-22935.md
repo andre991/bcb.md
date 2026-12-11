@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22935"
+id: "bcb:comunicado:22935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22935"
 titulo: "Comunicado Nº 22.935"
-data_publicacao: "2012-09-13"
+data: "2012-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde da Região Sul da Bahia - Unicred Região Sul da Bahia, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-13"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde da Região Sul da Bahia - Unicred Região Sul da Bahia, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.935
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15676"
+id: "bcb:comunicado:15676"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15676"
 titulo: "COMUNICADO N. 015676"
-data_publicacao: "2007-05-09"
+data: "2007-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção Banco de Desenvolvimento de Minas Gerais S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15676"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção Banco de Desenvolvimento de Minas Gerais S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15676"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015676
 

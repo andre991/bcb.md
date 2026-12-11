@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30371"
+id: "bcb:comunicado:30371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30371"
 titulo: "Comunicado N° 30.371"
-data_publicacao: "2017-01-30"
+data: "2017-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para definição e comunicação das decisões acerca do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil), de que trata a Circular nº 3.769, de 29 de outubro de 2015, e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-30"
 ementa: "Divulga procedimentos para definição e comunicação das decisões acerca do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil), de que trata a Circular nº 3.769, de 29 de outubro de 2015, e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.371
 

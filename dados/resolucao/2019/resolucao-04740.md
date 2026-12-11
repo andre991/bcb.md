@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4740"
+id: "bcb:resolucao:4740"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4740"
 titulo: "Resolução N° 4.740"
-data_publicacao: "2019-08-29"
+data: "2019-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 2.804, de 11 de fevereiro de 1998, que estabelece diretrizes para publicação de demonstrações financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4740"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-29"
 ementa: "Altera a Circular nº 2.804, de 11 de fevereiro de 1998, que estabelece diretrizes para publicação de demonstrações financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4740"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.740
 

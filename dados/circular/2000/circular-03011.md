@@ -1,15 +1,20 @@
 ---
-id: "circular-3011"
+id: "bcb:circular:3011"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3011"
 titulo: "Circular Nº 3.011"
-data_publicacao: "2000-11-03"
+data: "2000-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações mensais previstas no art. 1º, inciso II, da Circular nº 3.004, de 2000, referentes aos meses de outubro, novembro e dezembro do corrente ano."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3011"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-03"
 ementa: "Dispõe sobre a remessa de informações mensais previstas no art. 1º, inciso II, da Circular nº 3.004, de 2000, referentes aos meses de outubro, novembro e dezembro do corrente ano."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3011"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.011
 

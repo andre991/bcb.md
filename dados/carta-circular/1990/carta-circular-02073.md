@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2073"
+id: "bcb:carta-circular:2073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2073"
 titulo: "Carta Circular Nº 2.073"
-data_publicacao: "1990-04-25"
+data: "1990-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das missões diplomáticas, repartições consulares de carreira e representações de organismos internacionais no Brasil - Circular n° 1.673, de 18.04.90"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-25"
 ementa: "Divulga relação das missões diplomáticas, repartições consulares de carreira e representações de organismos internacionais no Brasil - Circular n° 1.673, de 18.04.90"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.073
 

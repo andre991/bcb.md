@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17411"
+id: "bcb:comunicado:17411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17411"
 titulo: "COMUNICADO N. 017411"
-data_publicacao: "2008-09-19"
+data: "2008-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Vip's Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-19"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Vip's Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017411
 

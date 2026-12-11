@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41367"
+id: "bcb:comunicado:41367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41367"
 titulo: "Comunicado N° 41.367"
-data_publicacao: "2024-03-15"
+data: "2024-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito (CPI) criada pelo Requerimento (RQS) nº 952, de 2023, destinada a investigar, no prazo de 120 (cento e vinte) dias, com limite de despesas de R$ 120.000,00 (cento e vinte mil reais), os efeitos da responsabilidade jurídica socioambiental da empresa Braskem S.A, decorrente do caso Pinheiro/Braskem, em Maceió, Alagoas. (CPI DA BRASKEM)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-15"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito (CPI) criada pelo Requerimento (RQS) nº 952, de 2023, destinada a investigar, no prazo de 120 (cento e vinte) dias, com limite de despesas de R$ 120.000,00 (cento e vinte mil reais), os efeitos da responsabilidade jurídica socioambiental da empresa Braskem S.A, decorrente do caso Pinheiro/Braskem, em Maceió, Alagoas. (CPI DA BRASKEM)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.367
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32999"
+id: "bcb:comunicado:32999"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32999"
 titulo: "Comunicado N° 32.999"
-data_publicacao: "2019-01-10"
+data: "2019-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Original S.A. e Banco Original do Agronegócio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32999"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-01-10"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Original S.A. e Banco Original do Agronegócio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32999"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.999
 

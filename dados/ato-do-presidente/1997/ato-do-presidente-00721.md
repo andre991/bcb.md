@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-721"
+id: "bcb:ato-do-presidente:721"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "721"
 titulo: "ATO-PRESI N. 000721"
-data_publicacao: "1997-08-19"
+data: "1997-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, pelo Ato PRESI N. 546, de 21.06.96, publi- cado no Diario Oficial da Uniao de 24.06.96, a VM DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 33.831.447/0001-61), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=721"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-19"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, pelo Ato PRESI N. 546, de 21.06.96, publi- cado no Diario Oficial da Uniao de 24.06.96, a VM DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 33.831.447/0001-61), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=721"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000721
 

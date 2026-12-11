@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-987"
+id: "bcb:ato-do-presidente:987"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "987"
 titulo: "ATO-PRESI N. 000987"
-data_publicacao: "2002-10-16"
+data: "2002-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da IDEAL ADMINISTRAÇÃO DE CONSÓRCIOS LTDA. (CNPJ 21.944.681/0001-16), com sede em Ribeirão Preto (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=987"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-16"
 ementa: "I - decretar a liquidação extrajudicial da IDEAL ADMINISTRAÇÃO DE CONSÓRCIOS LTDA. (CNPJ 21.944.681/0001-16), com sede em Ribeirão Preto (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=987"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000987
 

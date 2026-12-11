@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10293"
+id: "bcb:comunicado:10293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10293"
 titulo: "COMUNICADO N. 010293"
-data_publicacao: "2002-10-18"
+data: "2002-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-18"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010293
 

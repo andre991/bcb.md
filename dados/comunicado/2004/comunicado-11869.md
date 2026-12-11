@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11869"
+id: "bcb:comunicado:11869"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11869"
 titulo: "COMUNICADO N. 011869"
-data_publicacao: "2004-02-09"
+data: "2004-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Fator-Doria Atherino S.A. Corretora de Valores (em transformação para Fator S.A. Corretora de Valores)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11869"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Fator-Doria Atherino S.A. Corretora de Valores (em transformação para Fator S.A. Corretora de Valores)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11869"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011869
 

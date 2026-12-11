@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39416"
+id: "bcb:comunicado:39416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39416"
 titulo: "Comunicado N° 39.416"
-data_publicacao: "2022-11-14"
+data: "2022-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-14"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.416
 

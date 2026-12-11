@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44931"
+id: "bcb:comunicado:44931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44931"
 titulo: "Comunicado N° 44.931"
-data_publicacao: "2026-03-19"
+data: "2026-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em integrar o grupo de controle da JM Corretora de Câmbio Ltda., conforme consta do pedido de autorização para alteração de controle de 31 de outubro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-19"
 ementa: "Divulga nome de pessoa com interesse em integrar o grupo de controle da JM Corretora de Câmbio Ltda., conforme consta do pedido de autorização para alteração de controle de 31 de outubro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.931
 

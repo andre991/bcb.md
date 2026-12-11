@@ -1,15 +1,20 @@
 ---
-id: "circular-769"
+id: "bcb:circular:769"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "769"
 titulo: "Circular Nº 769"
-data_publicacao: "1983-04-06"
+data: "1983-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - DEPOSITOS LEM MOEDA ESTRANGEIRA NO BANCO CENTRAL. VER VOTOS CMN 114/83 E 510/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=769"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-04-06"
 ementa: "EMPRESTIMOS EXTERNOS - DEPOSITOS LEM MOEDA ESTRANGEIRA NO BANCO CENTRAL. VER VOTOS CMN 114/83 E 510/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=769"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 769
 

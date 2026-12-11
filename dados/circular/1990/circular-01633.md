@@ -1,15 +1,20 @@
 ---
-id: "circular-1633"
+id: "bcb:circular:1633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1633"
 titulo: "Circular Nº 1.633"
-data_publicacao: "1990-03-29"
+data: "1990-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CONDIÇÕES PARA A VENDA DE LETRAS DO BANCO CENTRAL - LBC DE QUE TRATA A RESOLUÇÃO Nº 1.694,DE 27.03.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-29"
 ementa: "ESTABELECE CONDIÇÕES PARA A VENDA DE LETRAS DO BANCO CENTRAL - LBC DE QUE TRATA A RESOLUÇÃO Nº 1.694,DE 27.03.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.633
 

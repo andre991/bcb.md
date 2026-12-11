@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6506"
+id: "bcb:comunicado:6506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6506"
 titulo: "COMUNICADO N. 006506"
-data_publicacao: "1998-12-09"
+data: "1998-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lancamento de moedas de circulacao comum comemorativas do Cinquentenario da Declaracao Universal dos Direitos Humanos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-09"
 ementa: "Divulga o lancamento de moedas de circulacao comum comemorativas do Cinquentenario da Declaracao Universal dos Direitos Humanos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006506
 

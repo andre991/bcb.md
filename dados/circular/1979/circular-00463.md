@@ -1,15 +1,20 @@
 ---
-id: "circular-463"
+id: "bcb:circular:463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "463"
 titulo: "Circular Nº 463"
-data_publicacao: "1979-09-21"
+data: "1979-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO). LAVOURAS DE ARROZ NAO IRRIGADOS NAS ULTIMAS SAFRAS. ADESAO PARA A SAFRA 1979/1980."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-21"
 ementa: "CREDITO RURAL - PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO). LAVOURAS DE ARROZ NAO IRRIGADOS NAS ULTIMAS SAFRAS. ADESAO PARA A SAFRA 1979/1980."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 463
 

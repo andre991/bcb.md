@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3575"
+id: "bcb:carta-circular:3575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3575"
 titulo: "Carta Circular Nº 3.575"
-data_publicacao: "2012-12-04"
+data: "2012-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para aferição do cumprimento da exigibilidade de aplicação de depósitos à vista, captados pelas instituições financeiras, em operações de crédito destinadas à população de baixa renda e a microempreendedores, e estabelece procedimentos para a remessa de informações relativas às mencionadas operações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-04"
 ementa: "Divulga procedimentos para aferição do cumprimento da exigibilidade de aplicação de depósitos à vista, captados pelas instituições financeiras, em operações de crédito destinadas à população de baixa renda e a microempreendedores, e estabelece procedimentos para a remessa de informações relativas às mencionadas operações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.575
 

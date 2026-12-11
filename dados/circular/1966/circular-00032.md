@@ -1,15 +1,20 @@
 ---
-id: "circular-32"
+id: "bcb:circular:32"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "32"
 titulo: "Circular Nº 32"
-data_publicacao: "1966-04-01"
+data: "1966-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas para a outorga de certificados da condição de capital aberto."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=32"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-04-01"
 ementa: "Baixa normas para a outorga de certificados da condição de capital aberto."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=32"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 32
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-550"
+id: "bcb:resolucao-bcb:550"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "550"
 titulo: "Resolução BCB N° 550"
-data_publicacao: "2026-02-26"
+data: "2026-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os critérios a serem observados pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários, pelas sociedades corretoras de câmbio e pelas sociedades prestadoras de serviços de ativos virtuais no reconhecimento, na mensuração e na evidenciação contábeis de ativos virtuais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=550"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-26"
 ementa: "Estabelece os critérios a serem observados pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários, pelas sociedades corretoras de câmbio e pelas sociedades prestadoras de serviços de ativos virtuais no reconhecimento, na mensuração e na evidenciação contábeis de ativos virtuais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=550"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 550
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4975"
+id: "bcb:resolucao-cmn:4975"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4975"
 titulo: "Resolução CMN N° 4.975"
-data_publicacao: "2021-12-16"
+data: "2021-12-16"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre os critérios contábeis aplicáveis às operações de arrendamento mercantil pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4975"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-16"
 ementa: "Dispõe sobre os critérios contábeis aplicáveis às operações de arrendamento mercantil pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4975"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.975
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2337"
+id: "bcb:carta-circular:2337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2337"
 titulo: "Carta Circular Nº 2.337"
-data_publicacao: "1992-11-27"
+data: "1992-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE A OBRIGATORIEDADE DA IDENTIFICACAO DO TOMADOR DO DOCUMENTO DE CREDITO - DOC, MODELO C."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-27"
 ementa: "ESTABELECE A OBRIGATORIEDADE DA IDENTIFICACAO DO TOMADOR DO DOCUMENTO DE CREDITO - DOC, MODELO C."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.337
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3275"
+id: "bcb:resolucao:3275"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3275"
 titulo: "Resolução Nº 3.275"
-data_publicacao: "2005-03-24"
+data: "2005-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de prazo adicional para as operações de investimento ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) Finame Agrícola Especial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3275"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-24"
 ementa: "Dispõe sobre concessão de prazo adicional para as operações de investimento ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) Finame Agrícola Especial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3275"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.275
 

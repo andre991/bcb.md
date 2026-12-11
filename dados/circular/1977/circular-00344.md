@@ -1,15 +1,20 @@
 ---
-id: "circular-344"
+id: "bcb:circular:344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "344"
 titulo: "Circular Nº 344"
-data_publicacao: "1977-05-05"
+data: "1977-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "BOLSA DE VALORES - PAGAMENTO DE ANUIDADE FIXA PELAS EMPRESAS BENEFICIADAS COM OS RECURSOS DOS FUNDOS FINOR, FINAM, FISET, CERTIFICADOS DE PARTICIPACOES EM REFLORESTAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-05-05"
 ementa: "BOLSA DE VALORES - PAGAMENTO DE ANUIDADE FIXA PELAS EMPRESAS BENEFICIADAS COM OS RECURSOS DOS FUNDOS FINOR, FINAM, FISET, CERTIFICADOS DE PARTICIPACOES EM REFLORESTAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 344
 

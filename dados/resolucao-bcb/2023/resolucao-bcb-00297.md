@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-297"
+id: "bcb:resolucao-bcb:297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "297"
 titulo: "Resolução BCB N° 297"
-data_publicacao: "2023-03-02"
+data: "2023-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a transferência de fundos por meio de Documento de Crédito (DOC) e de Transferência Especial de Crédito (TEC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-02"
 ementa: "Dispõe sobre a transferência de fundos por meio de Documento de Crédito (DOC) e de Transferência Especial de Crédito (TEC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 297
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1292"
+id: "bcb:circular:1292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1292"
 titulo: "Circular Nº 1.292"
-data_publicacao: "1988-02-26"
+data: "1988-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A VISTA E SOB AVISO DOS BANCOS COMERCIAIS E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA MOVIMENTAVEIS POR CHEQUES DAS CAIXAS ECONOMICAS - ELEVACAO DE 11% DAS EXIGIBILIDADES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-02-26"
 ementa: "RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A VISTA E SOB AVISO DOS BANCOS COMERCIAIS E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA MOVIMENTAVEIS POR CHEQUES DAS CAIXAS ECONOMICAS - ELEVACAO DE 11% DAS EXIGIBILIDADES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.292
 

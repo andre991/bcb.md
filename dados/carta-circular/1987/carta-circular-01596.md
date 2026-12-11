@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1596"
+id: "bcb:carta-circular:1596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1596"
 titulo: "Carta Circular Nº 1.596"
-data_publicacao: "1987-03-31"
+data: "1987-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-31"
 ementa: "Atualiza o MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.596
 

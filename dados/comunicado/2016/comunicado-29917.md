@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29917"
+id: "bcb:comunicado:29917"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29917"
 titulo: "Comunicado N° 29.917"
-data_publicacao: "2016-09-08"
+data: "2016-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o arquivamento do inquérito e o levantamento da indisponibilidade dos bens do controlador e de ex-administradores da Catedral Corretora de Câmbio e Títulos Mobiliários Ltda. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29917"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-08"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o arquivamento do inquérito e o levantamento da indisponibilidade dos bens do controlador e de ex-administradores da Catedral Corretora de Câmbio e Títulos Mobiliários Ltda. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29917"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.917
 

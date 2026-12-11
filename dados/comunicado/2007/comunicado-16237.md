@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16237"
+id: "bcb:comunicado:16237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16237"
 titulo: "COMUNICADO N. 016237"
-data_publicacao: "2007-11-06"
+data: "2007-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Unibanco Investshop - Corretora de Valores Mobiliários e Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Unibanco Investshop - Corretora de Valores Mobiliários e Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016237
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24005"
+id: "bcb:comunicado:24005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24005"
 titulo: "Comunicado Nº 24.005"
-data_publicacao: "2013-05-29"
+data: "2013-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 14 de junho de 2013, a autorização para operar no mercado de câmbio detida pela Vindextur Câmbio e Turismo Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-29"
 ementa: "Divulga que, em 14 de junho de 2013, a autorização para operar no mercado de câmbio detida pela Vindextur Câmbio e Turismo Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.005
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-254"
+id: "bcb:ato-do-presidente:254"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "254"
 titulo: "ATO-PRESI N. 000254"
-data_publicacao: "1995-04-06"
+data: "1995-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar a Sr. LIDUINA MARIA SILVA FARIA das funcoes de liquidante da GUAJARA - ADMINISTRADORA DE CONSORCIO S/C LTDA. - Em Liquidacao Extrajudicial, com sede em Fortaleza (CE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=254"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-06"
 ementa: "I - dispensar a Sr. LIDUINA MARIA SILVA FARIA das funcoes de liquidante da GUAJARA - ADMINISTRADORA DE CONSORCIO S/C LTDA. - Em Liquidacao Extrajudicial, com sede em Fortaleza (CE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=254"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000254
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1941"
+id: "bcb:resolucao:1941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1941"
 titulo: "Resolução Nº 1.941"
-data_publicacao: "1992-07-14"
+data: "1992-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE CONCESSÃO DE FINANCIAMENTO INTEGRADO DE CUSTEIO E COMERCIALIZAÇÃO DE CAFÉ E PRORROGAÇÃO DE CRÉDITOS DE CUSTEIO E DE INVESTIMENTO DO PRODUTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-14"
 ementa: "DISPÕE SOBRE CONCESSÃO DE FINANCIAMENTO INTEGRADO DE CUSTEIO E COMERCIALIZAÇÃO DE CAFÉ E PRORROGAÇÃO DE CRÉDITOS DE CUSTEIO E DE INVESTIMENTO DO PRODUTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.941
 

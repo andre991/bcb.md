@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18364"
+id: "bcb:comunicado:18364"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18364"
 titulo: "COMUNICADO N. 018364"
-data_publicacao: "2009-04-22"
+data: "2009-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a divulgação das Instruções de Preenchimento dos documentos de código 3020, 3026 e 3030, para transferência de arquivos no Programa PSTAW10 (Circular nº 3.445 e Carta-Circular nº 3.389, ambas de 2009)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18364"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-22"
 ementa: "Comunica a divulgação das Instruções de Preenchimento dos documentos de código 3020, 3026 e 3030, para transferência de arquivos no Programa PSTAW10 (Circular nº 3.445 e Carta-Circular nº 3.389, ambas de 2009)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18364"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018364
 

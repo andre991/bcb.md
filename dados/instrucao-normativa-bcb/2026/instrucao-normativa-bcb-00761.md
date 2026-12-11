@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-761"
+id: "bcb:instrucao-normativa-bcb:761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "761"
 titulo: "Instrução Normativa BCB N° 761"
-data_publicacao: "2026-07-09"
+data: "2026-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga orientações sobre as medidas reforçadas a serem observadas pelas instituições autorizadas a funcionar pelo Banco Central do Brasil na aplicação do disposto na Circular nº 3.978, de 23 de janeiro de 2020, no caso de operações e situações que envolvam clientes, instituições financeiras correspondentes e parceiros estabelecidos em países e territórios com deficiências estratégicas na implementação das recomendações do Grupo de Ação Financeira (Gafi)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-09"
 ementa: "Divulga orientações sobre as medidas reforçadas a serem observadas pelas instituições autorizadas a funcionar pelo Banco Central do Brasil na aplicação do disposto na Circular nº 3.978, de 23 de janeiro de 2020, no caso de operações e situações que envolvam clientes, instituições financeiras correspondentes e parceiros estabelecidos em países e territórios com deficiências estratégicas na implementação das recomendações do Grupo de Ação Financeira (Gafi)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 761
 

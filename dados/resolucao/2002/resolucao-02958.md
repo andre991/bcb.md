@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2958"
+id: "bcb:resolucao:2958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2958"
 titulo: "Resolução Nº 2.958"
-data_publicacao: "2002-04-25"
+data: "2002-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Programa de Modernização da Frota de Tratores Agrícolas e Implementos Associados e Colheitadeiras (Moderfrota), instituído pela Resolução 2.699, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-25"
 ementa: "Dispõe sobre o Programa de Modernização da Frota de Tratores Agrícolas e Implementos Associados e Colheitadeiras (Moderfrota), instituído pela Resolução 2.699, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.958
 

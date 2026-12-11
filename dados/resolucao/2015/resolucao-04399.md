@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4399"
+id: "bcb:resolucao:4399"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4399"
 titulo: "Resolução Nº 4.399"
-data_publicacao: "2015-02-27"
+data: "2015-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.088, de 24 de maio de 2012, que dispõe acerca do registro de informações referentes às garantias constituídas sobre veículos automotores e imóveis relativas a operações de crédito, bem como de informações referentes à propriedade de veículos automotores objeto de operações de arrendamento mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4399"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-27"
 ementa: "Altera a Resolução nº 4.088, de 24 de maio de 2012, que dispõe acerca do registro de informações referentes às garantias constituídas sobre veículos automotores e imóveis relativas a operações de crédito, bem como de informações referentes à propriedade de veículos automotores objeto de operações de arrendamento mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4399"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.399
 

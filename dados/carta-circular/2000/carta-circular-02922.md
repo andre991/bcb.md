@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2922"
+id: "bcb:carta-circular:2922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2922"
 titulo: "Carta Circular Nº 2.922"
-data_publicacao: "2000-06-27"
+data: "2000-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e mantém títulos e subtítulos contábeis no COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-27"
 ementa: "Cria e mantém títulos e subtítulos contábeis no COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.922
 

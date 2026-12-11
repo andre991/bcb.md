@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2531"
+id: "bcb:carta-circular:2531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2531"
 titulo: "Carta Circular Nº 2.531"
-data_publicacao: "1995-02-24"
+data: "1995-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as especificacoes do codigo de barras do bloqueto de cobranca, modelo CADOC 24044-4."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-24"
 ementa: "Altera as especificacoes do codigo de barras do bloqueto de cobranca, modelo CADOC 24044-4."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.531
 

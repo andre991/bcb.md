@@ -1,15 +1,20 @@
 ---
-id: "circular-2045"
+id: "bcb:circular:2045"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2045"
 titulo: "Circular Nº 2.045"
-data_publicacao: "1991-09-25"
+data: "1991-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "VEDA A REALIZAÇÃO DE DEPÓSITOS INTERFINANCEIROS EM CRUZADOS NOVOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2045"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-25"
 ementa: "VEDA A REALIZAÇÃO DE DEPÓSITOS INTERFINANCEIROS EM CRUZADOS NOVOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2045"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.045
 

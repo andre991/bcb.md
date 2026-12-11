@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25214"
+id: "bcb:comunicado:25214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25214"
 titulo: "Comunicado Nº 25.214"
-data_publicacao: "2014-02-03"
+data: "2014-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a modificação da crítica \"EY - SALDO DE OPERAÇÃO DE CRÉDITO DIFERE DO SALDO REGISTRADO EM COMPENSAÇÃO\" n Tabela de Críticas do Sistema Cosif."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-03"
 ementa: "Comunica a modificação da crítica \"EY - SALDO DE OPERAÇÃO DE CRÉDITO DIFERE DO SALDO REGISTRADO EM COMPENSAÇÃO\" n Tabela de Críticas do Sistema Cosif."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.214
 

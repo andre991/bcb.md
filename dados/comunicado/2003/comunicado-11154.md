@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11154"
+id: "bcb:comunicado:11154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11154"
 titulo: "COMUNICADO N. 011154"
-data_publicacao: "2003-06-23"
+data: "2003-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 19 e 20 de junho de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-23"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 19 e 20 de junho de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011154
 

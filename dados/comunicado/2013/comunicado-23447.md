@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23447"
+id: "bcb:comunicado:23447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23447"
 titulo: "Comunicado Nº 23.447"
-data_publicacao: "2013-02-04"
+data: "2013-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-04"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.447
 

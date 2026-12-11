@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3544"
+id: "bcb:resolucao:3544"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3544"
 titulo: "Resolução Nº 3.544"
-data_publicacao: "2008-02-28"
+data: "2008-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a revogação dos dispositivos aplicáveis ao enquadramento e à indenização de empreendimentos conduzidos com uso da técnica de \"plantio direto\" no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3544"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-28"
 ementa: "Dispõe sobre a revogação dos dispositivos aplicáveis ao enquadramento e à indenização de empreendimentos conduzidos com uso da técnica de \"plantio direto\" no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3544"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.544
 

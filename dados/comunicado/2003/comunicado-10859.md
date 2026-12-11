@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10859"
+id: "bcb:comunicado:10859"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10859"
 titulo: "COMUNICADO N. 010859"
-data_publicacao: "2003-03-21"
+data: "2003-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga credenciamento de empresa de transporte aéreo internacional nos termos do Comunicado Decam 1.025, de 1987."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10859"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-21"
 ementa: "Divulga credenciamento de empresa de transporte aéreo internacional nos termos do Comunicado Decam 1.025, de 1987."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10859"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010859
 

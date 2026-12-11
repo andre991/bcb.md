@@ -1,15 +1,20 @@
 ---
-id: "circular-2867"
+id: "bcb:circular:2867"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2867"
 titulo: "Circular Nº 2.867"
-data_publicacao: "1999-03-02"
+data: "1999-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a alíquota do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas de debêntures e títulos de emissão própria de que trata a Circular nº 2.759, de 04.06.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2867"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-02"
 ementa: "Altera a alíquota do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais, cédulas de debêntures e títulos de emissão própria de que trata a Circular nº 2.759, de 04.06.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2867"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.867
 

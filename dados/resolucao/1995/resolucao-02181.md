@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2181"
+id: "bcb:resolucao:2181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2181"
 titulo: "Resolução Nº 2.181"
-data_publicacao: "1995-07-20"
+data: "1995-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a regulamentação estabelecida no Manual de Crédito Rural (MCR) 1-6."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-20"
 ementa: "Revoga a regulamentação estabelecida no Manual de Crédito Rural (MCR) 1-6."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.181
 

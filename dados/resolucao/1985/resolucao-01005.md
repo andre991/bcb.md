@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1005"
+id: "bcb:resolucao:1005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1005"
 titulo: "Resolução Nº 1.005"
-data_publicacao: "1985-05-02"
+data: "1985-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS, BANCOS DE DESENVOLVIMENTO E BANCOS DE INVESTIMENTO - FIXACAO DO PERCENTUAL DE 20% DE RECOLHIMENTO COMPULSORIO AO BANCO CENTRAL, DO SALDO DE SEUS DEPOSITOS A PRAZO - REVOGACAO DA RESOLUCAO 960, DE 12/09/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-02"
 ementa: "BANCOS COMERCIAIS, BANCOS DE DESENVOLVIMENTO E BANCOS DE INVESTIMENTO - FIXACAO DO PERCENTUAL DE 20% DE RECOLHIMENTO COMPULSORIO AO BANCO CENTRAL, DO SALDO DE SEUS DEPOSITOS A PRAZO - REVOGACAO DA RESOLUCAO 960, DE 12/09/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.005
 

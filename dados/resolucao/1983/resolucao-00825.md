@@ -1,15 +1,20 @@
 ---
-id: "resolucao-825"
+id: "bcb:resolucao:825"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "825"
 titulo: "Resolução Nº 825"
-data_publicacao: "1983-05-25"
+data: "1983-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS (COMEC). PROPOE A PARTICIPACAO DE REPRESENTANTE DA ASSOCIACAO BRASILEIRA DAS EMPRESAS DE LEASING (ABEL)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=825"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-05-25"
 ementa: "COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS (COMEC). PROPOE A PARTICIPACAO DE REPRESENTANTE DA ASSOCIACAO BRASILEIRA DAS EMPRESAS DE LEASING (ABEL)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=825"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 825
 

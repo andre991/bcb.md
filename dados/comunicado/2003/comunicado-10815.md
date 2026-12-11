@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10815"
+id: "bcb:comunicado:10815"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10815"
 titulo: "COMUNICADO N. 010815"
-data_publicacao: "2003-03-12"
+data: "2003-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracão na relacão de agências de turismo e meios de hospedagem de turismo credenciados a operar no mercado de câmbio de taxas flutuantes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10815"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-12"
 ementa: "Divulga alteracão na relacão de agências de turismo e meios de hospedagem de turismo credenciados a operar no mercado de câmbio de taxas flutuantes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10815"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010815
 

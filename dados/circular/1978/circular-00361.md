@@ -1,15 +1,20 @@
 ---
-id: "circular-361"
+id: "bcb:circular:361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "361"
 titulo: "Circular Nº 361"
-data_publicacao: "1978-01-03"
+data: "1978-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "PROPOE A ADOCAO DE \"PLANO DE CONTAS DAS COOPERATIVAS DE CREDITO\". CREDITO\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-01-03"
 ementa: "PROPOE A ADOCAO DE \"PLANO DE CONTAS DAS COOPERATIVAS DE CREDITO\". CREDITO\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 361
 

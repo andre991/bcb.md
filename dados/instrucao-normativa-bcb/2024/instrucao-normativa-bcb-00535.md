@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-535"
+id: "bcb:instrucao-normativa-bcb:535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "535"
 titulo: "Instrução Normativa BCB N° 535"
-data_publicacao: "2024-11-01"
+data: "2024-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as regras para execução do regime de sobreaviso pelo Departamento de Tecnologia da Informação – Deinf."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-01"
 ementa: "Estabelece as regras para execução do regime de sobreaviso pelo Departamento de Tecnologia da Informação – Deinf."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 535
 

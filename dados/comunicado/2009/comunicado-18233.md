@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18233"
+id: "bcb:comunicado:18233"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18233"
 titulo: "COMUNICADO N. 018233"
-data_publicacao: "2009-03-26"
+data: "2009-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Funcionários da Agrovale - SICREDI Quirinópolis GO, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18233"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Funcionários da Agrovale - SICREDI Quirinópolis GO, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18233"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018233
 

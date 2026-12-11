@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19192"
+id: "bcb:comunicado:19192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19192"
 titulo: "COMUNICADO N. 019192"
-data_publicacao: "2009-12-17"
+data: "2009-12-17"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-17"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019192
 

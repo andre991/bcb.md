@@ -1,15 +1,20 @@
 ---
-id: "circular-3178"
+id: "bcb:circular:3178"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3178"
 titulo: "Circular Nº 3.178"
-data_publicacao: "2003-02-26"
+data: "2003-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular 2.502, de 1994, que dispõe sobre autorização para funcionamento, transferência de controle societário e reorganização das instituições autorizadas a funcionar pelo Banco Central do Brasil, exceto cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3178"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-26"
 ementa: "Altera a Circular 2.502, de 1994, que dispõe sobre autorização para funcionamento, transferência de controle societário e reorganização das instituições autorizadas a funcionar pelo Banco Central do Brasil, exceto cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3178"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.178
 

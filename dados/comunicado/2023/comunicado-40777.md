@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40777"
+id: "bcb:comunicado:40777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40777"
 titulo: "Comunicado N° 40.777"
-data_publicacao: "2023-10-10"
+data: "2023-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-10"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.777
 

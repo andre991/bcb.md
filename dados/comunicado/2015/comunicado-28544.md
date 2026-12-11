@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28544"
+id: "bcb:comunicado:28544"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28544"
 titulo: "Comunicado N° 28.544"
-data_publicacao: "2015-09-29"
+data: "2015-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 26, 27 e 28 de setembro de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28544"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-29"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 26, 27 e 28 de setembro de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28544"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.544
 

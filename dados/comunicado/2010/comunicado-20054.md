@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20054"
+id: "bcb:comunicado:20054"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20054"
 titulo: "COMUNICADO N. 020054"
-data_publicacao: "2010-08-23"
+data: "2010-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga concessão de efeito suspensivo ao indeferimento do pleito de constituição da SAFIRA CORRETORA DE CÂMBIO LTDA., tornando sem efeito a perda de validade, a partir de 21 de agosto de 2010, da autorização detida pela SAFIRA TURISMO E CÂMBIO LTDA. para operar no mercado de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20054"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-23"
 ementa: "Divulga concessão de efeito suspensivo ao indeferimento do pleito de constituição da SAFIRA CORRETORA DE CÂMBIO LTDA., tornando sem efeito a perda de validade, a partir de 21 de agosto de 2010, da autorização detida pela SAFIRA TURISMO E CÂMBIO LTDA. para operar no mercado de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20054"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020054
 

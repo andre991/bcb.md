@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-661"
+id: "bcb:instrucao-normativa-bcb:661"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "661"
 titulo: "Instrução Normativa BCB N° 661"
-data_publicacao: "2025-09-11"
+data: "2025-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos operacionais necessários ao funcionamento do sistema de comunicação de restrição a contratações no Sistema Financeiro Nacional (SRC), de que trata a Resolução BCB nº 475, de 26 de maio de 2025, denominado BC Protege +."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=661"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-11"
 ementa: "Estabelece procedimentos operacionais necessários ao funcionamento do sistema de comunicação de restrição a contratações no Sistema Financeiro Nacional (SRC), de que trata a Resolução BCB nº 475, de 26 de maio de 2025, denominado BC Protege +."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=661"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 661
 

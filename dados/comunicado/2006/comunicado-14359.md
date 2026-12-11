@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14359"
+id: "bcb:comunicado:14359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14359"
 titulo: "COMUNICADO N. 014359"
-data_publicacao: "2006-04-05"
+data: "2006-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito da Região de Carmo do Paranaíba Ltda. - Sicoob Credicarpa"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito da Região de Carmo do Paranaíba Ltda. - Sicoob Credicarpa"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014359
 

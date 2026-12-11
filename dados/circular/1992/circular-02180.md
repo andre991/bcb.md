@@ -1,15 +1,20 @@
 ---
-id: "circular-2180"
+id: "bcb:circular:2180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2180"
 titulo: "Circular Nº 2.180"
-data_publicacao: "1992-05-29"
+data: "1992-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RELAÇÃO DAS INSTITUIÇÕES FINANCEIRAS INTEGRANTES DA NOVA AMOSTRA CONSTITUÍDA PARA FINS DE CÁLCULO DA TR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-29"
 ementa: "DIVULGA RELAÇÃO DAS INSTITUIÇÕES FINANCEIRAS INTEGRANTES DA NOVA AMOSTRA CONSTITUÍDA PARA FINS DE CÁLCULO DA TR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.180
 

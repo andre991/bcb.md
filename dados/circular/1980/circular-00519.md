@@ -1,15 +1,20 @@
 ---
-id: "circular-519"
+id: "bcb:circular:519"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "519"
 titulo: "Circular Nº 519"
-data_publicacao: "1980-04-09"
+data: "1980-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - CRESCIMENTO DAS APLICACOES - RESOLUCAO 605, DE 02/04/80 - REGULAMENTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=519"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-04-09"
 ementa: "BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - CRESCIMENTO DAS APLICACOES - RESOLUCAO 605, DE 02/04/80 - REGULAMENTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=519"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 519
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1919"
+id: "bcb:circular:1919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1919"
 titulo: "Circular Nº 1.919"
-data_publicacao: "1991-03-25"
+data: "1991-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - ESTABELECE CRITERIOS PARA CORRECAO DOS SALDOS EXISTENTES EM 31/12/89 - UTILIZACAO DOS PERCENTUAIS DE 10% E 7% NOS MESES DE FEVEREIRO E MARCO DE 1991, RESPECTIVAMENTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-25"
 ementa: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - ESTABELECE CRITERIOS PARA CORRECAO DOS SALDOS EXISTENTES EM 31/12/89 - UTILIZACAO DOS PERCENTUAIS DE 10% E 7% NOS MESES DE FEVEREIRO E MARCO DE 1991, RESPECTIVAMENTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.919
 

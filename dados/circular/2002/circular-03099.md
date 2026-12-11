@@ -1,15 +1,20 @@
 ---
-id: "circular-3099"
+id: "bcb:circular:3099"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3099"
 titulo: "Circular Nº 3.099"
-data_publicacao: "2002-03-26"
+data: "2002-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre operações de swap a serem realizadas pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3099"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-26"
 ementa: "Dispõe sobre operações de swap a serem realizadas pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3099"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.099
 

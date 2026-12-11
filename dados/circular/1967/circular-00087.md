@@ -1,15 +1,20 @@
 ---
-id: "circular-87"
+id: "bcb:circular:87"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "87"
 titulo: "Circular Nº 87"
-data_publicacao: "1967-04-18"
+data: "1967-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 45/1966, que baixa para as instituições financeiras e demais entidades que dependam de autorização ou registro no Banco Central, para funcionamento, normas para tramitação de processos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=87"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-04-18"
 ementa: "Altera a Circular nº 45/1966, que baixa para as instituições financeiras e demais entidades que dependam de autorização ou registro no Banco Central, para funcionamento, normas para tramitação de processos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=87"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 87
 

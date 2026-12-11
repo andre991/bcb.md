@@ -1,15 +1,20 @@
 ---
-id: "circular-988"
+id: "bcb:circular:988"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "988"
 titulo: "Circular Nº 988"
-data_publicacao: "1986-01-15"
+data: "1986-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO (IOF), CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - TRATAMENTO FISCAL A SER DISPENSADO AS OPERACOES DE REPASSES DE RECURSOS EXTERNOS, NA HIPOTESE DE INADIMPLENCIA DOS REPASSATARIOS. BENEFICIO DA ALIQUOTA ZERO FIXADA NOS TERMOS DO ITEM 4.4.5.2.G.II DA RESOLUCAO 816, DE 06/04/83, DO CONSELHO MONETARIO NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=988"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-15"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO (IOF), CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - TRATAMENTO FISCAL A SER DISPENSADO AS OPERACOES DE REPASSES DE RECURSOS EXTERNOS, NA HIPOTESE DE INADIMPLENCIA DOS REPASSATARIOS. BENEFICIO DA ALIQUOTA ZERO FIXADA NOS TERMOS DO ITEM 4.4.5.2.G.II DA RESOLUCAO 816, DE 06/04/83, DO CONSELHO MONETARIO NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=988"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 988
 

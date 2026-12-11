@@ -1,15 +1,20 @@
 ---
-id: "circular-1832"
+id: "bcb:circular:1832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1832"
 titulo: "Circular Nº 1.832"
-data_publicacao: "1990-10-31"
+data: "1990-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Programa federal de desregulamentação/Decreto 99.179, de 15/03/90 - Dispensa o credenciamento prévio pelo Banco Central para exercer a função de agente fiduciário de debenturistas, atuar como agente fiduciário de empréstimos com garantia hipotecária, de que trata o artigo 30 do Decreto-lei 70, de 21/11/66 e para repassar recursos oficiais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-31"
 ementa: "Programa federal de desregulamentação/Decreto 99.179, de 15/03/90 - Dispensa o credenciamento prévio pelo Banco Central para exercer a função de agente fiduciário de debenturistas, atuar como agente fiduciário de empréstimos com garantia hipotecária, de que trata o artigo 30 do Decreto-lei 70, de 21/11/66 e para repassar recursos oficiais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.832
 

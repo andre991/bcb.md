@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34350"
+id: "bcb:comunicado:34350"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34350"
 titulo: "Comunicado N° 34.350"
-data_publicacao: "2019-10-02"
+data: "2019-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento de Minas Gerais S.A. BDMG."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34350"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento de Minas Gerais S.A. BDMG."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34350"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.350
 

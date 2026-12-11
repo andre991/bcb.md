@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3403"
+id: "bcb:resolucao:3403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3403"
 titulo: "Resolução Nº 3.403"
-data_publicacao: "2006-09-15"
+data: "2006-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de crédito de comercialização destinado a financiar proteção de preços e/ou prêmios de risco e de equalização de preços e, conforme previsto no art. 16 da Lei 11.322, de 2006, arrematantes de prêmios lançados pela Conab para negociação de soja da safra 2005/2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-15"
 ementa: "Dispõe sobre concessão de crédito de comercialização destinado a financiar proteção de preços e/ou prêmios de risco e de equalização de preços e, conforme previsto no art. 16 da Lei 11.322, de 2006, arrematantes de prêmios lançados pela Conab para negociação de soja da safra 2005/2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.403
 

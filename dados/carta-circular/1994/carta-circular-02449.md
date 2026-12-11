@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2449"
+id: "bcb:carta-circular:2449"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2449"
 titulo: "Carta Circular Nº 2.449"
-data_publicacao: "1994-04-07"
+data: "1994-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Cria codigo de classificacao para os fundos de privatizacao amparados pela Resolucao n. 1.806, de 27.03.91 e Circular n. 1.998, de 31.07.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2449"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-07"
 ementa: "Cria codigo de classificacao para os fundos de privatizacao amparados pela Resolucao n. 1.806, de 27.03.91 e Circular n. 1.998, de 31.07.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2449"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.449
 

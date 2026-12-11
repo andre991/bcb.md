@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11419"
+id: "bcb:comunicado:11419"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11419"
 titulo: "COMUNICADO N. 011419"
-data_publicacao: "2003-09-12"
+data: "2003-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa a alteração no controle societário da Atlas Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11419"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-12"
 ementa: "Divulga Declaração de Propósito relativa a alteração no controle societário da Atlas Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11419"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011419
 

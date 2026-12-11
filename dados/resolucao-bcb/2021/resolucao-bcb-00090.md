@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-90"
+id: "bcb:resolucao-bcb:90"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "90"
 titulo: "Resolução BCB N° 90"
-data_publicacao: "2021-04-26"
+data: "2021-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Plano Diretor de Gestão de Pessoas do Banco Central do Brasil para o período compreendido entre 2021 e 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=90"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-26"
 ementa: "Divulga o Plano Diretor de Gestão de Pessoas do Banco Central do Brasil para o período compreendido entre 2021 e 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=90"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 90
 

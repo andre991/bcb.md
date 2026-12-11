@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34616"
+id: "bcb:comunicado:34616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34616"
 titulo: "Comunicado N° 34.616"
-data_publicacao: "2019-11-06"
+data: "2019-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito Poupança e Investimento Integração de Estados do Rio Grande do Sul e Santa Catarina - Sicredi Integração de Estados RS/SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito Poupança e Investimento Integração de Estados do Rio Grande do Sul e Santa Catarina - Sicredi Integração de Estados RS/SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.616
 

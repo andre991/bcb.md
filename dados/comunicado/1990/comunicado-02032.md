@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2032"
+id: "bcb:comunicado:2032"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2032"
 titulo: "COMUNICADO N. 002032"
-data_publicacao: "1990-02-20"
+data: "1990-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O BLOQUEIO DAS CONTAS CORREN- TES, DO DESCONTO DE TITULOS CONSTITUTI- VOS DE DIVIDAS ATIVAS E DOS INVESTIMEN- TOS MOBILIARIOS, PELA FALENCIA DA FIRMA EDITORA SEMENTE LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2032"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-20"
 ementa: "COMUNICA O BLOQUEIO DAS CONTAS CORREN- TES, DO DESCONTO DE TITULOS CONSTITUTI- VOS DE DIVIDAS ATIVAS E DOS INVESTIMEN- TOS MOBILIARIOS, PELA FALENCIA DA FIRMA EDITORA SEMENTE LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2032"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002032
 

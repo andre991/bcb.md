@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4471"
+id: "bcb:comunicado:4471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4471"
 titulo: "COMUNICADO N. 004471"
-data_publicacao: "1995-03-01"
+data: "1995-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo a vigorar no periodo de 01.03.95 a 31.05.95, inclusive."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-01"
 ementa: "Divulga a Taxa de Juros de Longo Prazo a vigorar no periodo de 01.03.95 a 31.05.95, inclusive."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004471
 

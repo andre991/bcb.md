@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1"
+id: "bcb:resolucao:1"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1"
 titulo: "Resolução Nº 1"
-data_publicacao: "1965-06-01"
+data: "1965-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTO ATRAVES DA CAIXA ECONOMICA FEDERAL PARA AQUISICAO DE BENS DE CONSUMO DURAVEL DE CARATER GENERICO E DE PRECO ACESSIVEL A MAIOR FAIXA POSSIVEL DA POPULACAO BRASILEIRA BEM COMO DE VEICULOS AUTOMOTORES PRODUZIDOS DENTRO DOS PADROES E TIPOS APROVADOS PELO MINISTERIO DA INDUSTRIA E DO COMERCIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-06-01"
 ementa: "FINANCIAMENTO ATRAVES DA CAIXA ECONOMICA FEDERAL PARA AQUISICAO DE BENS DE CONSUMO DURAVEL DE CARATER GENERICO E DE PRECO ACESSIVEL A MAIOR FAIXA POSSIVEL DA POPULACAO BRASILEIRA BEM COMO DE VEICULOS AUTOMOTORES PRODUZIDOS DENTRO DOS PADROES E TIPOS APROVADOS PELO MINISTERIO DA INDUSTRIA E DO COMERCIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1
 

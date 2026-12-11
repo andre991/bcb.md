@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4626"
+id: "bcb:resolucao:4626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4626"
 titulo: "Resolução N° 4.626"
-data_publicacao: "2018-01-25"
+data: "2018-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.792, de 24 de setembro de 2009, que dispõe sobre as diretrizes de aplicação dos recursos garantidores dos planos administrados pelas entidades fechadas de previdência complementar."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-25"
 ementa: "Altera a Resolução nº 3.792, de 24 de setembro de 2009, que dispõe sobre as diretrizes de aplicação dos recursos garantidores dos planos administrados pelas entidades fechadas de previdência complementar."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.626
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37489"
+id: "bcb:comunicado:37489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37489"
 titulo: "Comunicado N° 37.489"
-data_publicacao: "2021-08-04"
+data: "2021-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 5 de agosto de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-04"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 5 de agosto de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.489
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29171"
+id: "bcb:comunicado:29171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29171"
 titulo: "Comunicado N° 29.171"
-data_publicacao: "2016-03-03"
+data: "2016-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Deutsche Bank S.A. Banco Alemão."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Deutsche Bank S.A. Banco Alemão."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.171
 

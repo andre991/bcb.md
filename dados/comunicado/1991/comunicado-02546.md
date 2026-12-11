@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2546"
+id: "bcb:comunicado:2546"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2546"
 titulo: "COMUNICADO N. 002546"
-data_publicacao: "1991-10-04"
+data: "1991-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 07 DE OUTUBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2546"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-04"
 ementa: "FIXA A TRD PARA O DIA 07 DE OUTUBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2546"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002546
 

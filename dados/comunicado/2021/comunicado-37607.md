@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37607"
+id: "bcb:comunicado:37607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37607"
 titulo: "Comunicado N° 37.607"
-data_publicacao: "2021-08-31"
+data: "2021-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Empréstimo entre Pessoas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-31"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Empréstimo entre Pessoas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.607
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-997"
+id: "bcb:ato-do-presidente:997"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "997"
 titulo: "ATO-PRESI N. 000997"
-data_publicacao: "2002-11-28"
+data: "2002-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial do CONSÓRCIO NACIONAL SIGAE LTDA. (CNPJ 64.480.734/0001-06), com sede em Pirapora (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=997"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-28"
 ementa: "I - decretar a liquidação extrajudicial do CONSÓRCIO NACIONAL SIGAE LTDA. (CNPJ 64.480.734/0001-06), com sede em Pirapora (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=997"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000997
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2452"
+id: "bcb:comunicado:2452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2452"
 titulo: "COMUNICADO N. 002452"
-data_publicacao: "1991-07-03"
+data: "1991-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS EM CRUZADOS NOVOS PARA O DIA 05.07.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-03"
 ementa: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS EM CRUZADOS NOVOS PARA O DIA 05.07.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002452
 

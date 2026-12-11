@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24831"
+id: "bcb:comunicado:24831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24831"
 titulo: "Comunicado Nº 24.831"
-data_publicacao: "2013-11-18"
+data: "2013-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos de administração no Banestes S.A. - Banco do Estado do Espírito Santo e na Banestes Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos de administração no Banestes S.A. - Banco do Estado do Espírito Santo e na Banestes Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.831
 

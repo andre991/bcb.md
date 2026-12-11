@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3817"
+id: "bcb:carta-circular:3817"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3817"
 titulo: "Carta Circular N° 3.817"
-data_publicacao: "2017-04-26"
+data: "2017-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute do Documento 3040 - Dados de Risco de Crédito, de que tratam a Circular nº 3.567, de 12 de dezembro de 2011, e a Carta Circular nº 3.540, de 23 de fevereiro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3817"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-26"
 ementa: "Altera o Leiaute do Documento 3040 - Dados de Risco de Crédito, de que tratam a Circular nº 3.567, de 12 de dezembro de 2011, e a Carta Circular nº 3.540, de 23 de fevereiro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3817"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.817
 

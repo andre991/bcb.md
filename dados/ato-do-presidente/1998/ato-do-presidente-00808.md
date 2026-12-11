@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-808"
+id: "bcb:ato-do-presidente:808"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "808"
 titulo: "ATO-PRESI N. 000808"
-data_publicacao: "1998-05-15"
+data: "1998-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao ex- trajudicial da BMD LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 46.521.357/0001-16), com sede em Sao Caetano do Sul (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=808"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-15"
 ementa: "I - decretar, por extensao, a liquidacao ex- trajudicial da BMD LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 46.521.357/0001-16), com sede em Sao Caetano do Sul (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=808"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000808
 

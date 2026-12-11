@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2636"
+id: "bcb:resolucao:2636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2636"
 titulo: "Resolução Nº 2.636"
-data_publicacao: "1999-08-25"
+data: "1999-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Define as condições para a troca de títulos de responsabilidade da União por títulos de emissão do Banco Central do Brasil na hipótese que menciona."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-25"
 ementa: "Define as condições para a troca de títulos de responsabilidade da União por títulos de emissão do Banco Central do Brasil na hipótese que menciona."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.636
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-65"
+id: "bcb:instrucao-normativa-bcb:65"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "65"
 titulo: "Instrução Normativa BCB N° 65"
-data_publicacao: "2020-12-24"
+data: "2020-12-24"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o Termo de Responsabilidade para Avaliação de Perdas do Proagro e o Relatório de comprovação de perdas simplificado do Proagro (RCPS), em vista das disposições da Resolução CMN nº 4.884, de 23 de dezembro de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=65"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-24"
 ementa: "Atualiza o Termo de Responsabilidade para Avaliação de Perdas do Proagro e o Relatório de comprovação de perdas simplificado do Proagro (RCPS), em vista das disposições da Resolução CMN nº 4.884, de 23 de dezembro de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=65"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 65
 

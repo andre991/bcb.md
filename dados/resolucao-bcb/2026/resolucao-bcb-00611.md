@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-611"
+id: "bcb:resolucao-bcb:611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "611"
 titulo: "Resolução BCB N° 611"
-data_publicacao: "2026-11-26"
+data: "2026-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 146, de 28 de setembro de 2021, que dispõe sobre os critérios gerais para elaboração e remessa de documentos contábeis pelas instituições obrigadas a utilizar o Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil – Cosif por força da Resolução BCB nº 92, de 6 de maio de 2021, e sobre os procedimentos específicos a serem observados na elaboração e remessa de documentos contábeis pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-26"
 ementa: "Altera a Resolução BCB nº 146, de 28 de setembro de 2021, que dispõe sobre os critérios gerais para elaboração e remessa de documentos contábeis pelas instituições obrigadas a utilizar o Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil – Cosif por força da Resolução BCB nº 92, de 6 de maio de 2021, e sobre os procedimentos específicos a serem observados na elaboração e remessa de documentos contábeis pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 611
 

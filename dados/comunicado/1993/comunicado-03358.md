@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3358"
+id: "bcb:comunicado:3358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3358"
 titulo: "COMUNICADO N. 003358"
-data_publicacao: "1993-06-11"
+data: "1993-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "- \"MAPA 4\" - PREENCHIMENTO, NO MES DE MAIO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-11"
 ementa: "- \"MAPA 4\" - PREENCHIMENTO, NO MES DE MAIO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003358
 

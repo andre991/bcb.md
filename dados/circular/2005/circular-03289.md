@@ -1,15 +1,20 @@
 ---
-id: "circular-3289"
+id: "bcb:circular:3289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3289"
 titulo: "Circular Nº 3.289"
-data_publicacao: "2005-08-31"
+data: "2005-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição e a implementação, no Banco Central do Brasil, do Sistema de Registro de Denúncias, Reclamações e Pedidos de Informações (RDR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-31"
 ementa: "Dispõe sobre a constituição e a implementação, no Banco Central do Brasil, do Sistema de Registro de Denúncias, Reclamações e Pedidos de Informações (RDR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.289
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9388"
+id: "bcb:comunicado:9388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9388"
 titulo: "COMUNICADO N. 009388"
-data_publicacao: "2002-04-09"
+data: "2002-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco de la Nacion Argentina"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-09"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco de la Nacion Argentina"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009388
 

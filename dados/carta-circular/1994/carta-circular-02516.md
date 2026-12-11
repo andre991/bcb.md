@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2516"
+id: "bcb:carta-circular:2516"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2516"
 titulo: "Carta Circular Nº 2.516"
-data_publicacao: "1994-12-13"
+data: "1994-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os itens 2 e 5 da Carta-Circular n. 2.515, de 09.12.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2516"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-13"
 ementa: "Altera os itens 2 e 5 da Carta-Circular n. 2.515, de 09.12.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2516"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.516
 

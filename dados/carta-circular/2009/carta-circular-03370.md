@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3370"
+id: "bcb:carta-circular:3370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3370"
 titulo: "Carta Circular Nº 3.370"
-data_publicacao: "2009-01-08"
+data: "2009-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a respeito da prestação de informações de que trata a Circular nº 3.091, de março de 2002, alterada pela Circular nº 3.427, de 19 de dezembro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-08"
 ementa: "Divulga procedimentos a respeito da prestação de informações de que trata a Circular nº 3.091, de março de 2002, alterada pela Circular nº 3.427, de 19 de dezembro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.370
 

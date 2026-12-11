@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35304"
+id: "bcb:comunicado:35304"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35304"
 titulo: "Comunicado N° 35.304"
-data_publicacao: "2020-03-12"
+data: "2020-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35304"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-12"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35304"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.304
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3905"
+id: "bcb:carta-circular:3905"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3905"
 titulo: "Carta Circular N° 3.905"
-data_publicacao: "2018-08-31"
+data: "2018-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados na remessa do documento de código 5300 - Informações sobre Relacionamentos de Cooperativa, de que trata a Circular nº 3.720, de 11 de setembro de 2014, e informa sobre a inclusão de informações no Cadastro de Clientes do Sistema Financeiro Nacional (CCS), de que trata a Circular nº 3.347, de 11 de abril de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3905"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-31"
 ementa: "Estabelece procedimentos a serem observados na remessa do documento de código 5300 - Informações sobre Relacionamentos de Cooperativa, de que trata a Circular nº 3.720, de 11 de setembro de 2014, e informa sobre a inclusão de informações no Cadastro de Clientes do Sistema Financeiro Nacional (CCS), de que trata a Circular nº 3.347, de 11 de abril de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3905"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.905
 

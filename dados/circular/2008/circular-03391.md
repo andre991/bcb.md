@@ -1,15 +1,20 @@
 ---
-id: "circular-3391"
+id: "bcb:circular:3391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3391"
 titulo: "Circular Nº 3.391"
-data_publicacao: "2008-06-30"
+data: "2008-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Acrescenta inciso ao art. 2º da Circular nº 3.101, de 28 de março de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-30"
 ementa: "Acrescenta inciso ao art. 2º da Circular nº 3.101, de 28 de março de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.391
 

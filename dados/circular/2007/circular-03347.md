@@ -1,15 +1,20 @@
 ---
-id: "circular-3347"
+id: "bcb:circular:3347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3347"
 titulo: "Circular Nº 3.347"
-data_publicacao: "2007-04-11"
+data: "2007-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição, no Banco Central do Brasil, do Cadastro de Clientes do Sistema Financeiro Nacional (CCS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-11"
 ementa: "Dispõe sobre a constituição, no Banco Central do Brasil, do Cadastro de Clientes do Sistema Financeiro Nacional (CCS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.347
 

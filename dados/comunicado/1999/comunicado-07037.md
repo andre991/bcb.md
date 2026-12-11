@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7037"
+id: "bcb:comunicado:7037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7037"
 titulo: "COMUNICADO N. 007037"
-data_publicacao: "1999-11-04"
+data: "1999-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 02 e 03 de novembro de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-04"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 02 e 03 de novembro de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007037
 

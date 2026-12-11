@@ -1,15 +1,20 @@
 ---
-id: "circular-2548"
+id: "bcb:circular:2548"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2548"
 titulo: "Circular Nº 2.548"
-data_publicacao: "1995-03-10"
+data: "1995-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Mercado de Câmbio de Taxas Flutuantes Atualização nº 38."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2548"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-10"
 ementa: "Mercado de Câmbio de Taxas Flutuantes Atualização nº 38."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2548"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.548
 

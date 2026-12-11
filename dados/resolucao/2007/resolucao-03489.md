@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3489"
+id: "bcb:resolucao:3489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3489"
 titulo: "Resolução Nº 3.489"
-data_publicacao: "2007-08-29"
+data: "2007-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.477, de 2007, que dispõe sobre a instituição de componente organizacional de ouvidoria pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-29"
 ementa: "Altera a Resolução nº 3.477, de 2007, que dispõe sobre a instituição de componente organizacional de ouvidoria pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.489
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3423"
+id: "bcb:circular:3423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3423"
 titulo: "Circular Nº 3.423"
-data_publicacao: "2008-12-12"
+data: "2008-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Documento 24 do MCR, institui o \"Documento 24 Específico do MCR\" e define percentuais de exigibilidade dos recursos obrigatórios (MCR 6-2) e da poupança rural (MCR 6-4) de acordo com as Resoluções nos 3.607, 3.623 e 3.625, de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-12"
 ementa: "Altera o Documento 24 do MCR, institui o \"Documento 24 Específico do MCR\" e define percentuais de exigibilidade dos recursos obrigatórios (MCR 6-2) e da poupança rural (MCR 6-4) de acordo com as Resoluções nos 3.607, 3.623 e 3.625, de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.423
 

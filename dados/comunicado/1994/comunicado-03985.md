@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3985"
+id: "bcb:comunicado:3985"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3985"
 titulo: "COMUNICADO N. 003985"
-data_publicacao: "1994-06-21"
+data: "1994-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O INDICE DE REMUNERACAO MEDIA DE QUE TRATA A RESOLUCAO N. 2.075, DE 26.05.94, RELATIVO AO DIA 21.06.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3985"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-21"
 ementa: "DIVULGA O INDICE DE REMUNERACAO MEDIA DE QUE TRATA A RESOLUCAO N. 2.075, DE 26.05.94, RELATIVO AO DIA 21.06.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3985"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003985
 

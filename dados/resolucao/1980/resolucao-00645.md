@@ -1,15 +1,20 @@
 ---
-id: "resolucao-645"
+id: "bcb:resolucao:645"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "645"
 titulo: "Resolução Nº 645"
-data_publicacao: "1980-10-22"
+data: "1980-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "ELIMINACAO DA QUOTA DE CONTRIBUICAO INCIDENTE SOBRE OS PRECOS FOB \"AD VALOREM\" DE EXPORTACAO DE QUARTZO EM LASCAS - SOBRE EMBARQUES A PARTIR DE 01/11/80. REVOGACAO DAS RESOLUCOES 578, DE 29/11/79; 410, DE 23/12/76; 315, DE 31/12/74; 302, DE 10/10/74."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=645"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-10-22"
 ementa: "ELIMINACAO DA QUOTA DE CONTRIBUICAO INCIDENTE SOBRE OS PRECOS FOB \"AD VALOREM\" DE EXPORTACAO DE QUARTZO EM LASCAS - SOBRE EMBARQUES A PARTIR DE 01/11/80. REVOGACAO DAS RESOLUCOES 578, DE 29/11/79; 410, DE 23/12/76; 315, DE 31/12/74; 302, DE 10/10/74."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=645"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 645
 

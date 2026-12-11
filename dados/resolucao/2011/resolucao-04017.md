@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4017"
+id: "bcb:resolucao:4017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4017"
 titulo: "Resolução Nº 4.017"
-data_publicacao: "2011-09-29"
+data: "2011-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o Manual de Crédito Rural (MCR) quanto a normas específicas do Proagro Mais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-29"
 ementa: "Atualiza o Manual de Crédito Rural (MCR) quanto a normas específicas do Proagro Mais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.017
 

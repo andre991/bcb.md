@@ -1,15 +1,20 @@
 ---
-id: "resolucao-651"
+id: "bcb:resolucao:651"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "651"
 titulo: "Resolução Nº 651"
-data_publicacao: "1980-11-12"
+data: "1980-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para a fixação dos custos máximos para as operações ativas dos bancos comerciais e dos bancos de investimento, e libera os custos das operações ativas das sociedades de crédito, financiamento e investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=651"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-11-12"
 ementa: "Estabelece critérios para a fixação dos custos máximos para as operações ativas dos bancos comerciais e dos bancos de investimento, e libera os custos das operações ativas das sociedades de crédito, financiamento e investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=651"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 651
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2924"
+id: "bcb:carta-circular:2924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2924"
 titulo: "Carta Circular Nº 2.924"
-data_publicacao: "2000-07-14"
+data: "2000-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca dos procedimentos adotados na avaliacao das instituicoes credenciadas a operar com o Departamento de Operacoes do Mercado Aberto (DEMAB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-14"
 ementa: "Esclarece acerca dos procedimentos adotados na avaliacao das instituicoes credenciadas a operar com o Departamento de Operacoes do Mercado Aberto (DEMAB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.924
 

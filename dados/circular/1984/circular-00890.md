@@ -1,15 +1,20 @@
 ---
-id: "circular-890"
+id: "bcb:circular:890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "890"
 titulo: "Circular Nº 890"
-data_publicacao: "1984-09-25"
+data: "1984-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "ESTENDE A TODAS AS SOCIEDADES DE ARRENDAMENTO MERCANTIL A UTILIZACAO DA PRERROGATIVA DO ARTIGO 168 DA LEI 6404, DE 15/12/76, DE FAZER CONSTAR, DOS SEUS ESTATUTOS SOCIAIS, AUTORIZACAO PARA AUMENTO DO CAPITAL SOCIAL, INDEPENDENTEMENTE DA REFORMA ESTATUTARIA, CONFORME AUTORIZACAO DADA A NOROESTE CHEMICAL S/A LEASING ARRENDAMENTO MERCANTIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-25"
 ementa: "ESTENDE A TODAS AS SOCIEDADES DE ARRENDAMENTO MERCANTIL A UTILIZACAO DA PRERROGATIVA DO ARTIGO 168 DA LEI 6404, DE 15/12/76, DE FAZER CONSTAR, DOS SEUS ESTATUTOS SOCIAIS, AUTORIZACAO PARA AUMENTO DO CAPITAL SOCIAL, INDEPENDENTEMENTE DA REFORMA ESTATUTARIA, CONFORME AUTORIZACAO DADA A NOROESTE CHEMICAL S/A LEASING ARRENDAMENTO MERCANTIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 890
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-118"
+id: "bcb:instrucao-normativa-bcb:118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "118"
 titulo: "Instrução Normativa BCB N° 118"
-data_publicacao: "2021-06-24"
+data: "2021-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os procedimentos para a remessa das informações diárias relativas ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial e à apuração dos Ativos Ponderados pelo Risco (RWA) para o risco de mercado, utilizados para fins de cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I, de Capital Principal e do Adicional de Capital Principal, de que trata a Resolução BCB nº 100 de 2 de junho de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-24"
 ementa: "Consolida os procedimentos para a remessa das informações diárias relativas ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial e à apuração dos Ativos Ponderados pelo Risco (RWA) para o risco de mercado, utilizados para fins de cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I, de Capital Principal e do Adicional de Capital Principal, de que trata a Resolução BCB nº 100 de 2 de junho de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 118
 

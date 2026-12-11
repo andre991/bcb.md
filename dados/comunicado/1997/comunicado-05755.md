@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5755"
+id: "bcb:comunicado:5755"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5755"
 titulo: "COMUNICADO N. 005755"
-data_publicacao: "1997-08-15"
+data: "1997-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores solicitacao de autoridade judiciaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5755"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-15"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores solicitacao de autoridade judiciaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5755"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005755
 

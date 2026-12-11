@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4783"
+id: "bcb:resolucao:4783"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4783"
 titulo: "Resolução N° 4.783"
-data_publicacao: "2020-03-16"
+data: "2020-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece, por prazos determinados, percentuais a serem aplicados ao montante RWA, para fins de apuração da parcela ACPConservação de que trata a Resolução nº 4.193, de 1º de março de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4783"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-16"
 ementa: "Estabelece, por prazos determinados, percentuais a serem aplicados ao montante RWA, para fins de apuração da parcela ACPConservação de que trata a Resolução nº 4.193, de 1º de março de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4783"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.783
 

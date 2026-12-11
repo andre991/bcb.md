@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2850"
+id: "bcb:resolucao:2850"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2850"
 titulo: "Resolução Nº 2.850"
-data_publicacao: "2001-07-02"
+data: "2001-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos da Resolução nº 2.829, de 2001, e do Regulamento a ela anexo, relativos às dire trizes pertinentes à aplicação dos recursos das entidades fechadas de previdência complementar."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2850"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-02"
 ementa: "Altera dispositivos da Resolução nº 2.829, de 2001, e do Regulamento a ela anexo, relativos às dire trizes pertinentes à aplicação dos recursos das entidades fechadas de previdência complementar."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2850"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.850
 

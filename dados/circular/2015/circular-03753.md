@@ -1,15 +1,20 @@
 ---
-id: "circular-3753"
+id: "bcb:circular:3753"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3753"
 titulo: "Circular Nº 3.753"
-data_publicacao: "2015-04-01"
+data: "2015-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui o documento nº 5 \"Consolidado Econômico Financeiro - Conef\", código 4050, do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) e revoga a Circular nº 2.984, de 15 de junho de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3753"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-01"
 ementa: "Exclui o documento nº 5 \"Consolidado Econômico Financeiro - Conef\", código 4050, do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) e revoga a Circular nº 2.984, de 15 de junho de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3753"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.753
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2141"
+id: "bcb:carta-circular:2141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2141"
 titulo: "Carta Circular Nº 2.141"
-data_publicacao: "1991-01-28"
+data: "1991-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos no COSIF para segregar cruzados novos, relativos a pagamentos de operações do SFH e a conversão de saldos de contas iguais ou inferiores a NCz$ 5.000,00."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-28"
 ementa: "Cria títulos no COSIF para segregar cruzados novos, relativos a pagamentos de operações do SFH e a conversão de saldos de contas iguais ou inferiores a NCz$ 5.000,00."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.141
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21348"
+id: "bcb:comunicado:21348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21348"
 titulo: "COMUNICADO N. 021348"
-data_publicacao: "2011-08-08"
+data: "2011-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores de Marechal Cândido Rondon - Sicoob Marechal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-08"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores de Marechal Cândido Rondon - Sicoob Marechal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021348
 

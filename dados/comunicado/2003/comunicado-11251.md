@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11251"
+id: "bcb:comunicado:11251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11251"
 titulo: "COMUNICADO N. 011251"
-data_publicacao: "2003-07-23"
+data: "2003-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Somaco - Sociedade Monvep Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-23"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Somaco - Sociedade Monvep Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011251
 

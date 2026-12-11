@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6409"
+id: "bcb:comunicado:6409"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6409"
 titulo: "COMUNICADO N. 006409"
-data_publicacao: "1998-10-08"
+data: "1998-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA INSTRUCOES PARA A REALIZACAO DE LEILOES DE TAXA DE JUROS DE OPE- RACOES DE CREDITO POR ANTECIPACAO DE RECEITA ORCAMENTARIA (ARO)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6409"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-08"
 ementa: "DIVULGA INSTRUCOES PARA A REALIZACAO DE LEILOES DE TAXA DE JUROS DE OPE- RACOES DE CREDITO POR ANTECIPACAO DE RECEITA ORCAMENTARIA (ARO)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6409"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006409
 

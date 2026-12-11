@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27846"
+id: "bcb:comunicado:27846"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27846"
 titulo: "Comunicado Nº 27.846"
-data_publicacao: "2015-05-12"
+data: "2015-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 09, 10 e 11 de maio de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27846"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-12"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 09, 10 e 11 de maio de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27846"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.846
 

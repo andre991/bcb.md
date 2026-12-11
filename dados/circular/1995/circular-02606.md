@@ -1,15 +1,20 @@
 ---
-id: "circular-2606"
+id: "bcb:circular:2606"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2606"
 titulo: "Circular Nº 2.606"
-data_publicacao: "1995-08-21"
+data: "1995-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece quanto aos efeitos das Circulares nºs. 2.604 e 2.605, ambas de 17.08.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2606"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-21"
 ementa: "Esclarece quanto aos efeitos das Circulares nºs. 2.604 e 2.605, ambas de 17.08.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2606"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.606
 

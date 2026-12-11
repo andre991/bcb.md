@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16521"
+id: "bcb:comunicado:16521"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16521"
 titulo: "COMUNICADO N. 016521"
-data_publicacao: "2008-02-15"
+data: "2008-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Paulista S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16521"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Paulista S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16521"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016521
 

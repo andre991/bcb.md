@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1161"
+id: "bcb:resolucao:1161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1161"
 titulo: "Resolução Nº 1.161"
-data_publicacao: "1986-07-24"
+data: "1986-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "REDUCAO A ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DAS PELES EM BRUTO E DOS COUROS DE BEZERRO E DE OUTROS BOVINOS - REVOGACAO DA RESOLUCAO 1052, DE 31/10/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-24"
 ementa: "REDUCAO A ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DAS PELES EM BRUTO E DOS COUROS DE BEZERRO E DE OUTROS BOVINOS - REVOGACAO DA RESOLUCAO 1052, DE 31/10/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.161
 

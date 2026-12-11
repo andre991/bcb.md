@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5068"
+id: "bcb:resolucao-cmn:5068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5068"
 titulo: "Resolução CMN N° 5.068"
-data_publicacao: "2023-04-20"
+data: "2023-04-20"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta o item 4 da Seção 18 (Normas Transitórias) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do Manual de Crédito Rural (MCR) com redação dada pela Resolução CMN nº 5.063, de 30 de março de 2023, que elevou os limites de financiamento da Linha de Crédito de Industrialização para Agroindústria Familiar (Pronaf Industrialização de Agroindústria Familiar)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-20"
 ementa: "Ajusta o item 4 da Seção 18 (Normas Transitórias) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do Manual de Crédito Rural (MCR) com redação dada pela Resolução CMN nº 5.063, de 30 de março de 2023, que elevou os limites de financiamento da Linha de Crédito de Industrialização para Agroindústria Familiar (Pronaf Industrialização de Agroindústria Familiar)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.068
 

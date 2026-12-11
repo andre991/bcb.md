@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4123"
+id: "bcb:comunicado:4123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4123"
 titulo: "COMUNICADO N. 004123"
-data_publicacao: "1994-08-22"
+data: "1994-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O INDICE DE REMUNERACAO MEDIA DE QUE TRATA A RESOLUCAO N. 2.075, DE 26.05.94, RELATIVO AO DIA 22.08.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-22"
 ementa: "DIVULGA O INDICE DE REMUNERACAO MEDIA DE QUE TRATA A RESOLUCAO N. 2.075, DE 26.05.94, RELATIVO AO DIA 22.08.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004123
 

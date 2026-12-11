@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10649"
+id: "bcb:comunicado:10649"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10649"
 titulo: "COMUNICADO N. 010649"
-data_publicacao: "2003-01-20"
+data: "2003-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publica- ção do Dicionário de Domínios as- sociado ao Catálogo de Mensagens do Sistema de Pagamentos Brasilei- ro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10649"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-20"
 ementa: "Comunica a alteração e a publica- ção do Dicionário de Domínios as- sociado ao Catálogo de Mensagens do Sistema de Pagamentos Brasilei- ro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10649"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010649
 

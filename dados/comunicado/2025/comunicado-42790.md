@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42790"
+id: "bcb:comunicado:42790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42790"
 titulo: "Comunicado N° 42.790"
-data_publicacao: "2025-02-04"
+data: "2025-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-04"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.790
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-550"
+id: "bcb:ato-de-diretor:550"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "550"
 titulo: "Ato de Diretor Nº 550"
-data_publicacao: "2015-05-18"
+data: "2015-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Nomeia Comissão de Inquérito"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=550"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-18"
 ementa: "Nomeia Comissão de Inquérito"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=550"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 550
 

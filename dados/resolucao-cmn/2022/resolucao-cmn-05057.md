@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5057"
+id: "bcb:resolucao-cmn:5057"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5057"
 titulo: "Resolução CMN N° 5.057"
-data_publicacao: "2022-12-15"
+data: "2022-12-15"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a portabilidade de operações de crédito e de arrendamento mercantil financeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5057"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-15"
 ementa: "Dispõe sobre a portabilidade de operações de crédito e de arrendamento mercantil financeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5057"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.057
 

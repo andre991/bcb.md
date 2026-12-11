@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24683"
+id: "bcb:comunicado:24683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24683"
 titulo: "Comunicado Nº 24.683"
-data_publicacao: "2013-10-18"
+data: "2013-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-18"
 ementa: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.683
 

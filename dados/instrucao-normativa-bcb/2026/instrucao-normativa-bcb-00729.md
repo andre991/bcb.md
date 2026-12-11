@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-729"
+id: "bcb:instrucao-normativa-bcb:729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "729"
 titulo: "Instrução Normativa BCB N° 729"
-data_publicacao: "2026-04-29"
+data: "2026-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novas versões dos leiautes e das instruções de preenchimento dos documentos de remessa de informações que especifica, geridos pelo Departamento de Monitoramento do Sistema Financeiro, para adequação ao formato alfanumérico do número de inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ, de que trata a Instrução Normativa RFB nº 2.229, de 15 de outubro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-29"
 ementa: "Divulga novas versões dos leiautes e das instruções de preenchimento dos documentos de remessa de informações que especifica, geridos pelo Departamento de Monitoramento do Sistema Financeiro, para adequação ao formato alfanumérico do número de inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ, de que trata a Instrução Normativa RFB nº 2.229, de 15 de outubro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 729
 

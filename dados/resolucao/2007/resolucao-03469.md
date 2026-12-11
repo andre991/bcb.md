@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3469"
+id: "bcb:resolucao:3469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3469"
 titulo: "Resolução Nº 3.469"
-data_publicacao: "2007-07-02"
+data: "2007-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de prazo adicional para realização de operações de renegociação de dívidas oriundas de operações de crédito rural relativas a empreendimentos localizados na área de atuação da Agência de Desenvolvimento do Nordeste (Adene)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-02"
 ementa: "Dispõe sobre concessão de prazo adicional para realização de operações de renegociação de dívidas oriundas de operações de crédito rural relativas a empreendimentos localizados na área de atuação da Agência de Desenvolvimento do Nordeste (Adene)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.469
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3966"
+id: "bcb:resolucao:3966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3966"
 titulo: "Resolução Nº 3.966"
-data_publicacao: "2011-03-31"
+data: "2011-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha extraordinária de crédito com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé) destinada à composição de dívidas de produtores rurais decorrentes de financiamentos à produção de café."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-31"
 ementa: "Institui linha extraordinária de crédito com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé) destinada à composição de dívidas de produtores rurais decorrentes de financiamentos à produção de café."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.966
 

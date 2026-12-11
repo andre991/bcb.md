@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2583"
+id: "bcb:carta-circular:2583"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2583"
 titulo: "Carta Circular Nº 2.583"
-data_publicacao: "1995-09-21"
+data: "1995-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa de informacoes cadastrais pelas institucoes administradoras de Fundos de Investimento Financeiro e de Fundos de Aplicacao em Quotas de Fundos de Investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2583"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-21"
 ementa: "Estabelece procedimentos para a remessa de informacoes cadastrais pelas institucoes administradoras de Fundos de Investimento Financeiro e de Fundos de Aplicacao em Quotas de Fundos de Investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2583"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.583
 

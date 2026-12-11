@@ -1,15 +1,20 @@
 ---
-id: "circular-1244"
+id: "bcb:circular:1244"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1244"
 titulo: "Circular Nº 1.244"
-data_publicacao: "1987-10-29"
+data: "1987-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A PRAZO DOS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO, BANCOS DE DESENVOLVIMENTO E CAIXAS ECONOMICAS - REDUCAO DAS EXIGIBILIDADES - PROPOE A REDUCAO DA ALIQUOTA DE 20% PARA ZERO - REVOGACAO DA CARTA-CIRCULAR 1703, DE 24/08/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1244"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-29"
 ementa: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A PRAZO DOS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO, BANCOS DE DESENVOLVIMENTO E CAIXAS ECONOMICAS - REDUCAO DAS EXIGIBILIDADES - PROPOE A REDUCAO DA ALIQUOTA DE 20% PARA ZERO - REVOGACAO DA CARTA-CIRCULAR 1703, DE 24/08/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1244"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.244
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45073"
+id: "bcb:comunicado:45073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45073"
 titulo: "Comunicado N° 45.073"
-data_publicacao: "2026-04-15"
+data: "2026-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-15"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.073
 

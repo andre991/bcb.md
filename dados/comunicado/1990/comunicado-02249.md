@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2249"
+id: "bcb:comunicado:2249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2249"
 titulo: "COMUNICADO N. 002249"
-data_publicacao: "1990-12-11"
+data: "1990-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA LANCAMENTO DA MOEDA DE 50 CRU- ZEIROS E OUTRAS INFORMACOES SOBRE O MEIO CIRCULANTE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-11"
 ementa: "COMUNICA LANCAMENTO DA MOEDA DE 50 CRU- ZEIROS E OUTRAS INFORMACOES SOBRE O MEIO CIRCULANTE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002249
 

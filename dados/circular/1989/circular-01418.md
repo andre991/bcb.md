@@ -1,15 +1,20 @@
 ---
-id: "circular-1418"
+id: "bcb:circular:1418"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1418"
 titulo: "Circular Nº 1.418"
-data_publicacao: "1989-01-16"
+data: "1989-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que as operações de empréstimos em conta a pessoas físicas, inclusive cheques especiais e assemelhadas, ficam com seus valores nominais limitados, por tomador, aos níveis contratuais existente em 15/1/89 e as operações deferidas a novos clientes fica sujeitas ao limite de NCz$ 1.000,00 por cliente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1418"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-16"
 ementa: "Dispõe que as operações de empréstimos em conta a pessoas físicas, inclusive cheques especiais e assemelhadas, ficam com seus valores nominais limitados, por tomador, aos níveis contratuais existente em 15/1/89 e as operações deferidas a novos clientes fica sujeitas ao limite de NCz$ 1.000,00 por cliente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1418"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.418
 

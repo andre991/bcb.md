@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18391"
+id: "bcb:comunicado:18391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18391"
 titulo: "COMUNICADO N. 018391"
-data_publicacao: "2009-04-29"
+data: "2009-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Mútuo dos Profissionais da Área da Saúde de Limeira e Região - Sicredi Limeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-29"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Mútuo dos Profissionais da Área da Saúde de Limeira e Região - Sicredi Limeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018391
 

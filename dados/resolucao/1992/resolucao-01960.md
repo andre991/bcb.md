@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1960"
+id: "bcb:resolucao:1960"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1960"
 titulo: "Resolução Nº 1.960"
-data_publicacao: "1992-08-13"
+data: "1992-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS ESPECIAIS DE CUSTEIO PARA A CULTURA DE ALGODÃO, COM VISTAS AO COMBATE À PRAGA \"BICUDO DO ALGODOEIRO\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1960"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-13"
 ementa: "ESTABELECE NORMAS ESPECIAIS DE CUSTEIO PARA A CULTURA DE ALGODÃO, COM VISTAS AO COMBATE À PRAGA \"BICUDO DO ALGODOEIRO\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1960"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.960
 

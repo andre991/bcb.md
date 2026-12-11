@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12835"
+id: "bcb:comunicado:12835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12835"
 titulo: "COMUNICADO N. 012835"
-data_publicacao: "2005-01-04"
+data: "2005-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuação do Banco Central do Brasil no Mercado de Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-04"
 ementa: "Divulga a atuação do Banco Central do Brasil no Mercado de Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012835
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1490"
+id: "bcb:circular:1490"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1490"
 titulo: "Circular Nº 1.490"
-data_publicacao: "1989-06-01"
+data: "1989-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que as instituições financeiras devem entregar ao BCB os documentos contábeis previstos pelo COSIF, no prazo ora indicado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1490"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-06-01"
 ementa: "Dispõe que as instituições financeiras devem entregar ao BCB os documentos contábeis previstos pelo COSIF, no prazo ora indicado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1490"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.490
 

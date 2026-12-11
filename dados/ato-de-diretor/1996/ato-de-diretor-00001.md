@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-1"
+id: "bcb:ato-de-diretor:1"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "1"
 titulo: "ATO-DE-DIRETOR N. 000001"
-data_publicacao: "1996-09-18"
+data: "1996-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa VM DISTRIBUIDORA DE TI- TULOS E VALORES MOBILIARIOS LTDA. (CGC n. 33.831.447/0001-61), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ), COMISSAO composta pelo Sr. WALDEMIRO LAZARO MENDES FERREIRA (matricula n. 9.622.500-9), na funcao de Presidente, e pelos Srs. RUY VICENTE BAR- BOSA (matricula n. 8.905.678-7) e MARIA AUXILIADORA DE PAIVA MENEZES (matricula n² 6.830.690-3), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=1"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-18"
 ementa: "nomear, para proceder a INQUERITO na empresa VM DISTRIBUIDORA DE TI- TULOS E VALORES MOBILIARIOS LTDA. (CGC n. 33.831.447/0001-61), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ), COMISSAO composta pelo Sr. WALDEMIRO LAZARO MENDES FERREIRA (matricula n. 9.622.500-9), na funcao de Presidente, e pelos Srs. RUY VICENTE BAR- BOSA (matricula n. 8.905.678-7) e MARIA AUXILIADORA DE PAIVA MENEZES (matricula n² 6.830.690-3), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=1"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000001
 

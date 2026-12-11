@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2593"
+id: "bcb:comunicado:2593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2593"
 titulo: "COMUNICADO N. 002593"
-data_publicacao: "1991-11-12"
+data: "1991-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE NOVEMBRO DE 1991 E A TRD PARA OS DIAS 13, 14, 18, 19, 20, 21, 22, 25, 26, 27, 28 E 29 DE NOVEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-12"
 ementa: "FIXA A TR PARA O MES DE NOVEMBRO DE 1991 E A TRD PARA OS DIAS 13, 14, 18, 19, 20, 21, 22, 25, 26, 27, 28 E 29 DE NOVEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002593
 

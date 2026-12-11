@@ -1,15 +1,20 @@
 ---
-id: "resolucao-722"
+id: "bcb:resolucao:722"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "722"
 titulo: "Resolução Nº 722"
-data_publicacao: "1982-01-20"
+data: "1982-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES A PRECOS FIXOS - RESOLUCAO 366, DE 09/04/76 - INCLUSAO DOS BANCOS DE DESENVOLVIMENTO, DAS CAIXAS ECONOMICAS ESTADUAIS E DAS COOPERATIVAS DE CREDITO, EXCLUSIVAMENTE COMO COMPRADORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=722"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-01-20"
 ementa: "OPERACOES A PRECOS FIXOS - RESOLUCAO 366, DE 09/04/76 - INCLUSAO DOS BANCOS DE DESENVOLVIMENTO, DAS CAIXAS ECONOMICAS ESTADUAIS E DAS COOPERATIVAS DE CREDITO, EXCLUSIVAMENTE COMO COMPRADORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=722"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 722
 

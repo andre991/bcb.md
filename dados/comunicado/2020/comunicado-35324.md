@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35324"
+id: "bcb:comunicado:35324"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35324"
 titulo: "Comunicado N° 35.324"
-data_publicacao: "2020-03-13"
+data: "2020-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de nova versão do Catálogo de Serviços do SFN e de alterações no Dicionário de Domínios e na Relação de Códigos de Erros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35324"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-13"
 ementa: "Comunica a publicação de nova versão do Catálogo de Serviços do SFN e de alterações no Dicionário de Domínios e na Relação de Códigos de Erros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35324"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.324
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-897"
+id: "bcb:circular:897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "897"
 titulo: "Circular Nº 897"
-data_publicacao: "1984-11-13"
+data: "1984-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Permite a venda, a diversos clientes, de frações ideais de um mesmo título de renda fixa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-11-13"
 ementa: "Permite a venda, a diversos clientes, de frações ideais de um mesmo título de renda fixa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 897
 

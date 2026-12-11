@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5294"
+id: "bcb:resolucao-cmn:5294"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5294"
 titulo: "Resolução CMN N° 5.294"
-data_publicacao: "2026-04-23"
+data: "2026-04-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera o art. 2º da Resolução CMN nº 5.097, de 24 de agosto de 2023, que define os critérios de elegibilidade para as operações de financiamento à inovação e à digitalização com recursos do Fundo de Amparo ao Trabalhador – FAT repassados ao Banco Nacional de Desenvolvimento Econômico e Social – BNDES, mediante remuneração pela Taxa Referencial – TR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5294"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-23"
 ementa: "Altera o art. 2º da Resolução CMN nº 5.097, de 24 de agosto de 2023, que define os critérios de elegibilidade para as operações de financiamento à inovação e à digitalização com recursos do Fundo de Amparo ao Trabalhador – FAT repassados ao Banco Nacional de Desenvolvimento Econômico e Social – BNDES, mediante remuneração pela Taxa Referencial – TR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5294"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.294
 

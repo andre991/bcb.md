@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-443"
+id: "bcb:resolucao-bcb:443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "443"
 titulo: "Resolução BCB N° 443"
-data_publicacao: "2024-12-12"
+data: "2024-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina o arranjo de pagamento do boleto, as espécies do instrumento boleto, sua emissão e formas de apresentação, bem como a forma de liquidação das transferências de fundos a ele associadas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-12"
 ementa: "Disciplina o arranjo de pagamento do boleto, as espécies do instrumento boleto, sua emissão e formas de apresentação, bem como a forma de liquidação das transferências de fundos a ele associadas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 443
 

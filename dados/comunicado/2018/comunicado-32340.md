@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32340"
+id: "bcb:comunicado:32340"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32340"
 titulo: "Comunicado N° 32.340"
-data_publicacao: "2018-07-20"
+data: "2018-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do BANCO C6 S.A. e da C6 CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32340"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade do BANCO C6 S.A. e da C6 CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32340"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.340
 

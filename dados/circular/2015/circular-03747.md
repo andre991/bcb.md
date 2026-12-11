@@ -1,15 +1,20 @@
 ---
-id: "circular-3747"
+id: "bcb:circular:3747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3747"
 titulo: "Circular Nº 3.747"
-data_publicacao: "2015-02-27"
+data: "2015-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as condições para registro das informações a respeito das garantias constituídas sobre imóveis, nos termos da Resolução nº 4.088, de 24 de maio de 2012, relativas às operações de crédito que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-27"
 ementa: "Dispõe sobre as condições para registro das informações a respeito das garantias constituídas sobre imóveis, nos termos da Resolução nº 4.088, de 24 de maio de 2012, relativas às operações de crédito que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.747
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42101"
+id: "bcb:comunicado:42101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42101"
 titulo: "Comunicado N° 42.101"
-data_publicacao: "2024-09-06"
+data: "2024-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-06"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.101
 

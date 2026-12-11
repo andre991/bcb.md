@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15852"
+id: "bcb:comunicado:15852"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15852"
 titulo: "COMUNICADO N. 015852"
-data_publicacao: "2007-07-05"
+data: "2007-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa de informações em meio eletrônico, solicitadas pela CPI - \"Apagão Aéreo\", em meio eletrônico."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15852"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-05"
 ementa: "Divulga os procedimentos para a remessa de informações em meio eletrônico, solicitadas pela CPI - \"Apagão Aéreo\", em meio eletrônico."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15852"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015852
 

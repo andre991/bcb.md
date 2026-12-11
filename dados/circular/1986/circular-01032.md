@@ -1,15 +1,20 @@
 ---
-id: "circular-1032"
+id: "bcb:circular:1032"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1032"
 titulo: "Circular Nº 1.032"
-data_publicacao: "1986-05-21"
+data: "1986-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "PARIDADE CAMBIAL - OPERACOES DE ARRENDAMENTO MERCANTIL E REPASSES DE RECURSOS EXTERNOS. PLANO DE ESTABILIZACAO ECONOMICA. PLANO CRUZADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1032"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-21"
 ementa: "PARIDADE CAMBIAL - OPERACOES DE ARRENDAMENTO MERCANTIL E REPASSES DE RECURSOS EXTERNOS. PLANO DE ESTABILIZACAO ECONOMICA. PLANO CRUZADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1032"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.032
 

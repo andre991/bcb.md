@@ -1,15 +1,20 @@
 ---
-id: "circular-2422"
+id: "bcb:circular:2422"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2422"
 titulo: "Circular Nº 2.422"
-data_publicacao: "1994-05-26"
+data: "1994-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da TR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2422"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-26"
 ementa: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da TR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2422"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.422
 

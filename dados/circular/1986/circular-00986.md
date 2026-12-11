@@ -1,15 +1,20 @@
 ---
-id: "circular-986"
+id: "bcb:circular:986"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "986"
 titulo: "Circular Nº 986"
-data_publicacao: "1986-01-14"
+data: "1986-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - MEDIDA COMPLEMENTAR DE INCENTIVO AO PLANTIO E REPLANTIO VISANDO COMPENSAR AS PERDAS PROVOCADAS PELA ESTIAGEM - MANUTENCAO DAS MEDIDAS APROVADAS PARA AS LAVOURAS DE MILHO, SOJA E SORGO CULTIVADAS ATE 31/01/86, CONFORME CALENDARIO AGRICOLA FIXADO PELA EMBRAPA/EMBRATER ATRAVES DO COMUNICADO TECNICO 001/86 - FICAM MANTIDAS AS DEMAIS MEDIDAS APROVADAS PELOS VOTOS CMN 562/85, 623/85 E 003/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=986"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-14"
 ementa: "CREDITO RURAL - MEDIDA COMPLEMENTAR DE INCENTIVO AO PLANTIO E REPLANTIO VISANDO COMPENSAR AS PERDAS PROVOCADAS PELA ESTIAGEM - MANUTENCAO DAS MEDIDAS APROVADAS PARA AS LAVOURAS DE MILHO, SOJA E SORGO CULTIVADAS ATE 31/01/86, CONFORME CALENDARIO AGRICOLA FIXADO PELA EMBRAPA/EMBRATER ATRAVES DO COMUNICADO TECNICO 001/86 - FICAM MANTIDAS AS DEMAIS MEDIDAS APROVADAS PELOS VOTOS CMN 562/85, 623/85 E 003/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=986"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 986
 

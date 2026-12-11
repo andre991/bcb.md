@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15479"
+id: "bcb:comunicado:15479"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15479"
 titulo: "COMUNICADO N. 015479"
-data_publicacao: "2007-03-22"
+data: "2007-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Regional de Mandaguari - Sicredi Terra Forte, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15479"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-22"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Regional de Mandaguari - Sicredi Terra Forte, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15479"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015479
 

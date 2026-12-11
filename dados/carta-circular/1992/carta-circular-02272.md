@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2272"
+id: "bcb:carta-circular:2272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2272"
 titulo: "Carta Circular Nº 2.272"
-data_publicacao: "1992-04-30"
+data: "1992-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS OPERACIONAIS PARA OS INGRESSOS E EGRESSOS DE MOEDA ESTRANGEIRA DECORRENTES DE OPERACOES DE PROTECAO CONTRA RISCOS DE VARIACOES DE TAXAS DE JUROS NO MERCADO INTERNACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-30"
 ementa: "ESTABELECE PROCEDIMENTOS OPERACIONAIS PARA OS INGRESSOS E EGRESSOS DE MOEDA ESTRANGEIRA DECORRENTES DE OPERACOES DE PROTECAO CONTRA RISCOS DE VARIACOES DE TAXAS DE JUROS NO MERCADO INTERNACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.272
 

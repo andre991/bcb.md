@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2431"
+id: "bcb:comunicado:2431"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2431"
 titulo: "COMUNICADO N. 002431"
-data_publicacao: "1991-06-25"
+data: "1991-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O CANCELAMENTO DE CERTIFICA- DOS DE AUTORIZACAO PARA REMESSA E DE REGISTRO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2431"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-25"
 ementa: "COMUNICA O CANCELAMENTO DE CERTIFICA- DOS DE AUTORIZACAO PARA REMESSA E DE REGISTRO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2431"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002431
 

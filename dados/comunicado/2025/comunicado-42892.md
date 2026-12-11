@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42892"
+id: "bcb:comunicado:42892"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42892"
 titulo: "Comunicado N° 42.892"
-data_publicacao: "2025-02-28"
+data: "2025-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em março de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42892"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-28"
 ementa: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em março de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42892"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.892
 

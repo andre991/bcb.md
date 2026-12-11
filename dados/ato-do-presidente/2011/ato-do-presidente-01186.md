@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1186"
+id: "bcb:ato-do-presidente:1186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1186"
 titulo: "ATO-PRESI N. 001186"
-data_publicacao: "2011-04-28"
+data: "2011-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensão, a intervenção na Morada Viagens e Turismo Ltda (CNPJ 33.933.789/0001-92), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-28"
 ementa: "I - decretar, por extensão, a intervenção na Morada Viagens e Turismo Ltda (CNPJ 33.933.789/0001-92), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001186
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19974"
+id: "bcb:comunicado:19974"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19974"
 titulo: "COMUNICADO N. 019974"
-data_publicacao: "2010-07-28"
+data: "2010-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa JBCRED S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19974"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-28"
 ementa: "Divulga Declaração de Propósito de constituição da empresa JBCRED S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19974"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019974
 

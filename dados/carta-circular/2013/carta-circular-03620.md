@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3620"
+id: "bcb:carta-circular:3620"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3620"
 titulo: "Carta Circular Nº 3.620"
-data_publicacao: "2013-11-21"
+data: "2013-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento da Plataforma Eletrônica de Negociação do Selic, aprovado pela Carta Circular nº 3.568, de 19 de outubro de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3620"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-21"
 ementa: "Altera o Regulamento da Plataforma Eletrônica de Negociação do Selic, aprovado pela Carta Circular nº 3.568, de 19 de outubro de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3620"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.620
 

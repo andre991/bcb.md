@@ -1,15 +1,20 @@
 ---
-id: "decisao-conjunta-8"
+id: "bcb:decisao-conjunta:8"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Decisão Conjunta"
 numero: "8"
 titulo: "DECISAO-CONJUNTA N. 000008"
-data_publicacao: "2001-03-30"
+data: "2001-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga o Comunicado-Conjunto n. 28, de 1990."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=8"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-30"
 ementa: "Revoga o Comunicado-Conjunto n. 28, de 1990."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=8"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # DECISAO-CONJUNTA N. 000008
 

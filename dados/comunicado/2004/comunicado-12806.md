@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12806"
+id: "bcb:comunicado:12806"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12806"
 titulo: "COMUNICADO N. 012806"
-data_publicacao: "2004-12-23"
+data: "2004-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a disponibilização na Internet, de novo leiaute do Sistema de Registro de Operações de Crédito com o Setor Público - Cadip, para remessa de informações por meio magnético."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12806"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-23"
 ementa: "Comunica a disponibilização na Internet, de novo leiaute do Sistema de Registro de Operações de Crédito com o Setor Público - Cadip, para remessa de informações por meio magnético."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12806"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012806
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2740"
+id: "bcb:circular:2740"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2740"
 titulo: "Circular Nº 2.740"
-data_publicacao: "1997-02-26"
+data: "1997-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas a serem observadas pelos fundos de investimento financeiro e fundos de aplicação em quotas de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2740"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-26"
 ementa: "Estabelece normas a serem observadas pelos fundos de investimento financeiro e fundos de aplicação em quotas de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2740"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.740
 

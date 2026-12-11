@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2359"
+id: "bcb:comunicado:2359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2359"
 titulo: "COMUNICADO N. 002359"
-data_publicacao: "1991-04-09"
+data: "1991-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DE APLICACOES DE RE- CURSOS DE FUNDOS DE APLICACAO FINANCEI- RA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-09"
 ementa: "ESCLARECE ACERCA DE APLICACOES DE RE- CURSOS DE FUNDOS DE APLICACAO FINANCEI- RA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002359
 

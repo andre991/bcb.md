@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30448"
+id: "bcb:comunicado:30448"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30448"
 titulo: "Comunicado N° 30.448"
-data_publicacao: "2017-02-20"
+data: "2017-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30448"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-20"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30448"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.448
 

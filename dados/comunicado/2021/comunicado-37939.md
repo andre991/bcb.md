@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37939"
+id: "bcb:comunicado:37939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37939"
 titulo: "Comunicado N° 37.939"
-data_publicacao: "2021-11-18"
+data: "2021-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da GOVESA ADMINISTRADORA DE CONSÓRCIOS LTDA, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens do controlador e do ex-administrador da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-18"
 ementa: "Comunica a decretação da liquidação extrajudicial da GOVESA ADMINISTRADORA DE CONSÓRCIOS LTDA, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens do controlador e do ex-administrador da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.939
 

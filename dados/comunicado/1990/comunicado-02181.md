@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2181"
+id: "bcb:comunicado:2181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2181"
 titulo: "COMUNICADO N. 002181"
-data_publicacao: "1990-09-12"
+data: "1990-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA MEDIDAS PARA FACILITAR A IDENTI- FICACAO DAS CEDULAS DE CR! 5.000,00 SUB- TRAIDAS DA DELEGACIA REGIONAL EM SALVA- DOR (BA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-12"
 ementa: "COMUNICA MEDIDAS PARA FACILITAR A IDENTI- FICACAO DAS CEDULAS DE CR! 5.000,00 SUB- TRAIDAS DA DELEGACIA REGIONAL EM SALVA- DOR (BA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002181
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-237"
+id: "bcb:resolucao-bcb:237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "237"
 titulo: "Resolução BCB N° 237"
-data_publicacao: "2022-08-24"
+data: "2022-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as movimentações financeiras relativas à manutenção, no Banco Central do Brasil, de recursos em espécie correspondentes ao valor de moedas eletrônicas mantidas em contas de pagamento e a participação das instituições de pagamento no Sistema de Transferência de Reservas (STR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-24"
 ementa: "Dispõe sobre as movimentações financeiras relativas à manutenção, no Banco Central do Brasil, de recursos em espécie correspondentes ao valor de moedas eletrônicas mantidas em contas de pagamento e a participação das instituições de pagamento no Sistema de Transferência de Reservas (STR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 237
 

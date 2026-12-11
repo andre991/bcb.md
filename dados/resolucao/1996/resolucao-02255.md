@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2255"
+id: "bcb:resolucao:2255"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2255"
 titulo: "Resolução Nº 2.255"
-data_publicacao: "1996-03-11"
+data: "1996-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de financiamento de custeio para manutenção familiar, no âmbito do PRONAF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2255"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-11"
 ementa: "Dispõe sobre a concessão de financiamento de custeio para manutenção familiar, no âmbito do PRONAF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2255"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.255
 

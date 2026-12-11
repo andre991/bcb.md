@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4189"
+id: "bcb:resolucao:4189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4189"
 titulo: "Resolução Nº 4.189"
-data_publicacao: "2013-02-28"
+data: "2013-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de operações de crédito rural de custeio e investimento no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) aos agricultores familiares que tiveram prejuízos em decorrência da estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene) e altera a Resolução nº 4.083, de 22 de maio de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-28"
 ementa: "Autoriza a renegociação de operações de crédito rural de custeio e investimento no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) aos agricultores familiares que tiveram prejuízos em decorrência da estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene) e altera a Resolução nº 4.083, de 22 de maio de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.189
 

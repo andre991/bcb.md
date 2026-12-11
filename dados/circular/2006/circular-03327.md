@@ -1,15 +1,20 @@
 ---
-id: "circular-3327"
+id: "bcb:circular:3327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3327"
 titulo: "Circular Nº 3.327"
-data_publicacao: "2006-09-26"
+data: "2006-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as disposições relativas à base de cálculo e ao recolhimento das contribuições ordinárias das instituições associadas ao Fundo Garantidor de Créditos - FGC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-26"
 ementa: "Altera e consolida as disposições relativas à base de cálculo e ao recolhimento das contribuições ordinárias das instituições associadas ao Fundo Garantidor de Créditos - FGC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.327
 

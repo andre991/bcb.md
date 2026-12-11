@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19876"
+id: "bcb:comunicado:19876"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19876"
 titulo: "COMUNICADO N. 019876"
-data_publicacao: "2010-07-01"
+data: "2010-07-01"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19876"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-01"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19876"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019876
 

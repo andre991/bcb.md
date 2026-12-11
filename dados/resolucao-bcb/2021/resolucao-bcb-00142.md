@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-142"
+id: "bcb:resolucao-bcb:142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "142"
 titulo: "Resolução BCB N° 142"
-data_publicacao: "2021-09-23"
+data: "2021-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos e controles para prevenção de fraudes na prestação de serviços de pagamento a serem adotados pelas instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e instituições de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-23"
 ementa: "Dispõe sobre procedimentos e controles para prevenção de fraudes na prestação de serviços de pagamento a serem adotados pelas instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e instituições de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 142
 

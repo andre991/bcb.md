@@ -1,15 +1,20 @@
 ---
-id: "circular-1551"
+id: "bcb:circular:1551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1551"
 titulo: "Circular Nº 1.551"
-data_publicacao: "1989-12-07"
+data: "1989-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares à Resolução nº 1.632/1989."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-12-07"
 ementa: "Baixa normas complementares à Resolução nº 1.632/1989."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.551
 

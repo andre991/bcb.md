@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2472"
+id: "bcb:carta-circular:2472"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2472"
 titulo: "Carta Circular Nº 2.472"
-data_publicacao: "1994-07-01"
+data: "1994-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Demonstrativo do Saldo Exigivel - Depositos a Prazo de que trata a Circular n. 2.440, de 30.06.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2472"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-01"
 ementa: "Divulga o Demonstrativo do Saldo Exigivel - Depositos a Prazo de que trata a Circular n. 2.440, de 30.06.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2472"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.472
 

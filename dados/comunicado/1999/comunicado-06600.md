@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6600"
+id: "bcb:comunicado:6600"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6600"
 titulo: "COMUNICADO N. 006600"
-data_publicacao: "1999-02-10"
+data: "1999-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "REMESSA DE COPIA DE COMUNICACAO DE PER- DAS (MCR - DOCUMENTO NR. 18) A COMIS- SAO ESPECIAL DE RECURSOS (CER)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6600"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-02-10"
 ementa: "REMESSA DE COPIA DE COMUNICACAO DE PER- DAS (MCR - DOCUMENTO NR. 18) A COMIS- SAO ESPECIAL DE RECURSOS (CER)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6600"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006600
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-113"
+id: "bcb:ato-de-diretor:113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "113"
 titulo: "ATO-DE-DIRETOR N. 000113"
-data_publicacao: "1998-12-16"
+data: "1998-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido no CONSORCIO NACIONAL CODIVE LTDA. (CGC n. 19.268.051/0001-27), em falencia, com sede em Belo Horizonte (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-16"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido no CONSORCIO NACIONAL CODIVE LTDA. (CGC n. 19.268.051/0001-27), em falencia, com sede em Belo Horizonte (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000113
 

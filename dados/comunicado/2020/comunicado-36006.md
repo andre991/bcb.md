@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36006"
+id: "bcb:comunicado:36006"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36006"
 titulo: "Comunicado N° 36.006"
-data_publicacao: "2020-08-04"
+data: "2020-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36006"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-04"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36006"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.006
 

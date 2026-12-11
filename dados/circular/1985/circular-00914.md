@@ -1,15 +1,20 @@
 ---
-id: "circular-914"
+id: "bcb:circular:914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "914"
 titulo: "Circular Nº 914"
-data_publicacao: "1985-02-08"
+data: "1985-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "TERCEIRA ETAPA DO PROGRAMA AGROINDUSTRIAL (PRONAGRI) - CONTRATO DE EMPRESTIMO 2268, JUNTO AO BANCO MUNDIAL (BIRD), NO VALOR DE US$400 MILHOES - ALTERACAO DO ACORDO DE PROJETO ENTRE O BIRD E O BANCO CENTRAL, DATADO DE 25/05/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-02-08"
 ementa: "TERCEIRA ETAPA DO PROGRAMA AGROINDUSTRIAL (PRONAGRI) - CONTRATO DE EMPRESTIMO 2268, JUNTO AO BANCO MUNDIAL (BIRD), NO VALOR DE US$400 MILHOES - ALTERACAO DO ACORDO DE PROJETO ENTRE O BIRD E O BANCO CENTRAL, DATADO DE 25/05/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 914
 

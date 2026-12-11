@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-213"
+id: "bcb:ato-do-presidente:213"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "213"
 titulo: "ATO-PRESI N. 000213"
-data_publicacao: "1995-02-13"
+data: "1995-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da BANCESA - CORRETORA DE CAMBIO TITULOS E VALORES MOBILIARIO LTDA. (CGC n. 05.351.887/0001-86), com sede em Fortaleza (CE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=213"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-13"
 ementa: "I - decretar a liquidacao extrajudicial da BANCESA - CORRETORA DE CAMBIO TITULOS E VALORES MOBILIARIO LTDA. (CGC n. 05.351.887/0001-86), com sede em Fortaleza (CE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=213"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000213
 

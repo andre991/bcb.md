@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-98"
+id: "bcb:ato-do-presidente:98"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "98"
 titulo: "ATO-PRESI N. 000098"
-data_publicacao: "1994-10-11"
+data: "1994-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da CONRODA - ADMINISTRACAO E ORGANIZACAO DE CONSORCIOS S/C LTDA. (CGC n. 45.771.151/0001-81), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=98"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-11"
 ementa: "I - decretar a liquidacao extrajudicial da CONRODA - ADMINISTRACAO E ORGANIZACAO DE CONSORCIOS S/C LTDA. (CGC n. 45.771.151/0001-81), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=98"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000098
 

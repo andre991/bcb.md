@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21320"
+id: "bcb:comunicado:21320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21320"
 titulo: "COMUNICADO N. 021320"
-data_publicacao: "2011-08-01"
+data: "2011-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Leme - Sicoob Crediacil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-01"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Leme - Sicoob Crediacil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021320
 

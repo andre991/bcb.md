@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21687"
+id: "bcb:comunicado:21687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21687"
 titulo: "COMUNICADO N. 021687"
-data_publicacao: "2011-11-11"
+data: "2011-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a participação de instituições financeiras na oferta pública de recursos do Programa Minha Casa, Minha Vida (PMCMV), integrante do Programa Nacional de Habitação Urbana - PNHU, estabelecido pela Lei nº 11.977, de 7 de julho de 2009, e pela Portaria Interministerial nº 531, de 10 de novembro de 2011 - Circular nº 3.561, de 26 de outubro de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-11"
 ementa: "Divulga procedimentos para a participação de instituições financeiras na oferta pública de recursos do Programa Minha Casa, Minha Vida (PMCMV), integrante do Programa Nacional de Habitação Urbana - PNHU, estabelecido pela Lei nº 11.977, de 7 de julho de 2009, e pela Portaria Interministerial nº 531, de 10 de novembro de 2011 - Circular nº 3.561, de 26 de outubro de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021687
 

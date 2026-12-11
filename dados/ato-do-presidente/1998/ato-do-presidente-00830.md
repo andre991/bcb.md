@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-830"
+id: "bcb:ato-do-presidente:830"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "830"
 titulo: "ATO-PRESI N. 000830"
-data_publicacao: "1998-09-30"
+data: "1998-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "I _ dispensar, a partir de 01.10.98, ABDON RODRIGUES DE ANDRADE das funcoes de liquidante da AF ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CGC n. 20.116.463/0001-20), em liquidacao extrajudicial, com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=830"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-30"
 ementa: "I _ dispensar, a partir de 01.10.98, ABDON RODRIGUES DE ANDRADE das funcoes de liquidante da AF ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CGC n. 20.116.463/0001-20), em liquidacao extrajudicial, com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=830"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000830
 

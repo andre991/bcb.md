@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2492"
+id: "bcb:carta-circular:2492"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2492"
 titulo: "Carta Circular Nº 2.492"
-data_publicacao: "1994-09-08"
+data: "1994-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da aplicacao de recursos dos Fundos de Investimento em \"Commodities\" em Cedulas de Produto Rural CPR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2492"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-08"
 ementa: "Esclarece acerca da aplicacao de recursos dos Fundos de Investimento em \"Commodities\" em Cedulas de Produto Rural CPR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2492"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.492
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2177"
+id: "bcb:carta-circular:2177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2177"
 titulo: "Carta Circular Nº 2.177"
-data_publicacao: "1991-06-10"
+data: "1991-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS PARA UTILIZACAO DAS LINHAS DE CREDITO PREVISTAS NO COMUNICADO FIRCE N. 26, DE 09.01.76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-10"
 ementa: "ESTABELECE PROCEDIMENTOS PARA UTILIZACAO DAS LINHAS DE CREDITO PREVISTAS NO COMUNICADO FIRCE N. 26, DE 09.01.76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.177
 

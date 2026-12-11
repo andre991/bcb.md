@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30378"
+id: "bcb:comunicado:30378"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30378"
 titulo: "Comunicado N° 30.378"
-data_publicacao: "2017-01-30"
+data: "2017-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Crédito Solidário da Agricultura Familiar do Oeste Potiguar - Credioeste - SOL, em consonância com o disposto no art. 49, §1º, inciso III da Resolução nº 4.434, de 5 de agosto de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30378"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-30"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Crédito Solidário da Agricultura Familiar do Oeste Potiguar - Credioeste - SOL, em consonância com o disposto no art. 49, §1º, inciso III da Resolução nº 4.434, de 5 de agosto de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30378"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.378
 

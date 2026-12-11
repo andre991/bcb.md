@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9524"
+id: "bcb:comunicado:9524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9524"
 titulo: "COMUNICADO N. 009524"
-data_publicacao: "2002-05-16"
+data: "2002-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes finan- ceiras para compra de Letras Finan- ceiras do Tesouro (LFT) em comple- mento ao Comunicado n. 9.515, de 16.05.2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-16"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes finan- ceiras para compra de Letras Finan- ceiras do Tesouro (LFT) em comple- mento ao Comunicado n. 9.515, de 16.05.2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009524
 

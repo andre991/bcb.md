@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4404"
+id: "bcb:comunicado:4404"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4404"
 titulo: "COMUNICADO N. 004404"
-data_publicacao: "1995-01-19"
+data: "1995-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "CADASTRO DE OPERACOES DE CREDITO DA DIVI- DA PUBLICA - CADIP - Torna disponivel a rotina para remessa de dados em fita mag- netica, dos registros referentes a Reno- vacao, Repactuacao, Renegociacao, Movi- mentacao e Informacoes Mensais das opera- coes de credito com o Setor Publico."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4404"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-19"
 ementa: "CADASTRO DE OPERACOES DE CREDITO DA DIVI- DA PUBLICA - CADIP - Torna disponivel a rotina para remessa de dados em fita mag- netica, dos registros referentes a Reno- vacao, Repactuacao, Renegociacao, Movi- mentacao e Informacoes Mensais das opera- coes de credito com o Setor Publico."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4404"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004404
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9661"
+id: "bcb:comunicado:9661"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9661"
 titulo: "COMUNICADO N. 009661"
-data_publicacao: "2002-06-24"
+data: "2002-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores solicitação da Agência Nacional de Saúde Suplementar, referente ao levantamento da indisponibilidade de bens de administrador da Saúde Assistência Médica do ABC S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9661"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-24"
 ementa: "Transmite às instituições financeiras e bolsas de valores solicitação da Agência Nacional de Saúde Suplementar, referente ao levantamento da indisponibilidade de bens de administrador da Saúde Assistência Médica do ABC S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9661"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009661
 

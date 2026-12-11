@@ -1,15 +1,20 @@
 ---
-id: "circular-566"
+id: "bcb:circular:566"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "566"
 titulo: "Circular Nº 566"
-data_publicacao: "1980-09-02"
+data: "1980-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - CUSTEIO SINGULAR - LIMITES DE ADIANTAMENTOS PARA PRODUTOS SEM VBC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=566"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-09-02"
 ementa: "CREDITO RURAL - CUSTEIO SINGULAR - LIMITES DE ADIANTAMENTOS PARA PRODUTOS SEM VBC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=566"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 566
 

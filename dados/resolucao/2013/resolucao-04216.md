@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4216"
+id: "bcb:resolucao:4216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4216"
 titulo: "Resolução Nº 4.216"
-data_publicacao: "2013-04-30"
+data: "2013-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de financiamento para estocagem de etanol combustível."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-30"
 ementa: "Institui linha de financiamento para estocagem de etanol combustível."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.216
 

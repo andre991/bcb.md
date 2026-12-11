@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3234"
+id: "bcb:carta-circular:3234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3234"
 titulo: "Carta Circular Nº 3.234"
-data_publicacao: "2006-05-15"
+data: "2006-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga recomendação referente a operações ou propostas envolvendo países não cooperantes quanto à prevenção à lavagem de dinheiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-15"
 ementa: "Divulga recomendação referente a operações ou propostas envolvendo países não cooperantes quanto à prevenção à lavagem de dinheiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.234
 

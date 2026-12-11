@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4829"
+id: "bcb:resolucao:4829"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4829"
 titulo: "Resolução N° 4.829"
-data_publicacao: "2020-06-18"
+data: "2020-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os percentuais de direcionamento dos recursos à vista (MCR 6-2) e respectivos subdirecionamentos destinados à contratação de operações no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp), e dos recursos da poupança rural (MCR 6-4); institui condições para o cumprimento do direcionamento dos recursos captados por emissão das Letras de Crédito do Agronegócio (MCR 6-7); estabelece a obrigatoriedade de apresentação de coordenadas geodésicas para todas as operações de crédito rural de custeio e de investimento; e simplifica as regras aplicáveis à linha de financiamento para atendimento a cooperados (MCR 5-2)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4829"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-18"
 ementa: "Altera os percentuais de direcionamento dos recursos à vista (MCR 6-2) e respectivos subdirecionamentos destinados à contratação de operações no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp), e dos recursos da poupança rural (MCR 6-4); institui condições para o cumprimento do direcionamento dos recursos captados por emissão das Letras de Crédito do Agronegócio (MCR 6-7); estabelece a obrigatoriedade de apresentação de coordenadas geodésicas para todas as operações de crédito rural de custeio e de investimento; e simplifica as regras aplicáveis à linha de financiamento para atendimento a cooperados (MCR 5-2)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4829"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.829
 

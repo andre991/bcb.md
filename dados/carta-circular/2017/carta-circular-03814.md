@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3814"
+id: "bcb:carta-circular:3814"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3814"
 titulo: "Carta Circular N° 3.814"
-data_publicacao: "2017-04-17"
+data: "2017-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca do registro contábil decorrente de contratos de prestação de serviços firmados por instituições autorizadas a funcionar pelo Banco Central do Brasil com o Instituto Nacional do Seguro Social (INSS) para pagamentos de benefícios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3814"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-17"
 ementa: "Esclarece acerca do registro contábil decorrente de contratos de prestação de serviços firmados por instituições autorizadas a funcionar pelo Banco Central do Brasil com o Instituto Nacional do Seguro Social (INSS) para pagamentos de benefícios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3814"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.814
 

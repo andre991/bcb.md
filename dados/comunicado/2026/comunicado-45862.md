@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45862"
+id: "bcb:comunicado:45862"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45862"
 titulo: "Comunicado N° 45.862"
-data_publicacao: "2026-09-02"
+data: "2026-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Cooperativa de Economia e Crédito Mútuo dos Funcionários da Educação e Comunicação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45862"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-02"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Cooperativa de Economia e Crédito Mútuo dos Funcionários da Educação e Comunicação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45862"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.862
 

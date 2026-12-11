@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1142"
+id: "bcb:resolucao:1142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1142"
 titulo: "Resolução Nº 1.142"
-data_publicacao: "1986-06-26"
+data: "1986-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "LETRAS DO TESOURO NACIONAL (LTN) - EMISSAO COM TAXAS FLUTUANTES - COLOCACAO DE TITULOS PUBLICOS DA MESMA ESPECIE COM PRAZO DE RESGATE MAIS LONGO E TAXAS DE JUROS REAJUSTADAS PERIODICAMENTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-06-26"
 ementa: "LETRAS DO TESOURO NACIONAL (LTN) - EMISSAO COM TAXAS FLUTUANTES - COLOCACAO DE TITULOS PUBLICOS DA MESMA ESPECIE COM PRAZO DE RESGATE MAIS LONGO E TAXAS DE JUROS REAJUSTADAS PERIODICAMENTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.142
 

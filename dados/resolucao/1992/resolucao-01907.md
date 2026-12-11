@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1907"
+id: "bcb:resolucao:1907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1907"
 titulo: "Resolução Nº 1.907"
-data_publicacao: "1992-02-26"
+data: "1992-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Considera como valores mobiliários direitos e recibos de subscrição e opções e certificados de depósito de ações de valores mobiliários, consoante o inciso III do art. 2. da Lei nº 6.385, de 07.12.76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-26"
 ementa: "Considera como valores mobiliários direitos e recibos de subscrição e opções e certificados de depósito de ações de valores mobiliários, consoante o inciso III do art. 2. da Lei nº 6.385, de 07.12.76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.907
 

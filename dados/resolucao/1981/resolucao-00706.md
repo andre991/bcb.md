@@ -1,15 +1,20 @@
 ---
-id: "resolucao-706"
+id: "bcb:resolucao:706"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "706"
 titulo: "Resolução Nº 706"
-data_publicacao: "1981-10-27"
+data: "1981-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "SUBSTITUICAO DAS ORTN'S SUBSCRITAS COM PARTE DO RECOLHIMENTO COMPULSORIO RELATIVAS A RESOLUCAO 573, DE 24/10/79, POR OUTRAS DE IDENTICAS CARACTERISTICAS QUANDO DE SEUS VENCIMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=706"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-10-27"
 ementa: "SUBSTITUICAO DAS ORTN'S SUBSCRITAS COM PARTE DO RECOLHIMENTO COMPULSORIO RELATIVAS A RESOLUCAO 573, DE 24/10/79, POR OUTRAS DE IDENTICAS CARACTERISTICAS QUANDO DE SEUS VENCIMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=706"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 706
 

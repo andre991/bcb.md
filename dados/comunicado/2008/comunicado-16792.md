@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16792"
+id: "bcb:comunicado:16792"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16792"
 titulo: "COMUNICADO N. 016792"
-data_publicacao: "2008-04-15"
+data: "2008-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Malcon Financeira S.A. - Sociedade de Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16792"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-15"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Malcon Financeira S.A. - Sociedade de Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16792"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016792
 

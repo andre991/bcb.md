@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3110"
+id: "bcb:resolucao:3110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3110"
 titulo: "Resolução Nº 3.110"
-data_publicacao: "2003-07-31"
+data: "2003-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas que dispõem sobre a contratação de correspondentes no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-31"
 ementa: "Altera e consolida as normas que dispõem sobre a contratação de correspondentes no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.110
 

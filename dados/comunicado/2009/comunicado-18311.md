@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18311"
+id: "bcb:comunicado:18311"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18311"
 titulo: "COMUNICADO N. 018311"
-data_publicacao: "2009-04-08"
+data: "2009-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18311"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-08"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18311"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018311
 

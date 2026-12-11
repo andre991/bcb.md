@@ -1,15 +1,20 @@
 ---
-id: "resolucao-829"
+id: "bcb:resolucao:829"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "829"
 titulo: "Resolução Nº 829"
-data_publicacao: "1983-06-09"
+data: "1983-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTIAGEM - PRORROGACAO DE DIVIDAS - SUPERINTENDENCIA DO DESENVOLVIMENTO DA AMAZONIA (SUDAM) E SUPERINTENDENCIA DO DESENVOLVIMENTO DO NORDESTE (SUDENE) - ESTADO DO ESPIRITO SANTO - WARSI SW NUBA FWEUA (REGIAO DO VALE DO JEQUITINHONHA) - AUTORIZACAO PARA REVISAO DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO). VER VOTO CMN 349/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=829"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-09"
 ementa: "CREDITO RURAL - ESTIAGEM - PRORROGACAO DE DIVIDAS - SUPERINTENDENCIA DO DESENVOLVIMENTO DA AMAZONIA (SUDAM) E SUPERINTENDENCIA DO DESENVOLVIMENTO DO NORDESTE (SUDENE) - ESTADO DO ESPIRITO SANTO - WARSI SW NUBA FWEUA (REGIAO DO VALE DO JEQUITINHONHA) - AUTORIZACAO PARA REVISAO DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO). VER VOTO CMN 349/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=829"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 829
 

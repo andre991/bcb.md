@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-394"
+id: "bcb:resolucao-bcb:394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "394"
 titulo: "Resolução BCB N° 394"
-data_publicacao: "2024-06-20"
+data: "2024-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Constitui Grupo de Trabalho (GT) para o planejamento de ações e estratégias de comunicação alusivas às celebrações dos sessenta anos do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-20"
 ementa: "Constitui Grupo de Trabalho (GT) para o planejamento de ações e estratégias de comunicação alusivas às celebrações dos sessenta anos do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 394
 

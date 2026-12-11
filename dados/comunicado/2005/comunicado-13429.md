@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13429"
+id: "bcb:comunicado:13429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13429"
 titulo: "COMUNICADO N. 013429"
-data_publicacao: "2005-06-08"
+data: "2005-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a entrada em produção assistida do sistema BACEN JUD 2.0"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-08"
 ementa: "Comunica a entrada em produção assistida do sistema BACEN JUD 2.0"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013429
 

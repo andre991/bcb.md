@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3823"
+id: "bcb:resolucao:3823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3823"
 titulo: "Resolução Nº 3.823"
-data_publicacao: "2009-12-16"
+data: "2009-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos aplicáveis no reconhecimento, mensuração e divulgação de provisões, contingências passivas e contingências ativas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-16"
 ementa: "Dispõe sobre procedimentos aplicáveis no reconhecimento, mensuração e divulgação de provisões, contingências passivas e contingências ativas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.823
 

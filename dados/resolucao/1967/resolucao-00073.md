@@ -1,15 +1,20 @@
 ---
-id: "resolucao-73"
+id: "bcb:resolucao:73"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "73"
 titulo: "Resolução Nº 73"
-data_publicacao: "1967-11-17"
+data: "1967-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "TARIFAS PARA PRESTACAO DE SERVICOS BANCARIOS - COBRANCA PELAS INSTITUICOES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=73"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-11-17"
 ementa: "TARIFAS PARA PRESTACAO DE SERVICOS BANCARIOS - COBRANCA PELAS INSTITUICOES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=73"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 73
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1182"
+id: "bcb:circular:1182"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1182"
 titulo: "Circular Nº 1.182"
-data_publicacao: "1987-06-10"
+data: "1987-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS COMPLEMENTARES A EXECUCAO DO PROGRAMA DE REFINANCIAMENTO PARA CAPITAL DE GIRO AS MICROEMPRESAS, PEQUENAS E MEDIAS EMPRESAS COMERCIAIS, INDUSTRIAIS E DE PRESTACAO DE SERVICOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1182"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-10"
 ementa: "BAIXA NORMAS COMPLEMENTARES A EXECUCAO DO PROGRAMA DE REFINANCIAMENTO PARA CAPITAL DE GIRO AS MICROEMPRESAS, PEQUENAS E MEDIAS EMPRESAS COMERCIAIS, INDUSTRIAIS E DE PRESTACAO DE SERVICOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1182"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.182
 

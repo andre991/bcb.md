@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-578"
+id: "bcb:ato-de-diretor:578"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "578"
 titulo: "Ato de Diretor N° 578"
-data_publicacao: "2016-01-14"
+data: "2016-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Designa servidora para integrar comissão de inquérito - Previbank S.A. Distribuidora de Títulos e Valores Mobiliários - Em liquidação extrajudicial (CNPJ 06.917.793/0001-94)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=578"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-14"
 ementa: "Designa servidora para integrar comissão de inquérito - Previbank S.A. Distribuidora de Títulos e Valores Mobiliários - Em liquidação extrajudicial (CNPJ 06.917.793/0001-94)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=578"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 578
 

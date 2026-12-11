@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34085"
+id: "bcb:comunicado:34085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34085"
 titulo: "Comunicado N° 34.085"
-data_publicacao: "2019-08-28"
+data: "2019-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga atualizações relativas aos requisitos fundamentais para o ecossistema de pagamentos instantâneos brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-28"
 ementa: "Divulga atualizações relativas aos requisitos fundamentais para o ecossistema de pagamentos instantâneos brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.085
 

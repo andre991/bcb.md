@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25727"
+id: "bcb:comunicado:25727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25727"
 titulo: "Comunicado Nº 25.727"
-data_publicacao: "2014-04-29"
+data: "2014-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Financeira Alfa S.A. - Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-29"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Financeira Alfa S.A. - Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.727
 

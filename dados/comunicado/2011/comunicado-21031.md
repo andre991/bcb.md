@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21031"
+id: "bcb:comunicado:21031"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21031"
 titulo: "COMUNICADO N. 021031"
-data_publicacao: "2011-05-10"
+data: "2011-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco BBM S.A. e na BBM Corretora de Câmbio e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21031"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-10"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco BBM S.A. e na BBM Corretora de Câmbio e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21031"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021031
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-764"
+id: "bcb:ato-do-presidente:764"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "764"
 titulo: "ATO-PRESI N. 000764"
-data_publicacao: "1997-11-28"
+data: "1997-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetido pelo Ato PRESI N. 713, de 11.08.97, publica- do no Diario Oficial da Uniao de 12.08.97, o BANCO INTERFINANCE S.A. (CGC n. 64.875.610/0001-11), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=764"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-28"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetido pelo Ato PRESI N. 713, de 11.08.97, publica- do no Diario Oficial da Uniao de 12.08.97, o BANCO INTERFINANCE S.A. (CGC n. 64.875.610/0001-11), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=764"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000764
 

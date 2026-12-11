@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29993"
+id: "bcb:comunicado:29993"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29993"
 titulo: "Comunicado N° 29.993"
-data_publicacao: "2016-09-30"
+data: "2016-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29993"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-30"
 ementa: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29993"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.993
 

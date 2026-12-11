@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36830"
+id: "bcb:comunicado:36830"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36830"
 titulo: "Comunicado N° 36.830"
-data_publicacao: "2021-03-02"
+data: "2021-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a decisão do valor do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil) e os aspectos nela considerados, conforme Regulamento anexo à Circular nº 3.927, de 11 de fevereiro de 2019 (\"Regulamento do Comef\")."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36830"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-02"
 ementa: "Divulga a decisão do valor do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil) e os aspectos nela considerados, conforme Regulamento anexo à Circular nº 3.927, de 11 de fevereiro de 2019 (\"Regulamento do Comef\")."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36830"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.830
 

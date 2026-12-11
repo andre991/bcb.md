@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2630"
+id: "bcb:carta-circular:2630"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2630"
 titulo: "Carta Circular Nº 2.630"
-data_publicacao: "1996-03-01"
+data: "1996-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Define criterios para fins de constituicao, junto ao Banco Central do Brasil, do deposito previsto no inciso IV do art. 1. da Circular n. 2.670, de 01.03.96"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2630"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-01"
 ementa: "Define criterios para fins de constituicao, junto ao Banco Central do Brasil, do deposito previsto no inciso IV do art. 1. da Circular n. 2.670, de 01.03.96"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2630"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.630
 

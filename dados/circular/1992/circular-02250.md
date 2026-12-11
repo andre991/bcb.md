@@ -1,15 +1,20 @@
 ---
-id: "circular-2250"
+id: "bcb:circular:2250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2250"
 titulo: "Circular Nº 2.250"
-data_publicacao: "1992-11-18"
+data: "1992-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a sistemática de comunicação de ocorrência do Cadastro de Emitentes de Cheques sem Fundos-CCF, em decorrência das disposições contidas no Código de Proteção e Defesa do Consumidor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-18"
 ementa: "Altera a sistemática de comunicação de ocorrência do Cadastro de Emitentes de Cheques sem Fundos-CCF, em decorrência das disposições contidas no Código de Proteção e Defesa do Consumidor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.250
 

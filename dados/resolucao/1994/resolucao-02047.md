@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2047"
+id: "bcb:resolucao:2047"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2047"
 titulo: "Resolução Nº 2.047"
-data_publicacao: "1994-01-20"
+data: "1994-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prorrogação do prazo de plantio na região de Irecê-BA, para fins de crédito rural e PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2047"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-20"
 ementa: "Dispõe sobre a prorrogação do prazo de plantio na região de Irecê-BA, para fins de crédito rural e PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2047"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.047
 

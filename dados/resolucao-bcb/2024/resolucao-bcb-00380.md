@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-380"
+id: "bcb:resolucao-bcb:380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "380"
 titulo: "Resolução BCB N° 380"
-data_publicacao: "2024-05-15"
+data: "2024-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece, temporariamente, as datas-limites para remessa de documentos contábeis ao Banco Central do Brasil pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil que tenham sede ou dependência nos municípios afetados pelos eventos climáticos na região Sul do país."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-15"
 ementa: "Estabelece, temporariamente, as datas-limites para remessa de documentos contábeis ao Banco Central do Brasil pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil que tenham sede ou dependência nos municípios afetados pelos eventos climáticos na região Sul do país."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 380
 

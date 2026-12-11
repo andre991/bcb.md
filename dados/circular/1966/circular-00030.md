@@ -1,15 +1,20 @@
 ---
-id: "circular-30"
+id: "bcb:circular:30"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "30"
 titulo: "Circular Nº 30"
-data_publicacao: "1966-03-28"
+data: "1966-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas relativas à adaptação das Instituições Financeiras às disposições da Lei nº 4.595, de 31/12/64."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=30"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-03-28"
 ementa: "Baixa normas relativas à adaptação das Instituições Financeiras às disposições da Lei nº 4.595, de 31/12/64."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=30"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 30
 

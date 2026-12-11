@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45105"
+id: "bcb:comunicado:45105"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45105"
 titulo: "Comunicado N° 45.105"
-data_publicacao: "2026-04-22"
+data: "2026-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Bamboo Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45105"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-22"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Bamboo Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45105"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.105
 

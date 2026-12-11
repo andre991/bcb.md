@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37532"
+id: "bcb:comunicado:37532"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37532"
 titulo: "Comunicado N° 37.532"
-data_publicacao: "2021-08-17"
+data: "2021-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 14, 15 e 16 de agosto de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37532"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-17"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 14, 15 e 16 de agosto de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37532"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.532
 

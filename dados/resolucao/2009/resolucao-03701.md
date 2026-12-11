@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3701"
+id: "bcb:resolucao:3701"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3701"
 titulo: "Resolução Nº 3.701"
-data_publicacao: "2009-03-26"
+data: "2009-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida as normas sobre a linha especial de crédito para pagamento de até 40% do valor de prestações de operações dos programas de investimento agropecuário no âmbito do BNDES, de que trata a Resolução nº 3.639, de 2008, autoriza a inclusão da poupança rural como fonte suplementar de recursos e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3701"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-26"
 ementa: "Consolida as normas sobre a linha especial de crédito para pagamento de até 40% do valor de prestações de operações dos programas de investimento agropecuário no âmbito do BNDES, de que trata a Resolução nº 3.639, de 2008, autoriza a inclusão da poupança rural como fonte suplementar de recursos e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3701"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.701
 

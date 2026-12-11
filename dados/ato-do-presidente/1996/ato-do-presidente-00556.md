@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-556"
+id: "bcb:ato-do-presidente:556"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "556"
 titulo: "ATO-PRESI N. 000556"
-data_publicacao: "1996-07-30"
+data: "1996-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, por Ato de 26.10.95, publicado no Diario Oficial da Uniao de 27.10.95, a EXPANSAO ADMINISTRADORA DE INVESTIMENTOS S/C LTDA. (CGC n. 62.454.590/0001-80), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=556"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-30"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, por Ato de 26.10.95, publicado no Diario Oficial da Uniao de 27.10.95, a EXPANSAO ADMINISTRADORA DE INVESTIMENTOS S/C LTDA. (CGC n. 62.454.590/0001-80), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=556"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000556
 

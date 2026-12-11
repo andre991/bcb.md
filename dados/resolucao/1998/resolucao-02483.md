@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2483"
+id: "bcb:resolucao:2483"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2483"
 titulo: "Resolução Nº 2.483"
-data_publicacao: "1998-03-26"
+data: "1998-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida regulamentação acerca da captação de recursos no mercado externo para concessão de empréstimos ou financiamentos a atividades rurais e agroindustriais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2483"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-26"
 ementa: "Altera e consolida regulamentação acerca da captação de recursos no mercado externo para concessão de empréstimos ou financiamentos a atividades rurais e agroindustriais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2483"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.483
 

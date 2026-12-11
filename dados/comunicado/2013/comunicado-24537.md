@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24537"
+id: "bcb:comunicado:24537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24537"
 titulo: "Comunicado Nº 24.537"
-data_publicacao: "2013-09-20"
+data: "2013-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Morgan Stanley S.A. e na Morgan Stanley Corretora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Morgan Stanley S.A. e na Morgan Stanley Corretora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.537
 

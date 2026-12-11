@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22827"
+id: "bcb:comunicado:22827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22827"
 titulo: "Comunicado Nº 22.827"
-data_publicacao: "2012-08-10"
+data: "2012-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento das moedas comemorativas de prata e bimetálica, em alusão à Entrega da Bandeira Olímpica ao Rio de Janeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-10"
 ementa: "Divulga o lançamento das moedas comemorativas de prata e bimetálica, em alusão à Entrega da Bandeira Olímpica ao Rio de Janeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.827
 

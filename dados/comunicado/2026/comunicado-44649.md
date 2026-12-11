@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44649"
+id: "bcb:comunicado:44649"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44649"
 titulo: "Comunicado N° 44.649"
-data_publicacao: "2026-02-02"
+data: "2026-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em integrar o grupo de controle de administradora de consórcio, conforme consta do pedido de alteração de controle de 22 de janeiro de 2026 (PE 302433)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44649"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-02"
 ementa: "Divulga nomes de pessoas com interesse em integrar o grupo de controle de administradora de consórcio, conforme consta do pedido de alteração de controle de 22 de janeiro de 2026 (PE 302433)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44649"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.649
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22338"
+id: "bcb:comunicado:22338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22338"
 titulo: "Comunicado Nº 22.338"
-data_publicacao: "2012-04-23"
+data: "2012-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Pequenos Empresários, Microempresários e Microempreendedores do Alto São Francisco Ltda. - SICOOB CREDIPRATA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-23"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Pequenos Empresários, Microempresários e Microempreendedores do Alto São Francisco Ltda. - SICOOB CREDIPRATA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.338
 

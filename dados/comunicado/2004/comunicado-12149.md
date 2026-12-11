@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12149"
+id: "bcb:comunicado:12149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12149"
 titulo: "COMUNICADO N. 012149"
-data_publicacao: "2004-05-13"
+data: "2004-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da Lecca - Crédito, Financiamento e Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-13"
 ementa: "Divulga Declaração de Propósito de constituição da Lecca - Crédito, Financiamento e Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012149
 

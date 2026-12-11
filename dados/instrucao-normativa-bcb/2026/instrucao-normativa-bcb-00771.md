@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-771"
+id: "bcb:instrucao-normativa-bcb:771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "771"
 titulo: "Instrução Normativa BCB N° 771"
-data_publicacao: "2026-08-26"
+data: "2026-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para autorizar a cooperativa central de crédito, a confederação de crédito ou a confederação de serviço a assumir, em caráter temporário, a administração de cooperativa de crédito integrante do mesmo sistema"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-26"
 ementa: "Estabelece os procedimentos para autorizar a cooperativa central de crédito, a confederação de crédito ou a confederação de serviço a assumir, em caráter temporário, a administração de cooperativa de crédito integrante do mesmo sistema"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 771
 

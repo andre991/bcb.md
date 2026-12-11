@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2770"
+id: "bcb:resolucao:2770"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2770"
 titulo: "Resolução Nº 2.770"
-data_publicacao: "2000-08-30"
+data: "2000-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO - Altera e consolida as normas que disciplinam as operações de empréstimo entre residentes ou domiciliados no País e residentes ou domiciliados no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2770"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-30"
 ementa: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO - Altera e consolida as normas que disciplinam as operações de empréstimo entre residentes ou domiciliados no País e residentes ou domiciliados no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2770"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.770
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1811"
+id: "bcb:circular:1811"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1811"
 titulo: "Circular Nº 1.811"
-data_publicacao: "1990-09-10"
+data: "1990-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTACAO DAS DISPOSICOES DA LEI 8004 DE 14/03/90 QUE TRATA DAS TRANSFERENCIAS DE FINANCIAMENTO E QUITACAO DE SALDO DEVEDOR NO AMBITO DO SISTEMA FINANCEIRO DA HABITACAO E DA MEDIDA PROVISORIA 212/90 QUE AUTORIZA A UTILIZACAO DE CRUZADOS NOVOS NOS PAGAMENTOS DA ESPECIE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1811"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-10"
 ementa: "REGULAMENTACAO DAS DISPOSICOES DA LEI 8004 DE 14/03/90 QUE TRATA DAS TRANSFERENCIAS DE FINANCIAMENTO E QUITACAO DE SALDO DEVEDOR NO AMBITO DO SISTEMA FINANCEIRO DA HABITACAO E DA MEDIDA PROVISORIA 212/90 QUE AUTORIZA A UTILIZACAO DE CRUZADOS NOVOS NOS PAGAMENTOS DA ESPECIE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1811"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.811
 

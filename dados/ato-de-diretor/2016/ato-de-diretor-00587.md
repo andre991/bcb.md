@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-587"
+id: "bcb:ato-de-diretor:587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "587"
 titulo: "Ato de Diretor N° 587"
-data_publicacao: "2016-03-18"
+data: "2016-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão dos trabalhos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-18"
 ementa: "Prorroga o prazo para conclusão dos trabalhos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 587
 

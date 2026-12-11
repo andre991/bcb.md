@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5726"
+id: "bcb:comunicado:5726"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5726"
 titulo: "COMUNICADO N. 005726"
-data_publicacao: "1997-07-29"
+data: "1997-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 26, 27 e 28 de julho de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5726"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-29"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 26, 27 e 28 de julho de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5726"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005726
 

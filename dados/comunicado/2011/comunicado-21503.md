@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21503"
+id: "bcb:comunicado:21503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21503"
 titulo: "COMUNICADO N. 021503"
-data_publicacao: "2011-09-20"
+data: "2011-09-20"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-20"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021503
 

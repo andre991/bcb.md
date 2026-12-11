@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-301"
+id: "bcb:ato-de-diretor:301"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "301"
 titulo: "ATO-DE-DIRETOR N. 000301"
-data_publicacao: "2005-06-16"
+data: "2005-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na CASA DO RÁDIO ADMINISTRADORA DE CONSÓRCIOS LTDA.- Em liquidação extrajudicial (CNPJ 25.692.740/0001-67), com sede em Belo Horizonte (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=301"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-16"
 ementa: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na CASA DO RÁDIO ADMINISTRADORA DE CONSÓRCIOS LTDA.- Em liquidação extrajudicial (CNPJ 25.692.740/0001-67), com sede em Belo Horizonte (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=301"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000301
 

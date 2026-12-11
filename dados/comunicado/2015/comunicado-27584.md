@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27584"
+id: "bcb:comunicado:27584"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27584"
 titulo: "Comunicado Nº 27.584"
-data_publicacao: "2015-04-02"
+data: "2015-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Centro Sul Rondoniense - Sicoob Credip."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27584"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Centro Sul Rondoniense - Sicoob Credip."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27584"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.584
 

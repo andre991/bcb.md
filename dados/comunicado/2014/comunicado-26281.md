@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26281"
+id: "bcb:comunicado:26281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26281"
 titulo: "Comunicado Nº 26.281"
-data_publicacao: "2014-08-11"
+data: "2014-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a inclusão de nova crítica de validação do Documento 2040 - Demonstrativo de Risco de Mercado (DRM)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-11"
 ementa: "Divulga a inclusão de nova crítica de validação do Documento 2040 - Demonstrativo de Risco de Mercado (DRM)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.281
 

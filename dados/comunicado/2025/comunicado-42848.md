@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42848"
+id: "bcb:comunicado:42848"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42848"
 titulo: "Comunicado N° 42.848"
-data_publicacao: "2025-02-18"
+data: "2025-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 15, 16 e 17 de fevereiro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42848"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-18"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 15, 16 e 17 de fevereiro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42848"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.848
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1263"
+id: "bcb:circular:1263"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1263"
 titulo: "Circular Nº 1.263"
-data_publicacao: "1987-12-09"
+data: "1987-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DO CREDITO A PESSOAS FISICAS - PROPE A REVOGACAO DA CIRCULAR 1229, DE 21/09/87, TENDO EM VISTA O DISPOSTO NO ITEM I DA RESOLUCAO 1391, DE 21/09/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1263"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-09"
 ementa: "CONTINGENCIAMENTO DO CREDITO A PESSOAS FISICAS - PROPE A REVOGACAO DA CIRCULAR 1229, DE 21/09/87, TENDO EM VISTA O DISPOSTO NO ITEM I DA RESOLUCAO 1391, DE 21/09/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1263"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.263
 

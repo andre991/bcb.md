@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7148"
+id: "bcb:comunicado:7148"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7148"
 titulo: "COMUNICADO N. 007148"
-data_publicacao: "1999-12-16"
+data: "1999-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 1999, relativamente as operacoes de cambio e respectivos registros no SISBACEN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7148"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-16"
 ementa: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 1999, relativamente as operacoes de cambio e respectivos registros no SISBACEN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7148"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007148
 

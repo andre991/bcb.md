@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2782"
+id: "bcb:comunicado:2782"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2782"
 titulo: "COMUNICADO N. 002782"
-data_publicacao: "1992-04-02"
+data: "1992-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 3 E 6 DE ABRIL DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2782"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-02"
 ementa: "FIXA A TRD PARA OS DIAS 3 E 6 DE ABRIL DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2782"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002782
 

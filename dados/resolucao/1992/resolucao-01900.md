@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1900"
+id: "bcb:resolucao:1900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1900"
 titulo: "Resolução Nº 1.900"
-data_publicacao: "1992-02-29"
+data: "1992-02-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE A DEDUTIBILIDADE DAS OPERAÇÕES DE RESPONSABILIDADE DE EMPRESAS PRIVATIZADAS DO LIMITE DE QUE TRATA A RESOLUÇÃO Nº 1.718, DE 29.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-29"
 ementa: "ESTABELECE A DEDUTIBILIDADE DAS OPERAÇÕES DE RESPONSABILIDADE DE EMPRESAS PRIVATIZADAS DO LIMITE DE QUE TRATA A RESOLUÇÃO Nº 1.718, DE 29.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.900
 

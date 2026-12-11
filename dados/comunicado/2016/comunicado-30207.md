@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30207"
+id: "bcb:comunicado:30207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30207"
 titulo: "Comunicado N° 30.207"
-data_publicacao: "2016-12-05"
+data: "2016-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a cessação da liquidação extrajudicial da Sant'ana Administradora de Consórcios S/A Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-05"
 ementa: "Comunica a cessação da liquidação extrajudicial da Sant'ana Administradora de Consórcios S/A Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.207
 

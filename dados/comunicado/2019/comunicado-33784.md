@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33784"
+id: "bcb:comunicado:33784"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33784"
 titulo: "Comunicado N° 33.784"
-data_publicacao: "2019-06-27"
+data: "2019-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do ICBC do Brasil Banco Múltiplo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33784"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade do ICBC do Brasil Banco Múltiplo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33784"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.784
 

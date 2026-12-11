@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40374"
+id: "bcb:comunicado:40374"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40374"
 titulo: "Comunicado N° 40.374"
-data_publicacao: "2023-07-05"
+data: "2023-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/08/2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40374"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-05"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/08/2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40374"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.374
 

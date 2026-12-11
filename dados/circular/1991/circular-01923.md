@@ -1,15 +1,20 @@
 ---
-id: "circular-1923"
+id: "bcb:circular:1923"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1923"
 titulo: "Circular Nº 1.923"
-data_publicacao: "1991-03-27"
+data: "1991-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "ESPECIFICA OS TITULOS DA DIVIDA PUBLICA DE EMISSAO DA PREFEITURA DO MUNICIPIO DE SAO PAULO, QUANDO INTEGRANTES DAS CARTEIRAS DOS FUNDOS DE APLICACAO FINANCEIRA, DO TRATAMENTO PREVISTO NOS TERMOS DO ARTIGO 1 DA CIRCULAR 1912, 06/03/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1923"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-27"
 ementa: "ESPECIFICA OS TITULOS DA DIVIDA PUBLICA DE EMISSAO DA PREFEITURA DO MUNICIPIO DE SAO PAULO, QUANDO INTEGRANTES DAS CARTEIRAS DOS FUNDOS DE APLICACAO FINANCEIRA, DO TRATAMENTO PREVISTO NOS TERMOS DO ARTIGO 1 DA CIRCULAR 1912, 06/03/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1923"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.923
 

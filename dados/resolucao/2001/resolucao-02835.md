@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2835"
+id: "bcb:resolucao:2835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2835"
 titulo: "Resolução Nº 2.835"
-data_publicacao: "2001-05-30"
+data: "2001-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o fornecimento de informações cadastrais de clientes e a divulgação de encargos financeiros cobrados sobre cheque especial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-30"
 ementa: "Dispõe sobre o fornecimento de informações cadastrais de clientes e a divulgação de encargos financeiros cobrados sobre cheque especial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.835
 

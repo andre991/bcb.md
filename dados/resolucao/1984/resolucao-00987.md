@@ -1,15 +1,20 @@
 ---
-id: "resolucao-987"
+id: "bcb:resolucao:987"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "987"
 titulo: "Resolução Nº 987"
-data_publicacao: "1984-12-13"
+data: "1984-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Sociedades de Crédito, Financiamento e Investimento - Aplicação dos Recursos Oriundos das Cessões de Crédito em Títulos Públicos Federais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=987"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-13"
 ementa: "Sociedades de Crédito, Financiamento e Investimento - Aplicação dos Recursos Oriundos das Cessões de Crédito em Títulos Públicos Federais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=987"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 987
 

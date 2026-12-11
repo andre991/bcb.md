@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5310"
+id: "bcb:resolucao-cmn:5310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5310"
 titulo: "Resolução CMN N° 5.310"
-data_publicacao: "2026-06-25"
+data: "2026-06-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera o anexo à Resolução CMN nº 4.995, de 24 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-25"
 ementa: "Altera o anexo à Resolução CMN nº 4.995, de 24 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.310
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44465"
+id: "bcb:comunicado:44465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44465"
 titulo: "Comunicado N° 44.465"
-data_publicacao: "2025-12-31"
+data: "2025-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em janeiro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-31"
 ementa: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em janeiro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.465
 

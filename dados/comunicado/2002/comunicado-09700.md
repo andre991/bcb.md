@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9700"
+id: "bcb:comunicado:9700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9700"
 titulo: "COMUNICADO N. 009700"
-data_publicacao: "2002-07-04"
+data: "2002-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-04"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009700
 

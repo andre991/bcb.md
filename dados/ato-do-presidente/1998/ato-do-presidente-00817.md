@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-817"
+id: "bcb:ato-do-presidente:817"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "817"
 titulo: "ATO-PRESI N. 000817"
-data_publicacao: "1998-07-08"
+data: "1998-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetido, pelo Ato PRESI N. 544, de 20.06.96, publi- cado no Diario Oficial da Uniao de 24.06.96, o BANCO UNIVERSAL S.A. (CGC n. 68.700.376/0001-42), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=817"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-08"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetido, pelo Ato PRESI N. 544, de 20.06.96, publi- cado no Diario Oficial da Uniao de 24.06.96, o BANCO UNIVERSAL S.A. (CGC n. 68.700.376/0001-42), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=817"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000817
 

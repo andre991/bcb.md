@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3303"
+id: "bcb:comunicado:3303"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3303"
 titulo: "COMUNICADO N. 003303"
-data_publicacao: "1993-05-06"
+data: "1993-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 02 E 03 DE MAIO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3303"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-06"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 02 E 03 DE MAIO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3303"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003303
 

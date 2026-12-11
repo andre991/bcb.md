@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20480"
+id: "bcb:comunicado:20480"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20480"
 titulo: "COMUNICADO N. 020480"
-data_publicacao: "2011-01-07"
+data: "2011-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores o levantamento da indisponibilidade de bens de ex- administradores da COOPERATIVA DE CRÉDITO RURAL DO VALE DO SUBAÉ LTDA. (CNPJ 04.287.631/0001-94)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20480"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-07"
 ementa: "Comunica às instituições financeiras e bolsas de valores o levantamento da indisponibilidade de bens de ex- administradores da COOPERATIVA DE CRÉDITO RURAL DO VALE DO SUBAÉ LTDA. (CNPJ 04.287.631/0001-94)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20480"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020480
 

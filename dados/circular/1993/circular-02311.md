@@ -1,15 +1,20 @@
 ---
-id: "circular-2311"
+id: "bcb:circular:2311"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2311"
 titulo: "Circular Nº 2.311"
-data_publicacao: "1993-05-19"
+data: "1993-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O REGULAMENTO DO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA (SELIC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2311"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-19"
 ementa: "ALTERA O REGULAMENTO DO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA (SELIC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2311"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.311
 

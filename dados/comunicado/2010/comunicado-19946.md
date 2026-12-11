@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19946"
+id: "bcb:comunicado:19946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19946"
 titulo: "COMUNICADO N. 019946"
-data_publicacao: "2010-07-22"
+data: "2010-07-22"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-22"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019946
 

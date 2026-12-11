@@ -1,15 +1,20 @@
 ---
-id: "circular-2745"
+id: "bcb:circular:2745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2745"
 titulo: "Circular Nº 2.745"
-data_publicacao: "1997-03-18"
+data: "1997-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a linha especial de assistência financeira vinculada à assunção, por parte de instituição financeira federal, de passivos detidos junto ao público pelas instituições financeiras estaduais, no bojo do Programa de Incentivo à Redução do Setor Público Estadual na Atividade Bancária (PROES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-18"
 ementa: "Regulamenta a linha especial de assistência financeira vinculada à assunção, por parte de instituição financeira federal, de passivos detidos junto ao público pelas instituições financeiras estaduais, no bojo do Programa de Incentivo à Redução do Setor Público Estadual na Atividade Bancária (PROES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.745
 

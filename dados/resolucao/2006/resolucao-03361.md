@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3361"
+id: "bcb:resolucao:3361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3361"
 titulo: "Resolução Nº 3.361"
-data_publicacao: "2006-04-05"
+data: "2006-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre substituição de garantias em operações de EGF e sobre crédito para comercialização de milho ao amparo dos Recursos Obrigatórios (MCR 6-2)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-05"
 ementa: "Dispõe sobre substituição de garantias em operações de EGF e sobre crédito para comercialização de milho ao amparo dos Recursos Obrigatórios (MCR 6-2)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.361
 

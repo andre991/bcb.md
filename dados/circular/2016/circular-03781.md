@@ -1,15 +1,20 @@
 ---
-id: "circular-3781"
+id: "bcb:circular:3781"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3781"
 titulo: "Circular N° 3.781"
-data_publicacao: "2016-01-21"
+data: "2016-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.745, de 23 de janeiro de 2015, que dispõe sobre o cumprimento da exigibilidade de recolhimento compulsório sobre recursos à vista de que trata a Circular nº 3.632, de 21 de fevereiro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3781"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-21"
 ementa: "Altera a Circular nº 3.745, de 23 de janeiro de 2015, que dispõe sobre o cumprimento da exigibilidade de recolhimento compulsório sobre recursos à vista de que trata a Circular nº 3.632, de 21 de fevereiro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3781"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.781
 

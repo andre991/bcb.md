@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19113"
+id: "bcb:comunicado:19113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19113"
 titulo: "COMUNICADO N. 019113"
-data_publicacao: "2009-11-30"
+data: "2009-11-30"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-30"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019113
 

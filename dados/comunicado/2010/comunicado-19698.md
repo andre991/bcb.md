@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19698"
+id: "bcb:comunicado:19698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19698"
 titulo: "COMUNICADO N. 019698"
-data_publicacao: "2010-05-11"
+data: "2010-05-11"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-11"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019698
 

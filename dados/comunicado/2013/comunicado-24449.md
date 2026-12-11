@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24449"
+id: "bcb:comunicado:24449"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24449"
 titulo: "Comunicado Nº 24.449"
-data_publicacao: "2013-09-05"
+data: "2013-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Paulista S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24449"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Paulista S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24449"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.449
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46156"
+id: "bcb:comunicado:46156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46156"
 titulo: "Comunicado N° 46.156"
-data_publicacao: "2026-10-21"
+data: "2026-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-21"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.156
 

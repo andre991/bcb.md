@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2408"
+id: "bcb:comunicado:2408"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2408"
 titulo: "COMUNICADO N. 002408"
-data_publicacao: "1991-06-06"
+data: "1991-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTO RELATIVO A TAXAS DE CAMBIO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2408"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-06"
 ementa: "PRESTA ESCLARECIMENTO RELATIVO A TAXAS DE CAMBIO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2408"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002408
 

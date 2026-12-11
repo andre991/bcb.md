@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10039"
+id: "bcb:comunicado:10039"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10039"
 titulo: "COMUNICADO N. 010039"
-data_publicacao: "2002-09-06"
+data: "2002-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS CONDICÕES DE OFERTA PÚBLICA PARA A REALIZACÃO DE OPERACÕES DE SWAP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10039"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-06"
 ementa: "DIVULGA AS CONDICÕES DE OFERTA PÚBLICA PARA A REALIZACÃO DE OPERACÕES DE SWAP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10039"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010039
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40080"
+id: "bcb:comunicado:40080"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40080"
 titulo: "Comunicado N° 40.080"
-data_publicacao: "2023-04-24"
+data: "2023-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a desabilitação dos “queue managers” do domínio de mensageria MES02, nos ambientes de homologação e de produção."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40080"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-24"
 ementa: "Comunica a desabilitação dos “queue managers” do domínio de mensageria MES02, nos ambientes de homologação e de produção."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40080"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.080
 

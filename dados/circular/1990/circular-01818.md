@@ -1,15 +1,20 @@
 ---
-id: "circular-1818"
+id: "bcb:circular:1818"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1818"
 titulo: "Circular Nº 1.818"
-data_publicacao: "1990-09-19"
+data: "1990-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "LINHA ESPECIAL DE LIQUIDEZ - RESOLUCAO 1717, DE 29/05/90 - TAXA DE JUROS - ALTERACAO DOS CUSTOS FINANCEIROS - ALTERACAO DA TAXA DE JUROS DE 15 PARA 21%, PASSANDO O ACRESCIMO PELA UTILIZACAO POR MAIS DE UMA VEZ DOS 10 DIAS PRECEDENTES DE 0,02% (DOIS CENTESIMOS) PARA 0,04% (QUATRO CENTESIMOS POR CENTO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1818"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-19"
 ementa: "LINHA ESPECIAL DE LIQUIDEZ - RESOLUCAO 1717, DE 29/05/90 - TAXA DE JUROS - ALTERACAO DOS CUSTOS FINANCEIROS - ALTERACAO DA TAXA DE JUROS DE 15 PARA 21%, PASSANDO O ACRESCIMO PELA UTILIZACAO POR MAIS DE UMA VEZ DOS 10 DIAS PRECEDENTES DE 0,02% (DOIS CENTESIMOS) PARA 0,04% (QUATRO CENTESIMOS POR CENTO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1818"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.818
 

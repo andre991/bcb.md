@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3862"
+id: "bcb:resolucao:3862"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3862"
 titulo: "Resolução Nº 3.862"
-data_publicacao: "2010-06-07"
+data: "2010-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as normas dos Empréstimos do Governo Federal (EGF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3862"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-07"
 ementa: "Dispõe sobre as normas dos Empréstimos do Governo Federal (EGF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3862"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.862
 

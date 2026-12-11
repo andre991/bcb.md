@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22291"
+id: "bcb:comunicado:22291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22291"
 titulo: "Comunicado Nº 22.291"
-data_publicacao: "2012-04-12"
+data: "2012-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Alto Vale do Itajaí em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-12"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Alto Vale do Itajaí em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.291
 

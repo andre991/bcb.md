@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1144"
+id: "bcb:resolucao:1144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1144"
 titulo: "Resolução Nº 1.144"
-data_publicacao: "1986-06-26"
+data: "1986-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "OBRIGACOES DO TESOURO NACIONAL - EMISSAO ANTERIOR OU NAO A 28/02/86 FARA JUS, EM 01/03/87, AO REAJUSTE MONETARIO REFERENTE A VARIACAO INTEGRAL DO INDICE DE PRECOS AO CONSUMIDOR (IPC). NO PERIODO CORRESPONDENTE AOS DOZE MESES IMEDIATAMENTE ANTERIORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-06-26"
 ementa: "OBRIGACOES DO TESOURO NACIONAL - EMISSAO ANTERIOR OU NAO A 28/02/86 FARA JUS, EM 01/03/87, AO REAJUSTE MONETARIO REFERENTE A VARIACAO INTEGRAL DO INDICE DE PRECOS AO CONSUMIDOR (IPC). NO PERIODO CORRESPONDENTE AOS DOZE MESES IMEDIATAMENTE ANTERIORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.144
 

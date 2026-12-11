@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1541"
+id: "bcb:resolucao:1541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1541"
 titulo: "Resolução Nº 1.541"
-data_publicacao: "1988-11-30"
+data: "1988-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que os valores correspondentes às parcelas de principal da dívida externa serão objeto de depósitos, no Banco Central do Brasil, em contas abertas em nome dos respectivos credores externos e nas moedas estrangeiras previamente acertadas, para o pagamento da dívida contraída pelas empresas estatais brasileiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-30"
 ementa: "Dispõe que os valores correspondentes às parcelas de principal da dívida externa serão objeto de depósitos, no Banco Central do Brasil, em contas abertas em nome dos respectivos credores externos e nas moedas estrangeiras previamente acertadas, para o pagamento da dívida contraída pelas empresas estatais brasileiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.541
 

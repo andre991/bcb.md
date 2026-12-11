@@ -1,15 +1,20 @@
 ---
-id: "circular-3187"
+id: "bcb:circular:3187"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3187"
 titulo: "Circular Nº 3.187"
-data_publicacao: "2003-04-16"
+data: "2003-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os arts. 9º e 10 da Circular 2.677, de 10 de abril de 1996, que trata de contas em moeda nacional tituladas por domiciliados no exterior e dispõe sobre as transferências internacionais em reais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3187"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-16"
 ementa: "Altera os arts. 9º e 10 da Circular 2.677, de 10 de abril de 1996, que trata de contas em moeda nacional tituladas por domiciliados no exterior e dispõe sobre as transferências internacionais em reais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3187"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.187
 

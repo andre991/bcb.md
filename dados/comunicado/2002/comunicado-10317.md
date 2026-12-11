@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10317"
+id: "bcb:comunicado:10317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10317"
 titulo: "COMUNICADO N. 010317"
-data_publicacao: "2002-10-24"
+data: "2002-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores solicitação da Agência Nacional de Saúde Suplementar, referente a indisponibilidade de bens de administradores da Cristo Rei Saúde Assistência Médica S/C Ltda. - Sob regime de direção fiscal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-24"
 ementa: "Transmite às instituições financeiras e bolsas de valores solicitação da Agência Nacional de Saúde Suplementar, referente a indisponibilidade de bens de administradores da Cristo Rei Saúde Assistência Médica S/C Ltda. - Sob regime de direção fiscal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010317
 

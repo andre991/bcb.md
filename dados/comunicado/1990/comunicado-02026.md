@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2026"
+id: "bcb:comunicado:2026"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2026"
 titulo: "COMUNICADO N. 002026"
-data_publicacao: "1990-02-15"
+data: "1990-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A RETIFICACAO DA RAZAO SOCIAL DA FIRMA OFICINA MECANICA A MATTOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2026"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-15"
 ementa: "COMUNICA A RETIFICACAO DA RAZAO SOCIAL DA FIRMA OFICINA MECANICA A MATTOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2026"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002026
 

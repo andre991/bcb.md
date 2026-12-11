@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26772"
+id: "bcb:comunicado:26772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26772"
 titulo: "Comunicado Nº 26.772"
-data_publicacao: "2014-11-17"
+data: "2014-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-17"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.772
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-467"
+id: "bcb:resolucao:467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "467"
 titulo: "Resolução Nº 467"
-data_publicacao: "1978-02-23"
+data: "1978-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento que rege o funcionamento e as operações do Fundo Geral de Turismo - Fungetur."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-02-23"
 ementa: "Altera o Regulamento que rege o funcionamento e as operações do Fundo Geral de Turismo - Fungetur."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 467
 

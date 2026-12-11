@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-145"
+id: "bcb:ato-do-presidente:145"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "145"
 titulo: "ATO-PRESI N. 000145"
-data_publicacao: "1994-12-01"
+data: "1994-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. WILLIAM MORENO EMEDIATO das fun- coes de liquidante da HERCULES DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade de Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=145"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-01"
 ementa: "I - dispensar o Sr. WILLIAM MORENO EMEDIATO das fun- coes de liquidante da HERCULES DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade de Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=145"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000145
 

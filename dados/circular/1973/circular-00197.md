@@ -1,15 +1,20 @@
 ---
-id: "circular-197"
+id: "bcb:circular:197"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "197"
 titulo: "Circular Nº 197"
-data_publicacao: "1973-01-16"
+data: "1973-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA MONETARIA - MEDIDAS PARA REDUCAO DA TAXA DE JUROS - PACOTE DE MEDIDAS PARA CONTENCAO DA INFLACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=197"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-01-16"
 ementa: "POLITICA MONETARIA - MEDIDAS PARA REDUCAO DA TAXA DE JUROS - PACOTE DE MEDIDAS PARA CONTENCAO DA INFLACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=197"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 197
 

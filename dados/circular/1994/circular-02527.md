@@ -1,15 +1,20 @@
 ---
-id: "circular-2527"
+id: "bcb:circular:2527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2527"
 titulo: "Circular Nº 2.527"
-data_publicacao: "1994-12-28"
+data: "1994-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes operacionais no regulamento do Programa de Garantia da Atividade Agropecuária (PROAGRO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-28"
 ementa: "Dispõe sobre ajustes operacionais no regulamento do Programa de Garantia da Atividade Agropecuária (PROAGRO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.527
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31975"
+id: "bcb:comunicado:31975"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31975"
 titulo: "Comunicado N° 31.975"
-data_publicacao: "2018-05-04"
+data: "2018-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica errata na versão 4.11 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31975"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-04"
 ementa: "Comunica errata na versão 4.11 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31975"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.975
 

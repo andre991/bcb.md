@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-590"
+id: "bcb:instrucao-normativa-bcb:590"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "590"
 titulo: "Instrução Normativa BCB N° 590"
-data_publicacao: "2025-02-05"
+data: "2025-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 330, de 24 de novembro de 2022, que consolida os procedimentos para o registro de informações cadastrais no Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad) de que trata a Resolução BCB nº 209, de 22 de março de 2022, dispondo sobre procedimentos para o registro de empresa contratada de que trata o art. 5º da Resolução Conjunta nº 6, de 23 de maio de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=590"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-05"
 ementa: "Altera a Instrução Normativa BCB nº 330, de 24 de novembro de 2022, que consolida os procedimentos para o registro de informações cadastrais no Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad) de que trata a Resolução BCB nº 209, de 22 de março de 2022, dispondo sobre procedimentos para o registro de empresa contratada de que trata o art. 5º da Resolução Conjunta nº 6, de 23 de maio de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=590"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 590
 

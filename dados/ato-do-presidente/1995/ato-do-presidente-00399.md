@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-399"
+id: "bcb:ato-do-presidente:399"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "399"
 titulo: "ATO-PRESI N. 000399"
-data_publicacao: "1995-10-30"
+data: "1995-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar os Srs. ALVARO CELSO GALVAO BUENO e JOSE CARLOS BRANDT SILVA da Comissao que procede a INQUERITO na empresa BANCO SAO JORGE S.A., em liquidacao extrajudicial e com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=399"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-30"
 ementa: "I - dispensar os Srs. ALVARO CELSO GALVAO BUENO e JOSE CARLOS BRANDT SILVA da Comissao que procede a INQUERITO na empresa BANCO SAO JORGE S.A., em liquidacao extrajudicial e com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=399"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000399
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12846"
+id: "bcb:comunicado:12846"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12846"
 titulo: "COMUNICADO N. 012846"
-data_publicacao: "2005-01-05"
+data: "2005-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Uniletra S.A. Sociedade de Crédito Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12846"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Uniletra S.A. Sociedade de Crédito Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12846"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012846
 

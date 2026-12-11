@@ -1,15 +1,20 @@
 ---
-id: "resolucao-307"
+id: "bcb:resolucao:307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "307"
 titulo: "Resolução Nº 307"
-data_publicacao: "1974-10-25"
+data: "1974-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES FINANCEIRAS (IOF) EM OPERACOES DE CREDITO COM CLAUSULA DE CORRECAO MONETARIA IDENTICA A DAS ORTN - COBRANCA DE UMA SO VEZ, NO ATO DA REALIZACAO DA OPERACAO E INCIDIRA SOBRE O VALOR PRINCIPAL EFETIVAMENTE POSTO A DISPOSICAO DO MUTUARIO MAIS OS JUROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-10-25"
 ementa: "IMPOSTO SOBRE OPERACOES FINANCEIRAS (IOF) EM OPERACOES DE CREDITO COM CLAUSULA DE CORRECAO MONETARIA IDENTICA A DAS ORTN - COBRANCA DE UMA SO VEZ, NO ATO DA REALIZACAO DA OPERACAO E INCIDIRA SOBRE O VALOR PRINCIPAL EFETIVAMENTE POSTO A DISPOSICAO DO MUTUARIO MAIS OS JUROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 307
 

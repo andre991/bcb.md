@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1007"
+id: "bcb:resolucao:1007"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1007"
 titulo: "Resolução Nº 1.007"
-data_publicacao: "1985-05-02"
+data: "1985-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS E DEMAIS ENTIDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DEVERAO TER AS SUAS DEMONSTRACOES FINANCEIRAS AUDITADAS POR AUDITORES INDEPENDENTES REGISTRADOS NA COMISSAO DE VALORES MOBILIARIOS - REVOGACAO DAS RESOLUCOES 413, DE 24/01/77, 607, DE 02/04/80, 670, DE 17/12/80, 804, DE 10/03/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1007"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-02"
 ementa: "INSTITUICOES FINANCEIRAS E DEMAIS ENTIDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DEVERAO TER AS SUAS DEMONSTRACOES FINANCEIRAS AUDITADAS POR AUDITORES INDEPENDENTES REGISTRADOS NA COMISSAO DE VALORES MOBILIARIOS - REVOGACAO DAS RESOLUCOES 413, DE 24/01/77, 607, DE 02/04/80, 670, DE 17/12/80, 804, DE 10/03/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1007"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.007
 

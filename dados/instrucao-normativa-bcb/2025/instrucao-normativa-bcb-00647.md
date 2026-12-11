@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-647"
+id: "bcb:instrucao-normativa-bcb:647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "647"
 titulo: "Instrução Normativa BCB N° 647"
-data_publicacao: "2025-08-08"
+data: "2025-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e designa titulares de função comissionada."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-08"
 ementa: "Dispensa e designa titulares de função comissionada."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 647
 

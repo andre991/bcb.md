@@ -1,15 +1,20 @@
 ---
-id: "circular-3953"
+id: "bcb:circular:3953"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3953"
 titulo: "Circular N° 3.953"
-data_publicacao: "2019-07-10"
+data: "2019-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Institui a identificação padronizada de operações de crédito na remessa de informações ao Sistema de Informações de Créditos (SCR), de que trata a Resolução nº 4.571, de 26 de maio de 2017, e em todos os registros que identifiquem operações de crédito, realizados em entidades autorizadas a exercer as atividades de registro ou de depósito centralizado de ativos financeiros e valores mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3953"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-10"
 ementa: "Institui a identificação padronizada de operações de crédito na remessa de informações ao Sistema de Informações de Créditos (SCR), de que trata a Resolução nº 4.571, de 26 de maio de 2017, e em todos os registros que identifiquem operações de crédito, realizados em entidades autorizadas a exercer as atividades de registro ou de depósito centralizado de ativos financeiros e valores mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3953"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.953
 

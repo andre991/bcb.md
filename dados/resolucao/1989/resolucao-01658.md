@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1658"
+id: "bcb:resolucao:1658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1658"
 titulo: "Resolução Nº 1.658"
-data_publicacao: "1989-10-26"
+data: "1989-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE TITULOS E VALORES MOBILIARIOS - ALTERACAO DOS REGULAMENTOS ANEXOS I E II A RESOLUCAO 1289, DE 20/03/87, QUE DISCIPLINAM, RESPECTIVAMENTE, A CONSTITUICAO, O FUNCIONAMENTO E A ADMINISTRACAO DAS SOCIEDADES DE INVESTIMENTO - CAPITAL ESTRANGEIRO E DOS FUNDOS DE INVESTIMENTO - CAPITAL ESTRANGEIRO. VER VOTO CMN 266/89-A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-26"
 ementa: "MERCADO DE TITULOS E VALORES MOBILIARIOS - ALTERACAO DOS REGULAMENTOS ANEXOS I E II A RESOLUCAO 1289, DE 20/03/87, QUE DISCIPLINAM, RESPECTIVAMENTE, A CONSTITUICAO, O FUNCIONAMENTO E A ADMINISTRACAO DAS SOCIEDADES DE INVESTIMENTO - CAPITAL ESTRANGEIRO E DOS FUNDOS DE INVESTIMENTO - CAPITAL ESTRANGEIRO. VER VOTO CMN 266/89-A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.658
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30068"
+id: "bcb:comunicado:30068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30068"
 titulo: "Comunicado N° 30.068"
-data_publicacao: "2016-10-24"
+data: "2016-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-24"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.068
 

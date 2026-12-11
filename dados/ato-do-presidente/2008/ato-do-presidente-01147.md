@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1147"
+id: "bcb:ato-do-presidente:1147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1147"
 titulo: "ATO-PRESI N. 001147"
-data_publicacao: "2008-08-07"
+data: "2008-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "I) - decretar a liquidação extrajudicial da CBN ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 02.661.197/0001-35), com sede em Brasília (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-07"
 ementa: "I) - decretar a liquidação extrajudicial da CBN ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 02.661.197/0001-35), com sede em Brasília (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001147
 

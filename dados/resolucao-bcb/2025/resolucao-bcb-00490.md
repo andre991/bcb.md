@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-490"
+id: "bcb:resolucao-bcb:490"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "490"
 titulo: "Resolução BCB N° 490"
-data_publicacao: "2025-08-06"
+data: "2025-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o regulamento dos grupos de trabalho encarregados de coordenar o acompanhamento do Financial Sector Assessment Program – FSAP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=490"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-06"
 ementa: "Aprova o regulamento dos grupos de trabalho encarregados de coordenar o acompanhamento do Financial Sector Assessment Program – FSAP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=490"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 490
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-417"
+id: "bcb:ato-de-diretor:417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "417"
 titulo: "ATO-DE-DIRETOR N. 000417"
-data_publicacao: "2011-02-09"
+data: "2011-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a Inquérito na GUARUJÁ VEÍCULOS ADMINISTRADORA DE CONSÓRCIOS LTDA. - Em liquidação extrajudicial (CNPJ 48.699.607/0001-38), com sede em Santos (SP), Comissão composta por CEZAR LUIZ BARROZO DE FARIA (Matrícula 2.005.501-3), na função de Presidente, DILSON CARVALHO DA CUNHA FILHO (Matrícula 2.429.104-8), na função de Relator, e JOSÉ SILVÉRIO DA CUNHA GARCIA JÚNIOR (Matrícula 5.887.394-5), na função de Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-09"
 ementa: "I - designar, para proceder a Inquérito na GUARUJÁ VEÍCULOS ADMINISTRADORA DE CONSÓRCIOS LTDA. - Em liquidação extrajudicial (CNPJ 48.699.607/0001-38), com sede em Santos (SP), Comissão composta por CEZAR LUIZ BARROZO DE FARIA (Matrícula 2.005.501-3), na função de Presidente, DILSON CARVALHO DA CUNHA FILHO (Matrícula 2.429.104-8), na função de Relator, e JOSÉ SILVÉRIO DA CUNHA GARCIA JÚNIOR (Matrícula 5.887.394-5), na função de Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000417
 

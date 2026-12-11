@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31167"
+id: "bcb:comunicado:31167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31167"
 titulo: "Comunicado N° 31.167"
-data_publicacao: "2017-09-06"
+data: "2017-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da RB Capital Distribuidora de Títulos e Valores Mobiliários Limitada."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade da RB Capital Distribuidora de Títulos e Valores Mobiliários Limitada."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.167
 

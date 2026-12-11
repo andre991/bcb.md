@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37227"
+id: "bcb:comunicado:37227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37227"
 titulo: "Comunicado N° 37.227"
-data_publicacao: "2021-06-02"
+data: "2021-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da LEV Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade da LEV Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.227
 

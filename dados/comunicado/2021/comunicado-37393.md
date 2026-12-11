@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37393"
+id: "bcb:comunicado:37393"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37393"
 titulo: "Comunicado N° 37.393"
-data_publicacao: "2021-07-13"
+data: "2021-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 10, 11 e 12 de julho de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37393"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-13"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 10, 11 e 12 de julho de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37393"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.393
 

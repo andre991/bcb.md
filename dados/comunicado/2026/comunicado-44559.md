@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44559"
+id: "bcb:comunicado:44559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44559"
 titulo: "Comunicado N° 44.559"
-data_publicacao: "2026-01-19"
+data: "2026-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse de assumir a condição de controlador de distribuidora de títulos e valores mobiliários, conforme consta do pedido de autorização para alteração de controle de 13 de novembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-19"
 ementa: "Divulga nome de pessoa com interesse de assumir a condição de controlador de distribuidora de títulos e valores mobiliários, conforme consta do pedido de autorização para alteração de controle de 13 de novembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.559
 

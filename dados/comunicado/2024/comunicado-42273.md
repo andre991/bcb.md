@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42273"
+id: "bcb:comunicado:42273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42273"
 titulo: "Comunicado N° 42.273"
-data_publicacao: "2024-10-14"
+data: "2024-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 19 de agosto de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-14"
 ementa: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 19 de agosto de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.273
 

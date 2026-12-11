@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2940"
+id: "bcb:carta-circular:2940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2940"
 titulo: "Carta Circular Nº 2.940"
-data_publicacao: "2000-09-29"
+data: "2000-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a estrutura do documento Informacoes Financeiras Trimestrais - IFT."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-29"
 ementa: "Divulga a estrutura do documento Informacoes Financeiras Trimestrais - IFT."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.940
 

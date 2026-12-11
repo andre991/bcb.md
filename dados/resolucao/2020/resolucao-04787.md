@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4787"
+id: "bcb:resolucao:4787"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4787"
 titulo: "Resolução N° 4.787"
-data_publicacao: "2020-03-23"
+data: "2020-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Promove ajustes na base de cálculo do direcionamento dos recursos captados por meio de emissão de Letras de Crédito do Agronegócio (LCA), de que trata a Seção 7 do Capítulo 6 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4787"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-23"
 ementa: "Promove ajustes na base de cálculo do direcionamento dos recursos captados por meio de emissão de Letras de Crédito do Agronegócio (LCA), de que trata a Seção 7 do Capítulo 6 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4787"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.787
 

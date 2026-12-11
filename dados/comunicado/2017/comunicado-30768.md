@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30768"
+id: "bcb:comunicado:30768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30768"
 titulo: "Comunicado N° 30.768"
-data_publicacao: "2017-05-19"
+data: "2017-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Intrader Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Intrader Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.768
 

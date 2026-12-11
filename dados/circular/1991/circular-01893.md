@@ -1,15 +1,20 @@
 ---
-id: "circular-1893"
+id: "bcb:circular:1893"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1893"
 titulo: "Circular Nº 1.893"
-data_publicacao: "1991-02-04"
+data: "1991-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A POSSIBILIDADE DE TÍTULOS DE EMISSÃO DO TESOURO NACIONAL OU DO BANCO CENTRAL VIREM A INTEGRAR A CARTEIRA DOS FUNDOS DE APLICAÇÃO FINANCEIRA, INDEPENDENTEMENTE DE SUA AQUISIÇÃO EM LEILÃO PRIMÁRIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1893"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-04"
 ementa: "ESCLARECE SOBRE A POSSIBILIDADE DE TÍTULOS DE EMISSÃO DO TESOURO NACIONAL OU DO BANCO CENTRAL VIREM A INTEGRAR A CARTEIRA DOS FUNDOS DE APLICAÇÃO FINANCEIRA, INDEPENDENTEMENTE DE SUA AQUISIÇÃO EM LEILÃO PRIMÁRIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1893"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.893
 

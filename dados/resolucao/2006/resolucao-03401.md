@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3401"
+id: "bcb:resolucao:3401"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3401"
 titulo: "Resolução Nº 3.401"
-data_publicacao: "2006-09-06"
+data: "2006-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a quitação antecipada de operações de crédito e de arrendamento mercantil, a cobrança de tarifas nessas operações, bem como sobre a obrigatoriedade de fornecimento de informações cadastrais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3401"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-06"
 ementa: "Dispõe sobre a quitação antecipada de operações de crédito e de arrendamento mercantil, a cobrança de tarifas nessas operações, bem como sobre a obrigatoriedade de fornecimento de informações cadastrais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3401"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.401
 

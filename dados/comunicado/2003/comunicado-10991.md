@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10991"
+id: "bcb:comunicado:10991"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10991"
 titulo: "COMUNICADO N. 010991"
-data_publicacao: "2003-05-05"
+data: "2003-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01 e 02 de maio de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10991"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-05"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01 e 02 de maio de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10991"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010991
 

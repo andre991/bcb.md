@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18585"
+id: "bcb:comunicado:18585"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18585"
 titulo: "COMUNICADO N. 018585"
-data_publicacao: "2009-06-17"
+data: "2009-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Santander (Brasil) S.A., Banco de Pernambuco S.A. - BANDEPE, Banco Comercial e de Investimento Sudameris S.A., Santander Asset Management Distribuidora de Títulos e Valores Mobiliários Ltda., ABN AMRO Arrendamento Mercantil S.A., Real Leasing S.A. Arrendamento Mercantil, Aymoré Crédito, Financiamento e Investimento S.A., Santander Administradora de Consórcios Ltda. e Santander Brasil Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18585"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Santander (Brasil) S.A., Banco de Pernambuco S.A. - BANDEPE, Banco Comercial e de Investimento Sudameris S.A., Santander Asset Management Distribuidora de Títulos e Valores Mobiliários Ltda., ABN AMRO Arrendamento Mercantil S.A., Real Leasing S.A. Arrendamento Mercantil, Aymoré Crédito, Financiamento e Investimento S.A., Santander Administradora de Consórcios Ltda. e Santander Brasil Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18585"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018585
 

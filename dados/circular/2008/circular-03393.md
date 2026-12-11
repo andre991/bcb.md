@@ -1,15 +1,20 @@
 ---
-id: "circular-3393"
+id: "bcb:circular:3393"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3393"
 titulo: "Circular Nº 3.393"
-data_publicacao: "2008-07-03"
+data: "2008-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o controle do risco de liquidez de que trata a Resolução nº 2.804, de 2000, e estabelece procedimentos para remessa de informações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3393"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-03"
 ementa: "Dispõe sobre o controle do risco de liquidez de que trata a Resolução nº 2.804, de 2000, e estabelece procedimentos para remessa de informações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3393"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.393
 

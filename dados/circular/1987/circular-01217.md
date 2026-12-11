@@ -1,15 +1,20 @@
 ---
-id: "circular-1217"
+id: "bcb:circular:1217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1217"
 titulo: "Circular Nº 1.217"
-data_publicacao: "1987-08-13"
+data: "1987-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS DE APLICACOES DE CURTO PRAZO - PROPOE NOVOS PERCENTUAIS DE DIRECIONAMENTO DE RECURSOS, CONFORME O DISPOSTO NA RESOLUCAO 1199, DE 10/10/86 - PROPOSTA DE ALTERACAO E CONSOLIDACAO DE NORMAS - PROPOE O AUMENTO DE 60% PARA 80% DA REPRESENTATIVIDADE MINIMA DE LETRAS DO BANCO CENTRAL NAS CARTEIRAS DESSES INVESTIDORES INSTITUCIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-13"
 ementa: "FUNDOS DE APLICACOES DE CURTO PRAZO - PROPOE NOVOS PERCENTUAIS DE DIRECIONAMENTO DE RECURSOS, CONFORME O DISPOSTO NA RESOLUCAO 1199, DE 10/10/86 - PROPOSTA DE ALTERACAO E CONSOLIDACAO DE NORMAS - PROPOE O AUMENTO DE 60% PARA 80% DA REPRESENTATIVIDADE MINIMA DE LETRAS DO BANCO CENTRAL NAS CARTEIRAS DESSES INVESTIDORES INSTITUCIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.217
 

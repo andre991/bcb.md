@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4036"
+id: "bcb:resolucao:4036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4036"
 titulo: "Resolução Nº 4.036"
-data_publicacao: "2011-11-30"
+data: "2011-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta o diferimento do resultado líquido negativo decorrente de renegociação de operação de crédito anteriormente cedida."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-30"
 ementa: "Faculta o diferimento do resultado líquido negativo decorrente de renegociação de operação de crédito anteriormente cedida."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.036
 

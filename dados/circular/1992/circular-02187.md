@@ -1,15 +1,20 @@
 ---
-id: "circular-2187"
+id: "bcb:circular:2187"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2187"
 titulo: "Circular Nº 2.187"
-data_publicacao: "1992-06-11"
+data: "1992-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS ESPECIAIS PARA FINANCIAMENTO ANTECIPADO PARA AQUISIÇÃO DE INSUMOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2187"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-11"
 ementa: "ESTABELECE NORMAS ESPECIAIS PARA FINANCIAMENTO ANTECIPADO PARA AQUISIÇÃO DE INSUMOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2187"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.187
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32513"
+id: "bcb:comunicado:32513"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32513"
 titulo: "Comunicado N° 32.513"
-data_publicacao: "2018-09-04"
+data: "2018-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Dillon S.A. Distribuidora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32513"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-04"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Dillon S.A. Distribuidora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32513"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.513
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25967"
+id: "bcb:comunicado:25967"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25967"
 titulo: "Comunicado Nº 25.967"
-data_publicacao: "2014-06-05"
+data: "2014-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/07/2014."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25967"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-05"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/07/2014."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25967"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.967
 

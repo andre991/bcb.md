@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42155"
+id: "bcb:comunicado:42155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42155"
 titulo: "Comunicado N° 42.155"
-data_publicacao: "2024-09-19"
+data: "2024-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a amostra de instituições que devem enviar o documento Estatísticas Bancárias Internacionais (EBI)."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-19"
 ementa: "Divulga a amostra de instituições que devem enviar o documento Estatísticas Bancárias Internacionais (EBI)."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.155
 

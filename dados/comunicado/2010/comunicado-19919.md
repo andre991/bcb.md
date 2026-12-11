@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19919"
+id: "bcb:comunicado:19919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19919"
 titulo: "COMUNICADO N. 019919"
-data_publicacao: "2010-07-14"
+data: "2010-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco KEB do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco KEB do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019919
 

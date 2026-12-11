@@ -1,15 +1,20 @@
 ---
-id: "resolucao-321"
+id: "bcb:resolucao:321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "321"
 titulo: "Resolução Nº 321"
-data_publicacao: "1975-03-18"
+data: "1975-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas referentes à constituição, organização e funcionamento das bolsas de valores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-03-18"
 ementa: "Altera normas referentes à constituição, organização e funcionamento das bolsas de valores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 321
 

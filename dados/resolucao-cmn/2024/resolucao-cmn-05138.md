@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5138"
+id: "bcb:resolucao-cmn:5138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5138"
 titulo: "Resolução CMN N° 5.138"
-data_publicacao: "2024-05-23"
+data: "2024-05-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define os recursos para os financiamentos ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé) e define as instituições que podem operar diretamente os recursos do Fundo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-23"
 ementa: "Define os recursos para os financiamentos ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé) e define as instituições que podem operar diretamente os recursos do Fundo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.138
 

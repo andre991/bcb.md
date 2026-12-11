@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44945"
+id: "bcb:comunicado:44945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44945"
 titulo: "Comunicado N° 44.945"
-data_publicacao: "2026-03-20"
+data: "2026-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 02/04/2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-20"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 02/04/2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.945
 

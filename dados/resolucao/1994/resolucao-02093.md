@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2093"
+id: "bcb:resolucao:2093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2093"
 titulo: "Resolução Nº 2.093"
-data_publicacao: "1994-07-27"
+data: "1994-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 3º da Resolução nº 1.861, de 28.08.91, que trata do percentual de contribuição ao Fundo de Garantia dos Depósitos e Letras Imobiliárias (FGDLI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-27"
 ementa: "Altera o art. 3º da Resolução nº 1.861, de 28.08.91, que trata do percentual de contribuição ao Fundo de Garantia dos Depósitos e Letras Imobiliárias (FGDLI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.093
 

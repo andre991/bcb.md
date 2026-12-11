@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1067"
+id: "bcb:resolucao:1067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1067"
 titulo: "Resolução Nº 1.067"
-data_publicacao: "1985-12-18"
+data: "1985-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IMPORTACAO DE 240.000 TONELADAS DE SAL DE SALINA E SAL MARINHO PARA USO INDUSTRIAL. REDUCAO PARA ZERO DA ALIQUOTA DO IOF, INCIDENTE NA LIQUIDACAO DAS OPERACOES DE CAMBIO EM PAGAMENTO DAS IMPORTACOES DE SAL, AMPARADAS POR GUIAS DE IMPORTACOES EMITIDAS PELA CACEX E PARA DESEMBARACO DA MERCADORIA EM PORTOS BRASILEIROS ATE 31/07/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-18"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IMPORTACAO DE 240.000 TONELADAS DE SAL DE SALINA E SAL MARINHO PARA USO INDUSTRIAL. REDUCAO PARA ZERO DA ALIQUOTA DO IOF, INCIDENTE NA LIQUIDACAO DAS OPERACOES DE CAMBIO EM PAGAMENTO DAS IMPORTACOES DE SAL, AMPARADAS POR GUIAS DE IMPORTACOES EMITIDAS PELA CACEX E PARA DESEMBARACO DA MERCADORIA EM PORTOS BRASILEIROS ATE 31/07/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.067
 

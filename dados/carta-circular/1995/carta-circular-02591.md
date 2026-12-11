@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2591"
+id: "bcb:carta-circular:2591"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2591"
 titulo: "Carta Circular Nº 2.591"
-data_publicacao: "1995-10-25"
+data: "1995-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece que os financiamentos de crédito rural de investimento, contratados com recursos das Operações Oficiais de Crédito, tem como custo básico a Taxa de Juros de Longo Prazo (TJLP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2591"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-25"
 ementa: "Esclarece que os financiamentos de crédito rural de investimento, contratados com recursos das Operações Oficiais de Crédito, tem como custo básico a Taxa de Juros de Longo Prazo (TJLP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2591"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.591
 

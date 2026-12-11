@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20311"
+id: "bcb:comunicado:20311"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20311"
 titulo: "COMUNICADO N. 020311"
-data_publicacao: "2010-11-16"
+data: "2010-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgão estatutário de instituição financeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20311"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-16"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgão estatutário de instituição financeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20311"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020311
 

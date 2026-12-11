@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1772"
+id: "bcb:resolucao:1772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1772"
 titulo: "Resolução Nº 1.772"
-data_publicacao: "1990-11-28"
+data: "1990-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE QUE OS RECURSOS DO FUNDHAB PASSAM A SER DESTINADOS EXCLUSIVAMENTE PARA O FCVS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-28"
 ementa: "ESTABELECE QUE OS RECURSOS DO FUNDHAB PASSAM A SER DESTINADOS EXCLUSIVAMENTE PARA O FCVS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.772
 

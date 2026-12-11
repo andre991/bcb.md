@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3965"
+id: "bcb:resolucao:3965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3965"
 titulo: "Resolução Nº 3.965"
-data_publicacao: "2011-03-31"
+data: "2011-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 2.524, de 30 de julho de 1998, que estabelece normas para declaração de porte e de transporte de moeda nacional e estrangeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-31"
 ementa: "Altera a Resolução nº 2.524, de 30 de julho de 1998, que estabelece normas para declaração de porte e de transporte de moeda nacional e estrangeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.965
 

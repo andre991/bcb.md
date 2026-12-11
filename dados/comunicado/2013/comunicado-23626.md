@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23626"
+id: "bcb:comunicado:23626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23626"
 titulo: "Comunicado Nº 23.626"
-data_publicacao: "2013-03-20"
+data: "2013-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a estrutura administrativa do Departamento de Supervisão de Conduta (Decon)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-20"
 ementa: "Divulga a estrutura administrativa do Departamento de Supervisão de Conduta (Decon)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.626
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4585"
+id: "bcb:resolucao:4585"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4585"
 titulo: "Resolução N° 4.585"
-data_publicacao: "2017-06-29"
+data: "2017-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Define procedimentos de salvaguarda às instituições financeiras para fins das renegociações contratuais a serem firmadas ao amparo do art. 2º da Lei Complementar nº 156, de 28 de dezembro de 2016, e das Resoluções ns. 4.556, de 23 e fevereiro de 2017, e 4.566, de 27 de abril de 2017."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4585"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-29"
 ementa: "Define procedimentos de salvaguarda às instituições financeiras para fins das renegociações contratuais a serem firmadas ao amparo do art. 2º da Lei Complementar nº 156, de 28 de dezembro de 2016, e das Resoluções ns. 4.556, de 23 e fevereiro de 2017, e 4.566, de 27 de abril de 2017."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4585"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.585
 

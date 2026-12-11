@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-76"
+id: "bcb:ato-de-diretor:76"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "76"
 titulo: "ATO-DE-DIRETOR N. 000076"
-data_publicacao: "1997-12-10"
+data: "1997-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa ATIVACAO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC N. 96.172.069/0001-71), em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=76"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-10"
 ementa: "arquivar o INQUERITO a que procedeu na empresa ATIVACAO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC N. 96.172.069/0001-71), em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=76"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000076
 

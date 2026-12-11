@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6613"
+id: "bcb:comunicado:6613"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6613"
 titulo: "COMUNICADO N. 006613"
-data_publicacao: "1999-02-23"
+data: "1999-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores solicitacao de autoridade judiciaria referente a ex- administradores do Banco de Desenvolvimento do Parana S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6613"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-02-23"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores solicitacao de autoridade judiciaria referente a ex- administradores do Banco de Desenvolvimento do Parana S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6613"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006613
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-671"
+id: "bcb:ato-do-presidente:671"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "671"
 titulo: "ATO-PRESI N. 000671"
-data_publicacao: "1997-05-07"
+data: "1997-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. MAURICIO FERNANDO MACHADO SCHUMANN das funcoes de liquidante das empresas BANCO DO PROGRESSO S.A. (CGC nc 22.531.842/0001-02) e LEASING PROGRESSO S.A. - ARRENDA- MENTO MERCANTIL (CGC nc 42.507.152/0001-25), ambas em liquidacao ex- trajudicial, com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=671"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-07"
 ementa: "I - dispensar o Sr. MAURICIO FERNANDO MACHADO SCHUMANN das funcoes de liquidante das empresas BANCO DO PROGRESSO S.A. (CGC nc 22.531.842/0001-02) e LEASING PROGRESSO S.A. - ARRENDA- MENTO MERCANTIL (CGC nc 42.507.152/0001-25), ambas em liquidacao ex- trajudicial, com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=671"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000671
 

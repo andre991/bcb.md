@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6460"
+id: "bcb:comunicado:6460"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6460"
 titulo: "COMUNICADO N. 006460"
-data_publicacao: "1998-11-11"
+data: "1998-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de Assis- tencia do Banco Central (TBAN) a partir de 12.11.1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6460"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-11"
 ementa: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de Assis- tencia do Banco Central (TBAN) a partir de 12.11.1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6460"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006460
 

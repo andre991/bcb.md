@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42786"
+id: "bcb:comunicado:42786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42786"
 titulo: "Comunicado N° 42.786"
-data_publicacao: "2025-02-03"
+data: "2025-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-03"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.786
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2894"
+id: "bcb:circular:2894"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2894"
 titulo: "Circular Nº 2.894"
-data_publicacao: "1999-05-27"
+data: "1999-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para o cálculo do limite de exposição em ouro e em ativos e passivos referenciados em variação cambial, em bases consolidadas, de que trata a Resolução nº 2.606, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2894"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-27"
 ementa: "Estabelece procedimentos para o cálculo do limite de exposição em ouro e em ativos e passivos referenciados em variação cambial, em bases consolidadas, de que trata a Resolução nº 2.606, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2894"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.894
 

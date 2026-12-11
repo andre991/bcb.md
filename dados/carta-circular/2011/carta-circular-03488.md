@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3488"
+id: "bcb:carta-circular:3488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3488"
 titulo: "Carta Circular Nº 3.488"
-data_publicacao: "2011-02-17"
+data: "2011-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta-Circular nº 3.463, de 2010, relativamente ao prazo para descontinuar a remessa do documento 2211 - Dados Agregados Diários de Operações de Crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-17"
 ementa: "Altera a Carta-Circular nº 3.463, de 2010, relativamente ao prazo para descontinuar a remessa do documento 2211 - Dados Agregados Diários de Operações de Crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.488
 

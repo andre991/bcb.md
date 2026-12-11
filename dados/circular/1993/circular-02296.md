@@ -1,15 +1,20 @@
 ---
-id: "circular-2296"
+id: "bcb:circular:2296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2296"
 titulo: "Circular Nº 2.296"
-data_publicacao: "1993-03-30"
+data: "1993-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. DISCIPLINA O PAGAMENTO DE JUROS NAS IMPORTAÇÕES FINANCIADAS A PRAZO DE ATÉ 360 (TREZENTOS E SESSENTA) DIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-30"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. DISCIPLINA O PAGAMENTO DE JUROS NAS IMPORTAÇÕES FINANCIADAS A PRAZO DE ATÉ 360 (TREZENTOS E SESSENTA) DIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.296
 

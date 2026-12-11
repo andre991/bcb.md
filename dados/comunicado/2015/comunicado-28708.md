@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28708"
+id: "bcb:comunicado:28708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28708"
 titulo: "Comunicado N° 28.708"
-data_publicacao: "2015-11-10"
+data: "2015-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-10"
 ementa: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.708
 

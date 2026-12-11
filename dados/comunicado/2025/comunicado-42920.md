@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42920"
+id: "bcb:comunicado:42920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42920"
 titulo: "Comunicado N° 42.920"
-data_publicacao: "2025-03-10"
+data: "2025-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 1/4/2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-10"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 1/4/2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.920
 

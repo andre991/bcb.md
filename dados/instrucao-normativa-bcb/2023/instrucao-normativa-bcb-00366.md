@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-366"
+id: "bcb:instrucao-normativa-bcb:366"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "366"
 titulo: "Instrução Normativa BCB N° 366"
-data_publicacao: "2023-03-28"
+data: "2023-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o calendário para os pontos de controle do processo de publicação em produção da versão 1.0.0 (ou posterior) das APIs de dados do cliente de Câmbio, Investimentos e Credenciamento, e das APIs Consentimentos e Resources do Open Finance."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=366"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-28"
 ementa: "Divulga o calendário para os pontos de controle do processo de publicação em produção da versão 1.0.0 (ou posterior) das APIs de dados do cliente de Câmbio, Investimentos e Credenciamento, e das APIs Consentimentos e Resources do Open Finance."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=366"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 366
 

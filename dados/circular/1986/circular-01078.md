@@ -1,15 +1,20 @@
 ---
-id: "circular-1078"
+id: "bcb:circular:1078"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1078"
 titulo: "Circular Nº 1.078"
-data_publicacao: "1986-10-16"
+data: "1986-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a realização de operações compromissadas que tenham por objeto títulos não registrados no Sistema Especial de Liquidação e de Custódia (SELIC) ou na Central de Custódia e de Liquidação Financeira de Títulos (CETIP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1078"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-16"
 ementa: "Autoriza a realização de operações compromissadas que tenham por objeto títulos não registrados no Sistema Especial de Liquidação e de Custódia (SELIC) ou na Central de Custódia e de Liquidação Financeira de Títulos (CETIP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1078"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.078
 

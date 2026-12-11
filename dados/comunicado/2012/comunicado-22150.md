@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22150"
+id: "bcb:comunicado:22150"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22150"
 titulo: "Comunicado Nº 22.150"
-data_publicacao: "2012-03-21"
+data: "2012-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão do Oeste - Sicredi Oeste PR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22150"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão do Oeste - Sicredi Oeste PR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22150"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.150
 

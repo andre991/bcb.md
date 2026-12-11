@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6567"
+id: "bcb:comunicado:6567"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6567"
 titulo: "COMUNICADO N. 006567"
-data_publicacao: "1999-01-18"
+data: "1999-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de Assistencia do Banco Central (TBAN) a partir de 19.01.1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6567"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-18"
 ementa: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de Assistencia do Banco Central (TBAN) a partir de 19.01.1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6567"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006567
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-482"
+id: "bcb:resolucao:482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "482"
 titulo: "Resolução Nº 482"
-data_publicacao: "1978-06-20"
+data: "1978-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE INTEGRACAO SOCIAL (PIS) - REVISAO DA BASE DE CALCULO DAS CONTRIBUICOES DAS EMPRESAS DE PRESTACAO DE SERVICOS (SERAO CALCULADAS SOBRE A RECEITA BRUTA)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-06-20"
 ementa: "PROGRAMA DE INTEGRACAO SOCIAL (PIS) - REVISAO DA BASE DE CALCULO DAS CONTRIBUICOES DAS EMPRESAS DE PRESTACAO DE SERVICOS (SERAO CALCULADAS SOBRE A RECEITA BRUTA)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 482
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-615"
+id: "bcb:resolucao:615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "615"
 titulo: "Resolução Nº 615"
-data_publicacao: "1980-05-08"
+data: "1980-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "ADMINISTRACAO DO MEIO CIRCULANTE - REFORMULACAO DA FAMILIA DE CEDULAS E MOEDAS - PERDA DO PODER LIBERATORIO DAS MOEDAS DE CR$0,01 (UM CENTAVO), CR$0,02 (DOIS CENTAVOS) E CR$0,05 (CINCO CENTAVOS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-08"
 ementa: "ADMINISTRACAO DO MEIO CIRCULANTE - REFORMULACAO DA FAMILIA DE CEDULAS E MOEDAS - PERDA DO PODER LIBERATORIO DAS MOEDAS DE CR$0,01 (UM CENTAVO), CR$0,02 (DOIS CENTAVOS) E CR$0,05 (CINCO CENTAVOS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 615
 

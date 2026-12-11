@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5786"
+id: "bcb:comunicado:5786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5786"
 titulo: "COMUNICADO N. 005786"
-data_publicacao: "1997-09-03"
+data: "1997-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO DO ESTADO DO AMAPA S.A., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-03"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO DO ESTADO DO AMAPA S.A., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005786
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2367"
+id: "bcb:circular:2367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2367"
 titulo: "Circular Nº 2.367"
-data_publicacao: "1993-09-23"
+data: "1993-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Institui e regulamenta o Sistema de Registro de Operações de Crédito com o Setor Público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-23"
 ementa: "Institui e regulamenta o Sistema de Registro de Operações de Crédito com o Setor Público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.367
 

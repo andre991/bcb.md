@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25259"
+id: "bcb:comunicado:25259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25259"
 titulo: "Comunicado Nº 25.259"
-data_publicacao: "2014-02-11"
+data: "2014-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Educação do Norte, Noroeste Fluminense e Região dos Lagos - Sicoob Cred Rio Norte, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-11"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Educação do Norte, Noroeste Fluminense e Região dos Lagos - Sicoob Cred Rio Norte, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.259
 

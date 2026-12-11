@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-221"
+id: "bcb:ato-do-presidente:221"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "221"
 titulo: "ATO-PRESI N. 000221"
-data_publicacao: "1995-02-20"
+data: "1995-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO no BANCO DO ESTADO DE MATO GROSSO S.A., com sede em Cuiaba (MT), ora sob regime de administracao especial temporaria, a comissao composta pelo Sr. JANUNCIO AZEVEDO (matricula n. 4.624.930-3), na funcao de Presidente, e pelos Srs. MURILO CARVALHO DE SOUZA (matricula n. 7.289.444-X) e CARLOS TAKESHI YONEZAWA (matricula n. 1.897.562-3), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=221"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-20"
 ementa: "nomear, para proceder a INQUERITO no BANCO DO ESTADO DE MATO GROSSO S.A., com sede em Cuiaba (MT), ora sob regime de administracao especial temporaria, a comissao composta pelo Sr. JANUNCIO AZEVEDO (matricula n. 4.624.930-3), na funcao de Presidente, e pelos Srs. MURILO CARVALHO DE SOUZA (matricula n. 7.289.444-X) e CARLOS TAKESHI YONEZAWA (matricula n. 1.897.562-3), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=221"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000221
 

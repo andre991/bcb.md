@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5029"
+id: "bcb:comunicado:5029"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5029"
 titulo: "COMUNICADO N. 005029"
-data_publicacao: "1996-03-04"
+data: "1996-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite para as Instituicoes Fi- nanceiras e Bolsas de Valores soli- citacao do interventor da AEROS so- bre indisponibilidade de bens."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5029"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-04"
 ementa: "Transmite para as Instituicoes Fi- nanceiras e Bolsas de Valores soli- citacao do interventor da AEROS so- bre indisponibilidade de bens."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5029"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005029
 

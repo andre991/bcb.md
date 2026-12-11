@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32971"
+id: "bcb:comunicado:32971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32971"
 titulo: "Comunicado N° 32.971"
-data_publicacao: "2019-01-02"
+data: "2019-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 29, 30 e 31 de dezembro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-01-02"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 29, 30 e 31 de dezembro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.971
 

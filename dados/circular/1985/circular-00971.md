@@ -1,15 +1,20 @@
 ---
-id: "circular-971"
+id: "bcb:circular:971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "971"
 titulo: "Circular Nº 971"
-data_publicacao: "1985-11-26"
+data: "1985-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Ressalta a necessidade de se examinar os pedidos de prorrogação de dívidas pleiteados pelos cotonicultores dos municípios de Andradina, Dracena e Tupi Paulista, no Estado de São Paulo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-11-26"
 ementa: "Ressalta a necessidade de se examinar os pedidos de prorrogação de dívidas pleiteados pelos cotonicultores dos municípios de Andradina, Dracena e Tupi Paulista, no Estado de São Paulo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 971
 

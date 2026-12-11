@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41358"
+id: "bcb:comunicado:41358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41358"
 titulo: "Comunicado N° 41.358"
-data_publicacao: "2024-03-13"
+data: "2024-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 12 de março de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-13"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 12 de março de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.358
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2038"
+id: "bcb:circular:2038"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2038"
 titulo: "Circular Nº 2.038"
-data_publicacao: "1991-09-12"
+data: "1991-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A MUDANCA DE DOMICILIO BANCARIO DE SALDOS EM CRUZADOS NOVOS - ADMITE A TRANSFERENCIA DA TOTALIDADE DOS RECURSOS EM CRUZADOS NOVOS ENTRE CONTAS DO MESMO TITULAR EM INSTITUICOES FINANCEIRAS DISTINTAS - ALTERA O ARTIGO 2 DA CIRCULAR 2005, DE 08/08/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2038"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-12"
 ementa: "DISPOE SOBRE A MUDANCA DE DOMICILIO BANCARIO DE SALDOS EM CRUZADOS NOVOS - ADMITE A TRANSFERENCIA DA TOTALIDADE DOS RECURSOS EM CRUZADOS NOVOS ENTRE CONTAS DO MESMO TITULAR EM INSTITUICOES FINANCEIRAS DISTINTAS - ALTERA O ARTIGO 2 DA CIRCULAR 2005, DE 08/08/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2038"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.038
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-449"
+id: "bcb:circular:449"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "449"
 titulo: "Circular Nº 449"
-data_publicacao: "1979-08-09"
+data: "1979-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "INCLUSAO DO BAFISUD - BANCO FINANCIERO SUDAMERICANO NO SISTEMA DE ARRECADACAO DE CONTRIBUICOES PARA O FGTS - FUNDO DE GARANTIA POR TEMPO DE SERVICO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=449"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-08-09"
 ementa: "INCLUSAO DO BAFISUD - BANCO FINANCIERO SUDAMERICANO NO SISTEMA DE ARRECADACAO DE CONTRIBUICOES PARA O FGTS - FUNDO DE GARANTIA POR TEMPO DE SERVICO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=449"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 449
 

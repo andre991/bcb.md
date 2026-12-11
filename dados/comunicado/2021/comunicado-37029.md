@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37029"
+id: "bcb:comunicado:37029"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37029"
 titulo: "Comunicado N° 37.029"
-data_publicacao: "2021-04-16"
+data: "2021-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37029"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-16"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37029"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.029
 

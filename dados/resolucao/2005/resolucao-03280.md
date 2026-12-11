@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3280"
+id: "bcb:resolucao:3280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3280"
 titulo: "Resolução Nº 3.280"
-data_publicacao: "2005-04-29"
+data: "2005-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o direcionamento de recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-29"
 ementa: "Altera o direcionamento de recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.280
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8479"
+id: "bcb:comunicado:8479"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8479"
 titulo: "COMUNICADO N. 008479"
-data_publicacao: "2001-05-25"
+data: "2001-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Inter American Express S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8479"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-25"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Inter American Express S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8479"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008479
 

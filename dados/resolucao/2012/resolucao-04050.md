@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4050"
+id: "bcb:resolucao:4050"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4050"
 titulo: "Resolução Nº 4.050"
-data_publicacao: "2012-01-26"
+data: "2012-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o cumprimento do direcionamento de depósitos à vista captados pelas instituições financeiras de que trata a Resolução nº 4.000, de 25 de agosto de 2011, com operações de crédito para aquisição de bens e serviços de tecnologia assistiva destinados a pessoas com deficiência, bem como sobre as condições para a contratação dos financiamentos passíveis de subvenção econômica de que trata a Lei nº 12.613, de 18 de abril de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4050"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-26"
 ementa: "Dispõe sobre o cumprimento do direcionamento de depósitos à vista captados pelas instituições financeiras de que trata a Resolução nº 4.000, de 25 de agosto de 2011, com operações de crédito para aquisição de bens e serviços de tecnologia assistiva destinados a pessoas com deficiência, bem como sobre as condições para a contratação dos financiamentos passíveis de subvenção econômica de que trata a Lei nº 12.613, de 18 de abril de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4050"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.050
 

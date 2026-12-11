@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7198"
+id: "bcb:comunicado:7198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7198"
 titulo: "COMUNICADO N. 007198"
-data_publicacao: "2000-01-04"
+data: "2000-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de administracao no Banco Republic National Bank of New York (Brasil) S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-04"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de administracao no Banco Republic National Bank of New York (Brasil) S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007198
 

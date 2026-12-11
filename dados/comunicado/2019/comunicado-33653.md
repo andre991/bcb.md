@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33653"
+id: "bcb:comunicado:33653"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33653"
 titulo: "Comunicado N° 33.653"
-data_publicacao: "2019-05-31"
+data: "2019-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito de que trata o Requerimento de Criação de CPI nº 2, de 2019, da Câmara do Deputados (CPI do BNDES)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33653"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-31"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito de que trata o Requerimento de Criação de CPI nº 2, de 2019, da Câmara do Deputados (CPI do BNDES)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33653"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.653
 

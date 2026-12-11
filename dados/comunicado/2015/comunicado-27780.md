@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27780"
+id: "bcb:comunicado:27780"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27780"
 titulo: "Comunicado Nº 27.780"
-data_publicacao: "2015-05-05"
+data: "2015-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito e Investimento de Livre Admissão do Centro Sul do Paraná - Sicredi Centro Sul PR/SC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27780"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito e Investimento de Livre Admissão do Centro Sul do Paraná - Sicredi Centro Sul PR/SC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27780"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.780
 

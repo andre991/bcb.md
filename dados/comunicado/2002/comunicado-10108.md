@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10108"
+id: "bcb:comunicado:10108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10108"
 titulo: "COMUNICADO N. 010108"
-data_publicacao: "2002-09-19"
+data: "2002-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RESULTADO DO LEILÃO DE VENDA CONJUGADO COM LEILÃO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCÁRIO DE CÂMBIO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-19"
 ementa: "DIVULGA RESULTADO DO LEILÃO DE VENDA CONJUGADO COM LEILÃO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCÁRIO DE CÂMBIO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010108
 

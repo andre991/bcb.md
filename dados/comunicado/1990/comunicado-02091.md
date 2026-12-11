@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2091"
+id: "bcb:comunicado:2091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2091"
 titulo: "COMUNICADO N. 002091"
-data_publicacao: "1990-05-02"
+data: "1990-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A APLICACAO DO CONTIDO NAS CIRCULARES N.S 1.663 E 1.687/90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-02"
 ementa: "ESCLARECE SOBRE A APLICACAO DO CONTIDO NAS CIRCULARES N.S 1.663 E 1.687/90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002091
 

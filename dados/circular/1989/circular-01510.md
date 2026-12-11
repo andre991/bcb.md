@@ -1,15 +1,20 @@
 ---
-id: "circular-1510"
+id: "bcb:circular:1510"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1510"
 titulo: "Circular Nº 1.510"
-data_publicacao: "1989-07-12"
+data: "1989-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "OPERAÇÕES ATIVAS E DEPÓSITOS INTERFINANCEIROS DAS INSTITUIÇÕES FINANCEIRAS PRAZOS MÍNIMOS ATUALIZAÇÃO MONETÁRIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1510"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-12"
 ementa: "OPERAÇÕES ATIVAS E DEPÓSITOS INTERFINANCEIROS DAS INSTITUIÇÕES FINANCEIRAS PRAZOS MÍNIMOS ATUALIZAÇÃO MONETÁRIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1510"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.510
 

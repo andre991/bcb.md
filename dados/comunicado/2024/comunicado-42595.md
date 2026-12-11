@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42595"
+id: "bcb:comunicado:42595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42595"
 titulo: "Comunicado N° 42.595"
-data_publicacao: "2024-12-20"
+data: "2024-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-20"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.595
 

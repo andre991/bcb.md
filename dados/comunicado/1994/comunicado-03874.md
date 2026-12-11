@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3874"
+id: "bcb:comunicado:3874"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3874"
 titulo: "COMUNICADO N. 003874"
-data_publicacao: "1994-05-05"
+data: "1994-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Instituicoes Financeiras. Administrado- ras de Consorcios e demais entidades autorizadas a funcionar pelo Banco Cen- tral - Instrucao e Exame de Processos. --------------------------------------"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3874"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-05"
 ementa: "Instituicoes Financeiras. Administrado- ras de Consorcios e demais entidades autorizadas a funcionar pelo Banco Cen- tral - Instrucao e Exame de Processos. --------------------------------------"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3874"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003874
 

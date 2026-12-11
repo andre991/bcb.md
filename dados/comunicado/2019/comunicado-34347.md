@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34347"
+id: "bcb:comunicado:34347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34347"
 titulo: "Comunicado N° 34.347"
-data_publicacao: "2019-10-02"
+data: "2019-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-02"
 ementa: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.347
 

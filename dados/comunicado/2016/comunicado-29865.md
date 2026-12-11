@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29865"
+id: "bcb:comunicado:29865"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29865"
 titulo: "Comunicado N° 29.865"
-data_publicacao: "2016-08-26"
+data: "2016-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras esclarecimento sobre a modalidade de seguro rural que será considerada equivalente ao enquadramento no Proagro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29865"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-26"
 ementa: "Comunica às instituições financeiras esclarecimento sobre a modalidade de seguro rural que será considerada equivalente ao enquadramento no Proagro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29865"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.865
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8712"
+id: "bcb:comunicado:8712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8712"
 titulo: "COMUNICADO N. 008712"
-data_publicacao: "2001-08-02"
+data: "2001-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da li- quidacao extrajudicial da Uniao Empre- endimentos e Administracao S/C Ltda., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-02"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da li- quidacao extrajudicial da Uniao Empre- endimentos e Administracao S/C Ltda., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008712
 

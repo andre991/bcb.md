@@ -1,15 +1,20 @@
 ---
-id: "circular-1271"
+id: "bcb:circular:1271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1271"
 titulo: "Circular Nº 1.271"
-data_publicacao: "1987-12-29"
+data: "1987-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "OTN - DIVULGACAO DO VALOR NOMINAL MENSAL - ITEN V DA RESOLUCAO 1338, DE 15/06/87 - PROPOE QUE SEJA DIVULGADO O COEFICIENTE DA ATUALIZACAO E O VALOR NOMINAL DA OTN PARA O MES DE JANEIRO DE 1988."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-29"
 ementa: "OTN - DIVULGACAO DO VALOR NOMINAL MENSAL - ITEN V DA RESOLUCAO 1338, DE 15/06/87 - PROPOE QUE SEJA DIVULGADO O COEFICIENTE DA ATUALIZACAO E O VALOR NOMINAL DA OTN PARA O MES DE JANEIRO DE 1988."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.271
 

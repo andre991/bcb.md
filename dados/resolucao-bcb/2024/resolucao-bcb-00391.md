@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-391"
+id: "bcb:resolucao-bcb:391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "391"
 titulo: "Resolução BCB N° 391"
-data_publicacao: "2024-06-12"
+data: "2024-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 178, de 19 de janeiro de 2022, que dispõe sobre os critérios contábeis aplicáveis às operações de arrendamento mercantil contratadas pelas administradoras de consórcio e pelas instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-12"
 ementa: "Altera a Resolução BCB nº 178, de 19 de janeiro de 2022, que dispõe sobre os critérios contábeis aplicáveis às operações de arrendamento mercantil contratadas pelas administradoras de consórcio e pelas instituições de pagamento autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 391
 

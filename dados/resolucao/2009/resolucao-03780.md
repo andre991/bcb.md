@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3780"
+id: "bcb:resolucao:3780"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3780"
 titulo: "Resolução Nº 3.780"
-data_publicacao: "2009-08-26"
+data: "2009-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 9º-P da Resolução nº 2.827, de 30 de março de 2001, com redação dada pela Resolução nº 3.770, de 3 de agosto de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3780"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-26"
 ementa: "Altera o art. 9º-P da Resolução nº 2.827, de 30 de março de 2001, com redação dada pela Resolução nº 3.770, de 3 de agosto de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3780"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.780
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40765"
+id: "bcb:comunicado:40765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40765"
 titulo: "Comunicado N° 40.765"
-data_publicacao: "2023-10-06"
+data: "2023-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 5.07 do Catálogo de Serviços do SFN e alteração do Dicionário de Domínios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-06"
 ementa: "Comunica atualização na versão 5.07 do Catálogo de Serviços do SFN e alteração do Dicionário de Domínios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.765
 

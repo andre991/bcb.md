@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9632"
+id: "bcb:comunicado:9632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9632"
 titulo: "COMUNICADO N. 009632"
-data_publicacao: "2002-06-17"
+data: "2002-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RESULTADO DE LEILAO DE VENDA CONJUGADO COM LEILAO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCARIO DE CAMBIO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-17"
 ementa: "DIVULGA RESULTADO DE LEILAO DE VENDA CONJUGADO COM LEILAO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCARIO DE CAMBIO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009632
 

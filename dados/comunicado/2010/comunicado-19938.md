@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19938"
+id: "bcb:comunicado:19938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19938"
 titulo: "COMUNICADO N. 019938"
-data_publicacao: "2010-07-21"
+data: "2010-07-21"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-21"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019938
 

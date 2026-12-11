@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-232"
+id: "bcb:ato-do-presidente:232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "232"
 titulo: "ATO-PRESI N. 000232"
-data_publicacao: "1995-03-02"
+data: "1995-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO no BANCO COMERCIAL BANCESA S.A., com sede em Fortaleza (CE), ora sob regime de liquidacao extrajudicial, a comissao composta pelo Sr. CARLOS HENRIQUE PIRES RIBEIRO (matricula n. 1.832.840-7), na funcao de Presidente e pelos Srs. FAUSTO FAUSTINO DO AMARAL NETO (matricula n. 3.174.420-6), JANKIEL GONCZAROWSKA FILHO (matricula n. 4.622.938-8) e Sr. ANGELA MARIA DIOGO GURGEL (matricula n. 0.751.535-9), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-02"
 ementa: "nomear, para proceder a INQUERITO no BANCO COMERCIAL BANCESA S.A., com sede em Fortaleza (CE), ora sob regime de liquidacao extrajudicial, a comissao composta pelo Sr. CARLOS HENRIQUE PIRES RIBEIRO (matricula n. 1.832.840-7), na funcao de Presidente e pelos Srs. FAUSTO FAUSTINO DO AMARAL NETO (matricula n. 3.174.420-6), JANKIEL GONCZAROWSKA FILHO (matricula n. 4.622.938-8) e Sr. ANGELA MARIA DIOGO GURGEL (matricula n. 0.751.535-9), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000232
 

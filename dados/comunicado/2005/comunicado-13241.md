@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13241"
+id: "bcb:comunicado:13241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13241"
 titulo: "COMUNICADO N. 013241"
-data_publicacao: "2005-04-15"
+data: "2005-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publica- ção do Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasilei- ro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-15"
 ementa: "Comunica a alteração e a publica- ção do Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasilei- ro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013241
 

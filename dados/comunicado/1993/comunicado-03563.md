@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3563"
+id: "bcb:comunicado:3563"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3563"
 titulo: "COMUNICADO N. 003563"
-data_publicacao: "1993-10-26"
+data: "1993-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Lancamento em circulacao da cedula de cinco mil cruzeiros reais"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3563"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-26"
 ementa: "Lancamento em circulacao da cedula de cinco mil cruzeiros reais"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3563"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003563
 

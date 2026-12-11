@@ -1,15 +1,20 @@
 ---
-id: "resolucao-531"
+id: "bcb:resolucao:531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "531"
 titulo: "Resolução Nº 531"
-data_publicacao: "1979-04-18"
+data: "1979-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "CAPTACAO DE RECURSOS ATRAVES DE DEPOSITOS A PRAZO E LETRAS DE CAMBIO - ALTERACAO DA SISTEMATICA DE INFORMACOES PELOS BANCOS COMERCIAIS, DE DESENVOLVIMENTO E DE INVESTIMENTO, DE DEPOSITOS A PRAZO, E PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO, POR INTERMEDIO DE LETRAS DE CAMBIO DE SEU ACEITE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-04-18"
 ementa: "CAPTACAO DE RECURSOS ATRAVES DE DEPOSITOS A PRAZO E LETRAS DE CAMBIO - ALTERACAO DA SISTEMATICA DE INFORMACOES PELOS BANCOS COMERCIAIS, DE DESENVOLVIMENTO E DE INVESTIMENTO, DE DEPOSITOS A PRAZO, E PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO, POR INTERMEDIO DE LETRAS DE CAMBIO DE SEU ACEITE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 531
 

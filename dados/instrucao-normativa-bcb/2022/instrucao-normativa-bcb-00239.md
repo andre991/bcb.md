@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-239"
+id: "bcb:instrucao-normativa-bcb:239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "239"
 titulo: "Instrução Normativa BCB N° 239"
-data_publicacao: "2022-03-03"
+data: "2022-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o leiaute do documento Relatório de Pilar 3, de que tratam a Resolução BCB nº 54, de 16 de dezembro de 2020 e a Carta Circular nº 3.936, de 26 de fevereiro de 2019."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-03"
 ementa: "Altera o leiaute do documento Relatório de Pilar 3, de que tratam a Resolução BCB nº 54, de 16 de dezembro de 2020 e a Carta Circular nº 3.936, de 26 de fevereiro de 2019."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 239
 

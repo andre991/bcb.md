@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1599"
+id: "bcb:resolucao:1599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1599"
 titulo: "Resolução Nº 1.599"
-data_publicacao: "1989-04-03"
+data: "1989-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTOS PARA ESTOCAGEM DE TRIGO E TRITICALE AO AMPARO DOS RECURSOS OBRIGATORIOS (MCR 18)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-04-03"
 ementa: "FINANCIAMENTOS PARA ESTOCAGEM DE TRIGO E TRITICALE AO AMPARO DOS RECURSOS OBRIGATORIOS (MCR 18)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.599
 

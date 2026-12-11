@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15633"
+id: "bcb:comunicado:15633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15633"
 titulo: "COMUNICADO N. 015633"
-data_publicacao: "2007-04-27"
+data: "2007-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-27"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015633
 

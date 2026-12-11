@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2296"
+id: "bcb:comunicado:2296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2296"
 titulo: "COMUNICADO N. 002296"
-data_publicacao: "1991-02-02"
+data: "1991-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DE DEFLACAO DIARIOS APLICAVEIS AS OBRIGACOES E AOS TITULOS COM VENCIMENTO NO MES DE FEVEREIRO/91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-02"
 ementa: "DIVULGA OS FATORES DE DEFLACAO DIARIOS APLICAVEIS AS OBRIGACOES E AOS TITULOS COM VENCIMENTO NO MES DE FEVEREIRO/91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002296
 

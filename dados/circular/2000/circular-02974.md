@@ -1,15 +1,20 @@
 ---
-id: "circular-2974"
+id: "bcb:circular:2974"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2974"
 titulo: "Circular Nº 2.974"
-data_publicacao: "2000-03-24"
+data: "2000-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relativamente a ajustes na provisão para operações de crédito, para operações contratadas até 31 de dezembro de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2974"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-24"
 ementa: "Estabelece procedimentos relativamente a ajustes na provisão para operações de crédito, para operações contratadas até 31 de dezembro de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2974"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.974
 

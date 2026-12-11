@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21850"
+id: "bcb:comunicado:21850"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21850"
 titulo: "COMUNICADO N. 021850"
-data_publicacao: "2011-12-29"
+data: "2011-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Ponta Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21850"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-29"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Ponta Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21850"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021850
 

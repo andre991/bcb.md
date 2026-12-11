@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16922"
+id: "bcb:comunicado:16922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16922"
 titulo: "COMUNICADO N. 016922"
-data_publicacao: "2008-05-20"
+data: "2008-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo da Aliança dos Médicos de Marília - SICREDI Marília em transformação para cooperativa de crédito de empresários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-20"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo da Aliança dos Médicos de Marília - SICREDI Marília em transformação para cooperativa de crédito de empresários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016922
 

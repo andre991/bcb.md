@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6736"
+id: "bcb:comunicado:6736"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6736"
 titulo: "COMUNICADO N. 006736"
-data_publicacao: "1999-05-11"
+data: "1999-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 08, 09 e 10 de maio de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6736"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-11"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 08, 09 e 10 de maio de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6736"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006736
 

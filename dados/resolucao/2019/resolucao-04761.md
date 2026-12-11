@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4761"
+id: "bcb:resolucao:4761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4761"
 titulo: "Resolução N° 4.761"
-data_publicacao: "2019-11-27"
+data: "2019-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Anexo II da Resolução nº 4.373, de 29 de setembro de 2014, que dispõe sobre aplicações de investidor não residente no Brasil nos mercados financeiro e de capitais no País e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-27"
 ementa: "Altera o Anexo II da Resolução nº 4.373, de 29 de setembro de 2014, que dispõe sobre aplicações de investidor não residente no Brasil nos mercados financeiro e de capitais no País e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.761
 

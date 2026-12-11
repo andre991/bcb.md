@@ -1,15 +1,20 @@
 ---
-id: "circular-154"
+id: "bcb:circular:154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "154"
 titulo: "Circular Nº 154"
-data_publicacao: "1971-02-05"
+data: "1971-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Extingue a conta \"adiantamento sobre cambiais\", prevista na vigente padronização da contabilidade dos estabelecimentos bancários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-02-05"
 ementa: "Extingue a conta \"adiantamento sobre cambiais\", prevista na vigente padronização da contabilidade dos estabelecimentos bancários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 154
 

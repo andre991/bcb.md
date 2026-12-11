@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2018"
+id: "bcb:resolucao:2018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2018"
 titulo: "Resolução Nº 2.018"
-data_publicacao: "1993-09-23"
+data: "1993-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre renegociação de dívidas relativas a crédito rural concedido a produtores de cacau."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-23"
 ementa: "Dispõe sobre renegociação de dívidas relativas a crédito rural concedido a produtores de cacau."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.018
 

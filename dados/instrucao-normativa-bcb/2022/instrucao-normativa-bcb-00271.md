@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-271"
+id: "bcb:instrucao-normativa-bcb:271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "271"
 titulo: "Instrução Normativa BCB N° 271"
-data_publicacao: "2022-04-01"
+data: "2022-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Define as rubricas contábeis do grupo Passivo Exigível do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-01"
 ementa: "Define as rubricas contábeis do grupo Passivo Exigível do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 271
 

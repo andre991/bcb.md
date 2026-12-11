@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21605"
+id: "bcb:comunicado:21605"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21605"
 titulo: "COMUNICADO N. 021605"
-data_publicacao: "2011-10-20"
+data: "2011-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa Central de Economia e Crédito Mútuo das Unicreds da Amazônia Ocidental Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21605"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa Central de Economia e Crédito Mútuo das Unicreds da Amazônia Ocidental Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21605"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021605
 

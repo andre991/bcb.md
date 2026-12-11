@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35651"
+id: "bcb:comunicado:35651"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35651"
 titulo: "Comunicado N° 35.651"
-data_publicacao: "2020-05-08"
+data: "2020-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os procedimentos necessários para a inscrição de operações de crédito na condição de \"pagamento suspenso\", de que trata o Item 4.c.3, do Comunicado nº 3.853, de 26 de abril de 1994, no Sistema de Registro de Operações de Crédito com o Setor Público (CADIP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35651"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-08"
 ementa: "Comunica os procedimentos necessários para a inscrição de operações de crédito na condição de \"pagamento suspenso\", de que trata o Item 4.c.3, do Comunicado nº 3.853, de 26 de abril de 1994, no Sistema de Registro de Operações de Crédito com o Setor Público (CADIP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35651"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.651
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22034"
+id: "bcb:comunicado:22034"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22034"
 titulo: "Comunicado Nº 22.034"
-data_publicacao: "2012-02-17"
+data: "2012-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os períodos de homologação do novo sistema Registro Comum de Operações Rurais (Recor)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22034"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-17"
 ementa: "Divulga os períodos de homologação do novo sistema Registro Comum de Operações Rurais (Recor)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22034"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.034
 

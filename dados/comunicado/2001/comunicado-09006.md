@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9006"
+id: "bcb:comunicado:9006"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9006"
 titulo: "COMUNICADO N. 009006"
-data_publicacao: "2001-11-08"
+data: "2001-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 07 de novembro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9006"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-08"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 07 de novembro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9006"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009006
 

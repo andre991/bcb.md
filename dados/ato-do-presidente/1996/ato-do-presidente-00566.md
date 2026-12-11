@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-566"
+id: "bcb:ato-do-presidente:566"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "566"
 titulo: "ATO-PRESI N. 000566"
-data_publicacao: "1996-08-19"
+data: "1996-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar retomada a liquidacao extrajudicial da ITAPEMIRIM EMPREENDIMENTOS E CONSORCIOS S/C LTDA. (CGC n. 00.720.656/0001-89), com sede em Brasilia (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=566"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-19"
 ementa: "I - declarar retomada a liquidacao extrajudicial da ITAPEMIRIM EMPREENDIMENTOS E CONSORCIOS S/C LTDA. (CGC n. 00.720.656/0001-89), com sede em Brasilia (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=566"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000566
 

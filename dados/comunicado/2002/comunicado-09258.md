@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9258"
+id: "bcb:comunicado:9258"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9258"
 titulo: "COMUNICADO N. 009258"
-data_publicacao: "2002-02-14"
+data: "2002-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pre- tendentes a cargo de direcao no Banco de Lage Landen Financial Services Brasil S.A. (em constituicao)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9258"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-14"
 ementa: "Divulga Declaracao de Proposito de pre- tendentes a cargo de direcao no Banco de Lage Landen Financial Services Brasil S.A. (em constituicao)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9258"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009258
 

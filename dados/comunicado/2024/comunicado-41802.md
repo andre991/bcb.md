@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41802"
+id: "bcb:comunicado:41802"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41802"
 titulo: "Comunicado N° 41.802"
-data_publicacao: "2024-06-28"
+data: "2024-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o terceiro trimestre de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41802"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-28"
 ementa: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o terceiro trimestre de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41802"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.802
 

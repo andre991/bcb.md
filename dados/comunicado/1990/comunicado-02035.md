@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2035"
+id: "bcb:comunicado:2035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2035"
 titulo: "COMUNICADO N. 002035"
-data_publicacao: "1990-02-22"
+data: "1990-02-22"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-22"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002035
 

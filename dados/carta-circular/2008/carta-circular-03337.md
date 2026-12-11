@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3337"
+id: "bcb:carta-circular:3337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3337"
 titulo: "Carta Circular Nº 3.337"
-data_publicacao: "2008-08-27"
+data: "2008-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos mínimos necessários para o desempenho do estabelecido pela Circular 3.400, de 2008, no cumprimento das atribuições especiais das cooperativas centrais de crédito previstas no Capítulo IV da Resolução 3.442, de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-27"
 ementa: "Divulga procedimentos mínimos necessários para o desempenho do estabelecido pela Circular 3.400, de 2008, no cumprimento das atribuições especiais das cooperativas centrais de crédito previstas no Capítulo IV da Resolução 3.442, de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.337
 

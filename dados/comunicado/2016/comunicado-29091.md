@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29091"
+id: "bcb:comunicado:29091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29091"
 titulo: "Comunicado N° 29.091"
-data_publicacao: "2016-02-11"
+data: "2016-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 06, 07, 08, 09 e 10 de fevereiro de 2016"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-11"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 06, 07, 08, 09 e 10 de fevereiro de 2016"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.091
 

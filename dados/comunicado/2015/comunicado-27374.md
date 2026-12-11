@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27374"
+id: "bcb:comunicado:27374"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27374"
 titulo: "Comunicado Nº 27.374"
-data_publicacao: "2015-03-05"
+data: "2015-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito e Investimento de Livre Admissão Aliança das Regiões Costa Oeste Paranaense e Norte Paulista."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27374"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito e Investimento de Livre Admissão Aliança das Regiões Costa Oeste Paranaense e Norte Paulista."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27374"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.374
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32821"
+id: "bcb:comunicado:32821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32821"
 titulo: "Comunicado N° 32.821"
-data_publicacao: "2018-11-28"
+data: "2018-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-28"
 ementa: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.821
 

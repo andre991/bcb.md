@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29307"
+id: "bcb:comunicado:29307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29307"
 titulo: "Comunicado N° 29.307"
-data_publicacao: "2016-04-04"
+data: "2016-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Economia e Crédito Mútuo dos Policiais Militares e Servidores da Secretaria dos Negócios da Segurança Pública do Estado de São Paulo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-04"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Economia e Crédito Mútuo dos Policiais Militares e Servidores da Secretaria dos Negócios da Segurança Pública do Estado de São Paulo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.307
 

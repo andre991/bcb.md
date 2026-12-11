@@ -1,15 +1,20 @@
 ---
-id: "circular-2869"
+id: "bcb:circular:2869"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2869"
 titulo: "Circular Nº 2.869"
-data_publicacao: "1999-03-04"
+data: "1999-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições operacionais das linhas de assistência financeira de que trata a Resolução nº 2.308, de 28.08.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2869"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-04"
 ementa: "Altera condições operacionais das linhas de assistência financeira de que trata a Resolução nº 2.308, de 28.08.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2869"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.869
 

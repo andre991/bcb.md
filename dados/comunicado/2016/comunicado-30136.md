@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30136"
+id: "bcb:comunicado:30136"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30136"
 titulo: "Comunicado N° 30.136"
-data_publicacao: "2016-11-11"
+data: "2016-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Badesul Desenvolvimento S.A. Agência de Fomento/RS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30136"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Badesul Desenvolvimento S.A. Agência de Fomento/RS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30136"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.136
 

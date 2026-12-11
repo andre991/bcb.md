@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22124"
+id: "bcb:comunicado:22124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22124"
 titulo: "Comunicado Nº 22.124"
-data_publicacao: "2012-03-15"
+data: "2012-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Poupança e Crédito Mútuo dos Empresários e Profissionais Liberais do Oeste Paulista - Sicoob Oeste Paulista."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Poupança e Crédito Mútuo dos Empresários e Profissionais Liberais do Oeste Paulista - Sicoob Oeste Paulista."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.124
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3003"
+id: "bcb:circular:3003"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3003"
 titulo: "Circular Nº 3.003"
-data_publicacao: "2000-08-30"
+data: "2000-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para as operações de empréstimo externo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3003"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-30"
 ementa: "Estabelece critérios para as operações de empréstimo externo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3003"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.003
 

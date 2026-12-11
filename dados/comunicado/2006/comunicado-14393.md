@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14393"
+id: "bcb:comunicado:14393"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14393"
 titulo: "COMUNICADO N. 014393"
-data_publicacao: "2006-04-18"
+data: "2006-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 14, 15, 16 e 17 de abril de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14393"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-18"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 14, 15, 16 e 17 de abril de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14393"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014393
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7188"
+id: "bcb:comunicado:7188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7188"
 titulo: "COMUNICADO N. 007188"
-data_publicacao: "1999-12-30"
+data: "1999-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de administracao no Banco Agroinvest S.A. e na SLC DTVM Ltda, em processo de alteracao de razao social para Banco John Deere S.A. e John Deere DTVM Ltda, respectivamente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-30"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de administracao no Banco Agroinvest S.A. e na SLC DTVM Ltda, em processo de alteracao de razao social para Banco John Deere S.A. e John Deere DTVM Ltda, respectivamente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007188
 

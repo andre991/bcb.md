@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3862"
+id: "bcb:carta-circular:3862"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3862"
 titulo: "Carta Circular N° 3.862"
-data_publicacao: "2018-01-25"
+data: "2018-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza disposições do MCR - Documento 5-A relativas ao envio pelas instituições financeiras das relações de que tratam o MCR 3-2-11-\"d\" e o MCR 5-2."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3862"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-25"
 ementa: "Atualiza disposições do MCR - Documento 5-A relativas ao envio pelas instituições financeiras das relações de que tratam o MCR 3-2-11-\"d\" e o MCR 5-2."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3862"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.862
 

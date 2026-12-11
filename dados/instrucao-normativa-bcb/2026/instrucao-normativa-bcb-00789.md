@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-789"
+id: "bcb:instrucao-normativa-bcb:789"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "789"
 titulo: "Instrução Normativa BCB N° 789"
-data_publicacao: "2026-11-19"
+data: "2026-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 506, de 29 de agosto de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=789"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-19"
 ementa: "Altera a Instrução Normativa BCB nº 506, de 29 de agosto de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=789"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 789
 

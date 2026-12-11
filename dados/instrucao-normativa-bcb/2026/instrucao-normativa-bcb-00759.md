@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-759"
+id: "bcb:instrucao-normativa-bcb:759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "759"
 titulo: "Instrução Normativa BCB N° 759"
-data_publicacao: "2026-07-09"
+data: "2026-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 8.0 do Manual de Escopo de Dados e Serviços do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-09"
 ementa: "Divulga a versão 8.0 do Manual de Escopo de Dados e Serviços do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 759
 

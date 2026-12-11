@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3445"
+id: "bcb:carta-circular:3445"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3445"
 titulo: "Carta Circular Nº 3.445"
-data_publicacao: "2010-04-26"
+data: "2010-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Cria título e subtítulo contábeis, altera subtítulos e ajusta documento de uso das administradoras e grupos de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3445"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-26"
 ementa: "Cria título e subtítulo contábeis, altera subtítulos e ajusta documento de uso das administradoras e grupos de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3445"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.445
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29370"
+id: "bcb:comunicado:29370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29370"
 titulo: "Comunicado N° 29.370"
-data_publicacao: "2016-04-14"
+data: "2016-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-14"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.370
 

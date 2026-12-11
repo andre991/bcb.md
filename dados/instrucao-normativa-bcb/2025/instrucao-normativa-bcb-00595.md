@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-595"
+id: "bcb:instrucao-normativa-bcb:595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "595"
 titulo: "Instrução Normativa BCB N° 595"
-data_publicacao: "2025-03-21"
+data: "2025-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos, documentos e informações necessários para a instrução de pedidos de autorização e de cancelamento da autorização para o exercício da atividade de escrituração de duplicata escritural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-21"
 ementa: "Divulga procedimentos, documentos e informações necessários para a instrução de pedidos de autorização e de cancelamento da autorização para o exercício da atividade de escrituração de duplicata escritural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 595
 

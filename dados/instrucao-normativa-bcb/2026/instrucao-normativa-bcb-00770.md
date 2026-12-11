@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-770"
+id: "bcb:instrucao-normativa-bcb:770"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "770"
 titulo: "Instrução Normativa BCB N° 770"
-data_publicacao: "2026-08-22"
+data: "2026-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o calendário referente aos pontos de controle do processo de publicação em produção da versão 2.7.0 (ou posterior) da API Operações de Crédito - Empréstimos e da versão 1.1.0 (ou posterior) da API Portabilidade de Crédito - Crédito Pessoal sem Consignação do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=770"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-22"
 ementa: "Divulga o calendário referente aos pontos de controle do processo de publicação em produção da versão 2.7.0 (ou posterior) da API Operações de Crédito - Empréstimos e da versão 1.1.0 (ou posterior) da API Portabilidade de Crédito - Crédito Pessoal sem Consignação do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=770"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 770
 

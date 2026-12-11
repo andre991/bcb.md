@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2195"
+id: "bcb:resolucao:2195"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2195"
 titulo: "Resolução Nº 2.195"
-data_publicacao: "1995-08-31"
+data: "1995-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Especifica operações não sujeitas ao disposto no art. 1º da Resolução nº 2.142, de 22.02.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2195"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-31"
 ementa: "Especifica operações não sujeitas ao disposto no art. 1º da Resolução nº 2.142, de 22.02.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2195"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.195
 

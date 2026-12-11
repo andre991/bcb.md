@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13828"
+id: "bcb:comunicado:13828"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13828"
 titulo: "COMUNICADO N. 013828"
-data_publicacao: "2005-11-01"
+data: "2005-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Regulamento do Conselho Técnico de Custódia de Numerário."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13828"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-01"
 ementa: "Divulga o Regulamento do Conselho Técnico de Custódia de Numerário."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13828"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013828
 

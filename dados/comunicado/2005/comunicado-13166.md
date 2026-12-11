@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13166"
+id: "bcb:comunicado:13166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13166"
 titulo: "COMUNICADO N. 013166"
-data_publicacao: "2005-03-28"
+data: "2005-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito de Unaí e Noroeste Mineiro Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito de Unaí e Noroeste Mineiro Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013166
 

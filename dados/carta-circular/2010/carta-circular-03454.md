@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3454"
+id: "bcb:carta-circular:3454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3454"
 titulo: "Carta Circular Nº 3.454"
-data_publicacao: "2010-06-14"
+data: "2010-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga leiaute das informações de que trata a Circular nº 3.290, de 5 de setembro de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-14"
 ementa: "Divulga leiaute das informações de que trata a Circular nº 3.290, de 5 de setembro de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.454
 

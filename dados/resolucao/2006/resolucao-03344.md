@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3344"
+id: "bcb:resolucao:3344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3344"
 titulo: "Resolução Nº 3.344"
-data_publicacao: "2006-02-02"
+data: "2006-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa fator de ponderação incidente sobre o saldo das operações do Banco do Brasil S.A., com recursos captados em depósitos de poupança rural (MCR 6-4), para efeito de cumprimento da exigibilidade."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-02"
 ementa: "Fixa fator de ponderação incidente sobre o saldo das operações do Banco do Brasil S.A., com recursos captados em depósitos de poupança rural (MCR 6-4), para efeito de cumprimento da exigibilidade."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.344
 

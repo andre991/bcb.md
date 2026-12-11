@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2616"
+id: "bcb:resolucao:2616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2616"
 titulo: "Resolução Nº 2.616"
-data_publicacao: "1999-07-01"
+data: "1999-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de Empréstimo do Governo Federal (EGF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-01"
 ementa: "Dispõe sobre concessão de Empréstimo do Governo Federal (EGF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.616
 

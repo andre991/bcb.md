@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4198"
+id: "bcb:resolucao:4198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4198"
 titulo: "Resolução Nº 4.198"
-data_publicacao: "2013-03-15"
+data: "2013-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Valor Efetivo Total (VET) nas operações de câmbio com clientes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-15"
 ementa: "Dispõe sobre o Valor Efetivo Total (VET) nas operações de câmbio com clientes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.198
 

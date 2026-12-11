@@ -1,15 +1,20 @@
 ---
-id: "circular-3992"
+id: "bcb:circular:3992"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3992"
 titulo: "Circular N° 3.992"
-data_publicacao: "2020-03-19"
+data: "2020-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.990, de 18 de março de 2020, que dispõe sobre os critérios e as condições para a prática de operações compromissadas em moeda estrangeira pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3992"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-19"
 ementa: "Altera a Circular nº 3.990, de 18 de março de 2020, que dispõe sobre os critérios e as condições para a prática de operações compromissadas em moeda estrangeira pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3992"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.992
 

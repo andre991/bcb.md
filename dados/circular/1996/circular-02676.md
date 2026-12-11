@@ -1,15 +1,20 @@
 ---
-id: "circular-2676"
+id: "bcb:circular:2676"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2676"
 titulo: "Circular Nº 2.676"
-data_publicacao: "1996-04-10"
+data: "1996-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas complementares sobre auditoria independente nas instituições financeiras, demais entidades autorizadas a funcionar pelo Banco Central do Brasil, fundos de investimento constituídos nas modalidades regulamentadas pelo referido Órgão e administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2676"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-10"
 ementa: "Estabelece normas complementares sobre auditoria independente nas instituições financeiras, demais entidades autorizadas a funcionar pelo Banco Central do Brasil, fundos de investimento constituídos nas modalidades regulamentadas pelo referido Órgão e administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2676"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.676
 

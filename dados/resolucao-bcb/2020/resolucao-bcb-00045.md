@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-45"
+id: "bcb:resolucao-bcb:45"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "45"
 titulo: "Resolução BCB N° 45"
-data_publicacao: "2020-11-24"
+data: "2020-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a metodologia de apuração da taxa de câmbio real/dólar americano divulgada pelo Banco Central do Brasil (Ptax)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=45"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-24"
 ementa: "Dispõe sobre a metodologia de apuração da taxa de câmbio real/dólar americano divulgada pelo Banco Central do Brasil (Ptax)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=45"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 45
 

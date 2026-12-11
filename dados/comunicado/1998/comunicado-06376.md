@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6376"
+id: "bcb:comunicado:6376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6376"
 titulo: "COMUNICADO N. 006376"
-data_publicacao: "1998-09-17"
+data: "1998-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de novos codigos de empreendimentos e de fonte de recursos para registro de operacoes de credito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-17"
 ementa: "Divulga relacao de novos codigos de empreendimentos e de fonte de recursos para registro de operacoes de credito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006376
 

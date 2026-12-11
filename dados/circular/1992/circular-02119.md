@@ -1,15 +1,20 @@
 ---
-id: "circular-2119"
+id: "bcb:circular:2119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2119"
 titulo: "Circular Nº 2.119"
-data_publicacao: "1992-01-08"
+data: "1992-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA O DISPOSTO NA RESOLUÇÃO Nº 1.764, DE 31.10.90, MODIFICADA PELA RESOLUÇÃO Nº 1.865, DE 05.09.91, RELATIVAMENTE AOS CONVÊNIOS DE PRESTAÇÃO DE SERVIÇOS PARA ARRECADAÇÃO DE TRIBUTOS DE COMPETÊNCIA DOS ESTADOS PELOS ESTABELECIMENTOS BANCÁRIOS OFICIAIS, NOS TERMOS DA LEI COMPLEMENTAR Nº 63, DE 11.01.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-08"
 ementa: "REGULAMENTA O DISPOSTO NA RESOLUÇÃO Nº 1.764, DE 31.10.90, MODIFICADA PELA RESOLUÇÃO Nº 1.865, DE 05.09.91, RELATIVAMENTE AOS CONVÊNIOS DE PRESTAÇÃO DE SERVIÇOS PARA ARRECADAÇÃO DE TRIBUTOS DE COMPETÊNCIA DOS ESTADOS PELOS ESTABELECIMENTOS BANCÁRIOS OFICIAIS, NOS TERMOS DA LEI COMPLEMENTAR Nº 63, DE 11.01.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.119
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-312"
+id: "bcb:resolucao:312"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "312"
 titulo: "Resolução Nº 312"
-data_publicacao: "1974-11-19"
+data: "1974-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "TARIFAS BANCARIAS - FIXACAO DE NOVAS BASES DE REMUNERACAO OBRIGATORIA DOS SERVICOS PRESTADOS PELOS ESTABELECIMENTOS BANCARIOS. CONSOLIDA AS NORMAS ESTABELECIDAS PELA RESOLUCAO 225, DE 04/07/72 E PELA CIRCULAR 189, DE 01/09/72, DE FORMA A SE CONTER EM APENAS UM DOCUMENTO OS PRECEITOS SOBRE AS TARIFAS BANCARIAS. REVOGA A RESOLUCAO 225/72 E A CIRCULAR 189/72."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=312"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-11-19"
 ementa: "TARIFAS BANCARIAS - FIXACAO DE NOVAS BASES DE REMUNERACAO OBRIGATORIA DOS SERVICOS PRESTADOS PELOS ESTABELECIMENTOS BANCARIOS. CONSOLIDA AS NORMAS ESTABELECIDAS PELA RESOLUCAO 225, DE 04/07/72 E PELA CIRCULAR 189, DE 01/09/72, DE FORMA A SE CONTER EM APENAS UM DOCUMENTO OS PRECEITOS SOBRE AS TARIFAS BANCARIAS. REVOGA A RESOLUCAO 225/72 E A CIRCULAR 189/72."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=312"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 312
 

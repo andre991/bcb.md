@@ -1,15 +1,20 @@
 ---
-id: "circular-2812"
+id: "bcb:circular:2812"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2812"
 titulo: "Circular Nº 2.812"
-data_publicacao: "1998-03-19"
+data: "1998-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas que regulamentam a constituição e o funcionamento de fundos de renda fixa - capital estrangeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2812"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-19"
 ementa: "Altera e consolida as normas que regulamentam a constituição e o funcionamento de fundos de renda fixa - capital estrangeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2812"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.812
 

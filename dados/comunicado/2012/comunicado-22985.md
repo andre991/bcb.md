@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22985"
+id: "bcb:comunicado:22985"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22985"
 titulo: "Comunicado Nº 22.985"
-data_publicacao: "2012-09-27"
+data: "2012-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Triângulo S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22985"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-27"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Triângulo S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22985"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.985
 

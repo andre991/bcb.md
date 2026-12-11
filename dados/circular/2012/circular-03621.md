@@ -1,15 +1,20 @@
 ---
-id: "circular-3621"
+id: "bcb:circular:3621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3621"
 titulo: "Circular Nº 3.621"
-data_publicacao: "2012-12-26"
+data: "2012-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.614, de 14 de novembro de 2012, que dispõe sobre as condições de emissão de Letra de Crédito Imobiliário (LCI) e autoriza sua emissão por banco de investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-26"
 ementa: "Altera a Circular nº 3.614, de 14 de novembro de 2012, que dispõe sobre as condições de emissão de Letra de Crédito Imobiliário (LCI) e autoriza sua emissão por banco de investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.621
 

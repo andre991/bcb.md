@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4463"
+id: "bcb:resolucao:4463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4463"
 titulo: "Resolução N° 4.463"
-data_publicacao: "2016-01-28"
+data: "2016-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui os depósitos à vista captados por instituições financeiras públicas, titulados por entidades da administração pública federal, estadual e municipal, na base de cálculo da exigibilidade dos recursos obrigatórios (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-28"
 ementa: "Inclui os depósitos à vista captados por instituições financeiras públicas, titulados por entidades da administração pública federal, estadual e municipal, na base de cálculo da exigibilidade dos recursos obrigatórios (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.463
 

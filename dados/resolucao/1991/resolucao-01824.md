@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1824"
+id: "bcb:resolucao:1824"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1824"
 titulo: "Resolução Nº 1.824"
-data_publicacao: "1991-05-14"
+data: "1991-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA CONDIÇÕES PARA FINANCIAMENTOS DE CUSTEIO DE TRIGO, TRITICALE E CEVADA - SAFRA 1991."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1824"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-14"
 ementa: "DIVULGA CONDIÇÕES PARA FINANCIAMENTOS DE CUSTEIO DE TRIGO, TRITICALE E CEVADA - SAFRA 1991."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1824"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.824
 

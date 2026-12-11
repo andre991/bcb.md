@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2449"
+id: "bcb:comunicado:2449"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2449"
 titulo: "COMUNICADO N. 002449"
-data_publicacao: "1991-07-03"
+data: "1991-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 04 DE JULHO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2449"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-03"
 ementa: "FIXA A TRD PARA O DIA 04 DE JULHO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2449"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002449
 

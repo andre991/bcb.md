@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7902"
+id: "bcb:comunicado:7902"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7902"
 titulo: "COMUNICADO N. 007902"
-data_publicacao: "2000-10-06"
+data: "2000-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao do liquidante da SEGURANCA CIA DE SEGUROS E PREVIDENCIA - Em Liquida- cao Extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7902"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-06"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao do liquidante da SEGURANCA CIA DE SEGUROS E PREVIDENCIA - Em Liquida- cao Extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7902"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007902
 

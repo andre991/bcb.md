@@ -1,15 +1,20 @@
 ---
-id: "circular-2947"
+id: "bcb:circular:2947"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2947"
 titulo: "Circular Nº 2.947"
-data_publicacao: "1999-10-28"
+data: "1999-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a posição de câmbio vendida e consolida as normas relativas à posição de câmbio comprada."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2947"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-28"
 ementa: "Dispõe sobre a posição de câmbio vendida e consolida as normas relativas à posição de câmbio comprada."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2947"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.947
 

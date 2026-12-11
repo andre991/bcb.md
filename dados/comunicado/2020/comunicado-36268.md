@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36268"
+id: "bcb:comunicado:36268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36268"
 titulo: "Comunicado N° 36.268"
-data_publicacao: "2020-10-13"
+data: "2020-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 9 de outubro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-13"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 9 de outubro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.268
 

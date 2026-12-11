@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30164"
+id: "bcb:comunicado:30164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30164"
 titulo: "Comunicado N° 30.164"
-data_publicacao: "2016-11-22"
+data: "2016-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-22"
 ementa: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.164
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41664"
+id: "bcb:comunicado:41664"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41664"
 titulo: "Comunicado N° 41.664"
-data_publicacao: "2024-05-24"
+data: "2024-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de distribuidora de títulos e valores mobiliários, conforme consta do pedido de alteração de controle de 23 de fevereiro de 2024:"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41664"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-24"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de distribuidora de títulos e valores mobiliários, conforme consta do pedido de alteração de controle de 23 de fevereiro de 2024:"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41664"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.664
 

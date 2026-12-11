@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19632"
+id: "bcb:comunicado:19632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19632"
 titulo: "COMUNICADO N. 019632"
-data_publicacao: "2010-04-26"
+data: "2010-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Micro e Pequenos Empresários e Microempreendedores de Cabreúva e Louveira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Micro e Pequenos Empresários e Microempreendedores de Cabreúva e Louveira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019632
 

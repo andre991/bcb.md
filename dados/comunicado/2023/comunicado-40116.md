@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40116"
+id: "bcb:comunicado:40116"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40116"
 titulo: "Comunicado N° 40.116"
-data_publicacao: "2023-05-03"
+data: "2023-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 29 e 30 de abril e 1 e 2 de maio de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40116"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-03"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 29 e 30 de abril e 1 e 2 de maio de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40116"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.116
 

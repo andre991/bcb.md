@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9597"
+id: "bcb:comunicado:9597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9597"
 titulo: "COMUNICADO N. 009597"
-data_publicacao: "2002-06-11"
+data: "2002-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência de indisponibilidade sobre os bens de ex- administradores da União dos Revendedores Administradora de Consórcio Ltda. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-11"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência de indisponibilidade sobre os bens de ex- administradores da União dos Revendedores Administradora de Consórcio Ltda. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009597
 

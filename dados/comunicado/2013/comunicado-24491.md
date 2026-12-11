@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24491"
+id: "bcb:comunicado:24491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24491"
 titulo: "Comunicado Nº 24.491"
-data_publicacao: "2013-09-13"
+data: "2013-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco BRJ S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco BRJ S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.491
 

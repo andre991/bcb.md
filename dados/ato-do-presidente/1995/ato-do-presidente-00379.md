@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-379"
+id: "bcb:ato-do-presidente:379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "379"
 titulo: "ATO-PRESI N. 000379"
-data_publicacao: "1995-09-22"
+data: "1995-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar, a pedido, o Sr. EDUARDO DA SILVEIRA GOMES JUNIOR do Conse- lho Diretor do BANCO DO ESTADO DO RIO DE JANEIRO S.A., ora sob regime de administracao especial temporaria e com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-22"
 ementa: "dispensar, a pedido, o Sr. EDUARDO DA SILVEIRA GOMES JUNIOR do Conse- lho Diretor do BANCO DO ESTADO DO RIO DE JANEIRO S.A., ora sob regime de administracao especial temporaria e com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000379
 

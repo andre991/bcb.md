@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-906"
+id: "bcb:ato-do-presidente:906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "906"
 titulo: "ATO-PRESI N. 000906"
-data_publicacao: "2000-10-10"
+data: "2000-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, pelo Ato PRESI 785, de 16.02.98, publicado no Diario Oficial da Uniao de 17.02.98, a MILBANCO LEASING S.A - ARRENDAMENTO MERCANTIL (CNPJ 25.707.993/0001-67), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-10"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, pelo Ato PRESI 785, de 16.02.98, publicado no Diario Oficial da Uniao de 17.02.98, a MILBANCO LEASING S.A - ARRENDAMENTO MERCANTIL (CNPJ 25.707.993/0001-67), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000906
 

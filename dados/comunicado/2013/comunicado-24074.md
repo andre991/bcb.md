@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24074"
+id: "bcb:comunicado:24074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24074"
 titulo: "Comunicado Nº 24.074"
-data_publicacao: "2013-06-14"
+data: "2013-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Crédito Rural da Agricultura Familiar e Economia Solidária de Caruaru e Riacho das Almas/Pernambuco, em consonância com o disposto nos incisos I, II e III e parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-14"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Crédito Rural da Agricultura Familiar e Economia Solidária de Caruaru e Riacho das Almas/Pernambuco, em consonância com o disposto nos incisos I, II e III e parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.074
 

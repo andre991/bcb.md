@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18387"
+id: "bcb:comunicado:18387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18387"
 titulo: "COMUNICADO N. 018387"
-data_publicacao: "2009-04-29"
+data: "2009-04-29"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-29"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018387
 

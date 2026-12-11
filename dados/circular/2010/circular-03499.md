@@ -1,15 +1,20 @@
 ---
-id: "circular-3499"
+id: "bcb:circular:3499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3499"
 titulo: "Circular Nº 3.499"
-data_publicacao: "2010-06-29"
+data: "2010-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para a aquisição de ativos e a realização de depósitos interfinanceiros passíveis de dedução do recolhimento compulsório e do encaixe obrigatório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-29"
 ementa: "Prorroga o prazo para a aquisição de ativos e a realização de depósitos interfinanceiros passíveis de dedução do recolhimento compulsório e do encaixe obrigatório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.499
 

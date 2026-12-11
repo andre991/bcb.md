@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34708"
+id: "bcb:comunicado:34708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34708"
 titulo: "Comunicado N° 34.708"
-data_publicacao: "2019-11-19"
+data: "2019-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a revogação da suspensão da remessa do documento 3026 - Dados Individualizados Complementares de Risco de Crédito e estabelece nova data para sua remessa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-19"
 ementa: "Comunica a revogação da suspensão da remessa do documento 3026 - Dados Individualizados Complementares de Risco de Crédito e estabelece nova data para sua remessa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.708
 

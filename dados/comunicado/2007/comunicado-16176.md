@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16176"
+id: "bcb:comunicado:16176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16176"
 titulo: "COMUNICADO N. 016176"
-data_publicacao: "2007-10-11"
+data: "2007-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Lauten Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-11"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Lauten Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016176
 

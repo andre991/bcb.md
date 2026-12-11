@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19245"
+id: "bcb:comunicado:19245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19245"
 titulo: "COMUNICADO N. 019245"
-data_publicacao: "2010-01-06"
+data: "2010-01-06"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-06"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019245
 

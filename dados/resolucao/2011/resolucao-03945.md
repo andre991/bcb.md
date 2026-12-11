@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3945"
+id: "bcb:resolucao:3945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3945"
 titulo: "Resolução Nº 3.945"
-data_publicacao: "2011-01-27"
+data: "2011-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições do Manual de Crédito Rural (MCR) afetas ao Programa de Garantia de Preços para a Agricultura Familiar (PGPAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-27"
 ementa: "Altera disposições do Manual de Crédito Rural (MCR) afetas ao Programa de Garantia de Preços para a Agricultura Familiar (PGPAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.945
 

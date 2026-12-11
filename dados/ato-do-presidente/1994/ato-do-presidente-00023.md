@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-23"
+id: "bcb:ato-do-presidente:23"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "23"
 titulo: "ATO-PRESI N. 000023"
-data_publicacao: "1994-05-17"
+data: "1994-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 6 (seis) meses, a intervencao decretada por Ato de 18.11.93, publicado no Diario Oficial da Uniao de 22.11.93, na PADRAO S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS, com sede na cidade do Rio de Janeiro (RJ), permanecendo interventor, com plenos poderes de gestao, o Sr. ANTONIO LUIZ MATIAS DA CUNHA, carteira de identidade RG n. 4.591-CRE e CPF n. 043.731.207-06."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=23"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-17"
 ementa: "prorrogar, por 6 (seis) meses, a intervencao decretada por Ato de 18.11.93, publicado no Diario Oficial da Uniao de 22.11.93, na PADRAO S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS, com sede na cidade do Rio de Janeiro (RJ), permanecendo interventor, com plenos poderes de gestao, o Sr. ANTONIO LUIZ MATIAS DA CUNHA, carteira de identidade RG n. 4.591-CRE e CPF n. 043.731.207-06."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=23"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000023
 

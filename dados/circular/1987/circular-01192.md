@@ -1,15 +1,20 @@
 ---
-id: "circular-1192"
+id: "bcb:circular:1192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1192"
 titulo: "Circular Nº 1.192"
-data_publicacao: "1987-06-18"
+data: "1987-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "CONTRATOS PARA ENTREGA FUTURA. REVOGACAO DA CIRCULAR 1190, DE 16/06/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-18"
 ementa: "CONTRATOS PARA ENTREGA FUTURA. REVOGACAO DA CIRCULAR 1190, DE 16/06/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.192
 

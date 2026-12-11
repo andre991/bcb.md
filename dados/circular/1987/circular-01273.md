@@ -1,15 +1,20 @@
 ---
-id: "circular-1273"
+id: "bcb:circular:1273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1273"
 titulo: "Circular Nº 1.273"
-data_publicacao: "1987-12-29"
+data: "1987-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Plano Contábil das Instituições do Sistema Financeiro Nacional - COSIF, com implantação no 1º semestre/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-29"
 ementa: "Institui o Plano Contábil das Instituições do Sistema Financeiro Nacional - COSIF, com implantação no 1º semestre/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.273
 

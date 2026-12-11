@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14120"
+id: "bcb:comunicado:14120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14120"
 titulo: "COMUNICADO N. 014120"
-data_publicacao: "2006-02-02"
+data: "2006-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Prestação de informações de que trata a Carta-Circular 3.140, de 2004, relativa à microfinanças, para as instituições que operam no âmbito do Programa Nacional de Microcrédito Produtivo Orientado - PNMPO - (Lei 11.110, de 2005 e Resolução 3.310, de 2005)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-02"
 ementa: "Prestação de informações de que trata a Carta-Circular 3.140, de 2004, relativa à microfinanças, para as instituições que operam no âmbito do Programa Nacional de Microcrédito Produtivo Orientado - PNMPO - (Lei 11.110, de 2005 e Resolução 3.310, de 2005)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014120
 

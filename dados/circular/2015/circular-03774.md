@@ -1,15 +1,20 @@
 ---
-id: "circular-3774"
+id: "bcb:circular:3774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3774"
 titulo: "Circular N° 3.774"
-data_publicacao: "2015-12-01"
+data: "2015-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.644, de 4 de março de 2013, que estabelece os procedimentos para o cálculo da parcela relativa dos ativos ponderados pelo risco sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWAcpad)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-01"
 ementa: "Altera a Circular nº 3.644, de 4 de março de 2013, que estabelece os procedimentos para o cálculo da parcela relativa dos ativos ponderados pelo risco sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWAcpad)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.774
 

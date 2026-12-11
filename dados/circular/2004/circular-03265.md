@@ -1,15 +1,20 @@
 ---
-id: "circular-3265"
+id: "bcb:circular:3265"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3265"
 titulo: "Circular Nº 3.265"
-data_publicacao: "2004-12-15"
+data: "2004-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os limites operacionais para a realização de operações compromissadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3265"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-15"
 ementa: "Altera os limites operacionais para a realização de operações compromissadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3265"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.265
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1104"
+id: "bcb:circular:1104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1104"
 titulo: "Circular Nº 1.104"
-data_publicacao: "1986-12-30"
+data: "1986-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "CORRECAO MONETARIA DO ATIVO PERMANENTE E DO PATRIMONIO LIQUIDO - DEMONSTRACOES FINANCEIRAS DE 31/12/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-30"
 ementa: "CORRECAO MONETARIA DO ATIVO PERMANENTE E DO PATRIMONIO LIQUIDO - DEMONSTRACOES FINANCEIRAS DE 31/12/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.104
 

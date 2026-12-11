@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4089"
+id: "bcb:comunicado:4089"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4089"
 titulo: "COMUNICADO N. 004089"
-data_publicacao: "1994-08-08"
+data: "1994-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga inclusao de opcao na transacao PTAX880 do SISBACEN, de que trata a Circular n. 2.455, de 27.07.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4089"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-08"
 ementa: "Divulga inclusao de opcao na transacao PTAX880 do SISBACEN, de que trata a Circular n. 2.455, de 27.07.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4089"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004089
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-452"
+id: "bcb:resolucao:452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "452"
 titulo: "Resolução Nº 452"
-data_publicacao: "1977-11-16"
+data: "1977-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Imposto sobre Operações Financeiras (IOF) - Altera base de incidência."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-11-16"
 ementa: "Imposto sobre Operações Financeiras (IOF) - Altera base de incidência."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 452
 

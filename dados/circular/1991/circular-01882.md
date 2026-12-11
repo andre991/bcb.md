@@ -1,15 +1,20 @@
 ---
-id: "circular-1882"
+id: "bcb:circular:1882"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1882"
 titulo: "Circular Nº 1.882"
-data_publicacao: "1991-01-21"
+data: "1991-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS DE ENTIDADES PUBLICAS EM INSTITUICOES FINANCEIRAS PRIVADAS - ARTIGO 164, PARAGRAFO 3, DA CONSTITUICAO FEDERAL. PRORROGACAO DO PRAZO DE VIGENCIA DA CIRCULAR 1861 PARA 27/03/91. REVOGACAO DA CIRCULAR 1869."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1882"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-21"
 ementa: "DEPOSITOS DE ENTIDADES PUBLICAS EM INSTITUICOES FINANCEIRAS PRIVADAS - ARTIGO 164, PARAGRAFO 3, DA CONSTITUICAO FEDERAL. PRORROGACAO DO PRAZO DE VIGENCIA DA CIRCULAR 1861 PARA 27/03/91. REVOGACAO DA CIRCULAR 1869."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1882"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.882
 

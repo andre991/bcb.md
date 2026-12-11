@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27188"
+id: "bcb:comunicado:27188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27188"
 titulo: "Comunicado Nº 27.188"
-data_publicacao: "2015-02-02"
+data: "2015-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 20 de fevereiro de 2015, a autorização para operar no mercado de câmbio detida pela Noblesstur Passagens e Turismo Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-02"
 ementa: "Divulga que, em 20 de fevereiro de 2015, a autorização para operar no mercado de câmbio detida pela Noblesstur Passagens e Turismo Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.188
 

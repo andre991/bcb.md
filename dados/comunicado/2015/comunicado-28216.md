@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28216"
+id: "bcb:comunicado:28216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28216"
 titulo: "Comunicado Nº 28.216"
-data_publicacao: "2015-07-28"
+data: "2015-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Unaí e Noroeste de Minas Ltda - SICOOB Noroeste de Minas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Unaí e Noroeste de Minas Ltda - SICOOB Noroeste de Minas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.216
 

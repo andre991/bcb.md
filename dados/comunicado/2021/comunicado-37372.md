@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37372"
+id: "bcb:comunicado:37372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37372"
 titulo: "Comunicado N° 37.372"
-data_publicacao: "2021-07-07"
+data: "2021-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a atualização de certificados digitais do Banco Central do Brasil para uso exclusivo nas mensagerias dos domínios MES e SPB, no ambiente de homologação, na Rede do Sistema Financeiro Nacional (RSFN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-07"
 ementa: "Comunica a atualização de certificados digitais do Banco Central do Brasil para uso exclusivo nas mensagerias dos domínios MES e SPB, no ambiente de homologação, na Rede do Sistema Financeiro Nacional (RSFN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.372
 

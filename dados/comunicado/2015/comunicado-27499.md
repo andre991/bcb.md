@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27499"
+id: "bcb:comunicado:27499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27499"
 titulo: "Comunicado Nº 27.499"
-data_publicacao: "2015-03-23"
+data: "2015-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento e Desenvolvimento do Estado do Piauí S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-23"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento e Desenvolvimento do Estado do Piauí S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.499
 

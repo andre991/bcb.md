@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1154"
+id: "bcb:resolucao:1154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1154"
 titulo: "Resolução Nº 1.154"
-data_publicacao: "1986-07-23"
+data: "1986-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "CAMBIO MANUAL - VENDAS DE CAMBIO PARA ATENDER A GASTOS PESSOAIS DE VIAJANTES AO EXTERIOR - INSTITUICAO DE ENCARGOS FINANCEIROS - O PAGAMENTO DOS ENCARGOS DEVERA SER FEITO A COMPANHIA DE TRANSPORTE E AO ESTABELECIMENTO AUTORIZADO, VENDEDOR DE MOEDA ESTRANGEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-23"
 ementa: "CAMBIO MANUAL - VENDAS DE CAMBIO PARA ATENDER A GASTOS PESSOAIS DE VIAJANTES AO EXTERIOR - INSTITUICAO DE ENCARGOS FINANCEIROS - O PAGAMENTO DOS ENCARGOS DEVERA SER FEITO A COMPANHIA DE TRANSPORTE E AO ESTABELECIMENTO AUTORIZADO, VENDEDOR DE MOEDA ESTRANGEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.154
 

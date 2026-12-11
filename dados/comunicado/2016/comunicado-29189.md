@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29189"
+id: "bcb:comunicado:29189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29189"
 titulo: "Comunicado N° 29.189"
-data_publicacao: "2016-03-07"
+data: "2016-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Via Certa Financiadora S/A Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Via Certa Financiadora S/A Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.189
 

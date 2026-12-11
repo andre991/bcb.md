@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1353"
+id: "bcb:resolucao:1353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1353"
 titulo: "Resolução Nº 1.353"
-data_publicacao: "1987-07-01"
+data: "1987-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PRAZO PARA OPERACOES DE INVESTIMENTO RURAL - PROPOE FIXACAO DE PRAZOS PARA PAGAMENTO DOS CREDITOS DE INVESTIMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-01"
 ementa: "CREDITO RURAL - PRAZO PARA OPERACOES DE INVESTIMENTO RURAL - PROPOE FIXACAO DE PRAZOS PARA PAGAMENTO DOS CREDITOS DE INVESTIMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.353
 

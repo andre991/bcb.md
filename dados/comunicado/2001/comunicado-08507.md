@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8507"
+id: "bcb:comunicado:8507"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8507"
 titulo: "COMUNICADO N. 008507"
-data_publicacao: "2001-06-04"
+data: "2001-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a metodologia de apuracao da PTAX"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8507"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-04"
 ementa: "Divulga a metodologia de apuracao da PTAX"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8507"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008507
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28495"
+id: "bcb:comunicado:28495"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28495"
 titulo: "Comunicado N° 28.495"
-data_publicacao: "2015-09-22"
+data: "2015-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 5 de outubro de 2015, a autorização para operar no mercado de câmbio detida pela Lygui Tur Câmbio e Turismo Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28495"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-22"
 ementa: "Divulga que, em 5 de outubro de 2015, a autorização para operar no mercado de câmbio detida pela Lygui Tur Câmbio e Turismo Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28495"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.495
 

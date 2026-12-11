@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3462"
+id: "bcb:comunicado:3462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3462"
 titulo: "COMUNICADO N. 003462"
-data_publicacao: "1993-08-18"
+data: "1993-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 14, 15 E 16 DE AGOSTO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-18"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 14, 15 E 16 DE AGOSTO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003462
 

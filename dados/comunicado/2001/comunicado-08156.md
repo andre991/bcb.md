@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8156"
+id: "bcb:comunicado:8156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8156"
 titulo: "COMUNICADO N. 008156"
-data_publicacao: "2001-01-22"
+data: "2001-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco CNH Capital S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-22"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco CNH Capital S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008156
 

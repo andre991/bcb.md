@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34528"
+id: "bcb:comunicado:34528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34528"
 titulo: "Comunicado N° 34.528"
-data_publicacao: "2019-10-25"
+data: "2019-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-25"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.528
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-381"
+id: "bcb:circular:381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "381"
 titulo: "Circular Nº 381"
-data_publicacao: "1978-06-21"
+data: "1978-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE DESENVOLVIMENTO - PROVISAO PARA CREDITOS DE LIQUIDACAO DUVIDOSA - PORTARIA 296, DE 17/05/78, DO MINISTERIO DA FAZENDA - ALTERACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-06-21"
 ementa: "BANCOS DE DESENVOLVIMENTO - PROVISAO PARA CREDITOS DE LIQUIDACAO DUVIDOSA - PORTARIA 296, DE 17/05/78, DO MINISTERIO DA FAZENDA - ALTERACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 381
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5167"
+id: "bcb:resolucao-cmn:5167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5167"
 titulo: "Resolução CMN N° 5.167"
-data_publicacao: "2024-08-22"
+data: "2024-08-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.070, de 20 de abril de 2023, que dispõe sobre a realização de operações de derivativos de crédito no país por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-22"
 ementa: "Altera a Resolução CMN nº 5.070, de 20 de abril de 2023, que dispõe sobre a realização de operações de derivativos de crédito no país por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.167
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2776"
+id: "bcb:resolucao:2776"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2776"
 titulo: "Resolução Nº 2.776"
-data_publicacao: "2000-10-03"
+data: "2000-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as condições gerais de alienação das ações de propriedade da União, de emissão do Banco do Estado de São Paulo S.A. - BANESPA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2776"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-03"
 ementa: "Estabelece as condições gerais de alienação das ações de propriedade da União, de emissão do Banco do Estado de São Paulo S.A. - BANESPA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2776"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.776
 

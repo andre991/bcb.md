@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5228"
+id: "bcb:resolucao-cmn:5228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5228"
 titulo: "Resolução CMN N° 5.228"
-data_publicacao: "2025-07-01"
+data: "2025-07-01"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas do Capítulo 11 (Programas de Investimento Agropecuário – InvestAgro) do Manual de Crédito Rural – MCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-01"
 ementa: "Ajusta normas do Capítulo 11 (Programas de Investimento Agropecuário – InvestAgro) do Manual de Crédito Rural – MCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.228
 

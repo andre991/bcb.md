@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4083"
+id: "bcb:resolucao:4083"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4083"
 titulo: "Resolução Nº 4.083"
-data_publicacao: "2012-05-22"
+data: "2012-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de operações de crédito rural de custeio e investimento no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) aos agricultores familiares que tiveram prejuízos em decorrência das enchentes na região Norte."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4083"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-22"
 ementa: "Autoriza a renegociação de operações de crédito rural de custeio e investimento no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) aos agricultores familiares que tiveram prejuízos em decorrência das enchentes na região Norte."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4083"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.083
 

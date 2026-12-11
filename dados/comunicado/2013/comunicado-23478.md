@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23478"
+id: "bcb:comunicado:23478"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23478"
 titulo: "Comunicado Nº 23.478"
-data_publicacao: "2013-02-14"
+data: "2013-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 09, 10, 11, 12 e 13 de fevereiro de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23478"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-14"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 09, 10, 11, 12 e 13 de fevereiro de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23478"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.478
 

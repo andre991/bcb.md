@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22838"
+id: "bcb:comunicado:22838"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22838"
 titulo: "Comunicado Nº 22.838"
-data_publicacao: "2012-08-15"
+data: "2012-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Economia e Crédito Mútuo dos Servidores da Polícia Militar do Distrito Federal - Aspomcred, em consonância com o disposto nos incisos I, II e III e no parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22838"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-15"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Economia e Crédito Mútuo dos Servidores da Polícia Militar do Distrito Federal - Aspomcred, em consonância com o disposto nos incisos I, II e III e no parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22838"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.838
 

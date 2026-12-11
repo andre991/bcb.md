@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-538"
+id: "bcb:ato-de-diretor:538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "538"
 titulo: "Ato de Diretor Nº 538"
-data_publicacao: "2014-12-26"
+data: "2014-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Guarumoto Administração de Consórcios S/C Ltda. - Em liquidação extrajudicial - Designação de membro para compor a Comissão de Inquérito e prorrogação do prazo para conclusão dos trabalhos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-26"
 ementa: "Guarumoto Administração de Consórcios S/C Ltda. - Em liquidação extrajudicial - Designação de membro para compor a Comissão de Inquérito e prorrogação do prazo para conclusão dos trabalhos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 538
 

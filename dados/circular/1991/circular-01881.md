@@ -1,15 +1,20 @@
 ---
-id: "circular-1881"
+id: "bcb:circular:1881"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1881"
 titulo: "Circular Nº 1.881"
-data_publicacao: "1991-01-17"
+data: "1991-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui do cômputo dos limites de imobilização de que trata a Resolução 1.558, de 22/12/88, os valores correspondentes às cotas patrimoniais da Cetip, bem como aos títulos patrimoniais de bolsas de valores e de bolsas de mercadorias e de futuros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1881"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-17"
 ementa: "Exclui do cômputo dos limites de imobilização de que trata a Resolução 1.558, de 22/12/88, os valores correspondentes às cotas patrimoniais da Cetip, bem como aos títulos patrimoniais de bolsas de valores e de bolsas de mercadorias e de futuros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1881"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.881
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18574"
+id: "bcb:comunicado:18574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18574"
 titulo: "COMUNICADO N. 018574"
-data_publicacao: "2009-06-16"
+data: "2009-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Corretores de Seguros, de Capitalização e de Previdência Privada da Micro Região de Goiânia, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-16"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Corretores de Seguros, de Capitalização e de Previdência Privada da Micro Região de Goiânia, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018574
 

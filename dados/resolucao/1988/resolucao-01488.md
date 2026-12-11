@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1488"
+id: "bcb:resolucao:1488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1488"
 titulo: "Resolução Nº 1.488"
-data_publicacao: "1988-05-26"
+data: "1988-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ASSISTENCIA ESPECIAL AOS CANAVICULTORES PREJUDICADOS PELA SECA NA AREA DA SUDENE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-05-26"
 ementa: "CREDITO RURAL - ASSISTENCIA ESPECIAL AOS CANAVICULTORES PREJUDICADOS PELA SECA NA AREA DA SUDENE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.488
 

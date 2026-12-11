@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22382"
+id: "bcb:comunicado:22382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22382"
 titulo: "Comunicado Nº 22.382"
-data_publicacao: "2012-05-02"
+data: "2012-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento do Espírito Santo S/A - BANDES."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento do Espírito Santo S/A - BANDES."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.382
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-24"
+id: "bcb:ato-de-diretor:24"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "24"
 titulo: "ATO-DE-DIRETOR N. 000024"
-data_publicacao: "1997-02-28"
+data: "1997-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO nas empresas BANCO DO PROGRESSO S.A. (CGC n. 22.531.842/0001-02) e LEASING PROGRESSO S.A. - ARRENDA- MENTO MERCANTIL (CGC n. 42.507.152/0001-25), ambas em liquidacao ex- trajudicial, com sede em Belo Horizonte (MG), COMISSAO composta pelo Sr. MARIO COSTA DOS SANTOS (matricula n. 6.913.698-X), na funcao de Presidente, e pelos Srs. ABDON RODRIGUES DE ANDRADE (matricula n. 0.002.838-X) e ALVARO LUIZ TORRES ASSUMPCAO (matricula n. 0.615.370- 4), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=24"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-28"
 ementa: "nomear, para proceder a INQUERITO nas empresas BANCO DO PROGRESSO S.A. (CGC n. 22.531.842/0001-02) e LEASING PROGRESSO S.A. - ARRENDA- MENTO MERCANTIL (CGC n. 42.507.152/0001-25), ambas em liquidacao ex- trajudicial, com sede em Belo Horizonte (MG), COMISSAO composta pelo Sr. MARIO COSTA DOS SANTOS (matricula n. 6.913.698-X), na funcao de Presidente, e pelos Srs. ABDON RODRIGUES DE ANDRADE (matricula n. 0.002.838-X) e ALVARO LUIZ TORRES ASSUMPCAO (matricula n. 0.615.370- 4), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=24"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000024
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2715"
+id: "bcb:comunicado:2715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2715"
 titulo: "COMUNICADO N. 002715"
-data_publicacao: "1992-02-12"
+data: "1992-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE FEVEREIRO DE 1992 E A TRD PARA OS DIAS 13, 14, 17, 18, 19, 20, 21, 24, 25, 26, 27 E 28 DE FEVEREIRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-12"
 ementa: "FIXA A TR PARA O MES DE FEVEREIRO DE 1992 E A TRD PARA OS DIAS 13, 14, 17, 18, 19, 20, 21, 24, 25, 26, 27 E 28 DE FEVEREIRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002715
 

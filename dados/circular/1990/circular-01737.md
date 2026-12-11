@@ -1,15 +1,20 @@
 ---
-id: "circular-1737"
+id: "bcb:circular:1737"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1737"
 titulo: "Circular Nº 1.737"
-data_publicacao: "1990-05-24"
+data: "1990-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - FIXACAO EM BONUS DO TESOURO NACIONAL DO VALOR LIMITE DOS CHEQUES A SEREM TROCADOS NAS SESSOES ESPECIFICAS - EQUIPARACAO DO VALOR LIMITE AO DETERMINADO PELA LEI EM CRUZEIROS A 100 BTN."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1737"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-24"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - FIXACAO EM BONUS DO TESOURO NACIONAL DO VALOR LIMITE DOS CHEQUES A SEREM TROCADOS NAS SESSOES ESPECIFICAS - EQUIPARACAO DO VALOR LIMITE AO DETERMINADO PELA LEI EM CRUZEIROS A 100 BTN."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1737"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.737
 

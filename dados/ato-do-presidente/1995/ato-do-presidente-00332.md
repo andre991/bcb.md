@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-332"
+id: "bcb:ato-do-presidente:332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "332"
 titulo: "ATO-PRESI N. 000332"
-data_publicacao: "1995-07-19"
+data: "1995-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. CASSIOMAR GARCIA SILVA das funcoes de Presidente da Comissao instaurada para proceder a INQUERITO na empresa TRANS-AMERICANA CONSORCIO NACIONAL LTDA., em regime de liquidacao extrajudicial e com sede em Brasilia (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-19"
 ementa: "I - dispensar o Sr. CASSIOMAR GARCIA SILVA das funcoes de Presidente da Comissao instaurada para proceder a INQUERITO na empresa TRANS-AMERICANA CONSORCIO NACIONAL LTDA., em regime de liquidacao extrajudicial e com sede em Brasilia (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000332
 

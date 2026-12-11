@@ -1,15 +1,20 @@
 ---
-id: "circular-3856"
+id: "bcb:circular:3856"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3856"
 titulo: "Circular N° 3.856"
-data_publicacao: "2017-11-10"
+data: "2017-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a atividade de auditoria interna nas administradoras de consórcio e nas instituições de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3856"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-10"
 ementa: "Dispõe sobre a atividade de auditoria interna nas administradoras de consórcio e nas instituições de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3856"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.856
 

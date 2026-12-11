@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2954"
+id: "bcb:carta-circular:2954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2954"
 titulo: "Carta Circular Nº 2.954"
-data_publicacao: "2001-02-01"
+data: "2001-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera função de conta no COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-01"
 ementa: "Altera função de conta no COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.954
 

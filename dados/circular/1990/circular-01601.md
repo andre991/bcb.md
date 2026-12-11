@@ -1,15 +1,20 @@
 ---
-id: "circular-1601"
+id: "bcb:circular:1601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1601"
 titulo: "Circular Nº 1.601"
-data_publicacao: "1990-03-20"
+data: "1990-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "(*)"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-20"
 ementa: "(*)"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.601
 

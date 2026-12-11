@@ -1,15 +1,20 @@
 ---
-id: "circular-1749"
+id: "bcb:circular:1749"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1749"
 titulo: "Circular Nº 1.749"
-data_publicacao: "1990-06-07"
+data: "1990-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - CONVERSOES DE CRUZADOS NOVOS PARA CRUZEIROS - FIXACAO DE PRAZO PARA REGISTRO NO SISBACEN - MOVIMENTACAO DAS RESERVAS BANCARIAS EFETUADA COM A DATA DO DIA DO REGISTRO DA OPERACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1749"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-07"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - CONVERSOES DE CRUZADOS NOVOS PARA CRUZEIROS - FIXACAO DE PRAZO PARA REGISTRO NO SISBACEN - MOVIMENTACAO DAS RESERVAS BANCARIAS EFETUADA COM A DATA DO DIA DO REGISTRO DA OPERACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1749"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.749
 

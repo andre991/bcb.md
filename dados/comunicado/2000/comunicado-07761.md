@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7761"
+id: "bcb:comunicado:7761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7761"
 titulo: "COMUNICADO N. 007761"
-data_publicacao: "2000-08-07"
+data: "2000-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a liberacao da indisponibilidade dos bens dos ex-administradores da BAMERINDUS S.A. PARTICIPACOES E EMPREENDIMENTOS - Em Liquidacao Extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-07"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a liberacao da indisponibilidade dos bens dos ex-administradores da BAMERINDUS S.A. PARTICIPACOES E EMPREENDIMENTOS - Em Liquidacao Extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007761
 

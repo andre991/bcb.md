@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40863"
+id: "bcb:comunicado:40863"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40863"
 titulo: "Comunicado N° 40.863"
-data_publicacao: "2023-11-01"
+data: "2023-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o calendário das reuniões ordinárias do Comitê de Estabilidade Financeira (Comef) para o ano de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40863"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-01"
 ementa: "Divulga o calendário das reuniões ordinárias do Comitê de Estabilidade Financeira (Comef) para o ano de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40863"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.863
 

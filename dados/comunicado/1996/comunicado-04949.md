@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4949"
+id: "bcb:comunicado:4949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4949"
 titulo: "COMUNICADO N. 004949"
-data_publicacao: "1996-01-02"
+data: "1996-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite, as Instituicoes Finan- ceiras e Bolsas de Valores, soli- citacao de autoridade judiciaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-02"
 ementa: "Transmite, as Instituicoes Finan- ceiras e Bolsas de Valores, soli- citacao de autoridade judiciaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004949
 

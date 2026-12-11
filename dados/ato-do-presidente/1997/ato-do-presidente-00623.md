@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-623"
+id: "bcb:ato-do-presidente:623"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "623"
 titulo: "ATO-PRESI N. 000623"
-data_publicacao: "1997-02-21"
+data: "1997-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da OLIMPIA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.152.673/0001-14), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=623"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-21"
 ementa: "I - decretar a liquidacao extrajudicial da OLIMPIA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.152.673/0001-14), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=623"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000623
 

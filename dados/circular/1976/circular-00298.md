@@ -1,15 +1,20 @@
 ---
-id: "circular-298"
+id: "bcb:circular:298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "298"
 titulo: "Circular Nº 298"
-data_publicacao: "1976-04-22"
+data: "1976-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "CONTRATOS DE ABERTURA DE CREDITO EM CONTA CORRENTE - SUJEICAO A RESOLUCAO 368."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-04-22"
 ementa: "CONTRATOS DE ABERTURA DE CREDITO EM CONTA CORRENTE - SUJEICAO A RESOLUCAO 368."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 298
 

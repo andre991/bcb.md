@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25268"
+id: "bcb:comunicado:25268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25268"
 titulo: "Comunicado Nº 25.268"
-data_publicacao: "2014-02-12"
+data: "2014-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteração da grade de horários para registro e liquidação de ordens de transferência de fundos por conta de clientes, no último dia útil do ano, no âmbito do Sistema de Transferência de Reservas - STR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-12"
 ementa: "Divulga alteração da grade de horários para registro e liquidação de ordens de transferência de fundos por conta de clientes, no último dia útil do ano, no âmbito do Sistema de Transferência de Reservas - STR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.268
 

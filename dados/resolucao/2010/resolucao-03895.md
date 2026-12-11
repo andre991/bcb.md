@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3895"
+id: "bcb:resolucao:3895"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3895"
 titulo: "Resolução Nº 3.895"
-data_publicacao: "2010-07-29"
+data: "2010-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.809, de 28 de outubro de 2009, que dispõe sobre a adoção dos procedimentos de classificação, registro contábil e divulgação das operações de venda ou de transferência de ativos financeiros de que trata a Resolução nº 3.533, de 31 de janeiro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3895"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-29"
 ementa: "Altera a Resolução nº 3.809, de 28 de outubro de 2009, que dispõe sobre a adoção dos procedimentos de classificação, registro contábil e divulgação das operações de venda ou de transferência de ativos financeiros de que trata a Resolução nº 3.533, de 31 de janeiro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3895"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.895
 

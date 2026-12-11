@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22013"
+id: "bcb:comunicado:22013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22013"
 titulo: "Comunicado Nº 22.013"
-data_publicacao: "2012-02-15"
+data: "2012-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento do Banco Geração Futuro de Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-15"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento do Banco Geração Futuro de Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.013
 

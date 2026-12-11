@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5180"
+id: "bcb:resolucao-cmn:5180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5180"
 titulo: "Resolução CMN N° 5.180"
-data_publicacao: "2024-09-27"
+data: "2024-09-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a metodologia de cálculo da Taxa Prefixada e da Taxa Prefixada do Programa de Financiamento às Micro, Pequenas e Médias Empresas, de que trata a Lei nº 13.483, de 21 de setembro de 2017, e demais critérios aplicáveis."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-27"
 ementa: "Dispõe sobre a metodologia de cálculo da Taxa Prefixada e da Taxa Prefixada do Programa de Financiamento às Micro, Pequenas e Médias Empresas, de que trata a Lei nº 13.483, de 21 de setembro de 2017, e demais critérios aplicáveis."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.180
 

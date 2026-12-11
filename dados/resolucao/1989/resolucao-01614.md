@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1614"
+id: "bcb:resolucao:1614"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1614"
 titulo: "Resolução Nº 1.614"
-data_publicacao: "1989-06-29"
+data: "1989-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PROPOE A PRORROGACAO DO PRAZO DE VENCIMENTO DOS FINANCIAMENTOS DE CUSTEIO DA SOJA ATE A DATA-LIMITE DE 15/09/89 - SAFRA 1988 1989."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1614"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-06-29"
 ementa: "CREDITO RURAL - PROPOE A PRORROGACAO DO PRAZO DE VENCIMENTO DOS FINANCIAMENTOS DE CUSTEIO DA SOJA ATE A DATA-LIMITE DE 15/09/89 - SAFRA 1988 1989."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1614"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.614
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18525"
+id: "bcb:comunicado:18525"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18525"
 titulo: "COMUNICADO N. 018525"
-data_publicacao: "2009-05-29"
+data: "2009-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Goldman Sachs do Brasil Banco Múltiplo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18525"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-29"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Goldman Sachs do Brasil Banco Múltiplo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18525"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018525
 

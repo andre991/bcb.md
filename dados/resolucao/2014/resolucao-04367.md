@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4367"
+id: "bcb:resolucao:4367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4367"
 titulo: "Resolução Nº 4.367"
-data_publicacao: "2014-09-11"
+data: "2014-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga resoluções sem função por decurso de prazo ou por regulamentação superveniente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-11"
 ementa: "Revoga resoluções sem função por decurso de prazo ou por regulamentação superveniente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.367
 

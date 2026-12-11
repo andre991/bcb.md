@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21330"
+id: "bcb:comunicado:21330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21330"
 titulo: "COMUNICADO N. 021330"
-data_publicacao: "2011-08-03"
+data: "2011-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização de informações referentes ao preenchimento dos documentos de que trata a Carta Circular nº 3.517, de 27 de julho de 2011, relativos ao Sistema de Informações de Créditos (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-03"
 ementa: "Comunica atualização de informações referentes ao preenchimento dos documentos de que trata a Carta Circular nº 3.517, de 27 de julho de 2011, relativos ao Sistema de Informações de Créditos (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021330
 

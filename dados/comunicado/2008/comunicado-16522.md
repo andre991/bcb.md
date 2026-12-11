@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16522"
+id: "bcb:comunicado:16522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16522"
 titulo: "COMUNICADO N. 016522"
-data_publicacao: "2008-02-15"
+data: "2008-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco GMAC S.A., bem como na GMAC Administradora De Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco GMAC S.A., bem como na GMAC Administradora De Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016522
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-86"
+id: "bcb:instrucao-normativa-bcb:86"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "86"
 titulo: "Instrução Normativa BCB N° 86"
-data_publicacao: "2021-03-12"
+data: "2021-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções de preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que trata a Instrução Normativa BCB nº 81, de 23 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=86"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-12"
 ementa: "Altera o Leiaute e as Instruções de preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que trata a Instrução Normativa BCB nº 81, de 23 de fevereiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=86"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 86
 

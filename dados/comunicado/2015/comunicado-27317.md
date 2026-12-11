@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27317"
+id: "bcb:comunicado:27317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27317"
 titulo: "Comunicado Nº 27.317"
-data_publicacao: "2015-02-26"
+data: "2015-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Credito de Livre Admissão Sul-Litorânea do Espírito Santo - Sicoob Sul-Litorâneo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Credito de Livre Admissão Sul-Litorânea do Espírito Santo - Sicoob Sul-Litorâneo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.317
 

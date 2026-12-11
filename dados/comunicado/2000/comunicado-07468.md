@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7468"
+id: "bcb:comunicado:7468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7468"
 titulo: "COMUNICADO N. 007468"
-data_publicacao: "2000-04-20"
+data: "2000-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco de Desenvolvimento do Estado da Bahia S/A.- Desenbanco"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-20"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco de Desenvolvimento do Estado da Bahia S/A.- Desenbanco"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007468
 

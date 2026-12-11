@@ -1,15 +1,20 @@
 ---
-id: "circular-1760"
+id: "bcb:circular:1760"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1760"
 titulo: "Circular Nº 1.760"
-data_publicacao: "1990-06-19"
+data: "1990-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "HORARIO DE ATENDIMENTO AO PUBLICO EM VIRTUDE DO JOGO DA SELECAO BRASILEIRA NA COPA DO MUNDO DE FUTEBOL EM 20/06/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1760"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-19"
 ementa: "HORARIO DE ATENDIMENTO AO PUBLICO EM VIRTUDE DO JOGO DA SELECAO BRASILEIRA NA COPA DO MUNDO DE FUTEBOL EM 20/06/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1760"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.760
 

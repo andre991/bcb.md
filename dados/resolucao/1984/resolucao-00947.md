@@ -1,15 +1,20 @@
 ---
-id: "resolucao-947"
+id: "bcb:resolucao:947"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "947"
 titulo: "Resolução Nº 947"
-data_publicacao: "1984-08-21"
+data: "1984-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS(IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NAS OPERACOES DE CREDITO REALIZADAS PELO BANCO DO BRASIL S/A, COM RECURSOS DO FUNDO DE DESENVOLVIMENTO DE PROGRAMAS COOPERATIVOS OU COMUNITARIOS DE INFRAESTRUTURAS RURAIS (FUNDEC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=947"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-21"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS(IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NAS OPERACOES DE CREDITO REALIZADAS PELO BANCO DO BRASIL S/A, COM RECURSOS DO FUNDO DE DESENVOLVIMENTO DE PROGRAMAS COOPERATIVOS OU COMUNITARIOS DE INFRAESTRUTURAS RURAIS (FUNDEC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=947"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 947
 

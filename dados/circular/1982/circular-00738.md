@@ -1,15 +1,20 @@
 ---
-id: "circular-738"
+id: "bcb:circular:738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "738"
 titulo: "Circular Nº 738"
-data_publicacao: "1982-10-06"
+data: "1982-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas complementares a Resolução nº 766/1982, para disciplinar a assunção, por pessoas jurídicas não financeiras, de compromissos de compra a termo de ORTN com opção pelo reajustamento de seu valor com base na correção cambial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-10-06"
 ementa: "Estabelece normas complementares a Resolução nº 766/1982, para disciplinar a assunção, por pessoas jurídicas não financeiras, de compromissos de compra a termo de ORTN com opção pelo reajustamento de seu valor com base na correção cambial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 738
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1037"
+id: "bcb:resolucao:1037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1037"
 titulo: "Resolução Nº 1.037"
-data_publicacao: "1985-08-15"
+data: "1985-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES DE TITULOS E VALORES MOBILIARIOS (IOF) - REQUISITOS E CONDICOES A SEREM OBSERVADAS NA CONCESSAO DE ISENCAO TRIBUTARIA AS MICROEMPRESAS- LEI 7256, DE 27/11/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-08-15"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES DE TITULOS E VALORES MOBILIARIOS (IOF) - REQUISITOS E CONDICOES A SEREM OBSERVADAS NA CONCESSAO DE ISENCAO TRIBUTARIA AS MICROEMPRESAS- LEI 7256, DE 27/11/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.037
 

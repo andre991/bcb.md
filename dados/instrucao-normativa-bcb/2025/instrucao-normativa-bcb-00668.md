@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-668"
+id: "bcb:instrucao-normativa-bcb:668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "668"
 titulo: "Instrução Normativa BCB N° 668"
-data_publicacao: "2025-09-26"
+data: "2025-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas complementares ao Regulamento para o Programa de Pós-Graduação – PPG do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-26"
 ementa: "Estabelece normas complementares ao Regulamento para o Programa de Pós-Graduação – PPG do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 668
 

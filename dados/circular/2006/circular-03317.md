@@ -1,15 +1,20 @@
 ---
-id: "circular-3317"
+id: "bcb:circular:3317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3317"
 titulo: "Circular Nº 3.317"
-data_publicacao: "2006-03-29"
+data: "2006-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos a serem observados na formalização de pleitos para participação ou aumento de participação estrangeira no capital de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, em complemento às disposições da Circular 3.179, de 2003, bem como para instalação, no País, de agências de instituições financeiras domiciliadas no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-29"
 ementa: "Dispõe sobre procedimentos a serem observados na formalização de pleitos para participação ou aumento de participação estrangeira no capital de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, em complemento às disposições da Circular 3.179, de 2003, bem como para instalação, no País, de agências de instituições financeiras domiciliadas no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.317
 

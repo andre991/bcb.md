@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1660"
+id: "bcb:resolucao:1660"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1660"
 titulo: "Resolução Nº 1.660"
-data_publicacao: "1989-10-26"
+data: "1989-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o regulamento que disciplina a conversão, em valores mobiliários, das quotas de emissão do Fundo de Investimentos da Amazônia (Finam), do Fundo de Investimentos do Nordeste (Finor), do Fundo de Investimentos Setoriais (Fiset) e do Fundo de Recuperação do Estado do Espírito Santo (Funres)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1660"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-26"
 ementa: "Aprova o regulamento que disciplina a conversão, em valores mobiliários, das quotas de emissão do Fundo de Investimentos da Amazônia (Finam), do Fundo de Investimentos do Nordeste (Finor), do Fundo de Investimentos Setoriais (Fiset) e do Fundo de Recuperação do Estado do Espírito Santo (Funres)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1660"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.660
 

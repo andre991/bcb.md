@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20017"
+id: "bcb:comunicado:20017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20017"
 titulo: "COMUNICADO N. 020017"
-data_publicacao: "2010-08-10"
+data: "2010-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Mútuo dos Empresários de Franca e Região Cred- Acif."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-10"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Mútuo dos Empresários de Franca e Região Cred- Acif."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020017
 

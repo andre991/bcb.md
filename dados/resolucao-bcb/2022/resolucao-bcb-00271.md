@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-271"
+id: "bcb:resolucao-bcb:271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "271"
 titulo: "Resolução BCB N° 271"
-data_publicacao: "2022-12-08"
+data: "2022-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Resolução BCB nº 248, de 5 de outubro de 2022, que dispõe sobre as despesas a serem executadas com a concessão de diárias e passagens e com a realização de eventos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-08"
 ementa: "Revoga a Resolução BCB nº 248, de 5 de outubro de 2022, que dispõe sobre as despesas a serem executadas com a concessão de diárias e passagens e com a realização de eventos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 271
 

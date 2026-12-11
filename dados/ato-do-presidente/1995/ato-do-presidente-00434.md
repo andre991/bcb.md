@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-434"
+id: "bcb:ato-do-presidente:434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "434"
 titulo: "ATO-PRESI N. 000434"
-data_publicacao: "1995-12-26"
+data: "1995-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOSE ROBERTO ALVES das funcoes de interventor na ECONOMICO S.A. ARRENDAMENTO MERCANTIL - ECONLEASING (CGC n. 15.102.080/0001-63), sob intervencao e com sede em sao Caetano do Sul (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-26"
 ementa: "I - dispensar o Sr. JOSE ROBERTO ALVES das funcoes de interventor na ECONOMICO S.A. ARRENDAMENTO MERCANTIL - ECONLEASING (CGC n. 15.102.080/0001-63), sob intervencao e com sede em sao Caetano do Sul (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000434
 

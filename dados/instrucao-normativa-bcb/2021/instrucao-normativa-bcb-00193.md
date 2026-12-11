@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-193"
+id: "bcb:instrucao-normativa-bcb:193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "193"
 titulo: "Instrução Normativa BCB N° 193"
-data_publicacao: "2021-12-02"
+data: "2021-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 168, de 8 de outubro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-02"
 ementa: "Altera a Instrução Normativa BCB nº 168, de 8 de outubro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 193
 

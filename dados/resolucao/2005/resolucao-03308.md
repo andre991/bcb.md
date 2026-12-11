@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3308"
+id: "bcb:resolucao:3308"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3308"
 titulo: "Resolução Nº 3.308"
-data_publicacao: "2005-08-31"
+data: "2005-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as normas que disciplinam a aplicação dos recursos das reservas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização e das entidades abertas de previdência complementar, bem como a aceitação dos ativos correspondentes como garantidores dos respectivos recursos, na forma da legislação e da regulamentação em vigor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3308"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-31"
 ementa: "Altera as normas que disciplinam a aplicação dos recursos das reservas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização e das entidades abertas de previdência complementar, bem como a aceitação dos ativos correspondentes como garantidores dos respectivos recursos, na forma da legislação e da regulamentação em vigor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3308"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.308
 

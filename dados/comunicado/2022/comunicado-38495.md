@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38495"
+id: "bcb:comunicado:38495"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38495"
 titulo: "Comunicado N° 38.495"
-data_publicacao: "2022-03-29"
+data: "2022-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a suspensão da implantação da nova versão do protocolo de segurança das mensagens e dos arquivos do Catálogo de Serviços do SFN que trafegam na Rede do Sistema Financeiro Nacional (RSFN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38495"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-29"
 ementa: "Comunica a suspensão da implantação da nova versão do protocolo de segurança das mensagens e dos arquivos do Catálogo de Serviços do SFN que trafegam na Rede do Sistema Financeiro Nacional (RSFN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38495"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.495
 

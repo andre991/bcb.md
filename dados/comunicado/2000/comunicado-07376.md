@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7376"
+id: "bcb:comunicado:7376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7376"
 titulo: "COMUNICADO N. 007376"
-data_publicacao: "2000-03-22"
+data: "2000-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Sudameris de Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-22"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Sudameris de Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007376
 

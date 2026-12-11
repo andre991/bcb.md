@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16520"
+id: "bcb:comunicado:16520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16520"
 titulo: "COMUNICADO N. 016520"
-data_publicacao: "2008-02-15"
+data: "2008-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Standard de Investimentos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Standard de Investimentos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016520
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-402"
+id: "bcb:ato-de-diretor:402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "402"
 titulo: "ATO-DE-DIRETOR N. 000402"
-data_publicacao: "2009-12-14"
+data: "2009-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 30 (trinta) dias, a contar do dia 20.12.2009, o prazo para conclusão do inquérito procedido na COOPERATIVA DE CRÉDITO RURAL DO VALE DO PARAÍBA LTDA. - COOPERVALE - Em liquidação extrajudicial (CNPJ 00.177.554/0001-69), com sede em Resende (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-14"
 ementa: "prorrogar, por 30 (trinta) dias, a contar do dia 20.12.2009, o prazo para conclusão do inquérito procedido na COOPERATIVA DE CRÉDITO RURAL DO VALE DO PARAÍBA LTDA. - COOPERVALE - Em liquidação extrajudicial (CNPJ 00.177.554/0001-69), com sede em Resende (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000402
 

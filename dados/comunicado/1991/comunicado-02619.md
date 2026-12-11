@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2619"
+id: "bcb:comunicado:2619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2619"
 titulo: "COMUNICADO N. 002619"
-data_publicacao: "1991-12-05"
+data: "1991-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NOS DIAS 07, 08 E 09 DE DEZEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-05"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NOS DIAS 07, 08 E 09 DE DEZEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002619
 

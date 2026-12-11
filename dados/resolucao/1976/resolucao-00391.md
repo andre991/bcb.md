@@ -1,15 +1,20 @@
 ---
-id: "resolucao-391"
+id: "bcb:resolucao:391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "391"
 titulo: "Resolução Nº 391"
-data_publicacao: "1976-11-01"
+data: "1976-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "CAMBIO DE EXPORTACAO - CONTRATOS DE CAMBIO REFERENTES A EXPORTACAO, CELEBRADOS A PARTIR DE 01/01/77, SOMENTE PODERAO SER LIQUIDADOS COM O PREVIO RECEBIMENTO DA MOEDA ESTRANGEIRA, MEDIANTE CREDITO EM CONTA MANTIDA NO EXTERIOR POR BANCO AUTORIZADO A OPERAR EM CAMBIO. OUTRAS FORMAS DE LIQUIDACAO DE CONTRATOS DE CAMBIO. REGULAMENTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-11-01"
 ementa: "CAMBIO DE EXPORTACAO - CONTRATOS DE CAMBIO REFERENTES A EXPORTACAO, CELEBRADOS A PARTIR DE 01/01/77, SOMENTE PODERAO SER LIQUIDADOS COM O PREVIO RECEBIMENTO DA MOEDA ESTRANGEIRA, MEDIANTE CREDITO EM CONTA MANTIDA NO EXTERIOR POR BANCO AUTORIZADO A OPERAR EM CAMBIO. OUTRAS FORMAS DE LIQUIDACAO DE CONTRATOS DE CAMBIO. REGULAMENTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 391
 

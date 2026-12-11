@@ -1,15 +1,20 @@
 ---
-id: "resolucao-530"
+id: "bcb:resolucao:530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "530"
 titulo: "Resolução Nº 530"
-data_publicacao: "1979-04-18"
+data: "1979-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS A PRAZO, RESTRICOES A EMISSAO DE CERTIFICADOS POR BANCOS COMERCIAIS - PRAZO MINIMO PARA RECEBIMENTO DE DEPOSITOS A PRAZO, COM OU SEM EMISSAO DE CERTIFICADOS, PELOS BANCOS DE INVESTIMENTO E PELOS BANCOS DE DESENVOLVIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-04-18"
 ementa: "DEPOSITOS A PRAZO, RESTRICOES A EMISSAO DE CERTIFICADOS POR BANCOS COMERCIAIS - PRAZO MINIMO PARA RECEBIMENTO DE DEPOSITOS A PRAZO, COM OU SEM EMISSAO DE CERTIFICADOS, PELOS BANCOS DE INVESTIMENTO E PELOS BANCOS DE DESENVOLVIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 530
 

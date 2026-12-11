@@ -1,15 +1,20 @@
 ---
-id: "circular-1043"
+id: "bcb:circular:1043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1043"
 titulo: "Circular Nº 1.043"
-data_publicacao: "1986-06-25"
+data: "1986-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "DIFERIMENTO DE DESPESAS - AJUSTE AO PROGRAMA DE ESTABILIZACAO ECONOMICA. DECRETO-LEI 2284, DE 11/03/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-06-25"
 ementa: "DIFERIMENTO DE DESPESAS - AJUSTE AO PROGRAMA DE ESTABILIZACAO ECONOMICA. DECRETO-LEI 2284, DE 11/03/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.043
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3885"
+id: "bcb:carta-circular:3885"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3885"
 titulo: "Carta Circular N° 3.885"
-data_publicacao: "2018-06-11"
+data: "2018-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de Preenchimento e o leiaute dos documentos 4060 - Balancete Patrimonial Analítico e 4066 - Balanço Patrimonial Analítico, relativos ao Conglomerado Prudencial, de que trata a Carta Circular nº 3.651, de 25 de abril de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3885"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-11"
 ementa: "Altera as Instruções de Preenchimento e o leiaute dos documentos 4060 - Balancete Patrimonial Analítico e 4066 - Balanço Patrimonial Analítico, relativos ao Conglomerado Prudencial, de que trata a Carta Circular nº 3.651, de 25 de abril de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3885"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.885
 

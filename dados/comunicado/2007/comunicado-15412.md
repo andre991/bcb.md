@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15412"
+id: "bcb:comunicado:15412"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15412"
 titulo: "COMUNICADO N. 015412"
-data_publicacao: "2007-03-02"
+data: "2007-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O VALOR DA UNIDADE PADRÃO DE CAPITAL (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15412"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-02"
 ementa: "DIVULGA O VALOR DA UNIDADE PADRÃO DE CAPITAL (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15412"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015412
 

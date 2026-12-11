@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4766"
+id: "bcb:comunicado:4766"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4766"
 titulo: "COMUNICADO N. 004766"
-data_publicacao: "1995-09-11"
+data: "1995-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF refe- rentes aos dias 07 e 08 de setembro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4766"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-11"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF refe- rentes aos dias 07 e 08 de setembro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4766"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004766
 

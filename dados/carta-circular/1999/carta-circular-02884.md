@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2884"
+id: "bcb:carta-circular:2884"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2884"
 titulo: "Carta Circular Nº 2.884"
-data_publicacao: "1999-12-06"
+data: "1999-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os criterios de selecao das instituicoes credenciadas a operar com o Departamento de Operacoes do Mercado Aberto - DEMAB"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2884"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-06"
 ementa: "Altera os criterios de selecao das instituicoes credenciadas a operar com o Departamento de Operacoes do Mercado Aberto - DEMAB"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2884"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.884
 

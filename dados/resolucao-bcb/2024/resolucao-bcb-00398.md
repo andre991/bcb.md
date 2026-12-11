@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-398"
+id: "bcb:resolucao-bcb:398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "398"
 titulo: "Resolução BCB N° 398"
-data_publicacao: "2024-07-04"
+data: "2024-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 32, de 29 de outubro de 2020, que estabelece os requisitos técnicos e os procedimentos operacionais para a implementação no país do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-04"
 ementa: "Altera a Resolução BCB nº 32, de 29 de outubro de 2020, que estabelece os requisitos técnicos e os procedimentos operacionais para a implementação no país do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 398
 

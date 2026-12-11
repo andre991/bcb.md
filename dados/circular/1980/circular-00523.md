@@ -1,15 +1,20 @@
 ---
-id: "circular-523"
+id: "bcb:circular:523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "523"
 titulo: "Circular Nº 523"
-data_publicacao: "1980-04-23"
+data: "1980-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - RESOLUCAO 610, DE 18/04/80 - REGULAMENTACAO - NOVAS ALIQUOTAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-04-23"
 ementa: "IOF - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - RESOLUCAO 610, DE 18/04/80 - REGULAMENTACAO - NOVAS ALIQUOTAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 523
 

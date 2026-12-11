@@ -1,15 +1,20 @@
 ---
-id: "circular-1796"
+id: "bcb:circular:1796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1796"
 titulo: "Circular Nº 1.796"
-data_publicacao: "1990-08-13"
+data: "1990-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os custos das operações de assistência financeira - Resolução nº 1.598, de 29/3/1989."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-13"
 ementa: "Altera os custos das operações de assistência financeira - Resolução nº 1.598, de 29/3/1989."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.796
 

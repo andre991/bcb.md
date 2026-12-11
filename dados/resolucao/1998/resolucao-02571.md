@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2571"
+id: "bcb:resolucao:2571"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2571"
 titulo: "Resolução Nº 2.571"
-data_publicacao: "1998-12-17"
+data: "1998-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Cria as Notas do Banco Central do Brasil - Série A (NBCA), para fins de execução de política monetária."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2571"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-17"
 ementa: "Cria as Notas do Banco Central do Brasil - Série A (NBCA), para fins de execução de política monetária."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2571"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.571
 

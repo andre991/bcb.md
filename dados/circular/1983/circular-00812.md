@@ -1,15 +1,20 @@
 ---
-id: "circular-812"
+id: "bcb:circular:812"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "812"
 titulo: "Circular Nº 812"
-data_publicacao: "1983-09-01"
+data: "1983-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - CLASSIFICACAO DA RECEITA POR UNIDADE DA FEDERACAO NA QUAL OCORRA O PAGAMENTO PELO EXPORTADOR, COM A INSTITUICAO DO DEMONSTRATIVO DE RECOLHIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=812"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-09-01"
 ementa: "IMPOSTO DE EXPORTACAO - CLASSIFICACAO DA RECEITA POR UNIDADE DA FEDERACAO NA QUAL OCORRA O PAGAMENTO PELO EXPORTADOR, COM A INSTITUICAO DO DEMONSTRATIVO DE RECOLHIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=812"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 812
 

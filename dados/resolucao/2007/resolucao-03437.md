@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3437"
+id: "bcb:resolucao:3437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3437"
 titulo: "Resolução Nº 3.437"
-data_publicacao: "2007-01-22"
+data: "2007-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Contingenciamento de Crédito ao Setor Público. Alteração de Limite Inclusão do inciso VI do art. 9ºB e dos §§ 13 a 15 da Resolução nº 2.827, de 30 de março de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-01-22"
 ementa: "Contingenciamento de Crédito ao Setor Público. Alteração de Limite Inclusão do inciso VI do art. 9ºB e dos §§ 13 a 15 da Resolução nº 2.827, de 30 de março de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.437
 

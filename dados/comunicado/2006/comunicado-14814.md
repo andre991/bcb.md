@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14814"
+id: "bcb:comunicado:14814"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14814"
 titulo: "COMUNICADO N. 014814"
-data_publicacao: "2006-08-28"
+data: "2006-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Bantrial Corretora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14814"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-28"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Bantrial Corretora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14814"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014814
 

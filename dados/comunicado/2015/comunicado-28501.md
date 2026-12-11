@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28501"
+id: "bcb:comunicado:28501"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28501"
 titulo: "Comunicado N° 28.501"
-data_publicacao: "2015-09-23"
+data: "2015-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28501"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-23"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28501"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.501
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-153"
+id: "bcb:ato-do-presidente:153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "153"
 titulo: "ATO-PRESI N. 000153"
-data_publicacao: "1994-12-07"
+data: "1994-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. JOSE ROBERTO SKUPIEN das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-07"
 ementa: "dispensar o Sr. JOSE ROBERTO SKUPIEN das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000153
 

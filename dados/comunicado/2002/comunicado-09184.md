@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9184"
+id: "bcb:comunicado:9184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9184"
 titulo: "COMUNICADO N. 009184"
-data_publicacao: "2002-01-16"
+data: "2002-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Vision Corretora de Cambio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-16"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Vision Corretora de Cambio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009184
 

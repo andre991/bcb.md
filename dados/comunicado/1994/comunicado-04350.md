@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4350"
+id: "bcb:comunicado:4350"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4350"
 titulo: "COMUNICADO N. 004350"
-data_publicacao: "1994-12-20"
+data: "1994-12-20"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4350"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-20"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4350"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004350
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-379"
+id: "bcb:circular:379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "379"
 titulo: "Circular Nº 379"
-data_publicacao: "1978-06-20"
+data: "1978-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - RETENCAO DO CONTRAVALOR EM CRUZEIROS, A PARTIR DE 21/06/78, TRANSITORIAMENTE DESTINADO A SIMULTANEA CONSTITUICAO DE DEPOSITO, EM MOEDA ESTRANGEIRA, NA FORMA DA RESOLUCAO 432, DE 23/06/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-06-20"
 ementa: "EMPRESTIMOS EXTERNOS - RETENCAO DO CONTRAVALOR EM CRUZEIROS, A PARTIR DE 21/06/78, TRANSITORIAMENTE DESTINADO A SIMULTANEA CONSTITUICAO DE DEPOSITO, EM MOEDA ESTRANGEIRA, NA FORMA DA RESOLUCAO 432, DE 23/06/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 379
 

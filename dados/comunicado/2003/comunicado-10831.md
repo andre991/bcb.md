@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10831"
+id: "bcb:comunicado:10831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10831"
 titulo: "COMUNICADO N. 010831"
-data_publicacao: "2003-03-14"
+data: "2003-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Agência de Fomento do Estado do Amazonas S.A.-Afeam"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-14"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Agência de Fomento do Estado do Amazonas S.A.-Afeam"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010831
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45321"
+id: "bcb:comunicado:45321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45321"
 titulo: "Comunicado N° 45.321"
-data_publicacao: "2026-05-29"
+data: "2026-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em junho de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-29"
 ementa: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em junho de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.321
 

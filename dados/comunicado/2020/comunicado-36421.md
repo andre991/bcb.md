@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36421"
+id: "bcb:comunicado:36421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36421"
 titulo: "Comunicado N° 36.421"
-data_publicacao: "2020-11-20"
+data: "2020-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários a incidência da indisponibilidade sobre os bens de ex-administradores da UNILETRA CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-20"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários a incidência da indisponibilidade sobre os bens de ex-administradores da UNILETRA CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.421
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2035"
+id: "bcb:resolucao:2035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2035"
 titulo: "Resolução Nº 2.035"
-data_publicacao: "1993-12-17"
+data: "1993-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a quitação de financiamento habitacional por decurso de prazo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-17"
 ementa: "Dispõe sobre a quitação de financiamento habitacional por decurso de prazo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.035
 

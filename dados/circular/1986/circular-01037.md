@@ -1,15 +1,20 @@
 ---
-id: "circular-1037"
+id: "bcb:circular:1037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1037"
 titulo: "Circular Nº 1.037"
-data_publicacao: "1986-05-30"
+data: "1986-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "ARRECADACAO DO FUNDO DE GARANTIA POR TEMPO DE SERVICO (FGTS) - ALTERACAO NOS PRAZOS DE TRANSFERENCIA DOS RECURSOS AO BANCO DO BRASIL S/A - REVOGA A CIRCULAR 828, DE 06/12/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-30"
 ementa: "ARRECADACAO DO FUNDO DE GARANTIA POR TEMPO DE SERVICO (FGTS) - ALTERACAO NOS PRAZOS DE TRANSFERENCIA DOS RECURSOS AO BANCO DO BRASIL S/A - REVOGA A CIRCULAR 828, DE 06/12/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.037
 

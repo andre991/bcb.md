@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6174"
+id: "bcb:comunicado:6174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6174"
 titulo: "COMUNICADO N. 006174"
-data_publicacao: "1998-05-18"
+data: "1998-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-18"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006174
 

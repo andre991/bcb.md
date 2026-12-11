@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-608"
+id: "bcb:resolucao-bcb:608"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "608"
 titulo: "Resolução BCB N° 608"
-data_publicacao: "2026-11-25"
+data: "2026-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 265, de 25 de novembro de 2022, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações de instituição classificada como Tipo 3 enquadrada no Segmento 2 – S2, Segmento 3 – S3 ou Segmento 4 – S4, a Resolução BCB nº 201, de 11 de março de 2022, que dispõe sobre a metodologia facultativa simplificada para apuração do requerimento mínimo de Patrimônio de Referência Simplificado – PRS5 para as instituições classificadas como do Tipo 3, sobre os requisitos para opção por essa metodologia e sobre a estrutura simplificada de gerenciamento contínuo de riscos, e a Resolução BCB nº 198, de 11 de março de 2022, que dispõe sobre o requerimento mínimo de Patrimônio de Referência de Instituição de Pagamento – PRIP de conglomerado do Tipo 2 e de instituição de pagamento não integrante de conglomerado prudencial, sobre a metodologia de apuração desse requerimento e sobre a respectiva estrutura de gerenciamento contínuo de riscos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=608"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-25"
 ementa: "Altera a Resolução BCB nº 265, de 25 de novembro de 2022, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações de instituição classificada como Tipo 3 enquadrada no Segmento 2 – S2, Segmento 3 – S3 ou Segmento 4 – S4, a Resolução BCB nº 201, de 11 de março de 2022, que dispõe sobre a metodologia facultativa simplificada para apuração do requerimento mínimo de Patrimônio de Referência Simplificado – PRS5 para as instituições classificadas como do Tipo 3, sobre os requisitos para opção por essa metodologia e sobre a estrutura simplificada de gerenciamento contínuo de riscos, e a Resolução BCB nº 198, de 11 de março de 2022, que dispõe sobre o requerimento mínimo de Patrimônio de Referência de Instituição de Pagamento – PRIP de conglomerado do Tipo 2 e de instituição de pagamento não integrante de conglomerado prudencial, sobre a metodologia de apuração desse requerimento e sobre a respectiva estrutura de gerenciamento contínuo de riscos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=608"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 608
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31477"
+id: "bcb:comunicado:31477"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31477"
 titulo: "Comunicado N° 31.477"
-data_publicacao: "2017-12-14"
+data: "2017-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Itaú Unibanco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31477"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-14"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Itaú Unibanco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31477"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.477
 

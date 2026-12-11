@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32359"
+id: "bcb:comunicado:32359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32359"
 titulo: "Comunicado N° 32.359"
-data_publicacao: "2018-07-26"
+data: "2018-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Regional de Desenvolvimento do Extemo Sul - BRDE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Regional de Desenvolvimento do Extemo Sul - BRDE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.359
 

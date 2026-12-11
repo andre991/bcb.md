@@ -1,15 +1,20 @@
 ---
-id: "portaria-conjunta-18"
+id: "bcb:portaria-conjunta:18"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Portaria Conjunta"
 numero: "18"
 titulo: "Portaria Conjunta N° 18"
-data_publicacao: "2026-11-16"
+data: "2026-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece o fluxo operacional para a elaboração de cálculos judiciais relativos às execuções decorrentes da Ação Ordinária nº 2005.71.00.000178-0, referente à Gratificação de Atividade do Banco Central (GABC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=18"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-16"
 ementa: "Estabelece o fluxo operacional para a elaboração de cálculos judiciais relativos às execuções decorrentes da Ação Ordinária nº 2005.71.00.000178-0, referente à Gratificação de Atividade do Banco Central (GABC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=18"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Portaria Conjunta N° 18
 

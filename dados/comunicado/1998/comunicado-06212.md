@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6212"
+id: "bcb:comunicado:6212"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6212"
 titulo: "COMUNICADO N. 006212"
-data_publicacao: "1998-06-10"
+data: "1998-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga credenciamento de em- presa de transporte aereo in- ternacional nos termos do Comu- nicado DECAM no 1.025, de 10.07.87."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6212"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-10"
 ementa: "Divulga credenciamento de em- presa de transporte aereo in- ternacional nos termos do Comu- nicado DECAM no 1.025, de 10.07.87."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6212"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006212
 

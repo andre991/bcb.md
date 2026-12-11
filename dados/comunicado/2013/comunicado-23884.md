@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23884"
+id: "bcb:comunicado:23884"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23884"
 titulo: "Comunicado Nº 23.884"
-data_publicacao: "2013-05-06"
+data: "2013-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão de Associados da Região Sudoeste de Goiás - Sicredi Sudoeste GO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23884"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-06"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão de Associados da Região Sudoeste de Goiás - Sicredi Sudoeste GO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23884"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.884
 

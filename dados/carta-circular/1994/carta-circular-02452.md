@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2452"
+id: "bcb:carta-circular:2452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2452"
 titulo: "Carta Circular Nº 2.452"
-data_publicacao: "1994-05-02"
+data: "1994-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações ao Banco Central do Brasil - Operações ativas e passivas contratadas ao amparo da Resolução 2.066, de 25.04.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-02"
 ementa: "Dispõe sobre a remessa de informações ao Banco Central do Brasil - Operações ativas e passivas contratadas ao amparo da Resolução 2.066, de 25.04.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.452
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1215"
+id: "bcb:ato-do-presidente:1215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1215"
 titulo: "Ato-Presi Nº 1.215"
-data_publicacao: "2012-03-15"
+data: "2012-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Cooperativa de Crédito Rural de Rio Bonito Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-15"
 ementa: "Decreta a liquidação extrajudicial da Cooperativa de Crédito Rural de Rio Bonito Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-Presi Nº 1.215
 

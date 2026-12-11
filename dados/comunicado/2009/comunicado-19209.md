@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19209"
+id: "bcb:comunicado:19209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19209"
 titulo: "COMUNICADO N. 019209"
-data_publicacao: "2009-12-22"
+data: "2009-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a disponibilidade de novas instruções de preenchimento e leiautes dos documentos 3020, 3026 e 3030, de que trata a Carta-Circular nº 3.419, de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-22"
 ementa: "Comunica a disponibilidade de novas instruções de preenchimento e leiautes dos documentos 3020, 3026 e 3030, de que trata a Carta-Circular nº 3.419, de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019209
 

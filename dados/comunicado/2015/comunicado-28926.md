@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28926"
+id: "bcb:comunicado:28926"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28926"
 titulo: "Comunicado N° 28.926"
-data_publicacao: "2015-12-22"
+data: "2015-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 19, 20 e 21 de dezembro de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28926"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-22"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 19, 20 e 21 de dezembro de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28926"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.926
 

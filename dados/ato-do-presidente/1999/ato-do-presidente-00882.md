@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-882"
+id: "bcb:ato-do-presidente:882"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "882"
 titulo: "ATO-PRESI N. 000882"
-data_publicacao: "1999-11-18"
+data: "1999-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetido, pelo Ato PRESI N. 637, de 21.02.97, publicado no Diario Oficial da Uniao de 24.02.97, o BANCO DO PROGRESSO S.A. (CNPJ n. 22.531.842/0001-02), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=882"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-18"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetido, pelo Ato PRESI N. 637, de 21.02.97, publicado no Diario Oficial da Uniao de 24.02.97, o BANCO DO PROGRESSO S.A. (CNPJ n. 22.531.842/0001-02), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=882"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000882
 

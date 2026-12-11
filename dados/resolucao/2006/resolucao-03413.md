@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3413"
+id: "bcb:resolucao:3413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3413"
 titulo: "Resolução Nº 3.413"
-data_publicacao: "2006-10-04"
+data: "2006-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre reprogramação do pagamento das dívidas de financiamentos ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-04"
 ementa: "Dispõe sobre reprogramação do pagamento das dívidas de financiamentos ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.413
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5410"
+id: "bcb:comunicado:5410"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5410"
 titulo: "COMUNICADO N. 005410"
-data_publicacao: "1996-12-09"
+data: "1996-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a ser observa- dos nos dias 24 e 31.12.96,relativamen- te as operacoes de cambio e respectivos registros no SISBACEN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5410"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-09"
 ementa: "Define os procedimentos a ser observa- dos nos dias 24 e 31.12.96,relativamen- te as operacoes de cambio e respectivos registros no SISBACEN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5410"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005410
 

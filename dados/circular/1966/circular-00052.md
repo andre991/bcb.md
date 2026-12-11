@@ -1,15 +1,20 @@
 ---
-id: "circular-52"
+id: "bcb:circular:52"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "52"
 titulo: "Circular Nº 52"
-data_publicacao: "1966-09-16"
+data: "1966-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTO DO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - ESCLARECE QUE A EXECUCAO DOS SERVICOS TERA INICIO EM 19/11/66, COM BASE EM PROGRAMA A SER ESTABELECIDO PELO EXECUTANTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=52"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-09-16"
 ementa: "REGULAMENTO DO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - ESCLARECE QUE A EXECUCAO DOS SERVICOS TERA INICIO EM 19/11/66, COM BASE EM PROGRAMA A SER ESTABELECIDO PELO EXECUTANTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=52"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 52
 

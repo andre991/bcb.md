@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21404"
+id: "bcb:comunicado:21404"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21404"
 titulo: "COMUNICADO N. 021404"
-data_publicacao: "2011-08-24"
+data: "2011-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação de liquidação extrajudicial da Equipe S.A. Distribuidora de Títulos e Valores Mobiliários, a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21404"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-24"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação de liquidação extrajudicial da Equipe S.A. Distribuidora de Títulos e Valores Mobiliários, a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21404"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021404
 

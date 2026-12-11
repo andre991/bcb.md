@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9119"
+id: "bcb:comunicado:9119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9119"
 titulo: "COMUNICADO N. 009119"
-data_publicacao: "2001-12-20"
+data: "2001-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-20"
 ementa: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009119
 

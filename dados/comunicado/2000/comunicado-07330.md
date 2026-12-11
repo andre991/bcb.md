@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7330"
+id: "bcb:comunicado:7330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7330"
 titulo: "COMUNICADO N. 007330"
-data_publicacao: "2000-03-02"
+data: "2000-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos envolvendo pedido de operacoes de Redesconto do Banco Central, na modalidade de compra, com compromisso de revenda, de titulos pu- blicos federais registrados no Sistema Especial de Liquidacao e de Custodia (SELIC), de que trata a Circular n. 2.965, de 8 de fevereiro de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-02"
 ementa: "Divulga procedimentos envolvendo pedido de operacoes de Redesconto do Banco Central, na modalidade de compra, com compromisso de revenda, de titulos pu- blicos federais registrados no Sistema Especial de Liquidacao e de Custodia (SELIC), de que trata a Circular n. 2.965, de 8 de fevereiro de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007330
 

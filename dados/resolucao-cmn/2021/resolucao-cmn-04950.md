@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4950"
+id: "bcb:resolucao-cmn:4950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4950"
 titulo: "Resolução CMN N° 4.950"
-data_publicacao: "2021-09-30"
+data: "2021-09-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre os critérios contábeis aplicáveis às instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil na elaboração dos documentos contábeis consolidados do conglomerado prudencial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-30"
 ementa: "Dispõe sobre os critérios contábeis aplicáveis às instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil na elaboração dos documentos contábeis consolidados do conglomerado prudencial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.950
 

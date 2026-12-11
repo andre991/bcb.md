@@ -1,15 +1,20 @@
 ---
-id: "circular-2629"
+id: "bcb:circular:2629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2629"
 titulo: "Circular Nº 2.629"
-data_publicacao: "1995-10-26"
+data: "1995-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o limite para a concessão de empréstimos por entidades fechadas de previdência privada a seus participantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-26"
 ementa: "Dispõe sobre o limite para a concessão de empréstimos por entidades fechadas de previdência privada a seus participantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.629
 

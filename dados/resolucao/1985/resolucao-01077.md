@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1077"
+id: "bcb:resolucao:1077"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1077"
 titulo: "Resolução Nº 1.077"
-data_publicacao: "1985-12-26"
+data: "1985-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE CAPITAIS - TRIBUTACAO SOBRE OPERACOES NO MERCADO FINANCEIRO. IMPOSTO DE RENDA SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF). FIXACAO DE ALIQUOTAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1077"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-26"
 ementa: "MERCADO DE CAPITAIS - TRIBUTACAO SOBRE OPERACOES NO MERCADO FINANCEIRO. IMPOSTO DE RENDA SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF). FIXACAO DE ALIQUOTAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1077"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.077
 

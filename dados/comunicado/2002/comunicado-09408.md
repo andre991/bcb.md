@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9408"
+id: "bcb:comunicado:9408"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9408"
 titulo: "COMUNICADO N. 009408"
-data_publicacao: "2002-04-16"
+data: "2002-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bol- sas de valores retificacao de endereco de administradora de consorcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9408"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-16"
 ementa: "Comunica as instituicoes financeiras e bol- sas de valores retificacao de endereco de administradora de consorcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9408"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009408
 

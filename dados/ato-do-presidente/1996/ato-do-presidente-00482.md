@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-482"
+id: "bcb:ato-do-presidente:482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "482"
 titulo: "ATO-PRESI N. 000482"
-data_publicacao: "1996-02-09"
+data: "1996-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da LASTRO S.A. DISTRIBUIDORA DE VALORES MOBILIARIOS (CGC n. 33.259.607/0001-40), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-09"
 ementa: "I - decretar a liquidacao extrajudicial da LASTRO S.A. DISTRIBUIDORA DE VALORES MOBILIARIOS (CGC n. 33.259.607/0001-40), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000482
 

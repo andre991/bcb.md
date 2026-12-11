@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5973"
+id: "bcb:comunicado:5973"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5973"
 titulo: "COMUNICADO N. 005973"
-data_publicacao: "1997-12-26"
+data: "1997-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A RELACAO DOS ESTADOS CUJAS DIVIDAS FORAM OBJETO DE ASSUNCAO E REFINANCIAMENTO PELA UNIAO, NO AMBITO DO PRO- GRAMA DE APOIO A REESTRUTURA- CAO E AO AJUSTE FISCAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5973"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-26"
 ementa: "ALTERA A RELACAO DOS ESTADOS CUJAS DIVIDAS FORAM OBJETO DE ASSUNCAO E REFINANCIAMENTO PELA UNIAO, NO AMBITO DO PRO- GRAMA DE APOIO A REESTRUTURA- CAO E AO AJUSTE FISCAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5973"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005973
 

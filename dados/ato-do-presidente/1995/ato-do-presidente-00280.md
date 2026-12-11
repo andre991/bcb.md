@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-280"
+id: "bcb:ato-do-presidente:280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "280"
 titulo: "ATO-PRESI N. 000280"
-data_publicacao: "1995-05-24"
+data: "1995-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da TECHCON EMPREENDIMENTOS LTDA. (CGC n. 66.424.763/0001-78), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-24"
 ementa: "I - decretar a liquidacao extrajudicial da TECHCON EMPREENDIMENTOS LTDA. (CGC n. 66.424.763/0001-78), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000280
 

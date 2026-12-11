@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-574"
+id: "bcb:instrucao-normativa-bcb:574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "574"
 titulo: "Instrução Normativa BCB N° 574"
-data_publicacao: "2024-12-20"
+data: "2024-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 6.0 do Manual de APIs do Open Finance."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-20"
 ementa: "Divulga a versão 6.0 do Manual de APIs do Open Finance."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 574
 

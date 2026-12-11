@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3302"
+id: "bcb:resolucao:3302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3302"
 titulo: "Resolução Nº 3.302"
-data_publicacao: "2005-07-28"
+data: "2005-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a exigibilidade de aplicação em crédito rural ao amparo de recursos obrigatórios (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-28"
 ementa: "Dispõe sobre a exigibilidade de aplicação em crédito rural ao amparo de recursos obrigatórios (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.302
 

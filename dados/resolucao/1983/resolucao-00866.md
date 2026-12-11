@@ -1,15 +1,20 @@
 ---
-id: "resolucao-866"
+id: "bcb:resolucao:866"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "866"
 titulo: "Resolução Nº 866"
-data_publicacao: "1983-12-01"
+data: "1983-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO SOBRE DIVERSOS PRODUTOS - RESOLUCAO 799, DE 18/02/83 - ALTERACAO DE ALIQUOTAS - REVOGACAO DAS RESOLUCOES: 811, DE 29/03/83, 820, DE 11/05/83, 821, DE 25/05/83, 837, DE 09/06/83, 840, DE 22/06/83, 842, DE 29/06/83, 843, DE 08/07/83, 846, DE 20/07/83, 855, DE 15/09/83 E 860, DE 22/09/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=866"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-01"
 ementa: "IMPOSTO DE EXPORTACAO SOBRE DIVERSOS PRODUTOS - RESOLUCAO 799, DE 18/02/83 - ALTERACAO DE ALIQUOTAS - REVOGACAO DAS RESOLUCOES: 811, DE 29/03/83, 820, DE 11/05/83, 821, DE 25/05/83, 837, DE 09/06/83, 840, DE 22/06/83, 842, DE 29/06/83, 843, DE 08/07/83, 846, DE 20/07/83, 855, DE 15/09/83 E 860, DE 22/09/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=866"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 866
 

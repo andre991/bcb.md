@@ -1,15 +1,20 @@
 ---
-id: "circular-1355"
+id: "bcb:circular:1355"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1355"
 titulo: "Circular Nº 1.355"
-data_publicacao: "1988-09-15"
+data: "1988-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "ENTIDADES FECHADAS DE PREVIDENCIA PRIVADA - APLICACAO EM DEBENTURES NAO CONVERSIVEIS EM ACOES DA SIDERBRAS - SIDERURGIA BRASILEIRA S/A, COM A FINALIDADE DE COMPOR AS DIVIDAS DAQUELA EMPRESA COM O SISTEMA FINANCEIRO, FORNECEDORES E EMPREITEIROS - FACULTADA PELO ITEM I DA RESOLUCAO 1512, DE 08/09/88, REFERE-SE APENAS AS DEBENTURES DA \"SERIE A\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1355"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-09-15"
 ementa: "ENTIDADES FECHADAS DE PREVIDENCIA PRIVADA - APLICACAO EM DEBENTURES NAO CONVERSIVEIS EM ACOES DA SIDERBRAS - SIDERURGIA BRASILEIRA S/A, COM A FINALIDADE DE COMPOR AS DIVIDAS DAQUELA EMPRESA COM O SISTEMA FINANCEIRO, FORNECEDORES E EMPREITEIROS - FACULTADA PELO ITEM I DA RESOLUCAO 1512, DE 08/09/88, REFERE-SE APENAS AS DEBENTURES DA \"SERIE A\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1355"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.355
 

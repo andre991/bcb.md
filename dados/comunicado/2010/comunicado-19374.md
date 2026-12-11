@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19374"
+id: "bcb:comunicado:19374"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19374"
 titulo: "COMUNICADO N. 019374"
-data_publicacao: "2010-02-23"
+data: "2010-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na RBC Brasil Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19374"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na RBC Brasil Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19374"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019374
 

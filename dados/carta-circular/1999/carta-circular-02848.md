@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2848"
+id: "bcb:carta-circular:2848"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2848"
 titulo: "Carta Circular Nº 2.848"
-data_publicacao: "1999-04-23"
+data: "1999-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa exigencias regulamentares relativas as transferencias de recursos ao exterior no transporte internacional de cargas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2848"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-23"
 ementa: "Dispensa exigencias regulamentares relativas as transferencias de recursos ao exterior no transporte internacional de cargas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2848"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.848
 

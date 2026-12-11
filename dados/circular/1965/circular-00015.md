@@ -1,15 +1,20 @@
 ---
-id: "circular-15"
+id: "bcb:circular:15"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "15"
 titulo: "Circular Nº 15"
-data_publicacao: "1965-10-13"
+data: "1965-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas e esclarecimentos sobre o crédito rural e o recolhimento compulsório devido pelos bancos comerciais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=15"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-10-13"
 ementa: "Baixa normas e esclarecimentos sobre o crédito rural e o recolhimento compulsório devido pelos bancos comerciais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=15"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 15
 

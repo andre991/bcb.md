@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1264"
+id: "bcb:resolucao:1264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1264"
 titulo: "Resolução Nº 1.264"
-data_publicacao: "1987-02-26"
+data: "1987-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS DE CUSTEIO (VBC) PARA FINANCIAMENTO DA SAFRA DA SECA DE 1987 DE FEIJAO, FEIJAO IRRIGADO, NAS REGIOES NORTE, CENTRO-OESTE, SUDESTE E SUL O VBC PODE SER INTEGRAL, INDEPENDENTE DO PORTE DO PRODUTOR E SERA ELEVADO EM 8% NO CASO DE LAVOURA DESTINADA A PRODUCAO DE SEMENTE, NAO COBRINDO AS DESPESAS DE ASSISTENCIA TECNICA QUE PODEM SER INTEGRALMENTE FINANCIADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-02-26"
 ementa: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS DE CUSTEIO (VBC) PARA FINANCIAMENTO DA SAFRA DA SECA DE 1987 DE FEIJAO, FEIJAO IRRIGADO, NAS REGIOES NORTE, CENTRO-OESTE, SUDESTE E SUL O VBC PODE SER INTEGRAL, INDEPENDENTE DO PORTE DO PRODUTOR E SERA ELEVADO EM 8% NO CASO DE LAVOURA DESTINADA A PRODUCAO DE SEMENTE, NAO COBRINDO AS DESPESAS DE ASSISTENCIA TECNICA QUE PODEM SER INTEGRALMENTE FINANCIADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.264
 

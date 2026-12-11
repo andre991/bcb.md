@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-359"
+id: "bcb:resolucao-bcb:359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "359"
 titulo: "Resolução BCB N° 359"
-data_publicacao: "2023-12-06"
+data: "2023-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 273, de 12 de dezembro de 2022, que constitui o Grupo de Trabalho Interdepartamental “GTI Tokenização”, no âmbito do Banco Central do Brasil, para realizar estudo sobre as atividades de registro, custódia, negociação e liquidação de ativos financeiros em infraestruturas de registro distribuído (Distributed Ledger Technologies – DLTs)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-06"
 ementa: "Altera a Resolução BCB nº 273, de 12 de dezembro de 2022, que constitui o Grupo de Trabalho Interdepartamental “GTI Tokenização”, no âmbito do Banco Central do Brasil, para realizar estudo sobre as atividades de registro, custódia, negociação e liquidação de ativos financeiros em infraestruturas de registro distribuído (Distributed Ledger Technologies – DLTs)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 359
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8364"
+id: "bcb:comunicado:8364"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8364"
 titulo: "COMUNICADO N. 008364"
-data_publicacao: "2001-04-17"
+data: "2001-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Honda Leasing S.A.- Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8364"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-17"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Honda Leasing S.A.- Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8364"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008364
 

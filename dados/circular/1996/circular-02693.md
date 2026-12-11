@@ -1,15 +1,20 @@
 ---
-id: "circular-2693"
+id: "bcb:circular:2693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2693"
 titulo: "Circular Nº 2.693"
-data_publicacao: "1996-06-20"
+data: "1996-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre pagamento antecipado de importação brasileira com prazo de até 360 dias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-20"
 ementa: "Dispõe sobre pagamento antecipado de importação brasileira com prazo de até 360 dias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.693
 

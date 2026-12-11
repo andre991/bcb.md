@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3358"
+id: "bcb:carta-circular:3358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3358"
 titulo: "Carta Circular Nº 3.358"
-data_publicacao: "2008-12-12"
+data: "2008-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o percentual máximo da remuneração da Instituição Custodiante."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-12"
 ementa: "Altera o percentual máximo da remuneração da Instituição Custodiante."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.358
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-126"
+id: "bcb:resolucao-bcb:126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "126"
 titulo: "Resolução BCB N° 126"
-data_publicacao: "2021-08-05"
+data: "2021-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida o Regulamento do Comitê de Acordo Administrativo em Processo de Supervisão (Coaps)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-05"
 ementa: "Altera e consolida o Regulamento do Comitê de Acordo Administrativo em Processo de Supervisão (Coaps)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 126
 

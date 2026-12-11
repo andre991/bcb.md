@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5315"
+id: "bcb:comunicado:5315"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5315"
 titulo: "COMUNICADO N. 005315"
-data_publicacao: "1996-10-01"
+data: "1996-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos junto ao Sistema Especial de Liquida- cao e de Custodia - SELIC, para registrar a movimentacao de titulos relativa a concessao de assistencia financeira, nos termos da Circular n. 2.712, de 28.08.96, com as alteracoes introduzidas pela Circular n. 2.724, de 30.09.96."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5315"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-01"
 ementa: "Estabelece procedimentos junto ao Sistema Especial de Liquida- cao e de Custodia - SELIC, para registrar a movimentacao de titulos relativa a concessao de assistencia financeira, nos termos da Circular n. 2.712, de 28.08.96, com as alteracoes introduzidas pela Circular n. 2.724, de 30.09.96."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5315"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005315
 

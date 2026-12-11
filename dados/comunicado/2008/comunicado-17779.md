@@ -1,14 +1,18 @@
 ---
-id: "comunicado-17779"
+id: "bcb:comunicado:17779"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17779"
 titulo: "COMUNICADO N. 017779"
-data_publicacao: "2008-12-09"
+data: "2008-12-09"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17779"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-09"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17779"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017779
 

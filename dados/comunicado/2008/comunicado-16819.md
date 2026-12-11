@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16819"
+id: "bcb:comunicado:16819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16819"
 titulo: "COMUNICADO N. 016819"
-data_publicacao: "2008-04-24"
+data: "2008-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Pequenos Empresários, Microempresários e Microempreendedores do Alto São Francisco Ltda. - Sicoob Crediprata"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-24"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Pequenos Empresários, Microempresários e Microempreendedores do Alto São Francisco Ltda. - Sicoob Crediprata"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016819
 

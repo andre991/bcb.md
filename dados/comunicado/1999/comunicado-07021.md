@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7021"
+id: "bcb:comunicado:7021"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7021"
 titulo: "COMUNICADO N. 007021"
-data_publicacao: "1999-10-27"
+data: "1999-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO EM 27 DE OUTUBRO DE 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7021"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-27"
 ementa: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO EM 27 DE OUTUBRO DE 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7021"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007021
 

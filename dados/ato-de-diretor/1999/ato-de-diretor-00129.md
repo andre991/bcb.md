@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-129"
+id: "bcb:ato-de-diretor:129"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "129"
 titulo: "ATO-DE-DIRETOR N. 000129"
-data_publicacao: "1999-07-07"
+data: "1999-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa PONTUAL LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 68.271.295/0001-74), sob intervencao, com sede em Barueri (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=129"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-07"
 ementa: "arquivar o INQUERITO a que procedeu na empresa PONTUAL LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 68.271.295/0001-74), sob intervencao, com sede em Barueri (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=129"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000129
 

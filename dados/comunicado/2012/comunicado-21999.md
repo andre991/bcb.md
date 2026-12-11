@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21999"
+id: "bcb:comunicado:21999"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21999"
 titulo: "Comunicado Nº 21.999"
-data_publicacao: "2012-02-13"
+data: "2012-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Vipal S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21999"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Vipal S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21999"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.999
 

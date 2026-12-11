@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1137"
+id: "bcb:ato-do-presidente:1137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1137"
 titulo: "ATO-PRESI N. 001137"
-data_publicacao: "2007-12-13"
+data: "2007-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "I) declarar cessada a liquidação extrajudicial a que CONSÓRCIO MINEIRO LTDA.(CNPJ 25.574.195/0001-04), com sede em Bel Horizonte (MG), foi submetido pelo Ato PRESI 919, de 28 de março d 2001, retificado pelo Ato PRESI 966, de 15 de maio de 2002, publicado no Diário Oficial da União de 29 de março de 2001 e 17 de maio d 2002, respectivamente;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-13"
 ementa: "I) declarar cessada a liquidação extrajudicial a que CONSÓRCIO MINEIRO LTDA.(CNPJ 25.574.195/0001-04), com sede em Bel Horizonte (MG), foi submetido pelo Ato PRESI 919, de 28 de março d 2001, retificado pelo Ato PRESI 966, de 15 de maio de 2002, publicado no Diário Oficial da União de 29 de março de 2001 e 17 de maio d 2002, respectivamente;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001137
 

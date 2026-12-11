@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3807"
+id: "bcb:carta-circular:3807"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3807"
 titulo: "Carta Circular N° 3.807"
-data_publicacao: "2017-03-06"
+data: "2017-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta procedimentos do cálculo de cobertura previsto no MCR Documento 20-2, Súmula de Julgamento e de Revisão do Pedido de Cobertura do Proagro, para conferir maior clareza à redação empregada e tornar mais precisos os cálculos adotados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3807"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-06"
 ementa: "Ajusta procedimentos do cálculo de cobertura previsto no MCR Documento 20-2, Súmula de Julgamento e de Revisão do Pedido de Cobertura do Proagro, para conferir maior clareza à redação empregada e tornar mais precisos os cálculos adotados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3807"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.807
 

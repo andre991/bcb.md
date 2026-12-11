@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40357"
+id: "bcb:comunicado:40357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40357"
 titulo: "Comunicado N° 40.357"
-data_publicacao: "2023-07-03"
+data: "2023-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 30 de junho de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-03"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 30 de junho de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.357
 

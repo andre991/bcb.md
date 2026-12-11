@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7647"
+id: "bcb:comunicado:7647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7647"
 titulo: "COMUNICADO N. 007647"
-data_publicacao: "2000-06-23"
+data: "2000-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Apresenta novas modalidades de operacoes de mercado aberto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-23"
 ementa: "Apresenta novas modalidades de operacoes de mercado aberto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007647
 

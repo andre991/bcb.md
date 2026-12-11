@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5072"
+id: "bcb:resolucao-cmn:5072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5072"
 titulo: "Resolução CMN N° 5.072"
-data_publicacao: "2023-05-18"
+data: "2023-05-18"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define os recursos para os financiamentos ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-18"
 ementa: "Define os recursos para os financiamentos ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.072
 

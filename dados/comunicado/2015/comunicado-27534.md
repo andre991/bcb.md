@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27534"
+id: "bcb:comunicado:27534"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27534"
 titulo: "Comunicado Nº 27.534"
-data_publicacao: "2015-03-26"
+data: "2015-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados Alto Uruguai - SICREDI Alto Uruguai RS/SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27534"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados Alto Uruguai - SICREDI Alto Uruguai RS/SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27534"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.534
 

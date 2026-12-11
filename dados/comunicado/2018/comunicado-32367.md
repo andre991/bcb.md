@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32367"
+id: "bcb:comunicado:32367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32367"
 titulo: "Comunicado N° 32.367"
-data_publicacao: "2018-07-30"
+data: "2018-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Promove Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Promove Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.367
 

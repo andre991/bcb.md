@@ -1,15 +1,20 @@
 ---
-id: "resolucao-422"
+id: "bcb:resolucao:422"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "422"
 titulo: "Resolução Nº 422"
-data_publicacao: "1977-03-28"
+data: "1977-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "ISENCAO DO RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES DE QUE TRATA A RESOLUCAO 354, DE 02/12/75 - EXTENSAO DA ISENCAO A OUTROS BENS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=422"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-03-28"
 ementa: "ISENCAO DO RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES DE QUE TRATA A RESOLUCAO 354, DE 02/12/75 - EXTENSAO DA ISENCAO A OUTROS BENS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=422"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 422
 

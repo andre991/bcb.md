@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42086"
+id: "bcb:comunicado:42086"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42086"
 titulo: "Comunicado N° 42.086"
-data_publicacao: "2024-09-03"
+data: "2024-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 27 de agosto de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42086"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-03"
 ementa: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 27 de agosto de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42086"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.086
 

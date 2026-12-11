@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23180"
+id: "bcb:comunicado:23180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23180"
 titulo: "Comunicado Nº 23.180"
-data_publicacao: "2012-11-30"
+data: "2012-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cecoopes - Central das Cooperativas de Economia e Crédito Mútuo do Estado do Espírito Santo Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-30"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cecoopes - Central das Cooperativas de Economia e Crédito Mútuo do Estado do Espírito Santo Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.180
 

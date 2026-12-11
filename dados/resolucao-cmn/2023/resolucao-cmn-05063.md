@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5063"
+id: "bcb:resolucao-cmn:5063"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5063"
 titulo: "Resolução CMN N° 5.063"
-data_publicacao: "2023-03-30"
+data: "2023-03-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Eleva o limite de financiamento da Linha de Crédito de Industrialização para Agroindústria Familiar (Pronaf Industrialização de Agroindústria Familiar) no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), bem como o respectivo teto por associado ativo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5063"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-30"
 ementa: "Eleva o limite de financiamento da Linha de Crédito de Industrialização para Agroindústria Familiar (Pronaf Industrialização de Agroindústria Familiar) no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), bem como o respectivo teto por associado ativo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5063"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.063
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-638"
+id: "bcb:ato-do-presidente:638"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "638"
 titulo: "ATO-PRESI N. 000638"
-data_publicacao: "1997-02-21"
+data: "1997-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao ex- trajudicial da LEASING PROGRESSO S.A. - ARRENDAMENTO MERCANTIL (CGC n. 42.507.152/0001-25), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=638"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-21"
 ementa: "I - decretar, por extensao, a liquidacao ex- trajudicial da LEASING PROGRESSO S.A. - ARRENDAMENTO MERCANTIL (CGC n. 42.507.152/0001-25), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=638"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000638
 

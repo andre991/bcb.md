@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2853"
+id: "bcb:carta-circular:2853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2853"
 titulo: "Carta Circular Nº 2.853"
-data_publicacao: "1999-05-27"
+data: "1999-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Cria desdobramento de subgrupo e titulo no COSIF para registro de titulos adquiridos nos termos das Resolucoes n.s 2.440, de 1997, e 2.483, de 1998, e da Circular n. 2.781, de 1997."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-27"
 ementa: "Cria desdobramento de subgrupo e titulo no COSIF para registro de titulos adquiridos nos termos das Resolucoes n.s 2.440, de 1997, e 2.483, de 1998, e da Circular n. 2.781, de 1997."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.853
 

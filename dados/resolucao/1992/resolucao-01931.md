@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1931"
+id: "bcb:resolucao:1931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1931"
 titulo: "Resolução Nº 1.931"
-data_publicacao: "1992-06-04"
+data: "1992-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI O PROGRAMA DE ENGORDA DE BOVINOS PARA ABATE NO PERÍODO DE ENTRESSAFRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-04"
 ementa: "INSTITUI O PROGRAMA DE ENGORDA DE BOVINOS PARA ABATE NO PERÍODO DE ENTRESSAFRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.931
 

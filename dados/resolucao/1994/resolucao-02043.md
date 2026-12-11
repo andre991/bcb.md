@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2043"
+id: "bcb:resolucao:2043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2043"
 titulo: "Resolução Nº 2.043"
-data_publicacao: "1994-01-13"
+data: "1994-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "CRIA AS NOTAS DO BANCO CENTRAL DO BRASIL - SERIE ESPECIAL (NBCE) PARA FINS DE POLÍTICA MONETÁRIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-13"
 ementa: "CRIA AS NOTAS DO BANCO CENTRAL DO BRASIL - SERIE ESPECIAL (NBCE) PARA FINS DE POLÍTICA MONETÁRIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.043
 

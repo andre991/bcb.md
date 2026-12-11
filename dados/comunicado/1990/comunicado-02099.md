@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2099"
+id: "bcb:comunicado:2099"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2099"
 titulo: "COMUNICADO N. 002099"
-data_publicacao: "1990-05-11"
+data: "1990-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSA DO DEPOSITO SOB AS DISPOSICOES DA RESOLUCAO N. 1.564, DE 16.01.89, AS OPERACOES QUE INDICA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2099"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-11"
 ementa: "DISPENSA DO DEPOSITO SOB AS DISPOSICOES DA RESOLUCAO N. 1.564, DE 16.01.89, AS OPERACOES QUE INDICA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2099"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002099
 

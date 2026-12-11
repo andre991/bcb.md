@@ -1,15 +1,20 @@
 ---
-id: "resolucao-266"
+id: "bcb:resolucao:266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "266"
 titulo: "Resolução Nº 266"
-data_publicacao: "1973-10-15"
+data: "1973-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE TRANSFERENCIA E INSTALACAO DE AGENCIAS BANCARIAS - REFORMULACAO DAS NORMAS VIGENTES - CLASSIFICACAO DE AGENCIAS POR CATEGORIA, TRANSFERENCIA DE AGENCIAS PARA MUNICIPIOS DESASSISTIDOS, ENCERRAMENTO ESPONTANEO DE ATIVIDADES DE AGENCIAS. REVOGADAS AS RESOLUCOES 43, DE 28/12/66; 141, DE 23/03/70; 186, DE 20/05/71 E 200, DE 20/12/71."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-10-15"
 ementa: "POLITICA DE TRANSFERENCIA E INSTALACAO DE AGENCIAS BANCARIAS - REFORMULACAO DAS NORMAS VIGENTES - CLASSIFICACAO DE AGENCIAS POR CATEGORIA, TRANSFERENCIA DE AGENCIAS PARA MUNICIPIOS DESASSISTIDOS, ENCERRAMENTO ESPONTANEO DE ATIVIDADES DE AGENCIAS. REVOGADAS AS RESOLUCOES 43, DE 28/12/66; 141, DE 23/03/70; 186, DE 20/05/71 E 200, DE 20/12/71."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 266
 

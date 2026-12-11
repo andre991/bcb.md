@@ -1,15 +1,20 @@
 ---
-id: "circular-3251"
+id: "bcb:circular:3251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3251"
 titulo: "Circular Nº 3.251"
-data_publicacao: "2004-08-09"
+data: "2004-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as disposições sobre a utilização de cartões de crédito internacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-09"
 ementa: "Altera as disposições sobre a utilização de cartões de crédito internacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.251
 

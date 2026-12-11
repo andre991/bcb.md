@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3893"
+id: "bcb:carta-circular:3893"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3893"
 titulo: "Carta Circular N° 3.893"
-data_publicacao: "2018-08-07"
+data: "2018-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos operacionais relativos à manutenção no Banco Central do Brasil de recursos, em espécie, correspondentes ao valor do saldo das moedas eletrônicas mantidas em conta de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3893"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-07"
 ementa: "Estabelece procedimentos operacionais relativos à manutenção no Banco Central do Brasil de recursos, em espécie, correspondentes ao valor do saldo das moedas eletrônicas mantidas em conta de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3893"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.893
 

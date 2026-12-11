@@ -1,15 +1,20 @@
 ---
-id: "circular-3352"
+id: "bcb:circular:3352"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3352"
 titulo: "Circular Nº 3.352"
-data_publicacao: "2007-06-08"
+data: "2007-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o limite de exposição em ouro e em ativos e passivos referenciados em variação cambial, de que trata a Resolução nº 2.606, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3352"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-08"
 ementa: "Altera o limite de exposição em ouro e em ativos e passivos referenciados em variação cambial, de que trata a Resolução nº 2.606, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3352"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.352
 

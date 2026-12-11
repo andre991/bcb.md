@@ -1,15 +1,20 @@
 ---
-id: "circular-2950"
+id: "bcb:circular:2950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2950"
 titulo: "Circular Nº 2.950"
-data_publicacao: "1999-11-11"
+data: "1999-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a obrigatoriedade de comunicação, a funcionários e clientes de instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcio, das providências e dos procedimentos adotados com vistas à adequação de seus sistemas de informação eletrônicos automatizados ao correto processamento de datas posteriores ao ano de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-11"
 ementa: "Estabelece a obrigatoriedade de comunicação, a funcionários e clientes de instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcio, das providências e dos procedimentos adotados com vistas à adequação de seus sistemas de informação eletrônicos automatizados ao correto processamento de datas posteriores ao ano de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.950
 

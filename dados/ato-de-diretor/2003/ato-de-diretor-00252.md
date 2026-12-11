@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-252"
+id: "bcb:ato-de-diretor:252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "252"
 titulo: "ATO-DE-DIRETOR N. 000252"
-data_publicacao: "2003-06-12"
+data: "2003-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - nomear, para proceder a INQUÉRITO na empresa Banco Royal de Investimento S/A - Em liquidação extrajudicial - (CNPJ 21.594.726/0001-70), com sede em São Paulo (SP), COMISSÃO composta por Ronaldo Fonseca de Paiva (matrícula 8.764.054-6), na função de Presidente, José Cláudio Cândido de Amorim (matrícula 5.399.331-4), na função de Relator, e Arthur Cox Villela (matrícula 1.362.840-2), como Secretário, todos funcionários do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-12"
 ementa: "I - nomear, para proceder a INQUÉRITO na empresa Banco Royal de Investimento S/A - Em liquidação extrajudicial - (CNPJ 21.594.726/0001-70), com sede em São Paulo (SP), COMISSÃO composta por Ronaldo Fonseca de Paiva (matrícula 8.764.054-6), na função de Presidente, José Cláudio Cândido de Amorim (matrícula 5.399.331-4), na função de Relator, e Arthur Cox Villela (matrícula 1.362.840-2), como Secretário, todos funcionários do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000252
 

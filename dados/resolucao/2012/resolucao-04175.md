@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4175"
+id: "bcb:resolucao:4175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4175"
 titulo: "Resolução Nº 4.175"
-data_publicacao: "2012-12-27"
+data: "2012-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para registro contábil das variações a preços de mercado de ações recebidas pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) em transferência da União para aumento de capital e classificadas na categoria \"títulos disponíveis para venda\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-27"
 ementa: "Estabelece critérios para registro contábil das variações a preços de mercado de ações recebidas pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) em transferência da União para aumento de capital e classificadas na categoria \"títulos disponíveis para venda\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.175
 

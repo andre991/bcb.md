@@ -1,15 +1,20 @@
 ---
-id: "circular-2136"
+id: "bcb:circular:2136"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2136"
 titulo: "Circular Nº 2.136"
-data_publicacao: "1992-02-13"
+data: "1992-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2136"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-13"
 ementa: "DISPÕE SOBRE A EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2136"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.136
 

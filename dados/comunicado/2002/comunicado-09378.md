@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9378"
+id: "bcb:comunicado:9378"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9378"
 titulo: "COMUNICADO N. 009378"
-data_publicacao: "2002-04-05"
+data: "2002-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Ativa S.A. Corretora de Titulos, Cambio e Valores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9378"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-05"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Ativa S.A. Corretora de Titulos, Cambio e Valores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9378"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009378
 

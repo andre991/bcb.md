@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-32"
+id: "bcb:instrucao-normativa-bcb:32"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "32"
 titulo: "Instrução Normativa BCB N° 32"
-data_publicacao: "2020-10-26"
+data: "2020-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece o formato, a periodicidade e as informações a serem prestadas pelos participantes do Pix."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=32"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-26"
 ementa: "Estabelece o formato, a periodicidade e as informações a serem prestadas pelos participantes do Pix."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=32"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 32
 

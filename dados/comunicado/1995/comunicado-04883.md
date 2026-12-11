@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4883"
+id: "bcb:comunicado:4883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4883"
 titulo: "COMUNICADO N. 004883"
-data_publicacao: "1995-11-17"
+data: "1995-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Lancamento de Moeda Comemorativa"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-17"
 ementa: "Lancamento de Moeda Comemorativa"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004883
 

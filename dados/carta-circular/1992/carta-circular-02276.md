@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2276"
+id: "bcb:carta-circular:2276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2276"
 titulo: "Carta Circular Nº 2.276"
-data_publicacao: "1992-05-18"
+data: "1992-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O TETO DE FINANCIAMENTO NO SEGMENTO RURAL DO PRODECER II."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-18"
 ementa: "ALTERA O TETO DE FINANCIAMENTO NO SEGMENTO RURAL DO PRODECER II."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.276
 

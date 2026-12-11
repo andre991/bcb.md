@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1069"
+id: "bcb:resolucao:1069"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1069"
 titulo: "Resolução Nº 1.069"
-data_publicacao: "1985-12-19"
+data: "1985-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "IMPORTACOES - REDUCAO A ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS MOBILIARIOS (IOF), INCIDENTE NAS IMPORTACOES DE MINERIOS DE CHUMBO - PRORROGACAO ATE 31/12/86 DO BENEFICIO FISCAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1069"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-19"
 ementa: "IMPORTACOES - REDUCAO A ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS MOBILIARIOS (IOF), INCIDENTE NAS IMPORTACOES DE MINERIOS DE CHUMBO - PRORROGACAO ATE 31/12/86 DO BENEFICIO FISCAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1069"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.069
 

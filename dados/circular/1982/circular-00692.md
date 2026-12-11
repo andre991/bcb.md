@@ -1,15 +1,20 @@
 ---
-id: "circular-692"
+id: "bcb:circular:692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "692"
 titulo: "Circular Nº 692"
-data_publicacao: "1982-04-29"
+data: "1982-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre a aquisição de moeda estrangeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-04-29"
 ementa: "Baixa normas sobre a aquisição de moeda estrangeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 692
 

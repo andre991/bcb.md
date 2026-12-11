@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24082"
+id: "bcb:comunicado:24082"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24082"
 titulo: "Comunicado Nº 24.082"
-data_publicacao: "2013-06-17"
+data: "2013-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão das Regiões Sudoeste, Sul e Oeste de Goiás."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24082"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão das Regiões Sudoeste, Sul e Oeste de Goiás."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24082"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.082
 

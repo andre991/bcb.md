@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3464"
+id: "bcb:comunicado:3464"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3464"
 titulo: "COMUNICADO N. 003464"
-data_publicacao: "1993-08-20"
+data: "1993-08-20"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3464"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-20"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3464"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003464
 

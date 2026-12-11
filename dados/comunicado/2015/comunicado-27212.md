@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27212"
+id: "bcb:comunicado:27212"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27212"
 titulo: "Comunicado Nº 27.212"
-data_publicacao: "2015-02-05"
+data: "2015-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agiplan Financeira S.A - Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27212"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agiplan Financeira S.A - Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27212"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.212
 

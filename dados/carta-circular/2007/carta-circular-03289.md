@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3289"
+id: "bcb:carta-circular:3289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3289"
 titulo: "Carta Circular Nº 3.289"
-data_publicacao: "2007-12-18"
+data: "2007-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o percentual máximo da remuneração da Instituição Custodiante."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-18"
 ementa: "Altera o percentual máximo da remuneração da Instituição Custodiante."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.289
 

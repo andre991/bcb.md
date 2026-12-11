@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2909"
+id: "bcb:resolucao:2909"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2909"
 titulo: "Resolução Nº 2.909"
-data_publicacao: "2001-11-29"
+data: "2001-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Contingenciamento de Crédito ao Setor Público - Programa Emergencial de Aumento da Oferta de Energia Elétrica no período 2001-2003 - Financiamento às empresas do Grupo Eletrobrás Alteração do art. 9º da Resolução nº 2.827, de 30.3.2001, e revogação da Resolução nº 2.894, de 24.10.2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2909"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-29"
 ementa: "Contingenciamento de Crédito ao Setor Público - Programa Emergencial de Aumento da Oferta de Energia Elétrica no período 2001-2003 - Financiamento às empresas do Grupo Eletrobrás Alteração do art. 9º da Resolução nº 2.827, de 30.3.2001, e revogação da Resolução nº 2.894, de 24.10.2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2909"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.909
 

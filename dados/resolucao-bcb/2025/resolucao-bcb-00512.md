@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-512"
+id: "bcb:resolucao-bcb:512"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "512"
 titulo: "Resolução BCB N° 512"
-data_publicacao: "2025-10-10"
+data: "2025-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 188, de 23 de fevereiro de 2022, que define e consolida as regras do recolhimento compulsório sobre recursos de depósitos de poupança."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=512"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-10"
 ementa: "Altera a Resolução BCB nº 188, de 23 de fevereiro de 2022, que define e consolida as regras do recolhimento compulsório sobre recursos de depósitos de poupança."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=512"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 512
 

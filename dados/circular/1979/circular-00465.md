@@ -1,15 +1,20 @@
 ---
-id: "circular-465"
+id: "bcb:circular:465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "465"
 titulo: "Circular Nº 465"
-data_publicacao: "1979-10-02"
+data: "1979-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "PACRE - AUTORIZACAO PARA REALIZAR PAGAMENTOS DE BENEFICIOS PARA O FUNRURAL - POSTOS AVANCADOS DE CREDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-10-02"
 ementa: "PACRE - AUTORIZACAO PARA REALIZAR PAGAMENTOS DE BENEFICIOS PARA O FUNRURAL - POSTOS AVANCADOS DE CREDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 465
 

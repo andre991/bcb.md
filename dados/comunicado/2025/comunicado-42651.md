@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42651"
+id: "bcb:comunicado:42651"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42651"
 titulo: "Comunicado N° 42.651"
-data_publicacao: "2025-01-03"
+data: "2025-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1 e 2 de janeiro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42651"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-03"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1 e 2 de janeiro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42651"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.651
 

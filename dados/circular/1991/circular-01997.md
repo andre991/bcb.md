@@ -1,15 +1,20 @@
 ---
-id: "circular-1997"
+id: "bcb:circular:1997"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1997"
 titulo: "Circular Nº 1.997"
-data_publicacao: "1991-07-30"
+data: "1991-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende a vigência das normas estabelecidas na Circular 1.861, de 14/12/90, relativamente aos depósitos de entidades públicas em instituições financeiras privadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1997"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-30"
 ementa: "Suspende a vigência das normas estabelecidas na Circular 1.861, de 14/12/90, relativamente aos depósitos de entidades públicas em instituições financeiras privadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1997"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.997
 

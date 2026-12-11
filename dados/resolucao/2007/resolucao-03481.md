@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3481"
+id: "bcb:resolucao:3481"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3481"
 titulo: "Resolução Nº 3.481"
-data_publicacao: "2007-07-31"
+data: "2007-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para os agricultores familiares solicitarem o financiamento de investimento para reconversão e/ou revitalização de unidades de produção e estende o benefício, nas mesmas condições, aos agricultores dos grupos beneficiários não detentores de operações de crédito \"em ser\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3481"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-31"
 ementa: "Prorroga o prazo para os agricultores familiares solicitarem o financiamento de investimento para reconversão e/ou revitalização de unidades de produção e estende o benefício, nas mesmas condições, aos agricultores dos grupos beneficiários não detentores de operações de crédito \"em ser\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3481"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.481
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-952"
+id: "bcb:resolucao:952"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "952"
 titulo: "Resolução Nº 952"
-data_publicacao: "1984-09-12"
+data: "1984-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "IMPORTACOES FINANCIADAS - ELIMINACAO DO EXAME DE SIMILARIDADE - ALTERACAO DA RESOLUCAO 355, DE 02/12/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=952"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-12"
 ementa: "IMPORTACOES FINANCIADAS - ELIMINACAO DO EXAME DE SIMILARIDADE - ALTERACAO DA RESOLUCAO 355, DE 02/12/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=952"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 952
 

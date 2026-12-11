@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3224"
+id: "bcb:carta-circular:3224"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3224"
 titulo: "Carta Circular Nº 3.224"
-data_publicacao: "2006-02-03"
+data: "2006-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da base de cálculo do Fundo de Assistência Técnica, Educacional e Social - Fates para cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3224"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-03"
 ementa: "Esclarece acerca da base de cálculo do Fundo de Assistência Técnica, Educacional e Social - Fates para cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3224"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.224
 

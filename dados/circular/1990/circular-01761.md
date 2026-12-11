@@ -1,15 +1,20 @@
 ---
-id: "circular-1761"
+id: "bcb:circular:1761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1761"
 titulo: "Circular Nº 1.761"
-data_publicacao: "1990-06-20"
+data: "1990-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI NOVO INDEXADOR PARA FINS DE COBRANCA DE CUSTOS E PENALIDADES SOBRE DEFICIENCIAS NA CONTA RESERVAS BANCARIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-20"
 ementa: "INSTITUI NOVO INDEXADOR PARA FINS DE COBRANCA DE CUSTOS E PENALIDADES SOBRE DEFICIENCIAS NA CONTA RESERVAS BANCARIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.761
 

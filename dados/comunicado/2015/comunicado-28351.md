@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28351"
+id: "bcb:comunicado:28351"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28351"
 titulo: "Comunicado Nº 28.351"
-data_publicacao: "2015-08-25"
+data: "2015-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Fibra S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28351"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-25"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Fibra S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28351"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.351
 

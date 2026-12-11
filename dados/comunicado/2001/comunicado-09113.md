@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9113"
+id: "bcb:comunicado:9113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9113"
 titulo: "COMUNICADO N. 009113"
-data_publicacao: "2001-12-19"
+data: "2001-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na S. Hayata Corretora de Cambio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-19"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na S. Hayata Corretora de Cambio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009113
 

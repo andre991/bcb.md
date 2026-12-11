@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45719"
+id: "bcb:comunicado:45719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45719"
 titulo: "Comunicado N° 45.719"
-data_publicacao: "2026-08-10"
+data: "2026-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/09/2026"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-10"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/09/2026"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.719
 

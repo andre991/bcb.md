@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1622"
+id: "bcb:resolucao:1622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1622"
 titulo: "Resolução Nº 1.622"
-data_publicacao: "1989-07-27"
+data: "1989-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "LIMITES DE POSICAO DE CAMBIO QUE DEVEM SER OBSERVADOS PELOS ESTABELECIMENTOS BANCARIOS AUTORIZADOS A OPERAR EM CAMBIO, NO ENCERRAMENTO DO SEU MOVIMENTO DIARIO DE COMPRAS E VENDAS DE CAMBIO, CONSIDERADAS TODAS AS MOEDAS E O CONJUNTO DE SUAS DEPENDENCIAS, NAO SE APLICANDO ESSES LIMITES AS OPERACOES REALIZADAS NOS TERMOS DA RESOLUCAO 1552, DE 22/12/88 - REVOGACAO DAS RESOLUCOES 393, DE 01/11/76 E 665, DE 17/12/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-27"
 ementa: "LIMITES DE POSICAO DE CAMBIO QUE DEVEM SER OBSERVADOS PELOS ESTABELECIMENTOS BANCARIOS AUTORIZADOS A OPERAR EM CAMBIO, NO ENCERRAMENTO DO SEU MOVIMENTO DIARIO DE COMPRAS E VENDAS DE CAMBIO, CONSIDERADAS TODAS AS MOEDAS E O CONJUNTO DE SUAS DEPENDENCIAS, NAO SE APLICANDO ESSES LIMITES AS OPERACOES REALIZADAS NOS TERMOS DA RESOLUCAO 1552, DE 22/12/88 - REVOGACAO DAS RESOLUCOES 393, DE 01/11/76 E 665, DE 17/12/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.622
 

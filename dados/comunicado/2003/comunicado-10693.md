@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10693"
+id: "bcb:comunicado:10693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10693"
 titulo: "COMUNICADO N. 010693"
-data_publicacao: "2003-01-31"
+data: "2003-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banestes Leasing S.A _ Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-31"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banestes Leasing S.A _ Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010693
 

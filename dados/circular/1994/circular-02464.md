@@ -1,15 +1,20 @@
 ---
-id: "circular-2464"
+id: "bcb:circular:2464"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2464"
 titulo: "Circular Nº 2.464"
-data_publicacao: "1994-08-17"
+data: "1994-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições alternativas para utilização de recursos ao amparo da Linha de Crédito de Liquidez instituída pela Resolução nº 2.098, de 27.07.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2464"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-17"
 ementa: "Estabelece condições alternativas para utilização de recursos ao amparo da Linha de Crédito de Liquidez instituída pela Resolução nº 2.098, de 27.07.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2464"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.464
 

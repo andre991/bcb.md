@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39632"
+id: "bcb:comunicado:39632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39632"
 titulo: "Comunicado N° 39.632"
-data_publicacao: "2023-01-04"
+data: "2023-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos e prazos para a versão 5.06, ordinária, do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-04"
 ementa: "Comunica procedimentos e prazos para a versão 5.06, ordinária, do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.632
 

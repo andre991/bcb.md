@@ -1,15 +1,20 @@
 ---
-id: "resolucao-338"
+id: "bcb:resolucao:338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "338"
 titulo: "Resolução Nº 338"
-data_publicacao: "1975-08-13"
+data: "1975-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre a aplicação de reservas técnicas das sociedades seguradoras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-08-13"
 ementa: "Baixa normas sobre a aplicação de reservas técnicas das sociedades seguradoras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 338
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5247"
+id: "bcb:resolucao-cmn:5247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5247"
 titulo: "Resolução CMN N° 5.247"
-data_publicacao: "2025-09-19"
+data: "2025-09-19"
 orgao: "Conselho Monetário Nacional"
+resumo: "Cria linha de crédito rural com recursos de fontes supervisionadas pelo Ministério da Fazenda ou livres das instituições financeiras para liquidar ou amortizar operações de crédito rural e de Cédula de Produto Rural – CPR de produtores rurais cujas atividades foram prejudicadas por eventos adversos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-19"
 ementa: "Cria linha de crédito rural com recursos de fontes supervisionadas pelo Ministério da Fazenda ou livres das instituições financeiras para liquidar ou amortizar operações de crédito rural e de Cédula de Produto Rural – CPR de produtores rurais cujas atividades foram prejudicadas por eventos adversos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.247
 

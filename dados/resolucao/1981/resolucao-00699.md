@@ -1,15 +1,20 @@
 ---
-id: "resolucao-699"
+id: "bcb:resolucao:699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "699"
 titulo: "Resolução Nº 699"
-data_publicacao: "1981-06-25"
+data: "1981-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - FIXACAO DA ALIQUOTA INCIDENTE SOBRE FIOS DE ALGODAO NAO ACONDICIONADOS PARA VENDA A VAREJO, FERRO GUSA, CERTOS TIPOS DE TESOURAS E CERTOS PRODUTOS A BASE DE OLEO DE MAMONA (OLEO HIDROGNENADOS E ACIDO 12-HIDROXIESTEARICO) EXPORTADOS PARA OS ESTADOS UNIDOS DA AMERICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-06-25"
 ementa: "IMPOSTO DE EXPORTACAO - FIXACAO DA ALIQUOTA INCIDENTE SOBRE FIOS DE ALGODAO NAO ACONDICIONADOS PARA VENDA A VAREJO, FERRO GUSA, CERTOS TIPOS DE TESOURAS E CERTOS PRODUTOS A BASE DE OLEO DE MAMONA (OLEO HIDROGNENADOS E ACIDO 12-HIDROXIESTEARICO) EXPORTADOS PARA OS ESTADOS UNIDOS DA AMERICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 699
 

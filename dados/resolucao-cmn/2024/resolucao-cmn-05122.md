@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5122"
+id: "bcb:resolucao-cmn:5122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5122"
 titulo: "Resolução CMN N° 5.122"
-data_publicacao: "2024-03-28"
+data: "2024-03-28"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera norma que trata de renegociação de dívidas de crédito rural contratadas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) com recursos dos Fundos Constitucionais de Financiamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-28"
 ementa: "Altera norma que trata de renegociação de dívidas de crédito rural contratadas ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) com recursos dos Fundos Constitucionais de Financiamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.122
 

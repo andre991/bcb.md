@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5179"
+id: "bcb:resolucao-cmn:5179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5179"
 titulo: "Resolução CMN N° 5.179"
-data_publicacao: "2024-09-26"
+data: "2024-09-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta regras aplicáveis à utilização de operação de crédito rural vinculada a repasse interfinanceiro para fins de cumprimento das exigibilidades de crédito rural pelos bancos cooperativos, pelas confederações de crédito, pelas cooperativas centrais de crédito integrantes de sistemas cooperativos de crédito, pelos bancos de desenvolvimento e pelo Banco Nacional de Desenvolvimento Econômico e Social – BNDES."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-26"
 ementa: "Ajusta regras aplicáveis à utilização de operação de crédito rural vinculada a repasse interfinanceiro para fins de cumprimento das exigibilidades de crédito rural pelos bancos cooperativos, pelas confederações de crédito, pelas cooperativas centrais de crédito integrantes de sistemas cooperativos de crédito, pelos bancos de desenvolvimento e pelo Banco Nacional de Desenvolvimento Econômico e Social – BNDES."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.179
 

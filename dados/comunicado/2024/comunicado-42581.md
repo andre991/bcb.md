@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42581"
+id: "bcb:comunicado:42581"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42581"
 titulo: "Comunicado N° 42.581"
-data_publicacao: "2024-12-19"
+data: "2024-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 18 de dezembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42581"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-19"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 18 de dezembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42581"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.581
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21187"
+id: "bcb:comunicado:21187"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21187"
 titulo: "COMUNICADO N. 021187"
-data_publicacao: "2011-06-20"
+data: "2011-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargo de administração na Agência de Fomento do Amapá S/A - AFAP"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21187"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargo de administração na Agência de Fomento do Amapá S/A - AFAP"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21187"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021187
 

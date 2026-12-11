@@ -1,15 +1,20 @@
 ---
-id: "circular-2332"
+id: "bcb:circular:2332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2332"
 titulo: "Circular Nº 2.332"
-data_publicacao: "1993-07-07"
+data: "1993-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a área de atuação de administradoras de consórcio e o convênio de representação e adota outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-07"
 ementa: "Disciplina a área de atuação de administradoras de consórcio e o convênio de representação e adota outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.332
 

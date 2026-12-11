@@ -1,15 +1,20 @@
 ---
-id: "circular-2307"
+id: "bcb:circular:2307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2307"
 titulo: "Circular Nº 2.307"
-data_publicacao: "1993-05-14"
+data: "1993-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "REDEFINE CRITÉRIOS PARA REMUNERAÇÃO DO ENCAIXE OBRIGATÓRIO COM BASE NOS RECURSOS ORIUNDOS DE DEPÓSITOS DE POUPANÇA E ALTERA AS INFORMAÇÕES A SEREM PRESTADAS AO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-14"
 ementa: "REDEFINE CRITÉRIOS PARA REMUNERAÇÃO DO ENCAIXE OBRIGATÓRIO COM BASE NOS RECURSOS ORIUNDOS DE DEPÓSITOS DE POUPANÇA E ALTERA AS INFORMAÇÕES A SEREM PRESTADAS AO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.307
 

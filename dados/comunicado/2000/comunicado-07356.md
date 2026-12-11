@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7356"
+id: "bcb:comunicado:7356"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7356"
 titulo: "COMUNICADO N. 007356"
-data_publicacao: "2000-03-15"
+data: "2000-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A ALINEA I DO ITEM II DO COMUNICADO DEDIP N. 7.321, DE 25.02.2000 QUE TRATA DA DOCUMENTACAO NECESSARIA A INSTRUCAO DE PLEITOS DE OPERACOES DE CREDITO, NOS TERMOS DO DISPOSTO NA RESOLUCAO N. 78, DE 01.07.98, DO SENADO FEDERAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7356"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-15"
 ementa: "ALTERA A ALINEA I DO ITEM II DO COMUNICADO DEDIP N. 7.321, DE 25.02.2000 QUE TRATA DA DOCUMENTACAO NECESSARIA A INSTRUCAO DE PLEITOS DE OPERACOES DE CREDITO, NOS TERMOS DO DISPOSTO NA RESOLUCAO N. 78, DE 01.07.98, DO SENADO FEDERAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7356"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007356
 

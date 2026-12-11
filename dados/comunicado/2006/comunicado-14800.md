@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14800"
+id: "bcb:comunicado:14800"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14800"
 titulo: "COMUNICADO N. 014800"
-data_publicacao: "2006-08-23"
+data: "2006-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os novos preços de venda de moedas comemorativas de ouro e prata."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14800"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-23"
 ementa: "Divulga os novos preços de venda de moedas comemorativas de ouro e prata."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14800"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014800
 

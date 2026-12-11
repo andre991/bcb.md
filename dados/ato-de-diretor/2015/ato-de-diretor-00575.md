@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-575"
+id: "bcb:ato-de-diretor:575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "575"
 titulo: "Ato de Diretor N° 575"
-data_publicacao: "2015-11-19"
+data: "2015-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga prazo para conclusão de inquérito - Fluxo Corretora de Câmbio S.A. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-19"
 ementa: "Prorroga prazo para conclusão de inquérito - Fluxo Corretora de Câmbio S.A. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 575
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33715"
+id: "bcb:comunicado:33715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33715"
 titulo: "Comunicado N° 33.715"
-data_publicacao: "2019-06-13"
+data: "2019-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Credit Suisse Heding Griffo Corretora de valores S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-13"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Credit Suisse Heding Griffo Corretora de valores S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.715
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28285"
+id: "bcb:comunicado:28285"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28285"
 titulo: "Comunicado Nº 28.285"
-data_publicacao: "2015-08-11"
+data: "2015-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 08, 09 e 10 de agosto de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28285"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-11"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 08, 09 e 10 de agosto de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28285"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.285
 

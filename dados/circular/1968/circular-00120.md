@@ -1,15 +1,20 @@
 ---
-id: "circular-120"
+id: "bcb:circular:120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "120"
 titulo: "Circular Nº 120"
-data_publicacao: "1968-08-20"
+data: "1968-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTACAO PRATICA DO CREDITO RURAL PARA INSTITUICOES FINANCEIRAS - CRIACAO DO MANUAL DE CREDITO RURAL (MCR). ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-08-20"
 ementa: "REGULAMENTACAO PRATICA DO CREDITO RURAL PARA INSTITUICOES FINANCEIRAS - CRIACAO DO MANUAL DE CREDITO RURAL (MCR). ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 120
 

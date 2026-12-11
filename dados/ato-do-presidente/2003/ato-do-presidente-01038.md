@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1038"
+id: "bcb:ato-do-presidente:1038"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1038"
 titulo: "ATO-PRESI N. 001038"
-data_publicacao: "2003-08-15"
+data: "2003-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da REGIONAL CORRETORA, ADMINISTRAÇÃO E CONSÓRCIOS S/C LTDA. (CNPJ 50.422.625/0001-10), com sede em Ribeirão Preto (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1038"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-08-15"
 ementa: "I - decretar a liquidação extrajudicial da REGIONAL CORRETORA, ADMINISTRAÇÃO E CONSÓRCIOS S/C LTDA. (CNPJ 50.422.625/0001-10), com sede em Ribeirão Preto (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1038"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001038
 

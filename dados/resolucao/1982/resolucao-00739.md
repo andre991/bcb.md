@@ -1,15 +1,20 @@
 ---
-id: "resolucao-739"
+id: "bcb:resolucao:739"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "739"
 titulo: "Resolução Nº 739"
-data_publicacao: "1982-06-16"
+data: "1982-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA, NOS FINANCIAMENTOS REALIZADOS AO AMPARO DA POLITICA DE GARANTIA DE PRECOS MINIMOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=739"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-16"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA, NOS FINANCIAMENTOS REALIZADOS AO AMPARO DA POLITICA DE GARANTIA DE PRECOS MINIMOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=739"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 739
 

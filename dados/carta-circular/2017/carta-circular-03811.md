@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3811"
+id: "bcb:carta-circular:3811"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3811"
 titulo: "Carta Circular N° 3.811"
-data_publicacao: "2017-03-23"
+data: "2017-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os procedimentos a serem observados na remessa de informações, por meio do documento de código 3050, ao Sistema de Informações de Créditos (SCR), de que tratam a Circular nº 3.567, de 12 de dezembro de 2011, e a Carta Circular nº 3.540, de 23 de fevereiro de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3811"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-23"
 ementa: "Altera os procedimentos a serem observados na remessa de informações, por meio do documento de código 3050, ao Sistema de Informações de Créditos (SCR), de que tratam a Circular nº 3.567, de 12 de dezembro de 2011, e a Carta Circular nº 3.540, de 23 de fevereiro de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3811"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.811
 

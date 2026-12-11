@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35046"
+id: "bcb:comunicado:35046"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35046"
 titulo: "Comunicado N° 35.046"
-data_publicacao: "2020-01-16"
+data: "2020-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco KDB do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35046"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-16"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco KDB do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35046"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.046
 

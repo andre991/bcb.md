@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2566"
+id: "bcb:carta-circular:2566"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2566"
 titulo: "Carta Circular Nº 2.566"
-data_publicacao: "1995-08-09"
+data: "1995-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, no COSIF, titulos e subtitulos contabeis para registro de gastos relativos ao redimensionamento de recursos humanos e materiais e da rede de dependencias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2566"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-09"
 ementa: "Cria, no COSIF, titulos e subtitulos contabeis para registro de gastos relativos ao redimensionamento de recursos humanos e materiais e da rede de dependencias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2566"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.566
 

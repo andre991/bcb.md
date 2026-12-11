@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30899"
+id: "bcb:comunicado:30899"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30899"
 titulo: "Comunicado N° 30.899"
-data_publicacao: "2017-06-23"
+data: "2017-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Pan S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30899"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Pan S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30899"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.899
 

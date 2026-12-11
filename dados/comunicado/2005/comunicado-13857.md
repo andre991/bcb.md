@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13857"
+id: "bcb:comunicado:13857"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13857"
 titulo: "COMUNICADO N. 013857"
-data_publicacao: "2005-11-16"
+data: "2005-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12, 13 e 14 de novembro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13857"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-16"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12, 13 e 14 de novembro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13857"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013857
 

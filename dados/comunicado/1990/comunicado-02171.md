@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2171"
+id: "bcb:comunicado:2171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2171"
 titulo: "COMUNICADO N. 002171"
-data_publicacao: "1990-08-31"
+data: "1990-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A OBRIGATORIEDADE DA OBSERVAN- CIA DOS LIMITES DO CONTINGENCIAMENTO DAS OPERACOES DE CREDITO PARA CONSUMI- DOR E PESSOAL, INCLUSIVE SOB A FORMA DE CREDITO ROTATIVO, PRATICADAS COM PES- SOAS FISICAS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-31"
 ementa: "COMUNICA A OBRIGATORIEDADE DA OBSERVAN- CIA DOS LIMITES DO CONTINGENCIAMENTO DAS OPERACOES DE CREDITO PARA CONSUMI- DOR E PESSOAL, INCLUSIVE SOB A FORMA DE CREDITO ROTATIVO, PRATICADAS COM PES- SOAS FISICAS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002171
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2213"
+id: "bcb:circular:2213"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2213"
 titulo: "Circular Nº 2.213"
-data_publicacao: "1992-08-07"
+data: "1992-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE CLASSIFICAÇÃO DE PRODUTORES E EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2213"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-07"
 ementa: "DISPÕE SOBRE CLASSIFICAÇÃO DE PRODUTORES E EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2213"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.213
 

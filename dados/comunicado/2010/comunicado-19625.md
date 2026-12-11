@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19625"
+id: "bcb:comunicado:19625"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19625"
 titulo: "COMUNICADO N. 019625"
-data_publicacao: "2010-04-22"
+data: "2010-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural de Paraíso do Tocantins Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19625"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural de Paraíso do Tocantins Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19625"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019625
 

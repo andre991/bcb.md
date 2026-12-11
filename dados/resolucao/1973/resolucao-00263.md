@@ -1,15 +1,20 @@
 ---
-id: "resolucao-263"
+id: "bcb:resolucao:263"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "263"
 titulo: "Resolução Nº 263"
-data_publicacao: "1973-08-23"
+data: "1973-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS DE INVESTIMENTO DO DECRETO-LEI 157, DE 10/02/67 - DETERMINA AOS ADMINISTRADORES DE FUNDOS DE INVESTIMENTO CONSTITUIDOS NA NA FORMA PREVISTA DO DECRETO-LEI 157 E LEGISLACAO SUPERVENIENTE, O RECOLHIMENTO AO BANCO CENTRAL DO BRASIL, OU A SUA ORDEM, DAS IMPORTANCIAS QUE EXCEDAM O MAXIMO DE DISPONIBILIDADES ESTABELECIDO PELO ITEM VII DA RESOLUCAO 221, DE 10/05/72."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=263"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-08-23"
 ementa: "FUNDOS DE INVESTIMENTO DO DECRETO-LEI 157, DE 10/02/67 - DETERMINA AOS ADMINISTRADORES DE FUNDOS DE INVESTIMENTO CONSTITUIDOS NA NA FORMA PREVISTA DO DECRETO-LEI 157 E LEGISLACAO SUPERVENIENTE, O RECOLHIMENTO AO BANCO CENTRAL DO BRASIL, OU A SUA ORDEM, DAS IMPORTANCIAS QUE EXCEDAM O MAXIMO DE DISPONIBILIDADES ESTABELECIDO PELO ITEM VII DA RESOLUCAO 221, DE 10/05/72."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=263"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 263
 

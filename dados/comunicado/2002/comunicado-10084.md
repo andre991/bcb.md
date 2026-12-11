@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10084"
+id: "bcb:comunicado:10084"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10084"
 titulo: "COMUNICADO N. 010084"
-data_publicacao: "2002-09-16"
+data: "2002-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10084"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-16"
 ementa: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10084"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010084
 

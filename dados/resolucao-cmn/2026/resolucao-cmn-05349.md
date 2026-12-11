@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5349"
+id: "bcb:resolucao-cmn:5349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5349"
 titulo: "Resolução CMN N° 5.349"
-data_publicacao: "2026-11-25"
+data: "2026-11-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.557, de 23 de fevereiro de 2017, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações, e a Resolução nº 4.606, de 19 de outubro de 2017, que dispõe sobre a metodologia facultativa simplificada para apuração do requerimento mínimo de Patrimônio de Referência Simplificado – PRS5, os requisitos para opção por essa metodologia e os requisitos adicionais para a estrutura simplificada de gerenciamento contínuo de riscos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-25"
 ementa: "Altera a Resolução nº 4.557, de 23 de fevereiro de 2017, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações, e a Resolução nº 4.606, de 19 de outubro de 2017, que dispõe sobre a metodologia facultativa simplificada para apuração do requerimento mínimo de Patrimônio de Referência Simplificado – PRS5, os requisitos para opção por essa metodologia e os requisitos adicionais para a estrutura simplificada de gerenciamento contínuo de riscos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.349
 

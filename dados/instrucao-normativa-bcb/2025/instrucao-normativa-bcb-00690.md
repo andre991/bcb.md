@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-690"
+id: "bcb:instrucao-normativa-bcb:690"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "690"
 titulo: "Instrução Normativa BCB N° 690"
-data_publicacao: "2025-12-17"
+data: "2025-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os percentuais para remuneração da instituição custodiante, as hipóteses em que a remuneração não será devida, as isenções e a movimentação na conta Reservas Bancárias ou na Conta de Liquidação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=690"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-17"
 ementa: "Dispõe sobre os percentuais para remuneração da instituição custodiante, as hipóteses em que a remuneração não será devida, as isenções e a movimentação na conta Reservas Bancárias ou na Conta de Liquidação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=690"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 690
 

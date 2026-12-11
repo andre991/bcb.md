@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14400"
+id: "bcb:comunicado:14400"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14400"
 titulo: "COMUNICADO N. 014400"
-data_publicacao: "2006-04-19"
+data: "2006-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Micro e Pequenos Empresários e Micro Empreendedores de Cabreúba e Louveira - Sicoob Credesp"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14400"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Micro e Pequenos Empresários e Micro Empreendedores de Cabreúba e Louveira - Sicoob Credesp"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14400"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014400
 

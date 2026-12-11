@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2128"
+id: "bcb:resolucao:2128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2128"
 titulo: "Resolução Nº 2.128"
-data_publicacao: "1994-12-21"
+data: "1994-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece encargos financeiros para operações de crédito rural contratadas com recursos das Operações Oficiais de Crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-21"
 ementa: "Estabelece encargos financeiros para operações de crédito rural contratadas com recursos das Operações Oficiais de Crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.128
 

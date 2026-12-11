@@ -1,15 +1,20 @@
 ---
-id: "circular-3954"
+id: "bcb:circular:3954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3954"
 titulo: "Circular N° 3.954"
-data_publicacao: "2019-07-10"
+data: "2019-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic), anexo à Circular nº 3.587, de 26 de março de 2012, para dispor sobre a constituição de gravames e ônus no âmbito desse sistema e atualizar procedimentos e nomenclaturas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-10"
 ementa: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic), anexo à Circular nº 3.587, de 26 de março de 2012, para dispor sobre a constituição de gravames e ônus no âmbito desse sistema e atualizar procedimentos e nomenclaturas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.954
 

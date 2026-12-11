@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19940"
+id: "bcb:comunicado:19940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19940"
 titulo: "COMUNICADO N. 019940"
-data_publicacao: "2010-07-21"
+data: "2010-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco BBM S.A. e na BBM Corretora de Câmbio e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-21"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco BBM S.A. e na BBM Corretora de Câmbio e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019940
 

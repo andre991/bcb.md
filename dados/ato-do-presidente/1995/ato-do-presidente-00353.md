@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-353"
+id: "bcb:ato-do-presidente:353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "353"
 titulo: "ATO-PRESI N. 000353"
-data_publicacao: "1995-08-11"
+data: "1995-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a intervencao na ECONOMICO S.A. DIS- TRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 45.022.548/0001-70), com sede em Salvador (BA);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-11"
 ementa: "I - decretar a intervencao na ECONOMICO S.A. DIS- TRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 45.022.548/0001-70), com sede em Salvador (BA);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000353
 

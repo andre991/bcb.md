@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3286"
+id: "bcb:resolucao:3286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3286"
 titulo: "Resolução Nº 3.286"
-data_publicacao: "2005-06-01"
+data: "2005-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o direcionamento das exigibilidades dos recursos obrigatórios (MCR 6-2) e dos recursos captados em depósitos de poupança rural (MCR 6-4)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-01"
 ementa: "Dispõe sobre o direcionamento das exigibilidades dos recursos obrigatórios (MCR 6-2) e dos recursos captados em depósitos de poupança rural (MCR 6-4)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.286
 

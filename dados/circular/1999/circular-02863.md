@@ -1,15 +1,20 @@
 ---
-id: "circular-2863"
+id: "bcb:circular:2863"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2863"
 titulo: "Circular Nº 2.863"
-data_publicacao: "1999-02-10"
+data: "1999-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos dos fundos de investimento no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2863"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-02-10"
 ementa: "Dispõe sobre a aplicação de recursos dos fundos de investimento no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2863"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.863
 

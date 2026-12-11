@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15930"
+id: "bcb:comunicado:15930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15930"
 titulo: "COMUNICADO N. 015930"
-data_publicacao: "2007-07-26"
+data: "2007-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos de administração no Banco DaimlerChrysler S.A. e DaimlerChrysler Leasing Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos de administração no Banco DaimlerChrysler S.A. e DaimlerChrysler Leasing Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015930
 

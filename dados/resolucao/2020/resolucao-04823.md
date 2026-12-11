@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4823"
+id: "bcb:resolucao:4823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4823"
 titulo: "Resolução N° 4.823"
-data_publicacao: "2020-06-18"
+data: "2020-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de financiamentos ao amparo do Fundo de Terras e da Reforma Agrária (FTRA) aos agricultores familiares que tiveram prejuízos em decorrência de seca ou estiagem e altera as normas para contratação das operações de crédito ao amparo do Programa Nacional de Crédito Fundiário (PNCF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-18"
 ementa: "Autoriza a renegociação de financiamentos ao amparo do Fundo de Terras e da Reforma Agrária (FTRA) aos agricultores familiares que tiveram prejuízos em decorrência de seca ou estiagem e altera as normas para contratação das operações de crédito ao amparo do Programa Nacional de Crédito Fundiário (PNCF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.823
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-493"
+id: "bcb:ato-do-presidente:493"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "493"
 titulo: "ATO-PRESI N. 000493"
-data_publicacao: "1996-03-12"
+data: "1996-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 15.12.94, publicado no Diario Oficial da Uniao de 16.12.94, a ADMINISTRADORA DE BENS BELENENSE LTDA. S/C (CGC n. 60.473.394/0001-27), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=493"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-12"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 15.12.94, publicado no Diario Oficial da Uniao de 16.12.94, a ADMINISTRADORA DE BENS BELENENSE LTDA. S/C (CGC n. 60.473.394/0001-27), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=493"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000493
 

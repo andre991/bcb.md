@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4058"
+id: "bcb:comunicado:4058"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4058"
 titulo: "COMUNICADO N. 004058"
-data_publicacao: "1994-07-21"
+data: "1994-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O INDICE DE REMUNERACAO MEDIA DE QUE TRATA A RESOLUCAO N. 2.075, DE 26.05.94, RELATIVO AO DIA 21.07.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4058"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-21"
 ementa: "DIVULGA O INDICE DE REMUNERACAO MEDIA DE QUE TRATA A RESOLUCAO N. 2.075, DE 26.05.94, RELATIVO AO DIA 21.07.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4058"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004058
 

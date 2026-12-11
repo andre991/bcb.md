@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2309"
+id: "bcb:resolucao:2309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2309"
 titulo: "Resolução Nº 2.309"
-data_publicacao: "1996-08-28"
+data: "1996-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina e consolida as normas relativas às operações de arrendamento mercantil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-28"
 ementa: "Disciplina e consolida as normas relativas às operações de arrendamento mercantil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.309
 

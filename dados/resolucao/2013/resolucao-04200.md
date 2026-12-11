@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4200"
+id: "bcb:resolucao:4200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4200"
 titulo: "Resolução Nº 4.200"
-data_publicacao: "2013-03-26"
+data: "2013-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece limites e condições para execução do contrato de swap de moedas locais entre o Banco Central do Brasil e o Banco Popular da China."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-26"
 ementa: "Estabelece limites e condições para execução do contrato de swap de moedas locais entre o Banco Central do Brasil e o Banco Popular da China."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.200
 

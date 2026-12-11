@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-385"
+id: "bcb:instrucao-normativa-bcb:385"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "385"
 titulo: "Instrução Normativa BCB N° 385"
-data_publicacao: "2023-05-30"
+data: "2023-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza as tabelas padronizadas para fins da divulgação do Relatório de Pilar 3."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=385"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-30"
 ementa: "Atualiza as tabelas padronizadas para fins da divulgação do Relatório de Pilar 3."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=385"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 385
 

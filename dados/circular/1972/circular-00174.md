@@ -1,15 +1,20 @@
 ---
-id: "circular-174"
+id: "bcb:circular:174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "174"
 titulo: "Circular Nº 174"
-data_publicacao: "1972-03-22"
+data: "1972-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "REDUCAO DAS TAXAS DE JUROS - RESOLUCAO 210 E 212, DE 02/02/72. REDUCAO DA REMUNERACAO OFERECIDA AO INVESTIDOR PARA CAPTACAO DE RECURSOS COM LETRAS DE CAMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-03-22"
 ementa: "REDUCAO DAS TAXAS DE JUROS - RESOLUCAO 210 E 212, DE 02/02/72. REDUCAO DA REMUNERACAO OFERECIDA AO INVESTIDOR PARA CAPTACAO DE RECURSOS COM LETRAS DE CAMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 174
 

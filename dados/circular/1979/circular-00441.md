@@ -1,15 +1,20 @@
 ---
-id: "circular-441"
+id: "bcb:circular:441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "441"
 titulo: "Circular Nº 441"
-data_publicacao: "1979-06-29"
+data: "1979-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que as colheitadeiras automotrizes, tratores e outras máquinas poderão ser financiados ao abrigo dos \"programas especiais\" (exemplos: Polocentro, Polobrasilia, Propec, Proterra), nas condições que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-06-29"
 ementa: "Comunica que as colheitadeiras automotrizes, tratores e outras máquinas poderão ser financiados ao abrigo dos \"programas especiais\" (exemplos: Polocentro, Polobrasilia, Propec, Proterra), nas condições que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 441
 

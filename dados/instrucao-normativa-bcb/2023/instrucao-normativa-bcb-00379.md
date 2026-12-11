@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-379"
+id: "bcb:instrucao-normativa-bcb:379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "379"
 titulo: "Instrução Normativa BCB N° 379"
-data_publicacao: "2023-05-12"
+data: "2023-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para o acondicionamento e encaminhamento ao Banco Central do Brasil de cédulas ou de moedas falsas, nacionais ou estrangeiras, apreendidas pelos órgãos judiciais ou policiais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-12"
 ementa: "Estabelece procedimentos para o acondicionamento e encaminhamento ao Banco Central do Brasil de cédulas ou de moedas falsas, nacionais ou estrangeiras, apreendidas pelos órgãos judiciais ou policiais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 379
 

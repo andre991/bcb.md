@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3573"
+id: "bcb:comunicado:3573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3573"
 titulo: "COMUNICADO N. 003573"
-data_publicacao: "1993-11-04"
+data: "1993-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 30 E 31 DE OUTUBRO E 1. DE NOVEMBRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-04"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 30 E 31 DE OUTUBRO E 1. DE NOVEMBRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003573
 

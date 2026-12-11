@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18669"
+id: "bcb:comunicado:18669"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18669"
 titulo: "COMUNICADO N. 018669"
-data_publicacao: "2009-07-06"
+data: "2009-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à transferência de controle societário do Banco Merrill Lynch de Investimentos S.A. e Merrill Lynch S.A. CTVM para o Bank Of America Corporation."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18669"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-06"
 ementa: "Divulga Declaração de Propósito relativa à transferência de controle societário do Banco Merrill Lynch de Investimentos S.A. e Merrill Lynch S.A. CTVM para o Bank Of America Corporation."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18669"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018669
 

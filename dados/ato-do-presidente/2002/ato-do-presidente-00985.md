@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-985"
+id: "bcb:ato-do-presidente:985"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "985"
 titulo: "ATO-PRESI N. 000985"
-data_publicacao: "2002-09-09"
+data: "2002-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - DISPENSAR JOSÉ RODRIGUES DA SILVA DAS FUNCÕES DE LIQUIDANTE DAS EMPRESAS ADMINISTRADORA DE CONSÓRCIO ALBUQUERQUE S/C LTDA (CNPJ 01.230.473/0001-48) E CONSÓRCIO NACIONAL DE UTILIDADES UTILAR UTICAR S/C LTDA (CNPJ 33.638.701/0001-00), AMBAS EM LIQUIDACÃO EXTRAJUDICIAL, COM SEDE EM ANÁPOLIS E GOIÂNIA (GO), RESPECTIVAMENTE;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=985"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-09"
 ementa: "I - DISPENSAR JOSÉ RODRIGUES DA SILVA DAS FUNCÕES DE LIQUIDANTE DAS EMPRESAS ADMINISTRADORA DE CONSÓRCIO ALBUQUERQUE S/C LTDA (CNPJ 01.230.473/0001-48) E CONSÓRCIO NACIONAL DE UTILIDADES UTILAR UTICAR S/C LTDA (CNPJ 33.638.701/0001-00), AMBAS EM LIQUIDACÃO EXTRAJUDICIAL, COM SEDE EM ANÁPOLIS E GOIÂNIA (GO), RESPECTIVAMENTE;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=985"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000985
 

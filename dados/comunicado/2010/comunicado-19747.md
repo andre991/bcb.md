@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19747"
+id: "bcb:comunicado:19747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19747"
 titulo: "COMUNICADO N. 019747"
-data_publicacao: "2010-05-25"
+data: "2010-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações no leiaute e nas instruções de preenchimento do documento 2080, de que trata a Circular nº 3.394 e a Carta- Circular nº 3.335, ambas de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-25"
 ementa: "Comunica alterações no leiaute e nas instruções de preenchimento do documento 2080, de que trata a Circular nº 3.394 e a Carta- Circular nº 3.335, ambas de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019747
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3671"
+id: "bcb:comunicado:3671"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3671"
 titulo: "COMUNICADO N. 003671"
-data_publicacao: "1994-01-06"
+data: "1994-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 04 DE JANEIRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3671"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-06"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 04 DE JANEIRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3671"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003671
 

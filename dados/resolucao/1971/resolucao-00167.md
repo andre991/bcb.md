@@ -1,15 +1,20 @@
 ---
-id: "resolucao-167"
+id: "bcb:resolucao:167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "167"
 titulo: "Resolução Nº 167"
-data_publicacao: "1971-01-22"
+data: "1971-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "BALANCOS E BALANCETES DOS ESTABELECIMENTOS BANCARIOS E DAS DEMAIS INSTITUICOES FINANCEIRAS - LEVANTAMENTO NO ULTIMO DIA UTIL DE CADA MES. SENDO QUE NOS MESES DE JUNHO E DEZEMBRO SERAO APROVADOS BALANCOS SEMESTRAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-01-22"
 ementa: "BALANCOS E BALANCETES DOS ESTABELECIMENTOS BANCARIOS E DAS DEMAIS INSTITUICOES FINANCEIRAS - LEVANTAMENTO NO ULTIMO DIA UTIL DE CADA MES. SENDO QUE NOS MESES DE JUNHO E DEZEMBRO SERAO APROVADOS BALANCOS SEMESTRAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 167
 

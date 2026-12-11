@@ -1,15 +1,20 @@
 ---
-id: "circular-1614"
+id: "bcb:circular:1614"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1614"
 titulo: "Circular Nº 1.614"
-data_publicacao: "1990-03-22"
+data: "1990-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - FUNDOS MUTUOS DE RENDA FIXA E FUNDOS DE APLICACOES DE CURTO PRAZO - CONVERSAO DE QUOTAS EM CRUZEIROS - MEDIDAS COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1614"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-22"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - FUNDOS MUTUOS DE RENDA FIXA E FUNDOS DE APLICACOES DE CURTO PRAZO - CONVERSAO DE QUOTAS EM CRUZEIROS - MEDIDAS COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1614"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.614
 

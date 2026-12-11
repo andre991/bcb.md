@@ -1,15 +1,20 @@
 ---
-id: "circular-2077"
+id: "bcb:circular:2077"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2077"
 titulo: "Circular Nº 2.077"
-data_publicacao: "1991-11-07"
+data: "1991-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O PERCENTUAL DE DIRECIONAMENTO DE QUE TRATA O ART. 2º DA RESOLUÇÃO Nº 1.745, DE 30.08.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2077"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-07"
 ementa: "ALTERA O PERCENTUAL DE DIRECIONAMENTO DE QUE TRATA O ART. 2º DA RESOLUÇÃO Nº 1.745, DE 30.08.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2077"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.077
 

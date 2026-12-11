@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18369"
+id: "bcb:comunicado:18369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18369"
 titulo: "COMUNICADO N. 018369"
-data_publicacao: "2009-04-23"
+data: "2009-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-23"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018369
 

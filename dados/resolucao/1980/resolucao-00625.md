@@ -1,15 +1,20 @@
 ---
-id: "resolucao-625"
+id: "bcb:resolucao:625"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "625"
 titulo: "Resolução Nº 625"
-data_publicacao: "1980-06-25"
+data: "1980-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - RESOLUCAO 592, DE 07/12/79 - CAFE - ALTERACAO DO PRAZO DE PAGAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=625"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-06-25"
 ementa: "IMPOSTO DE EXPORTACAO - RESOLUCAO 592, DE 07/12/79 - CAFE - ALTERACAO DO PRAZO DE PAGAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=625"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 625
 

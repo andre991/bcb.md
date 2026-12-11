@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40661"
+id: "bcb:comunicado:40661"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40661"
 titulo: "Comunicado N° 40.661"
-data_publicacao: "2023-09-13"
+data: "2023-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de administradora de consórcio, conforme consta do pedido de transferência de controle de 4 de setembro de 2023 (PE 252629)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40661"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-13"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de administradora de consórcio, conforme consta do pedido de transferência de controle de 4 de setembro de 2023 (PE 252629)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40661"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.661
 

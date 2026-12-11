@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2126"
+id: "bcb:comunicado:2126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2126"
 titulo: "COMUNICADO N. 002126"
-data_publicacao: "1990-06-27"
+data: "1990-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA DISPONIBILIDADE DE RELACAO CONSOLIDADA DAS PESSOAS FISICAS E JURI- DICAS IMPEDIDAS DE PARTICIPAR DE OPERA- COES DE CREDITO RURAL E AGROINDUSTRIAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-27"
 ementa: "COMUNICA DISPONIBILIDADE DE RELACAO CONSOLIDADA DAS PESSOAS FISICAS E JURI- DICAS IMPEDIDAS DE PARTICIPAR DE OPERA- COES DE CREDITO RURAL E AGROINDUSTRIAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002126
 

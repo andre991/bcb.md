@@ -1,15 +1,20 @@
 ---
-id: "circular-1130"
+id: "bcb:circular:1130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1130"
 titulo: "Circular Nº 1.130"
-data_publicacao: "1987-02-12"
+data: "1987-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO DO BRASIL S/A - CADERNETA DE POUPANCA RURAL. NORMAS COMPLEMENTARES. AUTORIZACAO AO BANCO DO BRASIL S/A PARA RECEBER DEPOSITOS DE CADERNETA DE POUPANCA RURAL OBEDECIDAS AS NORMAS FIXADAS PARA OS DEPOSITOS DE POUPANCA LIVRES, PELAS RESOLUCOES 1235, 1236 E PELA CIRCULAR 1102, TODAS DE 30/12/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-02-12"
 ementa: "BANCO DO BRASIL S/A - CADERNETA DE POUPANCA RURAL. NORMAS COMPLEMENTARES. AUTORIZACAO AO BANCO DO BRASIL S/A PARA RECEBER DEPOSITOS DE CADERNETA DE POUPANCA RURAL OBEDECIDAS AS NORMAS FIXADAS PARA OS DEPOSITOS DE POUPANCA LIVRES, PELAS RESOLUCOES 1235, 1236 E PELA CIRCULAR 1102, TODAS DE 30/12/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.130
 

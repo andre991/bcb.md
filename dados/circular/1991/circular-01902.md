@@ -1,15 +1,20 @@
 ---
-id: "circular-1902"
+id: "bcb:circular:1902"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1902"
 titulo: "Circular Nº 1.902"
-data_publicacao: "1991-02-26"
+data: "1991-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O ART. 3º DA CIRCULAR Nº 1.890, DE 01.02.91, QUE TRATA DA LIQUIDAÇÃO DE OPERAÇÕES COMPROMISSADAS REALIZADAS ANTERIORMENTE A 01.03.91, E VEDA A REALIZAÇÃO DE OPERAÇÕES COMPROMISSADAS COM PRAZO DE VENCIMENTO SUPERIOR A 19 (DEZENOVE) DIAS ÚTEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1902"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-26"
 ementa: "ALTERA O ART. 3º DA CIRCULAR Nº 1.890, DE 01.02.91, QUE TRATA DA LIQUIDAÇÃO DE OPERAÇÕES COMPROMISSADAS REALIZADAS ANTERIORMENTE A 01.03.91, E VEDA A REALIZAÇÃO DE OPERAÇÕES COMPROMISSADAS COM PRAZO DE VENCIMENTO SUPERIOR A 19 (DEZENOVE) DIAS ÚTEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1902"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.902
 

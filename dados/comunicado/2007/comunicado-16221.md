@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16221"
+id: "bcb:comunicado:16221"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16221"
 titulo: "COMUNICADO N. 016221"
-data_publicacao: "2007-10-29"
+data: "2007-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 26 de outubro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16221"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-29"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 26 de outubro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16221"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016221
 

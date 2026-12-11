@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9084"
+id: "bcb:comunicado:9084"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9084"
 titulo: "COMUNICADO N. 009084"
-data_publicacao: "2001-12-07"
+data: "2001-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de novos codigos de Fontes de Recursos para registro de operacoes de credito rural contratadas ao amparo das Resolucoes n.s 2699, 2866 e 2867, de 24.02.2000, 03.07.2001 e 03.07.2001, respectivamente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9084"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-07"
 ementa: "Divulga relacao de novos codigos de Fontes de Recursos para registro de operacoes de credito rural contratadas ao amparo das Resolucoes n.s 2699, 2866 e 2867, de 24.02.2000, 03.07.2001 e 03.07.2001, respectivamente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9084"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009084
 

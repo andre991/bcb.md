@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3396"
+id: "bcb:resolucao:3396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3396"
 titulo: "Resolução Nº 3.396"
-data_publicacao: "2006-08-18"
+data: "2006-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas do Fundo de Defesa da Economia Cafeeira (Funcafé) e eleva, para o produtor rural, o somatório do limite de crédito para comercialização de café, na safra 2005/2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-18"
 ementa: "Altera normas do Fundo de Defesa da Economia Cafeeira (Funcafé) e eleva, para o produtor rural, o somatório do limite de crédito para comercialização de café, na safra 2005/2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.396
 

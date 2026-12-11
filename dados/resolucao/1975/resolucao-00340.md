@@ -1,15 +1,20 @@
 ---
-id: "resolucao-340"
+id: "bcb:resolucao:340"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "340"
 titulo: "Resolução Nº 340"
-data_publicacao: "1975-08-13"
+data: "1975-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares para os fundos fiscais de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=340"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-08-13"
 ementa: "Baixa normas complementares para os fundos fiscais de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=340"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 340
 

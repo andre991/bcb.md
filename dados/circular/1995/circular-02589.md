@@ -1,15 +1,20 @@
 ---
-id: "circular-2589"
+id: "bcb:circular:2589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2589"
 titulo: "Circular Nº 2.589"
-data_publicacao: "1995-07-12"
+data: "1995-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o demonstrativo consolidado das operações sob controle, instituído pela Circular nº 2.358, de 18.08.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-12"
 ementa: "Altera o demonstrativo consolidado das operações sob controle, instituído pela Circular nº 2.358, de 18.08.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.589
 

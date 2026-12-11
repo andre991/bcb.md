@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3037"
+id: "bcb:carta-circular:3037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3037"
 titulo: "Carta Circular Nº 3.037"
-data_publicacao: "2002-08-27"
+data: "2002-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulos contábeis no Cosif para registro de títulos e valores mobiliários de emissão de entidades financeiras integrantes de grupos pertencentes a organismos oficiais internacionais e altera o Conef."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-27"
 ementa: "Cria subtítulos contábeis no Cosif para registro de títulos e valores mobiliários de emissão de entidades financeiras integrantes de grupos pertencentes a organismos oficiais internacionais e altera o Conef."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.037
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1408"
+id: "bcb:resolucao:1408"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1408"
 titulo: "Resolução Nº 1.408"
-data_publicacao: "1987-10-29"
+data: "1987-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - ESTABELECIMENTO DO LIMITE DE ENDIVIDAMENTO DAS SOCIEDADES DE CREDITO IMOBILIARIO EM MONTANTE EQUIVALENTE A 15 VEZES O PATRIMONIO LIQUIDO AJUSTADO - ALTERACAO DAS RESOLUCOES 20, DE 04/03/66, 29, DE 01/07/66, REVOGACAO DA RESOLUCAO 320, DE 18/03/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1408"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-29"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - ESTABELECIMENTO DO LIMITE DE ENDIVIDAMENTO DAS SOCIEDADES DE CREDITO IMOBILIARIO EM MONTANTE EQUIVALENTE A 15 VEZES O PATRIMONIO LIQUIDO AJUSTADO - ALTERACAO DAS RESOLUCOES 20, DE 04/03/66, 29, DE 01/07/66, REVOGACAO DA RESOLUCAO 320, DE 18/03/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1408"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.408
 

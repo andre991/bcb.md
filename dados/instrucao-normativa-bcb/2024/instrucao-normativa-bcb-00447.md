@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-447"
+id: "bcb:instrucao-normativa-bcb:447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "447"
 titulo: "Instrução Normativa BCB N° 447"
-data_publicacao: "2024-01-04"
+data: "2024-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 268, de 1º de abril de 2022, para criar rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-04"
 ementa: "Altera a Instrução Normativa BCB nº 268, de 1º de abril de 2022, para criar rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 447
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5963"
+id: "bcb:comunicado:5963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5963"
 titulo: "COMUNICADO N. 005963"
-data_publicacao: "1997-12-19"
+data: "1997-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores, em adita- mento ao Comunicado n. 5774, de 28.08.97, comunicacao sobre Inter- vencao decretada na Fundacao PRODU- BAN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-19"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores, em adita- mento ao Comunicado n. 5774, de 28.08.97, comunicacao sobre Inter- vencao decretada na Fundacao PRODU- BAN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005963
 

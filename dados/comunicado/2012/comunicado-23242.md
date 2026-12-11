@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23242"
+id: "bcb:comunicado:23242"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23242"
 titulo: "Comunicado Nº 23.242"
-data_publicacao: "2012-12-13"
+data: "2012-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Crédit Agricole Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23242"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Crédit Agricole Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23242"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.242
 

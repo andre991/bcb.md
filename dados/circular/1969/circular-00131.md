@@ -1,15 +1,20 @@
 ---
-id: "circular-131"
+id: "bcb:circular:131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "131"
 titulo: "Circular Nº 131"
-data_publicacao: "1969-10-17"
+data: "1969-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "PADRONIZACAO DO CHEQUE - CIRCULAR 104, DE 29/11/67 - REGULAMENTA A UTILIZACAO DO CARATER MAGNETICO CMC-7, PELA REDE DE INSTITUICOES FINANCEIRAS - SISTEMA DE CARACTERISTICAS MAGNETICAS CODIFICADAS A SETE BARRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-10-17"
 ementa: "PADRONIZACAO DO CHEQUE - CIRCULAR 104, DE 29/11/67 - REGULAMENTA A UTILIZACAO DO CARATER MAGNETICO CMC-7, PELA REDE DE INSTITUICOES FINANCEIRAS - SISTEMA DE CARACTERISTICAS MAGNETICAS CODIFICADAS A SETE BARRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 131
 

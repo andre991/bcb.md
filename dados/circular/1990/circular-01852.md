@@ -1,15 +1,20 @@
 ---
-id: "circular-1852"
+id: "bcb:circular:1852"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1852"
 titulo: "Circular Nº 1.852"
-data_publicacao: "1990-11-28"
+data: "1990-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "LINHA ESPECIAL DE LIQUIDEZ - INCLUSAO DAS LETRAS DO BANCO CENTRAL DO BRASIL (LBC) DA POSICAO PROPRIA DE CADA INSTITUICAO, REGISTRADAS NO SISTEMA ESPECIAL DE LIQUIDACAO E DE CUSTODIA (SELIC), NO CALCULO DO LIMITE PARA AS OPERACOES AO AMPARO DA LINHA ESPECIAL DE LIQUIDEZ INSTITUIDA PELA RESOLUCAO 1717, DE 29/05/90 - REVOGACAO DAS CIRCULARES 1818, DE 19/09/90 E 1823, DE 27/09/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1852"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-28"
 ementa: "LINHA ESPECIAL DE LIQUIDEZ - INCLUSAO DAS LETRAS DO BANCO CENTRAL DO BRASIL (LBC) DA POSICAO PROPRIA DE CADA INSTITUICAO, REGISTRADAS NO SISTEMA ESPECIAL DE LIQUIDACAO E DE CUSTODIA (SELIC), NO CALCULO DO LIMITE PARA AS OPERACOES AO AMPARO DA LINHA ESPECIAL DE LIQUIDEZ INSTITUIDA PELA RESOLUCAO 1717, DE 29/05/90 - REVOGACAO DAS CIRCULARES 1818, DE 19/09/90 E 1823, DE 27/09/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1852"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.852
 

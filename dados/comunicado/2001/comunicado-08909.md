@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8909"
+id: "bcb:comunicado:8909"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8909"
 titulo: "COMUNICADO N. 008909"
-data_publicacao: "2001-10-03"
+data: "2001-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco de Pernambuco S.A.-BANDEPE"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8909"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-03"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco de Pernambuco S.A.-BANDEPE"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8909"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008909
 

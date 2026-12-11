@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12108"
+id: "bcb:comunicado:12108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12108"
 titulo: "COMUNICADO N. 012108"
-data_publicacao: "2004-05-05"
+data: "2004-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na União Administradora De Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na União Administradora De Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012108
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1588"
+id: "bcb:resolucao:1588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1588"
 titulo: "Resolução Nº 1.588"
-data_publicacao: "1989-03-10"
+data: "1989-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTO DA ESTOCAGEM DE ACUCAR E ALCOOL DESTINADO AO MERCADO INTERNO, AO AMPARO DOS RECURSOS OBRIGATORIOS (MCR 18) - CONDICOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-10"
 ementa: "FINANCIAMENTO DA ESTOCAGEM DE ACUCAR E ALCOOL DESTINADO AO MERCADO INTERNO, AO AMPARO DOS RECURSOS OBRIGATORIOS (MCR 18) - CONDICOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.588
 

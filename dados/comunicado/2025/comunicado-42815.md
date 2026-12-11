@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42815"
+id: "bcb:comunicado:42815"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42815"
 titulo: "Comunicado N° 42.815"
-data_publicacao: "2025-02-10"
+data: "2025-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados relativamente às operações de câmbio e respectivos registros e à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX) nos dias com horário diferenciado de funcionamento no ano de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42815"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-10"
 ementa: "Define os procedimentos a serem observados relativamente às operações de câmbio e respectivos registros e à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX) nos dias com horário diferenciado de funcionamento no ano de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42815"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.815
 

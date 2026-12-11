@@ -1,15 +1,20 @@
 ---
-id: "circular-2499"
+id: "bcb:circular:2499"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2499"
 titulo: "Circular Nº 2.499"
-data_publicacao: "1994-10-21"
+data: "1994-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Institui recolhimento compulsório/encaixe obrigatório sobre operações de adiantamento, empréstimo, financiamento e de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2499"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-21"
 ementa: "Institui recolhimento compulsório/encaixe obrigatório sobre operações de adiantamento, empréstimo, financiamento e de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2499"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.499
 

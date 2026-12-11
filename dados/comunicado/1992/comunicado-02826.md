@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2826"
+id: "bcb:comunicado:2826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2826"
 titulo: "COMUNICADO N. 002826"
-data_publicacao: "1992-05-11"
+data: "1992-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 12 DE MAIO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-11"
 ementa: "FIXA A TRD PARA O DIA 12 DE MAIO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002826
 

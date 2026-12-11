@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7179"
+id: "bcb:comunicado:7179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7179"
 titulo: "COMUNICADO N. 007179"
-data_publicacao: "1999-12-27"
+data: "1999-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO EM 27 DE DEZEMBRO DE 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-27"
 ementa: "DIVULGA A ATUACAO DO BANCO CENTRAL DO BRASIL NO MERCADO DE CAMBIO EM 27 DE DEZEMBRO DE 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007179
 

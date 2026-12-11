@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2758"
+id: "bcb:resolucao:2758"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2758"
 titulo: "Resolução Nº 2.758"
-data_publicacao: "2000-07-13"
+data: "2000-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 2.437, de 1997, que trata da constituição da amostra para o cálculo da Taxa Referencial - TR e da Taxa Básica Financeira - TBF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2758"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-13"
 ementa: "Altera a Resolução nº 2.437, de 1997, que trata da constituição da amostra para o cálculo da Taxa Referencial - TR e da Taxa Básica Financeira - TBF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2758"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.758
 

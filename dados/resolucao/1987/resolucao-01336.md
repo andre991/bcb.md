@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1336"
+id: "bcb:resolucao:1336"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1336"
 titulo: "Resolução Nº 1.336"
-data_publicacao: "1987-06-11"
+data: "1987-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "OBRIGACOES DO TESOURO NACIONAL, CADERNETAS DE POUPANCA, FGTS, PIS/PASEP - DEFINICAO DE CRITERIO DE ATUALIZACAO - PROPOE A MANUTENCAO DO CRITERIO DE REAJUSTAMENTO DO VALOR DA OTN COM BASE NAS TAXAS DE REMUNERACAO DA LBC OU SEGUNDO A VARIACAO DO IPC, DOS DOIS INDICES O MAIOR, ATE O MES DE DEZEMBRO DO CORRENTE ANO - REVOGACAO DA RESOLUCAO 1265, DE 26/02/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1336"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-11"
 ementa: "OBRIGACOES DO TESOURO NACIONAL, CADERNETAS DE POUPANCA, FGTS, PIS/PASEP - DEFINICAO DE CRITERIO DE ATUALIZACAO - PROPOE A MANUTENCAO DO CRITERIO DE REAJUSTAMENTO DO VALOR DA OTN COM BASE NAS TAXAS DE REMUNERACAO DA LBC OU SEGUNDO A VARIACAO DO IPC, DOS DOIS INDICES O MAIOR, ATE O MES DE DEZEMBRO DO CORRENTE ANO - REVOGACAO DA RESOLUCAO 1265, DE 26/02/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1336"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.336
 

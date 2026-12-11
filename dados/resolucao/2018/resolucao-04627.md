@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4627"
+id: "bcb:resolucao:4627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4627"
 titulo: "Resolução N° 4.627"
-data_publicacao: "2018-01-25"
+data: "2018-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui o item 4-A na Seção 15 (Programa de Garantia de Preços para Agricultura Familiar - PGPAF) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-25"
 ementa: "Inclui o item 4-A na Seção 15 (Programa de Garantia de Preços para Agricultura Familiar - PGPAF) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.627
 

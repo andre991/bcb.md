@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7534"
+id: "bcb:comunicado:7534"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7534"
 titulo: "COMUNICADO N. 007534"
-data_publicacao: "2000-05-16"
+data: "2000-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 13, 14 e 15 de maio de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7534"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-16"
 ementa: "Divulga as Taxas Basicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 13, 14 e 15 de maio de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7534"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007534
 

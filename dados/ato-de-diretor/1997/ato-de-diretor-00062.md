@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-62"
+id: "bcb:ato-de-diretor:62"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "62"
 titulo: "ATO-DE-DIRETOR N. 000062"
-data_publicacao: "1997-10-17"
+data: "1997-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - autorizar o uso de uma area de 60,00m2 do imovel de propriedade DO BANCO CENTRAL DO BRASIL, situado na Rua da Aurora, 1259, em Recife (PE), pela Joao Fortes Engenharia S.A., inscrita no C.G.C. sob o n. 33.035.536/0001-00;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=62"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-17"
 ementa: "I - autorizar o uso de uma area de 60,00m2 do imovel de propriedade DO BANCO CENTRAL DO BRASIL, situado na Rua da Aurora, 1259, em Recife (PE), pela Joao Fortes Engenharia S.A., inscrita no C.G.C. sob o n. 33.035.536/0001-00;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=62"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000062
 

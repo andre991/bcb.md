@@ -1,15 +1,20 @@
 ---
-id: "circular-2618"
+id: "bcb:circular:2618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2618"
 titulo: "Circular Nº 2.618"
-data_publicacao: "1995-09-21"
+data: "1995-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os encargos financeiros da linha de Empréstimo de Liquidez - Resolução nº 1.786, de 01.02.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-21"
 ementa: "Altera os encargos financeiros da linha de Empréstimo de Liquidez - Resolução nº 1.786, de 01.02.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.618
 

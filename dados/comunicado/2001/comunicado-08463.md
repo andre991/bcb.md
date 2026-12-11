@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8463"
+id: "bcb:comunicado:8463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8463"
 titulo: "COMUNICADO N. 008463"
-data_publicacao: "2001-05-22"
+data: "2001-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Credibanco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-22"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Credibanco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008463
 

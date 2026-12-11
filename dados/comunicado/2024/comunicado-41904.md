@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41904"
+id: "bcb:comunicado:41904"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41904"
 titulo: "Comunicado N° 41.904"
-data_publicacao: "2024-07-24"
+data: "2024-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41904"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-24"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41904"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.904
 

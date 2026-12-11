@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21816"
+id: "bcb:comunicado:21816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21816"
 titulo: "COMUNICADO N. 021816"
-data_publicacao: "2011-12-21"
+data: "2011-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Itaúna Ltda. - Sicoob Crediuna."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Itaúna Ltda. - Sicoob Crediuna."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021816
 

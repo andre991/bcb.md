@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14443"
+id: "bcb:comunicado:14443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14443"
 titulo: "COMUNICADO N. 014443"
-data_publicacao: "2006-04-28"
+data: "2006-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 27 de abril de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-28"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 27 de abril de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014443
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3843"
+id: "bcb:carta-circular:3843"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3843"
 titulo: "Carta Circular N° 3.843"
-data_publicacao: "2017-11-01"
+data: "2017-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece procedimentos estabelecidos pela Circular nº 3.854, de 26 de outubro de 2017, que trata da implantação da compensação e da liquidação centralizada para os arranjos sujeitos a essa sistemática."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3843"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-01"
 ementa: "Esclarece procedimentos estabelecidos pela Circular nº 3.854, de 26 de outubro de 2017, que trata da implantação da compensação e da liquidação centralizada para os arranjos sujeitos a essa sistemática."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3843"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.843
 

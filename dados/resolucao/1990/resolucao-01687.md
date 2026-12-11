@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1687"
+id: "bcb:resolucao:1687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1687"
 titulo: "Resolução Nº 1.687"
-data_publicacao: "1990-02-21"
+data: "1990-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGA PRAZO PARA A ELIMINAÇÃO DE EXCESSOS NOS LIMITES DE RISCO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-21"
 ementa: "PRORROGA PRAZO PARA A ELIMINAÇÃO DE EXCESSOS NOS LIMITES DE RISCO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.687
 

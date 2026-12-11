@@ -1,15 +1,20 @@
 ---
-id: "resolucao-727"
+id: "bcb:resolucao:727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "727"
 titulo: "Resolução Nº 727"
-data_publicacao: "1982-03-24"
+data: "1982-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS - MNI 16-14-3 - ALTERACAO NA SISTEMATICA DE CALCULO E NO PRAZO PARA AJUSTAMENTO - ALTERACAO DA RESOLUCAO 594, DE 16/01/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-03-24"
 ementa: "DEPOSITOS COMPULSORIOS - MNI 16-14-3 - ALTERACAO NA SISTEMATICA DE CALCULO E NO PRAZO PARA AJUSTAMENTO - ALTERACAO DA RESOLUCAO 594, DE 16/01/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 727
 

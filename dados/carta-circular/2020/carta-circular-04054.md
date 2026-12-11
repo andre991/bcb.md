@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4054"
+id: "bcb:carta-circular:4054"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4054"
 titulo: "Carta Circular N° 4.054"
-data_publicacao: "2020-05-25"
+data: "2020-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a instrução de pedidos de autorização para captação de depósitos de poupança rural, por parte das cooperativas de crédito, nos termos da Resolução nº 4.716, de 25 de abril de 2019, e da Resolução nº 4.772, de 19 de dezembro de 2019."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4054"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-25"
 ementa: "Divulga procedimentos para a instrução de pedidos de autorização para captação de depósitos de poupança rural, por parte das cooperativas de crédito, nos termos da Resolução nº 4.716, de 25 de abril de 2019, e da Resolução nº 4.772, de 19 de dezembro de 2019."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4054"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.054
 

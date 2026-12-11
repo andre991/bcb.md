@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3093"
+id: "bcb:resolucao:3093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3093"
 titulo: "Resolução Nº 3.093"
-data_publicacao: "2003-06-25"
+data: "2003-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Programa de Modernização da Agricultura e Conservação de Recursos Naturais (Moderagro)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-25"
 ementa: "Institui o Programa de Modernização da Agricultura e Conservação de Recursos Naturais (Moderagro)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.093
 

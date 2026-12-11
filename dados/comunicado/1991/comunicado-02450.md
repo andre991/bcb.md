@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2450"
+id: "bcb:comunicado:2450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2450"
 titulo: "COMUNICADO N. 002450"
-data_publicacao: "1991-07-03"
+data: "1991-07-03"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-03"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002450
 

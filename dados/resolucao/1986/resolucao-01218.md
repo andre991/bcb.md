@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1218"
+id: "bcb:resolucao:1218"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1218"
 titulo: "Resolução Nº 1.218"
-data_publicacao: "1986-11-24"
+data: "1986-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - CONTRATOS ANTERIORES A 28/02/86 - CONCESSAO DE ABATIMENTO NO SALDO DEVEDOR PARA OS MUTUARIOS QUE LIQUIDAREM ANTECIPADAMENTE OU TRANSFERIREM OS SALDOS DEVEDORES DE SEUS CONTRATOS DE FINANCIAMENTO, ATE 30/11/87 - DESCONTO PREVISTO NO DECRETO-LEI 2291, DE 21/11/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1218"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-24"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - CONTRATOS ANTERIORES A 28/02/86 - CONCESSAO DE ABATIMENTO NO SALDO DEVEDOR PARA OS MUTUARIOS QUE LIQUIDAREM ANTECIPADAMENTE OU TRANSFERIREM OS SALDOS DEVEDORES DE SEUS CONTRATOS DE FINANCIAMENTO, ATE 30/11/87 - DESCONTO PREVISTO NO DECRETO-LEI 2291, DE 21/11/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1218"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.218
 

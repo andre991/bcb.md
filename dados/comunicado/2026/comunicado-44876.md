@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44876"
+id: "bcb:comunicado:44876"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44876"
 titulo: "Comunicado N° 44.876"
-data_publicacao: "2026-03-12"
+data: "2026-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Diulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44876"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-12"
 ementa: "Diulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44876"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.876
 

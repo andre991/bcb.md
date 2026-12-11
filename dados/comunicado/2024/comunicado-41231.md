@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41231"
+id: "bcb:comunicado:41231"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41231"
 titulo: "Comunicado N° 41.231"
-data_publicacao: "2024-02-08"
+data: "2024-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41231"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-02-08"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41231"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.231
 

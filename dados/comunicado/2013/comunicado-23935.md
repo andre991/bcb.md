@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23935"
+id: "bcb:comunicado:23935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23935"
 titulo: "Comunicado Nº 23.935"
-data_publicacao: "2013-05-13"
+data: "2013-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Centro Oeste de Minas Ltda. - Sicoob Credicarmominas"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Centro Oeste de Minas Ltda. - Sicoob Credicarmominas"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.935
 

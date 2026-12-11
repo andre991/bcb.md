@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28138"
+id: "bcb:comunicado:28138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28138"
 titulo: "Comunicado Nº 28.138"
-data_publicacao: "2015-07-09"
+data: "2015-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Região de Iturama Ltda. Sicoob Credirama."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-09"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Região de Iturama Ltda. Sicoob Credirama."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.138
 

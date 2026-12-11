@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13755"
+id: "bcb:comunicado:13755"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13755"
 titulo: "COMUNICADO N. 013755"
-data_publicacao: "2005-09-29"
+data: "2005-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Brasilwagen Administradora Nacional de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13755"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-29"
 ementa: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Brasilwagen Administradora Nacional de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13755"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013755
 

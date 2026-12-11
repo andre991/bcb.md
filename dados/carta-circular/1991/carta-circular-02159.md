@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2159"
+id: "bcb:carta-circular:2159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2159"
 titulo: "Carta Circular Nº 2.159"
-data_publicacao: "1991-04-15"
+data: "1991-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS E CONDICOES PARA A VENDA, NO PAIS, DE TRANSPORTE INTERNACIONAL DE PASSAGEIROS E DE BAGAGEM DESACOMPANHADA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-15"
 ementa: "ESTABELECE PROCEDIMENTOS E CONDICOES PARA A VENDA, NO PAIS, DE TRANSPORTE INTERNACIONAL DE PASSAGEIROS E DE BAGAGEM DESACOMPANHADA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.159
 

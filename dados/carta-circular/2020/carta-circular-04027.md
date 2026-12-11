@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4027"
+id: "bcb:carta-circular:4027"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4027"
 titulo: "Carta Circular N° 4.027"
-data_publicacao: "2020-04-14"
+data: "2020-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Relatório de Comprovação de Perdas Simplificado de que trata a Resolução nº 4.796, de 2 de abril de 2020, e estende os prazos para comprovação de perdas e para a entrega do Relatório de Comprovação de Perdas do Proagro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4027"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-14"
 ementa: "Divulga o Relatório de Comprovação de Perdas Simplificado de que trata a Resolução nº 4.796, de 2 de abril de 2020, e estende os prazos para comprovação de perdas e para a entrega do Relatório de Comprovação de Perdas do Proagro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4027"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.027
 

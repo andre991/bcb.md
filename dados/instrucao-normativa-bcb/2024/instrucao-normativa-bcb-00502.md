@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-502"
+id: "bcb:instrucao-normativa-bcb:502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "502"
 titulo: "Instrução Normativa BCB N° 502"
-data_publicacao: "2024-08-05"
+data: "2024-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 194, de 24 de fevereiro de 2022, que estabelece procedimentos de remessa da Estatística Bancária pelos bancos comerciais, bancos múltiplos com carteira comercial e pela Caixa Econômica Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-05"
 ementa: "Altera a Instrução Normativa BCB nº 194, de 24 de fevereiro de 2022, que estabelece procedimentos de remessa da Estatística Bancária pelos bancos comerciais, bancos múltiplos com carteira comercial e pela Caixa Econômica Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 502
 

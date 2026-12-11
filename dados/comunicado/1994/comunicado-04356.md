@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4356"
+id: "bcb:comunicado:4356"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4356"
 titulo: "COMUNICADO N. 004356"
-data_publicacao: "1994-12-22"
+data: "1994-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 21 de dezembro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4356"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-22"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 21 de dezembro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4356"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004356
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26698"
+id: "bcb:comunicado:26698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26698"
 titulo: "Comunicado Nº 26.698"
-data_publicacao: "2014-11-03"
+data: "2014-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da Administradora de Consórcios Aracaju Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-03"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da Administradora de Consórcios Aracaju Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.698
 

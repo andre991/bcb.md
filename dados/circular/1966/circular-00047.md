@@ -1,15 +1,20 @@
 ---
-id: "circular-47"
+id: "bcb:circular:47"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "47"
 titulo: "Circular Nº 47"
-data_publicacao: "1966-07-21"
+data: "1966-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas para a constituição de sociedades de crédito imobiliário, transformação ou instituição de carteiras de crédito imobiliário nas sociedades de crédito e financiamento e nas do tipo misto."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=47"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-07-21"
 ementa: "Baixa normas para a constituição de sociedades de crédito imobiliário, transformação ou instituição de carteiras de crédito imobiliário nas sociedades de crédito e financiamento e nas do tipo misto."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=47"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 47
 

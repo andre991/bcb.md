@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-123"
+id: "bcb:resolucao-bcb:123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "123"
 titulo: "Resolução BCB N° 123"
-data_publicacao: "2021-08-05"
+data: "2021-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 51, de 16 de dezembro de 2020, que estabelece procedimentos para autorização e cancelamento de autorização de débitos em conta."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-05"
 ementa: "Altera a Resolução BCB nº 51, de 16 de dezembro de 2020, que estabelece procedimentos para autorização e cancelamento de autorização de débitos em conta."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 123
 

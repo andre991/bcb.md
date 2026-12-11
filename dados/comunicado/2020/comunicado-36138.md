@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36138"
+id: "bcb:comunicado:36138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36138"
 titulo: "Comunicado N° 36.138"
-data_publicacao: "2020-09-03"
+data: "2020-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-03"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.138
 

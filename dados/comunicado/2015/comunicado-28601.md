@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28601"
+id: "bcb:comunicado:28601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28601"
 titulo: "Comunicado N° 28.601"
-data_publicacao: "2015-10-09"
+data: "2015-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Micro Regiões de Goiânia e Adjacentes Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-09"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Micro Regiões de Goiânia e Adjacentes Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.601
 

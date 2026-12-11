@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21093"
+id: "bcb:comunicado:21093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21093"
 titulo: "COMUNICADO N. 021093"
-data_publicacao: "2011-05-25"
+data: "2011-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco do Estado do Rio Grande do Sul S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco do Estado do Rio Grande do Sul S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021093
 

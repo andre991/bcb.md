@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40544"
+id: "bcb:comunicado:40544"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40544"
 titulo: "Comunicado N° 40.544"
-data_publicacao: "2023-08-17"
+data: "2023-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40544"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-17"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40544"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.544
 

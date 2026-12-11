@@ -1,15 +1,20 @@
 ---
-id: "circular-3443"
+id: "bcb:circular:3443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3443"
 titulo: "Circular Nº 3.443"
-data_publicacao: "2009-03-06"
+data: "2009-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as operações de empréstimo em moeda de que trata o art. 2º-A da Resolução nº 3.672, de 17 de dezembro de 2008, com a redação dada pela Resolução nº 3.689, de 4 de março de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-06"
 ementa: "Dispõe sobre as operações de empréstimo em moeda de que trata o art. 2º-A da Resolução nº 3.672, de 17 de dezembro de 2008, com a redação dada pela Resolução nº 3.689, de 4 de março de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.443
 

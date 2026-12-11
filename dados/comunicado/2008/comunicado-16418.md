@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16418"
+id: "bcb:comunicado:16418"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16418"
 titulo: "COMUNICADO N. 016418"
-data_publicacao: "2008-01-08"
+data: "2008-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a integrar o grupo de controle societário das seguintes instituições Banco BBM S.A., BBM Administração de Recursos Distribuidora de Títulos e Valores Mobiliários S.A. e BBM Corretora de Câmbio e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16418"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-08"
 ementa: "Divulga Declaração de Propósito de pretendente a integrar o grupo de controle societário das seguintes instituições Banco BBM S.A., BBM Administração de Recursos Distribuidora de Títulos e Valores Mobiliários S.A. e BBM Corretora de Câmbio e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16418"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016418
 

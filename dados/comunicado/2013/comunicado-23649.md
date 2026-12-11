@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23649"
+id: "bcb:comunicado:23649"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23649"
 titulo: "Comunicado Nº 23.649"
-data_publicacao: "2013-03-25"
+data: "2013-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de nova versão do Manual de Acesso ao STR via Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23649"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-25"
 ementa: "Comunica a publicação de nova versão do Manual de Acesso ao STR via Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23649"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.649
 

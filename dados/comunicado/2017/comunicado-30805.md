@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30805"
+id: "bcb:comunicado:30805"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30805"
 titulo: "Comunicado N° 30.805"
-data_publicacao: "2017-05-30"
+data: "2017-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Deutsche Bank S.A. Banco Alemão."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30805"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Deutsche Bank S.A. Banco Alemão."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30805"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.805
 

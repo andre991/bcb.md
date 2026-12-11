@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-831"
+id: "bcb:ato-do-presidente:831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "831"
 titulo: "ATO-PRESI N. 000831"
-data_publicacao: "1998-10-22"
+data: "1998-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, pelo Ato PRESI N. 717, de 11.08.97, publicado no Diario Oficial da Uniao de 12.08.97, a TRADER DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 27.911.387/0001-94), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-22"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, pelo Ato PRESI N. 717, de 11.08.97, publicado no Diario Oficial da Uniao de 12.08.97, a TRADER DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 27.911.387/0001-94), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000831
 

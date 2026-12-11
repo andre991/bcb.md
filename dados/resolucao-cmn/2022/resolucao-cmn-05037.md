@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5037"
+id: "bcb:resolucao-cmn:5037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5037"
 titulo: "Resolução CMN N° 5.037"
-data_publicacao: "2022-09-29"
+data: "2022-09-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera e consolida os atos normativos que dispõem sobre o Sistema de Informações de Créditos (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-29"
 ementa: "Altera e consolida os atos normativos que dispõem sobre o Sistema de Informações de Créditos (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.037
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16885"
+id: "bcb:comunicado:16885"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16885"
 titulo: "COMUNICADO N. 016885"
-data_publicacao: "2008-05-12"
+data: "2008-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na UNICRED CRATEÚS- Cooperativa de Crédito de Pequenos Empresários, Microempresários e Microempreendedores da Região de Crateús Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16885"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-12"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na UNICRED CRATEÚS- Cooperativa de Crédito de Pequenos Empresários, Microempresários e Microempreendedores da Região de Crateús Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16885"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016885
 

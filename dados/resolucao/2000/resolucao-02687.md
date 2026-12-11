@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2687"
+id: "bcb:resolucao:2687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2687"
 titulo: "Resolução Nº 2.687"
-data_publicacao: "2000-01-26"
+data: "2000-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Admite a realização de operações com contratos a termo, futuro e de opções de produtos agropecuários por não residentes no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-26"
 ementa: "Admite a realização de operações com contratos a termo, futuro e de opções de produtos agropecuários por não residentes no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.687
 

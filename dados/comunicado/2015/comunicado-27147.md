@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27147"
+id: "bcb:comunicado:27147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27147"
 titulo: "Comunicado Nº 27.147"
-data_publicacao: "2015-01-26"
+data: "2015-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 23 de janeiro de 2015"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-26"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 23 de janeiro de 2015"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.147
 

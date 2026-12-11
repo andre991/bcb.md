@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1188"
+id: "bcb:resolucao:1188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1188"
 titulo: "Resolução Nº 1.188"
-data_publicacao: "1986-09-05"
+data: "1986-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICAO DA CADERNETA DE POUPANCA RURAL COM O OBJETIVO DE GARANTIR OS RECURSOS NECESSARIOS AO DESENVOLVIMENTO DA AGRICULTURA, CONFORME AS DIRETRIZES ESTABELECIDAS NO PLANO DE METAS - PRONUNCIAMENTO DO PRESIDENTE DA CAIXA ECONOMICA FEDERAL, DOS CONSELHEIROS PEDRO CONDE, ABILIO DINIZ, PRESIDENTE DO BANCO DO BRASIL, DO CONSELHEIRO MARCOS FREIRE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-05"
 ementa: "INSTITUICAO DA CADERNETA DE POUPANCA RURAL COM O OBJETIVO DE GARANTIR OS RECURSOS NECESSARIOS AO DESENVOLVIMENTO DA AGRICULTURA, CONFORME AS DIRETRIZES ESTABELECIDAS NO PLANO DE METAS - PRONUNCIAMENTO DO PRESIDENTE DA CAIXA ECONOMICA FEDERAL, DOS CONSELHEIROS PEDRO CONDE, ABILIO DINIZ, PRESIDENTE DO BANCO DO BRASIL, DO CONSELHEIRO MARCOS FREIRE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.188
 

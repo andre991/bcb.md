@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-611"
+id: "bcb:ato-de-diretor:611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "611"
 titulo: "Ato de Diretor N° 611"
-data_publicacao: "2016-10-03"
+data: "2016-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Arquiva o inquérito instaurado na Pioneer Corretora de Câmbio Ltda., em decorrência da decretação do regime de liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-03"
 ementa: "Arquiva o inquérito instaurado na Pioneer Corretora de Câmbio Ltda., em decorrência da decretação do regime de liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 611
 

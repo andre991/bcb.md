@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44538"
+id: "bcb:comunicado:44538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44538"
 titulo: "Comunicado N° 44.538"
-data_publicacao: "2026-01-15"
+data: "2026-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da CBSF Distribuidora de Títulos e Valores Mobiliários S.A., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-15"
 ementa: "Comunica a decretação da liquidação extrajudicial da CBSF Distribuidora de Títulos e Valores Mobiliários S.A., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.538
 

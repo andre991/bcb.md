@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1185"
+id: "bcb:ato-do-presidente:1185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1185"
 titulo: "ATO-PRESI N. 001185"
-data_publicacao: "2011-04-28"
+data: "2011-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a intervenção no Banco Morada S.A. (CNPJ 43.717.511/0001-31), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-28"
 ementa: "I - decretar a intervenção no Banco Morada S.A. (CNPJ 43.717.511/0001-31), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001185
 

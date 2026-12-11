@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-148"
+id: "bcb:resolucao-bcb:148"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "148"
 titulo: "Resolução BCB N° 148"
-data_publicacao: "2021-09-29"
+data: "2021-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que regulamenta a Resolução nº 3.568, de 29 de maio de 2008, que dispõe sobre o mercado de câmbio e dá outras providências, para aprimorar dispositivos relativos ao serviço de pagamento ou transferência internacional no mercado de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=148"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-29"
 ementa: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que regulamenta a Resolução nº 3.568, de 29 de maio de 2008, que dispõe sobre o mercado de câmbio e dá outras providências, para aprimorar dispositivos relativos ao serviço de pagamento ou transferência internacional no mercado de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=148"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 148
 

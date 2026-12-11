@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3186"
+id: "bcb:resolucao:3186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3186"
 titulo: "Resolução Nº 3.186"
-data_publicacao: "2004-03-29"
+data: "2004-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Nacional de Desenvolvimento Econômico e Social (BNDES) a financiar, nas condições que estabelece, a aquisição de caminhões, caminhões-tratores, reboques, semi-reboques, chassis e carrocerias, novos e usados com até sete anos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-29"
 ementa: "Autoriza o Banco Nacional de Desenvolvimento Econômico e Social (BNDES) a financiar, nas condições que estabelece, a aquisição de caminhões, caminhões-tratores, reboques, semi-reboques, chassis e carrocerias, novos e usados com até sete anos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.186
 

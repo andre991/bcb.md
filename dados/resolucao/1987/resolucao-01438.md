@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1438"
+id: "bcb:resolucao:1438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1438"
 titulo: "Resolução Nº 1.438"
-data_publicacao: "1987-12-28"
+data: "1987-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "BATATA CONSUMO (BATATA INGLESA) - PRORROGACAO DOS PRAZOS DE VENCIMENTO DOS CONTRATOS DOS FINANCIAMENTOS DE CUSTEIO, PELO PRAZO DE DOIS ANOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-28"
 ementa: "BATATA CONSUMO (BATATA INGLESA) - PRORROGACAO DOS PRAZOS DE VENCIMENTO DOS CONTRATOS DOS FINANCIAMENTOS DE CUSTEIO, PELO PRAZO DE DOIS ANOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.438
 

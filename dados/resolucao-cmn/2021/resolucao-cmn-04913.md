@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4913"
+id: "bcb:resolucao-cmn:4913"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4913"
 titulo: "Resolução CMN N° 4.913"
-data_publicacao: "2021-06-22"
+data: "2021-06-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define os encargos financeiros e os limites de crédito para as linhas de crédito e os programas de que trata o Capítulo 7 (Encargos Financeiros e Limites de Crédito) e ajusta normas da Seção 4 (Metodologia de cálculo das Taxas de Juros do Crédito Rural - TCR) do Capítulo 2 (Condições Básicas) do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4913"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-22"
 ementa: "Define os encargos financeiros e os limites de crédito para as linhas de crédito e os programas de que trata o Capítulo 7 (Encargos Financeiros e Limites de Crédito) e ajusta normas da Seção 4 (Metodologia de cálculo das Taxas de Juros do Crédito Rural - TCR) do Capítulo 2 (Condições Básicas) do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4913"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.913
 

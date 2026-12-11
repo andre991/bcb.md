@@ -1,15 +1,20 @@
 ---
-id: "resolucao-274"
+id: "bcb:resolucao:274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "274"
 titulo: "Resolução Nº 274"
-data_publicacao: "1974-01-10"
+data: "1974-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o limite para operaçõs de financiamento ao consumidor ou usuário final de servicos, de que trata o item I da Resolução nº 163, de 24/11/70, para 3 vezes o valor do capital e reservas da sociedade financiadora."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-01-10"
 ementa: "Altera o limite para operaçõs de financiamento ao consumidor ou usuário final de servicos, de que trata o item I da Resolução nº 163, de 24/11/70, para 3 vezes o valor do capital e reservas da sociedade financiadora."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 274
 

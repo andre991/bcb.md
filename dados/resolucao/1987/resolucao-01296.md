@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1296"
+id: "bcb:resolucao:1296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1296"
 titulo: "Resolução Nº 1.296"
-data_publicacao: "1987-03-26"
+data: "1987-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) INCIDENTE NAS OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE LEITE EM PO, DESNATADO E OLEO DE MANTEIGA (BUTTER OIL), DESDE QUE VENHAM A SER SUBMETIDOS A DESPACHO ADUANEIRO ATE 31/12/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-26"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) INCIDENTE NAS OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE LEITE EM PO, DESNATADO E OLEO DE MANTEIGA (BUTTER OIL), DESDE QUE VENHAM A SER SUBMETIDOS A DESPACHO ADUANEIRO ATE 31/12/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.296
 

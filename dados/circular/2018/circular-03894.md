@@ -1,15 +1,20 @@
 ---
-id: "circular-3894"
+id: "bcb:circular:3894"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3894"
 titulo: "Circular N° 3.894"
-data_publicacao: "2018-05-02"
+data: "2018-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e revoga dispositivos do Regulamento do Sistema de Transferência de Reservas (STR), anexo à Circular nº 3.100, de 28 de março de 2002, para estabelecer hipótese excepcional de prorrogação do horário de funcionamento do Sistema de Transferência de Reservas (STR), dispor sobre a forma de processamento da liquidação das transferências de fundos nesse sistema e atualizar procedimentos e nomenclaturas previstas no referido regulamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3894"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-02"
 ementa: "Altera e revoga dispositivos do Regulamento do Sistema de Transferência de Reservas (STR), anexo à Circular nº 3.100, de 28 de março de 2002, para estabelecer hipótese excepcional de prorrogação do horário de funcionamento do Sistema de Transferência de Reservas (STR), dispor sobre a forma de processamento da liquidação das transferências de fundos nesse sistema e atualizar procedimentos e nomenclaturas previstas no referido regulamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3894"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.894
 

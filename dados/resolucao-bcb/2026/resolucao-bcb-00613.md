@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-613"
+id: "bcb:resolucao-bcb:613"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "613"
 titulo: "Resolução BCB N° 613"
-data_publicacao: "2026-12-03"
+data: "2026-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento anexo à Resolução BCB nº 304, de 20 de março de 2023, que disciplina, no âmbito do Sistema de Pagamentos Brasileiro, o funcionamento dos sistemas de liquidação, o exercício das atividades de registro e de depósito centralizado de ativos financeiros e a constituição de ônus e gravames sobre ativos financeiros registrados ou depositados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=613"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-12-03"
 ementa: "Altera o regulamento anexo à Resolução BCB nº 304, de 20 de março de 2023, que disciplina, no âmbito do Sistema de Pagamentos Brasileiro, o funcionamento dos sistemas de liquidação, o exercício das atividades de registro e de depósito centralizado de ativos financeiros e a constituição de ônus e gravames sobre ativos financeiros registrados ou depositados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=613"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 613
 

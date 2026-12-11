@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2373"
+id: "bcb:comunicado:2373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2373"
 titulo: "COMUNICADO N. 002373"
-data_publicacao: "1991-04-26"
+data: "1991-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ASPECTOS RELACIONADOS COM A LIQUIDACAO ANTECIPADA DE FINANCIAMENTOS HABITACIONAIS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-26"
 ementa: "ESCLARECE ASPECTOS RELACIONADOS COM A LIQUIDACAO ANTECIPADA DE FINANCIAMENTOS HABITACIONAIS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002373
 

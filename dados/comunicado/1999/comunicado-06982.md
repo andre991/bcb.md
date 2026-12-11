@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6982"
+id: "bcb:comunicado:6982"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6982"
 titulo: "COMUNICADO N. 006982"
-data_publicacao: "1999-10-06"
+data: "1999-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC e seu vies, a partir de 07 de outubro de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6982"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-06"
 ementa: "Divulga a meta para a Taxa SELIC e seu vies, a partir de 07 de outubro de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6982"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006982
 

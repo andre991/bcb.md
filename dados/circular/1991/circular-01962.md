@@ -1,15 +1,20 @@
 ---
-id: "circular-1962"
+id: "bcb:circular:1962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1962"
 titulo: "Circular Nº 1.962"
-data_publicacao: "1991-05-23"
+data: "1991-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a apropriação mensal da provisão para imposto de renda e para participações nos lucros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-23"
 ementa: "Estabelece a apropriação mensal da provisão para imposto de renda e para participações nos lucros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.962
 

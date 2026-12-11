@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4922"
+id: "bcb:comunicado:4922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4922"
 titulo: "COMUNICADO N. 004922"
-data_publicacao: "1995-12-14"
+data: "1995-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrao de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-14"
 ementa: "Divulga o valor da Unidade Padrao de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004922
 

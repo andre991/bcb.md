@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7417"
+id: "bcb:comunicado:7417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7417"
 titulo: "COMUNICADO N. 007417"
-data_publicacao: "2000-04-03"
+data: "2000-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Sogeral Leasing S.A. - Arrendamento Mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-03"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Sogeral Leasing S.A. - Arrendamento Mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007417
 

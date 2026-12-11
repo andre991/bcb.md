@@ -1,15 +1,20 @@
 ---
-id: "circular-771"
+id: "bcb:circular:771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "771"
 titulo: "Circular Nº 771"
-data_publicacao: "1983-04-06"
+data: "1983-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "REFINANCIAMENTO DE EMPRESTIMOS OU FINANCIAMENTOS EXTERNOS VENCIVEIS NO EXERCICIO DE 1983 CONTRAIDOS POR PEQUENAS E MEDIAS EMPRESAS ATRAVES DE BANCOS COMERCIAIS, DE DESENVOLVIMENTO E DE INVESTIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-04-06"
 ementa: "REFINANCIAMENTO DE EMPRESTIMOS OU FINANCIAMENTOS EXTERNOS VENCIVEIS NO EXERCICIO DE 1983 CONTRAIDOS POR PEQUENAS E MEDIAS EMPRESAS ATRAVES DE BANCOS COMERCIAIS, DE DESENVOLVIMENTO E DE INVESTIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 771
 

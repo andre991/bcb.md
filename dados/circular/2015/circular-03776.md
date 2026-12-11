@@ -1,15 +1,20 @@
 ---
-id: "circular-3776"
+id: "bcb:circular:3776"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3776"
 titulo: "Circular N° 3.776"
-data_publicacao: "2015-12-30"
+data: "2015-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições e procedimentos a serem observados para a apresentação dos pedidos fundamentados em estudos técnicos, mencionados nos arts. 1º, § 7º, e 5º, § 3º, da Resolução nº 3.059, de 20 de dezembro de 2002, que dispõe sobre registro contábil de créditos tributários das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3776"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-30"
 ementa: "Estabelece condições e procedimentos a serem observados para a apresentação dos pedidos fundamentados em estudos técnicos, mencionados nos arts. 1º, § 7º, e 5º, § 3º, da Resolução nº 3.059, de 20 de dezembro de 2002, que dispõe sobre registro contábil de créditos tributários das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3776"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.776
 

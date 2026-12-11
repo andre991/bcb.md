@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3239"
+id: "bcb:resolucao:3239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3239"
 titulo: "Resolução Nº 3.239"
-data_publicacao: "2004-09-29"
+data: "2004-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações nas linhas de crédito destinadas ao financiamento das despesas com estocagem de café do ano agrícola 2003/2004 e de custeio da safra 2004/2005, ao amparo de recursos do Funcafé e nos créditos destinados ao financiamento de estocagem de café do ano agrícola 2003/2004, ao amparo de recursos equalizados pelo Tesouro Nacional para o Plano Safra 2004/2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-29"
 ementa: "Dispõe sobre alterações nas linhas de crédito destinadas ao financiamento das despesas com estocagem de café do ano agrícola 2003/2004 e de custeio da safra 2004/2005, ao amparo de recursos do Funcafé e nos créditos destinados ao financiamento de estocagem de café do ano agrícola 2003/2004, ao amparo de recursos equalizados pelo Tesouro Nacional para o Plano Safra 2004/2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.239
 

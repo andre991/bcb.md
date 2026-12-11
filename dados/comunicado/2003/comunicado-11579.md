@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11579"
+id: "bcb:comunicado:11579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11579"
 titulo: "COMUNICADO N. 011579"
-data_publicacao: "2003-11-06"
+data: "2003-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na C.M. Capital Markets Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na C.M. Capital Markets Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011579
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-484"
+id: "bcb:resolucao:484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "484"
 titulo: "Resolução Nº 484"
-data_publicacao: "1978-06-28"
+data: "1978-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL - AVALIACAO E CONTABILIZACAO DE INVESTIMENTOS EM SOCIEDADES COLIGADAS OU CONTROLADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-06-28"
 ementa: "INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL - AVALIACAO E CONTABILIZACAO DE INVESTIMENTOS EM SOCIEDADES COLIGADAS OU CONTROLADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 484
 

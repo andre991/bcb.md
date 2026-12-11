@@ -1,15 +1,20 @@
 ---
-id: "circular-3305"
+id: "bcb:circular:3305"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3305"
 titulo: "Circular Nº 3.305"
-data_publicacao: "2005-12-28"
+data: "2005-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as disposições sobre transferências relativas a investimentos brasileiros no exterior por parte de fundos de dívida externa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3305"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-28"
 ementa: "Altera as disposições sobre transferências relativas a investimentos brasileiros no exterior por parte de fundos de dívida externa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3305"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.305
 

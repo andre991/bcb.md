@@ -1,15 +1,20 @@
 ---
-id: "resolucao-819"
+id: "bcb:resolucao:819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "819"
 titulo: "Resolução Nº 819"
-data_publicacao: "1983-04-27"
+data: "1983-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE BARRAS LAMINADAS OU EXTRUSADAS A QUENTE OU FORJADAS, DE ACO LIGA RAPIDO, BARRAS OBTIDAS OU ACABADAS A FRIO DE ACO LIGA RAPIDO NAS EXPORTACOES PARA OS ESTADOS UNIDOS DA AMERICA (NBM 73-15-08-03). ALTERACAO DA RESOLUCAO 812, DE 30/03/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-04-27"
 ementa: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE BARRAS LAMINADAS OU EXTRUSADAS A QUENTE OU FORJADAS, DE ACO LIGA RAPIDO, BARRAS OBTIDAS OU ACABADAS A FRIO DE ACO LIGA RAPIDO NAS EXPORTACOES PARA OS ESTADOS UNIDOS DA AMERICA (NBM 73-15-08-03). ALTERACAO DA RESOLUCAO 812, DE 30/03/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 819
 

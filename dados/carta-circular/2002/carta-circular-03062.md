@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3062"
+id: "bcb:carta-circular:3062"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3062"
 titulo: "Carta Circular Nº 3.062"
-data_publicacao: "2002-12-12"
+data: "2002-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre procedimentos a serem observados nos dias 24 e 31 de dezembro e na quarta-feira de cinzas, no âmbito do Sistema de Transferência de Reservas - STR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3062"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-12"
 ementa: "Esclarece sobre procedimentos a serem observados nos dias 24 e 31 de dezembro e na quarta-feira de cinzas, no âmbito do Sistema de Transferência de Reservas - STR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3062"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.062
 

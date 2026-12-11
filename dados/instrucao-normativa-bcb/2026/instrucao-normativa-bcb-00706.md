@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-706"
+id: "bcb:instrucao-normativa-bcb:706"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "706"
 titulo: "Instrução Normativa BCB N° 706"
-data_publicacao: "2026-01-29"
+data: "2026-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 3.0 do Manual de Monitoramento do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=706"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-29"
 ementa: "Divulga a versão 3.0 do Manual de Monitoramento do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=706"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 706
 

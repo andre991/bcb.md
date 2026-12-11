@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20784"
+id: "bcb:comunicado:20784"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20784"
 titulo: "COMUNICADO N. 020784"
-data_publicacao: "2011-03-24"
+data: "2011-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Crédito de Mato Grosso do Sul, Goiás e Tocantins - Central SICREDI Brasil Central."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20784"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-24"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Crédito de Mato Grosso do Sul, Goiás e Tocantins - Central SICREDI Brasil Central."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20784"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020784
 

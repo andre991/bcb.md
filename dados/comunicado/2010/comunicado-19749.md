@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19749"
+id: "bcb:comunicado:19749"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19749"
 titulo: "COMUNICADO N. 019749"
-data_publicacao: "2010-05-25"
+data: "2010-05-25"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19749"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-25"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19749"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019749
 

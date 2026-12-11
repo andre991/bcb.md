@@ -1,15 +1,20 @@
 ---
-id: "circular-357"
+id: "bcb:circular:357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "357"
 titulo: "Circular Nº 357"
-data_publicacao: "1977-10-19"
+data: "1977-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Tendo em vista a Resolução nº 332/1975, baixa normas relativas à contabilização das Letras do Tesouro Nacional que vierem a ser vinculadas aos depósitos compulsórios, em substituição às existentes nesta data."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-10-19"
 ementa: "Tendo em vista a Resolução nº 332/1975, baixa normas relativas à contabilização das Letras do Tesouro Nacional que vierem a ser vinculadas aos depósitos compulsórios, em substituição às existentes nesta data."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 357
 

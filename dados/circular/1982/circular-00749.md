@@ -1,15 +1,20 @@
 ---
-id: "circular-749"
+id: "bcb:circular:749"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "749"
 titulo: "Circular Nº 749"
-data_publicacao: "1982-12-20"
+data: "1982-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica aprovação de normas relativas à reedição do Plano Contábil dos Fundos Mútuos de Investimento (COMIN)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=749"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-12-20"
 ementa: "Comunica aprovação de normas relativas à reedição do Plano Contábil dos Fundos Mútuos de Investimento (COMIN)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=749"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 749
 

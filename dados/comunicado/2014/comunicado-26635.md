@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26635"
+id: "bcb:comunicado:26635"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26635"
 titulo: "Comunicado Nº 26.635"
-data_publicacao: "2014-10-22"
+data: "2014-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Crédito Rural da Agricultura Familiar dos Trabalhadores e Trabalhadoras Rurais da Região de João Pinheiro, em consonância com o disposto nos incisos I e II e no parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26635"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-22"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Crédito Rural da Agricultura Familiar dos Trabalhadores e Trabalhadoras Rurais da Região de João Pinheiro, em consonância com o disposto nos incisos I e II e no parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26635"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.635
 

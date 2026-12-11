@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1100"
+id: "bcb:resolucao:1100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1100"
 titulo: "Resolução Nº 1.100"
-data_publicacao: "1986-02-28"
+data: "1986-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "REFORMA DO PADRAO MONETARIO - REGULAMENTACAO DA MATERIA. ALTERACAO E SUBSTITUICAO DO PADRAO MONETARIO CRUZEIRO, QUE PASSARA A DENOMINAR-SE CRUZADO (CZ$). OPERACIONALIZACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-02-28"
 ementa: "REFORMA DO PADRAO MONETARIO - REGULAMENTACAO DA MATERIA. ALTERACAO E SUBSTITUICAO DO PADRAO MONETARIO CRUZEIRO, QUE PASSARA A DENOMINAR-SE CRUZADO (CZ$). OPERACIONALIZACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.100
 

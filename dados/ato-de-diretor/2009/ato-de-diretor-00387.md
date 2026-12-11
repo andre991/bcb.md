@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-387"
+id: "bcb:ato-de-diretor:387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "387"
 titulo: "ATO-DE-DIRETOR N. 000387"
-data_publicacao: "2009-06-16"
+data: "2009-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na empresa COOPERATIVA DE CRÉDITO RURAL DO VALE DO PARAÍBA LTDA. - COOPERVALE (CNPJ 00.177.554/0001-69), em liquidação extrajudicial, com sede no município de Resende (RJ), COMISSÃO composta por Valter Guedes dos Santos (matrícula 9.450.600-0), na função de Presidente; José Raimundo dos Santos (matrícula 5.799.835-3), na função de Relator; e Júlio César Pereira Cardoso (matrícula 6.015.214-1), na função de Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-16"
 ementa: "I - designar, para proceder a INQUÉRITO na empresa COOPERATIVA DE CRÉDITO RURAL DO VALE DO PARAÍBA LTDA. - COOPERVALE (CNPJ 00.177.554/0001-69), em liquidação extrajudicial, com sede no município de Resende (RJ), COMISSÃO composta por Valter Guedes dos Santos (matrícula 9.450.600-0), na função de Presidente; José Raimundo dos Santos (matrícula 5.799.835-3), na função de Relator; e Júlio César Pereira Cardoso (matrícula 6.015.214-1), na função de Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000387
 

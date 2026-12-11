@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19092"
+id: "bcb:comunicado:19092"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19092"
 titulo: "COMUNICADO N. 019092"
-data_publicacao: "2009-11-24"
+data: "2009-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Bloom Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19092"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-24"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Bloom Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19092"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019092
 

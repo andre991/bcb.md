@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17412"
+id: "bcb:comunicado:17412"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17412"
 titulo: "COMUNICADO N. 017412"
-data_publicacao: "2008-09-19"
+data: "2008-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Senff S.A. - Crédito, Financiamento e Investimento, e de pretendentes a cargos de diretores na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17412"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-19"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Senff S.A. - Crédito, Financiamento e Investimento, e de pretendentes a cargos de diretores na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17412"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017412
 

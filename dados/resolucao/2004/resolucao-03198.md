@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3198"
+id: "bcb:resolucao:3198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3198"
 titulo: "Resolução Nº 3.198"
-data_publicacao: "2004-05-27"
+data: "2004-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida a regulamentação relativa à prestação de serviços de auditoria independente para as instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e para as câmaras e prestadores de serviços de compensação e de liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-27"
 ementa: "Altera e consolida a regulamentação relativa à prestação de serviços de auditoria independente para as instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e para as câmaras e prestadores de serviços de compensação e de liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.198
 

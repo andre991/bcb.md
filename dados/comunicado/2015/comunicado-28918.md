@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28918"
+id: "bcb:comunicado:28918"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28918"
 titulo: "Comunicado N° 28.918"
-data_publicacao: "2015-12-21"
+data: "2015-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da BRKB Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28918"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-21"
 ementa: "Divulga Declaração de Propósito de responsabilidade da BRKB Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28918"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.918
 

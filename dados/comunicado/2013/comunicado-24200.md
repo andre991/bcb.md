@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24200"
+id: "bcb:comunicado:24200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24200"
 titulo: "Comunicado Nº 24.200"
-data_publicacao: "2013-07-16"
+data: "2013-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Alto Paranaíba, Noroeste e Oeste de Minas Ltda. - Unicred Integração de Minas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Alto Paranaíba, Noroeste e Oeste de Minas Ltda. - Unicred Integração de Minas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.200
 

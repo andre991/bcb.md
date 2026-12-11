@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30342"
+id: "bcb:comunicado:30342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30342"
 titulo: "Comunicado N° 30.342"
-data_publicacao: "2017-01-19"
+data: "2017-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-19"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.342
 

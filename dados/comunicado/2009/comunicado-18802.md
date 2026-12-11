@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18802"
+id: "bcb:comunicado:18802"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18802"
 titulo: "COMUNICADO N. 018802"
-data_publicacao: "2009-08-13"
+data: "2009-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores, determinação de au- toridade judiciária referente à suspen- são do gravame de indisponibilidade de bens de ex-administrador e/ou controla- dor da Dinâmica S.A. - Distribuidora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18802"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-13"
 ementa: "Transmite às instituições financeiras e bolsas de valores, determinação de au- toridade judiciária referente à suspen- são do gravame de indisponibilidade de bens de ex-administrador e/ou controla- dor da Dinâmica S.A. - Distribuidora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18802"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018802
 

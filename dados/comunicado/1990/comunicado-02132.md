@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2132"
+id: "bcb:comunicado:2132"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2132"
 titulo: "COMUNICADO N. 002132"
-data_publicacao: "1990-07-02"
+data: "1990-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "FORMACOES AO MERCADO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2132"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-02"
 ementa: "FORMACOES AO MERCADO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2132"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002132
 

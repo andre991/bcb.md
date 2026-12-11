@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1164"
+id: "bcb:ato-do-presidente:1164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1164"
 titulo: "ATO-PRESI N. 001164"
-data_publicacao: "2009-12-09"
+data: "2009-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da COOPERATIVA DE CRÉDITO RURAL DO VALE DO SUBAÉ LTDA. (CNPJ 04.287.631/0001-94), com sede no município de Feira de Santana (BA);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-09"
 ementa: "I - decretar a liquidação extrajudicial da COOPERATIVA DE CRÉDITO RURAL DO VALE DO SUBAÉ LTDA. (CNPJ 04.287.631/0001-94), com sede no município de Feira de Santana (BA);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001164
 

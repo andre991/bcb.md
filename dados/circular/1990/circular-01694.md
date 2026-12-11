@@ -1,15 +1,20 @@
 ---
-id: "circular-1694"
+id: "bcb:circular:1694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1694"
 titulo: "Circular Nº 1.694"
-data_publicacao: "1990-04-25"
+data: "1990-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA LEI Nº 8.024, DE 12.04.90 - NORMAS OPERACIONAIS APLICÁVEIS AO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA - SELIC"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-25"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA LEI Nº 8.024, DE 12.04.90 - NORMAS OPERACIONAIS APLICÁVEIS AO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA - SELIC"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.694
 

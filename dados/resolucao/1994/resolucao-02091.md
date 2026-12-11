@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2091"
+id: "bcb:resolucao:2091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2091"
 titulo: "Resolução Nº 2.091"
-data_publicacao: "1994-07-14"
+data: "1994-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 5º da Resolução nº 1.923, de 30.04.92, e dispositivos do Regulamento anexo à Resolução nº 1.980, de 30.04.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-14"
 ementa: "Altera o art. 5º da Resolução nº 1.923, de 30.04.92, e dispositivos do Regulamento anexo à Resolução nº 1.980, de 30.04.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.091
 

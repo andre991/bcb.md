@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13674"
+id: "bcb:comunicado:13674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13674"
 titulo: "COMUNICADO N. 013674"
-data_publicacao: "2005-09-02"
+data: "2005-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Battistella Administração de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-02"
 ementa: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Battistella Administração de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013674
 

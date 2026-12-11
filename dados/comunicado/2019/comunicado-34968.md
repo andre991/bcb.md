@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34968"
+id: "bcb:comunicado:34968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34968"
 titulo: "Comunicado N° 34.968"
-data_publicacao: "2019-12-26"
+data: "2019-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento Vanguarda da Região das Cataratas do Iguaçu e Vale do Paraíba - Sicredi Vanguarda PR/SP/RJ."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento Vanguarda da Região das Cataratas do Iguaçu e Vale do Paraíba - Sicredi Vanguarda PR/SP/RJ."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.968
 

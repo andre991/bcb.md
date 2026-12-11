@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2948"
+id: "bcb:carta-circular:2948"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2948"
 titulo: "Carta Circular Nº 2.948"
-data_publicacao: "2000-12-07"
+data: "2000-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracoes no Regulamento do Mercado de Cambio de Taxas Flutuantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2948"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-07"
 ementa: "Divulga alteracoes no Regulamento do Mercado de Cambio de Taxas Flutuantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2948"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.948
 

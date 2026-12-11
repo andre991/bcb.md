@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2700"
+id: "bcb:carta-circular:2700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2700"
 titulo: "Carta Circular Nº 2.700"
-data_publicacao: "1996-11-25"
+data: "1996-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a possibilidade de autorizacao e registro conjuntos de operacoes vinculadas de financiamento a importacao e de emprestimo em moeda destinado a cobertura de gastos locais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-25"
 ementa: "Esclarece sobre a possibilidade de autorizacao e registro conjuntos de operacoes vinculadas de financiamento a importacao e de emprestimo em moeda destinado a cobertura de gastos locais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.700
 

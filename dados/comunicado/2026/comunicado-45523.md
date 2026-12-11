@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45523"
+id: "bcb:comunicado:45523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45523"
 titulo: "Comunicado N° 45.523"
-data_publicacao: "2026-07-08"
+data: "2026-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em exercer o controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-08"
 ementa: "Divulga nome de pessoas com interesse em exercer o controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.523
 

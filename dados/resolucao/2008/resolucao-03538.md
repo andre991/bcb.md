@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3538"
+id: "bcb:resolucao:3538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3538"
 titulo: "Resolução Nº 3.538"
-data_publicacao: "2008-01-31"
+data: "2008-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a concessão de prazo adicional para pagamento das dívidas relativas a financiamentos de despesas de custeio, colheita e estocagem de café das safras 2005/2006 e 2006/2007, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-31"
 ementa: "Autoriza a concessão de prazo adicional para pagamento das dívidas relativas a financiamentos de despesas de custeio, colheita e estocagem de café das safras 2005/2006 e 2006/2007, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.538
 

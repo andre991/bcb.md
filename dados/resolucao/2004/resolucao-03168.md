@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3168"
+id: "bcb:resolucao:3168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3168"
 titulo: "Resolução Nº 3.168"
-data_publicacao: "2004-01-29"
+data: "2004-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de Empréstimos do Governo Federal Sem Opção de Venda (EGF/SOV) para cafés da safra 2003/2004, ao amparo de Recursos Obrigatórios (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-29"
 ementa: "Dispõe sobre a concessão de Empréstimos do Governo Federal Sem Opção de Venda (EGF/SOV) para cafés da safra 2003/2004, ao amparo de Recursos Obrigatórios (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.168
 

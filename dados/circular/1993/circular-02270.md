@@ -1,15 +1,20 @@
 ---
-id: "circular-2270"
+id: "bcb:circular:2270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2270"
 titulo: "Circular Nº 2.270"
-data_publicacao: "1993-01-27"
+data: "1993-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE RECURSOS A VISTA - ALTERACAO DA BASE DE CALCULO - PROPOE SEJAM ISENTOS DA OBRIGATORIEDADE DE RECOLHIMENTO OS VALORES RELATIVOS A CONTRIBUICOES PREVIDENCIARIAS INSCRITOS NO SUBTITULO \"4.9.1.35.10-L - FEDERAIS\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-27"
 ementa: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE RECURSOS A VISTA - ALTERACAO DA BASE DE CALCULO - PROPOE SEJAM ISENTOS DA OBRIGATORIEDADE DE RECOLHIMENTO OS VALORES RELATIVOS A CONTRIBUICOES PREVIDENCIARIAS INSCRITOS NO SUBTITULO \"4.9.1.35.10-L - FEDERAIS\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.270
 

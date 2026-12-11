@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5290"
+id: "bcb:resolucao-cmn:5290"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5290"
 titulo: "Resolução CMN N° 5.290"
-data_publicacao: "2026-03-26"
+data: "2026-03-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera o percentual de subexigibilidade de recursos para o Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf, no âmbito da exigibilidade dos recursos obrigatórios (MCR 6-2), com aplicação nos meses de abril, maio e junho do período de cumprimento 2025-2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5290"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-26"
 ementa: "Altera o percentual de subexigibilidade de recursos para o Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf, no âmbito da exigibilidade dos recursos obrigatórios (MCR 6-2), com aplicação nos meses de abril, maio e junho do período de cumprimento 2025-2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5290"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.290
 

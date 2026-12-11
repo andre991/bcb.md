@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35286"
+id: "bcb:comunicado:35286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35286"
 titulo: "Comunicado N° 35.286"
-data_publicacao: "2020-03-10"
+data: "2020-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-10"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.286
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-641"
+id: "bcb:instrucao-normativa-bcb:641"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "641"
 titulo: "Instrução Normativa BCB N° 641"
-data_publicacao: "2025-07-09"
+data: "2025-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 555, de 2 de dezembro de 2024, que divulga procedimentos a respeito da Resolução BCB nº 189, de 23 de fevereiro de 2022, que define e consolida as regras do recolhimento compulsório sobre recursos à vista e incorpora regras do recolhimento compulsório sobre recursos de depósitos e de garantias realizadas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=641"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-09"
 ementa: "Altera a Instrução Normativa BCB nº 555, de 2 de dezembro de 2024, que divulga procedimentos a respeito da Resolução BCB nº 189, de 23 de fevereiro de 2022, que define e consolida as regras do recolhimento compulsório sobre recursos à vista e incorpora regras do recolhimento compulsório sobre recursos de depósitos e de garantias realizadas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=641"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 641
 

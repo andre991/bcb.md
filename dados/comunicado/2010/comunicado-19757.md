@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19757"
+id: "bcb:comunicado:19757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19757"
 titulo: "COMUNICADO N. 019757"
-data_publicacao: "2010-05-27"
+data: "2010-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na BRB-Crédito, Financiamento e Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-27"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na BRB-Crédito, Financiamento e Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019757
 

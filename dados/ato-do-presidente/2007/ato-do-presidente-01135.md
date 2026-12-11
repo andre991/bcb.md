@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1135"
+id: "bcb:ato-do-presidente:1135"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1135"
 titulo: "ATO-PRESI N. 001135"
-data_publicacao: "2007-12-04"
+data: "2007-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "I) declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 253, de 05.04.1995, publicado no Diário Oficial da União de 06.04.1995, a AF ADMINISTRADORA DE CONSÓRCIO LTDA. (CNPJ 20.116.463/0001-20), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1135"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-04"
 ementa: "I) declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 253, de 05.04.1995, publicado no Diário Oficial da União de 06.04.1995, a AF ADMINISTRADORA DE CONSÓRCIO LTDA. (CNPJ 20.116.463/0001-20), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1135"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001135
 

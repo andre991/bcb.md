@@ -1,15 +1,20 @@
 ---
-id: "circular-1478"
+id: "bcb:circular:1478"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1478"
 titulo: "Circular Nº 1.478"
-data_publicacao: "1989-05-04"
+data: "1989-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre aquisição de letras hipotecárias entre instituições financeiras no âmbito do SFH, alternativamente ao recolhimento previsto no item 5 da Circular nº 1.278/1988, devido por força de deficiência em aplicações habitacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1478"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-05-04"
 ementa: "Dispõe sobre aquisição de letras hipotecárias entre instituições financeiras no âmbito do SFH, alternativamente ao recolhimento previsto no item 5 da Circular nº 1.278/1988, devido por força de deficiência em aplicações habitacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1478"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.478
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32100"
+id: "bcb:comunicado:32100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32100"
 titulo: "Comunicado N° 32.100"
-data_publicacao: "2018-05-28"
+data: "2018-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-28"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.100
 

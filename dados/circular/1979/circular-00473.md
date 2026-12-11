@@ -1,15 +1,20 @@
 ---
-id: "circular-473"
+id: "bcb:circular:473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "473"
 titulo: "Circular Nº 473"
-data_publicacao: "1979-11-19"
+data: "1979-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL - OBRIGACOES DECORRENTES - REAJUSTAMENTO DE TAXAS DE JUROS APOS OS VENCIMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-11-19"
 ementa: "OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL - OBRIGACOES DECORRENTES - REAJUSTAMENTO DE TAXAS DE JUROS APOS OS VENCIMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 473
 

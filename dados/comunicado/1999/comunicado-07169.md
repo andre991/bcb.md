@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7169"
+id: "bcb:comunicado:7169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7169"
 titulo: "COMUNICADO N. 007169"
-data_publicacao: "1999-12-22"
+data: "1999-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "DEFINE CODIGO A SER UTILIZADO NO SELIC, RELATIVAMENTE AS NOTAS DO BANCO CENTRAL DO BRASIL - SERIE ESPECIAL (NBCE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-22"
 ementa: "DEFINE CODIGO A SER UTILIZADO NO SELIC, RELATIVAMENTE AS NOTAS DO BANCO CENTRAL DO BRASIL - SERIE ESPECIAL (NBCE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007169
 

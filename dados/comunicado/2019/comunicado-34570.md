@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34570"
+id: "bcb:comunicado:34570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34570"
 titulo: "Comunicado N° 34.570"
-data_publicacao: "2019-10-31"
+data: "2019-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-31"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.570
 

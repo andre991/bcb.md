@@ -1,15 +1,20 @@
 ---
-id: "circular-2608"
+id: "bcb:circular:2608"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2608"
 titulo: "Circular Nº 2.608"
-data_publicacao: "1995-08-24"
+data: "1995-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras para efeito do recolhimento do encaixe obrigatório com base nos recursos de depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2608"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-24"
 ementa: "Redefine regras para efeito do recolhimento do encaixe obrigatório com base nos recursos de depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2608"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.608
 

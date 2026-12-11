@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2581"
+id: "bcb:resolucao:2581"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2581"
 titulo: "Resolução Nº 2.581"
-data_publicacao: "1998-12-24"
+data: "1998-12-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca de financiamentos amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2581"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-24"
 ementa: "Dispõe acerca de financiamentos amparo de recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2581"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.581
 

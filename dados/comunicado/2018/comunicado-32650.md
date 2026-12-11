@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32650"
+id: "bcb:comunicado:32650"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32650"
 titulo: "Comunicado N° 32.650"
-data_publicacao: "2018-10-09"
+data: "2018-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 6, 7 e 8 de outubro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32650"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-09"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 6, 7 e 8 de outubro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32650"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.650
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27198"
+id: "bcb:comunicado:27198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27198"
 titulo: "Comunicado Nº 27.198"
-data_publicacao: "2015-02-03"
+data: "2015-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados no dia 18 de fevereiro de 2015 (quarta-feira de cinzas), relativamente à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-03"
 ementa: "Define os procedimentos a serem observados no dia 18 de fevereiro de 2015 (quarta-feira de cinzas), relativamente à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.198
 

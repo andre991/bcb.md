@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3729"
+id: "bcb:carta-circular:3729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3729"
 titulo: "Carta Circular N° 3.729"
-data_publicacao: "2015-10-08"
+data: "2015-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de ajustes de avaliação patrimonial decorrentes de remensurações atuariais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-08"
 ementa: "Cria títulos no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de ajustes de avaliação patrimonial decorrentes de remensurações atuariais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.729
 

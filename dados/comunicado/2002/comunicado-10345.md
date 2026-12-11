@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10345"
+id: "bcb:comunicado:10345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10345"
 titulo: "COMUNICADO N. 010345"
-data_publicacao: "2002-10-30"
+data: "2002-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a compra de títulos, a qual faculta a realização de operação de venda de Letras Fi- nanceiras do Tesouro com deságios preestabelecidos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-30"
 ementa: "Divulga condições para a compra de títulos, a qual faculta a realização de operação de venda de Letras Fi- nanceiras do Tesouro com deságios preestabelecidos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010345
 

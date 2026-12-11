@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1669"
+id: "bcb:resolucao:1669"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1669"
 titulo: "Resolução Nº 1.669"
-data_publicacao: "1989-11-30"
+data: "1989-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "LINHA ESPECIAL DE ASSISTENCIA FINANCEIRA DE LIQUIDEZ DESTINADA AS INSTITUICOES FINANCEIRAS COM CARTEIRA IMOBILIARIA - DELEGACAO DE COMPETENCIA AO BANCO CENTRAL PARA PROMOVER AS ALTERACOES QUE JULGAR NECESSARIAS, INCLUSIVE PARA EXTINGUIR ESSE MECANISMO ASSISTENCIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1669"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-11-30"
 ementa: "LINHA ESPECIAL DE ASSISTENCIA FINANCEIRA DE LIQUIDEZ DESTINADA AS INSTITUICOES FINANCEIRAS COM CARTEIRA IMOBILIARIA - DELEGACAO DE COMPETENCIA AO BANCO CENTRAL PARA PROMOVER AS ALTERACOES QUE JULGAR NECESSARIAS, INCLUSIVE PARA EXTINGUIR ESSE MECANISMO ASSISTENCIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1669"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.669
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21918"
+id: "bcb:comunicado:21918"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21918"
 titulo: "Comunicado Nº 21.918"
-data_publicacao: "2012-01-20"
+data: "2012-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens e de Arquivos da RSFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21918"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-20"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens e de Arquivos da RSFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21918"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.918
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-518"
+id: "bcb:circular:518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "518"
 titulo: "Circular Nº 518"
-data_publicacao: "1980-04-01"
+data: "1980-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece, para as instituições autorizadas a funcionar pelo Banco Central, novos mapas de composição de capital e de informações sobre atos de eleição ou nomeação dos administradores e membros de quaisquer órgãos estatutários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-04-01"
 ementa: "Estabelece, para as instituições autorizadas a funcionar pelo Banco Central, novos mapas de composição de capital e de informações sobre atos de eleição ou nomeação dos administradores e membros de quaisquer órgãos estatutários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 518
 

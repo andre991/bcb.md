@@ -1,15 +1,20 @@
 ---
-id: "resolucao-951"
+id: "bcb:resolucao:951"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "951"
 titulo: "Resolução Nº 951"
-data_publicacao: "1984-09-12"
+data: "1984-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE RENDA NA FONTE - OPERACOES DE CURTO PRAZO - FIXACAO DE ALIQUOTAS EM FUNCAO DO PRAZO DA OPERACAO DE AQUISICAO E SUBSEQUENTE TRANSFERENCIA OU RESGATE, A CURTO PRAZO, DE TITULOS OU VALORES MOBILIARIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=951"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-12"
 ementa: "IMPOSTO DE RENDA NA FONTE - OPERACOES DE CURTO PRAZO - FIXACAO DE ALIQUOTAS EM FUNCAO DO PRAZO DA OPERACAO DE AQUISICAO E SUBSEQUENTE TRANSFERENCIA OU RESGATE, A CURTO PRAZO, DE TITULOS OU VALORES MOBILIARIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=951"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 951
 

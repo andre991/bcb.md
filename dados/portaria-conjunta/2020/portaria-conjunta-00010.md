@@ -1,15 +1,20 @@
 ---
-id: "portaria-conjunta-10"
+id: "bcb:portaria-conjunta:10"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Portaria Conjunta"
 numero: "10"
 titulo: "Portaria Conjunta N° 10"
-data_publicacao: "2020-11-16"
+data: "2020-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados na elaboração e organização do processo de Prestação de Contas do Banco Central do Brasil referentes ao exercício de 2020, na forma estabelecida por dispositivos legais e regulamentares em vigor."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=10"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-16"
 ementa: "Estabelece procedimentos a serem observados na elaboração e organização do processo de Prestação de Contas do Banco Central do Brasil referentes ao exercício de 2020, na forma estabelecida por dispositivos legais e regulamentares em vigor."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=10"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Portaria Conjunta N° 10
 

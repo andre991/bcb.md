@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4990"
+id: "bcb:resolucao-cmn:4990"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4990"
 titulo: "Resolução CMN N° 4.990"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.737, de 29 de julho de 2019, que dispõe sobre o fornecimento, pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, das informações de adimplemento de pessoas naturais e de pessoas jurídicas aos gestores de bancos de dados de que trata a Lei nº 12.414, de 9 de junho de 2011, e sobre as condições para a obtenção e o cancelamento de registro desses gestores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4990"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Altera a Resolução nº 4.737, de 29 de julho de 2019, que dispõe sobre o fornecimento, pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, das informações de adimplemento de pessoas naturais e de pessoas jurídicas aos gestores de bancos de dados de que trata a Lei nº 12.414, de 9 de junho de 2011, e sobre as condições para a obtenção e o cancelamento de registro desses gestores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4990"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.990
 

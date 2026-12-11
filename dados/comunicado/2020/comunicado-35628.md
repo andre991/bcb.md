@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35628"
+id: "bcb:comunicado:35628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35628"
 titulo: "Comunicado N° 35.628"
-data_publicacao: "2020-05-04"
+data: "2020-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/06/2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-04"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/06/2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.628
 

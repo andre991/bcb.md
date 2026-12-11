@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16249"
+id: "bcb:comunicado:16249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16249"
 titulo: "COMUNICADO N. 016249"
-data_publicacao: "2007-11-08"
+data: "2007-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Foco Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-08"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Foco Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016249
 

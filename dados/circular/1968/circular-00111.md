@@ -1,15 +1,20 @@
 ---
-id: "circular-111"
+id: "bcb:circular:111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "111"
 titulo: "Circular Nº 111"
-data_publicacao: "1968-01-03"
+data: "1968-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "ADIANTAMENTOS SOBRE CONTRATOS DE CAMBIO DE EXPORTACAO - NORMAS DISCIPLINADORAS PARA A SUA CONCESSAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-01-03"
 ementa: "ADIANTAMENTOS SOBRE CONTRATOS DE CAMBIO DE EXPORTACAO - NORMAS DISCIPLINADORAS PARA A SUA CONCESSAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 111
 

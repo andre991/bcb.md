@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2197"
+id: "bcb:carta-circular:2197"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2197"
 titulo: "Carta Circular Nº 2.197"
-data_publicacao: "1991-08-09"
+data: "1991-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "INTRODUZ ALTERACOES NO MANUAL ENOC, QUE ESTABELECE CRITERIOS DE CLASSIFICACAO PARA A ESTATISTICA NACIONAL DAS OPERACOES DE CAMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2197"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-09"
 ementa: "INTRODUZ ALTERACOES NO MANUAL ENOC, QUE ESTABELECE CRITERIOS DE CLASSIFICACAO PARA A ESTATISTICA NACIONAL DAS OPERACOES DE CAMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2197"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.197
 

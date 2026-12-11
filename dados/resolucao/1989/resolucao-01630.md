@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1630"
+id: "bcb:resolucao:1630"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1630"
 titulo: "Resolução Nº 1.630"
-data_publicacao: "1989-08-24"
+data: "1989-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "PROAGRO - ESTABELECE QUE NAS OPERACOES DE CUSTEIO COM RECURSOS DO PROGRAMA DE COOPERACAO NIPO BRASILEIRA PARA O DESENVOLVIMENTO DOS CERRADOS (PRODECER II) - JAPAO E DO PROGRAMA ESPECIAL DE CREDITO PARA A REFORMA AGRARIA (PROCERA), CESSA A INCIDENCIA DO ADICIONAL DO PROAGRO NA DATA DA COBERTURA, NA LIQUIDACAO OU NO VENCIMENTO DA PRIMEIRA PARCELA DA DIVIDA, PREVALECENDO O QUE OCORRER PRIMEIRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1630"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-24"
 ementa: "PROAGRO - ESTABELECE QUE NAS OPERACOES DE CUSTEIO COM RECURSOS DO PROGRAMA DE COOPERACAO NIPO BRASILEIRA PARA O DESENVOLVIMENTO DOS CERRADOS (PRODECER II) - JAPAO E DO PROGRAMA ESPECIAL DE CREDITO PARA A REFORMA AGRARIA (PROCERA), CESSA A INCIDENCIA DO ADICIONAL DO PROAGRO NA DATA DA COBERTURA, NA LIQUIDACAO OU NO VENCIMENTO DA PRIMEIRA PARCELA DA DIVIDA, PREVALECENDO O QUE OCORRER PRIMEIRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1630"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.630
 

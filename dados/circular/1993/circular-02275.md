@@ -1,15 +1,20 @@
 ---
-id: "circular-2275"
+id: "bcb:circular:2275"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2275"
 titulo: "Circular Nº 2.275"
-data_publicacao: "1993-02-10"
+data: "1993-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "INTRODUZ MODIFICAÇÕES NO ART. 2º DA CIRCULAR Nº 2.269, DE 20.01.93, QUE REDEFINE O DIRECIONAMENTO DE APLICAÇÕES DOS RECURSOS ORIUNDOS DOS DEPÓSITOS ESPECIAIS REMUNERADOS (DER)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2275"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-02-10"
 ementa: "INTRODUZ MODIFICAÇÕES NO ART. 2º DA CIRCULAR Nº 2.269, DE 20.01.93, QUE REDEFINE O DIRECIONAMENTO DE APLICAÇÕES DOS RECURSOS ORIUNDOS DOS DEPÓSITOS ESPECIAIS REMUNERADOS (DER)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2275"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.275
 

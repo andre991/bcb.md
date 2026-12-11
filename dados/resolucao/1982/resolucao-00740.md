@@ -1,15 +1,20 @@
 ---
-id: "resolucao-740"
+id: "bcb:resolucao:740"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "740"
 titulo: "Resolução Nº 740"
-data_publicacao: "1982-06-16"
+data: "1982-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES A PRECOS FIXOS - PROPOSTA DE ALTERACAO NA REGULAMENTACAO VIGENTE. RESOLUCAO 366, DE 09/04/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=740"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-16"
 ementa: "OPERACOES A PRECOS FIXOS - PROPOSTA DE ALTERACAO NA REGULAMENTACAO VIGENTE. RESOLUCAO 366, DE 09/04/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=740"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 740
 

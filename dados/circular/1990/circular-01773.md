@@ -1,15 +1,20 @@
 ---
-id: "circular-1773"
+id: "bcb:circular:1773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1773"
 titulo: "Circular Nº 1.773"
-data_publicacao: "1990-07-16"
+data: "1990-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES COMPROMISSADAS - PERMISSAO AO BANCO CENTRAL PARA VEDAR A REALIZACAO DE OPERACOES COMPROMISSADAS TENDO POR OBJETO DETERMINADO TITULO, BEM COMO SUSPENDER A REALIZACAO DE QUAISQUER TIPOS DE OPERACOES E COMPROMISSOS DA ESPECIE, PREVISTOS NO ARTIGO PRIMEIRO DA RESOLUCAO 1088, DE 30/01/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-16"
 ementa: "OPERACOES COMPROMISSADAS - PERMISSAO AO BANCO CENTRAL PARA VEDAR A REALIZACAO DE OPERACOES COMPROMISSADAS TENDO POR OBJETO DETERMINADO TITULO, BEM COMO SUSPENDER A REALIZACAO DE QUAISQUER TIPOS DE OPERACOES E COMPROMISSOS DA ESPECIE, PREVISTOS NO ARTIGO PRIMEIRO DA RESOLUCAO 1088, DE 30/01/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.773
 

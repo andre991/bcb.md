@@ -1,15 +1,20 @@
 ---
-id: "circular-3165"
+id: "bcb:circular:3165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3165"
 titulo: "Circular Nº 3.165"
-data_publicacao: "2002-12-04"
+data: "2002-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Sistema de Informações sobre Entidades de Interesse do Banco Central - Unicad e dispõe sobre a remessa de informações ao sistema, pelas instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-04"
 ementa: "Institui o Sistema de Informações sobre Entidades de Interesse do Banco Central - Unicad e dispõe sobre a remessa de informações ao sistema, pelas instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.165
 

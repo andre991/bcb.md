@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2080"
+id: "bcb:comunicado:2080"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2080"
 titulo: "COMUNICADO N. 002080"
-data_publicacao: "1990-04-20"
+data: "1990-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTO SOBRE NOVO PRAZO PARA ENTREGA DE DEMONSTRATIVOS DE APLI- CACOES OBRIGATORIAS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2080"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-20"
 ementa: "PRESTA ESCLARECIMENTO SOBRE NOVO PRAZO PARA ENTREGA DE DEMONSTRATIVOS DE APLI- CACOES OBRIGATORIAS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2080"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002080
 

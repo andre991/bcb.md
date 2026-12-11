@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11238"
+id: "bcb:comunicado:11238"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11238"
 titulo: "COMUNICADO N. 011238"
-data_publicacao: "2003-07-21"
+data: "2003-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Unibanco Asset Management - Banco de Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11238"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Unibanco Asset Management - Banco de Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11238"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011238
 

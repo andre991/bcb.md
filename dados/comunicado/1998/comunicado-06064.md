@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6064"
+id: "bcb:comunicado:6064"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6064"
 titulo: "COMUNICADO N. 006064"
-data_publicacao: "1998-03-09"
+data: "1998-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores solicitacao de autoridade judiciaria referente a ex-administrador do BFC BANCO S.A., em liquidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6064"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-09"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores solicitacao de autoridade judiciaria referente a ex-administrador do BFC BANCO S.A., em liquidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6064"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006064
 

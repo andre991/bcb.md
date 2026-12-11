@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10587"
+id: "bcb:comunicado:10587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10587"
 titulo: "COMUNICADO N. 010587"
-data_publicacao: "2002-12-31"
+data: "2002-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 28, 29 e 30 de dezembro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-31"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 28, 29 e 30 de dezembro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010587
 

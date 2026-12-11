@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28032"
+id: "bcb:comunicado:28032"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28032"
 titulo: "Comunicado Nº 28.032"
-data_publicacao: "2015-06-17"
+data: "2015-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Bexs Banco de Câmbio S.A. e da Bexs Corretora de Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28032"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-17"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Bexs Banco de Câmbio S.A. e da Bexs Corretora de Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28032"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.032
 

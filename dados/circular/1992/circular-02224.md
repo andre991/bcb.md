@@ -1,15 +1,20 @@
 ---
-id: "circular-2224"
+id: "bcb:circular:2224"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2224"
 titulo: "Circular Nº 2.224"
-data_publicacao: "1992-09-03"
+data: "1992-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS COMPLEMENTARES PARA EFEITO DE CORREÇÃO MONETÁRIA PATRIMONIAL, FACE AO DISPOSTO NOS ARTS. 38 E 51 DA LEI Nº 8.383."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2224"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-03"
 ementa: "ESTABELECE PROCEDIMENTOS COMPLEMENTARES PARA EFEITO DE CORREÇÃO MONETÁRIA PATRIMONIAL, FACE AO DISPOSTO NOS ARTS. 38 E 51 DA LEI Nº 8.383."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2224"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.224
 

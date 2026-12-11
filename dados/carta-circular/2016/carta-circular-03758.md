@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3758"
+id: "bcb:carta-circular:3758"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3758"
 titulo: "Carta Circular N° 3.758"
-data_publicacao: "2016-02-29"
+data: "2016-02-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de Preenchimento e o leiaute dos documentos 4060 - Balancete Patrimonial Analítico e 4066 - Balanço Patrimonial Analítico, relativos ao Conglomerado Prudencial, de que trata a Carta Circular nº 3.651, de 25 de abril de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3758"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-29"
 ementa: "Altera as Instruções de Preenchimento e o leiaute dos documentos 4060 - Balancete Patrimonial Analítico e 4066 - Balanço Patrimonial Analítico, relativos ao Conglomerado Prudencial, de que trata a Carta Circular nº 3.651, de 25 de abril de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3758"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.758
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3440"
+id: "bcb:carta-circular:3440"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3440"
 titulo: "Carta Circular Nº 3.440"
-data_publicacao: "2010-04-08"
+data: "2010-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre procedimentos para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança, com base nas renegociações dos contratos de financiamento habitacional referidas na Resolução nº 3.841, de 25 de fevereiro de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3440"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-08"
 ementa: "Esclarece sobre procedimentos para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança, com base nas renegociações dos contratos de financiamento habitacional referidas na Resolução nº 3.841, de 25 de fevereiro de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3440"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.440
 

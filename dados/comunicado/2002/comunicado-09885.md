@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9885"
+id: "bcb:comunicado:9885"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9885"
 titulo: "COMUNICADO N. 009885"
-data_publicacao: "2002-08-09"
+data: "2002-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RESULTADO DO LEILAO DE VENDA CONJUGADO COM LEILAO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCARIO DE CAMBIO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9885"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-09"
 ementa: "DIVULGA RESULTADO DO LEILAO DE VENDA CONJUGADO COM LEILAO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCARIO DE CAMBIO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9885"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009885
 

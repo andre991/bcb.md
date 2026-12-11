@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2168"
+id: "bcb:resolucao:2168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2168"
 titulo: "Resolução Nº 2.168"
-data_publicacao: "1995-06-30"
+data: "1995-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a incidência dos encargos financeiros em contratos de financiamento no âmbito do Sistema Financeiro da Habitação - SFH."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-30"
 ementa: "Dispõe sobre a incidência dos encargos financeiros em contratos de financiamento no âmbito do Sistema Financeiro da Habitação - SFH."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.168
 

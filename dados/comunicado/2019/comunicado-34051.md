@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34051"
+id: "bcb:comunicado:34051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34051"
 titulo: "Comunicado N° 34.051"
-data_publicacao: "2019-08-23"
+data: "2019-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-23"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.051
 

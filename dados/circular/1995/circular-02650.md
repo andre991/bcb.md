@@ -1,15 +1,20 @@
 ---
-id: "circular-2650"
+id: "bcb:circular:2650"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2650"
 titulo: "Circular Nº 2.650"
-data_publicacao: "1995-12-28"
+data: "1995-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Regulamento das operações de câmbio cursadas sob o Convênio de Pagamentos e Créditos Recíprocos - CCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2650"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-28"
 ementa: "Divulga o Regulamento das operações de câmbio cursadas sob o Convênio de Pagamentos e Créditos Recíprocos - CCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2650"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.650
 

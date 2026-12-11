@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40206"
+id: "bcb:comunicado:40206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40206"
 titulo: "Comunicado N° 40.206"
-data_publicacao: "2023-05-24"
+data: "2023-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/07/2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-24"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/07/2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.206
 

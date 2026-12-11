@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7474"
+id: "bcb:comunicado:7474"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7474"
 titulo: "COMUNICADO N. 007474"
-data_publicacao: "2000-04-25"
+data: "2000-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para fornecimento de informacoes para atualizacao do Registro Comum de Operacoes Rurais (RECOR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7474"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-25"
 ementa: "Divulga procedimentos para fornecimento de informacoes para atualizacao do Registro Comum de Operacoes Rurais (RECOR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7474"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007474
 

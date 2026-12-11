@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24176"
+id: "bcb:comunicado:24176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24176"
 titulo: "Comunicado Nº 24.176"
-data_publicacao: "2013-07-09"
+data: "2013-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Cédula S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Cédula S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.176
 

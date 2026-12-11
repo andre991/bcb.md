@@ -1,15 +1,20 @@
 ---
-id: "portaria-conjunta-12"
+id: "bcb:portaria-conjunta:12"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Portaria Conjunta"
 numero: "12"
 titulo: "Portaria Conjunta N° 12"
-data_publicacao: "2022-09-26"
+data: "2022-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos a serem observados na organização do processo de Prestação de Contas do Banco Central do Brasil referente ao exercício de 2022, para julgamento pelo Tribunal de Contas da União, incluindo a elaboração do Relatório Integrado do Banco Central e do Annual Report referentes ao exercício de 2022 e a atualização do Portal de Transparência e Prestação de Contas do Banco Central."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=12"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-26"
 ementa: "Estabelece procedimentos a serem observados na organização do processo de Prestação de Contas do Banco Central do Brasil referente ao exercício de 2022, para julgamento pelo Tribunal de Contas da União, incluindo a elaboração do Relatório Integrado do Banco Central e do Annual Report referentes ao exercício de 2022 e a atualização do Portal de Transparência e Prestação de Contas do Banco Central."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=12"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Portaria Conjunta N° 12
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-946"
+id: "bcb:circular:946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "946"
 titulo: "Circular Nº 946"
-data_publicacao: "1985-07-16"
+data: "1985-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGACAO DE NORMAS SOBRE LIMITE INDIVIDUAL DE OPERACOS SUJEITAS AO REGISTRO COMO \"DEPOSITOS TRANSITORIOS\" - REVOGACAO DAS CIRCULARES 698, DE 27/05/82, 830, DE 21/12/83 E 899, DE 29/11/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-07-16"
 ementa: "REVOGACAO DE NORMAS SOBRE LIMITE INDIVIDUAL DE OPERACOS SUJEITAS AO REGISTRO COMO \"DEPOSITOS TRANSITORIOS\" - REVOGACAO DAS CIRCULARES 698, DE 27/05/82, 830, DE 21/12/83 E 899, DE 29/11/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 946
 

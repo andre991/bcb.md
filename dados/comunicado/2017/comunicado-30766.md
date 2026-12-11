@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30766"
+id: "bcb:comunicado:30766"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30766"
 titulo: "Comunicado N° 30.766"
-data_publicacao: "2017-05-19"
+data: "2017-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de maio de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30766"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-19"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de maio de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30766"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.766
 

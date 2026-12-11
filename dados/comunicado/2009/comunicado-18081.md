@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18081"
+id: "bcb:comunicado:18081"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18081"
 titulo: "COMUNICADO N. 018081"
-data_publicacao: "2009-02-17"
+data: "2009-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Goldman Sachs do Brasil Banco Múltiplo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18081"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-17"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Goldman Sachs do Brasil Banco Múltiplo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18081"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018081
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-467"
+id: "bcb:ato-de-diretor:467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "467"
 titulo: "Ato de Diretor Nº 467"
-data_publicacao: "2012-11-26"
+data: "2012-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-26"
 ementa: "Dispensa e nomeia liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 467
 

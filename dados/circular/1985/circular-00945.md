@@ -1,15 +1,20 @@
 ---
-id: "circular-945"
+id: "bcb:circular:945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "945"
 titulo: "Circular Nº 945"
-data_publicacao: "1985-07-10"
+data: "1985-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "DETERMINA QUE OS DEMONSTRATIVOS REFERENTES AS OPERACOES DE QUE TRATA A RESOLUCAO 1010, DE 02/05/85, SEJAM ENCAMINHADOS EXCLUSIVAMENTE AO DEBAN A OU SUAS REPRESENTACOES REGIONAIS QUE JURISDICIONEM A INSTITUICAO INFORMANTE, A FIM DE QUE SEJA CENTRALIZADA A MATERIA. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-07-10"
 ementa: "DETERMINA QUE OS DEMONSTRATIVOS REFERENTES AS OPERACOES DE QUE TRATA A RESOLUCAO 1010, DE 02/05/85, SEJAM ENCAMINHADOS EXCLUSIVAMENTE AO DEBAN A OU SUAS REPRESENTACOES REGIONAIS QUE JURISDICIONEM A INSTITUICAO INFORMANTE, A FIM DE QUE SEJA CENTRALIZADA A MATERIA. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 945
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22005"
+id: "bcb:comunicado:22005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22005"
 titulo: "Comunicado Nº 22.005"
-data_publicacao: "2012-02-15"
+data: "2012-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização para funcionamento de corretora, em consonância com o disposto no caput e incisos II e III do artigo 18 do Regulamento Anexo à Resolução nº 3.040, de 28 de novembro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-15"
 ementa: "Divulga intenção de cancelar autorização para funcionamento de corretora, em consonância com o disposto no caput e incisos II e III do artigo 18 do Regulamento Anexo à Resolução nº 3.040, de 28 de novembro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.005
 

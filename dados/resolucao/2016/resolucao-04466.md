@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4466"
+id: "bcb:resolucao:4466"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4466"
 titulo: "Resolução N° 4.466"
-data_publicacao: "2016-02-25"
+data: "2016-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Acrescenta o art. 9º-AA à Resolução nº 2.827, de 30 de março de 2001, autorizando a concessão de financiamento aos Entes Federativos previstos no § 4º do art. 5º da Resolução nº 43, de 21 de dezembro de 2001, do Senado Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4466"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-25"
 ementa: "Acrescenta o art. 9º-AA à Resolução nº 2.827, de 30 de março de 2001, autorizando a concessão de financiamento aos Entes Federativos previstos no § 4º do art. 5º da Resolução nº 43, de 21 de dezembro de 2001, do Senado Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4466"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.466
 

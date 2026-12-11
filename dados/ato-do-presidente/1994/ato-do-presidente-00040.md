@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-40"
+id: "bcb:ato-do-presidente:40"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "40"
 titulo: "ATO-PRESI N. 000040"
-data_publicacao: "1994-07-12"
+data: "1994-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. VALDIR DA COSTA FRAZAO das funcoes de liquidante do BANCO DE DESENVOLVIMENTO DO PARANA S.A. - BADEP - Em Liquidacao Extrajudicial, com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=40"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-12"
 ementa: "I - dispensar o Sr. VALDIR DA COSTA FRAZAO das funcoes de liquidante do BANCO DE DESENVOLVIMENTO DO PARANA S.A. - BADEP - Em Liquidacao Extrajudicial, com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=40"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000040
 

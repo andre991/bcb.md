@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31353"
+id: "bcb:comunicado:31353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31353"
 titulo: "Comunicado N° 31.353"
-data_publicacao: "2017-11-07"
+data: "2017-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 4, 5 e 6 de novembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-07"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 4, 5 e 6 de novembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.353
 

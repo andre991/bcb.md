@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6142"
+id: "bcb:comunicado:6142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6142"
 titulo: "COMUNICADO N. 006142"
-data_publicacao: "1998-04-27"
+data: "1998-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Remessa ao Banco Central de informa- coes por meio magnetico - mudancas em funcao da virada do milenio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-27"
 ementa: "Remessa ao Banco Central de informa- coes por meio magnetico - mudancas em funcao da virada do milenio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006142
 

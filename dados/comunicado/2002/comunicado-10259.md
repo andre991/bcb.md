@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10259"
+id: "bcb:comunicado:10259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10259"
 titulo: "COMUNICADO N. 010259"
-data_publicacao: "2002-10-14"
+data: "2002-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na HSBC Distribuidora de Titulos e Valores Mobiliarios (Brasil) Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-14"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na HSBC Distribuidora de Titulos e Valores Mobiliarios (Brasil) Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010259
 

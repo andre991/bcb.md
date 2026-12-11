@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3822"
+id: "bcb:carta-circular:3822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3822"
 titulo: "Carta Circular N° 3.822"
-data_publicacao: "2017-05-29"
+data: "2017-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o repositório de procedimentos operacionais do Sistema de Informações Banco Central (Sisbacen) e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-29"
 ementa: "Divulga o repositório de procedimentos operacionais do Sistema de Informações Banco Central (Sisbacen) e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.822
 

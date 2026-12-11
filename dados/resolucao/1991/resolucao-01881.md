@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1881"
+id: "bcb:resolucao:1881"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1881"
 titulo: "Resolução Nº 1.881"
-data_publicacao: "1991-10-30"
+data: "1991-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA O ENQUADRAMENTO DE SUPLEMENTAÇÃO DE CRÉDITO NO PROAGRO E ELEVA O LIMITE DE RISCO DO PROGRAMA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1881"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-30"
 ementa: "AUTORIZA O ENQUADRAMENTO DE SUPLEMENTAÇÃO DE CRÉDITO NO PROAGRO E ELEVA O LIMITE DE RISCO DO PROGRAMA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1881"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.881
 

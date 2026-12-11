@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4947"
+id: "bcb:resolucao-cmn:4947"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4947"
 titulo: "Resolução CMN N° 4.947"
-data_publicacao: "2021-09-30"
+data: "2021-09-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a emissão de Certificado de Recebíveis do Agronegócio (CRA) com cláusula de correção pela variação cambial para investidor residente no Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4947"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-30"
 ementa: "Dispõe sobre a emissão de Certificado de Recebíveis do Agronegócio (CRA) com cláusula de correção pela variação cambial para investidor residente no Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4947"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.947
 

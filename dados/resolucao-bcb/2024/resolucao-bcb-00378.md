@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-378"
+id: "bcb:resolucao-bcb:378"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "378"
 titulo: "Resolução BCB N° 378"
-data_publicacao: "2024-05-13"
+data: "2024-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece, por tempo determinado, diante dos impactos da emergência climática no Rio Grande do Sul na economia, critérios temporários para a caracterização das reestruturações de operações, para fins do gerenciamento do risco de crédito, tituladas por contrapartes afetadas por tais eventos, de conglomerados prudenciais classificados como Tipo 2 ou como Tipo 3, de instituições de pagamento não integrantes de conglomerado prudencial, de sociedades distribuidoras de títulos e valores mobiliários, de sociedades corretoras de títulos e valores mobiliários e de sociedades corretoras de câmbio, bem como dos conglomerados por elas liderados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=378"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-13"
 ementa: "Estabelece, por tempo determinado, diante dos impactos da emergência climática no Rio Grande do Sul na economia, critérios temporários para a caracterização das reestruturações de operações, para fins do gerenciamento do risco de crédito, tituladas por contrapartes afetadas por tais eventos, de conglomerados prudenciais classificados como Tipo 2 ou como Tipo 3, de instituições de pagamento não integrantes de conglomerado prudencial, de sociedades distribuidoras de títulos e valores mobiliários, de sociedades corretoras de títulos e valores mobiliários e de sociedades corretoras de câmbio, bem como dos conglomerados por elas liderados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=378"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 378
 

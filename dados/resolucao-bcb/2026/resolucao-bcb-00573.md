@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-573"
+id: "bcb:resolucao-bcb:573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "573"
 titulo: "Resolução BCB N° 573"
-data_publicacao: "2026-06-10"
+data: "2026-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 69, de 10 de fevereiro de 2021, que dispõe sobre a prestação de informações ao Banco Central do Brasil relativas à apuração de limites e padrões regulamentares, para incluir informações relativas às atividades com ativos virtuais e ao requerimento mínimo de razão de alavancagem – RA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-10"
 ementa: "Altera a Resolução BCB nº 69, de 10 de fevereiro de 2021, que dispõe sobre a prestação de informações ao Banco Central do Brasil relativas à apuração de limites e padrões regulamentares, para incluir informações relativas às atividades com ativos virtuais e ao requerimento mínimo de razão de alavancagem – RA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 573
 

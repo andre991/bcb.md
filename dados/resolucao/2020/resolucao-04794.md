@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4794"
+id: "bcb:resolucao:4794"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4794"
 titulo: "Resolução N° 4.794"
-data_publicacao: "2020-04-02"
+data: "2020-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 2º da Resolução nº 3.631, de 30 de outubro de 2008, que dispõe sobre a realização de contrato de swap de moedas entre o Banco Central do Brasil e o Federal Reserve Bank of New York."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4794"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-02"
 ementa: "Altera o art. 2º da Resolução nº 3.631, de 30 de outubro de 2008, que dispõe sobre a realização de contrato de swap de moedas entre o Banco Central do Brasil e o Federal Reserve Bank of New York."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4794"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.794
 

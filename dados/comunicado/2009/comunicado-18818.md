@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18818"
+id: "bcb:comunicado:18818"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18818"
 titulo: "COMUNICADO N. 018818"
-data_publicacao: "2009-08-27"
+data: "2009-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Randon Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18818"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-27"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Randon Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18818"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018818
 

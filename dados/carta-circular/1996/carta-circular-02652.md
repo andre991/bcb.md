@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2652"
+id: "bcb:carta-circular:2652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2652"
 titulo: "Carta Circular Nº 2.652"
-data_publicacao: "1996-06-05"
+data: "1996-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, no COSIF, titulos e subtitulos para registro de depositos interfinanceiros vinculados a dividas renegociadas e de operacoes de arrendamento mercantil renegociadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-05"
 ementa: "Cria, no COSIF, titulos e subtitulos para registro de depositos interfinanceiros vinculados a dividas renegociadas e de operacoes de arrendamento mercantil renegociadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.652
 

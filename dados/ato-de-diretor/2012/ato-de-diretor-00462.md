@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-462"
+id: "bcb:ato-de-diretor:462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "462"
 titulo: "Ato-de-Diretor Nº 462"
-data_publicacao: "2012-09-05"
+data: "2012-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga prazo para conclusão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-05"
 ementa: "Prorroga prazo para conclusão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-de-Diretor Nº 462
 

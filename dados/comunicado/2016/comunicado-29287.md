@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29287"
+id: "bcb:comunicado:29287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29287"
 titulo: "Comunicado N° 29.287"
-data_publicacao: "2016-03-30"
+data: "2016-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-30"
 ementa: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.287
 

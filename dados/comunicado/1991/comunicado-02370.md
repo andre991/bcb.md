@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2370"
+id: "bcb:comunicado:2370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2370"
 titulo: "COMUNICADO N. 002370"
-data_publicacao: "1991-04-18"
+data: "1991-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DE APLICACOES DE RE- CURSOS DOS FUNDOS DE APLICACAO FINAN- CEIRA QUE ESPECIFICA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-18"
 ementa: "ESCLARECE ACERCA DE APLICACOES DE RE- CURSOS DOS FUNDOS DE APLICACAO FINAN- CEIRA QUE ESPECIFICA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002370
 

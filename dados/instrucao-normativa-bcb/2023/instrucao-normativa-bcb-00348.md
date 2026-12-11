@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-348"
+id: "bcb:instrucao-normativa-bcb:348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "348"
 titulo: "Instrução Normativa BCB N° 348"
-data_publicacao: "2023-02-10"
+data: "2023-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a unidade mínima nas operações de saque ou de troca de moeda metálica na instituição Custodiante, que deve ser observada pelas instituições autorizadas pelo Banco Central do Brasil, detentoras de conta Reserva Bancária ou conta de Liquidação, e que operam com meio circulante."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-10"
 ementa: "Estabelece a unidade mínima nas operações de saque ou de troca de moeda metálica na instituição Custodiante, que deve ser observada pelas instituições autorizadas pelo Banco Central do Brasil, detentoras de conta Reserva Bancária ou conta de Liquidação, e que operam com meio circulante."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 348
 

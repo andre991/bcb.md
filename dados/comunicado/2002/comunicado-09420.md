@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9420"
+id: "bcb:comunicado:9420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9420"
 titulo: "COMUNICADO N. 009420"
-data_publicacao: "2002-04-19"
+data: "2002-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugado com leilões de compra de moeda estrangeira no mercado interbancário de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-19"
 ementa: "Divulga a realização de leilões de venda conjugado com leilões de compra de moeda estrangeira no mercado interbancário de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009420
 

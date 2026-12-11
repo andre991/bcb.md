@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-320"
+id: "bcb:ato-de-diretor:320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "320"
 titulo: "ATO-DE-DIRETOR N. 000320"
-data_publicacao: "2005-11-22"
+data: "2005-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na empresa CONSÓRCIO NACIONAL OBJETIVA LTDA. - Em liquidação extrajudicial (CNPJ 79.197.976/0001-56), com sede em Curitiba (PR), COMISSÃO composta por RONALDO SERGIO GONÇALVES (Matrícula 8.770.092-1)na função de Presidente, FRANCISCO JOSE GROSSL (Matrícula 3.430.670-6), na função de Relator e TYRSO MEIRELES NETO (Matrícula 9.377.629-2), como Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-22"
 ementa: "I - designar, para proceder a INQUÉRITO na empresa CONSÓRCIO NACIONAL OBJETIVA LTDA. - Em liquidação extrajudicial (CNPJ 79.197.976/0001-56), com sede em Curitiba (PR), COMISSÃO composta por RONALDO SERGIO GONÇALVES (Matrícula 8.770.092-1)na função de Presidente, FRANCISCO JOSE GROSSL (Matrícula 3.430.670-6), na função de Relator e TYRSO MEIRELES NETO (Matrícula 9.377.629-2), como Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000320
 

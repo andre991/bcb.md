@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8482"
+id: "bcb:comunicado:8482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8482"
 titulo: "COMUNICADO N. 008482"
-data_publicacao: "2001-05-25"
+data: "2001-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Uniletra S/A Sociedade de Credito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-25"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Uniletra S/A Sociedade de Credito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008482
 

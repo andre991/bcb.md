@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30057"
+id: "bcb:comunicado:30057"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30057"
 titulo: "Comunicado N° 30.057"
-data_publicacao: "2016-10-19"
+data: "2016-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 20 de outubro de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30057"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-19"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 20 de outubro de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30057"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.057
 

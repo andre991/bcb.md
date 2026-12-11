@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3514"
+id: "bcb:carta-circular:3514"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3514"
 titulo: "Carta Circular Nº 3.514"
-data_publicacao: "2011-07-04"
+data: "2011-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos e horários a serem observados, em dias especiais, no âmbito do Sistema de Transferência de Reservas - STR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3514"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-04"
 ementa: "Divulga procedimentos e horários a serem observados, em dias especiais, no âmbito do Sistema de Transferência de Reservas - STR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3514"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.514
 

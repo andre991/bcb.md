@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3309"
+id: "bcb:comunicado:3309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3309"
 titulo: "COMUNICADO N. 003309"
-data_publicacao: "1993-05-12"
+data: "1993-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 08, 09 E 10 DE MAIO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-12"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 08, 09 E 10 DE MAIO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003309
 

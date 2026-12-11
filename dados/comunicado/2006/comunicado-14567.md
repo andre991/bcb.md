@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14567"
+id: "bcb:comunicado:14567"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14567"
 titulo: "COMUNICADO N. 014567"
-data_publicacao: "2006-06-02"
+data: "2006-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de transferência de controle societário da empresa LeasePlan Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14567"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-02"
 ementa: "Divulga Declaração de Propósito de transferência de controle societário da empresa LeasePlan Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14567"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014567
 

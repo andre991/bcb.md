@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4167"
+id: "bcb:comunicado:4167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4167"
 titulo: "COMUNICADO N. 004167"
-data_publicacao: "1994-09-13"
+data: "1994-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AOS DIAS 10, 11 E 12 DE SETEMBRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-13"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AOS DIAS 10, 11 E 12 DE SETEMBRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004167
 

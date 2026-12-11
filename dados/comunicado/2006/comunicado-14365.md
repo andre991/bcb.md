@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14365"
+id: "bcb:comunicado:14365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14365"
 titulo: "COMUNICADO N. 014365"
-data_publicacao: "2006-04-10"
+data: "2006-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 07 de abril de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-10"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 07 de abril de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014365
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11125"
+id: "bcb:comunicado:11125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11125"
 titulo: "COMUNICADO N. 011125"
-data_publicacao: "2003-06-10"
+data: "2003-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente a suspensão de gravame de indisponibilidade de bens de Getúlio Arruda Figueiredo (CPF 048.316.247-72) ex-administrador do Banco do Estado do Rio de Janeiro S.A. (CNPJ 33.147.315/0001-15)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-10"
 ementa: "Transmite às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente a suspensão de gravame de indisponibilidade de bens de Getúlio Arruda Figueiredo (CPF 048.316.247-72) ex-administrador do Banco do Estado do Rio de Janeiro S.A. (CNPJ 33.147.315/0001-15)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011125
 

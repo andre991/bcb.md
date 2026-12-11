@@ -1,15 +1,20 @@
 ---
-id: "resolucao-187"
+id: "bcb:resolucao:187"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "187"
 titulo: "Resolução Nº 187"
-data_publicacao: "1971-05-20"
+data: "1971-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "MEIO CIRCULANTE (MECIR) - PRORROGACAO PARA 30/06/72, DO PRAZO DE VALIDADE, ESTABELECIDO NA RESOLUCAO 144, DE 31/03/70, PARA QUE AS CEDULAS ANTIGAS DE 100, 50 20 E 10 CRUZEIROS (CEM CRUZEIROS, CINQUENTA CRUZEIROS, VINTE CRUZEIROS E DEZ CRUZEIROS), CARIMBADAS OU NAO PELO BANCO CENTRAL DEIXEM DE TER PODER LIBERATORIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=187"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-05-20"
 ementa: "MEIO CIRCULANTE (MECIR) - PRORROGACAO PARA 30/06/72, DO PRAZO DE VALIDADE, ESTABELECIDO NA RESOLUCAO 144, DE 31/03/70, PARA QUE AS CEDULAS ANTIGAS DE 100, 50 20 E 10 CRUZEIROS (CEM CRUZEIROS, CINQUENTA CRUZEIROS, VINTE CRUZEIROS E DEZ CRUZEIROS), CARIMBADAS OU NAO PELO BANCO CENTRAL DEIXEM DE TER PODER LIBERATORIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=187"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 187
 

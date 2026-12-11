@@ -1,15 +1,20 @@
 ---
-id: "circular-2804"
+id: "bcb:circular:2804"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2804"
 titulo: "Circular Nº 2.804"
-data_publicacao: "1998-02-11"
+data: "1998-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece diretrizes para publicação de demonstrações financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2804"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-11"
 ementa: "Estabelece diretrizes para publicação de demonstrações financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2804"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.804
 

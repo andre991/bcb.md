@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25555"
+id: "bcb:comunicado:25555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25555"
 titulo: "Comunicado Nº 25.555"
-data_publicacao: "2014-04-02"
+data: "2014-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados dos Estados do Tocantins e Bahia - Sicredi União Cerrado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados dos Estados do Tocantins e Bahia - Sicredi União Cerrado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.555
 

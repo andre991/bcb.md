@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13783"
+id: "bcb:comunicado:13783"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13783"
 titulo: "COMUNICADO N. 013783"
-data_publicacao: "2005-10-14"
+data: "2005-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12 e 13 de outubro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13783"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-10-14"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12 e 13 de outubro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13783"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013783
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1814"
+id: "bcb:circular:1814"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1814"
 titulo: "Circular Nº 1.814"
-data_publicacao: "1990-09-12"
+data: "1990-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "CRITERIOS PARA APURACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS, DE QUE TRATAM AS CIRCULARES 1663, DE 11/04/90, 1687, DE 20/04/90, 1724, DE 10/05/90, 1736, DE 24/05/90, E 1759, DE 15/06/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1814"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-12"
 ementa: "CRITERIOS PARA APURACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS, DE QUE TRATAM AS CIRCULARES 1663, DE 11/04/90, 1687, DE 20/04/90, 1724, DE 10/05/90, 1736, DE 24/05/90, E 1759, DE 15/06/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1814"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.814
 

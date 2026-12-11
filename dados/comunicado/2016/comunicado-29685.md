@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29685"
+id: "bcb:comunicado:29685"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29685"
 titulo: "Comunicado N° 29.685"
-data_publicacao: "2016-07-07"
+data: "2016-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Crédito Mútuo dos Militares da Ativa e da Reserva Remunerada, Reformados, Pensionistas e Expedicionários das Forças Armadas - Crediamirpe, com fundamento no disposto nos incisos I, II e IV do artigo 49 da Resolução nº 4.434 de 5 de agosto de 2015 e em consonância com o artigo 49, §1º, inciso III, da referida Resolução."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29685"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-07"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Crédito Mútuo dos Militares da Ativa e da Reserva Remunerada, Reformados, Pensionistas e Expedicionários das Forças Armadas - Crediamirpe, com fundamento no disposto nos incisos I, II e IV do artigo 49 da Resolução nº 4.434 de 5 de agosto de 2015 e em consonância com o artigo 49, §1º, inciso III, da referida Resolução."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29685"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.685
 

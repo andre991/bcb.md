@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2392"
+id: "bcb:resolucao:2392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2392"
 titulo: "Resolução Nº 2.392"
-data_publicacao: "1997-05-28"
+data: "1997-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação do prazo de vencimento de operações de custeio de algodão, arroz e milho, safra de verão 1996/97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-28"
 ementa: "Dispõe sobre prorrogação do prazo de vencimento de operações de custeio de algodão, arroz e milho, safra de verão 1996/97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.392
 

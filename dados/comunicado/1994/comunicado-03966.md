@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3966"
+id: "bcb:comunicado:3966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3966"
 titulo: "COMUNICADO N. 003966"
-data_publicacao: "1994-06-15"
+data: "1994-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado final dos aprovados no Concurso Publico para a Carreira de Procurador. - PROC-94/01. ------------------------------"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-15"
 ementa: "Divulga o resultado final dos aprovados no Concurso Publico para a Carreira de Procurador. - PROC-94/01. ------------------------------"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003966
 

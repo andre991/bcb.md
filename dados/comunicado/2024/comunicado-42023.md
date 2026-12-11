@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42023"
+id: "bcb:comunicado:42023"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42023"
 titulo: "Comunicado N° 42.023"
-data_publicacao: "2024-08-22"
+data: "2024-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 21 de agosto de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42023"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-22"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 21 de agosto de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42023"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.023
 

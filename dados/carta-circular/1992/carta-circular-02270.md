@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2270"
+id: "bcb:carta-circular:2270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2270"
 titulo: "Carta Circular Nº 2.270"
-data_publicacao: "1992-04-27"
+data: "1992-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "CRIA TITULOS NO COSIF E ESTENDE A UTILIZACAO DE TITULOS E SUBTITULOS AS ADMINISTRADORAS DE CONSORCIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-27"
 ementa: "CRIA TITULOS NO COSIF E ESTENDE A UTILIZACAO DE TITULOS E SUBTITULOS AS ADMINISTRADORAS DE CONSORCIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.270
 

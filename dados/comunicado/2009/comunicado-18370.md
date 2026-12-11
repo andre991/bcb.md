@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18370"
+id: "bcb:comunicado:18370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18370"
 titulo: "COMUNICADO N. 018370"
-data_publicacao: "2009-04-23"
+data: "2009-04-23"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-23"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018370
 

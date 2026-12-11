@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7973"
+id: "bcb:comunicado:7973"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7973"
 titulo: "COMUNICADO N. 007973"
-data_publicacao: "2000-11-03"
+data: "2000-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "INFORMA A RESPEITO DE ALTERACOES NAS TELAS DAS TRANSACOES DE CONSULTA AO PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NA- CIONAL (COSIF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7973"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-03"
 ementa: "INFORMA A RESPEITO DE ALTERACOES NAS TELAS DAS TRANSACOES DE CONSULTA AO PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NA- CIONAL (COSIF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7973"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007973
 

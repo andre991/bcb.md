@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19700"
+id: "bcb:comunicado:19700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19700"
 titulo: "COMUNICADO N. 019700"
-data_publicacao: "2010-05-12"
+data: "2010-05-12"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-12"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019700
 

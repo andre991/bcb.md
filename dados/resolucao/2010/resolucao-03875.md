@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3875"
+id: "bcb:resolucao:3875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3875"
 titulo: "Resolução Nº 3.875"
-data_publicacao: "2010-06-22"
+data: "2010-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre Linha Especial de Crédito (LEC) para comercialização de mel de abelha, lã ovina, leite de ovelha, leite de cabra, abacaxi, banana, goiaba, maçã, mamão, manga, maracujá e pêssego."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-22"
 ementa: "Dispõe sobre Linha Especial de Crédito (LEC) para comercialização de mel de abelha, lã ovina, leite de ovelha, leite de cabra, abacaxi, banana, goiaba, maçã, mamão, manga, maracujá e pêssego."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.875
 

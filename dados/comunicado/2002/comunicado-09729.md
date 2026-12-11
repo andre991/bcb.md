@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9729"
+id: "bcb:comunicado:9729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9729"
 titulo: "COMUNICADO N. 009729"
-data_publicacao: "2002-07-09"
+data: "2002-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no BankBoston Banco Multiplo S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-09"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no BankBoston Banco Multiplo S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009729
 

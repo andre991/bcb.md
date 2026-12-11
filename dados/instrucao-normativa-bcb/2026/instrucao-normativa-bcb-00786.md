@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-786"
+id: "bcb:instrucao-normativa-bcb:786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "786"
 titulo: "Instrução Normativa BCB N° 786"
-data_publicacao: "2026-11-05"
+data: "2026-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções Normativas BCB ns. 426, 428, 430, 431 e 433, todas de 1º de dezembro de 2023, que definem as rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-05"
 ementa: "Altera as Instruções Normativas BCB ns. 426, 428, 430, 431 e 433, todas de 1º de dezembro de 2023, que definem as rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 786
 

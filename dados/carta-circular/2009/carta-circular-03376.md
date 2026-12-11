@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3376"
+id: "bcb:carta-circular:3376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3376"
 titulo: "Carta Circular Nº 3.376"
-data_publicacao: "2009-02-09"
+data: "2009-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos para a remessa das informações relativas às exposições ao risco de mercado, de que trata a Circular nº 3.429, de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-09"
 ementa: "Dispõe sobre procedimentos para a remessa das informações relativas às exposições ao risco de mercado, de que trata a Circular nº 3.429, de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.376
 

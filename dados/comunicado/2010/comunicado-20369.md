@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20369"
+id: "bcb:comunicado:20369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20369"
 titulo: "COMUNICADO N. 020369"
-data_publicacao: "2010-12-06"
+data: "2010-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargo de administração na COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO CENTRO OESTE LTDA. - SICOOB UNIÃO CENTRO OESTE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargo de administração na COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO CENTRO OESTE LTDA. - SICOOB UNIÃO CENTRO OESTE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020369
 

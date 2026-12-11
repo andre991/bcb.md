@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4097"
+id: "bcb:resolucao:4097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4097"
 titulo: "Resolução Nº 4.097"
-data_publicacao: "2012-06-28"
+data: "2012-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os percentuais de direcionamento da exigibilidade, da subexigibilidade e da faculdade de aplicação dos recursos da poupança rural, bem como do encaixe obrigatório no Banco Central do Brasil, previstos na Seção 6-4 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-28"
 ementa: "Altera os percentuais de direcionamento da exigibilidade, da subexigibilidade e da faculdade de aplicação dos recursos da poupança rural, bem como do encaixe obrigatório no Banco Central do Brasil, previstos na Seção 6-4 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.097
 

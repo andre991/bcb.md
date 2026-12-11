@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5339"
+id: "bcb:comunicado:5339"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5339"
 titulo: "COMUNICADO N. 005339"
-data_publicacao: "1996-10-21"
+data: "1996-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite, as Instituicoes Financei- ras e Bolsas de Valores, comunicacao de autoridade judiciaria sobre in- disponibilidade de bens de ex-administradores do BANCO GNPP S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5339"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-21"
 ementa: "Transmite, as Instituicoes Financei- ras e Bolsas de Valores, comunicacao de autoridade judiciaria sobre in- disponibilidade de bens de ex-administradores do BANCO GNPP S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5339"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005339
 

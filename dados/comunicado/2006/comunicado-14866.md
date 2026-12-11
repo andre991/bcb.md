@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14866"
+id: "bcb:comunicado:14866"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14866"
 titulo: "COMUNICADO N. 014866"
-data_publicacao: "2006-09-13"
+data: "2006-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da UNIBANCO Asset Management - Banco De Investimento S.A.,"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14866"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-13"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da UNIBANCO Asset Management - Banco De Investimento S.A.,"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14866"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014866
 

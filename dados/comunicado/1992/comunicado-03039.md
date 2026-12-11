@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3039"
+id: "bcb:comunicado:3039"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3039"
 titulo: "COMUNICADO N. 003039"
-data_publicacao: "1992-10-06"
+data: "1992-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 07 DE OUTUBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3039"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-06"
 ementa: "FIXA A TRD PARA O DIA 07 DE OUTUBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3039"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003039
 

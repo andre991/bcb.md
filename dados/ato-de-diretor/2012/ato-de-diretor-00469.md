@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-469"
+id: "bcb:ato-de-diretor:469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "469"
 titulo: "Ato de Diretor Nº 469"
-data_publicacao: "2012-12-17"
+data: "2012-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Arquivamento dos autos do inquérito instaurado em decorrência da decretação do regime de liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-17"
 ementa: "Arquivamento dos autos do inquérito instaurado em decorrência da decretação do regime de liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 469
 

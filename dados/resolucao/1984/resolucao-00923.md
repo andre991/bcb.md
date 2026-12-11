@@ -1,15 +1,20 @@
 ---
-id: "resolucao-923"
+id: "bcb:resolucao:923"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "923"
 titulo: "Resolução Nº 923"
-data_publicacao: "1984-05-17"
+data: "1984-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 831, DE 09/06/83 - DISCIPLINAMENTO DOS EMPRESTIMOS AO SETOR PUBLICO REALIZADOS NA FORMA DAS RESOLUCOES 63 E 64, DE 21/08/67 E 23/08/67, RESPECTIVAMENTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=923"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-05-17"
 ementa: "RESOLUCAO 831, DE 09/06/83 - DISCIPLINAMENTO DOS EMPRESTIMOS AO SETOR PUBLICO REALIZADOS NA FORMA DAS RESOLUCOES 63 E 64, DE 21/08/67 E 23/08/67, RESPECTIVAMENTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=923"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 923
 

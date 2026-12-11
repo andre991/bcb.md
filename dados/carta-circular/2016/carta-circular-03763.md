@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3763"
+id: "bcb:carta-circular:3763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3763"
 titulo: "Carta Circular N° 3.763"
-data_publicacao: "2016-03-31"
+data: "2016-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Manual de Restrições Legais e Administrativas do Sistema de Informações de Créditos (SCR), o Leiaute e as Instruções de Preenchimento do Documento 3040 - Dados de Risco de Crédito, de que tratam a Circular nº 3.567, de 12 de dezembro de 2011, e a Carta Circular nº 3.540, de 23 de fevereiro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-31"
 ementa: "Altera o Manual de Restrições Legais e Administrativas do Sistema de Informações de Créditos (SCR), o Leiaute e as Instruções de Preenchimento do Documento 3040 - Dados de Risco de Crédito, de que tratam a Circular nº 3.567, de 12 de dezembro de 2011, e a Carta Circular nº 3.540, de 23 de fevereiro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.763
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16035"
+id: "bcb:comunicado:16035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16035"
 titulo: "COMUNICADO N. 016035"
-data_publicacao: "2007-08-28"
+data: "2007-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 25, 26 e 27 de agosto de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-28"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 25, 26 e 27 de agosto de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016035
 

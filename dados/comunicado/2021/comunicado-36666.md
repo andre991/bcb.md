@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36666"
+id: "bcb:comunicado:36666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36666"
 titulo: "Comunicado N° 36.666"
-data_publicacao: "2021-01-21"
+data: "2021-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a data de retomada das atividades objeto da Instrução Normativa BCB nº 67, de 31 de dezembro de 2020, nas dependências do Departamento do Meio Circulante - Mecir"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-21"
 ementa: "Divulga a data de retomada das atividades objeto da Instrução Normativa BCB nº 67, de 31 de dezembro de 2020, nas dependências do Departamento do Meio Circulante - Mecir"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.666
 

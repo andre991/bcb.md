@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12270"
+id: "bcb:comunicado:12270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12270"
 titulo: "COMUNICADO N. 012270"
-data_publicacao: "2004-06-18"
+data: "2004-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre procedimento adotado referente aos arquivos remetidos ao Sistema de Informações de Crédito - SCR, por parte das cooperativas de crédito cujo montante da carteira classificada seja inferior a R$ 2.000.000,00 (dois milhões de reais) e à remessa de dados ao SCR por parte das sociedades de crédito ao microempreendedor."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-18"
 ementa: "Esclarece sobre procedimento adotado referente aos arquivos remetidos ao Sistema de Informações de Crédito - SCR, por parte das cooperativas de crédito cujo montante da carteira classificada seja inferior a R$ 2.000.000,00 (dois milhões de reais) e à remessa de dados ao SCR por parte das sociedades de crédito ao microempreendedor."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012270
 

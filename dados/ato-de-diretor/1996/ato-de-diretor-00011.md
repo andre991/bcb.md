@@ -1,14 +1,18 @@
 ---
-id: "ato-de-diretor-11"
+id: "bcb:ato-de-diretor:11"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "11"
 titulo: "ATO-DE-DIRETOR N. 000011"
-data_publicacao: "1996-12-05"
+data: "1996-12-05"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=11"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-05"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=11"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000011
 

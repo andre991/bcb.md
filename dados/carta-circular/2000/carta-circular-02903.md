@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2903"
+id: "bcb:carta-circular:2903"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2903"
 titulo: "Carta Circular Nº 2.903"
-data_publicacao: "2000-03-23"
+data: "2000-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o documento n. 15 Estatistica Economico-Financeira (ESTFIN) do COSIF e esclarece acerca de seu preenchimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2903"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-23"
 ementa: "Altera o documento n. 15 Estatistica Economico-Financeira (ESTFIN) do COSIF e esclarece acerca de seu preenchimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2903"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.903
 

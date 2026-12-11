@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-18"
+id: "bcb:resolucao-bcb:18"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "18"
 titulo: "Resolução BCB N° 18"
-data_publicacao: "2020-09-22"
+data: "2020-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento da Centralizadora da Compensação de Cheques (Compe), anexo à Circular nº 3.532, de 25 de abril de 2011, que institui a truncagem como procedimento padrão no âmbito da Compe."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=18"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-22"
 ementa: "Altera o Regulamento da Centralizadora da Compensação de Cheques (Compe), anexo à Circular nº 3.532, de 25 de abril de 2011, que institui a truncagem como procedimento padrão no âmbito da Compe."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=18"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 18
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4028"
+id: "bcb:resolucao:4028"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4028"
 titulo: "Resolução Nº 4.028"
-data_publicacao: "2011-11-18"
+data: "2011-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a composição de dívidas e a renegociação de operações de crédito rural, no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4028"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-18"
 ementa: "Autoriza a composição de dívidas e a renegociação de operações de crédito rural, no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4028"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.028
 

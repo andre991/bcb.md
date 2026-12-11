@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4187"
+id: "bcb:comunicado:4187"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4187"
 titulo: "COMUNICADO N. 004187"
-data_publicacao: "1994-09-23"
+data: "1994-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICADO N."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4187"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-23"
 ementa: "COMUNICADO N."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4187"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004187
 

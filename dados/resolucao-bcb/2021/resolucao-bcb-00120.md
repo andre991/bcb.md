@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-120"
+id: "bcb:resolucao-bcb:120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "120"
 titulo: "Resolução BCB N° 120"
-data_publicacao: "2021-07-27"
+data: "2021-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os princípios gerais para reconhecimento, mensuração, escrituração e evidenciação contábeis pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil e sobre os procedimentos específicos para a aplicação desses princípios pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-27"
 ementa: "Dispõe sobre os princípios gerais para reconhecimento, mensuração, escrituração e evidenciação contábeis pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil e sobre os procedimentos específicos para a aplicação desses princípios pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 120
 

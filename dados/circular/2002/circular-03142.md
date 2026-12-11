@@ -1,15 +1,20 @@
 ---
-id: "circular-3142"
+id: "bcb:circular:3142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3142"
 titulo: "Circular Nº 3.142"
-data_publicacao: "2002-08-07"
+data: "2002-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para o cumprimento de formalidade prevista na Resolução 2.838, de 2001, por parte dos empregados das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-07"
 ementa: "Prorroga o prazo para o cumprimento de formalidade prevista na Resolução 2.838, de 2001, por parte dos empregados das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.142
 

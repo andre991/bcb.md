@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4087"
+id: "bcb:resolucao:4087"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4087"
 titulo: "Resolução Nº 4.087"
-data_publicacao: "2012-05-24"
+data: "2012-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas que dispõem sobre o estatuto e o regulamento do Fundo Garantidor de Créditos (FGC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4087"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-24"
 ementa: "Altera e consolida as normas que dispõem sobre o estatuto e o regulamento do Fundo Garantidor de Créditos (FGC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4087"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.087
 

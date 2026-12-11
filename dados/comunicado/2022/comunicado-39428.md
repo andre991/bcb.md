@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39428"
+id: "bcb:comunicado:39428"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39428"
 titulo: "Comunicado N° 39.428"
-data_publicacao: "2022-11-18"
+data: "2022-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 17 de novembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39428"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-18"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 17 de novembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39428"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.428
 

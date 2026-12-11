@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1822"
+id: "bcb:resolucao:1822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1822"
 titulo: "Resolução Nº 1.822"
-data_publicacao: "1991-05-08"
+data: "1991-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS E PROCEDIMENTOS PARA A INSTALAÇÃO DE DEPENDÊNCIAS E A PARTICIPAÇÃO SOCIETÁRIA DE INSTITUIÇÕES FINANCEIRAS NO EXTERIOR. REVOGA A RESOLUÇÃO Nº 728, DE 24.03.82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-08"
 ementa: "ESTABELECE CRITÉRIOS E PROCEDIMENTOS PARA A INSTALAÇÃO DE DEPENDÊNCIAS E A PARTICIPAÇÃO SOCIETÁRIA DE INSTITUIÇÕES FINANCEIRAS NO EXTERIOR. REVOGA A RESOLUÇÃO Nº 728, DE 24.03.82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.822
 

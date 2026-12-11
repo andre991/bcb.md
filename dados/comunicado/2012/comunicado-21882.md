@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21882"
+id: "bcb:comunicado:21882"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21882"
 titulo: "COMUNICADO N. 021882"
-data_publicacao: "2012-01-10"
+data: "2012-01-10"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21882"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-10"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21882"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021882
 

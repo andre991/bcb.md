@@ -1,15 +1,20 @@
 ---
-id: "resolucao-833"
+id: "bcb:resolucao:833"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "833"
 titulo: "Resolução Nº 833"
-data_publicacao: "1983-06-09"
+data: "1983-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS - ELEVACAO DAS TAXAS DE RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A PRAZO E SOBRE DEPOSITOS A VISTA PELOS BANCOS MEDIOS E GRANDES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=833"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-09"
 ementa: "DEPOSITOS COMPULSORIOS - ELEVACAO DAS TAXAS DE RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A PRAZO E SOBRE DEPOSITOS A VISTA PELOS BANCOS MEDIOS E GRANDES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=833"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 833
 

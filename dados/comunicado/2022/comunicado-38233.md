@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38233"
+id: "bcb:comunicado:38233"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38233"
 titulo: "Comunicado N° 38.233"
-data_publicacao: "2022-01-24"
+data: "2022-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da BNS Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda., em consonância com o disposto no artigo 21, incisos I e II, da Resolução CMN 4.721, de 30 de maio de 2019. PE 196940."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38233"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-24"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da BNS Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda., em consonância com o disposto no artigo 21, incisos I e II, da Resolução CMN 4.721, de 30 de maio de 2019. PE 196940."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38233"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.233
 

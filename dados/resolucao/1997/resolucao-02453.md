@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2453"
+id: "bcb:resolucao:2453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2453"
 titulo: "Resolução Nº 2.453"
-data_publicacao: "1997-12-18"
+data: "1997-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos com vistas a adequação dos sistemas eletrônicos de informação automatizados, em face da mudança de data na passagem do milênio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-18"
 ementa: "Estabelece procedimentos com vistas a adequação dos sistemas eletrônicos de informação automatizados, em face da mudança de data na passagem do milênio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.453
 

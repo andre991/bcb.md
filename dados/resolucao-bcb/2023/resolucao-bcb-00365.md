@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-365"
+id: "bcb:resolucao-bcb:365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "365"
 titulo: "Resolução BCB N° 365"
-data_publicacao: "2023-12-21"
+data: "2023-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 96, de 19 de maio de 2021, que dispõe sobre a abertura, a manutenção e o encerramento de contas de pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-21"
 ementa: "Altera a Resolução BCB nº 96, de 19 de maio de 2021, que dispõe sobre a abertura, a manutenção e o encerramento de contas de pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 365
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-491"
+id: "bcb:ato-do-presidente:491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "491"
 titulo: "ATO-PRESI N. 000491"
-data_publicacao: "1996-03-07"
+data: "1996-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 15.05.95, publicado no Diario Oficial da Uniao de 16.05.95, a NUCLEO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 57.550.402/0001-87), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-07"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 15.05.95, publicado no Diario Oficial da Uniao de 16.05.95, a NUCLEO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 57.550.402/0001-87), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000491
 

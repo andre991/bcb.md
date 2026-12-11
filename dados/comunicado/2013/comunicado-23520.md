@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23520"
+id: "bcb:comunicado:23520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23520"
 titulo: "Comunicado Nº 23.520"
-data_publicacao: "2013-02-25"
+data: "2013-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Link S.A. Corretora de Câmbio, Títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Link S.A. Corretora de Câmbio, Títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.520
 

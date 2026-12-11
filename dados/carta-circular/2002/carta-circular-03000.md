@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3000"
+id: "bcb:carta-circular:3000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3000"
 titulo: "Carta Circular Nº 3.000"
-data_publicacao: "2002-04-05"
+data: "2002-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa das informações relativas à Circular nº 2.466, de 18.08.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-05"
 ementa: "Esclarece sobre a remessa das informações relativas à Circular nº 2.466, de 18.08.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.000
 

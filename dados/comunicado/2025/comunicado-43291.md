@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43291"
+id: "bcb:comunicado:43291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43291"
 titulo: "Comunicado N° 43.291"
-data_publicacao: "2025-06-09"
+data: "2025-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-09"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.291
 

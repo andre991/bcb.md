@@ -1,15 +1,20 @@
 ---
-id: "circular-900"
+id: "bcb:circular:900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "900"
 titulo: "Circular Nº 900"
-data_publicacao: "1984-11-30"
+data: "1984-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE AS INSTITUICOES FINANCEIRAS QUE NAO HA AMPARO REGULAMENTAR PARA A CONCESSAO DE FIANCA OU AVAL EM TITULOS DE CREDITO QUE TENHAM POR FINALIDADE OPERACOES DE EMPRESTIMO ENTRE PESSOAS FISICAS OU JURIDICAS NAO FINANCEIRAS BEM COMO, PARA ASSUMIR QUALQUER OUTRA FORMA DE COOBRIGACAO OU INTERMEDIACAO EM OPERACAO DESSA NATUREZA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-11-30"
 ementa: "ESCLARECE AS INSTITUICOES FINANCEIRAS QUE NAO HA AMPARO REGULAMENTAR PARA A CONCESSAO DE FIANCA OU AVAL EM TITULOS DE CREDITO QUE TENHAM POR FINALIDADE OPERACOES DE EMPRESTIMO ENTRE PESSOAS FISICAS OU JURIDICAS NAO FINANCEIRAS BEM COMO, PARA ASSUMIR QUALQUER OUTRA FORMA DE COOBRIGACAO OU INTERMEDIACAO EM OPERACAO DESSA NATUREZA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 900
 

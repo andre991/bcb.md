@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6552"
+id: "bcb:comunicado:6552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6552"
 titulo: "COMUNICADO N. 006552"
-data_publicacao: "1999-01-06"
+data: "1999-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 05 de janeiro de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-06"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 05 de janeiro de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006552
 

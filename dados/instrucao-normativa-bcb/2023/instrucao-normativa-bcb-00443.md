@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-443"
+id: "bcb:instrucao-normativa-bcb:443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "443"
 titulo: "Instrução Normativa BCB N° 443"
-data_publicacao: "2023-12-20"
+data: "2023-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga regras e calendário para pontos de controle do processo de alteração do perfil de segurança do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-20"
 ementa: "Divulga regras e calendário para pontos de controle do processo de alteração do perfil de segurança do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 443
 

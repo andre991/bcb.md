@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20307"
+id: "bcb:comunicado:20307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20307"
 titulo: "COMUNICADO N. 020307"
-data_publicacao: "2010-11-12"
+data: "2010-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações nas Instruções de Preenchimento do Demonstrativo de Limites Operacionais (DLO), com vigência a partir da data-base de janeiro de 2011, válidas para as cooperativas de crédito, relativas à opção pela forma de apuração do Patrimônio de Referência informado no DLO, de que tratam as Circulares nº 3.398, de 2008 e 3.508, de 2010 e a Carta-Circular nº 3.471, de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-12"
 ementa: "Comunica alterações nas Instruções de Preenchimento do Demonstrativo de Limites Operacionais (DLO), com vigência a partir da data-base de janeiro de 2011, válidas para as cooperativas de crédito, relativas à opção pela forma de apuração do Patrimônio de Referência informado no DLO, de que tratam as Circulares nº 3.398, de 2008 e 3.508, de 2010 e a Carta-Circular nº 3.471, de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020307
 

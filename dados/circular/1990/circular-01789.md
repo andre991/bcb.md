@@ -1,15 +1,20 @@
 ---
-id: "circular-1789"
+id: "bcb:circular:1789"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1789"
 titulo: "Circular Nº 1.789"
-data_publicacao: "1990-08-02"
+data: "1990-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 1717, DE 29/05/90 E 1741, DE 29/08/90 - ALTERACAO DO LIMITE DA LINHA ESPECIAL DE LIQUIDEZ INSTITUIDA PELA RESOLUCAO 1717, DE 29/05/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1789"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-02"
 ementa: "RESOLUCAO 1717, DE 29/05/90 E 1741, DE 29/08/90 - ALTERACAO DO LIMITE DA LINHA ESPECIAL DE LIQUIDEZ INSTITUIDA PELA RESOLUCAO 1717, DE 29/05/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1789"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.789
 

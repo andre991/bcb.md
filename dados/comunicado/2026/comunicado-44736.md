@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44736"
+id: "bcb:comunicado:44736"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44736"
 titulo: "Comunicado N° 44.736"
-data_publicacao: "2026-02-18"
+data: "2026-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial do Banco Pleno S.A., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44736"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-18"
 ementa: "Comunica a decretação da liquidação extrajudicial do Banco Pleno S.A., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44736"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.736
 

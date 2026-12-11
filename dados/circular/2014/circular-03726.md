@@ -1,15 +1,20 @@
 ---
-id: "circular-3726"
+id: "bcb:circular:3726"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3726"
 titulo: "Circular Nº 3.726"
-data_publicacao: "2014-11-06"
+data: "2014-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos para elaboração e remessa de informações relativas à apuração do Patrimônio de Referência (PR) e do montante dos ativos ponderados pelo risco (RWA) com base em demonstrações individuais ou do conglomerado financeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3726"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-06"
 ementa: "Dispõe sobre procedimentos para elaboração e remessa de informações relativas à apuração do Patrimônio de Referência (PR) e do montante dos ativos ponderados pelo risco (RWA) com base em demonstrações individuais ou do conglomerado financeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3726"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.726
 

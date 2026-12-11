@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5391"
+id: "bcb:comunicado:5391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5391"
 titulo: "COMUNICADO N. 005391"
-data_publicacao: "1996-11-28"
+data: "1996-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-28"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005391
 

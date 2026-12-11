@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-318"
+id: "bcb:resolucao-bcb:318"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "318"
 titulo: "Resolução BCB N° 318"
-data_publicacao: "2023-05-10"
+data: "2023-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 130, de 20 de agosto de 2021, que dispõe sobre a prestação de serviços de auditoria independente para as administradoras de consórcio, instituições de pagamento, sociedades corretoras de títulos e valores mobiliários, sociedades distribuidoras de títulos e valores mobiliários e sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil e estabelece os procedimentos específicos para elaboração dos relatórios resultantes do trabalho de auditoria independente realizado nas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=318"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-10"
 ementa: "Altera a Resolução BCB nº 130, de 20 de agosto de 2021, que dispõe sobre a prestação de serviços de auditoria independente para as administradoras de consórcio, instituições de pagamento, sociedades corretoras de títulos e valores mobiliários, sociedades distribuidoras de títulos e valores mobiliários e sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil e estabelece os procedimentos específicos para elaboração dos relatórios resultantes do trabalho de auditoria independente realizado nas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=318"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 318
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2777"
+id: "bcb:circular:2777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2777"
 titulo: "Circular Nº 2.777"
-data_publicacao: "1997-09-19"
+data: "1997-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento que rege o pagamento das importações brasileiras a prazo de até 360 dias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-19"
 ementa: "Altera o regulamento que rege o pagamento das importações brasileiras a prazo de até 360 dias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.777
 

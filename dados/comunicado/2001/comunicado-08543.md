@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8543"
+id: "bcb:comunicado:8543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8543"
 titulo: "COMUNICADO N. 008543"
-data_publicacao: "2001-06-15"
+data: "2001-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracao na sistematica do interbancario eletronico - transacao PCAM380."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-15"
 ementa: "Divulga alteracao na sistematica do interbancario eletronico - transacao PCAM380."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008543
 

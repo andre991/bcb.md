@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11921"
+id: "bcb:comunicado:11921"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11921"
 titulo: "COMUNICADO N. 011921"
-data_publicacao: "2004-02-20"
+data: "2004-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa a autorização inicial para administrar grupos de consórcios e de pretendentes a cargos de direção na Administradora de Consórcio Nacional Gazin Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11921"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-20"
 ementa: "Divulga Declaração de Propósito relativa a autorização inicial para administrar grupos de consórcios e de pretendentes a cargos de direção na Administradora de Consórcio Nacional Gazin Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11921"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011921
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21624"
+id: "bcb:comunicado:21624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21624"
 titulo: "COMUNICADO N. 021624"
-data_publicacao: "2011-10-26"
+data: "2011-10-26"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-26"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021624
 

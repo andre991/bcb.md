@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2579"
+id: "bcb:comunicado:2579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2579"
 titulo: "COMUNICADO N. 002579"
-data_publicacao: "1991-11-05"
+data: "1991-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NOS DIAS 06 E 07 DE NO- VEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-05"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DOS DEPOSITOS DE POUPANCA A SE- REM APLICADOS NOS DIAS 06 E 07 DE NO- VEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002579
 

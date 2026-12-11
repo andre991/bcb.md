@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2147"
+id: "bcb:resolucao:2147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2147"
 titulo: "Resolução Nº 2.147"
-data_publicacao: "1995-03-09"
+data: "1995-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a permissão para pagamento antecipado de empréstimos em moeda e financiamentos a importação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-09"
 ementa: "Revoga a permissão para pagamento antecipado de empréstimos em moeda e financiamentos a importação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.147
 

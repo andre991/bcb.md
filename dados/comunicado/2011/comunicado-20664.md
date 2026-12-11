@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20664"
+id: "bcb:comunicado:20664"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20664"
 titulo: "COMUNICADO N. 020664"
-data_publicacao: "2011-02-28"
+data: "2011-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Santo Antonio do Monte Ltda. - Sicoob Credimonte."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20664"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Santo Antonio do Monte Ltda. - Sicoob Credimonte."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20664"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020664
 

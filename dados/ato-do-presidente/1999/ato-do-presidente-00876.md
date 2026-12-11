@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-876"
+id: "bcb:ato-do-presidente:876"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "876"
 titulo: "ATO-PRESI N. 000876"
-data_publicacao: "1999-10-29"
+data: "1999-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial do BANCO PONTUAL S.A. (CNPJ n. 06.702.112/0001-70), com sede em Sao Paulo (SP), ora sob regime de intervencao, decretado pelo Ato PRESI n. 834, de 30.10.98 (D.O.U. de 04.11.98) e prorrogado pelo Ato PRESI n. 850, de 29.04.99 (D.O.U. de 30.04.99);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=876"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-29"
 ementa: "I _ decretar a liquidacao extrajudicial do BANCO PONTUAL S.A. (CNPJ n. 06.702.112/0001-70), com sede em Sao Paulo (SP), ora sob regime de intervencao, decretado pelo Ato PRESI n. 834, de 30.10.98 (D.O.U. de 04.11.98) e prorrogado pelo Ato PRESI n. 850, de 29.04.99 (D.O.U. de 30.04.99);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=876"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000876
 

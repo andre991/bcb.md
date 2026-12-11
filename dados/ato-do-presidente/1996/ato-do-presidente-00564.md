@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-564"
+id: "bcb:ato-do-presidente:564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "564"
 titulo: "ATO-PRESI N. 000564"
-data_publicacao: "1996-08-09"
+data: "1996-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da ECONOMICO S.A. ARRENDAMENTO MERCANTIL-ECONLEASING (CGC n. 15.102.080/0001-63), com sede em Sao Caetano do Sul (SP), ora sob regime de intervencao, determinado pelo Ato PRESI N. 355, de 11.08.95, publicado no D.O.U. de 15.08.95, e prorrogado pelo Ato PRESI N. 478, de 07.02.96, publi- cado no D.O.U. de 09.02.96;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-09"
 ementa: "I - decretar a liquidacao extrajudicial da ECONOMICO S.A. ARRENDAMENTO MERCANTIL-ECONLEASING (CGC n. 15.102.080/0001-63), com sede em Sao Caetano do Sul (SP), ora sob regime de intervencao, determinado pelo Ato PRESI N. 355, de 11.08.95, publicado no D.O.U. de 15.08.95, e prorrogado pelo Ato PRESI N. 478, de 07.02.96, publi- cado no D.O.U. de 09.02.96;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000564
 

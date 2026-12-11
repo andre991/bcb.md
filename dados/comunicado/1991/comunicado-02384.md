@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2384"
+id: "bcb:comunicado:2384"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2384"
 titulo: "COMUNICADO N. 002384"
-data_publicacao: "1991-05-07"
+data: "1991-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 8 DE MAIO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2384"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-07"
 ementa: "FIXA A TRD PARA O DIA 8 DE MAIO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2384"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002384
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31600"
+id: "bcb:comunicado:31600"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31600"
 titulo: "Comunicado N° 31.600"
-data_publicacao: "2018-01-24"
+data: "2018-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados no dia 14 de fevereiro de 2018 (quarta-feira de cinzas), relativamente à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31600"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-24"
 ementa: "Define os procedimentos a serem observados no dia 14 de fevereiro de 2018 (quarta-feira de cinzas), relativamente à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31600"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.600
 

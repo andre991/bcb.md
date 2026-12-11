@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6830"
+id: "bcb:comunicado:6830"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6830"
 titulo: "COMUNICADO N. 006830"
-data_publicacao: "1999-07-07"
+data: "1999-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 06 de julho de 1999"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6830"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-07"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 06 de julho de 1999"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6830"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006830
 

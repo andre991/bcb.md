@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33481"
+id: "bcb:comunicado:33481"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33481"
 titulo: "Comunicado N° 33.481"
-data_publicacao: "2019-04-29"
+data: "2019-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições participantes do sistema Bacen Jud 2.0 o calendário para homologação da versão 1.10 do documento Layout dos arquivos trocados com as instituições participantes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33481"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-29"
 ementa: "Comunica às instituições participantes do sistema Bacen Jud 2.0 o calendário para homologação da versão 1.10 do documento Layout dos arquivos trocados com as instituições participantes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33481"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.481
 

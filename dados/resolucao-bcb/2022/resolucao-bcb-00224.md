@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-224"
+id: "bcb:resolucao-bcb:224"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "224"
 titulo: "Resolução BCB N° 224"
-data_publicacao: "2022-04-13"
+data: "2022-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.689, de 16 de dezembro de 2013, que que regulamenta, no âmbito do Banco Central do Brasil, as disposições sobre o capital estrangeiro no País, para possibilitar a alteração, no Registro de Operações Financeiras do Sistema Registro Declaratório Eletrônico (RDE-ROF), de informação referente a taxa de juros quando o indexador deixar de ser publicado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=224"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-13"
 ementa: "Altera a Circular nº 3.689, de 16 de dezembro de 2013, que que regulamenta, no âmbito do Banco Central do Brasil, as disposições sobre o capital estrangeiro no País, para possibilitar a alteração, no Registro de Operações Financeiras do Sistema Registro Declaratório Eletrônico (RDE-ROF), de informação referente a taxa de juros quando o indexador deixar de ser publicado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=224"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 224
 

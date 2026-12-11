@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26153"
+id: "bcb:comunicado:26153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26153"
 titulo: "Comunicado Nº 26.153"
-data_publicacao: "2014-07-17"
+data: "2014-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 16 de julho de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-17"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 16 de julho de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.153
 

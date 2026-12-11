@@ -1,15 +1,20 @@
 ---
-id: "circular-1698"
+id: "bcb:circular:1698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1698"
 titulo: "Circular Nº 1.698"
-data_publicacao: "1990-04-27"
+data: "1990-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - PORTARIA MEFP 209, DE 25/04/90 - PESSOAS JURIDICAS DE NATUREZA CULTURAL - LIMITES E CONDICOES PARA A CONVERSAO DE CRUZADOS NOVOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-27"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - PORTARIA MEFP 209, DE 25/04/90 - PESSOAS JURIDICAS DE NATUREZA CULTURAL - LIMITES E CONDICOES PARA A CONVERSAO DE CRUZADOS NOVOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.698
 

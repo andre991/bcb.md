@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-102"
+id: "bcb:ato-de-diretor:102"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "102"
 titulo: "ATO-DE-DIRETOR N. 000102"
-data_publicacao: "1998-08-11"
+data: "1998-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do i n q u e r ito procedido nas empresas BANCO BMD S.A. (CGC n. 60.892.304/0001-32), BMD S.A. CORRETORA DE CAMBIO E VALORES MOBILIA- RIOS (CGC n. 61.829.644/0001-81), BMD S.A. CREDITO, FINANCIAMENTO E INVESTIMENTOS (CGC n. 60.863.230/0001-06), BMD S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 62.225.826/0001-06), com sede em Sao Paulo (SP), e BMD LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 46.521.357/0001-16) e BMD S.A. SERVICOS TECNICOS E ADMINISTRATIVOS (CGC n. 48.251.722), com sede em Sao Caetano do Sul (SP), todas em liquidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=102"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-11"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do i n q u e r ito procedido nas empresas BANCO BMD S.A. (CGC n. 60.892.304/0001-32), BMD S.A. CORRETORA DE CAMBIO E VALORES MOBILIA- RIOS (CGC n. 61.829.644/0001-81), BMD S.A. CREDITO, FINANCIAMENTO E INVESTIMENTOS (CGC n. 60.863.230/0001-06), BMD S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 62.225.826/0001-06), com sede em Sao Paulo (SP), e BMD LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 46.521.357/0001-16) e BMD S.A. SERVICOS TECNICOS E ADMINISTRATIVOS (CGC n. 48.251.722), com sede em Sao Caetano do Sul (SP), todas em liquidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=102"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000102
 

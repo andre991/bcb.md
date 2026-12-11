@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-172"
+id: "bcb:instrucao-normativa-bcb:172"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "172"
 titulo: "Instrução Normativa BCB N° 172"
-data_publicacao: "2021-10-13"
+data: "2021-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 100, de 22 de abril de 2021, que consolida as instruções a respeito da utilização do Sistema de Controle de Remessa de Documentos (CRD), para contemplar o novo procedimento de tratamento de qualidade das informações prestadas pelas Entidades Supervisionadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=172"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-13"
 ementa: "Altera a Instrução Normativa BCB nº 100, de 22 de abril de 2021, que consolida as instruções a respeito da utilização do Sistema de Controle de Remessa de Documentos (CRD), para contemplar o novo procedimento de tratamento de qualidade das informações prestadas pelas Entidades Supervisionadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=172"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 172
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34242"
+id: "bcb:comunicado:34242"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34242"
 titulo: "Comunicado N° 34.242"
-data_publicacao: "2019-09-18"
+data: "2019-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/11/2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34242"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-18"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/11/2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34242"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.242
 

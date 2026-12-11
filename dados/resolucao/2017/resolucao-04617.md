@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4617"
+id: "bcb:resolucao:4617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4617"
 titulo: "Resolução N° 4.617"
-data_publicacao: "2017-12-21"
+data: "2017-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas de Financiamento com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé) e dos programas de investimento agropecuários amparados por recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-21"
 ementa: "Ajusta normas de Financiamento com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé) e dos programas de investimento agropecuários amparados por recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.617
 

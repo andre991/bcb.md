@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15813"
+id: "bcb:comunicado:15813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15813"
 titulo: "COMUNICADO N. 015813"
-data_publicacao: "2007-06-22"
+data: "2007-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novos códigos de Empreendimentos para o registro de operações de crédito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-22"
 ementa: "Divulga novos códigos de Empreendimentos para o registro de operações de crédito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015813
 

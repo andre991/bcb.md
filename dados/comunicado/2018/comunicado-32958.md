@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32958"
+id: "bcb:comunicado:32958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32958"
 titulo: "Comunicado N° 32.958"
-data_publicacao: "2018-12-28"
+data: "2018-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da AGORACRED S/A SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTOS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade da AGORACRED S/A SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTOS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.958
 

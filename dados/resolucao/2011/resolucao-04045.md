@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4045"
+id: "bcb:resolucao:4045"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4045"
 titulo: "Resolução Nº 4.045"
-data_publicacao: "2011-12-29"
+data: "2011-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do caput do art. 9º-K da Resolução nº 2.827, de 30 de março de 2001, o qual trata da contratação de operações de crédito no âmbito do Provias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4045"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-29"
 ementa: "Altera a redação do caput do art. 9º-K da Resolução nº 2.827, de 30 de março de 2001, o qual trata da contratação de operações de crédito no âmbito do Provias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4045"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.045
 

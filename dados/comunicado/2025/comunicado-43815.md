@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43815"
+id: "bcb:comunicado:43815"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43815"
 titulo: "Comunicado N° 43.815"
-data_publicacao: "2025-09-08"
+data: "2025-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43815"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-08"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43815"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.815
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2623"
+id: "bcb:carta-circular:2623"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2623"
 titulo: "Carta Circular Nº 2.623"
-data_publicacao: "1996-02-14"
+data: "1996-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera procedimentos para registro de capitais estrangeiros aplicados em Sociedades de Investimento Capital Estrangeiro (SICE), em Fundos de Investimento - Capital Estrangeiro (FICE) e em Carteiras de Titulos e Valores Mobiliarios mantidas no Pais por entidades de investimento coletivo estrangeiras, de que tratam os Decretos-Leis n.s 1.986, de 28.12.82 e 2.285, de 23.07.86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2623"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-14"
 ementa: "Altera procedimentos para registro de capitais estrangeiros aplicados em Sociedades de Investimento Capital Estrangeiro (SICE), em Fundos de Investimento - Capital Estrangeiro (FICE) e em Carteiras de Titulos e Valores Mobiliarios mantidas no Pais por entidades de investimento coletivo estrangeiras, de que tratam os Decretos-Leis n.s 1.986, de 28.12.82 e 2.285, de 23.07.86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2623"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.623
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7589"
+id: "bcb:comunicado:7589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7589"
 titulo: "COMUNICADO N. 007589"
-data_publicacao: "2000-06-01"
+data: "2000-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a disposicao ao publico de envelopes especiais contendo cedula de dez Reais comemorativa dos 500 Anos do Descobrimento do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-01"
 ementa: "Divulga a disposicao ao publico de envelopes especiais contendo cedula de dez Reais comemorativa dos 500 Anos do Descobrimento do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007589
 

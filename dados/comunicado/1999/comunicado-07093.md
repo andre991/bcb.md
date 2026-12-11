@@ -1,14 +1,18 @@
 ---
-id: "comunicado-7093"
+id: "bcb:comunicado:7093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7093"
 titulo: "COMUNICADO N. 007093"
-data_publicacao: "1999-11-26"
+data: "1999-11-26"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-26"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007093
 

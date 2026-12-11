@@ -1,15 +1,20 @@
 ---
-id: "circular-2441"
+id: "bcb:circular:2441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2441"
 titulo: "Circular Nº 2.441"
-data_publicacao: "1994-07-01"
+data: "1994-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-01"
 ementa: "Redefine regras para efeito do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.441
 

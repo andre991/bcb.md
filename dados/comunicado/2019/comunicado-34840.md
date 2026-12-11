@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34840"
+id: "bcb:comunicado:34840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34840"
 titulo: "Comunicado N° 34.840"
-data_publicacao: "2019-12-06"
+data: "2019-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-06"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.840
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-707"
+id: "bcb:resolucao:707"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "707"
 titulo: "Resolução Nº 707"
-data_publicacao: "1981-10-27"
+data: "1981-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "RESERVAS TECNICAS NAO COMPROMETIDAS DAS ENTIDADES DE PREVIDENCIA PRIVADA - EQUIPARACAO DOS TITULOS PUBLICOS ESTADUAIS AS ORTN'S."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=707"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-10-27"
 ementa: "RESERVAS TECNICAS NAO COMPROMETIDAS DAS ENTIDADES DE PREVIDENCIA PRIVADA - EQUIPARACAO DOS TITULOS PUBLICOS ESTADUAIS AS ORTN'S."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=707"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 707
 

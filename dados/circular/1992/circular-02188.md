@@ -1,15 +1,20 @@
 ---
-id: "circular-2188"
+id: "bcb:circular:2188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2188"
 titulo: "Circular Nº 2.188"
-data_publicacao: "1992-06-19"
+data: "1992-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o enquadramento de atividade não financiada no Proagro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-19"
 ementa: "Dispõe sobre o enquadramento de atividade não financiada no Proagro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.188
 

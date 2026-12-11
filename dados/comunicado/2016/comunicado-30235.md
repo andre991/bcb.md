@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30235"
+id: "bcb:comunicado:30235"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30235"
 titulo: "Comunicado N° 30.235"
-data_publicacao: "2016-12-13"
+data: "2016-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 10, 11 e 12 de dezembro de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30235"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-13"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 10, 11 e 12 de dezembro de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30235"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.235
 

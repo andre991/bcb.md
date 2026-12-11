@@ -1,15 +1,20 @@
 ---
-id: "circular-2039"
+id: "bcb:circular:2039"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2039"
 titulo: "Circular Nº 2.039"
-data_publicacao: "1991-09-13"
+data: "1991-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a obrigatoriedade de elaboração, remessa e publicação de demonstrações financeiras a partir da data de publicação da autorização para funcionamento"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2039"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-13"
 ementa: "Dispõe sobre a obrigatoriedade de elaboração, remessa e publicação de demonstrações financeiras a partir da data de publicação da autorização para funcionamento"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2039"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.039
 

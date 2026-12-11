@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16981"
+id: "bcb:comunicado:16981"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16981"
 titulo: "COMUNICADO N. 016981"
-data_publicacao: "2008-06-05"
+data: "2008-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargo de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16981"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-05"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargo de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16981"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016981
 

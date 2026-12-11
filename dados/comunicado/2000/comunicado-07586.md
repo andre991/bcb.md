@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7586"
+id: "bcb:comunicado:7586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7586"
 titulo: "COMUNICADO N. 007586"
-data_publicacao: "2000-05-31"
+data: "2000-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA BASICA FINANCEIRA-TBF, O REDUTOR-R E A TAXA REFERENCIAL-TR RELATIVOS AO DIA 30 DE MAIO DE 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-31"
 ementa: "DIVULGA A TAXA BASICA FINANCEIRA-TBF, O REDUTOR-R E A TAXA REFERENCIAL-TR RELATIVOS AO DIA 30 DE MAIO DE 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007586
 

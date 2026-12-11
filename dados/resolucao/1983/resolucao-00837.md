@@ -1,15 +1,20 @@
 ---
-id: "resolucao-837"
+id: "bcb:resolucao:837"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "837"
 titulo: "Resolução Nº 837"
-data_publicacao: "1983-06-09"
+data: "1983-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO ADICIONAL DE EXPORTACAO - REDUCAO DA ALIQUOTA PARA 16,49%, DE QUE TRATA O ANEXO A RESOLUCAO 811, DE 29/03/83, INCIDENTE SOBRE AS EXPORTACOES DE SUCO DE LARANJA CONCENTRADO, DESTINADAS AOS ESTADOS UNIDOS (NBM 20-07-01-85) EFETIVADAS AO AMPARO DE GUIAS DE EXPORTACAO OU DOCUMENTOS EQUIVALENTES, EMITIDOS OU FORMALIZADOS PELA CARTEIRA DE COMERCIO EXTERIOR DO BANCO DO BRASIL S/A - CACEX NO PERIODO DE 10/06/83 A 30/04/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=837"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-09"
 ementa: "IMPOSTO ADICIONAL DE EXPORTACAO - REDUCAO DA ALIQUOTA PARA 16,49%, DE QUE TRATA O ANEXO A RESOLUCAO 811, DE 29/03/83, INCIDENTE SOBRE AS EXPORTACOES DE SUCO DE LARANJA CONCENTRADO, DESTINADAS AOS ESTADOS UNIDOS (NBM 20-07-01-85) EFETIVADAS AO AMPARO DE GUIAS DE EXPORTACAO OU DOCUMENTOS EQUIVALENTES, EMITIDOS OU FORMALIZADOS PELA CARTEIRA DE COMERCIO EXTERIOR DO BANCO DO BRASIL S/A - CACEX NO PERIODO DE 10/06/83 A 30/04/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=837"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 837
 

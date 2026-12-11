@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44001"
+id: "bcb:comunicado:44001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44001"
 titulo: "Comunicado N° 44.001"
-data_publicacao: "2025-10-09"
+data: "2025-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-09"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.001
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46118"
+id: "bcb:comunicado:46118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46118"
 titulo: "Comunicado N° 46.118"
-data_publicacao: "2026-10-14"
+data: "2026-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-14"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.118
 

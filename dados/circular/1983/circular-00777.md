@@ -1,15 +1,20 @@
 ---
-id: "circular-777"
+id: "bcb:circular:777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "777"
 titulo: "Circular Nº 777"
-data_publicacao: "1983-05-25"
+data: "1983-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGACAO PARA 30/09/83 DO PRAZO ESTIPULADO NO MCR 18-2-20 RELATIVO A APLICACAO DA EXIGIBILIDADE DO MCR 18-2-16 - FINANCIAMENTOS DESTINADOS AO SANEAMENTO DE COOPERATIVAS DE PRODUTORES RURAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-05-25"
 ementa: "PRORROGACAO PARA 30/09/83 DO PRAZO ESTIPULADO NO MCR 18-2-20 RELATIVO A APLICACAO DA EXIGIBILIDADE DO MCR 18-2-16 - FINANCIAMENTOS DESTINADOS AO SANEAMENTO DE COOPERATIVAS DE PRODUTORES RURAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 777
 

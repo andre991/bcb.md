@@ -1,15 +1,20 @@
 ---
-id: "circular-1426"
+id: "bcb:circular:1426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1426"
 titulo: "Circular Nº 1.426"
-data_publicacao: "1989-01-18"
+data: "1989-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que os encargos financeiros para a concessão de linha especial de financiamento a bancos de investimento e a sociedades de crédito, de que trata a Resolução nº 1.247/1987, serão correspondentes à remuneração das LFT, ocorridas no período de vigência do empréstimo, acrescidos de 3% ao ano."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-18"
 ementa: "Dispõe que os encargos financeiros para a concessão de linha especial de financiamento a bancos de investimento e a sociedades de crédito, de que trata a Resolução nº 1.247/1987, serão correspondentes à remuneração das LFT, ocorridas no período de vigência do empréstimo, acrescidos de 3% ao ano."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.426
 

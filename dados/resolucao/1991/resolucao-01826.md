@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1826"
+id: "bcb:resolucao:1826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1826"
 titulo: "Resolução Nº 1.826"
-data_publicacao: "1991-05-28"
+data: "1991-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE OS CDB/RDB QUE SERVIRÃO DE BASE E ALTERA A FORMA DE APURAÇÃO DA TAXA MÉDIA PONDERADA DE REMUNERAÇÃO (TMP), PARA FINS DE CÁLCULO DA TAXA REFERENCIAL (TR), NA FORMA ESTABELECIDA NA RESOLUÇÃO Nº 1.805, DE 27.03.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-28"
 ementa: "ESTABELECE OS CDB/RDB QUE SERVIRÃO DE BASE E ALTERA A FORMA DE APURAÇÃO DA TAXA MÉDIA PONDERADA DE REMUNERAÇÃO (TMP), PARA FINS DE CÁLCULO DA TAXA REFERENCIAL (TR), NA FORMA ESTABELECIDA NA RESOLUÇÃO Nº 1.805, DE 27.03.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.826
 

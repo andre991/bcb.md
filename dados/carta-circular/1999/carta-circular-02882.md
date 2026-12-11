@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2882"
+id: "bcb:carta-circular:2882"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2882"
 titulo: "Carta Circular Nº 2.882"
-data_publicacao: "1999-11-24"
+data: "1999-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a prestacao de informacoes diarias sobre as taxas de juros minimas e maximas praticadas nas operacoes de credito do cheque especial, nos termos da Circular 2.936, de 14 de outubro de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2882"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-24"
 ementa: "Dispoe sobre a prestacao de informacoes diarias sobre as taxas de juros minimas e maximas praticadas nas operacoes de credito do cheque especial, nos termos da Circular 2.936, de 14 de outubro de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2882"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.882
 

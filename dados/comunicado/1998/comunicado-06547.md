@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6547"
+id: "bcb:comunicado:6547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6547"
 titulo: "COMUNICADO N. 006547"
-data_publicacao: "1998-12-30"
+data: "1998-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga prorrogacao de prazo para entrada em vigor de Comunicado do Banco Central da Republica Argen- tina tratando sobre alteracoes no Convenio de Pagamentos e Creditos Reciprocos - CCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-30"
 ementa: "Divulga prorrogacao de prazo para entrada em vigor de Comunicado do Banco Central da Republica Argen- tina tratando sobre alteracoes no Convenio de Pagamentos e Creditos Reciprocos - CCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006547
 

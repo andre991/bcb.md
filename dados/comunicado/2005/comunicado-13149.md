@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13149"
+id: "bcb:comunicado:13149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13149"
 titulo: "COMUNICADO N. 013149"
-data_publicacao: "2005-03-22"
+data: "2005-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Carrefour S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-22"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Carrefour S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013149
 

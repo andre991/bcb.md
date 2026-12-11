@@ -1,15 +1,20 @@
 ---
-id: "resolucao-388"
+id: "bcb:resolucao:388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "388"
 titulo: "Resolução Nº 388"
-data_publicacao: "1976-09-15"
+data: "1976-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - APLICACAO DE 12% (DOZE POR CENTO) DOS DEPOSITOS SUJEITOS A RECOLHIMENTO COMPULSORIO EM FINANCIAMENTO DE CAPITAL DE GIRO PARA AS PEQUENAS E MEDIAS EMPRESAS INDUSTRIAIS, COMERCIAIS E DE PRESTACAO DE SERVICOS. DEVOLUCAO DE LIBERACOES FEITAS - REVOGACAO DAS RESOLUCOES 295, DE 23/07/74 E 318, DE 27/02/75 E DA CIRCULAR 296, DE 07/04/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-09-15"
 ementa: "BANCOS COMERCIAIS - APLICACAO DE 12% (DOZE POR CENTO) DOS DEPOSITOS SUJEITOS A RECOLHIMENTO COMPULSORIO EM FINANCIAMENTO DE CAPITAL DE GIRO PARA AS PEQUENAS E MEDIAS EMPRESAS INDUSTRIAIS, COMERCIAIS E DE PRESTACAO DE SERVICOS. DEVOLUCAO DE LIBERACOES FEITAS - REVOGACAO DAS RESOLUCOES 295, DE 23/07/74 E 318, DE 27/02/75 E DA CIRCULAR 296, DE 07/04/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 388
 

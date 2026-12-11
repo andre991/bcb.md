@@ -1,15 +1,20 @@
 ---
-id: "circular-170"
+id: "bcb:circular:170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "170"
 titulo: "Circular Nº 170"
-data_publicacao: "1971-12-20"
+data: "1971-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "ESCRITURACAO DOS CHEQUES E DOCUMENTOS RECEBIDOS PELO SISTEMA BANCARIO - PROCEDIMENTOS CONTABEIS UNIFORMES. QUALQUER RECEBIMENTOS OU PAGAMENTOS NAO MAIS PODERAO SER POS-DATADOS E INTEGRARAO OBRIGATORIAMENTE, O MOVIMENTO DO DIA, PARA EFEITO DE CONTABILIZACAO. REVOGACAO DA CIRCULAR 166, DE 24/11/70."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-12-20"
 ementa: "ESCRITURACAO DOS CHEQUES E DOCUMENTOS RECEBIDOS PELO SISTEMA BANCARIO - PROCEDIMENTOS CONTABEIS UNIFORMES. QUALQUER RECEBIMENTOS OU PAGAMENTOS NAO MAIS PODERAO SER POS-DATADOS E INTEGRARAO OBRIGATORIAMENTE, O MOVIMENTO DO DIA, PARA EFEITO DE CONTABILIZACAO. REVOGACAO DA CIRCULAR 166, DE 24/11/70."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 170
 

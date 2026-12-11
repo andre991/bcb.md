@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36737"
+id: "bcb:comunicado:36737"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36737"
 titulo: "Comunicado N° 36.737"
-data_publicacao: "2021-02-09"
+data: "2021-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 6, 7 e 8 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36737"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-09"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 6, 7 e 8 de fevereiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36737"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.737
 

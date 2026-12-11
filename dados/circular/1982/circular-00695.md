@@ -1,15 +1,20 @@
 ---
-id: "circular-695"
+id: "bcb:circular:695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "695"
 titulo: "Circular Nº 695"
-data_publicacao: "1982-05-10"
+data: "1982-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a criação, ao amparo do Programa de Pólos Agropecuários e Agrominerais da Amazônia (POLOAMAZÔNIA), dos Pólos Nordeste Paraense (PRONORPAR) e Médio Amazonas (PROMAM)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-05-10"
 ementa: "Comunica a criação, ao amparo do Programa de Pólos Agropecuários e Agrominerais da Amazônia (POLOAMAZÔNIA), dos Pólos Nordeste Paraense (PRONORPAR) e Médio Amazonas (PROMAM)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 695
 

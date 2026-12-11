@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3364"
+id: "bcb:carta-circular:3364"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3364"
 titulo: "Carta Circular Nº 3.364"
-data_publicacao: "2008-12-19"
+data: "2008-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos e horários a serem observados, em dias especiais, no âmbito do Sistema de Transferência de Reservas - STR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3364"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-19"
 ementa: "Divulga procedimentos e horários a serem observados, em dias especiais, no âmbito do Sistema de Transferência de Reservas - STR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3364"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.364
 

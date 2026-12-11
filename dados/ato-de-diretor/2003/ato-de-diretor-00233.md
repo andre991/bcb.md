@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-233"
+id: "bcb:ato-de-diretor:233"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "233"
 titulo: "ATO-DE-DIRETOR N. 000233"
-data_publicacao: "2003-01-16"
+data: "2003-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na ADEC ADMINISTRADORA ESPIRITOSSANTENSE DE CONSÓRCIOS LTDA. - Em liquidação extrajudicial - (CNPJ 27.314.129/0001-20), com sede em Vitória (ES)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=233"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-16"
 ementa: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na ADEC ADMINISTRADORA ESPIRITOSSANTENSE DE CONSÓRCIOS LTDA. - Em liquidação extrajudicial - (CNPJ 27.314.129/0001-20), com sede em Vitória (ES)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=233"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000233
 

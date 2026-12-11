@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1025"
+id: "bcb:ato-do-presidente:1025"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1025"
 titulo: "ATO-PRESI N. 001025"
-data_publicacao: "2003-04-10"
+data: "2003-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 844, de 23.03.99, publicado no Diário Oficial da União de 24.03.99, a CREFISUL LEASING S.A. ARRENDAMENTO MERCANTIL (CNPJ 00.410.345/0001-13), com sede em São Bernardo do Campo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1025"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-10"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 844, de 23.03.99, publicado no Diário Oficial da União de 24.03.99, a CREFISUL LEASING S.A. ARRENDAMENTO MERCANTIL (CNPJ 00.410.345/0001-13), com sede em São Bernardo do Campo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1025"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001025
 

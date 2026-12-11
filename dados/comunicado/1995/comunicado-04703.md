@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4703"
+id: "bcb:comunicado:4703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4703"
 titulo: "COMUNICADO N. 004703"
-data_publicacao: "1995-07-31"
+data: "1995-07-31"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-31"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004703
 

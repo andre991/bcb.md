@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2873"
+id: "bcb:carta-circular:2873"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2873"
 titulo: "Carta Circular Nº 2.873"
-data_publicacao: "1999-10-01"
+data: "1999-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Institui questionario para acompanhamento da adequacao dos sistemas eletronicos de informacao automatizados ao processamento de datas posteriores ao ano de 1999, de que trata a Resolucao n. 2.453, de 18.12.1997."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2873"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-01"
 ementa: "Institui questionario para acompanhamento da adequacao dos sistemas eletronicos de informacao automatizados ao processamento de datas posteriores ao ano de 1999, de que trata a Resolucao n. 2.453, de 18.12.1997."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2873"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.873
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-951"
+id: "bcb:circular:951"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "951"
 titulo: "Circular Nº 951"
-data_publicacao: "1985-08-05"
+data: "1985-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que, em face das dificuldades dos sojicultores, na safra em curso, devem ser adotadas imediatas providências com vistas a composição das dívidas dos produtores, estabelecendo, para tanto, condições básicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=951"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-08-05"
 ementa: "Comunica que, em face das dificuldades dos sojicultores, na safra em curso, devem ser adotadas imediatas providências com vistas a composição das dívidas dos produtores, estabelecendo, para tanto, condições básicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=951"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 951
 

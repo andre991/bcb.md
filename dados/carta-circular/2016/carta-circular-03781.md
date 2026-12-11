@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3781"
+id: "bcb:carta-circular:3781"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3781"
 titulo: "Carta Circular N° 3.781"
-data_publicacao: "2016-09-02"
+data: "2016-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza, no MCR Documento 5-A, o cronograma do registro das coordenadas geodésicas no Sistema de Operações do Crédito Rural e do Proagro (Sicor) e as referências à parcela de garantia de renda mínima."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3781"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-02"
 ementa: "Atualiza, no MCR Documento 5-A, o cronograma do registro das coordenadas geodésicas no Sistema de Operações do Crédito Rural e do Proagro (Sicor) e as referências à parcela de garantia de renda mínima."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3781"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.781
 

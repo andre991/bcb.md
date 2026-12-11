@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4839"
+id: "bcb:resolucao-cmn:4839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4839"
 titulo: "Resolução CMN N° 4.839"
-data_publicacao: "2020-07-30"
+data: "2020-07-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera o preço de referência para as operações de Financiamento Especial para Estocagem de Produtos Agropecuários (FEE) de algodão em pluma; reduz a taxa de juros dos créditos de custeio e investimento ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) para os agricultores cujas atividades foram prejudicadas pelo \"Ciclone Bomba\" de 2020; e eleva os limites de financiamento ao amparo da Linha Crédito de Industrialização para Agroindústria Familiar (Pronaf Industrialização de Agroindústria Familiar)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-30"
 ementa: "Altera o preço de referência para as operações de Financiamento Especial para Estocagem de Produtos Agropecuários (FEE) de algodão em pluma; reduz a taxa de juros dos créditos de custeio e investimento ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) para os agricultores cujas atividades foram prejudicadas pelo \"Ciclone Bomba\" de 2020; e eleva os limites de financiamento ao amparo da Linha Crédito de Industrialização para Agroindústria Familiar (Pronaf Industrialização de Agroindústria Familiar)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.839
 

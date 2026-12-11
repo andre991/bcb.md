@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-67"
+id: "bcb:instrucao-normativa-bcb:67"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "67"
 titulo: "Instrução Normativa BCB N° 67"
-data_publicacao: "2020-12-31"
+data: "2020-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para o acondicionamento e encaminhamento ao Banco Central do Brasil, de valores apreendidos pelos órgãos judiciais, policiais e alfandegários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=67"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-31"
 ementa: "Estabelece procedimentos para o acondicionamento e encaminhamento ao Banco Central do Brasil, de valores apreendidos pelos órgãos judiciais, policiais e alfandegários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=67"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 67
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4462"
+id: "bcb:resolucao:4462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4462"
 titulo: "Resolução N° 4.462"
-data_publicacao: "2016-01-28"
+data: "2016-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do art. 9º-Y da Resolução nº 2.827, de 30 de março de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-28"
 ementa: "Altera a redação do art. 9º-Y da Resolução nº 2.827, de 30 de março de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.462
 

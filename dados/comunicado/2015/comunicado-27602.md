@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27602"
+id: "bcb:comunicado:27602"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27602"
 titulo: "Comunicado Nº 27.602"
-data_publicacao: "2015-04-07"
+data: "2015-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Brasília Ltda.- Sicoob Brasília."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27602"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-07"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Brasília Ltda.- Sicoob Brasília."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27602"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.602
 

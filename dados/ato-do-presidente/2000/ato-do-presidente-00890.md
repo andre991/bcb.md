@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-890"
+id: "bcb:ato-do-presidente:890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "890"
 titulo: "ATO-PRESI N. 000890"
-data_publicacao: "2000-04-13"
+data: "2000-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial do BANCO LAVRA S.A. (CNPJ n. 57.950.982/0001-08), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-13"
 ementa: "I _ decretar a liquidacao extrajudicial do BANCO LAVRA S.A. (CNPJ n. 57.950.982/0001-08), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000890
 

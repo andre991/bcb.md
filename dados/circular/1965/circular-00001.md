@@ -1,15 +1,20 @@
 ---
-id: "circular-1"
+id: "bcb:circular:1"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1"
 titulo: "Circular Nº 1"
-data_publicacao: "1965-04-09"
+data: "1965-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga normas, baixadas por lei e decreto, relativas ao imposto do selo, ressaltando artigos que tratam da emissão de cheques."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-04-09"
 ementa: "Divulga normas, baixadas por lei e decreto, relativas ao imposto do selo, ressaltando artigos que tratam da emissão de cheques."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1
 

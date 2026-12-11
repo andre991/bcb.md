@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14254"
+id: "bcb:comunicado:14254"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14254"
 titulo: "COMUNICADO N. 014254"
-data_publicacao: "2006-03-09"
+data: "2006-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 9 de março de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14254"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-09"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 9 de março de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14254"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014254
 

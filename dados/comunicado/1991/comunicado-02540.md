@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2540"
+id: "bcb:comunicado:2540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2540"
 titulo: "COMUNICADO N. 002540"
-data_publicacao: "1991-10-01"
+data: "1991-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA OS DIAS 02, 03, 04, 05, 06 E 07 DE OU- TUBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-01"
 ementa: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA OS DIAS 02, 03, 04, 05, 06 E 07 DE OU- TUBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002540
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-471"
+id: "bcb:circular:471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "471"
 titulo: "Circular Nº 471"
-data_publicacao: "1979-11-07"
+data: "1979-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA ESPECIAL DE LIQUIDACAO E CUSTODIA DFE LTN - SELIC - AJUSTES NA REGULAMENTACAO DOS DEPOSITOS COMPULSORIOS E DOS EMPRESTIMOS DE LIQUIDEZ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-11-07"
 ementa: "SISTEMA ESPECIAL DE LIQUIDACAO E CUSTODIA DFE LTN - SELIC - AJUSTES NA REGULAMENTACAO DOS DEPOSITOS COMPULSORIOS E DOS EMPRESTIMOS DE LIQUIDEZ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 471
 

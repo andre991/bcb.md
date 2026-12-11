@@ -1,15 +1,20 @@
 ---
-id: "circular-1028"
+id: "bcb:circular:1028"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1028"
 titulo: "Circular Nº 1.028"
-data_publicacao: "1986-05-16"
+data: "1986-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas referentes a empréstimos externos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1028"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-16"
 ementa: "Altera normas referentes a empréstimos externos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1028"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.028
 

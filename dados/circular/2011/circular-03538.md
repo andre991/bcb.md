@@ -1,15 +1,20 @@
 ---
-id: "circular-3538"
+id: "bcb:circular:3538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3538"
 titulo: "Circular Nº 3.538"
-data_publicacao: "2011-06-01"
+data: "2011-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para a retirada de circulação de cédulas danificadas em decorrência de suposto acionamento de dispositivos antifurto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-01"
 ementa: "Dispõe sobre os procedimentos para a retirada de circulação de cédulas danificadas em decorrência de suposto acionamento de dispositivos antifurto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.538
 

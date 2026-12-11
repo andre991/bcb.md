@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3859"
+id: "bcb:carta-circular:3859"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3859"
 titulo: "Carta Circular N° 3.859"
-data_publicacao: "2017-12-28"
+data: "2017-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as novas versões do Modelo de Cálculo e das Instruções de Preenchimento do Documento de código 2160 - Demonstrativo de Risco de Liquidez (DRL), de que trata a Carta Circular nº 3.775, de 14 de julho de 2016, para as instituições que se enquadram no disposto no art. 3º da Resolução nº 4.401, de 27 de fevereiro de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3859"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-28"
 ementa: "Divulga as novas versões do Modelo de Cálculo e das Instruções de Preenchimento do Documento de código 2160 - Demonstrativo de Risco de Liquidez (DRL), de que trata a Carta Circular nº 3.775, de 14 de julho de 2016, para as instituições que se enquadram no disposto no art. 3º da Resolução nº 4.401, de 27 de fevereiro de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3859"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.859
 

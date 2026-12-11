@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5033"
+id: "bcb:comunicado:5033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5033"
 titulo: "COMUNICADO N. 005033"
-data_publicacao: "1996-03-06"
+data: "1996-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite para as Instituicoes Finan- ceiras e Bolsas de Valores, teor de comunicado da SUSEP relativo a CASTELLO COSTA CIA. DE SEGUROS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-06"
 ementa: "Transmite para as Instituicoes Finan- ceiras e Bolsas de Valores, teor de comunicado da SUSEP relativo a CASTELLO COSTA CIA. DE SEGUROS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005033
 

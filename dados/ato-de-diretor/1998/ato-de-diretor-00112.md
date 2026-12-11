@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-112"
+id: "bcb:ato-de-diretor:112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "112"
 titulo: "ATO-DE-DIRETOR N. 000112"
-data_publicacao: "1998-12-03"
+data: "1998-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa BBC DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.214.648/0001-18), em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-03"
 ementa: "arquivar o INQUERITO a que procedeu na empresa BBC DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.214.648/0001-18), em liquidacao extrajudicial, com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000112
 

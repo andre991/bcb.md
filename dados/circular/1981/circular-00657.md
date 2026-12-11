@@ -1,15 +1,20 @@
 ---
-id: "circular-657"
+id: "bcb:circular:657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "657"
 titulo: "Circular Nº 657"
-data_publicacao: "1981-11-26"
+data: "1981-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES CORRETORAS E DISTRIBUIDORAS CONSTITUIDAS POR COTAS DE RESPONSABILIDADE LIMITADA E FIRMAS INDIVIDUAIS - OBRIGATORIEDADE DE INCORPORACAO DA CORRECAO MONETARIA DO CAPITAL REALIZADO AO CAPITAL SOCIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-11-26"
 ementa: "SOCIEDADES CORRETORAS E DISTRIBUIDORAS CONSTITUIDAS POR COTAS DE RESPONSABILIDADE LIMITADA E FIRMAS INDIVIDUAIS - OBRIGATORIEDADE DE INCORPORACAO DA CORRECAO MONETARIA DO CAPITAL REALIZADO AO CAPITAL SOCIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 657
 

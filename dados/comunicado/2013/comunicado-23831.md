@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23831"
+id: "bcb:comunicado:23831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23831"
 titulo: "Comunicado Nº 23.831"
-data_publicacao: "2013-04-26"
+data: "2013-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Confidence de Câmbio S.A. e na Confidence Corretora de Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Confidence de Câmbio S.A. e na Confidence Corretora de Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.831
 

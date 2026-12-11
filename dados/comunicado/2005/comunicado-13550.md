@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13550"
+id: "bcb:comunicado:13550"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13550"
 titulo: "COMUNICADO N. 013550"
-data_publicacao: "2005-07-22"
+data: "2005-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente na participação do controle societário da Confia Empreendimentos Consorciais Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13550"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-22"
 ementa: "Divulga Declaração de Propósito de pretendente na participação do controle societário da Confia Empreendimentos Consorciais Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13550"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013550
 

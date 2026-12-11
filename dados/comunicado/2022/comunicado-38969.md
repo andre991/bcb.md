@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38969"
+id: "bcb:comunicado:38969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38969"
 titulo: "Comunicado N° 38.969"
-data_publicacao: "2022-08-04"
+data: "2022-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-04"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.969
 

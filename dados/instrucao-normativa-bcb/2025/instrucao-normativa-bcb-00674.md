@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-674"
+id: "bcb:instrucao-normativa-bcb:674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "674"
 titulo: "Instrução Normativa BCB N° 674"
-data_publicacao: "2025-10-10"
+data: "2025-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 428, de 1º de dezembro de 2023, que define as rubricas contábeis do grupo Compensação Ativa do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-10"
 ementa: "Altera a Instrução Normativa BCB nº 428, de 1º de dezembro de 2023, que define as rubricas contábeis do grupo Compensação Ativa do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 674
 

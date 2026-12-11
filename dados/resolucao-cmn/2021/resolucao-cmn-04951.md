@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4951"
+id: "bcb:resolucao-cmn:4951"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4951"
 titulo: "Resolução CMN N° 4.951"
-data_publicacao: "2021-09-30"
+data: "2021-09-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.282, de 4 de novembro de 2013, que estabelece as diretrizes que devem ser observadas na regulamentação, na vigilância e na supervisão das instituições de pagamento e dos arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB), de que trata a Lei nº 12.865, de 9 de outubro de 2013, para esclarecer que a definição de transação de pagamento presente nesse normativo compreende a doação de fundos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4951"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-30"
 ementa: "Altera a Resolução nº 4.282, de 4 de novembro de 2013, que estabelece as diretrizes que devem ser observadas na regulamentação, na vigilância e na supervisão das instituições de pagamento e dos arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro (SPB), de que trata a Lei nº 12.865, de 9 de outubro de 2013, para esclarecer que a definição de transação de pagamento presente nesse normativo compreende a doação de fundos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4951"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.951
 

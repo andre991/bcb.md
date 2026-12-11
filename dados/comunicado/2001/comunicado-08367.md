@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8367"
+id: "bcb:comunicado:8367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8367"
 titulo: "COMUNICADO N. 008367"
-data_publicacao: "2001-04-17"
+data: "2001-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 13, 14, 15 e 16 de abril de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-17"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 13, 14, 15 e 16 de abril de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008367
 

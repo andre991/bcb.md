@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19987"
+id: "bcb:comunicado:19987"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19987"
 titulo: "COMUNICADO N. 019987"
-data_publicacao: "2010-08-02"
+data: "2010-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado de Santa Catarina S.A. - BADESC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19987"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado de Santa Catarina S.A. - BADESC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19987"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019987
 

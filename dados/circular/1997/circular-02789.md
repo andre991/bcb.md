@@ -1,15 +1,20 @@
 ---
-id: "circular-2789"
+id: "bcb:circular:2789"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2789"
 titulo: "Circular Nº 2.789"
-data_publicacao: "1997-11-28"
+data: "1997-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições para a transferência dos recursos das contas de depósitos não recadastradas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2789"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-28"
 ementa: "Divulga as condições para a transferência dos recursos das contas de depósitos não recadastradas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2789"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.789
 

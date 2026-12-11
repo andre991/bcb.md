@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5034"
+id: "bcb:resolucao-cmn:5034"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5034"
 titulo: "Resolução CMN N° 5.034"
-data_publicacao: "2022-07-21"
+data: "2022-07-21"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a fórmula de cômputo do prazo médio ponderado e sobre o procedimento simplificado de que trata a Lei nº 12.431, de 24 de junho de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5034"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-07-21"
 ementa: "Dispõe sobre a fórmula de cômputo do prazo médio ponderado e sobre o procedimento simplificado de que trata a Lei nº 12.431, de 24 de junho de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5034"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.034
 

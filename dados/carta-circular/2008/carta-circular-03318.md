@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3318"
+id: "bcb:carta-circular:3318"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3318"
 titulo: "Carta Circular Nº 3.318"
-data_publicacao: "2008-05-06"
+data: "2008-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito da comunicação ao Banco Central do Brasil do início da captação de depósitos de poupança no âmbito do Sistema Brasileiro de Poupança e Empréstimo - SBPE e de depósitos de poupança rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3318"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-06"
 ementa: "Esclarece a respeito da comunicação ao Banco Central do Brasil do início da captação de depósitos de poupança no âmbito do Sistema Brasileiro de Poupança e Empréstimo - SBPE e de depósitos de poupança rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3318"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.318
 

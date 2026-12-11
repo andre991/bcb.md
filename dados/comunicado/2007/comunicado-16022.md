@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16022"
+id: "bcb:comunicado:16022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16022"
 titulo: "COMUNICADO N. 016022"
-data_publicacao: "2007-08-23"
+data: "2007-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa RBC Brasil Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-23"
 ementa: "Divulga Declaração de Propósito de constituição da empresa RBC Brasil Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016022
 

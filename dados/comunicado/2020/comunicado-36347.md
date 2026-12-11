@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36347"
+id: "bcb:comunicado:36347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36347"
 titulo: "Comunicado N° 36.347"
-data_publicacao: "2020-11-03"
+data: "2020-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica decisão prolatada em Processo Administrativo de Responsabilização (PAR). Cap Paisagismo, Urbanismo e Comércio Eireli. Recurso Administrativo. Processo Eletrônico nº 155132."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-03"
 ementa: "Comunica decisão prolatada em Processo Administrativo de Responsabilização (PAR). Cap Paisagismo, Urbanismo e Comércio Eireli. Recurso Administrativo. Processo Eletrônico nº 155132."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.347
 

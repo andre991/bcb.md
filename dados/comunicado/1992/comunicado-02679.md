@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2679"
+id: "bcb:comunicado:2679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2679"
 titulo: "COMUNICADO N. 002679"
-data_publicacao: "1992-01-10"
+data: "1992-01-10"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-10"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002679
 

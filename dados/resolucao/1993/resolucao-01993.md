@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1993"
+id: "bcb:resolucao:1993"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1993"
 titulo: "Resolução Nº 1.993"
-data_publicacao: "1993-06-30"
+data: "1993-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre crédito rural destinado à aquisição de bens para fornecimento a cooperados (MCR 5-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1993"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-30"
 ementa: "Dispõe sobre crédito rural destinado à aquisição de bens para fornecimento a cooperados (MCR 5-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1993"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.993
 

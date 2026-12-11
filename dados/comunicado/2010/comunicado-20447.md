@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20447"
+id: "bcb:comunicado:20447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20447"
 titulo: "COMUNICADO N. 020447"
-data_publicacao: "2010-12-28"
+data: "2010-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na CONBRAV Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na CONBRAV Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020447
 

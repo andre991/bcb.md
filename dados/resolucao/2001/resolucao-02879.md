@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2879"
+id: "bcb:resolucao:2879"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2879"
 titulo: "Resolução Nº 2.879"
-data_publicacao: "2001-08-08"
+data: "2001-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações no Regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2879"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-08"
 ementa: "Dispõe sobre alterações no Regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2879"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.879
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4861"
+id: "bcb:resolucao-cmn:4861"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4861"
 titulo: "Resolução CMN N° 4.861"
-data_publicacao: "2020-10-23"
+data: "2020-10-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a realização de operações de crédito relativas à aquisição de bens e serviços de tecnologia assistiva destinados a pessoas com deficiência, bem como sobre as condições para a contratação dos financiamentos passíveis de subvenção econômica relacionados a essas operações, para fins de cumprimento do direcionamento de depósitos à vista captados pelas instituições financeiras para operações de microcrédito produtivo orientado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4861"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-23"
 ementa: "Dispõe sobre a realização de operações de crédito relativas à aquisição de bens e serviços de tecnologia assistiva destinados a pessoas com deficiência, bem como sobre as condições para a contratação dos financiamentos passíveis de subvenção econômica relacionados a essas operações, para fins de cumprimento do direcionamento de depósitos à vista captados pelas instituições financeiras para operações de microcrédito produtivo orientado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4861"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.861
 

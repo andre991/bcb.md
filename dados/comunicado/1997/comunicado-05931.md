@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5931"
+id: "bcb:comunicado:5931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5931"
 titulo: "COMUNICADO N. 005931"
-data_publicacao: "1997-12-01"
+data: "1997-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento dos inqueritos das empresas BANCO INTERFINANCE S.A. e DISTRIBUIDORA INTERFINANCE DE TVM LTDA., e o le- vantamento da indisponibilidade de b e n s do controlador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-01"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento dos inqueritos das empresas BANCO INTERFINANCE S.A. e DISTRIBUIDORA INTERFINANCE DE TVM LTDA., e o le- vantamento da indisponibilidade de b e n s do controlador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005931
 

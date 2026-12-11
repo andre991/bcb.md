@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31518"
+id: "bcb:comunicado:31518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31518"
 titulo: "Comunicado N° 31.518"
-data_publicacao: "2017-12-22"
+data: "2017-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-22"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.518
 

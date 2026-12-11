@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16082"
+id: "bcb:comunicado:16082"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16082"
 titulo: "COMUNICADO N. 016082"
-data_publicacao: "2007-09-11"
+data: "2007-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07, 08, 09 e 10 de setembro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16082"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-11"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07, 08, 09 e 10 de setembro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16082"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016082
 

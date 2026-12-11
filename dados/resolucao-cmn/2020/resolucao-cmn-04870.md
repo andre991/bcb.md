@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4870"
+id: "bcb:resolucao-cmn:4870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4870"
 titulo: "Resolução CMN N° 4.870"
-data_publicacao: "2020-11-27"
+data: "2020-11-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre o registro e o depósito da Cédula de Produto Rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-27"
 ementa: "Dispõe sobre o registro e o depósito da Cédula de Produto Rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.870
 

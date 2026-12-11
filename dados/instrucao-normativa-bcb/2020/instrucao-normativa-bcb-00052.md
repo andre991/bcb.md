@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-52"
+id: "bcb:instrucao-normativa-bcb:52"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "52"
 titulo: "Instrução Normativa BCB N° 52"
-data_publicacao: "2020-12-01"
+data: "2020-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação das Cartas Circulares nº 3.850 e 3.853, ambas de 19 de dezembro de 2017, que detalham rubricas contábeis a serem utilizadas na apuração do Patrimônio de Referência Simplificado (PRS5) e no cálculo da parcela dos ativos ponderados pelo risco na forma simplificada (RWAS5) no que se refere ao risco de crédito, respectivamente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=52"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-01"
 ementa: "Altera a redação das Cartas Circulares nº 3.850 e 3.853, ambas de 19 de dezembro de 2017, que detalham rubricas contábeis a serem utilizadas na apuração do Patrimônio de Referência Simplificado (PRS5) e no cálculo da parcela dos ativos ponderados pelo risco na forma simplificada (RWAS5) no que se refere ao risco de crédito, respectivamente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=52"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 52
 

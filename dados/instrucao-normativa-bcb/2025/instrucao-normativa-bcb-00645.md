@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-645"
+id: "bcb:instrucao-normativa-bcb:645"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "645"
 titulo: "Instrução Normativa BCB N° 645"
-data_publicacao: "2025-07-31"
+data: "2025-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 103, de 30 de abril de 2021, a Instrução Normativa BCB nº 299, de 30 de agosto de 2022, e a Instrução Normativa BCB nº 398, de 29 de junho de 2023, para dispor sobre simplificação da instrução de pedidos de autorização relacionados ao funcionamento das instituições de pagamento, das instituições de que trata a Resolução CMN nº 4.970, de 25 de novembro de 2021, e das administradoras de consórcio, respectivamente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=645"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-31"
 ementa: "Altera a Instrução Normativa BCB nº 103, de 30 de abril de 2021, a Instrução Normativa BCB nº 299, de 30 de agosto de 2022, e a Instrução Normativa BCB nº 398, de 29 de junho de 2023, para dispor sobre simplificação da instrução de pedidos de autorização relacionados ao funcionamento das instituições de pagamento, das instituições de que trata a Resolução CMN nº 4.970, de 25 de novembro de 2021, e das administradoras de consórcio, respectivamente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=645"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 645
 

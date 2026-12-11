@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33430"
+id: "bcb:comunicado:33430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33430"
 titulo: "Comunicado N° 33.430"
-data_publicacao: "2019-04-18"
+data: "2019-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da XP Investimentos Corretora de Câmbio Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade da XP Investimentos Corretora de Câmbio Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.430
 

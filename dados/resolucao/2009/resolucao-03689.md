@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3689"
+id: "bcb:resolucao:3689"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3689"
 titulo: "Resolução Nº 3.689"
-data_publicacao: "2009-03-04"
+data: "2009-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.672, de 17 de dezembro de 2008, que estabelece critérios e condições especiais para a realização de operações de empréstimo em moeda estrangeira de que trata a Lei nº 11.882, de 23 de dezembro de 2008, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3689"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-04"
 ementa: "Altera a Resolução nº 3.672, de 17 de dezembro de 2008, que estabelece critérios e condições especiais para a realização de operações de empréstimo em moeda estrangeira de que trata a Lei nº 11.882, de 23 de dezembro de 2008, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3689"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.689
 

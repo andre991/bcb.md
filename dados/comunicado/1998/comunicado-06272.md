@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6272"
+id: "bcb:comunicado:6272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6272"
 titulo: "COMUNICADO N. 006272"
-data_publicacao: "1998-07-15"
+data: "1998-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA ALTERACOES, NA AREA DE CAPITAIS ESTRANGEIROS, DECORRENTES DA REDEFINICAO DE AREAS DE JURISDICAO DAS DELEGACIAS REGIONAIS DO BANCO CENTRAL DO BRASIL. ZONEAMENTO GEOGRAFICO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-15"
 ementa: "COMUNICA ALTERACOES, NA AREA DE CAPITAIS ESTRANGEIROS, DECORRENTES DA REDEFINICAO DE AREAS DE JURISDICAO DAS DELEGACIAS REGIONAIS DO BANCO CENTRAL DO BRASIL. ZONEAMENTO GEOGRAFICO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006272
 

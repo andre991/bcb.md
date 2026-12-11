@@ -1,15 +1,20 @@
 ---
-id: "circular-836"
+id: "bcb:circular:836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "836"
 titulo: "Circular Nº 836"
-data_publicacao: "1983-12-29"
+data: "1983-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "PROCESSO ADMINISTRATIVO - CREDITOS EM LIQUIDACAO - ESTIPULA O VALOR MINIMO DE 150 ORTN PARA ABERTURA DE INQUERITO ADMINISTRATIVO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-29"
 ementa: "PROCESSO ADMINISTRATIVO - CREDITOS EM LIQUIDACAO - ESTIPULA O VALOR MINIMO DE 150 ORTN PARA ABERTURA DE INQUERITO ADMINISTRATIVO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 836
 

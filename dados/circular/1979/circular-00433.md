@@ -1,15 +1,20 @@
 ---
-id: "circular-433"
+id: "bcb:circular:433"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "433"
 titulo: "Circular Nº 433"
-data_publicacao: "1979-05-23"
+data: "1979-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "REGIAO NORDESTE - AREAS ATINGIDAS PELA ESTIAGEM - MEDIDAS ESPECIAIS DE ASSISTENCIA FINANCEIRA AOS AGROPECUARISTAS PREJUDICADOS: A) PRORROGACAO DOS FINANCIAMENTOS DE CUSTEIO; B) PRORROGACAO DA PRESTACAO RELATIVA A INVESTIMENTOS; C) CONCESSAO DE CREDITO PARA OBRAS DE INFRA-ESTRUTURA NAS PROPRIEDADES RURAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=433"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-05-23"
 ementa: "REGIAO NORDESTE - AREAS ATINGIDAS PELA ESTIAGEM - MEDIDAS ESPECIAIS DE ASSISTENCIA FINANCEIRA AOS AGROPECUARISTAS PREJUDICADOS: A) PRORROGACAO DOS FINANCIAMENTOS DE CUSTEIO; B) PRORROGACAO DA PRESTACAO RELATIVA A INVESTIMENTOS; C) CONCESSAO DE CREDITO PARA OBRAS DE INFRA-ESTRUTURA NAS PROPRIEDADES RURAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=433"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 433
 

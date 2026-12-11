@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44426"
+id: "bcb:comunicado:44426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44426"
 titulo: "Comunicado N° 44.426"
-data_publicacao: "2025-12-19"
+data: "2025-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-19"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.426
 

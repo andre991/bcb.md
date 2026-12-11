@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-953"
+id: "bcb:ato-do-presidente:953"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "953"
 titulo: "ATO-PRESI N. 000953"
-data_publicacao: "2002-02-07"
+data: "2002-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido pelo Ato PRESI 604, de 30.12.96, publicado no Diário Oficial da União de 31.12.96, o BANCO DO ESTADO DO RIO DE JANEIRO S.A. (CNPJ 33.147.315/0001-15), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=953"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-07"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido pelo Ato PRESI 604, de 30.12.96, publicado no Diário Oficial da União de 31.12.96, o BANCO DO ESTADO DO RIO DE JANEIRO S.A. (CNPJ 33.147.315/0001-15), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=953"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000953
 

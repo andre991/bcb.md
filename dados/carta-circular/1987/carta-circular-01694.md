@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1694"
+id: "bcb:carta-circular:1694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1694"
 titulo: "Carta Circular Nº 1.694"
-data_publicacao: "1987-08-07"
+data: "1987-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "RELACIONA PESSOAS FISICAS E JURIDICAS PARA AS QUAIS FICA SUSPENSO O IMPEDIMENTO DE OPERAR EM CREDITO RURAL, NA FORMA DO MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-07"
 ementa: "RELACIONA PESSOAS FISICAS E JURIDICAS PARA AS QUAIS FICA SUSPENSO O IMPEDIMENTO DE OPERAR EM CREDITO RURAL, NA FORMA DO MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.694
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23688"
+id: "bcb:comunicado:23688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23688"
 titulo: "Comunicado Nº 23.688"
-data_publicacao: "2013-04-02"
+data: "2013-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Centro Leste do Paraná - Sicoob Centro Leste."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Centro Leste do Paraná - Sicoob Centro Leste."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.688
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12963"
+id: "bcb:comunicado:12963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12963"
 titulo: "COMUNICADO N. 012963"
-data_publicacao: "2005-02-04"
+data: "2005-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Agência de Fomento do Paraná S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Agência de Fomento do Paraná S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012963
 

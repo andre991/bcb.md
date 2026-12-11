@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33751"
+id: "bcb:comunicado:33751"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33751"
 titulo: "Comunicado N° 33.751"
-data_publicacao: "2019-06-19"
+data: "2019-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Regional de Desenvolvimento do Extremo Sul BRDE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33751"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Regional de Desenvolvimento do Extremo Sul BRDE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33751"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.751
 

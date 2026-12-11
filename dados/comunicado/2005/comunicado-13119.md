@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13119"
+id: "bcb:comunicado:13119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13119"
 titulo: "COMUNICADO N. 013119"
-data_publicacao: "2005-03-16"
+data: "2005-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuação do Banco Central do Brasil no Mercado de Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-16"
 ementa: "Divulga a atuação do Banco Central do Brasil no Mercado de Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013119
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43326"
+id: "bcb:comunicado:43326"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43326"
 titulo: "Comunicado N° 43.326"
-data_publicacao: "2025-06-13"
+data: "2025-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43326"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-13"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43326"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.326
 

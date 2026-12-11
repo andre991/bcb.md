@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24024"
+id: "bcb:comunicado:24024"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24024"
 titulo: "Comunicado Nº 24.024"
-data_publicacao: "2013-06-03"
+data: "2013-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 e 31 de maio de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24024"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-03"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 e 31 de maio de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24024"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.024
 

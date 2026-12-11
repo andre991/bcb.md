@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5263"
+id: "bcb:resolucao-cmn:5263"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5263"
 titulo: "Resolução CMN N° 5.263"
-data_publicacao: "2025-11-13"
+data: "2025-11-13"
 orgao: "Conselho Monetário Nacional"
+resumo: "Permite o cumprimento das exigibilidades de direcionamento de recursos da poupança rural e captados por meio da emissão de Letra de Crédito do Agronegócio – LCA para o crédito rural, na forma das Seções 4 (Poupança Rural) e 7 (LCA) do Capítulo 6 (Recursos) do Manual de Crédito Rural – MCR, com os saldos das operações de que trata o art. 2º da Resolução CMN nº 5.247, de 19 de setembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5263"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-13"
 ementa: "Permite o cumprimento das exigibilidades de direcionamento de recursos da poupança rural e captados por meio da emissão de Letra de Crédito do Agronegócio – LCA para o crédito rural, na forma das Seções 4 (Poupança Rural) e 7 (LCA) do Capítulo 6 (Recursos) do Manual de Crédito Rural – MCR, com os saldos das operações de que trata o art. 2º da Resolução CMN nº 5.247, de 19 de setembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5263"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.263
 

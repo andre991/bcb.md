@@ -1,15 +1,20 @@
 ---
-id: "circular-1154"
+id: "bcb:circular:1154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1154"
 titulo: "Circular Nº 1.154"
-data_publicacao: "1987-03-26"
+data: "1987-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS VOLUNTARIOS - AGENTES DO SISTEMA FINANCEIRO DE DE HABITACAO - PROPOE A CRIACAO DE UMA QUINTA CONTA COM DATA-BASE DETERMINADA PARA O ULTIMO DIA UTIL DE CADA MES - RESOLUCAO 1253, DE 28/01/87 E CIRCULAR 1122, DE 30/01/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-26"
 ementa: "DEPOSITOS VOLUNTARIOS - AGENTES DO SISTEMA FINANCEIRO DE DE HABITACAO - PROPOE A CRIACAO DE UMA QUINTA CONTA COM DATA-BASE DETERMINADA PARA O ULTIMO DIA UTIL DE CADA MES - RESOLUCAO 1253, DE 28/01/87 E CIRCULAR 1122, DE 30/01/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.154
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3460"
+id: "bcb:resolucao:3460"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3460"
 titulo: "Resolução Nº 3.460"
-data_publicacao: "2007-06-14"
+data: "2007-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de prazo para pagamento de prestações de investimento com vencimento em 2007 e sobre prorrogação de parcela com vencimento em 2007 dos créditos de custeio prorrogados referentes às safras 2004/2005 e 2005/2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3460"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-14"
 ementa: "Dispõe sobre concessão de prazo para pagamento de prestações de investimento com vencimento em 2007 e sobre prorrogação de parcela com vencimento em 2007 dos créditos de custeio prorrogados referentes às safras 2004/2005 e 2005/2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3460"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.460
 

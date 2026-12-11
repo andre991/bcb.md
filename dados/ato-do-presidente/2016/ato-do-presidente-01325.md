@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1325"
+id: "bcb:ato-do-presidente:1325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1325"
 titulo: "Ato do Presidente N° 1.325"
-data_publicacao: "2016-09-06"
+data: "2016-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Guarumoto Administração de Consórcios S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-06"
 ementa: "Declara cessada a liquidação extrajudicial da Guarumoto Administração de Consórcios S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.325
 

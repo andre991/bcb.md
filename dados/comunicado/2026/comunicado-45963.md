@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45963"
+id: "bcb:comunicado:45963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45963"
 titulo: "Comunicado N° 45.963"
-data_publicacao: "2026-09-16"
+data: "2026-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 17 de setembro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-16"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 17 de setembro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.963
 

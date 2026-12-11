@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-5"
+id: "bcb:ato-de-diretor:5"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "5"
 titulo: "ATO-DE-DIRETOR N. 000005"
-data_publicacao: "1996-09-18"
+data: "1996-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa ADMINISTRADORA DE CON- SORCIOS CAXIENSE LTDA. (CGC n. 89.567.929/0001-00), em liquidacao extrajudicial, com sede em Caxias do Sul (RS), COMISSAO composta pela Sra ANA LUISA ULLMANN DICK (matricula n. 0.722.360-9), na funcao de Presidente, e pelos Srs. PEDRO ALFREDO STEFFENS (matricula n. 8.209.654-6) e FERNANDO KONZEN (matricula n² 3.247.629-9), todos fun- cionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=5"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-18"
 ementa: "nomear, para proceder a INQUERITO na empresa ADMINISTRADORA DE CON- SORCIOS CAXIENSE LTDA. (CGC n. 89.567.929/0001-00), em liquidacao extrajudicial, com sede em Caxias do Sul (RS), COMISSAO composta pela Sra ANA LUISA ULLMANN DICK (matricula n. 0.722.360-9), na funcao de Presidente, e pelos Srs. PEDRO ALFREDO STEFFENS (matricula n. 8.209.654-6) e FERNANDO KONZEN (matricula n² 3.247.629-9), todos fun- cionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=5"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000005
 

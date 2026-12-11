@@ -1,15 +1,20 @@
 ---
-id: "resolucao-198"
+id: "bcb:resolucao:198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "198"
 titulo: "Resolução Nº 198"
-data_publicacao: "1971-11-30"
+data: "1971-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE CREDITO DIRETISSIMO - DISPENSA DE ALIENACAO FIDUCIARIA - ESCLARECIMENTO DOS CASOS EM QUE AS SOCIEDADES FINANCIADORAS PODERAO DISPENSAR A ALIENACAO FIDUCIARIA DO BEM, OBJETO DA TRANSACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-11-30"
 ementa: "OPERACOES DE CREDITO DIRETISSIMO - DISPENSA DE ALIENACAO FIDUCIARIA - ESCLARECIMENTO DOS CASOS EM QUE AS SOCIEDADES FINANCIADORAS PODERAO DISPENSAR A ALIENACAO FIDUCIARIA DO BEM, OBJETO DA TRANSACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 198
 

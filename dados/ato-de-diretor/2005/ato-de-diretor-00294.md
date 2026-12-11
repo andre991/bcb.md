@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-294"
+id: "bcb:ato-de-diretor:294"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "294"
 titulo: "ATO-DE-DIRETOR N. 000294"
-data_publicacao: "2005-04-06"
+data: "2005-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na ARARANGUAENSE ADMINISTRADORA DE CONSÓRCIOS S/C LTDA., em liquidação extrajudicial (CNPJ 81.545.550/0001-98), situada em Criciúma (SC), COMISSÃO composta por Luis Fernando Trasel (matrícula 6.365.475-X), na função de Presidente, Leandro Mattei (matrícula 6.172.750-4), na função de Relator, e Victor Carrion de Britto Velho (matrícula 9.515.448-5), como Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=294"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-06"
 ementa: "I - designar, para proceder a INQUÉRITO na ARARANGUAENSE ADMINISTRADORA DE CONSÓRCIOS S/C LTDA., em liquidação extrajudicial (CNPJ 81.545.550/0001-98), situada em Criciúma (SC), COMISSÃO composta por Luis Fernando Trasel (matrícula 6.365.475-X), na função de Presidente, Leandro Mattei (matrícula 6.172.750-4), na função de Relator, e Victor Carrion de Britto Velho (matrícula 9.515.448-5), como Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=294"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000294
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5279"
+id: "bcb:resolucao-cmn:5279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5279"
 titulo: "Resolução CMN N° 5.279"
-data_publicacao: "2026-01-22"
+data: "2026-01-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera os Anexos I e II da Resolução nº 4.222, de 23 de maio de 2013, que tratam, respectivamente, do Estatuto e do Regulamento do Fundo Garantidor de Créditos – FGC, para introduzir aperfeiçoamentos na governança do FGC e na proteção aos depositantes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-22"
 ementa: "Altera os Anexos I e II da Resolução nº 4.222, de 23 de maio de 2013, que tratam, respectivamente, do Estatuto e do Regulamento do Fundo Garantidor de Créditos – FGC, para introduzir aperfeiçoamentos na governança do FGC e na proteção aos depositantes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.279
 

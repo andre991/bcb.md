@@ -1,15 +1,20 @@
 ---
-id: "circular-421"
+id: "bcb:circular:421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "421"
 titulo: "Circular Nº 421"
-data_publicacao: "1979-02-23"
+data: "1979-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "ADMINISTRACAO DO MECIR - ALTERACAO DAS CARACTERISTICAS DA CEDULA DE CR$10,00 (DEZ CRUZEIROS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-02-23"
 ementa: "ADMINISTRACAO DO MECIR - ALTERACAO DAS CARACTERISTICAS DA CEDULA DE CR$10,00 (DEZ CRUZEIROS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 421
 

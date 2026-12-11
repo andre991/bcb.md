@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17169"
+id: "bcb:comunicado:17169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17169"
 titulo: "COMUNICADO N. 017169"
-data_publicacao: "2008-07-25"
+data: "2008-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Itaú S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Itaú S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017169
 

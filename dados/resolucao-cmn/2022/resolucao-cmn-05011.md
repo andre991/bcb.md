@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5011"
+id: "bcb:resolucao-cmn:5011"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5011"
 titulo: "Resolução CMN N° 5.011"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 3.844, de 23 de março de 2010, que dispõe sobre o capital estrangeiro no País e seu registro no Banco Central do Brasil, e dá outras providências, para possibilitar a alteração, no Registro de Operações Financeiras do Sistema Registro Declaratório Eletrônico (RDE-ROF), de informação referente a taxa de juros quando o indexador deixar de ser publicado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5011"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Altera a Resolução nº 3.844, de 23 de março de 2010, que dispõe sobre o capital estrangeiro no País e seu registro no Banco Central do Brasil, e dá outras providências, para possibilitar a alteração, no Registro de Operações Financeiras do Sistema Registro Declaratório Eletrônico (RDE-ROF), de informação referente a taxa de juros quando o indexador deixar de ser publicado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5011"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.011
 

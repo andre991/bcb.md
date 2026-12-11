@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3869"
+id: "bcb:carta-circular:3869"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3869"
 titulo: "Carta Circular N° 3.869"
-data_publicacao: "2018-03-19"
+data: "2018-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida os procedimentos a serem observados na remessa de informações ao Sistema de Informações de Créditos (SCR), de que trata a Circular nº 3.870, de 19 de dezembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3869"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-19"
 ementa: "Altera e consolida os procedimentos a serem observados na remessa de informações ao Sistema de Informações de Créditos (SCR), de que trata a Circular nº 3.870, de 19 de dezembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3869"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.869
 

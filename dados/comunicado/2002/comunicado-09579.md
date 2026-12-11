@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9579"
+id: "bcb:comunicado:9579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9579"
 titulo: "COMUNICADO N. 009579"
-data_publicacao: "2002-06-05"
+data: "2002-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-05"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009579
 

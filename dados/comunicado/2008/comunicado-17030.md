@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17030"
+id: "bcb:comunicado:17030"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17030"
 titulo: "COMUNICADO N. 017030"
-data_publicacao: "2008-06-20"
+data: "2008-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17030"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-20"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração de Administradora de Consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17030"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017030
 

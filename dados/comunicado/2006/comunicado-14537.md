@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14537"
+id: "bcb:comunicado:14537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14537"
 titulo: "COMUNICADO N. 014537"
-data_publicacao: "2006-05-26"
+data: "2006-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 25 de maio de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-26"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 25 de maio de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014537
 

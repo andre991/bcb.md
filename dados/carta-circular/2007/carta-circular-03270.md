@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3270"
+id: "bcb:carta-circular:3270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3270"
 titulo: "Carta Circular Nº 3.270"
-data_publicacao: "2007-03-16"
+data: "2007-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Manual do Declarante de Capitais Brasileiros no Exterior Data-Base 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-16"
 ementa: "Divulga o Manual do Declarante de Capitais Brasileiros no Exterior Data-Base 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.270
 

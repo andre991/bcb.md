@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-125"
+id: "bcb:instrucao-normativa-bcb:125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "125"
 titulo: "Instrução Normativa BCB N° 125"
-data_publicacao: "2021-07-21"
+data: "2021-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os procedimentos para a remessa ao Banco Central do Brasil de informações relativas a ingressos de moeda estrangeira com valores em reais preestabelecidos no exterior e operações de compra e venda de moeda estrangeira, de que tratam os artigos 32-A e 63 da Circular nº 3.691, de 16 de dezembro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-21"
 ementa: "Consolida os procedimentos para a remessa ao Banco Central do Brasil de informações relativas a ingressos de moeda estrangeira com valores em reais preestabelecidos no exterior e operações de compra e venda de moeda estrangeira, de que tratam os artigos 32-A e 63 da Circular nº 3.691, de 16 de dezembro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 125
 

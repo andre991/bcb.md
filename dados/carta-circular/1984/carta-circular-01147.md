@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1147"
+id: "bcb:carta-circular:1147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1147"
 titulo: "Carta Circular Nº 1.147"
-data_publicacao: "1984-12-17"
+data: "1984-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA O VALOR MAXIMO DE CUSTEIO (VMC) PARA A AMAZONIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-17"
 ementa: "FIXA O VALOR MAXIMO DE CUSTEIO (VMC) PARA A AMAZONIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.147
 

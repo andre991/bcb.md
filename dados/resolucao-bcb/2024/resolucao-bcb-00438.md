@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-438"
+id: "bcb:resolucao-bcb:438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "438"
 titulo: "Resolução BCB N° 438"
-data_publicacao: "2024-11-28"
+data: "2024-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 229, de 12 de maio de 2022, que estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco – RWA referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada – RWACPAD."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-28"
 ementa: "Altera a Resolução BCB nº 229, de 12 de maio de 2022, que estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco – RWA referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada – RWACPAD."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 438
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-758"
+id: "bcb:circular:758"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "758"
 titulo: "Circular Nº 758"
-data_publicacao: "1983-01-19"
+data: "1983-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "CERTIFICADOS DE DEPOSITOS BANCARIOS (CDB) - RECIBOS DE DEPOSITOS BANCARIOS (RDB) - RENOVACAO DOS TITULOS EMITIDOS PELOS BANCOS ESTADUAIS A PARTIR DE AGOSTO DE 1982. SUA AQUISICAO PELOS BANCOS COMERCIAIS E DE DESENVOLVIMENTO, ESTADUAIS E PRIVADOS - MEDIANTE LIBERACAO PARCIAL DOS RECOLHIMENTOS COMPULSORIOS REGULAMENTACAO DA RESOLUCAO 797, DE 11/01/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=758"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-19"
 ementa: "CERTIFICADOS DE DEPOSITOS BANCARIOS (CDB) - RECIBOS DE DEPOSITOS BANCARIOS (RDB) - RENOVACAO DOS TITULOS EMITIDOS PELOS BANCOS ESTADUAIS A PARTIR DE AGOSTO DE 1982. SUA AQUISICAO PELOS BANCOS COMERCIAIS E DE DESENVOLVIMENTO, ESTADUAIS E PRIVADOS - MEDIANTE LIBERACAO PARCIAL DOS RECOLHIMENTOS COMPULSORIOS REGULAMENTACAO DA RESOLUCAO 797, DE 11/01/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=758"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 758
 

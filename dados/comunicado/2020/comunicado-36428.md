@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36428"
+id: "bcb:comunicado:36428"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36428"
 titulo: "Comunicado N° 36.428"
-data_publicacao: "2020-11-23"
+data: "2020-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 04/01/2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36428"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-23"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 04/01/2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36428"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.428
 

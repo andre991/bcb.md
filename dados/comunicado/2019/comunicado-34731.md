@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34731"
+id: "bcb:comunicado:34731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34731"
 titulo: "Comunicado N° 34.731"
-data_publicacao: "2019-11-22"
+data: "2019-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-22"
 ementa: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.731
 

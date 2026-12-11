@@ -1,15 +1,20 @@
 ---
-id: "circular-3222"
+id: "bcb:circular:3222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3222"
 titulo: "Circular Nº 3.222"
-data_publicacao: "2004-02-05"
+data: "2004-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulos contábeis no Cosif, define fatores de ponderação e esclarece acerca do registro de operações compromissadas com cláusula de livre movimentação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-05"
 ementa: "Cria títulos e subtítulos contábeis no Cosif, define fatores de ponderação e esclarece acerca do registro de operações compromissadas com cláusula de livre movimentação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.222
 

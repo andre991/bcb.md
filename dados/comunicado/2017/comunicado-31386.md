@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31386"
+id: "bcb:comunicado:31386"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31386"
 titulo: "Comunicado N° 31.386"
-data_publicacao: "2017-11-20"
+data: "2017-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31386"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-20"
 ementa: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31386"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.386
 

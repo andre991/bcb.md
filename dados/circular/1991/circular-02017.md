@@ -1,15 +1,20 @@
 ---
-id: "circular-2017"
+id: "bcb:circular:2017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2017"
 titulo: "Circular Nº 2.017"
-data_publicacao: "1991-08-15"
+data: "1991-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS COMPLEMENTARES PARA O CONTINGENCIAMENTO DE CRÉDITO E RESTRINGE A NEGOCIAÇÃO DE CRÉDITOS ENVOLVENDO OPERAÇÕES CONTINGENCIADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-15"
 ementa: "ESTABELECE NORMAS COMPLEMENTARES PARA O CONTINGENCIAMENTO DE CRÉDITO E RESTRINGE A NEGOCIAÇÃO DE CRÉDITOS ENVOLVENDO OPERAÇÕES CONTINGENCIADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.017
 

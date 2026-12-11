@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45784"
+id: "bcb:comunicado:45784"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45784"
 titulo: "Comunicado N° 45.784"
-data_publicacao: "2026-08-19"
+data: "2026-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Oppens Sociedade de Empréstimo entre Pessoas S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45784"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-19"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Oppens Sociedade de Empréstimo entre Pessoas S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45784"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.784
 

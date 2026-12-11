@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-260"
+id: "bcb:resolucao-bcb:260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "260"
 titulo: "Resolução BCB N° 260"
-data_publicacao: "2022-11-22"
+data: "2022-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os sistemas de controles internos das administradoras de consórcio, das instituições de pagamento, das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários e das sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-22"
 ementa: "Dispõe sobre os sistemas de controles internos das administradoras de consórcio, das instituições de pagamento, das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários e das sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 260
 

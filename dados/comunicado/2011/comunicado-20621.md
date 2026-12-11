@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20621"
+id: "bcb:comunicado:20621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20621"
 titulo: "COMUNICADO N. 020621"
-data_publicacao: "2011-02-17"
+data: "2011-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Tevecar Administração Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-17"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Tevecar Administração Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020621
 

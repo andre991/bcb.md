@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2137"
+id: "bcb:resolucao:2137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2137"
 titulo: "Resolução Nº 2.137"
-data_publicacao: "1994-12-29"
+data: "1994-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os Valores Básicos de Custeio (VBC) para financiamento de lavouras da Região Nordeste e Estados de Roraima e Pará - Safra 1995."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-29"
 ementa: "Divulga os Valores Básicos de Custeio (VBC) para financiamento de lavouras da Região Nordeste e Estados de Roraima e Pará - Safra 1995."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.137
 

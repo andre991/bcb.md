@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31762"
+id: "bcb:comunicado:31762"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31762"
 titulo: "Comunicado N° 31.762"
-data_publicacao: "2018-03-13"
+data: "2018-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 10, 11 e 12 de março de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31762"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-13"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 10, 11 e 12 de março de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31762"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.762
 

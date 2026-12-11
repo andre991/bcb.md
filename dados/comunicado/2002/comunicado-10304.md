@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10304"
+id: "bcb:comunicado:10304"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10304"
 titulo: "COMUNICADO N. 010304"
-data_publicacao: "2002-10-21"
+data: "2002-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente a suspensão de gravame de indisponibilidade de bens de controlador e/ou ex-administrador da Marcas Reunidas Administradora de Consórcios S/C Ltda. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10304"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-21"
 ementa: "Transmite às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente a suspensão de gravame de indisponibilidade de bens de controlador e/ou ex-administrador da Marcas Reunidas Administradora de Consórcios S/C Ltda. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10304"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010304
 

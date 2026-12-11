@@ -1,15 +1,20 @@
 ---
-id: "circular-1798"
+id: "bcb:circular:1798"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1798"
 titulo: "Circular Nº 1.798"
-data_publicacao: "1990-08-15"
+data: "1990-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE O FINANCIAMENTO DE CUSTEIO E COMERCIALIZAÇÃO DE CAFÉ - SAFRA 1990/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1798"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-15"
 ementa: "DISPÕE SOBRE O FINANCIAMENTO DE CUSTEIO E COMERCIALIZAÇÃO DE CAFÉ - SAFRA 1990/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1798"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.798
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1626"
+id: "bcb:resolucao:1626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1626"
 titulo: "Resolução Nº 1.626"
-data_publicacao: "1989-08-10"
+data: "1989-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL E AGROINDUSTRIAL - APLICACAO DE RECURSOS ORIUNDOS DO ACORDO DE EMPRESTIMO 2960-BR E 2971-BR, JUNTO AO BANCO MUNDIAL. INSTITUICAO DO PROGRAMA NACIONAL DE DESENVOLVIMENTO AGROINDUSTRIAL (PNDA) E DO PROGRAMA NACIONAL DE DESENVOLVIMENTO RURAL (PNDR). REGULAMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-10"
 ementa: "CREDITO RURAL E AGROINDUSTRIAL - APLICACAO DE RECURSOS ORIUNDOS DO ACORDO DE EMPRESTIMO 2960-BR E 2971-BR, JUNTO AO BANCO MUNDIAL. INSTITUICAO DO PROGRAMA NACIONAL DE DESENVOLVIMENTO AGROINDUSTRIAL (PNDA) E DO PROGRAMA NACIONAL DE DESENVOLVIMENTO RURAL (PNDR). REGULAMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.626
 

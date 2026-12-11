@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22470"
+id: "bcb:comunicado:22470"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22470"
 titulo: "Comunicado Nº 22.470"
-data_publicacao: "2012-05-15"
+data: "2012-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Unicred Vale do Jaguaribe - Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde e de Pequenos Empresários, Microempresários e Microempreendedores da Região do Vale do Jaguaribe Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22470"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Unicred Vale do Jaguaribe - Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde e de Pequenos Empresários, Microempresários e Microempreendedores da Região do Vale do Jaguaribe Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22470"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.470
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4363"
+id: "bcb:resolucao:4363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4363"
 titulo: "Resolução Nº 4.363"
-data_publicacao: "2014-08-28"
+data: "2014-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas de custeio no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-28"
 ementa: "Dispõe sobre ajustes nas normas de custeio no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.363
 

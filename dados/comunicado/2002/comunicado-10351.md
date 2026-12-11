@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10351"
+id: "bcb:comunicado:10351"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10351"
 titulo: "COMUNICADO N. 010351"
-data_publicacao: "2002-10-31"
+data: "2002-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Sisbacen - Ressarcimento - Tráfego de arquivos da nova Central de Risco de Crédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10351"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-31"
 ementa: "Sisbacen - Ressarcimento - Tráfego de arquivos da nova Central de Risco de Crédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10351"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010351
 

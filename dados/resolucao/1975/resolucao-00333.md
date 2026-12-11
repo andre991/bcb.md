@@ -1,15 +1,20 @@
 ---
-id: "resolucao-333"
+id: "bcb:resolucao:333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "333"
 titulo: "Resolução Nº 333"
-data_publicacao: "1975-07-24"
+data: "1975-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 331/1975 que baixa normas sobre recolhimento restituível a ser recolhido ao Banco Central do Brasil como condição para que seja emitida a guia de importação, pela Cacex."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-07-24"
 ementa: "Altera a Resolução nº 331/1975 que baixa normas sobre recolhimento restituível a ser recolhido ao Banco Central do Brasil como condição para que seja emitida a guia de importação, pela Cacex."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 333
 

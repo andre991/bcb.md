@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2720"
+id: "bcb:comunicado:2720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2720"
 titulo: "COMUNICADO N. 002720"
-data_publicacao: "1992-02-19"
+data: "1992-02-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002720
 

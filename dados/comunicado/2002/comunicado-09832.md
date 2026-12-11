@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9832"
+id: "bcb:comunicado:9832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9832"
 titulo: "COMUNICADO N. 009832"
-data_publicacao: "2002-08-01"
+data: "2002-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Administradora de Consórcio Albuquerque S/C Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-01"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Administradora de Consórcio Albuquerque S/C Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens do controlador e ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009832
 

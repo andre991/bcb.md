@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2443"
+id: "bcb:resolucao:2443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2443"
 titulo: "Resolução Nº 2.443"
-data_publicacao: "1997-11-14"
+data: "1997-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Limita as operações de Antecipação da Receita Orçamentária (ARO) aos saldos que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-14"
 ementa: "Limita as operações de Antecipação da Receita Orçamentária (ARO) aos saldos que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.443
 

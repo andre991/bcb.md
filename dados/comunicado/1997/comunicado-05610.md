@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5610"
+id: "bcb:comunicado:5610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5610"
 titulo: "COMUNICADO N. 005610"
-data_publicacao: "1997-04-24"
+data: "1997-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 23 de abril de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-24"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 23 de abril de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005610
 

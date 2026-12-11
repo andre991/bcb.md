@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4025"
+id: "bcb:comunicado:4025"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4025"
 titulo: "COMUNICADO N. 004025"
-data_publicacao: "1994-07-06"
+data: "1994-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o calculo da media dos saldos de que trata a Circular n. 2.440, de 30.06.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4025"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-06"
 ementa: "Esclarece sobre o calculo da media dos saldos de que trata a Circular n. 2.440, de 30.06.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4025"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004025
 

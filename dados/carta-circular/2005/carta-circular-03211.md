@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3211"
+id: "bcb:carta-circular:3211"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3211"
 titulo: "Carta Circular Nº 3.211"
-data_publicacao: "2005-09-23"
+data: "2005-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca das condições para a designação de diretor responsável pelo Sistema RDR, no caso das administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3211"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-23"
 ementa: "Esclarece acerca das condições para a designação de diretor responsável pelo Sistema RDR, no caso das administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3211"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.211
 

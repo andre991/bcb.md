@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15966"
+id: "bcb:comunicado:15966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15966"
 titulo: "COMUNICADO N. 015966"
-data_publicacao: "2007-08-06"
+data: "2007-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Metropolitana Paraguaçu Administradora de Consórcios S/C"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-06"
 ementa: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Metropolitana Paraguaçu Administradora de Consórcios S/C"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015966
 

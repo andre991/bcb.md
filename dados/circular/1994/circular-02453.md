@@ -1,15 +1,20 @@
 ---
-id: "circular-2453"
+id: "bcb:circular:2453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2453"
 titulo: "Circular Nº 2.453"
-data_publicacao: "1994-07-27"
+data: "1994-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA PRAZOS DE TROCA DE CÉDULAS E MOEDAS DE CRUZEIROS REAIS POR CÉDULAS E MOEDAS DE REAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-27"
 ementa: "ALTERA PRAZOS DE TROCA DE CÉDULAS E MOEDAS DE CRUZEIROS REAIS POR CÉDULAS E MOEDAS DE REAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.453
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1113"
+id: "bcb:resolucao:1113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1113"
 titulo: "Resolução Nº 1.113"
-data_publicacao: "1986-03-19"
+data: "1986-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO - SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO (SCFI) - OPERACOES ATIVAS - REDUCAO PARA 60 DIAS DO PRAZO MINIMO DOS BANCOS DE INVESTIMENTO E PARA AS OPERACOES DE FINANCIAMENTO DE CAPITAL DE GIRO POR PARTE DAS SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO, RESPEITADO O LIMITE DE QUE TRATA A ALINEA \"B\" DO ITEM I DA RESOLUCAO 1092, DE 20/02/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-03-19"
 ementa: "BANCOS DE INVESTIMENTO - SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO (SCFI) - OPERACOES ATIVAS - REDUCAO PARA 60 DIAS DO PRAZO MINIMO DOS BANCOS DE INVESTIMENTO E PARA AS OPERACOES DE FINANCIAMENTO DE CAPITAL DE GIRO POR PARTE DAS SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO, RESPEITADO O LIMITE DE QUE TRATA A ALINEA \"B\" DO ITEM I DA RESOLUCAO 1092, DE 20/02/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.113
 

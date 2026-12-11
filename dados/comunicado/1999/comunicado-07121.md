@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7121"
+id: "bcb:comunicado:7121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7121"
 titulo: "COMUNICADO N. 007121"
-data_publicacao: "1999-12-06"
+data: "1999-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Notas do Banco Central do Brasil - Serie Espe- cial (NBCE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-06"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Notas do Banco Central do Brasil - Serie Espe- cial (NBCE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007121
 

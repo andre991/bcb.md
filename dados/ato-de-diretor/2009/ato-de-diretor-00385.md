@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-385"
+id: "bcb:ato-de-diretor:385"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "385"
 titulo: "ATO-DE-DIRETOR N. 000385"
-data_publicacao: "2009-05-12"
+data: "2009-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO nas empresas AGENTE BR SOCIEDADE CORRETORA DE CÂMBIO LTDA. (CNPJ 66.595.083/0001-17) e na AGENTE ASSESSORIA E PLANEJAMENTO EM CÂMBIO, COMÉRCIO EXTERIOR, FINANÇAS E COMUNICAÇÕES LTDA. (CNPJ 59.485.151/0001-20), ambas em liquidação extrajudicial e com sede em São Paulo (SP), COMISSÃO composta por Cezar Luiz Barrozo de Faria (matrícula 2.005.501-3), na função de Presidente; Sérgio Ricardo Macedo (matrícula 9.096.386-5), na função de Relator; e Maria Aparecida Pereira (matrícula 6.828.824- 7), na função de Secretária, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=385"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-12"
 ementa: "I - designar, para proceder a INQUÉRITO nas empresas AGENTE BR SOCIEDADE CORRETORA DE CÂMBIO LTDA. (CNPJ 66.595.083/0001-17) e na AGENTE ASSESSORIA E PLANEJAMENTO EM CÂMBIO, COMÉRCIO EXTERIOR, FINANÇAS E COMUNICAÇÕES LTDA. (CNPJ 59.485.151/0001-20), ambas em liquidação extrajudicial e com sede em São Paulo (SP), COMISSÃO composta por Cezar Luiz Barrozo de Faria (matrícula 2.005.501-3), na função de Presidente; Sérgio Ricardo Macedo (matrícula 9.096.386-5), na função de Relator; e Maria Aparecida Pereira (matrícula 6.828.824- 7), na função de Secretária, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=385"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000385
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3783"
+id: "bcb:comunicado:3783"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3783"
 titulo: "COMUNICADO N. 003783"
-data_publicacao: "1994-03-21"
+data: "1994-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica restricoes cambiais impostas a Republica Arabe da Libia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3783"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-21"
 ementa: "Comunica restricoes cambiais impostas a Republica Arabe da Libia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3783"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003783
 

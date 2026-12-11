@@ -1,15 +1,20 @@
 ---
-id: "resolucao-990"
+id: "bcb:resolucao:990"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "990"
 titulo: "Resolução Nº 990"
-data_publicacao: "1984-12-13"
+data: "1984-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "PROPOSTA DE REVOGACAO DOS PROGRAMAS DE FOMENTO COM RECURSOS DOS RECOLHIMENTOS COMPULSORIOS INSTITUIDOS PELA RESOLUCAO 356 (APLICACAO EM CREDITO EDUCATIVO) E PELA RESOLUCAO 796 (SUBSCRICAO DE DEBENTURES DE EMPRESAS ALTAMENTE ENDIVIDADAS) - ESTABELECE QUE OS BANCOS COMERCIAIS DEVERAO RECOMPOR EM MOEDA SUAS EXIGIBILIDADES DE RECOLHIMENTO COMPULSORIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=990"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-13"
 ementa: "PROPOSTA DE REVOGACAO DOS PROGRAMAS DE FOMENTO COM RECURSOS DOS RECOLHIMENTOS COMPULSORIOS INSTITUIDOS PELA RESOLUCAO 356 (APLICACAO EM CREDITO EDUCATIVO) E PELA RESOLUCAO 796 (SUBSCRICAO DE DEBENTURES DE EMPRESAS ALTAMENTE ENDIVIDADAS) - ESTABELECE QUE OS BANCOS COMERCIAIS DEVERAO RECOMPOR EM MOEDA SUAS EXIGIBILIDADES DE RECOLHIMENTO COMPULSORIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=990"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 990
 

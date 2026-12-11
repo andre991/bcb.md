@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3038"
+id: "bcb:resolucao:3038"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3038"
 titulo: "Resolução Nº 3.038"
-data_publicacao: "2002-10-30"
+data: "2002-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as condições gerais de alienação das ações de propriedade da União, de emissão do Banco do Estado de Santa Catarina S.A. e da BESC S.A. Crédito Imobiliário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3038"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-30"
 ementa: "Estabelece as condições gerais de alienação das ações de propriedade da União, de emissão do Banco do Estado de Santa Catarina S.A. e da BESC S.A. Crédito Imobiliário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3038"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.038
 

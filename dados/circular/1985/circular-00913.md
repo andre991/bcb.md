@@ -1,15 +1,20 @@
 ---
-id: "circular-913"
+id: "bcb:circular:913"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "913"
 titulo: "Circular Nº 913"
-data_publicacao: "1985-01-31"
+data: "1985-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa, para as destilarias autônomas, normas sobre capitalizações de correção monetária nos financiamentos do PROÁLCOOL, na forma e nas condições que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=913"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-01-31"
 ementa: "Baixa, para as destilarias autônomas, normas sobre capitalizações de correção monetária nos financiamentos do PROÁLCOOL, na forma e nas condições que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=913"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 913
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3317"
+id: "bcb:resolucao:3317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3317"
 titulo: "Resolução Nº 3.317"
-data_publicacao: "2005-09-26"
+data: "2005-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições do Programa de Garantia da Atividade Agropecuária (Proagro) referentes ao enquadramento de custeio de lavouras formadas com cultivar local, tradicional ou crioula ou grãos de soja transgênica - safra 2005/2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-26"
 ementa: "Altera condições do Programa de Garantia da Atividade Agropecuária (Proagro) referentes ao enquadramento de custeio de lavouras formadas com cultivar local, tradicional ou crioula ou grãos de soja transgênica - safra 2005/2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.317
 

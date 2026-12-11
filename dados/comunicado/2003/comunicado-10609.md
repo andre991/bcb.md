@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10609"
+id: "bcb:comunicado:10609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10609"
 titulo: "COMUNICADO N. 010609"
-data_publicacao: "2003-01-09"
+data: "2003-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Société Générale Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Société Générale Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010609
 

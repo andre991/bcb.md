@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17048"
+id: "bcb:comunicado:17048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17048"
 titulo: "COMUNICADO N. 017048"
-data_publicacao: "2008-06-26"
+data: "2008-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de nova versão do Dicionário de Domínios e da relação de mensagens associadas às grades de horários do Sistema de Pagamentos Brasileiro - SPB."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-26"
 ementa: "Comunica a publicação de nova versão do Dicionário de Domínios e da relação de mensagens associadas às grades de horários do Sistema de Pagamentos Brasileiro - SPB."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017048
 

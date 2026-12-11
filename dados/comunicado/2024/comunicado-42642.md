@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42642"
+id: "bcb:comunicado:42642"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42642"
 titulo: "Comunicado N° 42.642"
-data_publicacao: "2024-12-31"
+data: "2024-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o primeiro trimestre de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42642"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-31"
 ementa: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o primeiro trimestre de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42642"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.642
 

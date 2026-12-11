@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40944"
+id: "bcb:comunicado:40944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40944"
 titulo: "Comunicado N° 40.944"
-data_publicacao: "2023-11-24"
+data: "2023-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da SAGITUR Corretora de Câmbio S.A., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-24"
 ementa: "Comunica a decretação da liquidação extrajudicial da SAGITUR Corretora de Câmbio S.A., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.944
 

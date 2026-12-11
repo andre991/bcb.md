@@ -1,15 +1,20 @@
 ---
-id: "circular-3284"
+id: "bcb:circular:3284"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3284"
 titulo: "Circular Nº 3.284"
-data_publicacao: "2005-05-06"
+data: "2005-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposição regulamentar relativa ao modelo padrão do cheque."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3284"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-06"
 ementa: "Altera disposição regulamentar relativa ao modelo padrão do cheque."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3284"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.284
 

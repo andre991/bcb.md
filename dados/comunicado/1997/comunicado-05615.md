@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5615"
+id: "bcb:comunicado:5615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5615"
 titulo: "COMUNICADO N. 005615"
-data_publicacao: "1997-04-30"
+data: "1997-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 29 de abril de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-30"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 29 de abril de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005615
 

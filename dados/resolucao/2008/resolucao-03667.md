@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3667"
+id: "bcb:resolucao:3667"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3667"
 titulo: "Resolução Nº 3.667"
-data_publicacao: "2008-12-17"
+data: "2008-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Acrescenta parágrafo único ao art. 13 da Resolução nº 2.238, de 31 de janeiro de 1996, que dispõe sobre condições e procedimentos a serem observados na formalização das operações de alongamento de dívidas originárias de crédito rural, de que trata a Lei nº 9.138, de 29 de novembro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3667"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-17"
 ementa: "Acrescenta parágrafo único ao art. 13 da Resolução nº 2.238, de 31 de janeiro de 1996, que dispõe sobre condições e procedimentos a serem observados na formalização das operações de alongamento de dívidas originárias de crédito rural, de que trata a Lei nº 9.138, de 29 de novembro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3667"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.667
 

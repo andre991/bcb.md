@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4252"
+id: "bcb:resolucao:4252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4252"
 titulo: "Resolução Nº 4.252"
-data_publicacao: "2013-07-16"
+data: "2013-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções ns. 4.211 e 4.212, de 18 de abril de 2013, que tratam da renegociação de operações de crédito rural de custeio e investimento de agricultores familiares e produtores rurais que tiveram prejuízos em decorrência da estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-16"
 ementa: "Altera as Resoluções ns. 4.211 e 4.212, de 18 de abril de 2013, que tratam da renegociação de operações de crédito rural de custeio e investimento de agricultores familiares e produtores rurais que tiveram prejuízos em decorrência da estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.252
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11092"
+id: "bcb:comunicado:11092"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11092"
 titulo: "COMUNICADO N. 011092"
-data_publicacao: "2003-05-30"
+data: "2003-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Banrisul S.A. - Corretora de Valores Mobiliários e Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11092"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-30"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Banrisul S.A. - Corretora de Valores Mobiliários e Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11092"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011092
 

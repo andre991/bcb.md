@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24947"
+id: "bcb:comunicado:24947"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24947"
 titulo: "Comunicado Nº 24.947"
-data_publicacao: "2013-12-09"
+data: "2013-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural, de Pequenos Empresários, Microempresários e Microempreendedores de Esmeraldas Ltda. - SICOOB CREDIESMERALDAS, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24947"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-09"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural, de Pequenos Empresários, Microempresários e Microempreendedores de Esmeraldas Ltda. - SICOOB CREDIESMERALDAS, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24947"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.947
 

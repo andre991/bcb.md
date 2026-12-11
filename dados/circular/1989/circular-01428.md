@@ -1,15 +1,20 @@
 ---
-id: "circular-1428"
+id: "bcb:circular:1428"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1428"
 titulo: "Circular Nº 1.428"
-data_publicacao: "1989-01-18"
+data: "1989-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "CONVERSAO E ATUALIZACAO MONETARIA DOS SALDOS DAS OPERACOES DE CREDITO RURAL, TENDO EM VISTA A REFORMA MONETARIA - CRUZADO NOVO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1428"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-18"
 ementa: "CONVERSAO E ATUALIZACAO MONETARIA DOS SALDOS DAS OPERACOES DE CREDITO RURAL, TENDO EM VISTA A REFORMA MONETARIA - CRUZADO NOVO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1428"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.428
 

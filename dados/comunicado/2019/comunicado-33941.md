@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33941"
+id: "bcb:comunicado:33941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33941"
 titulo: "Comunicado N° 33.941"
-data_publicacao: "2019-08-02"
+data: "2019-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-02"
 ementa: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.941
 

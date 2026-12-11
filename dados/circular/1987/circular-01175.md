@@ -1,15 +1,20 @@
 ---
-id: "circular-1175"
+id: "bcb:circular:1175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1175"
 titulo: "Circular Nº 1.175"
-data_publicacao: "1987-05-27"
+data: "1987-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "MEIO CIRCULANTE - PROGRAMA DE SUBSTITUICAO DAS CEDULAS E MOEDAS DE \"CRUZEIROS\". PERDA DE PODER LIBERATORIO DAS MOEDAS DE 10, 20 E 50 \"CRUZEIROS\" E DAS MOEDAS E CEDULAS DE 100, 200 E 500 CRUZEIROS\" (DECRETO-LEI 2284, 10/03/1086 E RESOLUCAO 1259, DE 28/01/1987)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-05-27"
 ementa: "MEIO CIRCULANTE - PROGRAMA DE SUBSTITUICAO DAS CEDULAS E MOEDAS DE \"CRUZEIROS\". PERDA DE PODER LIBERATORIO DAS MOEDAS DE 10, 20 E 50 \"CRUZEIROS\" E DAS MOEDAS E CEDULAS DE 100, 200 E 500 CRUZEIROS\" (DECRETO-LEI 2284, 10/03/1086 E RESOLUCAO 1259, DE 28/01/1987)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.175
 

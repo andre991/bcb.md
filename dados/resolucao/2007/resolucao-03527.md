@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3527"
+id: "bcb:resolucao:3527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3527"
 titulo: "Resolução Nº 3.527"
-data_publicacao: "2007-12-26"
+data: "2007-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de Empréstimos do Governo Federal para uva da safra 2007/2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-26"
 ementa: "Dispõe sobre concessão de Empréstimos do Governo Federal para uva da safra 2007/2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.527
 

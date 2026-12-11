@@ -1,15 +1,20 @@
 ---
-id: "circular-3071"
+id: "bcb:circular:3071"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3071"
 titulo: "Circular Nº 3.071"
-data_publicacao: "2001-12-07"
+data: "2001-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece forma, limites e condições de declaração de bens e de valores detidos no exterior por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3071"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-07"
 ementa: "Estabelece forma, limites e condições de declaração de bens e de valores detidos no exterior por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3071"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.071
 

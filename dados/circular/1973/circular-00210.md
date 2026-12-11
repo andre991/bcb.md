@@ -1,15 +1,20 @@
 ---
-id: "circular-210"
+id: "bcb:circular:210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "210"
 titulo: "Circular Nº 210"
-data_publicacao: "1973-07-23"
+data: "1973-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE CONTAS DOS BANCOS DE DESENVOLVIMENTO (CODES) - INSTITUI, PARA OBRIGATORIA ADOCAO, A PARTIR DE 01/07/73, OCODES, QUE SUBSTITUIRA TAMBEM AS NORMAS E MODELOS DE BALANCETES E BALANCOS EM USO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-07-23"
 ementa: "PLANO DE CONTAS DOS BANCOS DE DESENVOLVIMENTO (CODES) - INSTITUI, PARA OBRIGATORIA ADOCAO, A PARTIR DE 01/07/73, OCODES, QUE SUBSTITUIRA TAMBEM AS NORMAS E MODELOS DE BALANCETES E BALANCOS EM USO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 210
 

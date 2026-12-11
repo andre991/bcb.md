@@ -1,15 +1,20 @@
 ---
-id: "circular-2140"
+id: "bcb:circular:2140"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2140"
 titulo: "Circular Nº 2.140"
-data_publicacao: "1992-02-26"
+data: "1992-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Recolhimento compulsório e encaixe obrigatório sobre depósitos judiciais - definição de regras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2140"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-26"
 ementa: "Recolhimento compulsório e encaixe obrigatório sobre depósitos judiciais - definição de regras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2140"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.140
 

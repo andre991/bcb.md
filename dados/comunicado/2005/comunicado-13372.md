@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13372"
+id: "bcb:comunicado:13372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13372"
 titulo: "COMUNICADO N. 013372"
-data_publicacao: "2005-05-19"
+data: "2005-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes na participação do controle societário da Convenção S/A Corretora de Valores e Câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-19"
 ementa: "Divulga Declaração de Propósito de pretendentes na participação do controle societário da Convenção S/A Corretora de Valores e Câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013372
 

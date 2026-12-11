@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13505"
+id: "bcb:comunicado:13505"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13505"
 titulo: "COMUNICADO N. 013505"
-data_publicacao: "2005-07-07"
+data: "2005-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Unyama Consórcio União de Revendedores de Motocicletas Ltda. S/C, a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13505"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-07"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Unyama Consórcio União de Revendedores de Motocicletas Ltda. S/C, a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13505"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013505
 

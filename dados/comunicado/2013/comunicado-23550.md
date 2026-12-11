@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23550"
+id: "bcb:comunicado:23550"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23550"
 titulo: "Comunicado Nº 23.550"
-data_publicacao: "2013-03-04"
+data: "2013-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural de Palmeiras Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23550"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural de Palmeiras Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23550"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.550
 

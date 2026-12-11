@@ -1,15 +1,20 @@
 ---
-id: "circular-414"
+id: "bcb:circular:414"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "414"
 titulo: "Circular Nº 414"
-data_publicacao: "1979-01-24"
+data: "1979-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "FINEX - FUNDO DE FINANCIAMENTO A EXPORTACAO - APLICACAO DE RECURSOS NA EQUALIZACAO DE TAXAS, DE FINANCIAMENTO A EXPORTACAO DE BENS E SERVICOS E DOS DESTINADOS A COBERTURA DE GASTOS LOCAIS, NO EXTERIOR, VINCULADOS A TAIS IMPORTACOES - EXPORTACOES PARA PAGAMENTO A PRAZO SUPERIOR A 180 DIAS - NOVA SISTEMATICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=414"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-01-24"
 ementa: "FINEX - FUNDO DE FINANCIAMENTO A EXPORTACAO - APLICACAO DE RECURSOS NA EQUALIZACAO DE TAXAS, DE FINANCIAMENTO A EXPORTACAO DE BENS E SERVICOS E DOS DESTINADOS A COBERTURA DE GASTOS LOCAIS, NO EXTERIOR, VINCULADOS A TAIS IMPORTACOES - EXPORTACOES PARA PAGAMENTO A PRAZO SUPERIOR A 180 DIAS - NOVA SISTEMATICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=414"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 414
 

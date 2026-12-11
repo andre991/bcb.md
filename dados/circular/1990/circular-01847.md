@@ -1,15 +1,20 @@
 ---
-id: "circular-1847"
+id: "bcb:circular:1847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1847"
 titulo: "Circular Nº 1.847"
-data_publicacao: "1990-11-21"
+data: "1990-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS PARA TRANSFERÊNCIA PARA CRÉDITOS EM LIQUIDAÇÃO E APROPRIAÇÃO CONTÁBIL SOBRE CRÉDITOS DO SETOR PÚBLICO - RESOLUÇÃO Nº 1.748, DE 30.08.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-21"
 ementa: "ESTABELECE CRITÉRIOS PARA TRANSFERÊNCIA PARA CRÉDITOS EM LIQUIDAÇÃO E APROPRIAÇÃO CONTÁBIL SOBRE CRÉDITOS DO SETOR PÚBLICO - RESOLUÇÃO Nº 1.748, DE 30.08.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.847
 

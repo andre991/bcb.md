@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46399"
+id: "bcb:comunicado:46399"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46399"
 titulo: "Comunicado N° 46.399"
-data_publicacao: "2026-11-30"
+data: "2026-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46399"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-30"
 ementa: "Divulga as condições de oferta pública para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46399"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.399
 

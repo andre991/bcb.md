@@ -1,15 +1,20 @@
 ---
-id: "circular-2795"
+id: "bcb:circular:2795"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2795"
 titulo: "Circular Nº 2.795"
-data_publicacao: "1997-12-18"
+data: "1997-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as disposições que regem a autorização e registro das operações de empréstimo externo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2795"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-18"
 ementa: "Altera as disposições que regem a autorização e registro das operações de empréstimo externo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2795"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.795
 

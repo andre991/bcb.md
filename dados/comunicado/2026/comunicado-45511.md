@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45511"
+id: "bcb:comunicado:45511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45511"
 titulo: "Comunicado N° 45.511"
-data_publicacao: "2026-07-07"
+data: "2026-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 4, 5 e 6 de julho de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-07"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 4, 5 e 6 de julho de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.511
 

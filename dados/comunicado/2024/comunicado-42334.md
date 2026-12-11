@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42334"
+id: "bcb:comunicado:42334"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42334"
 titulo: "Comunicado N° 42.334"
-data_publicacao: "2024-10-29"
+data: "2024-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a atualização de certificados digitais do Banco Central do Brasil para uso exclusivo nas mensagerias dos domínios MES e SPB, nos ambientes de homologação e de produção, na Rede do Sistema Financeiro Nacional (RSFN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42334"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-29"
 ementa: "Comunica a atualização de certificados digitais do Banco Central do Brasil para uso exclusivo nas mensagerias dos domínios MES e SPB, nos ambientes de homologação e de produção, na Rede do Sistema Financeiro Nacional (RSFN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42334"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.334
 

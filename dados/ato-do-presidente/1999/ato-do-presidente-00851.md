@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-851"
+id: "bcb:ato-do-presidente:851"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "851"
 titulo: "ATO-PRESI N. 000851"
-data_publicacao: "1999-04-29"
+data: "1999-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado pelo Ato PRESI n. 835, de 30.10.98, publicado no Diario Oficial da Uniao de 04.11.98, na PONTUAL LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 68.271.295/0001-74), com sede em Barueri (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=851"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-29"
 ementa: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado pelo Ato PRESI n. 835, de 30.10.98, publicado no Diario Oficial da Uniao de 04.11.98, na PONTUAL LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 68.271.295/0001-74), com sede em Barueri (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=851"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000851
 

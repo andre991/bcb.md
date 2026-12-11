@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39927"
+id: "bcb:comunicado:39927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39927"
 titulo: "Comunicado N° 39.927"
-data_publicacao: "2023-03-17"
+data: "2023-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) SUL AMÉRICA INVESTIMENTOS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-17"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) SUL AMÉRICA INVESTIMENTOS DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.927
 

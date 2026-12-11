@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19161"
+id: "bcb:comunicado:19161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19161"
 titulo: "COMUNICADO N. 019161"
-data_publicacao: "2009-12-10"
+data: "2009-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa eleitas para cargo de órgão estatutário sociedade autorizada a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-10"
 ementa: "Divulga nome aprovado de pessoa eleitas para cargo de órgão estatutário sociedade autorizada a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019161
 

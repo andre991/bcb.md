@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3457"
+id: "bcb:carta-circular:3457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3457"
 titulo: "Carta Circular Nº 3.457"
-data_publicacao: "2010-07-01"
+data: "2010-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o DOCUMENTO 24-1 do MCR - Transferência dos recursos das exigibilidades do crédito rural - Recursos Obrigatórios (MCR 6-2) e Poupança Rural (MCR 6-4)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-01"
 ementa: "Altera o DOCUMENTO 24-1 do MCR - Transferência dos recursos das exigibilidades do crédito rural - Recursos Obrigatórios (MCR 6-2) e Poupança Rural (MCR 6-4)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.457
 

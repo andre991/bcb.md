@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4772"
+id: "bcb:resolucao:4772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4772"
 titulo: "Resolução N° 4.772"
-data_publicacao: "2019-12-19"
+data: "2019-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Promove ajustes nas regras para autorização de captação de poupança rural por cooperativas de crédito e disciplina o cumprimento da exigibilidade de aplicação em crédito rural de que trata a Seção 4 do Capítulo 6 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-19"
 ementa: "Promove ajustes nas regras para autorização de captação de poupança rural por cooperativas de crédito e disciplina o cumprimento da exigibilidade de aplicação em crédito rural de que trata a Seção 4 do Capítulo 6 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.772
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-566"
+id: "bcb:ato-de-diretor:566"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "566"
 titulo: "Ato de Diretor N° 566"
-data_publicacao: "2015-09-28"
+data: "2015-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "D.N Administradora de Consórcios Ltda. - Em liquidação extrajudicial - prorrogação do prazo para conclusão do inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=566"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-28"
 ementa: "D.N Administradora de Consórcios Ltda. - Em liquidação extrajudicial - prorrogação do prazo para conclusão do inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=566"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 566
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3627"
+id: "bcb:circular:3627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3627"
 titulo: "Circular Nº 3.627"
-data_publicacao: "2013-02-19"
+data: "2013-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-19"
 ementa: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.627
 

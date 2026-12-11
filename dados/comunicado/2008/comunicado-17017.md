@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17017"
+id: "bcb:comunicado:17017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17017"
 titulo: "COMUNICADO N. 017017"
-data_publicacao: "2008-06-16"
+data: "2008-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento de moedas de cuproníquel em comemoração ao Centenário da Imigração Japonesa no Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-16"
 ementa: "Divulga o lançamento de moedas de cuproníquel em comemoração ao Centenário da Imigração Japonesa no Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017017
 

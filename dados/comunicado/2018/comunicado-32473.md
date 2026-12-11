@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32473"
+id: "bcb:comunicado:32473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32473"
 titulo: "Comunicado N° 32.473"
-data_publicacao: "2018-08-28"
+data: "2018-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 25, 26 e 27 de agosto de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-28"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 25, 26 e 27 de agosto de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.473
 

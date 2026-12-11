@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14296"
+id: "bcb:comunicado:14296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14296"
 titulo: "COMUNICADO N. 014296"
-data_publicacao: "2006-03-21"
+data: "2006-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 18, 19 e 20 de março de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-21"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 18, 19 e 20 de março de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014296
 

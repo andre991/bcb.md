@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14330"
+id: "bcb:comunicado:14330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14330"
 titulo: "COMUNICADO N. 014330"
-data_publicacao: "2006-03-28"
+data: "2006-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Ademilar Administradora de Consórcios S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-28"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Ademilar Administradora de Consórcios S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014330
 

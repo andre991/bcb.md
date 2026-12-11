@@ -1,15 +1,20 @@
 ---
-id: "resolucao-77"
+id: "bcb:resolucao:77"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "77"
 titulo: "Resolução Nº 77"
-data_publicacao: "1967-11-23"
+data: "1967-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTO AO CONSUMIDOR DE PELO MENOS 50% DAS OPERACOES PACTUADAS PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO E DO TIPO MISTO - PROIBICAO DE CLAUSULA DE RETROVENDA ANTECIPADA DOS TITULOS ACEITOS OU EMITIDOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=77"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-11-23"
 ementa: "FINANCIAMENTO AO CONSUMIDOR DE PELO MENOS 50% DAS OPERACOES PACTUADAS PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO E DO TIPO MISTO - PROIBICAO DE CLAUSULA DE RETROVENDA ANTECIPADA DOS TITULOS ACEITOS OU EMITIDOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=77"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 77
 

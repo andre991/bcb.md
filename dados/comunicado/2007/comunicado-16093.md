@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16093"
+id: "bcb:comunicado:16093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16093"
 titulo: "COMUNICADO N. 016093"
-data_publicacao: "2007-09-14"
+data: "2007-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no BANCO PSA FINANCE BRASIL S.A. e no PSA FINANCE ARRENDAMENTO MERCANTIL S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-14"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no BANCO PSA FINANCE BRASIL S.A. e no PSA FINANCE ARRENDAMENTO MERCANTIL S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016093
 

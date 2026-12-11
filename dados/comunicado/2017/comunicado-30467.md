@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30467"
+id: "bcb:comunicado:30467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30467"
 titulo: "Comunicado N° 30.467"
-data_publicacao: "2017-02-23"
+data: "2017-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco J.P. Morgan S.A., da J.P. Morgan Corretora de Câmbio e Valores Mobiliários S.A., e da J.P. Morgan S.A. Distribuidora de Títulos e Valores Mobiliário."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco J.P. Morgan S.A., da J.P. Morgan Corretora de Câmbio e Valores Mobiliários S.A., e da J.P. Morgan S.A. Distribuidora de Títulos e Valores Mobiliário."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.467
 

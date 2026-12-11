@@ -1,15 +1,20 @@
 ---
-id: "circular-734"
+id: "bcb:circular:734"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "734"
 titulo: "Circular Nº 734"
-data_publicacao: "1982-09-29"
+data: "1982-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Catálogo de Documentos (CADOC), tendo em vista a racionalização na forma de coleta, junto às instituições financeiras, e de tratamento de dados e informações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=734"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-09-29"
 ementa: "Institui o Catálogo de Documentos (CADOC), tendo em vista a racionalização na forma de coleta, junto às instituições financeiras, e de tratamento de dados e informações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=734"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 734
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19663"
+id: "bcb:comunicado:19663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19663"
 titulo: "COMUNICADO N. 019663"
-data_publicacao: "2010-05-03"
+data: "2010-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Petra Personal Trader Corretora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-03"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Petra Personal Trader Corretora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019663
 

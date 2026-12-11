@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20755"
+id: "bcb:comunicado:20755"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20755"
 titulo: "COMUNICADO N. 020755"
-data_publicacao: "2011-03-18"
+data: "2011-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados de Bagé - Sicredi Fronteira Sul."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20755"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-18"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados de Bagé - Sicredi Fronteira Sul."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20755"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020755
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1084"
+id: "bcb:ato-do-presidente:1084"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1084"
 titulo: "ATO-PRESI N. 001084"
-data_publicacao: "2004-11-17"
+data: "2004-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato-Presi 918, de 28.3.2001, publicado no Diário Oficial da União de 29.3.01, a HM ADMINISTRADORA DE CONSÓRCIOS S/C LTDA.(CNPJ 75.626.838/0001-94), com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1084"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-17"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato-Presi 918, de 28.3.2001, publicado no Diário Oficial da União de 29.3.01, a HM ADMINISTRADORA DE CONSÓRCIOS S/C LTDA.(CNPJ 75.626.838/0001-94), com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1084"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001084
 

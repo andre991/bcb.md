@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4092"
+id: "bcb:resolucao:4092"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4092"
 titulo: "Resolução Nº 4.092"
-data_publicacao: "2012-05-30"
+data: "2012-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha especial de crédito de custeio para os agricultores familiares enquadrados no Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) afetados pela seca ou estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4092"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-30"
 ementa: "Institui linha especial de crédito de custeio para os agricultores familiares enquadrados no Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) afetados pela seca ou estiagem na área de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4092"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.092
 

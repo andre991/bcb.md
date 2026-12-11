@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8752"
+id: "bcb:comunicado:8752"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8752"
 titulo: "COMUNICADO N. 008752"
-data_publicacao: "2001-08-14"
+data: "2001-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 11, 12 e 13 de agosto de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8752"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-14"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 11, 12 e 13 de agosto de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8752"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008752
 

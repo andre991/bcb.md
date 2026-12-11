@@ -1,15 +1,20 @@
 ---
-id: "circular-2304"
+id: "bcb:circular:2304"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2304"
 titulo: "Circular Nº 2.304"
-data_publicacao: "1993-05-04"
+data: "1993-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "REDEFINE REGRAS PARA O CÁLCULO DA REMUNERAÇÃO DOS DEPÓSITOS COMPULSÓRIOS SOBRE FUNDOS DE APLICAÇÃO FINANCEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2304"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-04"
 ementa: "REDEFINE REGRAS PARA O CÁLCULO DA REMUNERAÇÃO DOS DEPÓSITOS COMPULSÓRIOS SOBRE FUNDOS DE APLICAÇÃO FINANCEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2304"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.304
 

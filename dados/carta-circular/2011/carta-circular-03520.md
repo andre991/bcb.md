@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3520"
+id: "bcb:carta-circular:3520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3520"
 titulo: "Carta Circular Nº 3.520"
-data_publicacao: "2011-08-29"
+data: "2011-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os procedimentos e padrões técnicos para uso de assinatura digital em contratos de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-29"
 ementa: "Altera os procedimentos e padrões técnicos para uso de assinatura digital em contratos de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.520
 

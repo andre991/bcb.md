@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44253"
+id: "bcb:comunicado:44253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44253"
 titulo: "Comunicado N° 44.253"
-data_publicacao: "2025-11-19"
+data: "2025-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos sobre a rejeição de transações de pagamento que tenham como destino contas identificadas com fundada suspeita de envolvimento de fraude estabelecida pelo art. 2º-A da Resolução BCB nº 142, de 23 de setembro de 2021, com redação dada pela Resolução BCB nº 501, de 11 de setembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-19"
 ementa: "Divulga esclarecimentos sobre a rejeição de transações de pagamento que tenham como destino contas identificadas com fundada suspeita de envolvimento de fraude estabelecida pelo art. 2º-A da Resolução BCB nº 142, de 23 de setembro de 2021, com redação dada pela Resolução BCB nº 501, de 11 de setembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.253
 

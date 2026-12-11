@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3657"
+id: "bcb:comunicado:3657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3657"
 titulo: "COMUNICADO N. 003657"
-data_publicacao: "1993-12-30"
+data: "1993-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o impedimento para a pratica de operacoes de credito rural e agroin- dustrial, na forma do MCR 1-6-7-A e MCA 1-4-10-A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-30"
 ementa: "Comunica o impedimento para a pratica de operacoes de credito rural e agroin- dustrial, na forma do MCR 1-6-7-A e MCA 1-4-10-A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003657
 

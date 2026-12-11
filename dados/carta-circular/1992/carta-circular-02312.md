@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2312"
+id: "bcb:carta-circular:2312"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2312"
 titulo: "Carta Circular Nº 2.312"
-data_publicacao: "1992-09-01"
+data: "1992-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE A RESPEITO DA NAO APLICABILIDADE DO DISPOSTO NO ART. 4. DA CIRCULAR N. 1.978, DE 26.11.91, AS OPERACOES DE CREDITO ROTATIVO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2312"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-01"
 ementa: "ESCLARECE A RESPEITO DA NAO APLICABILIDADE DO DISPOSTO NO ART. 4. DA CIRCULAR N. 1.978, DE 26.11.91, AS OPERACOES DE CREDITO ROTATIVO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2312"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.312
 

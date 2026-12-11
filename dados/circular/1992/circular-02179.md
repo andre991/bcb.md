@@ -1,15 +1,20 @@
 ---
-id: "circular-2179"
+id: "bcb:circular:2179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2179"
 titulo: "Circular Nº 2.179"
-data_publicacao: "1992-05-21"
+data: "1992-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CONDIÇÕES PARA REGISTRO DE CAPITAIS ESTRANGEIROS APLICADOS SOB A FORMA DE \"DEPOSITARY RECEIPTS\" REGULAMENTO ANEXO V À RESOLUÇÃO Nº 1.289, DE 20.03.87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-21"
 ementa: "ESTABELECE CONDIÇÕES PARA REGISTRO DE CAPITAIS ESTRANGEIROS APLICADOS SOB A FORMA DE \"DEPOSITARY RECEIPTS\" REGULAMENTO ANEXO V À RESOLUÇÃO Nº 1.289, DE 20.03.87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.179
 

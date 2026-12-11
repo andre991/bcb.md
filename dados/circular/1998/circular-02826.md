@@ -1,15 +1,20 @@
 ---
-id: "circular-2826"
+id: "bcb:circular:2826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2826"
 titulo: "Circular Nº 2.826"
-data_publicacao: "1998-06-29"
+data: "1998-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o disposto na Resolução nº 2.515, de 29.06.98, quanto aos critérios para credenciamento e autorização de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos Municípios, de suas autarquias, fundações e empresas, inclusive suas coligadas, controladas, afiliadas e subsidiárias, e das autarquias, fundações e empresas não- financeiras da União, inclusive suas coligadas, controladas, afiliadas e subsidiárias, sem garantia da União, e da nova redação ao art. 4º da Circular nº 2.384, de 26.11.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-29"
 ementa: "Regulamenta o disposto na Resolução nº 2.515, de 29.06.98, quanto aos critérios para credenciamento e autorização de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos Municípios, de suas autarquias, fundações e empresas, inclusive suas coligadas, controladas, afiliadas e subsidiárias, e das autarquias, fundações e empresas não- financeiras da União, inclusive suas coligadas, controladas, afiliadas e subsidiárias, sem garantia da União, e da nova redação ao art. 4º da Circular nº 2.384, de 26.11.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.826
 

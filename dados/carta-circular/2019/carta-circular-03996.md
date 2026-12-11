@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3996"
+id: "bcb:carta-circular:3996"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3996"
 titulo: "Carta Circular N° 3.996"
-data_publicacao: "2019-12-26"
+data: "2019-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga Cartas Circulares referentes aos documentos de código 2041, 2051 e 2071, relativos ao Demonstrativo de Limites Operacionais (DLO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3996"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-26"
 ementa: "Revoga Cartas Circulares referentes aos documentos de código 2041, 2051 e 2071, relativos ao Demonstrativo de Limites Operacionais (DLO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3996"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.996
 

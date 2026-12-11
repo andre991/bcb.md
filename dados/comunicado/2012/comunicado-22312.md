@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22312"
+id: "bcb:comunicado:22312"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22312"
 titulo: "Comunicado Nº 22.312"
-data_publicacao: "2012-04-17"
+data: "2012-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 11 de maio de 2012, a autorização para operar no mercado de câmbio detida pela AMC Câmbio e Turismo Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22312"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-17"
 ementa: "Divulga que, em 11 de maio de 2012, a autorização para operar no mercado de câmbio detida pela AMC Câmbio e Turismo Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22312"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.312
 

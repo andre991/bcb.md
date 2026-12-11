@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28596"
+id: "bcb:comunicado:28596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28596"
 titulo: "Comunicado N° 28.596"
-data_publicacao: "2015-10-08"
+data: "2015-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito do BNDES, da Câmara dos Deputados (CPI-BNDES)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-08"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito do BNDES, da Câmara dos Deputados (CPI-BNDES)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.596
 

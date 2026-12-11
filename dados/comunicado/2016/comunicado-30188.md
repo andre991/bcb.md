@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30188"
+id: "bcb:comunicado:30188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30188"
 titulo: "Comunicado N° 30.188"
-data_publicacao: "2016-11-30"
+data: "2016-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 29 de novembro de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-30"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 29 de novembro de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.188
 

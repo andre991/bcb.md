@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2240"
+id: "bcb:carta-circular:2240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2240"
 titulo: "Carta Circular Nº 2.240"
-data_publicacao: "1991-12-11"
+data: "1991-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA DEMONSTRATIVO PARA FINS DE APURACAO DA EXIGIBILIDADE DE RECOLHIMENTO COMPULSORIO/ENCAIXE OBRIGATORIO SOBRE RECURSOS A PRAZO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-11"
 ementa: "ALTERA DEMONSTRATIVO PARA FINS DE APURACAO DA EXIGIBILIDADE DE RECOLHIMENTO COMPULSORIO/ENCAIXE OBRIGATORIO SOBRE RECURSOS A PRAZO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.240
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-651"
+id: "bcb:instrucao-normativa-bcb:651"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "651"
 titulo: "Instrução Normativa BCB N° 651"
-data_publicacao: "2025-08-26"
+data: "2025-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de preenchimento e o Leiaute do documento de código 2061 - Demonstrativo de Limites Operacionais – DLO, de que trata a Instrução Normativa BCB nº 81, de 23 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=651"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-26"
 ementa: "Altera as Instruções de preenchimento e o Leiaute do documento de código 2061 - Demonstrativo de Limites Operacionais – DLO, de que trata a Instrução Normativa BCB nº 81, de 23 de fevereiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=651"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 651
 

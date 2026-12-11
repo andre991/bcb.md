@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5341"
+id: "bcb:resolucao-cmn:5341"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5341"
 titulo: "Resolução CMN N° 5.341"
-data_publicacao: "2026-09-14"
+data: "2026-09-14"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.304, de 20 de maio de 2026, em virtude da conversão da Medida Provisória nº 1.366, de 12 de junho de 2026, na Lei nº 15.503, de 14 de setembro de 2026, que prevê as linhas de financiamento anteriormente autorizadas pela Medida Provisória nº 1.359, de 19 de maio de 2026, destinadas à aquisição de veículos automotores novos por profissionais de transporte remunerado privado individual de passageiros, taxistas e cooperativas de taxistas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5341"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-14"
 ementa: "Altera a Resolução CMN nº 5.304, de 20 de maio de 2026, em virtude da conversão da Medida Provisória nº 1.366, de 12 de junho de 2026, na Lei nº 15.503, de 14 de setembro de 2026, que prevê as linhas de financiamento anteriormente autorizadas pela Medida Provisória nº 1.359, de 19 de maio de 2026, destinadas à aquisição de veículos automotores novos por profissionais de transporte remunerado privado individual de passageiros, taxistas e cooperativas de taxistas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5341"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.341
 

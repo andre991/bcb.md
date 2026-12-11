@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8322"
+id: "bcb:comunicado:8322"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8322"
 titulo: "COMUNICADO N. 008322"
-data_publicacao: "2001-03-29"
+data: "2001-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 28 de marco de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8322"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-29"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 28 de marco de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8322"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008322
 

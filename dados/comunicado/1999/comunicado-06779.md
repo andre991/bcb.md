@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6779"
+id: "bcb:comunicado:6779"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6779"
 titulo: "COMUNICADO N. 006779"
-data_publicacao: "1999-06-08"
+data: "1999-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracao da meta da Taxa SELIC, a partir de 9 de junho de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6779"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-08"
 ementa: "Divulga alteracao da meta da Taxa SELIC, a partir de 9 de junho de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6779"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006779
 

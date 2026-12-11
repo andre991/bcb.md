@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30185"
+id: "bcb:comunicado:30185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30185"
 titulo: "Comunicado N° 30.185"
-data_publicacao: "2016-11-28"
+data: "2016-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Kraus Sociedade Corretora de Câmbio Ltda., em consonância com o disposto no artigo 21, §1º, inciso I do Regulamento Anexo I à Resolução nº 4.122, de 2 de agosto de 2012, pelos motivos constantes nos incisos I e II do referido artigo 21."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-28"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Kraus Sociedade Corretora de Câmbio Ltda., em consonância com o disposto no artigo 21, §1º, inciso I do Regulamento Anexo I à Resolução nº 4.122, de 2 de agosto de 2012, pelos motivos constantes nos incisos I e II do referido artigo 21."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.185
 

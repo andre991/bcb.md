@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19778"
+id: "bcb:comunicado:19778"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19778"
 titulo: "COMUNICADO N. 019778"
-data_publicacao: "2010-06-02"
+data: "2010-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Paulista S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19778"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Paulista S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19778"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019778
 

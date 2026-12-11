@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25734"
+id: "bcb:comunicado:25734"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25734"
 titulo: "Comunicado Nº 25.734"
-data_publicacao: "2014-04-30"
+data: "2014-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Citibank S.A. na Citibank Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25734"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-30"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Citibank S.A. na Citibank Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25734"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.734
 

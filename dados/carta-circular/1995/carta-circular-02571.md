@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2571"
+id: "bcb:carta-circular:2571"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2571"
 titulo: "Carta Circular Nº 2.571"
-data_publicacao: "1995-08-28"
+data: "1995-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Promove modificacoes no Documento nç 24 do Manual de Credito Rural (MCR) e em suas instrucoes de preenchimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2571"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-28"
 ementa: "Promove modificacoes no Documento nç 24 do Manual de Credito Rural (MCR) e em suas instrucoes de preenchimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2571"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.571
 

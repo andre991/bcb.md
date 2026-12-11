@@ -1,15 +1,20 @@
 ---
-id: "circular-2587"
+id: "bcb:circular:2587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2587"
 titulo: "Circular Nº 2.587"
-data_publicacao: "1995-06-30"
+data: "1995-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da TBF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-30"
 ementa: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da TBF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.587
 

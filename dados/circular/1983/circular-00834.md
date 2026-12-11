@@ -1,15 +1,20 @@
 ---
-id: "circular-834"
+id: "bcb:circular:834"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "834"
 titulo: "Circular Nº 834"
-data_publicacao: "1983-12-26"
+data: "1983-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE ARRENDAMENTO MERCANTIL - VEDACAO DA EXISTENCIA DE MAIS DE UMA SOCIEDADE POR CONGLOMERADO FINANCEIRO, REVOGACAO - SOCIEDADE DE ARRENDAMENTO MERCANTIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=834"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-26"
 ementa: "SOCIEDADES DE ARRENDAMENTO MERCANTIL - VEDACAO DA EXISTENCIA DE MAIS DE UMA SOCIEDADE POR CONGLOMERADO FINANCEIRO, REVOGACAO - SOCIEDADE DE ARRENDAMENTO MERCANTIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=834"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 834
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2146"
+id: "bcb:carta-circular:2146"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2146"
 titulo: "Carta Circular Nº 2.146"
-data_publicacao: "1991-02-21"
+data: "1991-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS VALORES BASICOS DE CUSTEIO (VBC) PARA LAVOURA DE CACAU, SAFRA 1991 (1. SEMESTRE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2146"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-21"
 ementa: "DIVULGA OS VALORES BASICOS DE CUSTEIO (VBC) PARA LAVOURA DE CACAU, SAFRA 1991 (1. SEMESTRE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2146"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.146
 

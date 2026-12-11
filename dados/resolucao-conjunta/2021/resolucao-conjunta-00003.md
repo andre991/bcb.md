@@ -1,15 +1,20 @@
 ---
-id: "resolucao-conjunta-3"
+id: "bcb:resolucao-conjunta:3"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Conjunta"
 numero: "3"
 titulo: "Resolução Conjunta N° 3"
-data_publicacao: "2021-06-24"
+data: "2021-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução Conjunta nº 1, de 4 de maio de 2020, que dispõe sobre a implementação do Sistema Financeiro Aberto (Open Banking)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=3"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-24"
 ementa: "Altera a Resolução Conjunta nº 1, de 4 de maio de 2020, que dispõe sobre a implementação do Sistema Financeiro Aberto (Open Banking)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=3"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Conjunta N° 3
 

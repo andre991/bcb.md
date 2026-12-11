@@ -1,15 +1,20 @@
 ---
-id: "circular-1466"
+id: "bcb:circular:1466"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1466"
 titulo: "Circular Nº 1.466"
-data_publicacao: "1989-03-29"
+data: "1989-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares à Resolução nº 1.469/1988."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1466"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-29"
 ementa: "Baixa normas complementares à Resolução nº 1.469/1988."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1466"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.466
 

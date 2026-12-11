@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18226"
+id: "bcb:comunicado:18226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18226"
 titulo: "COMUNICADO N. 018226"
-data_publicacao: "2009-03-25"
+data: "2009-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Pequenos Empresários, Microempresários e Microempreendedores da Produção Industrial do Distrito Federal Ltda. - SICOOB CREDINDÚSTRIA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Pequenos Empresários, Microempresários e Microempreendedores da Produção Industrial do Distrito Federal Ltda. - SICOOB CREDINDÚSTRIA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018226
 

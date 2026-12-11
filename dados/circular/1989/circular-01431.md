@@ -1,15 +1,20 @@
 ---
-id: "circular-1431"
+id: "bcb:circular:1431"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1431"
 titulo: "Circular Nº 1.431"
-data_publicacao: "1989-01-26"
+data: "1989-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MCR, cancelando os capítulos que tratam de créditos para produção de sementes ou mudas, créditos a atividades pesqueiras, créditos para prestação de serviços mecanizados, politica de garantia de preços mínimos, consolidados no novo capítulo 4, que ora divulga."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1431"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-26"
 ementa: "Altera o MCR, cancelando os capítulos que tratam de créditos para produção de sementes ou mudas, créditos a atividades pesqueiras, créditos para prestação de serviços mecanizados, politica de garantia de preços mínimos, consolidados no novo capítulo 4, que ora divulga."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1431"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.431
 

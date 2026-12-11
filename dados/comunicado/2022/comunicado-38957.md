@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38957"
+id: "bcb:comunicado:38957"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38957"
 titulo: "Comunicado N° 38.957"
-data_publicacao: "2022-08-02"
+data: "2022-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38957"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-02"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38957"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.957
 

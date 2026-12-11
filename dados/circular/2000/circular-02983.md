@@ -1,15 +1,20 @@
 ---
-id: "circular-2983"
+id: "bcb:circular:2983"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2983"
 titulo: "Circular Nº 2.983"
-data_publicacao: "2000-06-07"
+data: "2000-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Reduz a alíquota do recolhimento compulsório/encaixe obrigatório sobre recursos à vista de que trata a Circular nº 2.700, de 28 de junho de 1996."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2983"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-07"
 ementa: "Reduz a alíquota do recolhimento compulsório/encaixe obrigatório sobre recursos à vista de que trata a Circular nº 2.700, de 28 de junho de 1996."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2983"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.983
 

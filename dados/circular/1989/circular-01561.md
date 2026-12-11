@@ -1,15 +1,20 @@
 ---
-id: "circular-1561"
+id: "bcb:circular:1561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1561"
 titulo: "Circular Nº 1.561"
-data_publicacao: "1989-12-29"
+data: "1989-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Demonstrações Financeiras - Elaboração, Remessa, Publicação e Auditoria."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-12-29"
 ementa: "Demonstrações Financeiras - Elaboração, Remessa, Publicação e Auditoria."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.561
 

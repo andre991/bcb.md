@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5266"
+id: "bcb:resolucao-cmn:5266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5266"
 titulo: "Resolução CMN N° 5.266"
-data_publicacao: "2025-11-28"
+data: "2025-11-28"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 3.339, de 26 de janeiro de 2006, e seu regulamento anexo, que altera e consolida as normas que disciplinam as operações compromissadas envolvendo títulos de renda fixa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-28"
 ementa: "Altera a Resolução nº 3.339, de 26 de janeiro de 2006, e seu regulamento anexo, que altera e consolida as normas que disciplinam as operações compromissadas envolvendo títulos de renda fixa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.266
 

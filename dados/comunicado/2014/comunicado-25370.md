@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25370"
+id: "bcb:comunicado:25370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25370"
 titulo: "Comunicado Nº 25.370"
-data_publicacao: "2014-03-05"
+data: "2014-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 31 de março de 2014, as autorizações para operar no mercado de câmbio detidas pela Riomar Câmbio e Turismo Ltda., Master-Travel Viagens e Turismo Ltda., Amitur Agência de Viagens e Turismo Ltda., Agência Navegantes Câmbio e Turismo Ltda. e Irmãos Cupello Câmbio e Turismo Ltda. - EPP perderão a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-05"
 ementa: "Divulga que, em 31 de março de 2014, as autorizações para operar no mercado de câmbio detidas pela Riomar Câmbio e Turismo Ltda., Master-Travel Viagens e Turismo Ltda., Amitur Agência de Viagens e Turismo Ltda., Agência Navegantes Câmbio e Turismo Ltda. e Irmãos Cupello Câmbio e Turismo Ltda. - EPP perderão a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.370
 

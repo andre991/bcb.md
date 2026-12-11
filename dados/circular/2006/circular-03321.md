@@ -1,15 +1,20 @@
 ---
-id: "circular-3321"
+id: "bcb:circular:3321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3321"
 titulo: "Circular Nº 3.321"
-data_publicacao: "2006-04-17"
+data: "2006-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o capítulo 16 do título 1 do Regulamento do Mercado de Câmbio e Capitais Internacionais - RMCCI, para atualizá-lo no tocante ao Decreto 5.694, de 2006, referente à Costa do Marfim."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-17"
 ementa: "Altera o capítulo 16 do título 1 do Regulamento do Mercado de Câmbio e Capitais Internacionais - RMCCI, para atualizá-lo no tocante ao Decreto 5.694, de 2006, referente à Costa do Marfim."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.321
 

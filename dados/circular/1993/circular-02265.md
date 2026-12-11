@@ -1,15 +1,20 @@
 ---
-id: "circular-2265"
+id: "bcb:circular:2265"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2265"
 titulo: "Circular Nº 2.265"
-data_publicacao: "1993-01-14"
+data: "1993-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE ACERCA DOS FUNDOS DE INVESTIMENTO EM \"COMMODITIES\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2265"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-14"
 ementa: "DISPÕE ACERCA DOS FUNDOS DE INVESTIMENTO EM \"COMMODITIES\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2265"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.265
 

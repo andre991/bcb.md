@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3190"
+id: "bcb:carta-circular:3190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3190"
 titulo: "Carta Circular Nº 3.190"
-data_publicacao: "2005-05-25"
+data: "2005-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a comercialização de maçã ao amparo da Linha Especial de Crédito (LEC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-25"
 ementa: "Esclarece sobre a comercialização de maçã ao amparo da Linha Especial de Crédito (LEC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.190
 

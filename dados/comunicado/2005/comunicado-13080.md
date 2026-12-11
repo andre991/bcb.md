@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13080"
+id: "bcb:comunicado:13080"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13080"
 titulo: "COMUNICADO N. 013080"
-data_publicacao: "2005-03-08"
+data: "2005-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Cooperativo do Brasil S/A - Bancoob"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13080"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Cooperativo do Brasil S/A - Bancoob"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13080"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013080
 

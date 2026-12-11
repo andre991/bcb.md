@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5789"
+id: "bcb:comunicado:5789"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5789"
 titulo: "COMUNICADO N. 005789"
-data_publicacao: "1997-09-04"
+data: "1997-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da ANDORFA- TO ASSESSORIA FINANCEIRA LTDA., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5789"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-04"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da ANDORFA- TO ASSESSORIA FINANCEIRA LTDA., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5789"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005789
 

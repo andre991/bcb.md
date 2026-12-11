@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-371"
+id: "bcb:ato-de-diretor:371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "371"
 titulo: "ATO-DE-DIRETOR N. 000371"
-data_publicacao: "2009-02-11"
+data: "2009-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, a partir desta data, ALENCAR JOSÉ RUZ, carteira de identidade 3.440.219 - SSP/SP e CPF 062.938.408-87, das funções de liquidante da OBJETIVA - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. - Em liquidação extrajudicial - (CNPJ 30.456.180/0001-81), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-11"
 ementa: "I - dispensar, a pedido, a partir desta data, ALENCAR JOSÉ RUZ, carteira de identidade 3.440.219 - SSP/SP e CPF 062.938.408-87, das funções de liquidante da OBJETIVA - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. - Em liquidação extrajudicial - (CNPJ 30.456.180/0001-81), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000371
 

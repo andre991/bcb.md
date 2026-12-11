@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1353"
+id: "bcb:ato-do-presidente:1353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1353"
 titulo: "Ato do Presidente N° 1.353"
-data_publicacao: "2021-01-21"
+data: "2021-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta o encerramento da liquidação extrajudicial do Banco Rural de Investimentos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-21"
 ementa: "Decreta o encerramento da liquidação extrajudicial do Banco Rural de Investimentos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.353
 

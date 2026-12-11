@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-408"
+id: "bcb:ato-de-diretor:408"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "408"
 titulo: "ATO-DE-DIRETOR N. 000408"
-data_publicacao: "2010-06-28"
+data: "2010-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Fica prorrogado por 60 (sessenta) dias, a contar do dia 30.06.2010, o prazo para conclusão do inquérito instaurado na Cooperativa de Crédito Rural do Vale do Subaé Ltda. - Em liquidação extrajudicial (CNPJ 04.287.631/0001-94), com sede no município de Feira de Santana (BA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=408"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-28"
 ementa: "Fica prorrogado por 60 (sessenta) dias, a contar do dia 30.06.2010, o prazo para conclusão do inquérito instaurado na Cooperativa de Crédito Rural do Vale do Subaé Ltda. - Em liquidação extrajudicial (CNPJ 04.287.631/0001-94), com sede no município de Feira de Santana (BA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=408"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000408
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-7325"
+id: "bcb:comunicado:7325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7325"
 titulo: "COMUNICADO N. 007325"
-data_publicacao: "2000-02-29"
+data: "2000-02-29"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-29"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007325
 

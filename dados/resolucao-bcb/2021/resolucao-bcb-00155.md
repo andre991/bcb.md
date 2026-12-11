@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-155"
+id: "bcb:resolucao-bcb:155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "155"
 titulo: "Resolução BCB N° 155"
-data_publicacao: "2021-10-14"
+data: "2021-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre princípios e procedimentos a serem adotados no relacionamento com clientes e usuários de produtos e de serviços pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-14"
 ementa: "Dispõe sobre princípios e procedimentos a serem adotados no relacionamento com clientes e usuários de produtos e de serviços pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 155
 

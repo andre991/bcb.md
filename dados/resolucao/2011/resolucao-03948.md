@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3948"
+id: "bcb:resolucao:3948"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3948"
 titulo: "Resolução Nº 3.948"
-data_publicacao: "2011-02-11"
+data: "2011-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa o pagamento dos juros para efeito da renegociação de que trata a Seção 1 do Capítulo 13 do Manual de Crédito Rural (MCR), em favor dos agricultores atingidos pelo excesso de chuvas no estado do Rio de Janeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3948"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-11"
 ementa: "Dispensa o pagamento dos juros para efeito da renegociação de que trata a Seção 1 do Capítulo 13 do Manual de Crédito Rural (MCR), em favor dos agricultores atingidos pelo excesso de chuvas no estado do Rio de Janeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3948"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.948
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3902"
+id: "bcb:comunicado:3902"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3902"
 titulo: "COMUNICADO N. 003902"
-data_publicacao: "1994-05-18"
+data: "1994-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATI- VAS AOS DIAS 14, 15 E 16 DE MAIO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3902"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-18"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATI- VAS AOS DIAS 14, 15 E 16 DE MAIO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3902"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003902
 

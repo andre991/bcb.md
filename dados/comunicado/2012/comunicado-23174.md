@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23174"
+id: "bcb:comunicado:23174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23174"
 titulo: "Comunicado Nº 23.174"
-data_publicacao: "2012-11-29"
+data: "2012-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para administrar grupos de consórcio da São Bernardo Administradora de Consórcios Ltda., em consonância com o disposto no inciso I e § 1º do artigo 19 da Circular nº 3.433, de 3 de fevereiro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-29"
 ementa: "Divulga intenção de cancelar a autorização para administrar grupos de consórcio da São Bernardo Administradora de Consórcios Ltda., em consonância com o disposto no inciso I e § 1º do artigo 19 da Circular nº 3.433, de 3 de fevereiro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.174
 

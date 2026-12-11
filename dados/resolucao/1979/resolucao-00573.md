@@ -1,15 +1,20 @@
 ---
-id: "resolucao-573"
+id: "bcb:resolucao:573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "573"
 titulo: "Resolução Nº 573"
-data_publicacao: "1979-10-24"
+data: "1979-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "SUBSTITUICAO DAS ORTN SUBSCRITAS AO AMPARO DA RESOLUCAO 446, DE 19/10/77, POR OCASIAO DE SEUS VENCIMENTOS, POR OUTRAS ORTN DE PRAZO DE RESGATE DE DOIS ANOS, JUROS DE 4%AA, QUE PERMANECERAO CUSTODIADAS NO BANCO CENTRAL, NOS TERMOS DA RESOLUCAO 471, DE 25/04/78. VER VOTO CMN 284/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-10-24"
 ementa: "SUBSTITUICAO DAS ORTN SUBSCRITAS AO AMPARO DA RESOLUCAO 446, DE 19/10/77, POR OCASIAO DE SEUS VENCIMENTOS, POR OUTRAS ORTN DE PRAZO DE RESGATE DE DOIS ANOS, JUROS DE 4%AA, QUE PERMANECERAO CUSTODIADAS NO BANCO CENTRAL, NOS TERMOS DA RESOLUCAO 471, DE 25/04/78. VER VOTO CMN 284/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 573
 

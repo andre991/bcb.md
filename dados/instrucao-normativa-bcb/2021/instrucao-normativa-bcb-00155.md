@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-155"
+id: "bcb:instrucao-normativa-bcb:155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "155"
 titulo: "Instrução Normativa BCB N° 155"
-data_publicacao: "2021-09-27"
+data: "2021-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta disposições do MCR - Documento 1 relativas à disponibilização das informações de que tratam os itens 7 e 8 da Seção 1 (Formalização) do Capítulo 3 (Operações) do Manual de Crédito Rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-27"
 ementa: "Ajusta disposições do MCR - Documento 1 relativas à disponibilização das informações de que tratam os itens 7 e 8 da Seção 1 (Formalização) do Capítulo 3 (Operações) do Manual de Crédito Rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 155
 

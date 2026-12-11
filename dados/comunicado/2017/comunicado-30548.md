@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30548"
+id: "bcb:comunicado:30548"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30548"
 titulo: "Comunicado N° 30.548"
-data_publicacao: "2017-03-24"
+data: "2017-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o adiamento da entrada em produção do novo Sistema de Gerência de Autorizações do Sisbacen (Autran)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30548"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-24"
 ementa: "Divulga o adiamento da entrada em produção do novo Sistema de Gerência de Autorizações do Sisbacen (Autran)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30548"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.548
 

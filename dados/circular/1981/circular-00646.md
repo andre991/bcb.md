@@ -1,15 +1,20 @@
 ---
-id: "circular-646"
+id: "bcb:circular:646"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "646"
 titulo: "Circular Nº 646"
-data_publicacao: "1981-07-06"
+data: "1981-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "VBC - VALORES BASICOS DE CUSTEIO E COBRANCA DE ADICIONAIS PROGRESSIVOS DO PROAGRO - PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA - NOVAS DIRETRIZES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=646"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-07-06"
 ementa: "VBC - VALORES BASICOS DE CUSTEIO E COBRANCA DE ADICIONAIS PROGRESSIVOS DO PROAGRO - PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA - NOVAS DIRETRIZES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=646"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 646
 

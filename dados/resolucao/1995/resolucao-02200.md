@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2200"
+id: "bcb:resolucao:2200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2200"
 titulo: "Resolução Nº 2.200"
-data_publicacao: "1995-09-21"
+data: "1995-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a exigibilidade de aplicações em crédito rural (MCR 6-2) e revoga a regulamentação pertinente a Valores Básicos de Custeio (VBC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-21"
 ementa: "Dispõe sobre a exigibilidade de aplicações em crédito rural (MCR 6-2) e revoga a regulamentação pertinente a Valores Básicos de Custeio (VBC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.200
 

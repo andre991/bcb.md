@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19432"
+id: "bcb:comunicado:19432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19432"
 titulo: "COMUNICADO N. 019432"
-data_publicacao: "2010-03-10"
+data: "2010-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores de Marechal Cândido Rondon - SICOOB MARECHAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-10"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores de Marechal Cândido Rondon - SICOOB MARECHAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019432
 

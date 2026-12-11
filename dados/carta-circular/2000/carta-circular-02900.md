@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2900"
+id: "bcb:carta-circular:2900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2900"
 titulo: "Carta Circular Nº 2.900"
-data_publicacao: "2000-03-02"
+data: "2000-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, altera e elimina, no COSIF, desdobramento de subgrupo, títulos e subtítulos contábeis para registro das operações de Redesconto do Banco Central e esclarece procedimentos acerca dessas operações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-02"
 ementa: "Cria, altera e elimina, no COSIF, desdobramento de subgrupo, títulos e subtítulos contábeis para registro das operações de Redesconto do Banco Central e esclarece procedimentos acerca dessas operações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.900
 

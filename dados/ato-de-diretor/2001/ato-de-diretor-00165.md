@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-165"
+id: "bcb:ato-de-diretor:165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "165"
 titulo: "ATO-DE-DIRETOR N. 000165"
-data_publicacao: "2001-07-09"
+data: "2001-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa RSM ADMINISTRADORA DE CONSORCIOS S/C LTDA. - Em liquidacao extrajudicial - (CNPJ 61.061.032/0001-91), com sede em Sao Caetano do Sul (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-09"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa RSM ADMINISTRADORA DE CONSORCIOS S/C LTDA. - Em liquidacao extrajudicial - (CNPJ 61.061.032/0001-91), com sede em Sao Caetano do Sul (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000165
 

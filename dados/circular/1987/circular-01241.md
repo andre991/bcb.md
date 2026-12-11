@@ -1,15 +1,20 @@
 ---
-id: "circular-1241"
+id: "bcb:circular:1241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1241"
 titulo: "Circular Nº 1.241"
-data_publicacao: "1987-10-22"
+data: "1987-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS DE POUPANCA - APLICACOES HABITACIONAIS - RESOLUCAO 1361, DE 30/07/87 - ALTERACAO DA CIRCULAR 1214, DE 04/08/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-22"
 ementa: "DEPOSITOS DE POUPANCA - APLICACOES HABITACIONAIS - RESOLUCAO 1361, DE 30/07/87 - ALTERACAO DA CIRCULAR 1214, DE 04/08/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.241
 

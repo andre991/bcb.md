@@ -1,15 +1,20 @@
 ---
-id: "circular-264"
+id: "bcb:circular:264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "264"
 titulo: "Circular Nº 264"
-data_publicacao: "1975-07-16"
+data: "1975-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECIMENTO DE NORMAS COMPLEMENTARES A RESOLUCAO 329, DE 16/07/75, A QUAL INSTITUI LINHA ESPECIAL DE REDESCONTO, NO VALOR DE CR$1.500.000.000,00, EM FAVOR DE BANCOS COMERCIAIS AUTORIZADOS A OPERAR EM CAMBIO, PARA FINANCIAMENTO DE EMPRESAS COMERCIAIS EXPORTADORAS NACIONAIS, CONSTITUIDAS NA FORMA DO DECRETO-LEI 1248, DE 22/11/72. APRESENTA MINUTA DE CIRCULAR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-07-16"
 ementa: "ESTABELECIMENTO DE NORMAS COMPLEMENTARES A RESOLUCAO 329, DE 16/07/75, A QUAL INSTITUI LINHA ESPECIAL DE REDESCONTO, NO VALOR DE CR$1.500.000.000,00, EM FAVOR DE BANCOS COMERCIAIS AUTORIZADOS A OPERAR EM CAMBIO, PARA FINANCIAMENTO DE EMPRESAS COMERCIAIS EXPORTADORAS NACIONAIS, CONSTITUIDAS NA FORMA DO DECRETO-LEI 1248, DE 22/11/72. APRESENTA MINUTA DE CIRCULAR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 264
 

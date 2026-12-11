@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1390"
+id: "bcb:resolucao:1390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1390"
 titulo: "Resolução Nº 1.390"
-data_publicacao: "1987-09-08"
+data: "1987-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "PROFIR OECF - SIMPLIFICACAO DE EXIGENCIAS PARA A UTILIZACAO DE RECURSOS EXTERNOS, QUE DISPENSAM CONTRAPARTIDA NACIONAL, ORIUNDOS DE CONTRATO DE EMPRESTIMO FIRMADO EM 14/03/85, ENTRE O BANCO CENTRAL E THE OVERSEAS ECONOMIC COOPERATION FUND - OECF DO JAPAO, PARA FINS DO PROGRAMA DE FINANCIAMENTO PARA AQUISICAO DE EQUIPAMENTOS DE IRRIGACAO (PROFIR) - EMPRESTIMO BZ-P4 - ANEXA MINUTA DE CONTRATO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-08"
 ementa: "PROFIR OECF - SIMPLIFICACAO DE EXIGENCIAS PARA A UTILIZACAO DE RECURSOS EXTERNOS, QUE DISPENSAM CONTRAPARTIDA NACIONAL, ORIUNDOS DE CONTRATO DE EMPRESTIMO FIRMADO EM 14/03/85, ENTRE O BANCO CENTRAL E THE OVERSEAS ECONOMIC COOPERATION FUND - OECF DO JAPAO, PARA FINS DO PROGRAMA DE FINANCIAMENTO PARA AQUISICAO DE EQUIPAMENTOS DE IRRIGACAO (PROFIR) - EMPRESTIMO BZ-P4 - ANEXA MINUTA DE CONTRATO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.390
 

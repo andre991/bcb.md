@@ -1,15 +1,20 @@
 ---
-id: "resolucao-94"
+id: "bcb:resolucao:94"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "94"
 titulo: "Resolução Nº 94"
-data_publicacao: "1968-07-16"
+data: "1968-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "FECHAMENTO PREVIO DE CAMBIO PARA IMPORTACAO DOS PRODUTOS CUJA INCIDENCIA DO IMPOSTO DE IMPORTACAO, CONFORME A TARIFA DAS ALFANDEGAS, SEJA IGUAL OU SUPERIOR A 50%."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=94"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-07-16"
 ementa: "FECHAMENTO PREVIO DE CAMBIO PARA IMPORTACAO DOS PRODUTOS CUJA INCIDENCIA DO IMPOSTO DE IMPORTACAO, CONFORME A TARIFA DAS ALFANDEGAS, SEJA IGUAL OU SUPERIOR A 50%."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=94"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 94
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34327"
+id: "bcb:comunicado:34327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34327"
 titulo: "Comunicado N° 34.327"
-data_publicacao: "2019-09-30"
+data: "2019-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em outubro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-30"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em outubro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.327
 

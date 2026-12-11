@@ -1,15 +1,20 @@
 ---
-id: "circular-2861"
+id: "bcb:circular:2861"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2861"
 titulo: "Circular Nº 2.861"
-data_publicacao: "1999-02-10"
+data: "1999-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre limites mínimos de patrimônio líquido ajustado e limites operacionais para administradoras de consórcio e altera disposições relativas a operações de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2861"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-02-10"
 ementa: "Dispõe sobre limites mínimos de patrimônio líquido ajustado e limites operacionais para administradoras de consórcio e altera disposições relativas a operações de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2861"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.861
 

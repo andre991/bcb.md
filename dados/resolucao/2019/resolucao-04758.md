@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4758"
+id: "bcb:resolucao:4758"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4758"
 titulo: "Resolução N° 4.758"
-data_publicacao: "2019-10-24"
+data: "2019-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Eleva o limite para o beneficiário pessoa física e o limite individual por associado da cooperativa singular nos financiamentos ao amparo da Seção 11 (Crédito de industrialização para Agroindústria Familiar) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4758"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-24"
 ementa: "Eleva o limite para o beneficiário pessoa física e o limite individual por associado da cooperativa singular nos financiamentos ao amparo da Seção 11 (Crédito de industrialização para Agroindústria Familiar) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf) do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4758"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.758
 

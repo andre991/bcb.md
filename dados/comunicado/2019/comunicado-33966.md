@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33966"
+id: "bcb:comunicado:33966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33966"
 titulo: "Comunicado N° 33.966"
-data_publicacao: "2019-08-08"
+data: "2019-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco BMG S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco BMG S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.966
 

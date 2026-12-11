@@ -1,15 +1,20 @@
 ---
-id: "circular-582"
+id: "bcb:circular:582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "582"
 titulo: "Circular Nº 582"
-data_publicacao: "1980-11-25"
+data: "1980-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece encargos financeiros nos casos de atraso no recolhimento de parcelas de refinanciamento ou repasse ao Banco Central, por agentes financeiros, nas operações de crédito rural, industrial ou programas especiais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-11-25"
 ementa: "Estabelece encargos financeiros nos casos de atraso no recolhimento de parcelas de refinanciamento ou repasse ao Banco Central, por agentes financeiros, nas operações de crédito rural, industrial ou programas especiais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 582
 

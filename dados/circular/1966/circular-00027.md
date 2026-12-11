@@ -1,15 +1,20 @@
 ---
-id: "circular-27"
+id: "bcb:circular:27"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "27"
 titulo: "Circular Nº 27"
-data_publicacao: "1966-03-25"
+data: "1966-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa esclarecimentos e recomendações com vistas à pronta execução do disposto na Resolução nº 21/1966, no tocante à financiamento de capital de giro e financiamento de vendas a consumidores de bens de consumo duráveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=27"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-03-25"
 ementa: "Baixa esclarecimentos e recomendações com vistas à pronta execução do disposto na Resolução nº 21/1966, no tocante à financiamento de capital de giro e financiamento de vendas a consumidores de bens de consumo duráveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=27"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 27
 

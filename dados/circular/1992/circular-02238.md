@@ -1,15 +1,20 @@
 ---
-id: "circular-2238"
+id: "bcb:circular:2238"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2238"
 titulo: "Circular Nº 2.238"
-data_publicacao: "1992-09-30"
+data: "1992-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS COMPLEMENTARES APLICÁVEIS ÀS OPERAÇÕES DE ARRENDAMENTO MERCANTIL EXTERNO (\"LEASING\") DE QUE TRATA A RESOLUÇÃO Nº 1.969, DE 30.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2238"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-30"
 ementa: "ESTABELECE NORMAS COMPLEMENTARES APLICÁVEIS ÀS OPERAÇÕES DE ARRENDAMENTO MERCANTIL EXTERNO (\"LEASING\") DE QUE TRATA A RESOLUÇÃO Nº 1.969, DE 30.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2238"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.238
 

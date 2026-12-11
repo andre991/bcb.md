@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38601"
+id: "bcb:comunicado:38601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38601"
 titulo: "Comunicado N° 38.601"
-data_publicacao: "2022-05-02"
+data: "2022-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito não rural realizadas com recursos dos Fundos Constitucionais de Financiamento do Norte (FNO), do Nordeste (FNE) e do Centro-Oeste (FCO) para o período de 2 de maio de 2022 a 31 de dezembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-05-02"
 ementa: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito não rural realizadas com recursos dos Fundos Constitucionais de Financiamento do Norte (FNO), do Nordeste (FNE) e do Centro-Oeste (FCO) para o período de 2 de maio de 2022 a 31 de dezembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.601
 

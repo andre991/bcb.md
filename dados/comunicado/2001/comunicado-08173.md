@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8173"
+id: "bcb:comunicado:8173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8173"
 titulo: "COMUNICADO N. 008173"
-data_publicacao: "2001-01-29"
+data: "2001-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Itau S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-29"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Itau S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008173
 

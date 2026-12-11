@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10149"
+id: "bcb:comunicado:10149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10149"
 titulo: "COMUNICADO N. 010149"
-data_publicacao: "2002-09-26"
+data: "2002-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores, o levantamento da indisponibilidade dos bens de ex- controlador do Consórcio Nacional de Utilidades Utilar Uticar S/C Ltda. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-26"
 ementa: "Comunica às instituições financeiras e bolsas de valores, o levantamento da indisponibilidade dos bens de ex- controlador do Consórcio Nacional de Utilidades Utilar Uticar S/C Ltda. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010149
 

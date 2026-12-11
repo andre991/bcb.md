@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9760"
+id: "bcb:comunicado:9760"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9760"
 titulo: "COMUNICADO N. 009760"
-data_publicacao: "2002-07-16"
+data: "2002-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9760"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-16"
 ementa: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9760"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009760
 

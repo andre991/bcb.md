@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-601"
+id: "bcb:ato-de-diretor:601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "601"
 titulo: "Ato de Diretor N° 601"
-data_publicacao: "2016-07-01"
+data: "2016-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Arquiva o inquérito realizado na Titur Corretora de Câmbio Ltda., em decorrência da decretação do regime de liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-01"
 ementa: "Arquiva o inquérito realizado na Titur Corretora de Câmbio Ltda., em decorrência da decretação do regime de liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 601
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3878"
+id: "bcb:circular:3878"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3878"
 titulo: "Circular N° 3.878"
-data_publicacao: "2018-02-20"
+data: "2018-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares ns. 3.398, de 23 de julho de 2008, 3.429, de 14 de janeiro de 2009, e 3.742, de 8 de janeiro de 2015, que estabelecem procedimentos para a remessa de informações referentes à apuração dos limites e padrões mínimos regulamentares; ao risco de mercado e à apuração dos respectivos requerimentos mínimos de capital regulamentar; e ao total de exposições em ouro, moeda estrangeira e em operações sujeitas a variação cambial, e às parcelas dos ativos ponderados por risco relativas ao risco de mercado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3878"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-20"
 ementa: "Altera as Circulares ns. 3.398, de 23 de julho de 2008, 3.429, de 14 de janeiro de 2009, e 3.742, de 8 de janeiro de 2015, que estabelecem procedimentos para a remessa de informações referentes à apuração dos limites e padrões mínimos regulamentares; ao risco de mercado e à apuração dos respectivos requerimentos mínimos de capital regulamentar; e ao total de exposições em ouro, moeda estrangeira e em operações sujeitas a variação cambial, e às parcelas dos ativos ponderados por risco relativas ao risco de mercado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3878"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.878
 

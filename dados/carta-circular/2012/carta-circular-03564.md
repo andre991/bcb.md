@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3564"
+id: "bcb:carta-circular:3564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3564"
 titulo: "Carta Circular Nº 3.564"
-data_publicacao: "2012-09-06"
+data: "2012-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Documento 24 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-06"
 ementa: "Altera o Documento 24 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.564
 

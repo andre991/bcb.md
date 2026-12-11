@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4335"
+id: "bcb:comunicado:4335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4335"
 titulo: "COMUNICADO N. 004335"
-data_publicacao: "1994-12-09"
+data: "1994-12-09"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-09"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004335
 

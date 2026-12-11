@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5545"
+id: "bcb:comunicado:5545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5545"
 titulo: "COMUNICADO N. 005545"
-data_publicacao: "1997-03-07"
+data: "1997-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores, em aditamento ao comunicado no 005513, a inclusao do controlador da NEGOCIAL S.A. DTVM."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-07"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores, em aditamento ao comunicado no 005513, a inclusao do controlador da NEGOCIAL S.A. DTVM."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005545
 

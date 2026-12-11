@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44595"
+id: "bcb:comunicado:44595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44595"
 titulo: "Comunicado N° 44.595"
-data_publicacao: "2026-01-26"
+data: "2026-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 23 de janeiro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-26"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 23 de janeiro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.595
 

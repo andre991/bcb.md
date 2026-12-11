@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7318"
+id: "bcb:comunicado:7318"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7318"
 titulo: "COMUNICADO N. 007318"
-data_publicacao: "2000-02-24"
+data: "2000-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Torre Distribuidora de Titulos e Valores Mobiliarios Limitada"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7318"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-24"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Torre Distribuidora de Titulos e Valores Mobiliarios Limitada"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7318"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007318
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20142"
+id: "bcb:comunicado:20142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20142"
 titulo: "COMUNICADO N. 020142"
-data_publicacao: "2010-09-15"
+data: "2010-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de controlador da MARCAS REUNIDAS ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 53.329.603/0001-06)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-15"
 ementa: "Transmite às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de controlador da MARCAS REUNIDAS ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 53.329.603/0001-06)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020142
 

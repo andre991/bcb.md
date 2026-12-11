@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2519"
+id: "bcb:carta-circular:2519"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2519"
 titulo: "Carta Circular Nº 2.519"
-data_publicacao: "1994-12-19"
+data: "1994-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera instrucoes relativas ao fornecimento de informacoes ao sistema Registro Comum de Operacoes Rurais (RECOR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2519"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-19"
 ementa: "Altera instrucoes relativas ao fornecimento de informacoes ao sistema Registro Comum de Operacoes Rurais (RECOR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2519"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.519
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30614"
+id: "bcb:comunicado:30614"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30614"
 titulo: "Comunicado N° 30.614"
-data_publicacao: "2017-04-11"
+data: "2017-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a estrutura administrativa do Departamento de Organização do Sistema Financeiro - Deorf"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30614"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-11"
 ementa: "Divulga a estrutura administrativa do Departamento de Organização do Sistema Financeiro - Deorf"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30614"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.614
 

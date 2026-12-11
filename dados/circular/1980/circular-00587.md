@@ -1,15 +1,20 @@
 ---
-id: "circular-587"
+id: "bcb:circular:587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "587"
 titulo: "Circular Nº 587"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares a Resolução nº 669/1980, que limita o crescimento das aplicações dos bancos comerciais, dos bancos de investimento e das sociedades de crédito, financiamento e investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "Baixa normas complementares a Resolução nº 669/1980, que limita o crescimento das aplicações dos bancos comerciais, dos bancos de investimento e das sociedades de crédito, financiamento e investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 587
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25818"
+id: "bcb:comunicado:25818"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25818"
 titulo: "Comunicado Nº 25.818"
-data_publicacao: "2014-05-12"
+data: "2014-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 09 de maio de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25818"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-12"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 09 de maio de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25818"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.818
 

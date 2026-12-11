@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46150"
+id: "bcb:comunicado:46150"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46150"
 titulo: "Comunicado N° 46.150"
-data_publicacao: "2026-10-20"
+data: "2026-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Sants Sociedade de Crédito Direto S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46150"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-20"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Sants Sociedade de Crédito Direto S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46150"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.150
 

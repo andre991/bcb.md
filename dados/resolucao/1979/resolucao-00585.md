@@ -1,15 +1,20 @@
 ---
-id: "resolucao-585"
+id: "bcb:resolucao:585"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "585"
 titulo: "Resolução Nº 585"
-data_publicacao: "1979-12-07"
+data: "1979-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende, a partir de 10/12/79, o recolhimento de que trata o Decreto-lei nº 1.470/76, que estabelece o depósito prévio como para emissão ou prorrogação de passaporte."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=585"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-07"
 ementa: "Suspende, a partir de 10/12/79, o recolhimento de que trata o Decreto-lei nº 1.470/76, que estabelece o depósito prévio como para emissão ou prorrogação de passaporte."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=585"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 585
 

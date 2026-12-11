@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37269"
+id: "bcb:comunicado:37269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37269"
 titulo: "Comunicado N° 37.269"
-data_publicacao: "2021-06-15"
+data: "2021-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 12, 13 e 14 de junho de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-15"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 12, 13 e 14 de junho de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.269
 

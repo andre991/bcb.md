@@ -1,15 +1,20 @@
 ---
-id: "circular-4029"
+id: "bcb:circular:4029"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4029"
 titulo: "Circular N° 4.029"
-data_publicacao: "2020-06-23"
+data: "2020-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.975, de 8 de janeiro de 2020, que institui o recolhimento compulsório sobre recursos de depósitos de poupança, para estabelecer deduções de exigibilidade de saldo de operações de crédito para financiamento de capital de giro e de saldo de aplicações em Depósitos a Prazo com Garantia Especial (DPGE) de instituições não pertencentes ao mesmo conglomerado."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4029"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-23"
 ementa: "Altera a Circular nº 3.975, de 8 de janeiro de 2020, que institui o recolhimento compulsório sobre recursos de depósitos de poupança, para estabelecer deduções de exigibilidade de saldo de operações de crédito para financiamento de capital de giro e de saldo de aplicações em Depósitos a Prazo com Garantia Especial (DPGE) de instituições não pertencentes ao mesmo conglomerado."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4029"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.029
 

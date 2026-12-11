@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46431"
+id: "bcb:comunicado:46431"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46431"
 titulo: "Comunicado N° 46.431"
-data_publicacao: "2026-12-03"
+data: "2026-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46431"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-12-03"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46431"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.431
 

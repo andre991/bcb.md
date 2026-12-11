@@ -1,15 +1,20 @@
 ---
-id: "circular-3095"
+id: "bcb:circular:3095"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3095"
 titulo: "Circular Nº 3.095"
-data_publicacao: "2002-03-06"
+data: "2002-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo para entrega da declaração de bens e de valores detidos no exterior por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3095"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-06"
 ementa: "Altera o prazo para entrega da declaração de bens e de valores detidos no exterior por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3095"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.095
 

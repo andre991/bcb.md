@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40411"
+id: "bcb:comunicado:40411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40411"
 titulo: "Comunicado N° 40.411"
-data_publicacao: "2023-07-14"
+data: "2023-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em integrar o grupo de controle de Instituição de Pagamento"
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-14"
 ementa: "Divulga nome de pessoa com interesse em integrar o grupo de controle de Instituição de Pagamento"
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.411
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2247"
+id: "bcb:circular:2247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2247"
 titulo: "Circular Nº 2.247"
-data_publicacao: "1992-11-05"
+data: "1992-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA VALORES BÁSICOS DE CUSTEIO (VBC) DAS SAFRAS 1991/1992 E 1992 E DISPÕE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-05"
 ementa: "ALTERA VALORES BÁSICOS DE CUSTEIO (VBC) DAS SAFRAS 1991/1992 E 1992 E DISPÕE SOBRE MEDIDAS COMPLEMENTARES DECORRENTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.247
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-439"
+id: "bcb:circular:439"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "439"
 titulo: "Circular Nº 439"
-data_publicacao: "1979-06-20"
+data: "1979-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "ESTAMPA B - LANCAMENTO DA ESTAMPA DA CEDULA CR$500,00 (QUINHENTOS CRUZEIROS). FAMILIA DE CEDULAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=439"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-06-20"
 ementa: "ESTAMPA B - LANCAMENTO DA ESTAMPA DA CEDULA CR$500,00 (QUINHENTOS CRUZEIROS). FAMILIA DE CEDULAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=439"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 439
 

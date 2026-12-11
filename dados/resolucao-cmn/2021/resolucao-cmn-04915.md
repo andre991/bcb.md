@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4915"
+id: "bcb:resolucao-cmn:4915"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4915"
 titulo: "Resolução CMN N° 4.915"
-data_publicacao: "2021-06-22"
+data: "2021-06-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta regras do Programa de Garantia à Atividade Agropecuária atinentes ao conceito de empreendimento, ao enquadramento da operação de crédito rural no programa, à devolução do adicional e à comprovação de perdas em caso de solicitação de cobertura."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4915"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-22"
 ementa: "Ajusta regras do Programa de Garantia à Atividade Agropecuária atinentes ao conceito de empreendimento, ao enquadramento da operação de crédito rural no programa, à devolução do adicional e à comprovação de perdas em caso de solicitação de cobertura."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4915"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.915
 

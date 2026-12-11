@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15677"
+id: "bcb:comunicado:15677"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15677"
 titulo: "COMUNICADO N. 015677"
-data_publicacao: "2007-05-09"
+data: "2007-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração nas empresas Citibank Leasing S.A. - Arrendamento Mercantil, Citibank Companhia Hipotecária, Banco Citicard S.A. e Banco Citibank S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15677"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração nas empresas Citibank Leasing S.A. - Arrendamento Mercantil, Citibank Companhia Hipotecária, Banco Citicard S.A. e Banco Citibank S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15677"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015677
 

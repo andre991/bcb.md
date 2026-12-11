@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5204"
+id: "bcb:resolucao-cmn:5204"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5204"
 titulo: "Resolução CMN N° 5.204"
-data_publicacao: "2025-04-04"
+data: "2025-04-04"
 orgao: "Conselho Monetário Nacional"
+resumo: "Autoriza a prorrogação do prazo de pagamento das operações de crédito rural de custeio contratadas com recursos do Fundo Constitucional de Financiamento do Nordeste – FNE, no período de 2 de janeiro de 2022 a 31 de julho de 2022, por agricultores familiares, mini e pequenos produtores rurais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5204"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-04"
 ementa: "Autoriza a prorrogação do prazo de pagamento das operações de crédito rural de custeio contratadas com recursos do Fundo Constitucional de Financiamento do Nordeste – FNE, no período de 2 de janeiro de 2022 a 31 de julho de 2022, por agricultores familiares, mini e pequenos produtores rurais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5204"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.204
 

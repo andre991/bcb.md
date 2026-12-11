@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41531"
+id: "bcb:comunicado:41531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41531"
 titulo: "Comunicado N° 41.531"
-data_publicacao: "2024-04-23"
+data: "2024-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 1º de setembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-23"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 1º de setembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.531
 

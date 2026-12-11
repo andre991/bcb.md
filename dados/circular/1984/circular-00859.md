@@ -1,15 +1,20 @@
 ---
-id: "circular-859"
+id: "bcb:circular:859"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "859"
 titulo: "Circular Nº 859"
-data_publicacao: "1984-05-15"
+data: "1984-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Títulos privados de renda fixa - veda as instituições financeiras de realizarem operações comumente conhecidas por \"carteirões\" ou carteira particular de renda fixa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=859"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-05-15"
 ementa: "Títulos privados de renda fixa - veda as instituições financeiras de realizarem operações comumente conhecidas por \"carteirões\" ou carteira particular de renda fixa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=859"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 859
 

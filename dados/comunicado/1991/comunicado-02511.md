@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2511"
+id: "bcb:comunicado:2511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2511"
 titulo: "COMUNICADO N. 002511"
-data_publicacao: "1991-08-16"
+data: "1991-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO NA ESPESSURA E PESO DE MOEDAS METALICAS. --------------------------------------"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-16"
 ementa: "ALTERACAO NA ESPESSURA E PESO DE MOEDAS METALICAS. --------------------------------------"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002511
 

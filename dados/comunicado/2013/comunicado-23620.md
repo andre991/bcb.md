@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23620"
+id: "bcb:comunicado:23620"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23620"
 titulo: "Comunicado Nº 23.620"
-data_publicacao: "2013-03-19"
+data: "2013-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados de Colorado e Região - Sicoob Colorado"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23620"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados de Colorado e Região - Sicoob Colorado"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23620"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.620
 

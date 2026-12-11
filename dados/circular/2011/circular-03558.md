@@ -1,15 +1,20 @@
 ---
-id: "circular-3558"
+id: "bcb:circular:3558"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3558"
 titulo: "Circular Nº 3.558"
-data_publicacao: "2011-09-16"
+data: "2011-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prevenção de riscos na contratação de operações e na prestação de serviços por parte das administradoras de consórcio e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3558"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-16"
 ementa: "Dispõe sobre a prevenção de riscos na contratação de operações e na prestação de serviços por parte das administradoras de consórcio e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3558"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.558
 

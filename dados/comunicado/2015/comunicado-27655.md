@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27655"
+id: "bcb:comunicado:27655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27655"
 titulo: "Comunicado Nº 27.655"
-data_publicacao: "2015-04-16"
+data: "2015-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento do segundo conjunto de nove moedas comemorativas do programa numismático dos Jogos Olímpicos e Paralímpicos Rio 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-16"
 ementa: "Divulga o lançamento do segundo conjunto de nove moedas comemorativas do programa numismático dos Jogos Olímpicos e Paralímpicos Rio 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.655
 

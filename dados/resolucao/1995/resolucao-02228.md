@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2228"
+id: "bcb:resolucao:2228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2228"
 titulo: "Resolução Nº 2.228"
-data_publicacao: "1995-12-20"
+data: "1995-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições da Resolução nº 1.065, de 05.12.85, que regulamenta a aplicação de penalidades."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-20"
 ementa: "Altera disposições da Resolução nº 1.065, de 05.12.85, que regulamenta a aplicação de penalidades."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.228
 

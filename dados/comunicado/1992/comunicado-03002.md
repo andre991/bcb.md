@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3002"
+id: "bcb:comunicado:3002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3002"
 titulo: "COMUNICADO N. 003002"
-data_publicacao: "1992-09-09"
+data: "1992-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 10 DE SETEMBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-09"
 ementa: "FIXA A TRD PARA O DIA 10 DE SETEMBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003002
 

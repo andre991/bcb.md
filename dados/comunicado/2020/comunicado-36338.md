@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36338"
+id: "bcb:comunicado:36338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36338"
 titulo: "Comunicado N° 36.338"
-data_publicacao: "2020-10-30"
+data: "2020-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-30"
 ementa: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.338
 

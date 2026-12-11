@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9207"
+id: "bcb:comunicado:9207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9207"
 titulo: "COMUNICADO N. 009207"
-data_publicacao: "2002-01-23"
+data: "2002-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Complementa o disposto no Comunicado n. 9.203, de 2002, que trata da suspensão, no último dia 21, do atendimento ao público em dependências de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-23"
 ementa: "Complementa o disposto no Comunicado n. 9.203, de 2002, que trata da suspensão, no último dia 21, do atendimento ao público em dependências de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009207
 

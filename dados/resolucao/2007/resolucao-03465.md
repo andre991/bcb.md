@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3465"
+id: "bcb:resolucao:3465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3465"
 titulo: "Resolução Nº 3.465"
-data_publicacao: "2007-06-29"
+data: "2007-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os prazos estabelecidos no caput dos arts. 9º-F e 9º-G da Resolução nº 2.827, de 30 de março de 2001, incluídos pelas Resoluções nºs 3.365, de 26 de abril de 2006, e 3.372, de 16 de junho de 2006, com alterações posteriores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-29"
 ementa: "Altera os prazos estabelecidos no caput dos arts. 9º-F e 9º-G da Resolução nº 2.827, de 30 de março de 2001, incluídos pelas Resoluções nºs 3.365, de 26 de abril de 2006, e 3.372, de 16 de junho de 2006, com alterações posteriores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.465
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4134"
+id: "bcb:resolucao:4134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4134"
 titulo: "Resolução Nº 4.134"
-data_publicacao: "2012-09-05"
+data: "2012-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de operações de crédito rural de custeio para produtores rurais que tiveram prejuízos em decorrência da estiagem em Municípios dos Estados da Região Sul."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-05"
 ementa: "Autoriza a renegociação de operações de crédito rural de custeio para produtores rurais que tiveram prejuízos em decorrência da estiagem em Municípios dos Estados da Região Sul."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.134
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3870"
+id: "bcb:carta-circular:3870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3870"
 titulo: "Carta Circular N° 3.870"
-data_publicacao: "2018-03-19"
+data: "2018-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação da Carta Circular nº 3.853, de 19 de dezembro de 2017, que detalha rubricas contábeis a serem utilizadas no cálculo da parcela dos ativos ponderados pelo risco na forma simplificada (RWAS5) no que se refere ao risco de crédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-19"
 ementa: "Altera a redação da Carta Circular nº 3.853, de 19 de dezembro de 2017, que detalha rubricas contábeis a serem utilizadas no cálculo da parcela dos ativos ponderados pelo risco na forma simplificada (RWAS5) no que se refere ao risco de crédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.870
 

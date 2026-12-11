@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2483"
+id: "bcb:comunicado:2483"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2483"
 titulo: "COMUNICADO N. 002483"
-data_publicacao: "1991-07-31"
+data: "1991-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA OS DIAS 02, 03, 04 E 05.08.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2483"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-31"
 ementa: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA OS DIAS 02, 03, 04 E 05.08.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2483"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002483
 

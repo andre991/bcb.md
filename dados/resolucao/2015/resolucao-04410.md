@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4410"
+id: "bcb:resolucao:4410"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4410"
 titulo: "Resolução Nº 4.410"
-data_publicacao: "2015-05-28"
+data: "2015-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução nº 3.932, de 16 de dezembro de 2010, que consolida as normas sobre direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE), e dispõe sobre a Letra de Crédito do Agronegócio (LCA) e a Letra de Crédito Imobiliário (LCI)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4410"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-28"
 ementa: "Altera o Regulamento anexo à Resolução nº 3.932, de 16 de dezembro de 2010, que consolida as normas sobre direcionamento dos recursos captados em depósitos de poupança pelas entidades integrantes do Sistema Brasileiro de Poupança e Empréstimo (SBPE), e dispõe sobre a Letra de Crédito do Agronegócio (LCA) e a Letra de Crédito Imobiliário (LCI)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4410"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.410
 

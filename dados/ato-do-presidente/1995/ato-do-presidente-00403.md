@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-403"
+id: "bcb:ato-do-presidente:403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "403"
 titulo: "ATO-PRESI N. 000403"
-data_publicacao: "1995-11-07"
+data: "1995-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 30.09.88, publicado no Diario Oficial da Uniao de 05.10.88, a ETICA DISTRIBUIDORA DE TITULOS E VA- LORES MOBILIARIOS LTDA. (CGC n. 13.951.579/0001-10), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-07"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 30.09.88, publicado no Diario Oficial da Uniao de 05.10.88, a ETICA DISTRIBUIDORA DE TITULOS E VA- LORES MOBILIARIOS LTDA. (CGC n. 13.951.579/0001-10), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000403
 

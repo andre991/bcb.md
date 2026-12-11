@@ -1,15 +1,20 @@
 ---
-id: "circular-469"
+id: "bcb:circular:469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "469"
 titulo: "Circular Nº 469"
-data_publicacao: "1979-11-01"
+data: "1979-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ASSISTENCIA FINANCEIRA ESPECIAL A AGROPECUARISTAS DA REGIAO NORDESTE - INCLUSAO DE BANCOS PRIVADOS - REFORCO DA VERBA DESTINADA AOS BANCOSESTADUAIS DA REGIAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-11-01"
 ementa: "CREDITO RURAL - ASSISTENCIA FINANCEIRA ESPECIAL A AGROPECUARISTAS DA REGIAO NORDESTE - INCLUSAO DE BANCOS PRIVADOS - REFORCO DA VERBA DESTINADA AOS BANCOSESTADUAIS DA REGIAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 469
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5819"
+id: "bcb:comunicado:5819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5819"
 titulo: "COMUNICADO N. 005819"
-data_publicacao: "1997-09-23"
+data: "1997-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 20, 21 e 22 de setembro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-23"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 20, 21 e 22 de setembro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005819
 

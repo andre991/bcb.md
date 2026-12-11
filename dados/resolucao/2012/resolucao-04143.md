@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4143"
+id: "bcb:resolucao:4143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4143"
 titulo: "Resolução Nº 4.143"
-data_publicacao: "2012-09-27"
+data: "2012-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as condições de emissão de Letras Financeiras pelos bancos de desenvolvimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-27"
 ementa: "Dispõe sobre as condições de emissão de Letras Financeiras pelos bancos de desenvolvimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.143
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3519"
+id: "bcb:carta-circular:3519"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3519"
 titulo: "Carta Circular Nº 3.519"
-data_publicacao: "2011-08-26"
+data: "2011-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos relativos à migração da posição de câmbio, decorrente da implantação do novo Sistema Câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3519"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-26"
 ementa: "Divulga procedimentos relativos à migração da posição de câmbio, decorrente da implantação do novo Sistema Câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3519"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.519
 

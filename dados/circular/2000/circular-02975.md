@@ -1,15 +1,20 @@
 ---
-id: "circular-2975"
+id: "bcb:circular:2975"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2975"
 titulo: "Circular Nº 2.975"
-data_publicacao: "2000-03-29"
+data: "2000-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para o registro dos investimentos externos nos mercados financeiro e de capitais Módulo RDE-Portfólio"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2975"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-29"
 ementa: "Estabelece condições para o registro dos investimentos externos nos mercados financeiro e de capitais Módulo RDE-Portfólio"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2975"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.975
 

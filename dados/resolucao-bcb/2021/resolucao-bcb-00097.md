@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-97"
+id: "bcb:resolucao-bcb:97"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "97"
 titulo: "Resolução BCB N° 97"
-data_publicacao: "2021-05-25"
+data: "2021-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos relativos ao processo de credenciamento e descredenciamento de Entidade de Auditoria Cooperativa e de empresa de auditoria independente para a realização das atividades de auditoria cooperativa, os requisitos para a definição do escopo da atividade de auditoria cooperativa e os critérios para a elaboração e remessa dos relatórios e documentos resultantes da auditoria cooperativa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=97"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-25"
 ementa: "Estabelece os procedimentos relativos ao processo de credenciamento e descredenciamento de Entidade de Auditoria Cooperativa e de empresa de auditoria independente para a realização das atividades de auditoria cooperativa, os requisitos para a definição do escopo da atividade de auditoria cooperativa e os critérios para a elaboração e remessa dos relatórios e documentos resultantes da auditoria cooperativa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=97"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 97
 

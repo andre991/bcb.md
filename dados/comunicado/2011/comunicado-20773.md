@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20773"
+id: "bcb:comunicado:20773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20773"
 titulo: "COMUNICADO N. 020773"
-data_publicacao: "2011-03-23"
+data: "2011-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito da Região de Araxá Ltda. - Sicoob Crediara."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-23"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito da Região de Araxá Ltda. - Sicoob Crediara."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020773
 

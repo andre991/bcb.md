@@ -1,15 +1,20 @@
 ---
-id: "circular-4027"
+id: "bcb:circular:4027"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4027"
 titulo: "Circular N° 4.027"
-data_publicacao: "2020-06-12"
+data: "2020-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Sistema de Pagamentos Instantâneos (SPI) e a Conta Pagamentos Instantâneos (Conta PI) e aprova seu regulamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4027"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-12"
 ementa: "Institui o Sistema de Pagamentos Instantâneos (SPI) e a Conta Pagamentos Instantâneos (Conta PI) e aprova seu regulamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4027"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.027
 

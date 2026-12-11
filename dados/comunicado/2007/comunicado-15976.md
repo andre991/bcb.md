@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15976"
+id: "bcb:comunicado:15976"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15976"
 titulo: "COMUNICADO N. 015976"
-data_publicacao: "2007-08-09"
+data: "2007-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às Instituições Financeiras e Bolsas de Valores comunicação de autoridade judicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15976"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-09"
 ementa: "Transmite às Instituições Financeiras e Bolsas de Valores comunicação de autoridade judicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15976"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015976
 

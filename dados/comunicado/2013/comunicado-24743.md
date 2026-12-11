@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24743"
+id: "bcb:comunicado:24743"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24743"
 titulo: "Comunicado Nº 24.743"
-data_publicacao: "2013-10-29"
+data: "2013-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a eliminação da grade horária STR05 e a alteração das grades horárias STR02 e RDC02, no âmbito do Sistema de Transferência de Reservas - STR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24743"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-29"
 ementa: "Divulga a eliminação da grade horária STR05 e a alteração das grades horárias STR02 e RDC02, no âmbito do Sistema de Transferência de Reservas - STR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24743"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.743
 

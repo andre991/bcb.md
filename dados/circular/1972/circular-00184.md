@@ -1,15 +1,20 @@
 ---
-id: "circular-184"
+id: "bcb:circular:184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "184"
 titulo: "Circular Nº 184"
-data_publicacao: "1972-07-04"
+data: "1972-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova modelos de cédula hipotecária e de endosso."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-07-04"
 ementa: "Aprova modelos de cédula hipotecária e de endosso."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 184
 

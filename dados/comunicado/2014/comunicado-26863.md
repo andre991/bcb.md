@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26863"
+id: "bcb:comunicado:26863"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26863"
 titulo: "Comunicado Nº 26.863"
-data_publicacao: "2014-12-04"
+data: "2014-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Oeste, Sicredi Oeste PR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26863"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão do Oeste, Sicredi Oeste PR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26863"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.863
 

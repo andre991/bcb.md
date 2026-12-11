@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19457"
+id: "bcb:comunicado:19457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19457"
 titulo: "COMUNICADO N. 019457"
-data_publicacao: "2010-03-17"
+data: "2010-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 18 de março de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-17"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 18 de março de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019457
 

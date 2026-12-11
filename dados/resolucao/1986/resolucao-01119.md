@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1119"
+id: "bcb:resolucao:1119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1119"
 titulo: "Resolução Nº 1.119"
-data_publicacao: "1986-04-04"
+data: "1986-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA NA LIQUIDACAO DAS OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE FIO DE RAIOM ACETATO ATE 30/06/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-04-04"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA NA LIQUIDACAO DAS OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE FIO DE RAIOM ACETATO ATE 30/06/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.119
 

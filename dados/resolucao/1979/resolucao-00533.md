@@ -1,15 +1,20 @@
 ---
-id: "resolucao-533"
+id: "bcb:resolucao:533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "533"
 titulo: "Resolução Nº 533"
-data_publicacao: "1979-04-18"
+data: "1979-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS DOS BANCOS COMERCIAIS - MODIFICACAO DAS SISTEMATICAS DE CALCULO E AJUSTAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-04-18"
 ementa: "DEPOSITOS COMPULSORIOS DOS BANCOS COMERCIAIS - MODIFICACAO DAS SISTEMATICAS DE CALCULO E AJUSTAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 533
 

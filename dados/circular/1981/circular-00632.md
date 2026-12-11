@@ -1,15 +1,20 @@
 ---
-id: "circular-632"
+id: "bcb:circular:632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "632"
 titulo: "Circular Nº 632"
-data_publicacao: "1981-05-07"
+data: "1981-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "EXTENSAO A OUTROS MUNICIPIOS DO ESTADO DA BAHIA DA ASSISTENCIA FINANCEIRA A AGROPECUARISTAS DE QUE TRATA A CIRCULAR 626, DE 03/04/81 - ACRESCIMO DOS MUNICIPIOS DE ANAGE, BARRA DO CHOCA, ENCRUZILHADA E CAATIBA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-05-07"
 ementa: "EXTENSAO A OUTROS MUNICIPIOS DO ESTADO DA BAHIA DA ASSISTENCIA FINANCEIRA A AGROPECUARISTAS DE QUE TRATA A CIRCULAR 626, DE 03/04/81 - ACRESCIMO DOS MUNICIPIOS DE ANAGE, BARRA DO CHOCA, ENCRUZILHADA E CAATIBA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 632
 

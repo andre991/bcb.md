@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20065"
+id: "bcb:comunicado:20065"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20065"
 titulo: "COMUNICADO N. 020065"
-data_publicacao: "2010-08-24"
+data: "2010-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Maxxicam S.A. Corretora de Câmbio e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20065"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-24"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Maxxicam S.A. Corretora de Câmbio e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20065"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020065
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2854"
+id: "bcb:circular:2854"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2854"
 titulo: "Circular Nº 2.854"
-data_publicacao: "1998-12-29"
+data: "1998-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a confecção, o fornecimento e a utilização de formulários de cheques."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2854"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-29"
 ementa: "Dispõe sobre a confecção, o fornecimento e a utilização de formulários de cheques."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2854"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.854
 

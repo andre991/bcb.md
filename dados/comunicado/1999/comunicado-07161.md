@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7161"
+id: "bcb:comunicado:7161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7161"
 titulo: "COMUNICADO N. 007161"
-data_publicacao: "1999-12-21"
+data: "1999-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre os procedimentos a serem adotados na contratacao de operacoes de credito com orgaos e entidades da Administracao Indireta da Uniao, dos Estados, do Distrito Federal e dos Municipios"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-21"
 ementa: "Dispoe sobre os procedimentos a serem adotados na contratacao de operacoes de credito com orgaos e entidades da Administracao Indireta da Uniao, dos Estados, do Distrito Federal e dos Municipios"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007161
 

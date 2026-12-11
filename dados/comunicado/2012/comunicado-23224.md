@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23224"
+id: "bcb:comunicado:23224"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23224"
 titulo: "Comunicado Nº 23.224"
-data_publicacao: "2012-12-10"
+data: "2012-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Informa o início da vigência do Sistema de Transferência de Arquivos (STA) para envio de informações ao novo sistema Registro Comum de Operações Rurais (Recor)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23224"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-10"
 ementa: "Informa o início da vigência do Sistema de Transferência de Arquivos (STA) para envio de informações ao novo sistema Registro Comum de Operações Rurais (Recor)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23224"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.224
 

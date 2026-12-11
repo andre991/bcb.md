@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24621"
+id: "bcb:comunicado:24621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24621"
 titulo: "Comunicado Nº 24.621"
-data_publicacao: "2013-10-07"
+data: "2013-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento do Espírito Santo S/A - BANDES"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-07"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento do Espírito Santo S/A - BANDES"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.621
 

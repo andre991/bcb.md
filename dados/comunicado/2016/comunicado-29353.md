@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29353"
+id: "bcb:comunicado:29353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29353"
 titulo: "Comunicado N° 29.353"
-data_publicacao: "2016-04-12"
+data: "2016-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às cooperativas singulares de crédito requisito necessário para teste, em homologação, do Sistema Bacen Jud 2.0."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-12"
 ementa: "Comunica às cooperativas singulares de crédito requisito necessário para teste, em homologação, do Sistema Bacen Jud 2.0."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.353
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28657"
+id: "bcb:comunicado:28657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28657"
 titulo: "Comunicado N° 28.657"
-data_publicacao: "2015-10-26"
+data: "2015-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da CNDP Participações Ltda ."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade da CNDP Participações Ltda ."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.657
 

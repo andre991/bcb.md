@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4895"
+id: "bcb:resolucao-cmn:4895"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4895"
 titulo: "Resolução CMN N° 4.895"
-data_publicacao: "2021-02-26"
+data: "2021-02-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Atualiza e consolida as regras aplicáveis à fiscalização das operações de crédito rural pelas instituições financeiras e consolida as regras sobre desclassificação e reclassificação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4895"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-26"
 ementa: "Atualiza e consolida as regras aplicáveis à fiscalização das operações de crédito rural pelas instituições financeiras e consolida as regras sobre desclassificação e reclassificação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4895"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.895
 

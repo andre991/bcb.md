@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1700"
+id: "bcb:resolucao:1700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1700"
 titulo: "Resolução Nº 1.700"
-data_publicacao: "1990-04-06"
+data: "1990-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "ESTENDE A LINHA ESPECIAL DE CRÉDITO INSTITUÍDA PELA RESOLUÇÃO Nº 1.692, DE 18.03.90, PARA PAGAMENTO DE EMPREGADOS E TRABALHADORES RURAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-06"
 ementa: "ESTENDE A LINHA ESPECIAL DE CRÉDITO INSTITUÍDA PELA RESOLUÇÃO Nº 1.692, DE 18.03.90, PARA PAGAMENTO DE EMPREGADOS E TRABALHADORES RURAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.700
 

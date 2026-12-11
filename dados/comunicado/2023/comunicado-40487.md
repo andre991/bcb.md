@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40487"
+id: "bcb:comunicado:40487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40487"
 titulo: "Comunicado N° 40.487"
-data_publicacao: "2023-08-02"
+data: "2023-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a aprovação da Convenção entre as entidades registradoras de recebíveis de arranjos de pagamento, conforme art. 26, § 1º da Resolução BCB nº 264, de 25 de novembro de 2022, pela Diretoria Colegiada deste Banco Central"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-02"
 ementa: "Divulga a aprovação da Convenção entre as entidades registradoras de recebíveis de arranjos de pagamento, conforme art. 26, § 1º da Resolução BCB nº 264, de 25 de novembro de 2022, pela Diretoria Colegiada deste Banco Central"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.487
 

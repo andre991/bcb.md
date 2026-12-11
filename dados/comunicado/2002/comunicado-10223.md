@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10223"
+id: "bcb:comunicado:10223"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10223"
 titulo: "COMUNICADO N. 010223"
-data_publicacao: "2002-10-08"
+data: "2002-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda ao Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10223"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-08"
 ementa: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda ao Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10223"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010223
 

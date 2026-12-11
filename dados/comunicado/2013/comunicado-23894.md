@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23894"
+id: "bcb:comunicado:23894"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23894"
 titulo: "Comunicado Nº 23.894"
-data_publicacao: "2013-05-08"
+data: "2013-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração/direção no HSBC Bank Brasil S.A. - Banco Múltiplo e HSBC (Brasil) Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23894"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-08"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração/direção no HSBC Bank Brasil S.A. - Banco Múltiplo e HSBC (Brasil) Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23894"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.894
 

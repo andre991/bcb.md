@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-606"
+id: "bcb:resolucao-bcb:606"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "606"
 titulo: "Resolução BCB N° 606"
-data_publicacao: "2026-11-19"
+data: "2026-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções BCB ns. 75, de 23 de fevereiro de 2021, e 129, de 19 de agosto de 2021, e o Regulamento do Sistema Especial de Liquidação e de Custódia – Selic, anexo à Resolução BCB nº 55, de 16 de dezembro de 2020, para dispor sobre o procedimento de adesão facultativa para a readequação dos valores financeiros das operações compromissadas com livre movimentação dos títulos efetuadas pelo Banco Central do Brasil, a constituição de depósitos voluntários a prazo de instituições financeiras não liquidantes no Banco Central do Brasil para fins de política monetária e a atualização de práticas operacionais e nomenclaturas no referido Regulamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-19"
 ementa: "Altera as Resoluções BCB ns. 75, de 23 de fevereiro de 2021, e 129, de 19 de agosto de 2021, e o Regulamento do Sistema Especial de Liquidação e de Custódia – Selic, anexo à Resolução BCB nº 55, de 16 de dezembro de 2020, para dispor sobre o procedimento de adesão facultativa para a readequação dos valores financeiros das operações compromissadas com livre movimentação dos títulos efetuadas pelo Banco Central do Brasil, a constituição de depósitos voluntários a prazo de instituições financeiras não liquidantes no Banco Central do Brasil para fins de política monetária e a atualização de práticas operacionais e nomenclaturas no referido Regulamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=606"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 606
 

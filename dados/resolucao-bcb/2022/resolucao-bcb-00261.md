@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-261"
+id: "bcb:resolucao-bcb:261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "261"
 titulo: "Resolução BCB N° 261"
-data_publicacao: "2022-11-22"
+data: "2022-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera prazos relativos à cobrança e ao pagamento do custo financeiro pela instituição financeira que incorrer em descumprimento das exigibilidades e das subexigibilidades de direcionamento de recursos para aplicação em crédito rural, de que trata a Seção 5 (Cálculo e Cobrança de Custo Financeiro por Deficiência no Cumprimento das Exigibilidades) do Capítulo 6 (Recursos) do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-22"
 ementa: "Altera prazos relativos à cobrança e ao pagamento do custo financeiro pela instituição financeira que incorrer em descumprimento das exigibilidades e das subexigibilidades de direcionamento de recursos para aplicação em crédito rural, de que trata a Seção 5 (Cálculo e Cobrança de Custo Financeiro por Deficiência no Cumprimento das Exigibilidades) do Capítulo 6 (Recursos) do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 261
 

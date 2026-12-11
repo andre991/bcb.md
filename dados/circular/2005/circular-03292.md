@@ -1,15 +1,20 @@
 ---
-id: "circular-3292"
+id: "bcb:circular:3292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3292"
 titulo: "Circular Nº 3.292"
-data_publicacao: "2005-09-21"
+data: "2005-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Extingue a exigibilidade referente ao recolhimento compulsório e ao encaixe obrigatório sobre adiantamentos relativos a operações de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-21"
 ementa: "Extingue a exigibilidade referente ao recolhimento compulsório e ao encaixe obrigatório sobre adiantamentos relativos a operações de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.292
 

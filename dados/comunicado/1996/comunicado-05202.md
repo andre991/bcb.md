@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5202"
+id: "bcb:comunicado:5202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5202"
 titulo: "COMUNICADO N. 005202"
-data_publicacao: "1996-07-08"
+data: "1996-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da remuneracao dos va- lores pertinentes ao recolhimento do encaixe obrigatorio sobre os recursos de depositos de poupanca."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-08"
 ementa: "Esclarece acerca da remuneracao dos va- lores pertinentes ao recolhimento do encaixe obrigatorio sobre os recursos de depositos de poupanca."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005202
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4022"
+id: "bcb:carta-circular:4022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4022"
 titulo: "Carta Circular N° 4.022"
-data_publicacao: "2020-04-09"
+data: "2020-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazo máximo para solicitação de cadastro no PIX e no Sistema de Pagamentos Instantâneos (SPI) para fins de participação na etapa formal de homologação no âmbito do processo de implantação do PIX."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-09"
 ementa: "Estabelece prazo máximo para solicitação de cadastro no PIX e no Sistema de Pagamentos Instantâneos (SPI) para fins de participação na etapa formal de homologação no âmbito do processo de implantação do PIX."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.022
 

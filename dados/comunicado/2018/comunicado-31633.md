@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31633"
+id: "bcb:comunicado:31633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31633"
 titulo: "Comunicado N° 31.633"
-data_publicacao: "2018-02-06"
+data: "2018-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Bradesco BBI S.A., Ágora Corretora de Títulos e Valores Mobiliários S.A., Bradesco S.A. Corretora de Títulos e Valores Mobiliários e Bradesco-Kirton Corretora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Bradesco BBI S.A., Ágora Corretora de Títulos e Valores Mobiliários S.A., Bradesco S.A. Corretora de Títulos e Valores Mobiliários e Bradesco-Kirton Corretora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.633
 

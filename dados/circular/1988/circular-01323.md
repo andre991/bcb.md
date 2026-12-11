@@ -1,15 +1,20 @@
 ---
-id: "circular-1323"
+id: "bcb:circular:1323"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1323"
 titulo: "Circular Nº 1.323"
-data_publicacao: "1988-06-29"
+data: "1988-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA BRASILEIRO DE POUPANCA E EMPRESTIMO (SBPE) - CADERNETA DE POUPANCA. ESTABELECE QUE AS INSTITUICOES CAPTADORAS DE DEPOSITOS PODERAO CONSIDERAR COMO INATIVAS AS CONTAS COM SALDO IGUAL OU INFERIOR A 1 (UMA) OBRIGACAO DO TESOURO NACIONAL (OTN), E QUE NAO TENHAM ACOLHIDO QUALQUER DEPOSITO OU RETIRADA DE SEU TITULAR DURANTE 12 MESES ININTERRUPTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1323"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-06-29"
 ementa: "SISTEMA BRASILEIRO DE POUPANCA E EMPRESTIMO (SBPE) - CADERNETA DE POUPANCA. ESTABELECE QUE AS INSTITUICOES CAPTADORAS DE DEPOSITOS PODERAO CONSIDERAR COMO INATIVAS AS CONTAS COM SALDO IGUAL OU INFERIOR A 1 (UMA) OBRIGACAO DO TESOURO NACIONAL (OTN), E QUE NAO TENHAM ACOLHIDO QUALQUER DEPOSITO OU RETIRADA DE SEU TITULAR DURANTE 12 MESES ININTERRUPTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1323"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.323
 

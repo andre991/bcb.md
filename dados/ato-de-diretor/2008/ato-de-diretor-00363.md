@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-363"
+id: "bcb:ato-de-diretor:363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "363"
 titulo: "ATO-DE-DIRETOR N. 000363"
-data_publicacao: "2008-09-09"
+data: "2008-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na EMPREENDIMENTOS MAFRA LTDA. (CNPJ 21.997.259/0001-29), em liquidação extrajudicial, com sede em Belo Horizonte (MG), COMISSÃO composta por ROBERTO ASSUNÇÃO GOMES (Matrícula 8.631.600-1) na função de Presidente, JOSÉ NONATO FERNANDES (Matrícula 5.730.229-4), na função de Relator e RODRIGO JOSÉ FRANCO SILVA (Matrícula 8.710.520-9), na função de Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-09"
 ementa: "I - designar, para proceder a INQUÉRITO na EMPREENDIMENTOS MAFRA LTDA. (CNPJ 21.997.259/0001-29), em liquidação extrajudicial, com sede em Belo Horizonte (MG), COMISSÃO composta por ROBERTO ASSUNÇÃO GOMES (Matrícula 8.631.600-1) na função de Presidente, JOSÉ NONATO FERNANDES (Matrícula 5.730.229-4), na função de Relator e RODRIGO JOSÉ FRANCO SILVA (Matrícula 8.710.520-9), na função de Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000363
 

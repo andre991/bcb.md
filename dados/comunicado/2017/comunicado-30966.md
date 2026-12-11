@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30966"
+id: "bcb:comunicado:30966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30966"
 titulo: "Comunicado N° 30.966"
-data_publicacao: "2017-07-11"
+data: "2017-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-07-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.966
 

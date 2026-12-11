@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45268"
+id: "bcb:comunicado:45268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45268"
 titulo: "Comunicado N° 45.268"
-data_publicacao: "2026-05-19"
+data: "2026-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-19"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.268
 

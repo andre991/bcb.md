@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-461"
+id: "bcb:ato-do-presidente:461"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "461"
 titulo: "ATO-PRESI N. 000461"
-data_publicacao: "1996-01-16"
+data: "1996-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a intervencao na IEP ITAPIRACEM EMPREENDIMENTOS E PARTICIPACOES S.A. (CGC n. 00.266.723/0001-37, com sede em Salvador (BA);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=461"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-16"
 ementa: "I - decretar, por extensao, a intervencao na IEP ITAPIRACEM EMPREENDIMENTOS E PARTICIPACOES S.A. (CGC n. 00.266.723/0001-37, com sede em Salvador (BA);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=461"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000461
 

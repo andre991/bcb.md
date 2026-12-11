@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-39"
+id: "bcb:instrucao-normativa-bcb:39"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "39"
 titulo: "Instrução Normativa BCB N° 39"
-data_publicacao: "2020-11-03"
+data: "2020-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e altera rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=39"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-03"
 ementa: "Cria e altera rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=39"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 39
 

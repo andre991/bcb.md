@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-163"
+id: "bcb:instrucao-normativa-bcb:163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "163"
 titulo: "Instrução Normativa BCB N° 163"
-data_publicacao: "2021-10-01"
+data: "2021-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados para a adesão, contratação e pagamento de operações de empréstimo por meio da Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG), de que tratam a Resolução BCB nº 144, de 24 de setembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-01"
 ementa: "Divulga procedimentos a serem observados para a adesão, contratação e pagamento de operações de empréstimo por meio da Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG), de que tratam a Resolução BCB nº 144, de 24 de setembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 163
 

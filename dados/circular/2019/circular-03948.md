@@ -1,15 +1,20 @@
 ---
-id: "circular-3948"
+id: "bcb:circular:3948"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3948"
 titulo: "Circular N° 3.948"
-data_publicacao: "2019-06-25"
+data: "2019-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.644, de 4 de março de 2013, estabelecendo novos tratamentos para exposições com garantias imobiliárias no arcabouço prudencial para o risco de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3948"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-25"
 ementa: "Altera a Circular nº 3.644, de 4 de março de 2013, estabelecendo novos tratamentos para exposições com garantias imobiliárias no arcabouço prudencial para o risco de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3948"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.948
 

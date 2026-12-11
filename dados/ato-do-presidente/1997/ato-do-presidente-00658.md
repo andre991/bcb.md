@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-658"
+id: "bcb:ato-do-presidente:658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "658"
 titulo: "ATO-PRESI N. 000658"
-data_publicacao: "1997-04-03"
+data: "1997-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetido, por Ato de 26.09.94, publicado no Diario Oficial da Uniao de 27.09.94, o TECHCON CONSORCIO NACIONAL LTDA. (CGC n. 25.461.393/0001-61), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-03"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetido, por Ato de 26.09.94, publicado no Diario Oficial da Uniao de 27.09.94, o TECHCON CONSORCIO NACIONAL LTDA. (CGC n. 25.461.393/0001-61), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000658
 

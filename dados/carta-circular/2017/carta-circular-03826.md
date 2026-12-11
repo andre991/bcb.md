@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3826"
+id: "bcb:carta-circular:3826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3826"
 titulo: "Carta Circular N° 3.826"
-data_publicacao: "2017-06-13"
+data: "2017-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe, no âmbito do Programa de Garantia da Atividade Agropecuária, sobre as informações dos recursos administrativos enviados à Comissão Especial de Recursos a serem transmitidas ao Banco Central do Brasil por meio do Sistema de Operações do Crédito Rural e do Proagro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-13"
 ementa: "Dispõe, no âmbito do Programa de Garantia da Atividade Agropecuária, sobre as informações dos recursos administrativos enviados à Comissão Especial de Recursos a serem transmitidas ao Banco Central do Brasil por meio do Sistema de Operações do Crédito Rural e do Proagro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.826
 

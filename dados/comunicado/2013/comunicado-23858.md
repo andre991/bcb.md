@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23858"
+id: "bcb:comunicado:23858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23858"
 titulo: "Comunicado Nº 23.858"
-data_publicacao: "2013-05-03"
+data: "2013-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga às instituições financeiras e às bolsas de valores o teor de ofícios subscritos pelo Juiz de Direito da Primeira Vara Empresarial da Comarca do Rio de Janeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-03"
 ementa: "Divulga às instituições financeiras e às bolsas de valores o teor de ofícios subscritos pelo Juiz de Direito da Primeira Vara Empresarial da Comarca do Rio de Janeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.858
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2709"
+id: "bcb:comunicado:2709"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2709"
 titulo: "COMUNICADO N. 002709"
-data_publicacao: "1992-02-06"
+data: "1992-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O IMPEDIMENTO PARA PRESTAR SERVICOS PARA O PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA-PROAGRO, NA FORMA DO MCR 1-6-2."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2709"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-06"
 ementa: "COMUNICA O IMPEDIMENTO PARA PRESTAR SERVICOS PARA O PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA-PROAGRO, NA FORMA DO MCR 1-6-2."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2709"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002709
 

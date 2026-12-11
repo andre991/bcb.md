@@ -1,15 +1,20 @@
 ---
-id: "circular-1458"
+id: "bcb:circular:1458"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1458"
 titulo: "Circular Nº 1.458"
-data_publicacao: "1989-03-13"
+data: "1989-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre liquidação das operações ativas e passivas das instituições financeiras, realizadas no mercado financeiro, com cláusula de correção monetária vinculada a OTN ou a OTN fiscal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1458"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-13"
 ementa: "Baixa normas sobre liquidação das operações ativas e passivas das instituições financeiras, realizadas no mercado financeiro, com cláusula de correção monetária vinculada a OTN ou a OTN fiscal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1458"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.458
 

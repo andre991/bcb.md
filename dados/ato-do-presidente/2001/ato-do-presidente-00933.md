@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-933"
+id: "bcb:ato-do-presidente:933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "933"
 titulo: "ATO-PRESI N. 000933"
-data_publicacao: "2001-08-01"
+data: "2001-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar, por extensao, a liquidacao extrajudicial da CORRETORA DE CAMBIO E VALORES MOBILIARIOS CESAR SANTOS NEVES S.A. (CNPJ 36.348.324/0001-62), com sede em Vitoria (ES);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-01"
 ementa: "I _ decretar, por extensao, a liquidacao extrajudicial da CORRETORA DE CAMBIO E VALORES MOBILIARIOS CESAR SANTOS NEVES S.A. (CNPJ 36.348.324/0001-62), com sede em Vitoria (ES);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000933
 

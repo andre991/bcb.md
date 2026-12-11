@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3226"
+id: "bcb:carta-circular:3226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3226"
 titulo: "Carta Circular Nº 3.226"
-data_publicacao: "2006-02-09"
+data: "2006-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da comparação, nas demonstrações contábeis de grupos de consórcio, do exercício de 2005 e do primeiro semestre de 2006 com períodos anteriores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-09"
 ementa: "Esclarece acerca da comparação, nas demonstrações contábeis de grupos de consórcio, do exercício de 2005 e do primeiro semestre de 2006 com períodos anteriores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.226
 

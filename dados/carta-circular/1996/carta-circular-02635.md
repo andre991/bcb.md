@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2635"
+id: "bcb:carta-circular:2635"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2635"
 titulo: "Carta Circular Nº 2.635"
-data_publicacao: "1996-03-15"
+data: "1996-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de municipios do Estado do Parana considerados aptos para o plantio de trigo, conforme previsto no art. 1o, \"caput\" e 3o, da Resolucao no 2.259, de 15.03.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2635"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-15"
 ementa: "Divulga relacao de municipios do Estado do Parana considerados aptos para o plantio de trigo, conforme previsto no art. 1o, \"caput\" e 3o, da Resolucao no 2.259, de 15.03.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2635"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.635
 

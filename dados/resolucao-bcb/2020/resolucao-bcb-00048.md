@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-48"
+id: "bcb:resolucao-bcb:48"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "48"
 titulo: "Resolução BCB N° 48"
-data_publicacao: "2020-12-10"
+data: "2020-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.876, de 31 de janeiro de 2018, que dispõe sobre metodologias e procedimentos para a avaliação da suficiência do valor de Patrimônio de Referência (PR) mantido para a cobertura do risco de variação das taxas de juros em instrumentos classificados na carteira bancária (IRRBB), a identificação, mensuração e controle do IRRBB e a remessa ao Banco Central do Brasil de informações relativas ao IRRBB, e revoga a Circular nº 3.365, de 12 de setembro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=48"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-10"
 ementa: "Altera a Circular nº 3.876, de 31 de janeiro de 2018, que dispõe sobre metodologias e procedimentos para a avaliação da suficiência do valor de Patrimônio de Referência (PR) mantido para a cobertura do risco de variação das taxas de juros em instrumentos classificados na carteira bancária (IRRBB), a identificação, mensuração e controle do IRRBB e a remessa ao Banco Central do Brasil de informações relativas ao IRRBB, e revoga a Circular nº 3.365, de 12 de setembro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=48"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 48
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20717"
+id: "bcb:comunicado:20717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20717"
 titulo: "COMUNICADO N. 020717"
-data_publicacao: "2011-03-11"
+data: "2011-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para administrar grupos de consórcio, concedida à empresa Lince Brasil Administradora de Consórcios Ltda., em consonância com o disposto no artigo 19 da Circular 3.433, de 3 de fevereiro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-11"
 ementa: "Divulga intenção de cancelar a autorização para administrar grupos de consórcio, concedida à empresa Lince Brasil Administradora de Consórcios Ltda., em consonância com o disposto no artigo 19 da Circular 3.433, de 3 de fevereiro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020717
 

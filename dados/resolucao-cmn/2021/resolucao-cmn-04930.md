@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4930"
+id: "bcb:resolucao-cmn:4930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4930"
 titulo: "Resolução CMN N° 4.930"
-data_publicacao: "2021-07-29"
+data: "2021-07-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Consolida critérios, condições, prazos e remuneração das instituições financeiras oficiais federais nos financiamentos concedidos ao amparo de recursos do Fundo de Desenvolvimento da Amazônia (FDA), do Fundo de Desenvolvimento do Nordeste (FDNE) e do Fundo de Desenvolvimento do Centro-Oeste (FDCO), inclusive aqueles passíveis de subvenção econômica pela União."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-29"
 ementa: "Consolida critérios, condições, prazos e remuneração das instituições financeiras oficiais federais nos financiamentos concedidos ao amparo de recursos do Fundo de Desenvolvimento da Amazônia (FDA), do Fundo de Desenvolvimento do Nordeste (FDNE) e do Fundo de Desenvolvimento do Centro-Oeste (FDCO), inclusive aqueles passíveis de subvenção econômica pela União."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.930
 

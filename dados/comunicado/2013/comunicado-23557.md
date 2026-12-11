@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23557"
+id: "bcb:comunicado:23557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23557"
 titulo: "Comunicado Nº 23.557"
-data_publicacao: "2013-03-06"
+data: "2013-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito dos Comerciantes do Oeste Mineiro Ltda. - Sicoob Credicopa, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-06"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito dos Comerciantes do Oeste Mineiro Ltda. - Sicoob Credicopa, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.557
 

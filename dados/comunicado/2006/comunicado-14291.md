@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14291"
+id: "bcb:comunicado:14291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14291"
 titulo: "COMUNICADO N. 014291"
-data_publicacao: "2006-03-20"
+data: "2006-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgão estatutário de instituição financeira e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-20"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgão estatutário de instituição financeira e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014291
 

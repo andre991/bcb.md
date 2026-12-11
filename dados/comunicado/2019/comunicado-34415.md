@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34415"
+id: "bcb:comunicado:34415"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34415"
 titulo: "Comunicado N° 34.415"
-data_publicacao: "2019-10-11"
+data: "2019-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 10 de outubro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34415"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-11"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 10 de outubro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34415"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.415
 

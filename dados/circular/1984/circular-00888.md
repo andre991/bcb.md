@@ -1,15 +1,20 @@
 ---
-id: "circular-888"
+id: "bcb:circular:888"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "888"
 titulo: "Circular Nº 888"
-data_publicacao: "1984-09-19"
+data: "1984-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta normas sobre a aplicação de correção monetária prefixada ou correção monetária idêntica a das ORTN, pelos bancos que indica, em suas operações ativas de crédito com recursos internos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=888"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-19"
 ementa: "Regulamenta normas sobre a aplicação de correção monetária prefixada ou correção monetária idêntica a das ORTN, pelos bancos que indica, em suas operações ativas de crédito com recursos internos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=888"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 888
 

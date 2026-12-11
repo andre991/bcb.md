@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3663"
+id: "bcb:carta-circular:3663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3663"
 titulo: "Carta Circular Nº 3.663"
-data_publicacao: "2014-06-27"
+data: "2014-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para a remessa das informações relativas às apurações de limites de que trata a Circular nº 3.398, de 23 de julho de 2008, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-27"
 ementa: "Dispõe sobre os procedimentos para a remessa das informações relativas às apurações de limites de que trata a Circular nº 3.398, de 23 de julho de 2008, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.663
 

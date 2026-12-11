@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2606"
+id: "bcb:resolucao:2606"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2606"
 titulo: "Resolução Nº 2.606"
-data_publicacao: "1999-05-27"
+data: "1999-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece limite para o total de exposição em ouro e em ativos e passivos referenciados em variação cambial, em bases consolidadas, para as instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e suas controladas diretas e indiretas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2606"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-27"
 ementa: "Estabelece limite para o total de exposição em ouro e em ativos e passivos referenciados em variação cambial, em bases consolidadas, para as instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e suas controladas diretas e indiretas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2606"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.606
 

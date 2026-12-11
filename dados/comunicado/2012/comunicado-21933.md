@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21933"
+id: "bcb:comunicado:21933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21933"
 titulo: "Comunicado Nº 21.933"
-data_publicacao: "2012-01-26"
+data: "2012-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica novo cronograma de migração de dados de clientes e de operações para a nova versão do Sistema de Informações de Créditos (SCR) e de desativação das funcionalidades de envio e substituição de dados, fornecidos por meio dos documentos de códigos 3020 e 3030."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-26"
 ementa: "Comunica novo cronograma de migração de dados de clientes e de operações para a nova versão do Sistema de Informações de Créditos (SCR) e de desativação das funcionalidades de envio e substituição de dados, fornecidos por meio dos documentos de códigos 3020 e 3030."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.933
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2089"
+id: "bcb:resolucao:2089"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2089"
 titulo: "Resolução Nº 2.089"
-data_publicacao: "1994-06-30"
+data: "1994-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o valor nominal de títulos de responsabilidade do Banco Central do Brasil e concede competência para alteração dos valores nominais e prazos dos títulos que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2089"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-30"
 ementa: "Altera o valor nominal de títulos de responsabilidade do Banco Central do Brasil e concede competência para alteração dos valores nominais e prazos dos títulos que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2089"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.089
 

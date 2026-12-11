@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18339"
+id: "bcb:comunicado:18339"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18339"
 titulo: "COMUNICADO N. 018339"
-data_publicacao: "2009-04-15"
+data: "2009-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito da empresa Viana Administradora de Consórcios Ltda., com vistas ao cancelamento da autorização para administrar grupo de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18339"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-15"
 ementa: "Divulga Declaração de Propósito da empresa Viana Administradora de Consórcios Ltda., com vistas ao cancelamento da autorização para administrar grupo de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18339"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018339
 

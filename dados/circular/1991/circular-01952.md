@@ -1,15 +1,20 @@
 ---
-id: "circular-1952"
+id: "bcb:circular:1952"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1952"
 titulo: "Circular Nº 1.952"
-data_publicacao: "1991-05-13"
+data: "1991-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "RESERVAS BANCARIAS - ALTERACAO DE INDEXADOR PARA FINS DE COBRANCA DE CUSTOS PENAS SOBRE DEFICIENCIAS APRESENTADAS - INCLUSAO NA BASE DE INCIDENCIA DO RECOLHIMENTO COMPULSORIO SOBRE RECURSOS A VISTA DOS VALORES INSCRITOS NA RUBRICA \"RECURSOS DE GARANTIAS REALIZADAS\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1952"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-13"
 ementa: "RESERVAS BANCARIAS - ALTERACAO DE INDEXADOR PARA FINS DE COBRANCA DE CUSTOS PENAS SOBRE DEFICIENCIAS APRESENTADAS - INCLUSAO NA BASE DE INCIDENCIA DO RECOLHIMENTO COMPULSORIO SOBRE RECURSOS A VISTA DOS VALORES INSCRITOS NA RUBRICA \"RECURSOS DE GARANTIAS REALIZADAS\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1952"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.952
 

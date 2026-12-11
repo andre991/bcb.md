@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12717"
+id: "bcb:comunicado:12717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12717"
 titulo: "COMUNICADO N. 012717"
-data_publicacao: "2004-12-01"
+data: "2004-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o número de instituições a serem credenciadas como 'dealers' de câmbio do Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-01"
 ementa: "Divulga o número de instituições a serem credenciadas como 'dealers' de câmbio do Banco Central do Brasil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012717
 

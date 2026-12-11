@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17821"
+id: "bcb:comunicado:17821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17821"
 titulo: "COMUNICADO N. 017821"
-data_publicacao: "2008-12-17"
+data: "2008-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap, tendo por objetivo o prosseguimento da rolagem do venci- mento do dia 02 de janeiro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-17"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap, tendo por objetivo o prosseguimento da rolagem do venci- mento do dia 02 de janeiro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017821
 

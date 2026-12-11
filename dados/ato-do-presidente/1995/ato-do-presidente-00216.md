@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-216"
+id: "bcb:ato-do-presidente:216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "216"
 titulo: "ATO-PRESI N. 000216"
-data_publicacao: "1995-02-20"
+data: "1995-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar regime de administracao especial tempo- raria, pelo prazo de 12 (doze) meses, no BANCO DO ESTADO DE RONDONIA S/A. (CGC n. 04.797.262/0001-80), com sede em Porto Velho (RO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-20"
 ementa: "I - decretar regime de administracao especial tempo- raria, pelo prazo de 12 (doze) meses, no BANCO DO ESTADO DE RONDONIA S/A. (CGC n. 04.797.262/0001-80), com sede em Porto Velho (RO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000216
 

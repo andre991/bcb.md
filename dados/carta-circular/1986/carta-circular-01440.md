@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1440"
+id: "bcb:carta-circular:1440"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1440"
 titulo: "Carta Circular Nº 1.440"
-data_publicacao: "1986-07-15"
+data: "1986-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A CONVERSAO MONETARIA DAS OPERACOES ATIVAS E PASSIVAS, SEM CLAUSULA DE CORRECAO MONETARIA, A SER REALIZADA PELOS FUNDOS MUTUOS DE INVESTIMENTO E SOCIEDADES DE INVESTIMENTO E CAPITAL ESTRANGEIRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1440"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-15"
 ementa: "DISPOE SOBRE A CONVERSAO MONETARIA DAS OPERACOES ATIVAS E PASSIVAS, SEM CLAUSULA DE CORRECAO MONETARIA, A SER REALIZADA PELOS FUNDOS MUTUOS DE INVESTIMENTO E SOCIEDADES DE INVESTIMENTO E CAPITAL ESTRANGEIRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1440"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.440
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-65"
+id: "bcb:resolucao:65"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "65"
 titulo: "Resolução Nº 65"
-data_publicacao: "1967-09-05"
+data: "1967-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTACAO DO DECRETO-LEI 263, DE 28/02/67 - RESGATE DE TITULOS PUBLICOS FEDERAIS SEM CLAUSULA DE CORRECAO MONETARIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=65"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-09-05"
 ementa: "REGULAMENTACAO DO DECRETO-LEI 263, DE 28/02/67 - RESGATE DE TITULOS PUBLICOS FEDERAIS SEM CLAUSULA DE CORRECAO MONETARIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=65"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 65
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4982"
+id: "bcb:resolucao-cmn:4982"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4982"
 titulo: "Resolução CMN N° 4.982"
-data_publicacao: "2022-02-17"
+data: "2022-02-17"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 2.838, de 30 de maio de 2001, que dispõe sobre a atividade de agente autônomo de investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4982"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-17"
 ementa: "Altera a Resolução nº 2.838, de 30 de maio de 2001, que dispõe sobre a atividade de agente autônomo de investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4982"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.982
 

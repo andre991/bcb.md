@@ -1,15 +1,20 @@
 ---
-id: "circular-245"
+id: "bcb:circular:245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "245"
 titulo: "Circular Nº 245"
-data_publicacao: "1975-01-09"
+data: "1975-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - APROVA O REGULAMENTO DO PROGRAMA NACIONAL DE CALCARIO AGRICOLA, QUE TEM COMO OBJETIVO: A) A DEFESA DO PATRIMONIO NACIONAL - A TERRA; B) O AUMENTO DA PRODUTIVIDADE DO SOLO PELA CORRECAO DA ACIDEZ, COM O DECORRENTE INCREMENTO NA RENDA DO PRODUTOR AGRICOLA; E, C) A CRIACAO DAS BASES NECESSARIAS A IMPLANTACAO MAIS EFICAZ DO PROGRAMA NACIONAL DE FERTILIZANTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-01-09"
 ementa: "CREDITO RURAL - APROVA O REGULAMENTO DO PROGRAMA NACIONAL DE CALCARIO AGRICOLA, QUE TEM COMO OBJETIVO: A) A DEFESA DO PATRIMONIO NACIONAL - A TERRA; B) O AUMENTO DA PRODUTIVIDADE DO SOLO PELA CORRECAO DA ACIDEZ, COM O DECORRENTE INCREMENTO NA RENDA DO PRODUTOR AGRICOLA; E, C) A CRIACAO DAS BASES NECESSARIAS A IMPLANTACAO MAIS EFICAZ DO PROGRAMA NACIONAL DE FERTILIZANTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 245
 

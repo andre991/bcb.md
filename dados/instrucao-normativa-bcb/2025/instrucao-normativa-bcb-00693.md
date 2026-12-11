@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-693"
+id: "bcb:instrucao-normativa-bcb:693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "693"
 titulo: "Instrução Normativa BCB N° 693"
-data_publicacao: "2025-12-19"
+data: "2025-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a remessa ao Banco Central do Brasil de informações relativas à prestação de serviços de ativos virtuais no mercado de câmbio de que trata a Resolução BCB nº 521, de 10 de novembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-19"
 ementa: "Estabelece os procedimentos para a remessa ao Banco Central do Brasil de informações relativas à prestação de serviços de ativos virtuais no mercado de câmbio de que trata a Resolução BCB nº 521, de 10 de novembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 693
 

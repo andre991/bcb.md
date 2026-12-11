@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31087"
+id: "bcb:comunicado:31087"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31087"
 titulo: "Comunicado N° 31.087"
-data_publicacao: "2017-08-14"
+data: "2017-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 11 de agosto de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31087"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-14"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 11 de agosto de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31087"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.087
 

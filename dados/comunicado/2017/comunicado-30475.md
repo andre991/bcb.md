@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30475"
+id: "bcb:comunicado:30475"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30475"
 titulo: "Comunicado N° 30.475"
-data_publicacao: "2017-03-02"
+data: "2017-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia aos dias 25, 26, 27 e 28 de fevereiro e 01 de março de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30475"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-02"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia aos dias 25, 26, 27 e 28 de fevereiro e 01 de março de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30475"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.475
 

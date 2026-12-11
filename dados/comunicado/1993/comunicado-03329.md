@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3329"
+id: "bcb:comunicado:3329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3329"
 titulo: "COMUNICADO N. 003329"
-data_publicacao: "1993-05-21"
+data: "1993-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O IMPEDIMENTO PARA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROIN- DUSTRIAL, NA FORMA DO MCR 1-6-7-A E MCA 1-4-10-A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-21"
 ementa: "COMUNICA O IMPEDIMENTO PARA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROIN- DUSTRIAL, NA FORMA DO MCR 1-6-7-A E MCA 1-4-10-A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003329
 

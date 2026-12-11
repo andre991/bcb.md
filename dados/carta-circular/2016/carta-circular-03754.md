@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3754"
+id: "bcb:carta-circular:3754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3754"
 titulo: "Carta Circular N° 3.754"
-data_publicacao: "2016-02-15"
+data: "2016-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para aplicação de acréscimos ou decréscimos nas alíquotas do adicional para enquadramento no Proagro Mais de empreendimentos financiados a partir de 1º de julho de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-15"
 ementa: "Divulga os procedimentos para aplicação de acréscimos ou decréscimos nas alíquotas do adicional para enquadramento no Proagro Mais de empreendimentos financiados a partir de 1º de julho de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.754
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2964"
+id: "bcb:comunicado:2964"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2964"
 titulo: "COMUNICADO N. 002964"
-data_publicacao: "1992-08-11"
+data: "1992-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 12 DE AGOSTO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2964"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-11"
 ementa: "FIXA A TRD PARA O DIA 12 DE AGOSTO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2964"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002964
 

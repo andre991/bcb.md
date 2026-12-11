@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5030"
+id: "bcb:comunicado:5030"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5030"
 titulo: "COMUNICADO N. 005030"
-data_publicacao: "1996-03-04"
+data: "1996-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF refe- rente ao dia 01 de marco de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5030"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-04"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF refe- rente ao dia 01 de marco de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5030"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005030
 

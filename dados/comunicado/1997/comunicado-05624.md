@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5624"
+id: "bcb:comunicado:5624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5624"
 titulo: "COMUNICADO N. 005624"
-data_publicacao: "1997-05-07"
+data: "1997-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financei- ras e Bolsas de Valores o retorno da indisponibilidade sobre os bens de ex-administrador do BANCO DO ESTADO DO RIO GRANDE DO NORTE S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-07"
 ementa: "Comunica as Instituicoes Financei- ras e Bolsas de Valores o retorno da indisponibilidade sobre os bens de ex-administrador do BANCO DO ESTADO DO RIO GRANDE DO NORTE S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005624
 

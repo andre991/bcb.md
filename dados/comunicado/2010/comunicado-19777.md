@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19777"
+id: "bcb:comunicado:19777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19777"
 titulo: "COMUNICADO N. 019777"
-data_publicacao: "2010-06-02"
+data: "2010-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-02"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019777
 

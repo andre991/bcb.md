@@ -1,15 +1,20 @@
 ---
-id: "circular-3727"
+id: "bcb:circular:3727"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3727"
 titulo: "Circular Nº 3.727"
-data_publicacao: "2014-11-06"
+data: "2014-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.680, de 4 de novembro de 2013, que dispõe sobre a conta de pagamento utilizada pelas instituições de pagamento para registros de transações de pagamento de usuários finais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3727"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-06"
 ementa: "Altera a Circular nº 3.680, de 4 de novembro de 2013, que dispõe sobre a conta de pagamento utilizada pelas instituições de pagamento para registros de transações de pagamento de usuários finais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3727"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.727
 

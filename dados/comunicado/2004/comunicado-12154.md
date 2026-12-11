@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12154"
+id: "bcb:comunicado:12154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12154"
 titulo: "COMUNICADO N. 012154"
-data_publicacao: "2004-05-14"
+data: "2004-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de La Republica Oriental del Uruguay"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de La Republica Oriental del Uruguay"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012154
 

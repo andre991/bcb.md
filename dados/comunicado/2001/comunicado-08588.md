@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8588"
+id: "bcb:comunicado:8588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8588"
 titulo: "COMUNICADO N. 008588"
-data_publicacao: "2001-06-28"
+data: "2001-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Super- intendencia de Seguros Privados - SUSEP, referente a indisponibilidade de bens de ex-administradores da SAOEX S.A. Segura- dora e Previdencia Privada - Em liquida- cao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-28"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Super- intendencia de Seguros Privados - SUSEP, referente a indisponibilidade de bens de ex-administradores da SAOEX S.A. Segura- dora e Previdencia Privada - Em liquida- cao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008588
 

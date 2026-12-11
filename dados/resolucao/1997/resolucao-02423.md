@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2423"
+id: "bcb:resolucao:2423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2423"
 titulo: "Resolução Nº 2.423"
-data_publicacao: "1997-09-23"
+data: "1997-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação das disponibilidades financeiras do Fundo de Amparo do Trabalhador (FAT), do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ) e do Fundo Nacional do Desenvolvimento da Educação (FNDE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-23"
 ementa: "Dispõe sobre a aplicação das disponibilidades financeiras do Fundo de Amparo do Trabalhador (FAT), do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ) e do Fundo Nacional do Desenvolvimento da Educação (FNDE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.423
 

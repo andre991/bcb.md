@@ -1,15 +1,20 @@
 ---
-id: "circular-877"
+id: "bcb:circular:877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "877"
 titulo: "Circular Nº 877"
-data_publicacao: "1984-08-14"
+data: "1984-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - INCIDENCIA DA CORRECAO MONETARIA E DO ADICIONAL SOBRE OS RECURSOS PROPRIOS DOS MUTUARIOS, A SEU CRITERIO. PROPOE A INCLUSAO NO LIMITE DE COBERTURA A CORRECAO MONETARIA DOS RECURSOS PARTICULARES, QUE INCIDIRAO, POR CONSEQUINTE, NOS ADICIONAIS PREVISTOS, CONFORME A OPCAO PARA ENQUADRAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-14"
 ementa: "CREDITO RURAL - PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - INCIDENCIA DA CORRECAO MONETARIA E DO ADICIONAL SOBRE OS RECURSOS PROPRIOS DOS MUTUARIOS, A SEU CRITERIO. PROPOE A INCLUSAO NO LIMITE DE COBERTURA A CORRECAO MONETARIA DOS RECURSOS PARTICULARES, QUE INCIDIRAO, POR CONSEQUINTE, NOS ADICIONAIS PREVISTOS, CONFORME A OPCAO PARA ENQUADRAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 877
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1160"
+id: "bcb:ato-do-presidente:1160"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1160"
 titulo: "ATO-PRESI N. 001160"
-data_publicacao: "2009-07-03"
+data: "2009-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da IATTO EMPREENDIMENTOS LTDA. (CNPJ 25.575.481/0001-94), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1160"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-03"
 ementa: "I - decretar a liquidação extrajudicial da IATTO EMPREENDIMENTOS LTDA. (CNPJ 25.575.481/0001-94), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1160"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001160
 

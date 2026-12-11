@@ -1,15 +1,20 @@
 ---
-id: "circular-1034"
+id: "bcb:circular:1034"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1034"
 titulo: "Circular Nº 1.034"
-data_publicacao: "1986-05-22"
+data: "1986-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "FIXACAO DE TARIFAS PARA A PRESTACAO DE SERVICOS DE ARRECADACAO DE TRIBUTOS FEDERAIS PELA REDE BANCARIA ARRECADADORA, A SER PAGA POR UNIDADE DE DOCUMENTO DE ARRECADACAO DE RECEITAS FEDERAIS (DARF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1034"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-22"
 ementa: "FIXACAO DE TARIFAS PARA A PRESTACAO DE SERVICOS DE ARRECADACAO DE TRIBUTOS FEDERAIS PELA REDE BANCARIA ARRECADADORA, A SER PAGA POR UNIDADE DE DOCUMENTO DE ARRECADACAO DE RECEITAS FEDERAIS (DARF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1034"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.034
 

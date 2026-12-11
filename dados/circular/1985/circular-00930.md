@@ -1,15 +1,20 @@
 ---
-id: "circular-930"
+id: "bcb:circular:930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "930"
 titulo: "Circular Nº 930"
-data_publicacao: "1985-05-13"
+data: "1985-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "NEGOCIACAO DE TITULOS DE RENDA FIXA - NORMAS E PROCEDIMENTOS DE CONTROLE INTERNO - CIRCULAR 915, DE 13/02/85 - PRORROGACAO DO PRAZO DE ENTRADA EM VIGOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-13"
 ementa: "NEGOCIACAO DE TITULOS DE RENDA FIXA - NORMAS E PROCEDIMENTOS DE CONTROLE INTERNO - CIRCULAR 915, DE 13/02/85 - PRORROGACAO DO PRAZO DE ENTRADA EM VIGOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 930
 

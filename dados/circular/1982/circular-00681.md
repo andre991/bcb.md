@@ -1,15 +1,20 @@
 ---
-id: "circular-681"
+id: "bcb:circular:681"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "681"
 titulo: "Circular Nº 681"
-data_publicacao: "1982-03-04"
+data: "1982-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica modificações introduzidas no MCR e relaciona normativos que ficam revogados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=681"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-03-04"
 ementa: "Comunica modificações introduzidas no MCR e relaciona normativos que ficam revogados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=681"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 681
 

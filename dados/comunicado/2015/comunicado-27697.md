@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27697"
+id: "bcb:comunicado:27697"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27697"
 titulo: "Comunicado Nº 27.697"
-data_publicacao: "2015-04-22"
+data: "2015-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 04/05/2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27697"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-22"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 04/05/2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27697"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.697
 

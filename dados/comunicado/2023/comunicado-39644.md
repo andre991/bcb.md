@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39644"
+id: "bcb:comunicado:39644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39644"
 titulo: "Comunicado N° 39.644"
-data_publicacao: "2023-01-06"
+data: "2023-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-06"
 ementa: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.644
 

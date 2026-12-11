@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41521"
+id: "bcb:comunicado:41521"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41521"
 titulo: "Comunicado N° 41.521"
-data_publicacao: "2024-04-19"
+data: "2024-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41521"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-19"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41521"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.521
 

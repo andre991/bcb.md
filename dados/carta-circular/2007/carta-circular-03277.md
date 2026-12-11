@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3277"
+id: "bcb:carta-circular:3277"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3277"
 titulo: "Carta Circular Nº 3.277"
-data_publicacao: "2007-05-31"
+data: "2007-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre depósitos a prazo existentes em 31 de maio de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3277"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-31"
 ementa: "Dispõe sobre depósitos a prazo existentes em 31 de maio de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3277"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.277
 

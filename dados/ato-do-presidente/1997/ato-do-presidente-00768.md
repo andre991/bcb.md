@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-768"
+id: "bcb:ato-do-presidente:768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "768"
 titulo: "ATO-PRESI N. 000768"
-data_publicacao: "1997-11-28"
+data: "1997-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, pelo Ato PRESI N. 639, de 21.02.97, publi- cado no Diario Oficial da Uniao de 24.02.97, a SHECK CORRETORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 00.120.177/0001-21), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-28"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, pelo Ato PRESI N. 639, de 21.02.97, publi- cado no Diario Oficial da Uniao de 24.02.97, a SHECK CORRETORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 00.120.177/0001-21), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000768
 

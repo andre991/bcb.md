@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2260"
+id: "bcb:resolucao:2260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2260"
 titulo: "Resolução Nº 2.260"
-data_publicacao: "1996-03-21"
+data: "1996-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a venda de contratos de opção de venda como novo instrumento de Política Agrícola."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-21"
 ementa: "Dispõe sobre a venda de contratos de opção de venda como novo instrumento de Política Agrícola."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.260
 

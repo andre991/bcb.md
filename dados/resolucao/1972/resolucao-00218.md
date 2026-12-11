@@ -1,15 +1,20 @@
 ---
-id: "resolucao-218"
+id: "bcb:resolucao:218"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "218"
 titulo: "Resolução Nº 218"
-data_publicacao: "1972-03-23"
+data: "1972-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS DE INVESTIMENTO - DECRETO-LEI 157, DE 10/02/67 - SUSPENDE, TEMPORARIAMENTE, A VIGENCIA DO DISPOSTO NO ITEM III DA RESOLUCAO 185, DE 20/05/71."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=218"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-03-23"
 ementa: "FUNDOS DE INVESTIMENTO - DECRETO-LEI 157, DE 10/02/67 - SUSPENDE, TEMPORARIAMENTE, A VIGENCIA DO DISPOSTO NO ITEM III DA RESOLUCAO 185, DE 20/05/71."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=218"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 218
 

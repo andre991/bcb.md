@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13750"
+id: "bcb:comunicado:13750"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13750"
 titulo: "COMUNICADO N. 013750"
-data_publicacao: "2005-09-29"
+data: "2005-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga autorização adicional à Câmara de Registro, Compensação e Liquidação de Ativos da Bolsa de Mercadorias e Futuros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13750"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-29"
 ementa: "Divulga autorização adicional à Câmara de Registro, Compensação e Liquidação de Ativos da Bolsa de Mercadorias e Futuros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13750"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013750
 

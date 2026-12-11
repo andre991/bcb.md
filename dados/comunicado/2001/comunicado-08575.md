@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8575"
+id: "bcb:comunicado:8575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8575"
 titulo: "COMUNICADO N. 008575"
-data_publicacao: "2001-06-25"
+data: "2001-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Diretriz _ Corretora de Cambio Ltda _ em constituicao"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-25"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Diretriz _ Corretora de Cambio Ltda _ em constituicao"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008575
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32267"
+id: "bcb:comunicado:32267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32267"
 titulo: "Comunicado N° 32.267"
-data_publicacao: "2018-07-03"
+data: "2018-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Triângulo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Triângulo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.267
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9208"
+id: "bcb:comunicado:9208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9208"
 titulo: "COMUNICADO N. 009208"
-data_publicacao: "2002-01-23"
+data: "2002-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 24 de janeiro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-23"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 24 de janeiro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009208
 

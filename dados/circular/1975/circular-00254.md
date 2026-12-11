@@ -1,15 +1,20 @@
 ---
-id: "circular-254"
+id: "bcb:circular:254"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "254"
 titulo: "Circular Nº 254"
-data_publicacao: "1975-05-08"
+data: "1975-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA OS DEPOSITOS DE RECURSOS EXTERNOS APLICADOS NA SUBSCRICAO OU AQUISICAO DE ACOES DAS SOCIEDADES DE INVESTIMENTO, DE QUE TRATA A RESOLUCAO 323, DE 08/05/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=254"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-05-08"
 ementa: "REGULAMENTA OS DEPOSITOS DE RECURSOS EXTERNOS APLICADOS NA SUBSCRICAO OU AQUISICAO DE ACOES DAS SOCIEDADES DE INVESTIMENTO, DE QUE TRATA A RESOLUCAO 323, DE 08/05/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=254"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 254
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-799"
+id: "bcb:resolucao:799"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "799"
 titulo: "Resolução Nº 799"
-data_publicacao: "1983-02-18"
+data: "1983-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE DIVERSOS PRODUTOS PRINCIPALMENTE PRIMARIOS, COM VISTAS A EVITAR A REDUCAO, DECORRENTE DA MAXIDESVALORIZACAO DO CRUZEIRO, DOS PRECOS DOS PRODUTOS NACIONAIS NO EXTERIOR - REVOGACAO DA RESOLUCOES 592, DE 07/12/79, 617, DE 08/05/80, 625, DE 25/06/80, 696, DE 17/06/81, 725, DE 20/01/82, 742, DE 16/06/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=799"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-02-18"
 ementa: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE DIVERSOS PRODUTOS PRINCIPALMENTE PRIMARIOS, COM VISTAS A EVITAR A REDUCAO, DECORRENTE DA MAXIDESVALORIZACAO DO CRUZEIRO, DOS PRECOS DOS PRODUTOS NACIONAIS NO EXTERIOR - REVOGACAO DA RESOLUCOES 592, DE 07/12/79, 617, DE 08/05/80, 625, DE 25/06/80, 696, DE 17/06/81, 725, DE 20/01/82, 742, DE 16/06/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=799"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 799
 

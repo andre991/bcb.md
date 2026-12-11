@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45631"
+id: "bcb:comunicado:45631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45631"
 titulo: "Comunicado N° 45.631"
-data_publicacao: "2026-07-24"
+data: "2026-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de nova versão do Catálogo de Serviços do SFN e de alterações no Dicionário de Domínios e na Relação de Códigos de Erros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-24"
 ementa: "Comunica a publicação de nova versão do Catálogo de Serviços do SFN e de alterações no Dicionário de Domínios e na Relação de Códigos de Erros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.631
 

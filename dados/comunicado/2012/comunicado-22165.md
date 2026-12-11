@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22165"
+id: "bcb:comunicado:22165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22165"
 titulo: "Comunicado Nº 22.165"
-data_publicacao: "2012-03-23"
+data: "2012-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Boreal Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-23"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Boreal Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.165
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29088"
+id: "bcb:comunicado:29088"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29088"
 titulo: "Comunicado N° 29.088"
-data_publicacao: "2016-02-05"
+data: "2016-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/03/2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29088"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-05"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/03/2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29088"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.088
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37767"
+id: "bcb:comunicado:37767"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37767"
 titulo: "Comunicado N° 37.767"
-data_publicacao: "2021-10-05"
+data: "2021-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37767"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-05"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37767"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.767
 

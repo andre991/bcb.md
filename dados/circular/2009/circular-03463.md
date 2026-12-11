@@ -1,15 +1,20 @@
 ---
-id: "circular-3463"
+id: "bcb:circular:3463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3463"
 titulo: "Circular Nº 3.463"
-data_publicacao: "2009-08-12"
+data: "2009-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios e condições para a divulgação, em notas explicativas, de informações sobre partes relacionadas pelas administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-12"
 ementa: "Estabelece critérios e condições para a divulgação, em notas explicativas, de informações sobre partes relacionadas pelas administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.463
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19850"
+id: "bcb:comunicado:19850"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19850"
 titulo: "COMUNICADO N. 019850"
-data_publicacao: "2010-06-23"
+data: "2010-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Prosper S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19850"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-23"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Prosper S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19850"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019850
 

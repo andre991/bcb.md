@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-303"
+id: "bcb:ato-do-presidente:303"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "303"
 titulo: "ATO-PRESI N. 000303"
-data_publicacao: "1995-06-19"
+data: "1995-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. GERSON ROCHA DE MORAIS das funcoes de liquidante da PLANAUTO ADMINISTRADORA DE CONSORCIOS LTDA. - Em liquidacao extrajudicial, com sede em Gramado (RS);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=303"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-19"
 ementa: "I - dispensar o Sr. GERSON ROCHA DE MORAIS das funcoes de liquidante da PLANAUTO ADMINISTRADORA DE CONSORCIOS LTDA. - Em liquidacao extrajudicial, com sede em Gramado (RS);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=303"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000303
 

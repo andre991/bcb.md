@@ -1,15 +1,20 @@
 ---
-id: "circular-2774"
+id: "bcb:circular:2774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2774"
 titulo: "Circular Nº 2.774"
-data_publicacao: "1997-08-27"
+data: "1997-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições do Regulamento anexo à Circular nº 2.766, de 03.07.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-27"
 ementa: "Altera disposições do Regulamento anexo à Circular nº 2.766, de 03.07.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.774
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-405"
+id: "bcb:circular:405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "405"
 titulo: "Circular Nº 405"
-data_publicacao: "1978-11-23"
+data: "1978-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES COM TITULOS DE RENDA FIXA - NORMAS E PROCEDIMENTOS DE CONTROLE INTERNO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-11-23"
 ementa: "OPERACOES COM TITULOS DE RENDA FIXA - NORMAS E PROCEDIMENTOS DE CONTROLE INTERNO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 405
 

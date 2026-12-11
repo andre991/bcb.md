@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3073"
+id: "bcb:resolucao:3073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3073"
 titulo: "Resolução Nº 3.073"
-data_publicacao: "2003-04-24"
+data: "2003-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a forma de atualização prevista no art. 3º da Resolução 3.005, de 2002, bem como dispositivos da mencionada resolução."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-24"
 ementa: "Altera a forma de atualização prevista no art. 3º da Resolução 3.005, de 2002, bem como dispositivos da mencionada resolução."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.073
 

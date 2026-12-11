@@ -1,15 +1,20 @@
 ---
-id: "circular-2364"
+id: "bcb:circular:2364"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2364"
 titulo: "Circular Nº 2.364"
-data_publicacao: "1993-09-23"
+data: "1993-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os limites mínimos de capital realizado e patrimônio líquido para a administração de Fundos de Aplicação Financeira, Fundos de Investimento em Quotas de Fundos de Aplicação Financeira e Fundos de Investimento em \"Commodities\" por parte de sociedades corretoras e distribuidoras de títulos e valores mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2364"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-23"
 ementa: "Dispõe sobre os limites mínimos de capital realizado e patrimônio líquido para a administração de Fundos de Aplicação Financeira, Fundos de Investimento em Quotas de Fundos de Aplicação Financeira e Fundos de Investimento em \"Commodities\" por parte de sociedades corretoras e distribuidoras de títulos e valores mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2364"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.364
 

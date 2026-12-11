@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3793"
+id: "bcb:resolucao:3793"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3793"
 titulo: "Resolução Nº 3.793"
-data_publicacao: "2009-09-28"
+data: "2009-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 1º da Resolução nº 3.692, de 26 de março de 2009, que dispõe sobre a captação de depósitos a prazo, com garantia especial proporcionada pelo Fundo Garantidor de Créditos (FGC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3793"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-28"
 ementa: "Altera o art. 1º da Resolução nº 3.692, de 26 de março de 2009, que dispõe sobre a captação de depósitos a prazo, com garantia especial proporcionada pelo Fundo Garantidor de Créditos (FGC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3793"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.793
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-351"
+id: "bcb:ato-de-diretor:351"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "351"
 titulo: "ATO-DE-DIRETOR N. 000351"
-data_publicacao: "2007-11-12"
+data: "2007-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na INVESTNORTE CORRETORA DE VALORES MOBILIÁRIOS E CÂMBIO LTDA.(CNPJ 09.493.503/0001- 10), em liquidação extrajudicial, com sede em Recife (PE), COMISSÃO composta por VALTER GUEDES DOS SANTOS (Matrícula 9.450.600-0) na função de Presidente, RICARDO RAMOS BALDI (Matrícula 8.608.497-6), na função de Relator e ALEXANDRE WEHBY (Matrícula 0.443.370-X), na função de Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=351"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-12"
 ementa: "I - designar, para proceder a INQUÉRITO na INVESTNORTE CORRETORA DE VALORES MOBILIÁRIOS E CÂMBIO LTDA.(CNPJ 09.493.503/0001- 10), em liquidação extrajudicial, com sede em Recife (PE), COMISSÃO composta por VALTER GUEDES DOS SANTOS (Matrícula 9.450.600-0) na função de Presidente, RICARDO RAMOS BALDI (Matrícula 8.608.497-6), na função de Relator e ALEXANDRE WEHBY (Matrícula 0.443.370-X), na função de Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=351"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000351
 

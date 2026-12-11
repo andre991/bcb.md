@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-161"
+id: "bcb:ato-do-presidente:161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "161"
 titulo: "ATO-PRESI N. 000161"
-data_publicacao: "1994-12-15"
+data: "1994-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOSE COSTA DO MONTE das funcoes de liquidante da BARROS & BARROS ADMINISTRADORA DE CONSORCIOS S/C LTDA. - Em Liquidacao Extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-15"
 ementa: "I - dispensar o Sr. JOSE COSTA DO MONTE das funcoes de liquidante da BARROS & BARROS ADMINISTRADORA DE CONSORCIOS S/C LTDA. - Em Liquidacao Extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000161
 

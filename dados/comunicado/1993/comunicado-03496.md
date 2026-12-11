@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3496"
+id: "bcb:comunicado:3496"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3496"
 titulo: "COMUNICADO N. 003496"
-data_publicacao: "1993-09-03"
+data: "1993-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 1. DE SETEMBRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3496"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-03"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 1. DE SETEMBRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3496"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003496
 

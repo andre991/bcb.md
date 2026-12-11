@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3853"
+id: "bcb:comunicado:3853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3853"
 titulo: "COMUNICADO N. 003853"
-data_publicacao: "1994-04-26"
+data: "1994-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema de Registro de Operacoes de Cre- dito com o Setor Publico - Transacao PDIP500 do SISBACEN - Implantacao da 2. etapa para registro de dados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-26"
 ementa: "Sistema de Registro de Operacoes de Cre- dito com o Setor Publico - Transacao PDIP500 do SISBACEN - Implantacao da 2. etapa para registro de dados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003853
 

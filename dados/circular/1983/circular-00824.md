@@ -1,15 +1,20 @@
 ---
-id: "circular-824"
+id: "bcb:circular:824"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "824"
 titulo: "Circular Nº 824"
-data_publicacao: "1983-10-19"
+data: "1983-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Adota medidas relacionadas com a concessão de financiamentos para plantio de lavoura de algodão em áreas interditadas pelo Ministério da Agricultura e relaciona os municípios interditados e os não recomendados para plantio de algodão."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=824"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-10-19"
 ementa: "Adota medidas relacionadas com a concessão de financiamentos para plantio de lavoura de algodão em áreas interditadas pelo Ministério da Agricultura e relaciona os municípios interditados e os não recomendados para plantio de algodão."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=824"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 824
 

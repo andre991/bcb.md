@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4885"
+id: "bcb:resolucao-cmn:4885"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4885"
 titulo: "Resolução CMN N° 4.885"
-data_publicacao: "2020-12-23"
+data: "2020-12-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.820, de 29 de maio de 2020, que estabelece, por prazo determinado, vedações à remuneração do capital próprio, ao aumento da remuneração de administradores, à recompra de ações e à redução de capital social, a serem observadas por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, considerando os potenciais efeitos da pandemia do coronavírus (Covid-19) sobre o Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4885"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-23"
 ementa: "Altera a Resolução nº 4.820, de 29 de maio de 2020, que estabelece, por prazo determinado, vedações à remuneração do capital próprio, ao aumento da remuneração de administradores, à recompra de ações e à redução de capital social, a serem observadas por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, considerando os potenciais efeitos da pandemia do coronavírus (Covid-19) sobre o Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4885"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.885
 

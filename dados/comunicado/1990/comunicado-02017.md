@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2017"
+id: "bcb:comunicado:2017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2017"
 titulo: "COMUNICADO N. 002017"
-data_publicacao: "1990-02-09"
+data: "1990-02-09"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-09"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002017
 

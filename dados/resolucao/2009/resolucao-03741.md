@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3741"
+id: "bcb:resolucao:3741"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3741"
 titulo: "Resolução Nº 3.741"
-data_publicacao: "2009-06-22"
+data: "2009-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a linha de crédito destinada a estocagem de café, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3741"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-22"
 ementa: "Dispõe sobre a linha de crédito destinada a estocagem de café, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3741"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.741
 

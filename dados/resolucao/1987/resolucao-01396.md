@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1396"
+id: "bcb:resolucao:1396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1396"
 titulo: "Resolução Nº 1.396"
-data_publicacao: "1987-09-22"
+data: "1987-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "INDICE DE ATUALIZACAO MONETARIA - PROPOSTA DE ALTERACAO DO ITEM IV DA RESOLUCAO 1338, DE 15/06/87, QUE DISCIPLINA A ATUALIZACAO DOS SALDOS DAS CADERNETAS DE POUPANCA E OS DO FUNDO DE GARANTIA DE TEMPO DE SERVICO E DO FUNDO DE PARTICIPACOES PIS/PASEP. ESTABELECE QUE OS REFERIDOS SALDOS SERAO ATUALIZADOS PELO MESMO INDICE DE VARIACAO DO VALOR NOMINAL DAS OBRIGACOES DO TESOURO NACIONAL (OTN)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-22"
 ementa: "INDICE DE ATUALIZACAO MONETARIA - PROPOSTA DE ALTERACAO DO ITEM IV DA RESOLUCAO 1338, DE 15/06/87, QUE DISCIPLINA A ATUALIZACAO DOS SALDOS DAS CADERNETAS DE POUPANCA E OS DO FUNDO DE GARANTIA DE TEMPO DE SERVICO E DO FUNDO DE PARTICIPACOES PIS/PASEP. ESTABELECE QUE OS REFERIDOS SALDOS SERAO ATUALIZADOS PELO MESMO INDICE DE VARIACAO DO VALOR NOMINAL DAS OBRIGACOES DO TESOURO NACIONAL (OTN)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.396
 

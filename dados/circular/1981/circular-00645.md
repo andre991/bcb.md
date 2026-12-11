@@ -1,15 +1,20 @@
 ---
-id: "circular-645"
+id: "bcb:circular:645"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "645"
 titulo: "Circular Nº 645"
-data_publicacao: "1981-07-03"
+data: "1981-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "VBC - VALORES BASICOS DE CUSTEIO E COBRANCA DE ADICIONAIS PROGRESSIVOS DO PROAGRO - PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA - NOVAS DIRETRIZES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=645"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-07-03"
 ementa: "VBC - VALORES BASICOS DE CUSTEIO E COBRANCA DE ADICIONAIS PROGRESSIVOS DO PROAGRO - PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA - NOVAS DIRETRIZES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=645"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 645
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6443"
+id: "bcb:comunicado:6443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6443"
 titulo: "COMUNICADO N. 006443"
-data_publicacao: "1998-10-30"
+data: "1998-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil - Serie A (BBCA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-30"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil - Serie A (BBCA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006443
 

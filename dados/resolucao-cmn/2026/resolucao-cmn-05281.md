@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5281"
+id: "bcb:resolucao-cmn:5281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5281"
 titulo: "Resolução CMN N° 5.281"
-data_publicacao: "2026-02-26"
+data: "2026-02-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece os critérios a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil no reconhecimento, na mensuração e na evidenciação contábeis de ativos virtuais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-26"
 ementa: "Estabelece os critérios a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil no reconhecimento, na mensuração e na evidenciação contábeis de ativos virtuais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.281
 

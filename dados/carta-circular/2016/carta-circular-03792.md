@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3792"
+id: "bcb:carta-circular:3792"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3792"
 titulo: "Carta Circular N° 3.792"
-data_publicacao: "2016-12-15"
+data: "2016-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulos no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de ajustes de variação cambial de investimentos no exterior e hedge de investimento no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3792"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-15"
 ementa: "Cria títulos e subtítulos no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de ajustes de variação cambial de investimentos no exterior e hedge de investimento no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3792"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.792
 

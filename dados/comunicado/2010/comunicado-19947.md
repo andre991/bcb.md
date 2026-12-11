@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19947"
+id: "bcb:comunicado:19947"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19947"
 titulo: "COMUNICADO N. 019947"
-data_publicacao: "2010-07-22"
+data: "2010-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradoras de consórcios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19947"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-22"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradoras de consórcios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19947"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019947
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42930"
+id: "bcb:comunicado:42930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42930"
 titulo: "Comunicado N° 42.930"
-data_publicacao: "2025-03-12"
+data: "2025-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-12"
 ementa: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.930
 

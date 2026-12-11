@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1657"
+id: "bcb:resolucao:1657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1657"
 titulo: "Resolução Nº 1.657"
-data_publicacao: "1989-10-26"
+data: "1989-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o regulamento que disciplina o processo administrativo de rito sumário, a ser observado pela Comissão de Valores Mobiliários (CVM)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-26"
 ementa: "Aprova o regulamento que disciplina o processo administrativo de rito sumário, a ser observado pela Comissão de Valores Mobiliários (CVM)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.657
 

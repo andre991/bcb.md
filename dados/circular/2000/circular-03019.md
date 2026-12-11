@@ -1,15 +1,20 @@
 ---
-id: "circular-3019"
+id: "bcb:circular:3019"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3019"
 titulo: "Circular Nº 3.019"
-data_publicacao: "2000-12-20"
+data: "2000-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece fator de ponderação de risco para as operações de Arrendamento Imobiliário Especial com Opção de Compra."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3019"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-20"
 ementa: "Estabelece fator de ponderação de risco para as operações de Arrendamento Imobiliário Especial com Opção de Compra."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3019"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.019
 

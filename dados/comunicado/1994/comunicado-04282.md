@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4282"
+id: "bcb:comunicado:4282"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4282"
 titulo: "COMUNICADO N. 004282"
-data_publicacao: "1994-11-14"
+data: "1994-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Informa os procedimentos para consulta a transacao PDEX780 do SISBACEN com vistas a verificacao de cancelamento das autorizacoes previas para ingresso de recursos externos, de que trata a Carta-Circular n. 2.506, de 03.11.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4282"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-14"
 ementa: "Informa os procedimentos para consulta a transacao PDEX780 do SISBACEN com vistas a verificacao de cancelamento das autorizacoes previas para ingresso de recursos externos, de que trata a Carta-Circular n. 2.506, de 03.11.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4282"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004282
 

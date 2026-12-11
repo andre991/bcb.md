@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2887"
+id: "bcb:carta-circular:2887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2887"
 titulo: "Carta Circular Nº 2.887"
-data_publicacao: "1999-12-17"
+data: "1999-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a forma da Tabela de Prazos dos Cheques Compensaveis e consolida as normas relativas a depositos em cheques."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-17"
 ementa: "Altera a forma da Tabela de Prazos dos Cheques Compensaveis e consolida as normas relativas a depositos em cheques."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.887
 

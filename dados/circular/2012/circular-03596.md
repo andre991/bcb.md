@@ -1,15 +1,20 @@
 ---
-id: "circular-3596"
+id: "bcb:circular:3596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3596"
 titulo: "Circular Nº 3.596"
-data_publicacao: "2012-05-31"
+data: "2012-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.093, de 1º de março de 2002, que trata do encaixe obrigatório sobre recursos de depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-31"
 ementa: "Altera a Circular nº 3.093, de 1º de março de 2002, que trata do encaixe obrigatório sobre recursos de depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.596
 

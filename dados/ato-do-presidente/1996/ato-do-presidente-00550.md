@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-550"
+id: "bcb:ato-do-presidente:550"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "550"
 titulo: "ATO-PRESI N. 000550"
-data_publicacao: "1996-07-09"
+data: "1996-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetido, por Ato de 14.11.94, publicado no Diario Oficial da Uniao de 16.11.94, o BANCO ADOLPHO OLIVEIRA & ASSOCIADOS S.A. (CGC n. 29.956.208/0001-60), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=550"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-09"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetido, por Ato de 14.11.94, publicado no Diario Oficial da Uniao de 16.11.94, o BANCO ADOLPHO OLIVEIRA & ASSOCIADOS S.A. (CGC n. 29.956.208/0001-60), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=550"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000550
 

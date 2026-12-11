@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1356"
+id: "bcb:resolucao:1356"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1356"
 titulo: "Resolução Nº 1.356"
-data_publicacao: "1987-07-02"
+data: "1987-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ADITAMENTO AOS VOTOS CMN 117/87, 070/87 E 054/87, QUE FIXARAM OS VALORES BASICOS DE CUSTEIO PARA AS CULTURAS DE TRIGO E TRITICALE, AVEIA, CENTEIO, CEVADA, ALHO NOBRE, ALHO COMUM E TRIGO IRRIGADO - PROPOE QUE A TERCEIRA PARCELA DO CONTRATO TENHA SEUS VALORES CONVERTIDOS DE ACORDO COM O FATOR DE DEFLACAO, CONSTANTE DO ARTIGO 13 DO DECRETO-LEI 2336, DE 15/06/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1356"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-02"
 ementa: "CREDITO RURAL - ADITAMENTO AOS VOTOS CMN 117/87, 070/87 E 054/87, QUE FIXARAM OS VALORES BASICOS DE CUSTEIO PARA AS CULTURAS DE TRIGO E TRITICALE, AVEIA, CENTEIO, CEVADA, ALHO NOBRE, ALHO COMUM E TRIGO IRRIGADO - PROPOE QUE A TERCEIRA PARCELA DO CONTRATO TENHA SEUS VALORES CONVERTIDOS DE ACORDO COM O FATOR DE DEFLACAO, CONSTANTE DO ARTIGO 13 DO DECRETO-LEI 2336, DE 15/06/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1356"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.356
 

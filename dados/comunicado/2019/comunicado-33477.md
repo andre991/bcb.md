@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33477"
+id: "bcb:comunicado:33477"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33477"
 titulo: "Comunicado N° 33.477"
-data_publicacao: "2019-04-29"
+data: "2019-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento União de Estados Rio Grande do Sul, Santa Catarina e Minas Gerais Sicredi Uniestados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33477"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-29"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento União de Estados Rio Grande do Sul, Santa Catarina e Minas Gerais Sicredi Uniestados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33477"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.477
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16241"
+id: "bcb:comunicado:16241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16241"
 titulo: "COMUNICADO N. 016241"
-data_publicacao: "2007-11-06"
+data: "2007-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições e bolsas de Valores solicitação da Superintendência de Seguros Privados - SUSEP, retificando o CPF do ex-administrador Luis Carlos Sperche e incluindo a Preferencial Representações e Participações Ltda., no rol da indisponibilidade divulgada no Comunicado 16.232, de 1.11.2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-06"
 ementa: "Transmite às instituições e bolsas de Valores solicitação da Superintendência de Seguros Privados - SUSEP, retificando o CPF do ex-administrador Luis Carlos Sperche e incluindo a Preferencial Representações e Participações Ltda., no rol da indisponibilidade divulgada no Comunicado 16.232, de 1.11.2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016241
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5153"
+id: "bcb:comunicado:5153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5153"
 titulo: "COMUNICADO N. 005153"
-data_publicacao: "1996-06-04"
+data: "1996-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 01, 02 e 03 de junho de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-04"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 01, 02 e 03 de junho de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005153
 

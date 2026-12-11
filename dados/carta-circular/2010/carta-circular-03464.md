@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3464"
+id: "bcb:carta-circular:3464"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3464"
 titulo: "Carta Circular Nº 3.464"
-data_publicacao: "2010-08-06"
+data: "2010-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos necessários ao registro, no Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad), da designação do diretor responsável de que trata a Circular nº 3.504, de 6 de agosto de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3464"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-06"
 ementa: "Divulga procedimentos necessários ao registro, no Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad), da designação do diretor responsável de que trata a Circular nº 3.504, de 6 de agosto de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3464"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.464
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3659"
+id: "bcb:carta-circular:3659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3659"
 titulo: "Carta Circular Nº 3.659"
-data_publicacao: "2014-05-15"
+data: "2014-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alterações dos procedimentos a serem observados na remessa de informações, por meio do documento de código 3050, ao Sistema de Informações de Crédito (SCR), de que tratam a Circular nº 3.567, de 12 de dezembro de 2011 e a Carta Circular nº 3.540, de 23 de fevereiro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-15"
 ementa: "Divulga alterações dos procedimentos a serem observados na remessa de informações, por meio do documento de código 3050, ao Sistema de Informações de Crédito (SCR), de que tratam a Circular nº 3.567, de 12 de dezembro de 2011 e a Carta Circular nº 3.540, de 23 de fevereiro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.659
 

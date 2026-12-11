@@ -1,15 +1,20 @@
 ---
-id: "circular-1953"
+id: "bcb:circular:1953"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1953"
 titulo: "Circular Nº 1.953"
-data_publicacao: "1991-05-10"
+data: "1991-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - ESTABELECE CRITERIOS PARA CORRECAO DO LIMITE E RENOVACAO DAS OPERACOES DE QUE TRATA O ARTIGO 4 DA RESOLUCAO 1718, DE 29/0/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1953"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-10"
 ementa: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - ESTABELECE CRITERIOS PARA CORRECAO DO LIMITE E RENOVACAO DAS OPERACOES DE QUE TRATA O ARTIGO 4 DA RESOLUCAO 1718, DE 29/0/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1953"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.953
 

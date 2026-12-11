@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9081"
+id: "bcb:comunicado:9081"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9081"
 titulo: "COMUNICADO N. 009081"
-data_publicacao: "2001-12-07"
+data: "2001-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Bank of America - Brasil S.A. (Banco Multiplo)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9081"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-07"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Bank of America - Brasil S.A. (Banco Multiplo)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9081"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009081
 

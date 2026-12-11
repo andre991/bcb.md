@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9743"
+id: "bcb:comunicado:9743"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9743"
 titulo: "COMUNICADO N. 009743"
-data_publicacao: "2002-07-11"
+data: "2002-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargos de direcao no Banco PSA Finance Brasil S.A. e na PSA Finance Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9743"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-11"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargos de direcao no Banco PSA Finance Brasil S.A. e na PSA Finance Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9743"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009743
 

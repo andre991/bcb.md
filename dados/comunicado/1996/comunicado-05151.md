@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5151"
+id: "bcb:comunicado:5151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5151"
 titulo: "COMUNICADO N. 005151"
-data_publicacao: "1996-06-03"
+data: "1996-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica, as Instituicoes Finan- ceiras e Bolsas de Valores, reti- ficacao do comunicado no 005147."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-03"
 ementa: "Comunica, as Instituicoes Finan- ceiras e Bolsas de Valores, reti- ficacao do comunicado no 005147."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005151
 

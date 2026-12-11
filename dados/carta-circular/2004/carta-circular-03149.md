@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3149"
+id: "bcb:carta-circular:3149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3149"
 titulo: "Carta Circular Nº 3.149"
-data_publicacao: "2004-10-01"
+data: "2004-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos quanto à prestação de informações do direcionamento de depósitos à vista para operações de microfinanças."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-01"
 ementa: "Divulga procedimentos quanto à prestação de informações do direcionamento de depósitos à vista para operações de microfinanças."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.149
 

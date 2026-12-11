@@ -1,15 +1,20 @@
 ---
-id: "circular-3766"
+id: "bcb:circular:3766"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3766"
 titulo: "Circular N° 3.766"
-data_publicacao: "2015-10-01"
+data: "2015-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 48 da Circular nº 3.691, de 16 de dezembro de 2013, quanto à grade horária de utilização do Sistema Câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3766"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-01"
 ementa: "Altera o art. 48 da Circular nº 3.691, de 16 de dezembro de 2013, quanto à grade horária de utilização do Sistema Câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3766"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.766
 

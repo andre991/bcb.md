@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18764"
+id: "bcb:comunicado:18764"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18764"
 titulo: "COMUNICADO N. 018764"
-data_publicacao: "2009-07-31"
+data: "2009-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Concordia Banco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18764"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-31"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Concordia Banco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18764"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018764
 

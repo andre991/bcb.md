@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9962"
+id: "bcb:comunicado:9962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9962"
 titulo: "COMUNICADO N. 009962"
-data_publicacao: "2002-08-27"
+data: "2002-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda de moeda estrangeira no mercado interbancário de câmbio, vinculado à concessão de adiantamentos sobre contratos de câmbio de exportação."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-27"
 ementa: "Divulga a realização de leilão de venda de moeda estrangeira no mercado interbancário de câmbio, vinculado à concessão de adiantamentos sobre contratos de câmbio de exportação."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009962
 

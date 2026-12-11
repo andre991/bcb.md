@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20962"
+id: "bcb:comunicado:20962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20962"
 titulo: "COMUNICADO N. 020962"
-data_publicacao: "2011-04-28"
+data: "2011-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação de intervenção nas empresas Banco Morada S.A., Morada Viagens e Turismo Ltda., Morada Administradora de Cartões de Crédito Ltda. e Morada Informática e Serviços Técnicos Ltda., a nomeação do respectivo interventor e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-28"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação de intervenção nas empresas Banco Morada S.A., Morada Viagens e Turismo Ltda., Morada Administradora de Cartões de Crédito Ltda. e Morada Informática e Serviços Técnicos Ltda., a nomeação do respectivo interventor e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020962
 

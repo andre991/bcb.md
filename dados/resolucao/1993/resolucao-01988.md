@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1988"
+id: "bcb:resolucao:1988"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1988"
 titulo: "Resolução Nº 1.988"
-data_publicacao: "1993-06-30"
+data: "1993-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE DIRETRIZES PARA A COBRANÇA E DISTRIBUIÇÃO DAS CONTRIBUIÇÕES PAGAS ÀS BOLSAS DE VALORES PELAS COMPANHIAS EMISSORAS DOS VALORES MOBILIÁRIOS NELAS ADMITIDOS À NEGOCIAÇÃO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1988"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-30"
 ementa: "ESTABELECE DIRETRIZES PARA A COBRANÇA E DISTRIBUIÇÃO DAS CONTRIBUIÇÕES PAGAS ÀS BOLSAS DE VALORES PELAS COMPANHIAS EMISSORAS DOS VALORES MOBILIÁRIOS NELAS ADMITIDOS À NEGOCIAÇÃO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1988"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.988
 

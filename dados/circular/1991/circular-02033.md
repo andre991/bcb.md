@@ -1,15 +1,20 @@
 ---
-id: "circular-2033"
+id: "bcb:circular:2033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2033"
 titulo: "Circular Nº 2.033"
-data_publicacao: "1991-09-05"
+data: "1991-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "PERMITE A CONTRATAÇÃO DE CÂMBIO DE IMPORTAÇÃO PARA LIQUIDAÇÃO EM ATÉ 360 DIAS, NOS CASOS QUE MENCIONA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-05"
 ementa: "PERMITE A CONTRATAÇÃO DE CÂMBIO DE IMPORTAÇÃO PARA LIQUIDAÇÃO EM ATÉ 360 DIAS, NOS CASOS QUE MENCIONA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.033
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33920"
+id: "bcb:comunicado:33920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33920"
 titulo: "Comunicado N° 33.920"
-data_publicacao: "2019-07-30"
+data: "2019-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 27, 28 e 29 de julho de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-30"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 27, 28 e 29 de julho de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.920
 

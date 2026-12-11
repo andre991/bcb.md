@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2288"
+id: "bcb:carta-circular:2288"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2288"
 titulo: "Carta Circular Nº 2.288"
-data_publicacao: "1992-06-17"
+data: "1992-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. TORNA FACULTATIVA A CONDUCAO DE PAGAMENTOS NO SISTEMA DE CONVENIOS DE CREDITOS RECIPROCOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2288"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-17"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. TORNA FACULTATIVA A CONDUCAO DE PAGAMENTOS NO SISTEMA DE CONVENIOS DE CREDITOS RECIPROCOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2288"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.288
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3618"
+id: "bcb:carta-circular:3618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3618"
 titulo: "Carta Circular Nº 3.618"
-data_publicacao: "2013-11-14"
+data: "2013-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre exigência de certificação dos integrantes da equipe do correspondente no País envolvidos no processo de encaminhamento de propostas de operações de crédito e de arrendamento mercantil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-14"
 ementa: "Esclarece sobre exigência de certificação dos integrantes da equipe do correspondente no País envolvidos no processo de encaminhamento de propostas de operações de crédito e de arrendamento mercantil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.618
 

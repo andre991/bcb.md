@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-376"
+id: "bcb:ato-de-diretor:376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "376"
 titulo: "ATO-DE-DIRETOR N. 000376"
-data_publicacao: "2009-04-08"
+data: "2009-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar Sadi Zanotto, carteira de identidade 7.002.607.658 - SSP/RS e CPF 070.188.600-59, das funções de liquidante da INVESTNORTE CORRETORA DE VALORES MOBILIÁRIO E CÂMBIO LTDA. - Em liquidação extrajudicial - (CNPJ 09.493.503/0001-10), com sede em Recife (PE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-08"
 ementa: "I - dispensar Sadi Zanotto, carteira de identidade 7.002.607.658 - SSP/RS e CPF 070.188.600-59, das funções de liquidante da INVESTNORTE CORRETORA DE VALORES MOBILIÁRIO E CÂMBIO LTDA. - Em liquidação extrajudicial - (CNPJ 09.493.503/0001-10), com sede em Recife (PE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000376
 

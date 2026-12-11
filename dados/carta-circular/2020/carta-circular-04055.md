@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4055"
+id: "bcb:carta-circular:4055"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4055"
 titulo: "Carta Circular N° 4.055"
-data_publicacao: "2020-05-25"
+data: "2020-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos e o cronograma dos testes da etapa formal de homologação para o credenciamento dos participantes diretos no ambiente de produção do Sistema de Pagamentos Instantâneos (SPI) para o início de funcionamento do sistema."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4055"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-25"
 ementa: "Estabelece os procedimentos e o cronograma dos testes da etapa formal de homologação para o credenciamento dos participantes diretos no ambiente de produção do Sistema de Pagamentos Instantâneos (SPI) para o início de funcionamento do sistema."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4055"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.055
 

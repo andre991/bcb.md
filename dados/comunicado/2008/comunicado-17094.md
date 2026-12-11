@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17094"
+id: "bcb:comunicado:17094"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17094"
 titulo: "COMUNICADO N. 017094"
-data_publicacao: "2008-07-10"
+data: "2008-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial dos Empreendimentos Mafra Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17094"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-10"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial dos Empreendimentos Mafra Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17094"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017094
 

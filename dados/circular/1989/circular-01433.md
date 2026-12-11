@@ -1,15 +1,20 @@
 ---
-id: "circular-1433"
+id: "bcb:circular:1433"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1433"
 titulo: "Circular Nº 1.433"
-data_publicacao: "1989-01-26"
+data: "1989-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos que as instituições financeiras devem adotar para a elaboração do balancete patrimonial nas datas base de 15/1/89 e 16/1/89, tendo em vista a instituição do cruzado novo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1433"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-26"
 ementa: "Dispõe sobre os procedimentos que as instituições financeiras devem adotar para a elaboração do balancete patrimonial nas datas base de 15/1/89 e 16/1/89, tendo em vista a instituição do cruzado novo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1433"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.433
 

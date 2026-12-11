@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44167"
+id: "bcb:comunicado:44167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44167"
 titulo: "Comunicado N° 44.167"
-data_publicacao: "2025-11-06"
+data: "2025-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Alelo Instituição de Pagamento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-06"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Alelo Instituição de Pagamento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.167
 

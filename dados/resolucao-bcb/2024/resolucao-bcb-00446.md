@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-446"
+id: "bcb:resolucao-bcb:446"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "446"
 titulo: "Resolução BCB N° 446"
-data_publicacao: "2024-12-17"
+data: "2024-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alterações no Regulamento do Programa de Assistência à Saúde dos Servidores do Banco Central – PASBC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=446"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-17"
 ementa: "Divulga alterações no Regulamento do Programa de Assistência à Saúde dos Servidores do Banco Central – PASBC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=446"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 446
 

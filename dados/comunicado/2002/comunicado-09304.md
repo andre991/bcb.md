@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9304"
+id: "bcb:comunicado:9304"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9304"
 titulo: "COMUNICADO N. 009304"
-data_publicacao: "2002-03-07"
+data: "2002-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco General Motors S.A. e GM Leasing S.A. Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9304"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-07"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco General Motors S.A. e GM Leasing S.A. Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9304"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009304
 

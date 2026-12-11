@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3095"
+id: "bcb:carta-circular:3095"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3095"
 titulo: "Carta Circular Nº 3.095"
-data_publicacao: "2003-05-13"
+data: "2003-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o objeto social das companhias hipotecárias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3095"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-13"
 ementa: "Esclarece sobre o objeto social das companhias hipotecárias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3095"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.095
 

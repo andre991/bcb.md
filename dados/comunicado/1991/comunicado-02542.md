@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2542"
+id: "bcb:comunicado:2542"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2542"
 titulo: "COMUNICADO N. 002542"
-data_publicacao: "1991-10-01"
+data: "1991-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A PRORROGACAO DO PRAZO PARA TROCA DE CEDULAS DE CRS 5.000,00 DE QUE TRATA O COMUNICADO N. 2.181, DE 12.09.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2542"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-01"
 ementa: "COMUNICA A PRORROGACAO DO PRAZO PARA TROCA DE CEDULAS DE CRS 5.000,00 DE QUE TRATA O COMUNICADO N. 2.181, DE 12.09.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2542"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002542
 

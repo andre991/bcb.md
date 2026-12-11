@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-813"
+id: "bcb:ato-do-presidente:813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "813"
 titulo: "ATO-PRESI N. 000813"
-data_publicacao: "1998-05-21"
+data: "1998-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, pelo Ato PRESI N. 545, de 20.06.96, publi- cado no Diario Oficial da Uniao de 24.06.96, a TAS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 86.766.102/0001-38), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-21"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, pelo Ato PRESI N. 545, de 20.06.96, publi- cado no Diario Oficial da Uniao de 24.06.96, a TAS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 86.766.102/0001-38), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000813
 

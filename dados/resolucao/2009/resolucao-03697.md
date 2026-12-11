@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3697"
+id: "bcb:resolucao:3697"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3697"
 titulo: "Resolução Nº 3.697"
-data_publicacao: "2009-03-26"
+data: "2009-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo estabelecido no art. 1º da Resolução nº 3.105, de 2003, e altera o cronograma para enquadramento do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) no limite de aplicação de recursos no Ativo Permanente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3697"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-26"
 ementa: "Prorroga o prazo estabelecido no art. 1º da Resolução nº 3.105, de 2003, e altera o cronograma para enquadramento do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) no limite de aplicação de recursos no Ativo Permanente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3697"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.697
 

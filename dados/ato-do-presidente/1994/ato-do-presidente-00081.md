@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-81"
+id: "bcb:ato-do-presidente:81"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "81"
 titulo: "ATO-PRESI N. 000081"
-data_publicacao: "1994-09-06"
+data: "1994-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. FELISARDO ALVES COSTA das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=81"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-06"
 ementa: "dispensar o Sr. FELISARDO ALVES COSTA das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=81"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000081
 

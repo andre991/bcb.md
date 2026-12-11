@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15647"
+id: "bcb:comunicado:15647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15647"
 titulo: "COMUNICADO N. 015647"
-data_publicacao: "2007-05-02"
+data: "2007-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco GMAC S.A. e na GMAC Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco GMAC S.A. e na GMAC Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015647
 

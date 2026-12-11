@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22825"
+id: "bcb:comunicado:22825"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22825"
 titulo: "Comunicado Nº 22.825"
-data_publicacao: "2012-08-10"
+data: "2012-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 09 de agosto de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22825"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-10"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 09 de agosto de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22825"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.825
 

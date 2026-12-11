@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-160"
+id: "bcb:ato-do-presidente:160"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "160"
 titulo: "ATO-PRESI N. 000160"
-data_publicacao: "1994-12-15"
+data: "1994-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "nomear a Sr. EUNICE MITIKO HATAGAMI TAKANO (matricula n. 3.074.754-6), em substituicao a Sr. MARICELMA RITA MELEIRO REMOR, na funcao de presidente da comissao que procede a INQUERITO na COMMANDER ADMINISTRADORA DE INVESTIMENTOS S/C LTDA. - Em Liquidacao Extrajudicial, com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=160"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-15"
 ementa: "nomear a Sr. EUNICE MITIKO HATAGAMI TAKANO (matricula n. 3.074.754-6), em substituicao a Sr. MARICELMA RITA MELEIRO REMOR, na funcao de presidente da comissao que procede a INQUERITO na COMMANDER ADMINISTRADORA DE INVESTIMENTOS S/C LTDA. - Em Liquidacao Extrajudicial, com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=160"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000160
 

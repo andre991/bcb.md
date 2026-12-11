@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40375"
+id: "bcb:comunicado:40375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40375"
 titulo: "Comunicado N° 40.375"
-data_publicacao: "2023-07-05"
+data: "2023-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-05"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.375
 

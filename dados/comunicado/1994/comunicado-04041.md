@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4041"
+id: "bcb:comunicado:4041"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4041"
 titulo: "COMUNICADO N. 004041"
-data_publicacao: "1994-07-13"
+data: "1994-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Fundos de Renda Fixa - Curto Prazo - Esclarece acerca da remessa de informa- coes ao Banco Central e sobre o ajuste de posicoes relativo ao periodo de calculo iniciado em 27.06.94 e findo em 08.07.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4041"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-13"
 ementa: "Fundos de Renda Fixa - Curto Prazo - Esclarece acerca da remessa de informa- coes ao Banco Central e sobre o ajuste de posicoes relativo ao periodo de calculo iniciado em 27.06.94 e findo em 08.07.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4041"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004041
 

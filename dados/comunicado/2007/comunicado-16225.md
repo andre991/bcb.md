@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16225"
+id: "bcb:comunicado:16225"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16225"
 titulo: "COMUNICADO N. 016225"
-data_publicacao: "2007-10-31"
+data: "2007-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos relacionados a pedidos de dispensa de vinculação de contratos de câmbio a despachos aduaneiros e outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16225"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-31"
 ementa: "Divulga procedimentos relacionados a pedidos de dispensa de vinculação de contratos de câmbio a despachos aduaneiros e outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16225"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016225
 

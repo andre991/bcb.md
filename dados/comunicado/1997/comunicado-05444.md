@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5444"
+id: "bcb:comunicado:5444"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5444"
 titulo: "COMUNICADO N. 005444"
-data_publicacao: "1997-01-08"
+data: "1997-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria sobre fa- lencia da GARAVELO & CIA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5444"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-08"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria sobre fa- lencia da GARAVELO & CIA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5444"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005444
 

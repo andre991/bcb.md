@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3145"
+id: "bcb:carta-circular:3145"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3145"
 titulo: "Carta Circular Nº 3.145"
-data_publicacao: "2004-09-24"
+data: "2004-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos quanto à prestação de informações e ao cálculo da exigibilidade de recolhimento compulsório e encaixe obrigatório sobre recursos à vista, de que trata a Circular 3.169, de 19 de dezembro de 2002, com as alterações introduzidas pelas Circulares 3.224 e 3.257, de 12 de fevereiro e de 8 de setembro de 2004, respectivamente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3145"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-24"
 ementa: "Divulga procedimentos quanto à prestação de informações e ao cálculo da exigibilidade de recolhimento compulsório e encaixe obrigatório sobre recursos à vista, de que trata a Circular 3.169, de 19 de dezembro de 2002, com as alterações introduzidas pelas Circulares 3.224 e 3.257, de 12 de fevereiro e de 8 de setembro de 2004, respectivamente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3145"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.145
 

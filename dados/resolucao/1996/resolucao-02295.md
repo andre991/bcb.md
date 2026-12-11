@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2295"
+id: "bcb:resolucao:2295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2295"
 titulo: "Resolução Nº 2.295"
-data_publicacao: "1996-06-28"
+data: "1996-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre direcionamento dos recursos controlados do crédito rural, encargos financeiros e outras condições."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-28"
 ementa: "Dispõe sobre direcionamento dos recursos controlados do crédito rural, encargos financeiros e outras condições."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.295
 

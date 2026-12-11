@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40974"
+id: "bcb:comunicado:40974"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40974"
 titulo: "Comunicado N° 40.974"
-data_publicacao: "2023-11-30"
+data: "2023-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 20.6.2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40974"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-30"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 20.6.2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40974"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.974
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3970"
+id: "bcb:circular:3970"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3970"
 titulo: "Circular N° 3.970"
-data_publicacao: "2019-11-28"
+data: "2019-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os critérios gerais de comunicação eletrônica de dados no âmbito do Sistema Financeiro Nacional (SFN), dispõe sobre os requisitos e as vedações aplicáveis ao Provedor de Serviços de Tecnologia da Informação (PSTI) e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3970"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-28"
 ementa: "Estabelece os critérios gerais de comunicação eletrônica de dados no âmbito do Sistema Financeiro Nacional (SFN), dispõe sobre os requisitos e as vedações aplicáveis ao Provedor de Serviços de Tecnologia da Informação (PSTI) e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3970"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.970
 

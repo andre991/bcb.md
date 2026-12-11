@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26189"
+id: "bcb:comunicado:26189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26189"
 titulo: "Comunicado Nº 26.189"
-data_publicacao: "2014-07-24"
+data: "2014-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Albatross Corretora de Câmbio e Valores S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-24"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Albatross Corretora de Câmbio e Valores S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.189
 

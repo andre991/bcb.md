@@ -1,15 +1,20 @@
 ---
-id: "resolucao-771"
+id: "bcb:resolucao:771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "771"
 titulo: "Resolução Nº 771"
-data_publicacao: "1982-10-25"
+data: "1982-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - FIXACAO DE ALIQUOTA ZERO PARA AS OPERACOES DE CREDITO PELO BNDES - BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL COM RECURSOS DO FINSOCIAL - FUNDO DE INVESTIMENTO SOCIAL - ALTERACAO DO ANEXO A RESOLUCAO 619, DE 29/05/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-10-25"
 ementa: "IOF - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - FIXACAO DE ALIQUOTA ZERO PARA AS OPERACOES DE CREDITO PELO BNDES - BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO E SOCIAL COM RECURSOS DO FINSOCIAL - FUNDO DE INVESTIMENTO SOCIAL - ALTERACAO DO ANEXO A RESOLUCAO 619, DE 29/05/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 771
 

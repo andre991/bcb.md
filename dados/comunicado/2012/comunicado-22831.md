@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22831"
+id: "bcb:comunicado:22831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22831"
 titulo: "Comunicado Nº 22.831"
-data_publicacao: "2012-08-13"
+data: "2012-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente s a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Praia Grande e Região - Sicoob Cooperace"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-13"
 ementa: "Divulga Declaração de Propósito de pretendente s a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Praia Grande e Região - Sicoob Cooperace"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.831
 

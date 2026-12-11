@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12454"
+id: "bcb:comunicado:12454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12454"
 titulo: "COMUNICADO N. 012454"
-data_publicacao: "2004-08-24"
+data: "2004-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Barclays S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-24"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Barclays S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012454
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23692"
+id: "bcb:comunicado:23692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23692"
 titulo: "Comunicado Nº 23.692"
-data_publicacao: "2013-04-02"
+data: "2013-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Itaí-Paranapanema-Avaré - Sicoob Crediceripa, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-02"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Itaí-Paranapanema-Avaré - Sicoob Crediceripa, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.692
 

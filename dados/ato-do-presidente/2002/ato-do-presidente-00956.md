@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-956"
+id: "bcb:ato-do-presidente:956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "956"
 titulo: "ATO-PRESI N. 000956"
-data_publicacao: "2002-02-21"
+data: "2002-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial do CONSÓRCIO NACIONAL LIDERAUTO LTDA. (CNPJ 65.144.404/0001-02), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-21"
 ementa: "I - decretar a liquidação extrajudicial do CONSÓRCIO NACIONAL LIDERAUTO LTDA. (CNPJ 65.144.404/0001-02), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000956
 

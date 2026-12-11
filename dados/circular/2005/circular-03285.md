@@ -1,15 +1,20 @@
 ---
-id: "circular-3285"
+id: "bcb:circular:3285"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3285"
 titulo: "Circular Nº 3.285"
-data_publicacao: "2005-05-11"
+data: "2005-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos a serem observados pelas administradoras de consórcio na realização da primeira assembléia geral ordinária e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3285"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-11"
 ementa: "Dispõe sobre procedimentos a serem observados pelas administradoras de consórcio na realização da primeira assembléia geral ordinária e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3285"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.285
 

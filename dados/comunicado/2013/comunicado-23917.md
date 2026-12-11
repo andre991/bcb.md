@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23917"
+id: "bcb:comunicado:23917"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23917"
 titulo: "Comunicado Nº 23.917"
-data_publicacao: "2013-05-10"
+data: "2013-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Sita Sociedade Corretora de Câmbio e Valores Mobiliários S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23917"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-10"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Sita Sociedade Corretora de Câmbio e Valores Mobiliários S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23917"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.917
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4411"
+id: "bcb:resolucao:4411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4411"
 titulo: "Resolução Nº 4.411"
-data_publicacao: "2015-05-28"
+data: "2015-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Eleva o percentual do direcionamento de aplicação dos recursos da Poupança Rural (MCR 6-4) de 72% para 74% em crédito rural, eleva o percentual de encaixe obrigatório de 13% para 15,5%, e reduz o percentual do encaixe obrigatório adicional de 10% para 5,5%."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-28"
 ementa: "Eleva o percentual do direcionamento de aplicação dos recursos da Poupança Rural (MCR 6-4) de 72% para 74% em crédito rural, eleva o percentual de encaixe obrigatório de 13% para 15,5%, e reduz o percentual do encaixe obrigatório adicional de 10% para 5,5%."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.411
 

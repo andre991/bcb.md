@@ -1,15 +1,20 @@
 ---
-id: "circular-2858"
+id: "bcb:circular:2858"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2858"
 titulo: "Circular Nº 2.858"
-data_publicacao: "1999-01-25"
+data: "1999-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece novos limites para a posição de câmbio vendida no Mercado de Câmbio de Taxas Livres e no Mercado de Câmbio de Taxas Flutuantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2858"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-25"
 ementa: "Estabelece novos limites para a posição de câmbio vendida no Mercado de Câmbio de Taxas Livres e no Mercado de Câmbio de Taxas Flutuantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2858"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.858
 

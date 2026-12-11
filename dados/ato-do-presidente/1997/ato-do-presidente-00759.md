@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-759"
+id: "bcb:ato-do-presidente:759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "759"
 titulo: "ATO-PRESI N. 000759"
-data_publicacao: "1997-11-18"
+data: "1997-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa EMPRESARIAL DISTRIBUI- DORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC N. 36.240.497/0001- 62), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-18"
 ementa: "arquivar o INQUERITO a que procedeu na empresa EMPRESARIAL DISTRIBUI- DORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC N. 36.240.497/0001- 62), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000759
 

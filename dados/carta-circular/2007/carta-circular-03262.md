@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3262"
+id: "bcb:carta-circular:3262"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3262"
 titulo: "Carta Circular Nº 3.262"
-data_publicacao: "2007-01-10"
+data: "2007-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece procedimentos para operação de participante em regime de contingência no Sistema de Transferência de Reservas - STR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3262"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-01-10"
 ementa: "Esclarece procedimentos para operação de participante em regime de contingência no Sistema de Transferência de Reservas - STR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3262"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.262
 

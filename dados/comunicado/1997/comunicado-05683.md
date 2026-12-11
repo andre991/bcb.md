@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5683"
+id: "bcb:comunicado:5683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5683"
 titulo: "COMUNICADO N. 005683"
-data_publicacao: "1997-06-24"
+data: "1997-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento tempora- rio do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-24"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento tempora- rio do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005683
 

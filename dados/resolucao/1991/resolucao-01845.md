@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1845"
+id: "bcb:resolucao:1845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1845"
 titulo: "Resolução Nº 1.845"
-data_publicacao: "1991-07-31"
+data: "1991-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE AS NORMAS BÁSICAS A SEREM OBSERVADAS NA EQUALIZAÇÃO DE TAXAS DE JUROS RELATIVAS ÀS EXPORTAÇÕES BRASILEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-31"
 ementa: "ESTABELECE AS NORMAS BÁSICAS A SEREM OBSERVADAS NA EQUALIZAÇÃO DE TAXAS DE JUROS RELATIVAS ÀS EXPORTAÇÕES BRASILEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.845
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1062"
+id: "bcb:ato-do-presidente:1062"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1062"
 titulo: "ATO-PRESI N. 001062"
-data_publicacao: "2004-04-14"
+data: "2004-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 967, de 16.05.2002, publicado no Diário Oficial da União de 17.05.2002, a BURI ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 38.890.653/0001-66), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1062"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-14"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 967, de 16.05.2002, publicado no Diário Oficial da União de 17.05.2002, a BURI ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 38.890.653/0001-66), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1062"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001062
 

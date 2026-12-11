@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2954"
+id: "bcb:comunicado:2954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2954"
 titulo: "COMUNICADO N. 002954"
-data_publicacao: "1992-08-05"
+data: "1992-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 06 E 07 DE AGOSTO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-05"
 ementa: "FIXA A TRD PARA OS DIAS 06 E 07 DE AGOSTO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002954
 

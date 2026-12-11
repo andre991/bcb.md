@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1033"
+id: "bcb:ato-do-presidente:1033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1033"
 titulo: "ATO-PRESI N. 001033"
-data_publicacao: "2003-07-03"
+data: "2003-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido pelo Ato PRESI 801, de 15.05.98, publicado no Diário Oficial da União de 18.05.98, o BANCO BRASILEIRO COMERCIAL S.A. (CNPJ 13.004.577/0001-13), com sede em Goiânia (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-03"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido pelo Ato PRESI 801, de 15.05.98, publicado no Diário Oficial da União de 18.05.98, o BANCO BRASILEIRO COMERCIAL S.A. (CNPJ 13.004.577/0001-13), com sede em Goiânia (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001033
 

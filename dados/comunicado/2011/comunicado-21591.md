@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21591"
+id: "bcb:comunicado:21591"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21591"
 titulo: "COMUNICADO N. 021591"
-data_publicacao: "2011-10-17"
+data: "2011-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações na transação PESP580 do Sisbacen, relativas à remessa de informações sobre serviços tarifados e respectivos valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21591"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-17"
 ementa: "Comunica alterações na transação PESP580 do Sisbacen, relativas à remessa de informações sobre serviços tarifados e respectivos valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21591"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021591
 

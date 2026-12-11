@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37667"
+id: "bcb:comunicado:37667"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37667"
 titulo: "Comunicado N° 37.667"
-data_publicacao: "2021-09-14"
+data: "2021-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a inclusão das instituições de pagamento no Ranking de Reclamações e informa sobre o processo contínuo de melhoria da qualidade dos dados constantes do Cadastro de Clientes do Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37667"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-14"
 ementa: "Comunica a inclusão das instituições de pagamento no Ranking de Reclamações e informa sobre o processo contínuo de melhoria da qualidade dos dados constantes do Cadastro de Clientes do Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37667"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.667
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4048"
+id: "bcb:resolucao:4048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4048"
 titulo: "Resolução Nº 4.048"
-data_publicacao: "2012-01-26"
+data: "2012-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de operações de crédito rural de custeio e investimento para produtores rurais que tiveram prejuízos em decorrência da estiagem em alguns municípios dos estados da região Sul."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-26"
 ementa: "Autoriza a renegociação de operações de crédito rural de custeio e investimento para produtores rurais que tiveram prejuízos em decorrência da estiagem em alguns municípios dos estados da região Sul."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.048
 

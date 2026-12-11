@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3783"
+id: "bcb:resolucao:3783"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3783"
 titulo: "Resolução Nº 3.783"
-data_publicacao: "2009-09-16"
+data: "2009-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha especial de financiamento destinada a cafeicultores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3783"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-16"
 ementa: "Institui linha especial de financiamento destinada a cafeicultores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3783"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.783
 

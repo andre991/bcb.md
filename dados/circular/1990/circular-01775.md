@@ -1,15 +1,20 @@
 ---
-id: "circular-1775"
+id: "bcb:circular:1775"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1775"
 titulo: "Circular Nº 1.775"
-data_publicacao: "1990-07-12"
+data: "1990-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - REGULAMENTACAO DA DEVOLUCAO DE CHEQUES DE VALOR SUPERIOR A 100 BTN, EMITIDOS SEM A IDENTIFICACAO DO BENEFICIARIO - CRIACAO DO MOTIVO 48 DO TITULO 4 DO MANUAL DE NORMAS E INSTRUCOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1775"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-12"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - REGULAMENTACAO DA DEVOLUCAO DE CHEQUES DE VALOR SUPERIOR A 100 BTN, EMITIDOS SEM A IDENTIFICACAO DO BENEFICIARIO - CRIACAO DO MOTIVO 48 DO TITULO 4 DO MANUAL DE NORMAS E INSTRUCOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1775"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.775
 

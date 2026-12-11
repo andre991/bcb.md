@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-236"
+id: "bcb:ato-do-presidente:236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "236"
 titulo: "ATO-PRESI N. 000236"
-data_publicacao: "1995-03-06"
+data: "1995-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ELSO BRITO DE MELO TAVARES das funcoes de liquidante da ATLANTIS S.A. CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS, ora sob regime de liquidacao extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-06"
 ementa: "I - dispensar o Sr. ELSO BRITO DE MELO TAVARES das funcoes de liquidante da ATLANTIS S.A. CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS, ora sob regime de liquidacao extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000236
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7317"
+id: "bcb:comunicado:7317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7317"
 titulo: "COMUNICADO N. 007317"
-data_publicacao: "2000-02-24"
+data: "2000-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Comercial S/A Corretora de Valores e Cambio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-24"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Comercial S/A Corretora de Valores e Cambio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007317
 

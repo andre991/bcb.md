@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32083"
+id: "bcb:comunicado:32083"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32083"
 titulo: "Comunicado N° 32.083"
-data_publicacao: "2018-05-24"
+data: "2018-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica ordem judicial de levantamento da indisponibilidade dos bens de ex-administrador de instituição financeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32083"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-24"
 ementa: "Comunica ordem judicial de levantamento da indisponibilidade dos bens de ex-administrador de instituição financeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32083"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.083
 

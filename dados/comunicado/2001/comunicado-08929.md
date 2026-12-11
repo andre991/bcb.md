@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8929"
+id: "bcb:comunicado:8929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8929"
 titulo: "COMUNICADO N. 008929"
-data_publicacao: "2001-10-10"
+data: "2001-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na SBL Distribuidora de Titulos e Valores Mobiliarios Ltda. - em constituicao"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-10"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na SBL Distribuidora de Titulos e Valores Mobiliarios Ltda. - em constituicao"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008929
 

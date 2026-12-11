@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20227"
+id: "bcb:comunicado:20227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20227"
 titulo: "COMUNICADO N. 020227"
-data_publicacao: "2010-10-18"
+data: "2010-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Campinas - Sicoob Acicoop."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-10-18"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Campinas - Sicoob Acicoop."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020227
 

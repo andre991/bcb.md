@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-177"
+id: "bcb:carta-circular:177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "177"
 titulo: "Carta Circular Nº 177"
-data_publicacao: "1976-05-31"
+data: "1976-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE QUE O PERCENTUAL DE VINTE POR CENTO ESTABELECIDO NA RES CMN 99/1968, ITEM/VI, DEVE SER CALCULADO EM RELACAO SOMENTE AS APLICACOES COM RECURSOS PROPRIOS E NAO A TOTALIDADE DOS EMPRESTIMOS RURAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-05-31"
 ementa: "ESCLARECE QUE O PERCENTUAL DE VINTE POR CENTO ESTABELECIDO NA RES CMN 99/1968, ITEM/VI, DEVE SER CALCULADO EM RELACAO SOMENTE AS APLICACOES COM RECURSOS PROPRIOS E NAO A TOTALIDADE DOS EMPRESTIMOS RURAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 177
 

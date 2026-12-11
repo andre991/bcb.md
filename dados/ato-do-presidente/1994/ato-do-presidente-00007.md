@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-7"
+id: "bcb:ato-do-presidente:7"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "7"
 titulo: "ATO-PRESI N. 000007"
-data_publicacao: "1994-03-04"
+data: "1994-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da GUAJARA - ADMINISTRADORA DE CONSORCIO S/C LTDA., CGC n. 04.375.705/0001-44, com sede em Fortaleza (CE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=7"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-04"
 ementa: "I - decretar a liquidacao extrajudicial da GUAJARA - ADMINISTRADORA DE CONSORCIO S/C LTDA., CGC n. 04.375.705/0001-44, com sede em Fortaleza (CE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=7"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000007
 

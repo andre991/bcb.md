@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13827"
+id: "bcb:comunicado:13827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13827"
 titulo: "COMUNICADO N. 013827"
-data_publicacao: "2005-11-01"
+data: "2005-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-01"
 ementa: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013827
 

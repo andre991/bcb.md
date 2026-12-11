@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28607"
+id: "bcb:comunicado:28607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28607"
 titulo: "Comunicado N° 28.607"
-data_publicacao: "2015-10-14"
+data: "2015-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Pine S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-14"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Pine S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.607
 

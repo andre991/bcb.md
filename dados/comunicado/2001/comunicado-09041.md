@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9041"
+id: "bcb:comunicado:9041"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9041"
 titulo: "COMUNICADO N. 009041"
-data_publicacao: "2001-11-23"
+data: "2001-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 22 de novembro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9041"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-23"
 ementa: "Divulga a Taxa Basica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 22 de novembro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9041"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009041
 

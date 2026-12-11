@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22907"
+id: "bcb:comunicado:22907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22907"
 titulo: "Comunicado Nº 22.907"
-data_publicacao: "2012-09-03"
+data: "2012-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-03"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.907
 

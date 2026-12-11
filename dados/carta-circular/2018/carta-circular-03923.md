@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3923"
+id: "bcb:carta-circular:3923"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3923"
 titulo: "Carta Circular N° 3.923"
-data_publicacao: "2018-12-21"
+data: "2018-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a forma de prestação de informações por instituidores de arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3923"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-21"
 ementa: "Estabelece a forma de prestação de informações por instituidores de arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3923"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.923
 

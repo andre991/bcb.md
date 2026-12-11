@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-43"
+id: "bcb:resolucao-bcb:43"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "43"
 titulo: "Resolução BCB N° 43"
-data_publicacao: "2020-11-24"
+data: "2020-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga o inciso II do art. 2º-A da Portaria nº 51.745, de 2 de julho de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=43"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-24"
 ementa: "Revoga o inciso II do art. 2º-A da Portaria nº 51.745, de 2 de julho de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=43"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 43
 

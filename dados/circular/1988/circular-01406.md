@@ -1,15 +1,20 @@
 ---
-id: "circular-1406"
+id: "bcb:circular:1406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1406"
 titulo: "Circular Nº 1.406"
-data_publicacao: "1988-12-29"
+data: "1988-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES CORRETORAS DE TITULOS E VALORES MOBILIARIOS E SOCIEDADES DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS - CONTRATO DE MUTUO - VEDACAO TEMPORARIA POR PARTE DAS SOCIEDADES MENCIONADAS COM PESSOAS FISICAS OU PESSOAS JURIDICAS NAO FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-29"
 ementa: "SOCIEDADES CORRETORAS DE TITULOS E VALORES MOBILIARIOS E SOCIEDADES DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS - CONTRATO DE MUTUO - VEDACAO TEMPORARIA POR PARTE DAS SOCIEDADES MENCIONADAS COM PESSOAS FISICAS OU PESSOAS JURIDICAS NAO FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.406
 

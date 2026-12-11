@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3889"
+id: "bcb:carta-circular:3889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3889"
 titulo: "Carta Circular N° 3.889"
-data_publicacao: "2018-06-28"
+data: "2018-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções de Preenchimento do documento 3040 - Dados de Risco de Crédito, de que tratam a Circular nº 3.870, de 19 de dezembro de 2017, e a Carta Circular nº 3.869, de 19 de março de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-28"
 ementa: "Altera o Leiaute e as Instruções de Preenchimento do documento 3040 - Dados de Risco de Crédito, de que tratam a Circular nº 3.870, de 19 de dezembro de 2017, e a Carta Circular nº 3.869, de 19 de março de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.889
 

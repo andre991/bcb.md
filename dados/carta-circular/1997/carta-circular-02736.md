@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2736"
+id: "bcb:carta-circular:2736"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2736"
 titulo: "Carta Circular Nº 2.736"
-data_publicacao: "1997-05-19"
+data: "1997-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre autorizacao para credenciamento de terceiros en transacoes SISBACEN destinadas a remessa de informacoes sobre fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2736"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-19"
 ementa: "Dispoe sobre autorizacao para credenciamento de terceiros en transacoes SISBACEN destinadas a remessa de informacoes sobre fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2736"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.736
 

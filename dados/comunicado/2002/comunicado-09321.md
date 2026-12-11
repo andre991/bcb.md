@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9321"
+id: "bcb:comunicado:9321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9321"
 titulo: "COMUNICADO N. 009321"
-data_publicacao: "2002-03-14"
+data: "2002-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a incidencia da indisponibilidade sobre os bens de ex- administradores da Uniauto Administradora de Consocios Ltda. - Em liquidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-14"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a incidencia da indisponibilidade sobre os bens de ex- administradores da Uniauto Administradora de Consocios Ltda. - Em liquidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009321
 

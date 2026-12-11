@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34977"
+id: "bcb:comunicado:34977"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34977"
 titulo: "Comunicado N° 34.977"
-data_publicacao: "2019-12-27"
+data: "2019-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga cronograma para início da obrigatoriedade de utilização das mensagens do Grupo de Serviços CCS para o segmento das cooperativas de crédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34977"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-27"
 ementa: "Divulga cronograma para início da obrigatoriedade de utilização das mensagens do Grupo de Serviços CCS para o segmento das cooperativas de crédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34977"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.977
 

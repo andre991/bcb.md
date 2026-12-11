@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1526"
+id: "bcb:resolucao:1526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1526"
 titulo: "Resolução Nº 1.526"
-data_publicacao: "1988-10-26"
+data: "1988-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "PROAGRO - DETERMINA QUE, NO FINANCIAMENTO DE CUSTEIO DE SEMENTE DE ALGODAO, SE CONSIDERE PARA FINS DE COBERTURA DO PROAGRO (MCR 7-5-7), O PRECO APURADO COM BASE NA SEGUINTE COMPOSICAO DA PRODUCAO OBTIDA (ALGODAO EM CAROCO): A) 34% COMO PLUMA; B) 61% COMO SEMENTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-10-26"
 ementa: "PROAGRO - DETERMINA QUE, NO FINANCIAMENTO DE CUSTEIO DE SEMENTE DE ALGODAO, SE CONSIDERE PARA FINS DE COBERTURA DO PROAGRO (MCR 7-5-7), O PRECO APURADO COM BASE NA SEGUINTE COMPOSICAO DA PRODUCAO OBTIDA (ALGODAO EM CAROCO): A) 34% COMO PLUMA; B) 61% COMO SEMENTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.526
 

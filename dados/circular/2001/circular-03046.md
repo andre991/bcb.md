@@ -1,15 +1,20 @@
 ---
-id: "circular-3046"
+id: "bcb:circular:3046"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3046"
 titulo: "Circular Nº 3.046"
-data_publicacao: "2001-07-12"
+data: "2001-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a elaboração e a remessa de informações necessárias ao acompanhamento e ao controle da exposição das operações denominadas em Real e remuneradas com base em taxas de juros prefixadas de que trata a Circular nº 2.972, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3046"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-12"
 ementa: "Estabelece procedimentos para a elaboração e a remessa de informações necessárias ao acompanhamento e ao controle da exposição das operações denominadas em Real e remuneradas com base em taxas de juros prefixadas de que trata a Circular nº 2.972, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3046"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.046
 

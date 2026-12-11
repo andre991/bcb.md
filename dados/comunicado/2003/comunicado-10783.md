@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10783"
+id: "bcb:comunicado:10783"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10783"
 titulo: "COMUNICADO N. 010783"
-data_publicacao: "2003-02-28"
+data: "2003-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Consórcio Nacional GM Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10783"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Consórcio Nacional GM Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10783"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010783
 

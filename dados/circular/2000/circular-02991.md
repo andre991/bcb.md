@@ -1,15 +1,20 @@
 ---
-id: "circular-2991"
+id: "bcb:circular:2991"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2991"
 titulo: "Circular Nº 2.991"
-data_publicacao: "2000-07-06"
+data: "2000-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Circular nº 1.897, de 1991, que suspende a autorização para funcionamento das instituições que menciona."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2991"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-06"
 ementa: "Revoga a Circular nº 1.897, de 1991, que suspende a autorização para funcionamento das instituições que menciona."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2991"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.991
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2697"
+id: "bcb:resolucao:2697"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2697"
 titulo: "Resolução Nº 2.697"
-data_publicacao: "2000-02-24"
+data: "2000-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre critérios de classificação das operações de crédito e divulgação de informações em nota explicativa às demonstrações financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2697"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-24"
 ementa: "Dispõe sobre critérios de classificação das operações de crédito e divulgação de informações em nota explicativa às demonstrações financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2697"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.697
 

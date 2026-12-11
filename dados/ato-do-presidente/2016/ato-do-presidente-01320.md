@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1320"
+id: "bcb:ato-do-presidente:1320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1320"
 titulo: "Ato do Presidente N° 1.320"
-data_publicacao: "2016-02-05"
+data: "2016-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Agraben Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-05"
 ementa: "Decreta a liquidação extrajudicial da Agraben Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.320
 

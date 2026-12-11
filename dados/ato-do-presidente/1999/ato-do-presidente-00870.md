@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-870"
+id: "bcb:ato-do-presidente:870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "870"
 titulo: "ATO-PRESI N. 000870"
-data_publicacao: "1999-07-28"
+data: "1999-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunicar a sustacao do regime de liquidacao extrajudicial a que foi submetida, pelo Ato PRESI N.420, de 04.12.95, publicado no Diario Oficial da Uniao de 06.12.95, a BFC DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.(CGC n. 17.392.929/0001-06), com sede no Rio de Janeiro (RJ), e, em consequencia, dispensar DORNELES ROMUALDO DO NASCIMENTO das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-28"
 ementa: "Comunicar a sustacao do regime de liquidacao extrajudicial a que foi submetida, pelo Ato PRESI N.420, de 04.12.95, publicado no Diario Oficial da Uniao de 06.12.95, a BFC DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.(CGC n. 17.392.929/0001-06), com sede no Rio de Janeiro (RJ), e, em consequencia, dispensar DORNELES ROMUALDO DO NASCIMENTO das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000870
 

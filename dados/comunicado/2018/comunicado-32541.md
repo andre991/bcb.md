@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32541"
+id: "bcb:comunicado:32541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32541"
 titulo: "Comunicado N° 32.541"
-data_publicacao: "2018-09-12"
+data: "2018-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-12"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.541
 

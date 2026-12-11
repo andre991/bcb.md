@@ -1,15 +1,20 @@
 ---
-id: "circular-202"
+id: "bcb:circular:202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "202"
 titulo: "Circular Nº 202"
-data_publicacao: "1973-03-08"
+data: "1973-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre financiamento de fertilizantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-03-08"
 ementa: "Baixa normas sobre financiamento de fertilizantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 202
 

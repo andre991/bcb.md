@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32618"
+id: "bcb:comunicado:32618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32618"
 titulo: "Comunicado N° 32.618"
-data_publicacao: "2018-10-02"
+data: "2018-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 29 e 30 de setembro e 1 de outubro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-02"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 29 e 30 de setembro e 1 de outubro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.618
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39801"
+id: "bcb:comunicado:39801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39801"
 titulo: "Comunicado N° 39.801"
-data_publicacao: "2023-02-14"
+data: "2023-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 11, 12 e 13 de fevereiro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-14"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 11, 12 e 13 de fevereiro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.801
 

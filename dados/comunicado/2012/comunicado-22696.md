@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22696"
+id: "bcb:comunicado:22696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22696"
 titulo: "Comunicado Nº 22.696"
-data_publicacao: "2012-07-05"
+data: "2012-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Itapagipe Ltda. - SICOOB ITAPAGIPE"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Itapagipe Ltda. - SICOOB ITAPAGIPE"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.696
 

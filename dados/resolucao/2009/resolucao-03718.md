@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3718"
+id: "bcb:resolucao:3718"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3718"
 titulo: "Resolução Nº 3.718"
-data_publicacao: "2009-04-30"
+data: "2009-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.635, de 13 de novembro de 2008, que dispõe sobre a cobertura de risco de crédito às operações de empréstimo de capital de giro destinadas às empresas de construção civil, prevista na Lei nº 11.922, de 13 de abril de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3718"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-30"
 ementa: "Altera a Resolução nº 3.635, de 13 de novembro de 2008, que dispõe sobre a cobertura de risco de crédito às operações de empréstimo de capital de giro destinadas às empresas de construção civil, prevista na Lei nº 11.922, de 13 de abril de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3718"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.718
 

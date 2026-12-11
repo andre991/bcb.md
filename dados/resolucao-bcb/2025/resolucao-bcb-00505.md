@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-505"
+id: "bcb:resolucao-bcb:505"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "505"
 titulo: "Resolução BCB N° 505"
-data_publicacao: "2025-09-25"
+data: "2025-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 51, de 16 de dezembro de 2020, que estabelece procedimentos para autorização e cancelamento de autorização de débitos em conta."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=505"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-25"
 ementa: "Altera a Resolução BCB nº 51, de 16 de dezembro de 2020, que estabelece procedimentos para autorização e cancelamento de autorização de débitos em conta."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=505"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 505
 

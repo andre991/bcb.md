@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3227"
+id: "bcb:resolucao:3227"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3227"
 titulo: "Resolução Nº 3.227"
-data_publicacao: "2004-08-05"
+data: "2004-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para concessão de financiamentos ao amparo do Modermaq."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3227"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-05"
 ementa: "Estabelece condições para concessão de financiamentos ao amparo do Modermaq."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3227"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.227
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2143"
+id: "bcb:carta-circular:2143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2143"
 titulo: "Carta Circular Nº 2.143"
-data_publicacao: "1991-02-08"
+data: "1991-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE AS NORMAS APLICAVEIS AS CONVERSOES EM INVESTIMENTO DE DIVIDA EXTERNA DO SETOR PRIVADO E DO SETOR FINANCEIRO PUBLICO COM VENCIMENTO A PARTIR DE 01.01.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-08"
 ementa: "ESCLARECE SOBRE AS NORMAS APLICAVEIS AS CONVERSOES EM INVESTIMENTO DE DIVIDA EXTERNA DO SETOR PRIVADO E DO SETOR FINANCEIRO PUBLICO COM VENCIMENTO A PARTIR DE 01.01.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.143
 

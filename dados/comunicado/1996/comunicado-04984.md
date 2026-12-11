@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4984"
+id: "bcb:comunicado:4984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4984"
 titulo: "COMUNICADO N. 004984"
-data_publicacao: "1996-01-26"
+data: "1996-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 25 de janeiro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-26"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 25 de janeiro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004984
 

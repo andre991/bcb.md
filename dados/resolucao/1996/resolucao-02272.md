@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2272"
+id: "bcb:resolucao:2272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2272"
 titulo: "Resolução Nº 2.272"
-data_publicacao: "1996-04-18"
+data: "1996-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as disposições especiais para concessão de Empréstimo do Governo Federal (EGF) de produtos da safra 1995/96, de que trata a Resolução nº 2.241, de 05.02.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-18"
 ementa: "Altera as disposições especiais para concessão de Empréstimo do Governo Federal (EGF) de produtos da safra 1995/96, de que trata a Resolução nº 2.241, de 05.02.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.272
 

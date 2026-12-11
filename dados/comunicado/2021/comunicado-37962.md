@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37962"
+id: "bcb:comunicado:37962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37962"
 titulo: "Comunicado N° 37.962"
-data_publicacao: "2021-11-24"
+data: "2021-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-24"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.962
 

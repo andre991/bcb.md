@@ -1,15 +1,20 @@
 ---
-id: "circular-1457"
+id: "bcb:circular:1457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1457"
 titulo: "Circular Nº 1.457"
-data_publicacao: "1989-03-09"
+data: "1989-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para atualização monetária dos saldos devedores nos contratos de financiamentos, refinanciamentos e repasses concedidos por agentes do SFH."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-09"
 ementa: "Estabelece critérios para atualização monetária dos saldos devedores nos contratos de financiamentos, refinanciamentos e repasses concedidos por agentes do SFH."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.457
 

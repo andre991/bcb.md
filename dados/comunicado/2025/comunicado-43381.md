@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43381"
+id: "bcb:comunicado:43381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43381"
 titulo: "Comunicado N° 43.381"
-data_publicacao: "2025-06-24"
+data: "2025-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de banco de investimento, de sociedade corretora de câmbio e valores mobiliários e de sociedade distribuidora de títulos e valores mobiliários, conforme consta dos pedidos de autorização para alteração de controle de 25 de outubro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-24"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de banco de investimento, de sociedade corretora de câmbio e valores mobiliários e de sociedade distribuidora de títulos e valores mobiliários, conforme consta dos pedidos de autorização para alteração de controle de 25 de outubro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.381
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-854"
+id: "bcb:ato-do-presidente:854"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "854"
 titulo: "ATO-PRESI N. 000854"
-data_publicacao: "1999-05-10"
+data: "1999-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da GIROBANK S.A. CREDITO, FINANCIAMENTO E INVESTIMENTO (CGC n. 61.002.259/0001-66), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=854"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-10"
 ementa: "I - decretar a liquidacao extrajudicial da GIROBANK S.A. CREDITO, FINANCIAMENTO E INVESTIMENTO (CGC n. 61.002.259/0001-66), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=854"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000854
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-190"
+id: "bcb:circular:190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "190"
 titulo: "Circular Nº 190"
-data_publicacao: "1972-10-19"
+data: "1972-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS COMPLEMENTARES A RESOLUCAO 236, DESTA DATA, APROVADA POR MEIO DO VOTO CMN 436/723, QUE TRATA DO DEPOSITO DE 25% SOBRE OS EMPRESTIMOS EXTERNOS CONTRAIDOS NO REGIME DA LEI 4131, DE 03/09/62, E DAS RESOLUCOES 63 E 64, AMBAS DE 21/08/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-10-19"
 ementa: "NORMAS COMPLEMENTARES A RESOLUCAO 236, DESTA DATA, APROVADA POR MEIO DO VOTO CMN 436/723, QUE TRATA DO DEPOSITO DE 25% SOBRE OS EMPRESTIMOS EXTERNOS CONTRAIDOS NO REGIME DA LEI 4131, DE 03/09/62, E DAS RESOLUCOES 63 E 64, AMBAS DE 21/08/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 190
 

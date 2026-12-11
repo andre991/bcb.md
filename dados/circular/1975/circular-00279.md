@@ -1,15 +1,20 @@
 ---
-id: "circular-279"
+id: "bcb:circular:279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "279"
 titulo: "Circular Nº 279"
-data_publicacao: "1975-11-17"
+data: "1975-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE ARRENDAMENTO MERCANTIL - RESOLUCAO 351, DE 17/11/75. NORMAS COMPLEMENTARES QUE ESTABELECEM ROTEIRO PARA INSTRUCAO DOS PROCESSOS DE INTERESSE DAS SOCIEDADES ARRENDADORAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-11-17"
 ementa: "OPERACOES DE ARRENDAMENTO MERCANTIL - RESOLUCAO 351, DE 17/11/75. NORMAS COMPLEMENTARES QUE ESTABELECEM ROTEIRO PARA INSTRUCAO DOS PROCESSOS DE INTERESSE DAS SOCIEDADES ARRENDADORAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 279
 

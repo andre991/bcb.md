@@ -1,15 +1,20 @@
 ---
-id: "resolucao-621"
+id: "bcb:resolucao:621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "621"
 titulo: "Resolução Nº 621"
-data_publicacao: "1980-06-11"
+data: "1980-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTO DE CAPITAL DE GIRO A PEQUENAS E MEDIAS EMPRESAS INDUSTRIAIS, COMERCIAIS E DE PRESTACAO DE SERVICOS - RESOLUCAO 388, DE 15/09/76. REDUCAO DO PRAZO MINIMO DOS FINANCIAMENTOS. A ALTERACAO PERMITIRA QUE O IMPOSTO DEVIDO PELO CREDITO SUPRIDO AS PEQUENAS E MEDIAS EMPRESAS SEJA COBRADO MENSALMENTE A ALIQUOTA DE O,6% SOBRE O SALDO DEVEDOR MENSAL. FICA REVOGADA A RESOLUCAO 591, DE 07/12/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-06-11"
 ementa: "FINANCIAMENTO DE CAPITAL DE GIRO A PEQUENAS E MEDIAS EMPRESAS INDUSTRIAIS, COMERCIAIS E DE PRESTACAO DE SERVICOS - RESOLUCAO 388, DE 15/09/76. REDUCAO DO PRAZO MINIMO DOS FINANCIAMENTOS. A ALTERACAO PERMITIRA QUE O IMPOSTO DEVIDO PELO CREDITO SUPRIDO AS PEQUENAS E MEDIAS EMPRESAS SEJA COBRADO MENSALMENTE A ALIQUOTA DE O,6% SOBRE O SALDO DEVEDOR MENSAL. FICA REVOGADA A RESOLUCAO 591, DE 07/12/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 621
 

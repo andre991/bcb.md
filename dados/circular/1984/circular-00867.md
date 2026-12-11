@@ -1,15 +1,20 @@
 ---
-id: "circular-867"
+id: "bcb:circular:867"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "867"
 titulo: "Circular Nº 867"
-data_publicacao: "1984-07-17"
+data: "1984-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES SUBORDINADAS A AREA DE MERCADO DE CAPITAIS - INSTALACAO DE STANDS (DEPENDENCIAS TRANSITORIAS) - DISPENSA DE PREVIA AUTORIZACAO DO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=867"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-07-17"
 ementa: "INSTITUICOES SUBORDINADAS A AREA DE MERCADO DE CAPITAIS - INSTALACAO DE STANDS (DEPENDENCIAS TRANSITORIAS) - DISPENSA DE PREVIA AUTORIZACAO DO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=867"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 867
 

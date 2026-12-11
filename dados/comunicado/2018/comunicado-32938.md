@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32938"
+id: "bcb:comunicado:32938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32938"
 titulo: "Comunicado N° 32.938"
-data_publicacao: "2018-12-24"
+data: "2018-12-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Alta Mogiana Sicoob Credicocapec."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-24"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Alta Mogiana Sicoob Credicocapec."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.938
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3949"
+id: "bcb:circular:3949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3949"
 titulo: "Circular N° 3.949"
-data_publicacao: "2019-06-25"
+data: "2019-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares ns. 3.644 e 3.648, ambas de 4 de março de 2013, estabelecendo novos tratamentos, no arcabouço prudencial para o risco de crédito, para exposições de crédito rural e ajustando o tratamento de exposições a grandes empresas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-25"
 ementa: "Altera as Circulares ns. 3.644 e 3.648, ambas de 4 de março de 2013, estabelecendo novos tratamentos, no arcabouço prudencial para o risco de crédito, para exposições de crédito rural e ajustando o tratamento de exposições a grandes empresas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.949
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2861"
+id: "bcb:carta-circular:2861"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2861"
 titulo: "Carta Circular Nº 2.861"
-data_publicacao: "1999-07-09"
+data: "1999-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracoes no Regulamento sobre Contrato de Cambio e Classificacao de Operacoes e no Regulamento do Mercado de Cambio de Taxas Flutuantes, decorrentes da edicao das Circulares n. 2.902 e n. 2.903, ambas de 30 de junho de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2861"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-09"
 ementa: "Divulga alteracoes no Regulamento sobre Contrato de Cambio e Classificacao de Operacoes e no Regulamento do Mercado de Cambio de Taxas Flutuantes, decorrentes da edicao das Circulares n. 2.902 e n. 2.903, ambas de 30 de junho de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2861"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.861
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32879"
+id: "bcb:comunicado:32879"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32879"
 titulo: "Comunicado N° 32.879"
-data_publicacao: "2018-12-12"
+data: "2018-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco J.P. Morgan S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32879"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-12"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco J.P. Morgan S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32879"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.879
 

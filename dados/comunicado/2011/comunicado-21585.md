@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21585"
+id: "bcb:comunicado:21585"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21585"
 titulo: "COMUNICADO N. 021585"
-data_publicacao: "2011-10-14"
+data: "2011-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA DELEGAÇÃO DE COMPETÊNCIA PA RA GESTÃO DO CADASTRO DE CLIENTES DO SISTEMA FINANCEIRO NACIONAL - CCS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21585"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-14"
 ementa: "COMUNICA DELEGAÇÃO DE COMPETÊNCIA PA RA GESTÃO DO CADASTRO DE CLIENTES DO SISTEMA FINANCEIRO NACIONAL - CCS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21585"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021585
 

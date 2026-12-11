@@ -1,15 +1,20 @@
 ---
-id: "circular-4002"
+id: "bcb:circular:4002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4002"
 titulo: "Circular N° 4.002"
-data_publicacao: "2020-04-16"
+data: "2020-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que regulamenta a Resolução nº 3.568, de 29 de maio de 2008, que dispõe sobre o mercado de câmbio e dá outras providências, para promover ajustes em prazos referentes a operações no mercado de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-16"
 ementa: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que regulamenta a Resolução nº 3.568, de 29 de maio de 2008, que dispõe sobre o mercado de câmbio e dá outras providências, para promover ajustes em prazos referentes a operações no mercado de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.002
 

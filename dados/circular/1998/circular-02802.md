@@ -1,15 +1,20 @@
 ---
-id: "circular-2802"
+id: "bcb:circular:2802"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2802"
 titulo: "Circular Nº 2.802"
-data_publicacao: "1998-02-04"
+data: "1998-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a utilização de títulos públicos federais para fins de atendimento da exigibilidade de aplicação dos recursos captados em depósitos de poupança, de que trata o art. 7º do Regulamento anexo à Resolução nº 2.458, de 18.12.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2802"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-04"
 ementa: "Dispõe sobre a utilização de títulos públicos federais para fins de atendimento da exigibilidade de aplicação dos recursos captados em depósitos de poupança, de que trata o art. 7º do Regulamento anexo à Resolução nº 2.458, de 18.12.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2802"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.802
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-162"
+id: "bcb:circular:162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "162"
 titulo: "Circular Nº 162"
-data_publicacao: "1971-08-26"
+data: "1971-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "REFORMULACAO DA DISCIPLINA ESTABELECIDA COM A CIRCULAR 58, DE DE 14/11/66, RELATIVAMENTE AOS EFEITOS DA EMISSAO DE CHEQUES SEM SUFICIENTE PROVISAO DE FUNDOS - ALTERACOES SOBRE AS NORMAS RELATIVAS A ABERTURA, ENCERRAMENTO E REABERTURA DE CONTA DE DEPOSITO LIVREMENTE MOVIMENTAVEL POR MEIO DE CHEQUE - PROCEDIMENTOS OPERACIONAIS - REVOGACAO DA CIRCULAR 58."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-08-26"
 ementa: "REFORMULACAO DA DISCIPLINA ESTABELECIDA COM A CIRCULAR 58, DE DE 14/11/66, RELATIVAMENTE AOS EFEITOS DA EMISSAO DE CHEQUES SEM SUFICIENTE PROVISAO DE FUNDOS - ALTERACOES SOBRE AS NORMAS RELATIVAS A ABERTURA, ENCERRAMENTO E REABERTURA DE CONTA DE DEPOSITO LIVREMENTE MOVIMENTAVEL POR MEIO DE CHEQUE - PROCEDIMENTOS OPERACIONAIS - REVOGACAO DA CIRCULAR 58."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 162
 

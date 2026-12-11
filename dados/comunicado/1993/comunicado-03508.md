@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3508"
+id: "bcb:comunicado:3508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3508"
 titulo: "COMUNICADO N. 003508"
-data_publicacao: "1993-09-17"
+data: "1993-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "LANCAMENTO EM CIRCULACAO DAS MOEDAS DE 5 E 10 CRUZEIROS REAIS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-17"
 ementa: "LANCAMENTO EM CIRCULACAO DAS MOEDAS DE 5 E 10 CRUZEIROS REAIS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003508
 

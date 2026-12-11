@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-702"
+id: "bcb:ato-de-diretor:702"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "702"
 titulo: "Ato de Diretor N° 702"
-data_publicacao: "2026-07-01"
+data: "2026-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Designa servidores para compor a Comissão que procederá a inquérito nas instituições do conglomerado Entrepay."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=702"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-01"
 ementa: "Designa servidores para compor a Comissão que procederá a inquérito nas instituições do conglomerado Entrepay."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=702"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 702
 

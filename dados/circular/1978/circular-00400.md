@@ -1,15 +1,20 @@
 ---
-id: "circular-400"
+id: "bcb:circular:400"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "400"
 titulo: "Circular Nº 400"
-data_publicacao: "1978-10-19"
+data: "1978-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "HORARIO DE FUNCIONAMENTO DE INSTITUICOES FINANCEIRAS NOS MUNICIPIOS DE BELEM (PA), MACEIO (AL), MANAUS (AM), E RIO BRANCO (AC) E DAS SOCIEDADES DE CREDITO IMOBILIARIO, CAIXAS ECONOMICAS ESTADUAIS, ASSOCIACOES DE POUPANCA E EMPRESTIMO, SOCIEDADES DISTRIBUIDORAS E SOCIEDADES CORRETORAS, PARA ATENDIMENTO AO PUBLICO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=400"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-10-19"
 ementa: "HORARIO DE FUNCIONAMENTO DE INSTITUICOES FINANCEIRAS NOS MUNICIPIOS DE BELEM (PA), MACEIO (AL), MANAUS (AM), E RIO BRANCO (AC) E DAS SOCIEDADES DE CREDITO IMOBILIARIO, CAIXAS ECONOMICAS ESTADUAIS, ASSOCIACOES DE POUPANCA E EMPRESTIMO, SOCIEDADES DISTRIBUIDORAS E SOCIEDADES CORRETORAS, PARA ATENDIMENTO AO PUBLICO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=400"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 400
 

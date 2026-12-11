@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2725"
+id: "bcb:carta-circular:2725"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2725"
 titulo: "Carta Circular Nº 2.725"
-data_publicacao: "1997-03-21"
+data: "1997-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga prazo para formalizacao de instrumento de alongamento de dividas, de que tratam a Lei n. 9.138, de 29.11.95, e a Resolucao n. 2.238, de 31.01.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2725"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-21"
 ementa: "Divulga prazo para formalizacao de instrumento de alongamento de dividas, de que tratam a Lei n. 9.138, de 29.11.95, e a Resolucao n. 2.238, de 31.01.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2725"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.725
 

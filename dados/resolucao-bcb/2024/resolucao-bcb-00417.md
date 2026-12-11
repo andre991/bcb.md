@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-417"
+id: "bcb:resolucao-bcb:417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "417"
 titulo: "Resolução BCB N° 417"
-data_publicacao: "2024-10-02"
+data: "2024-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos operacionais no âmbito do Banco Central do Brasil relacionados ao Regime Especial de Regularização Geral de Bens Cambial e Tributária – RERCT-Geral, de que trata a Lei nº 14.973, de 16 de setembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-02"
 ementa: "Dispõe sobre os procedimentos operacionais no âmbito do Banco Central do Brasil relacionados ao Regime Especial de Regularização Geral de Bens Cambial e Tributária – RERCT-Geral, de que trata a Lei nº 14.973, de 16 de setembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 417
 

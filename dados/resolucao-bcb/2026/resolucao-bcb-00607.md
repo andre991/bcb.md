@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-607"
+id: "bcb:resolucao-bcb:607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "607"
 titulo: "Resolução BCB N° 607"
-data_publicacao: "2026-11-19"
+data: "2026-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 560, de 23 de abril de 2026, para postergar a data da entrada em vigor dos dispositivos relativos ao indicador Liquidez de Curto Prazo Simplificado – LCRS e dispor sobre hipótese de dispensa do cumprimento dos limites mínimos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-19"
 ementa: "Altera a Resolução BCB nº 560, de 23 de abril de 2026, para postergar a data da entrada em vigor dos dispositivos relativos ao indicador Liquidez de Curto Prazo Simplificado – LCRS e dispor sobre hipótese de dispensa do cumprimento dos limites mínimos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 607
 

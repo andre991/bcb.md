@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3591"
+id: "bcb:carta-circular:3591"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3591"
 titulo: "Carta Circular Nº 3.591"
-data_publicacao: "2013-04-01"
+data: "2013-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o leiaute e as instruções de preenchimento do documento de código 2080 – Posição de Cotas e de Grupos das Operações de Consórcio – Bens Imóveis e Móveis, de que tratam a Circular nº 3.394, de 9 de julho de 2008, e a Carta Circular nº 3.335, de 1º de agosto de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3591"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-01"
 ementa: "Altera o leiaute e as instruções de preenchimento do documento de código 2080 – Posição de Cotas e de Grupos das Operações de Consórcio – Bens Imóveis e Móveis, de que tratam a Circular nº 3.394, de 9 de julho de 2008, e a Carta Circular nº 3.335, de 1º de agosto de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3591"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.591
 

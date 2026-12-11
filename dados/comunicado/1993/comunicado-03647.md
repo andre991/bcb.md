@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3647"
+id: "bcb:comunicado:3647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3647"
 titulo: "COMUNICADO N. 003647"
-data_publicacao: "1993-12-23"
+data: "1993-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGACAO DAS TAXAS REFERENCIAIS - TR RELATIVAS AOS PERIODOS DE 22/12/93 A 22/01/94 E DE 29/12/93 A 29/01/94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-23"
 ementa: "DIVULGACAO DAS TAXAS REFERENCIAIS - TR RELATIVAS AOS PERIODOS DE 22/12/93 A 22/01/94 E DE 29/12/93 A 29/01/94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003647
 

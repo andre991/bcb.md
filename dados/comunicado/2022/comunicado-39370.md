@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39370"
+id: "bcb:comunicado:39370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39370"
 titulo: "Comunicado N° 39.370"
-data_publicacao: "2022-11-03"
+data: "2022-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-03"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.370
 

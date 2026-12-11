@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31471"
+id: "bcb:comunicado:31471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31471"
 titulo: "Comunicado N° 31.471"
-data_publicacao: "2017-12-13"
+data: "2017-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Alto São Francisco Ltda. - Sicoob Credialto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-13"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Alto São Francisco Ltda. - Sicoob Credialto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.471
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2701"
+id: "bcb:carta-circular:2701"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2701"
 titulo: "Carta Circular Nº 2.701"
-data_publicacao: "1996-11-25"
+data: "1996-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a forma de prestacao de informacoes relativas a cobranca de tarifas por parte das instituicoes que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2701"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-25"
 ementa: "Dispoe sobre a forma de prestacao de informacoes relativas a cobranca de tarifas por parte das instituicoes que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2701"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.701
 

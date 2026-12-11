@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3538"
+id: "bcb:carta-circular:3538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3538"
 titulo: "Carta Circular Nº 3.538"
-data_publicacao: "2012-02-15"
+data: "2012-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para aferição do cumprimento da exigibilidade de aplicação de depósitos à vista em operações de microcrédito e estabelece procedimentos para a remessa de informações relativas às mencionadas operações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-15"
 ementa: "Divulga procedimentos para aferição do cumprimento da exigibilidade de aplicação de depósitos à vista em operações de microcrédito e estabelece procedimentos para a remessa de informações relativas às mencionadas operações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.538
 

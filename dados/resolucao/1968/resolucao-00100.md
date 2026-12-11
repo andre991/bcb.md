@@ -1,15 +1,20 @@
 ---
-id: "resolucao-100"
+id: "bcb:resolucao:100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "100"
 titulo: "Resolução Nº 100"
-data_publicacao: "1968-10-25"
+data: "1968-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS - ELEVACAO DO PERCENTUAL DO RECOLHIMENTO A QUE SE REFERE A RESOLUCAO 79 - CONDICIONADA A SUBSCRICAO DAS ORTN PARA UTILIZACAO DA MARGEM ADICIONAL - PERMISSAO AOS BANCOS COMERCIAIS A REAPLICACAO EM ORTN."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-10-25"
 ementa: "DEPOSITOS COMPULSORIOS - ELEVACAO DO PERCENTUAL DO RECOLHIMENTO A QUE SE REFERE A RESOLUCAO 79 - CONDICIONADA A SUBSCRICAO DAS ORTN PARA UTILIZACAO DA MARGEM ADICIONAL - PERMISSAO AOS BANCOS COMERCIAIS A REAPLICACAO EM ORTN."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 100
 

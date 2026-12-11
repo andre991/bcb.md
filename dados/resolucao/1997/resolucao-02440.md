@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2440"
+id: "bcb:resolucao:2440"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2440"
 titulo: "Resolução Nº 2.440"
-data_publicacao: "1997-11-12"
+data: "1997-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a aplicação dos recursos captados para os fins previstos nas Resoluções nº 2.148, de 16.03.95, nº 2.170, de 30.06.95 e nº 2.312, de 05.09.96, em Notas do Banco Central do Brasil Série Especial (NBC-E) e em Notas do Tesouro Nacional - Série \"I\" (NTN-I)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2440"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-12"
 ementa: "Faculta a aplicação dos recursos captados para os fins previstos nas Resoluções nº 2.148, de 16.03.95, nº 2.170, de 30.06.95 e nº 2.312, de 05.09.96, em Notas do Banco Central do Brasil Série Especial (NBC-E) e em Notas do Tesouro Nacional - Série \"I\" (NTN-I)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2440"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.440
 

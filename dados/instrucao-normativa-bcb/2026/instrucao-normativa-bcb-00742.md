@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-742"
+id: "bcb:instrucao-normativa-bcb:742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "742"
 titulo: "Instrução Normativa BCB N° 742"
-data_publicacao: "2026-06-09"
+data: "2026-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 8.3 do Manual Operacional do Diretório de Identificadores de Contas Transacionais (DICT), que compõe o Regulamento do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-09"
 ementa: "Divulga a versão 8.3 do Manual Operacional do Diretório de Identificadores de Contas Transacionais (DICT), que compõe o Regulamento do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 742
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3036"
+id: "bcb:resolucao:3036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3036"
 titulo: "Resolução Nº 3.036"
-data_publicacao: "2002-10-30"
+data: "2002-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga dispositivos que consideram como falta grave, de forma genérica e automática, o descumprimento de preceitos referidos em normas editadas e dispõe sobre o exame, caso a caso, da gravidade de infrações cometidas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-30"
 ementa: "Revoga dispositivos que consideram como falta grave, de forma genérica e automática, o descumprimento de preceitos referidos em normas editadas e dispõe sobre o exame, caso a caso, da gravidade de infrações cometidas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.036
 

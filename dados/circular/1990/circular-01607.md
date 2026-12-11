@@ -1,15 +1,20 @@
 ---
-id: "circular-1607"
+id: "bcb:circular:1607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1607"
 titulo: "Circular Nº 1.607"
-data_publicacao: "1990-03-19"
+data: "1990-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.03.90. MEDIDAS COMPLEMENTARES - TRANSFERÊNCIA DE TITULARIDADE AOS TESOUROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-19"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.03.90. MEDIDAS COMPLEMENTARES - TRANSFERÊNCIA DE TITULARIDADE AOS TESOUROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.607
 

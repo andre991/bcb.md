@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-69"
+id: "bcb:resolucao-bcb:69"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "69"
 titulo: "Resolução BCB N° 69"
-data_publicacao: "2021-02-10"
+data: "2021-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida os procedimentos para a remessa de informações relativas à apuração dos limites e padrões regulamentares que especifica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=69"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-10"
 ementa: "Altera e consolida os procedimentos para a remessa de informações relativas à apuração dos limites e padrões regulamentares que especifica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=69"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 69
 

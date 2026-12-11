@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5183"
+id: "bcb:resolucao-cmn:5183"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5183"
 titulo: "Resolução CMN N° 5.183"
-data_publicacao: "2024-11-21"
+data: "2024-11-21"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Seção 6 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Capítulo 7 (Encargos Financeiros e Limites de Crédito) e a Seção 18 (Normas Transitórias) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Manual de Crédito Rural – MCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5183"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-21"
 ementa: "Altera a Seção 6 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Capítulo 7 (Encargos Financeiros e Limites de Crédito) e a Seção 18 (Normas Transitórias) do Capítulo 10 (Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf) do Manual de Crédito Rural – MCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5183"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.183
 

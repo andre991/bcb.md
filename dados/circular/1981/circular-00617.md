@@ -1,15 +1,20 @@
 ---
-id: "circular-617"
+id: "bcb:circular:617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "617"
 titulo: "Circular Nº 617"
-data_publicacao: "1981-03-27"
+data: "1981-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estende a aplicação das taxas estabelecidas para financiamentos rurais nas áreas da Sudene e Sudam, fixadas pela Resolução nº 671/1980."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-27"
 ementa: "Estende a aplicação das taxas estabelecidas para financiamentos rurais nas áreas da Sudene e Sudam, fixadas pela Resolução nº 671/1980."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 617
 

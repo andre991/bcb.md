@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14595"
+id: "bcb:comunicado:14595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14595"
 titulo: "COMUNICADO N. 014595"
-data_publicacao: "2006-06-13"
+data: "2006-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Conexion Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-13"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Conexion Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014595
 

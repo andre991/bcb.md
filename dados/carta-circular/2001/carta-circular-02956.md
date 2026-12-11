@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2956"
+id: "bcb:carta-circular:2956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2956"
 titulo: "Carta Circular Nº 2.956"
-data_publicacao: "2001-02-21"
+data: "2001-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende a exigencia da informacao dos dados relativos aos documentos trocados no Servico de Compensacao de Cheques e Outros Papeis (SCCOP), por meio da transacao PESP550 do do Sistema de Informacoes Banco Central (SISBACEN)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-21"
 ementa: "Suspende a exigencia da informacao dos dados relativos aos documentos trocados no Servico de Compensacao de Cheques e Outros Papeis (SCCOP), por meio da transacao PESP550 do do Sistema de Informacoes Banco Central (SISBACEN)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.956
 

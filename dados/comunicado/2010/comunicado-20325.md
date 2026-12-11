@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20325"
+id: "bcb:comunicado:20325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20325"
 titulo: "COMUNICADO N. 020325"
-data_publicacao: "2010-12-30"
+data: "2010-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a necessidade de declaração de autorização para consulta aos dados constantes do Sistema de Informações de Crédito (SCR), nas solicitações realizadas por meio do documento 3081 e do recurso Web Service."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-30"
 ementa: "Comunica a necessidade de declaração de autorização para consulta aos dados constantes do Sistema de Informações de Crédito (SCR), nas solicitações realizadas por meio do documento 3081 e do recurso Web Service."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020325
 

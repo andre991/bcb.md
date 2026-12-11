@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1695"
+id: "bcb:resolucao:1695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1695"
 titulo: "Resolução Nº 1.695"
-data_publicacao: "1990-03-29"
+data: "1990-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.03.90 RESOLUÇÃO Nº 1.694, DE 26.03.90 ALTERAÇÕES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-29"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.03.90 RESOLUÇÃO Nº 1.694, DE 26.03.90 ALTERAÇÕES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.695
 

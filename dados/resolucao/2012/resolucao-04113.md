@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4113"
+id: "bcb:resolucao:4113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4113"
 titulo: "Resolução Nº 4.113"
-data_publicacao: "2012-07-26"
+data: "2012-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.568, de 29 de maio de 2008, que dispõe sobre o mercado de câmbio, para dispensar a guarda de cópia dos documentos de identificação do cliente nas operações de câmbio especificadas, bem como facultar o uso de máquinas dispensadoras de cédulas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-26"
 ementa: "Altera a Resolução nº 3.568, de 29 de maio de 2008, que dispõe sobre o mercado de câmbio, para dispensar a guarda de cópia dos documentos de identificação do cliente nas operações de câmbio especificadas, bem como facultar o uso de máquinas dispensadoras de cédulas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.113
 

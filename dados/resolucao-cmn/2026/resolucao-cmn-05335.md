@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5335"
+id: "bcb:resolucao-cmn:5335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5335"
 titulo: "Resolução CMN N° 5.335"
-data_publicacao: "2026-08-24"
+data: "2026-08-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas no Programa Nacional de Apoio ao Médio Produtor Rural – Pronamp, de que trata a Seção 1 do Capítulo 8 do Manual de Crédito Rural – MCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-24"
 ementa: "Ajusta normas no Programa Nacional de Apoio ao Médio Produtor Rural – Pronamp, de que trata a Seção 1 do Capítulo 8 do Manual de Crédito Rural – MCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.335
 

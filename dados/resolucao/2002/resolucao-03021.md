@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3021"
+id: "bcb:resolucao:3021"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3021"
 titulo: "Resolução Nº 3.021"
-data_publicacao: "2002-09-19"
+data: "2002-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre financiamentos para retenção de matrizes suínas, ao amparo de Recursos Obrigatórios (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3021"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-19"
 ementa: "Dispõe sobre financiamentos para retenção de matrizes suínas, ao amparo de Recursos Obrigatórios (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3021"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.021
 

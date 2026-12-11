@@ -1,15 +1,20 @@
 ---
-id: "circular-3126"
+id: "bcb:circular:3126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3126"
 titulo: "Circular Nº 3.126"
-data_publicacao: "2002-06-12"
+data: "2002-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro e a liquidação de depósitos interfinanceiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-12"
 ementa: "Dispõe sobre o registro e a liquidação de depósitos interfinanceiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.126
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2247"
+id: "bcb:resolucao:2247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2247"
 titulo: "Resolução Nº 2.247"
-data_publicacao: "1996-02-08"
+data: "1996-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre aplicação de recursos de capital estrangeiro em quotas de Fundos Mútuos de Investimento em Empresas Emergentes, constituídos de acordo com a Instrução CVM nº. 209, de 25.03.94, e regulamentação subseqüente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-08"
 ementa: "Dispõe sobre aplicação de recursos de capital estrangeiro em quotas de Fundos Mútuos de Investimento em Empresas Emergentes, constituídos de acordo com a Instrução CVM nº. 209, de 25.03.94, e regulamentação subseqüente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.247
 

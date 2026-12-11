@@ -1,15 +1,20 @@
 ---
-id: "circular-659"
+id: "bcb:circular:659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "659"
 titulo: "Circular Nº 659"
-data_publicacao: "1981-12-02"
+data: "1981-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui município na relação da Circular nº 653/1981, que institui linha especial de crédito para obras de infraestrutura em propriedades rurais atingidas pela seca, na região Nordeste."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-02"
 ementa: "Inclui município na relação da Circular nº 653/1981, que institui linha especial de crédito para obras de infraestrutura em propriedades rurais atingidas pela seca, na região Nordeste."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 659
 

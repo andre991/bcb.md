@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31718"
+id: "bcb:comunicado:31718"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31718"
 titulo: "Comunicado N° 31.718"
-data_publicacao: "2018-03-02"
+data: "2018-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Badesul Desenvolvimento S.A. Agência de Fomento/RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31718"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Badesul Desenvolvimento S.A. Agência de Fomento/RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31718"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.718
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46215"
+id: "bcb:comunicado:46215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46215"
 titulo: "Comunicado N° 46.215"
-data_publicacao: "2026-11-03"
+data: "2026-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a novembro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-03"
 ementa: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a novembro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.215
 

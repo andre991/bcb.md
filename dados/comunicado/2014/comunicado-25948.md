@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25948"
+id: "bcb:comunicado:25948"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25948"
 titulo: "Comunicado Nº 25.948"
-data_publicacao: "2014-06-03"
+data: "2014-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados do Litoral Sul da Bahia - SICOOB LITORAL SUL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25948"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-03"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados do Litoral Sul da Bahia - SICOOB LITORAL SUL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25948"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.948
 

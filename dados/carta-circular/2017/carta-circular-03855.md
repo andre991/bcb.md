@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3855"
+id: "bcb:carta-circular:3855"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3855"
 titulo: "Carta Circular N° 3.855"
-data_publicacao: "2017-12-21"
+data: "2017-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a forma de prestação de informações de arranjos de pagamento integrantes e não integrantes do SPB."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3855"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-21"
 ementa: "Estabelece a forma de prestação de informações de arranjos de pagamento integrantes e não integrantes do SPB."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3855"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.855
 

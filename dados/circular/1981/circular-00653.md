@@ -1,15 +1,20 @@
 ---
-id: "circular-653"
+id: "bcb:circular:653"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "653"
 titulo: "Circular Nº 653"
-data_publicacao: "1981-10-27"
+data: "1981-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha especial de crédito para obras de infra-estrutura em propriedades rurais atingidas pela seca, na região nordeste, e baixa seu regulamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=653"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-10-27"
 ementa: "Institui linha especial de crédito para obras de infra-estrutura em propriedades rurais atingidas pela seca, na região nordeste, e baixa seu regulamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=653"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 653
 

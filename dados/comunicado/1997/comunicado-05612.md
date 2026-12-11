@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5612"
+id: "bcb:comunicado:5612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5612"
 titulo: "COMUNICADO N. 005612"
-data_publicacao: "1997-04-25"
+data: "1997-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-25"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005612
 

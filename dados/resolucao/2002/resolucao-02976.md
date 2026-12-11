@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2976"
+id: "bcb:resolucao:2976"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2976"
 titulo: "Resolução Nº 2.976"
-data_publicacao: "2002-07-03"
+data: "2002-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Programa de Desenvolvimento da Cajucultura (Procaju)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2976"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-03"
 ementa: "Dispõe sobre o Programa de Desenvolvimento da Cajucultura (Procaju)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2976"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.976
 

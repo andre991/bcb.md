@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3904"
+id: "bcb:carta-circular:3904"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3904"
 titulo: "Carta Circular N° 3.904"
-data_publicacao: "2018-08-30"
+data: "2018-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados para a abertura de conta Reservas Bancárias e de Conta de Liquidação, de que trata a Circular nº 3.438, de 2 de março de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3904"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-30"
 ementa: "Divulga procedimentos a serem observados para a abertura de conta Reservas Bancárias e de Conta de Liquidação, de que trata a Circular nº 3.438, de 2 de março de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3904"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.904
 

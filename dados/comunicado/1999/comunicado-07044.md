@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7044"
+id: "bcb:comunicado:7044"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7044"
 titulo: "COMUNICADO N. 007044"
-data_publicacao: "1999-11-09"
+data: "1999-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de administracao no Santander Brasil Arrendamento Mercantil S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7044"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-09"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de administracao no Santander Brasil Arrendamento Mercantil S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7044"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007044
 

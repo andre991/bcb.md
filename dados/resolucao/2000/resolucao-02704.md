@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2704"
+id: "bcb:resolucao:2704"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2704"
 titulo: "Resolução Nº 2.704"
-data_publicacao: "2000-03-14"
+data: "2000-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de crédito direto a cooperado e encargos financeiros, no âmbito do Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP, de que tratam a Medida Provisória nº 1.961-20, de 2000, e o Decreto nº 2.936, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2704"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-14"
 ementa: "Dispõe sobre concessão de crédito direto a cooperado e encargos financeiros, no âmbito do Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP, de que tratam a Medida Provisória nº 1.961-20, de 2000, e o Decreto nº 2.936, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2704"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.704
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-501"
+id: "bcb:resolucao:501"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "501"
 titulo: "Resolução Nº 501"
-data_publicacao: "1978-11-22"
+data: "1978-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 443, DE 14/09/77 - ISENCAO DO RECOLHIMENTO RESTITUIVEL PARA IMPORTACAO DE ELETRODOS DE GRAFITA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=501"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-11-22"
 ementa: "RESOLUCAO 443, DE 14/09/77 - ISENCAO DO RECOLHIMENTO RESTITUIVEL PARA IMPORTACAO DE ELETRODOS DE GRAFITA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=501"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 501
 

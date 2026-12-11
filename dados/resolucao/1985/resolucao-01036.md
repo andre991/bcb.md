@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1036"
+id: "bcb:resolucao:1036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1036"
 titulo: "Resolução Nº 1.036"
-data_publicacao: "1985-07-12"
+data: "1985-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO SOBRE MOTORES ELETRICOS DESTINADOS AO CANADA (NBM 85-01-10-02) - DIREITOS COMPENSATORIOS - INCLUSAO DO ANEXO \"C\" NA RESOLUCAO 1011, DE 06/05/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-07-12"
 ementa: "IMPOSTO DE EXPORTACAO SOBRE MOTORES ELETRICOS DESTINADOS AO CANADA (NBM 85-01-10-02) - DIREITOS COMPENSATORIOS - INCLUSAO DO ANEXO \"C\" NA RESOLUCAO 1011, DE 06/05/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.036
 

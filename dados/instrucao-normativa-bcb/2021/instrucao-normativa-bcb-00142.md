@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-142"
+id: "bcb:instrucao-normativa-bcb:142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "142"
 titulo: "Instrução Normativa BCB N° 142"
-data_publicacao: "2021-08-16"
+data: "2021-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa de demonstrações financeiras pelas instituições em regime de liquidação extrajudicial, de que trata a Resolução BCB nº 13, de 9 de setembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-16"
 ementa: "Divulga os procedimentos para a remessa de demonstrações financeiras pelas instituições em regime de liquidação extrajudicial, de que trata a Resolução BCB nº 13, de 9 de setembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 142
 

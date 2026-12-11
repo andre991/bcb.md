@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23511"
+id: "bcb:comunicado:23511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23511"
 titulo: "Comunicado Nº 23.511"
-data_publicacao: "2013-02-21"
+data: "2013-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da CTR Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-21"
 ementa: "Divulga Declaração de Propósito relativa à constituição da CTR Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.511
 

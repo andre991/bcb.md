@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40821"
+id: "bcb:comunicado:40821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40821"
 titulo: "Comunicado N° 40.821"
-data_publicacao: "2023-10-24"
+data: "2023-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 21, 22 e 23 de outubro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-24"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 21, 22 e 23 de outubro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.821
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4254"
+id: "bcb:resolucao:4254"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4254"
 titulo: "Resolução Nº 4.254"
-data_publicacao: "2013-07-16"
+data: "2013-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas gerais do crédito rural, para o Plano Safra Semiárido 2013/2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4254"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-16"
 ementa: "Ajusta as normas gerais do crédito rural, para o Plano Safra Semiárido 2013/2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4254"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.254
 

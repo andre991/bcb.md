@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34374"
+id: "bcb:comunicado:34374"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34374"
 titulo: "Comunicado N° 34.374"
-data_publicacao: "2019-10-07"
+data: "2019-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34374"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-07"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34374"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.374
 

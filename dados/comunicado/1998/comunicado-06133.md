@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6133"
+id: "bcb:comunicado:6133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6133"
 titulo: "COMUNICADO N. 006133"
-data_publicacao: "1998-04-23"
+data: "1998-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito da TRADER DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. e o levantamento da indisponi- bilidade de bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-23"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito da TRADER DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. e o levantamento da indisponi- bilidade de bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006133
 

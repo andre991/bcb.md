@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35282"
+id: "bcb:comunicado:35282"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35282"
 titulo: "Comunicado N° 35.282"
-data_publicacao: "2020-03-09"
+data: "2020-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35282"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-09"
 ementa: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35282"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.282
 

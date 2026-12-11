@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9816"
+id: "bcb:comunicado:9816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9816"
 titulo: "COMUNICADO N. 009816"
-data_publicacao: "2002-07-29"
+data: "2002-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência de indisponibilidade sobre os bens de controladores da Marcas Reunidas Administradora de Consórcios S/C Ltda. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-29"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência de indisponibilidade sobre os bens de controladores da Marcas Reunidas Administradora de Consórcios S/C Ltda. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009816
 

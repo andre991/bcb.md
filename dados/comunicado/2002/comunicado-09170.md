@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9170"
+id: "bcb:comunicado:9170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9170"
 titulo: "COMUNICADO N. 009170"
-data_publicacao: "2002-01-15"
+data: "2002-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargos de direcao no Banestes S.A.-Banco do Estado do Espirito Santo, Banestes Leasing S.A.- Arrendamento Mercantil e Banestes Distribuidora de Titulos e Valores Mobiliarios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-15"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargos de direcao no Banestes S.A.-Banco do Estado do Espirito Santo, Banestes Leasing S.A.- Arrendamento Mercantil e Banestes Distribuidora de Titulos e Valores Mobiliarios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009170
 

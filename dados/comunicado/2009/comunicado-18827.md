@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18827"
+id: "bcb:comunicado:18827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18827"
 titulo: "COMUNICADO N. 018827"
-data_publicacao: "2009-08-20"
+data: "2009-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Yamaha Motor do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Yamaha Motor do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018827
 

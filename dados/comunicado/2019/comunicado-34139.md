@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34139"
+id: "bcb:comunicado:34139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34139"
 titulo: "Comunicado N° 34.139"
-data_publicacao: "2019-09-04"
+data: "2019-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da BR Partners Corretora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-04"
 ementa: "Divulga Declaração de Propósito de responsabilidade da BR Partners Corretora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.139
 

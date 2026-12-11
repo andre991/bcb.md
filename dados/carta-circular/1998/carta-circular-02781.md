@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2781"
+id: "bcb:carta-circular:2781"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2781"
 titulo: "Carta Circular Nº 2.781"
-data_publicacao: "1998-01-14"
+data: "1998-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento anexo à Circular nº 2.731, de 13.12.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2781"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-14"
 ementa: "Altera o regulamento anexo à Circular nº 2.731, de 13.12.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2781"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.781
 

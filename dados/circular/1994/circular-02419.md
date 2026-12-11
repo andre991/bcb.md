@@ -1,15 +1,20 @@
 ---
-id: "circular-2419"
+id: "bcb:circular:2419"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2419"
 titulo: "Circular Nº 2.419"
-data_publicacao: "1994-04-29"
+data: "1994-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Mercado de Câmbio de Taxas Flutuantes Atualização nº 33."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2419"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-29"
 ementa: "Mercado de Câmbio de Taxas Flutuantes Atualização nº 33."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2419"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.419
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30430"
+id: "bcb:comunicado:30430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30430"
 titulo: "Comunicado N° 30.430"
-data_publicacao: "2017-02-13"
+data: "2017-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Novo Banco Continental S.A. - Banco Múltiplo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-13"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Novo Banco Continental S.A. - Banco Múltiplo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.430
 

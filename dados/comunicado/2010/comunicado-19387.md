@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19387"
+id: "bcb:comunicado:19387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19387"
 titulo: "COMUNICADO N. 019387"
-data_publicacao: "2010-02-26"
+data: "2010-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens e de Ar- quivos da RSFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-26"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens e de Ar- quivos da RSFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019387
 

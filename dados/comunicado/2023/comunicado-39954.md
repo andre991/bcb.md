@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39954"
+id: "bcb:comunicado:39954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39954"
 titulo: "Comunicado N° 39.954"
-data_publicacao: "2023-03-23"
+data: "2023-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-23"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.954
 

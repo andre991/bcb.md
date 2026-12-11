@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7491"
+id: "bcb:comunicado:7491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7491"
 titulo: "COMUNICADO N. 007491"
-data_publicacao: "2000-05-03"
+data: "2000-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na filial do Morgan Guaranty Trust Company of New York."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-03"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na filial do Morgan Guaranty Trust Company of New York."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007491
 

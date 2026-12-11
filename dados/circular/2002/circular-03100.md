@@ -1,15 +1,20 @@
 ---
-id: "circular-3100"
+id: "bcb:circular:3100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3100"
 titulo: "Circular Nº 3.100"
-data_publicacao: "2002-03-28"
+data: "2002-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Sistema de Transferência de Reservas - STR e aprova seu Regulamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-28"
 ementa: "Institui o Sistema de Transferência de Reservas - STR e aprova seu Regulamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.100
 

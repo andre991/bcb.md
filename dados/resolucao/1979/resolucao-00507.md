@@ -1,15 +1,20 @@
 ---
-id: "resolucao-507"
+id: "bcb:resolucao:507"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "507"
 titulo: "Resolução Nº 507"
-data_publicacao: "1979-01-03"
+data: "1979-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - ELEVACAO DA ALIQUOTA INCIDENTE SOBRE MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICO E OUTRAS, EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=507"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-01-03"
 ementa: "IMPOSTO DE EXPORTACAO - ELEVACAO DA ALIQUOTA INCIDENTE SOBRE MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICO E OUTRAS, EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=507"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 507
 

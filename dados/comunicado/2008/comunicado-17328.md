@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17328"
+id: "bcb:comunicado:17328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17328"
 titulo: "COMUNICADO N. 017328"
-data_publicacao: "2008-08-28"
+data: "2008-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga lista de pessoas físicas e jurídicas para as quais se recomenda a adoção de procedimentos reforçados de diligência devida."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-28"
 ementa: "Divulga lista de pessoas físicas e jurídicas para as quais se recomenda a adoção de procedimentos reforçados de diligência devida."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017328
 

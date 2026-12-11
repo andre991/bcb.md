@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2753"
+id: "bcb:comunicado:2753"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2753"
 titulo: "COMUNICADO N. 002753"
-data_publicacao: "1992-03-13"
+data: "1992-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE MARCO DE 1992 E A TRD PARA OS DIAS 16, 17, 18, 19, 20, 23, 24, 25, 26, 27, 30 E 31 DE MARCO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2753"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-13"
 ementa: "FIXA A TR PARA O MES DE MARCO DE 1992 E A TRD PARA OS DIAS 16, 17, 18, 19, 20, 23, 24, 25, 26, 27, 30 E 31 DE MARCO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2753"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002753
 

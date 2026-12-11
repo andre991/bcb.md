@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1550"
+id: "bcb:carta-circular:1550"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1550"
 titulo: "Carta Circular Nº 1.550"
-data_publicacao: "1987-01-21"
+data: "1987-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "EM ADITAMENTO A CARTA/CIRC BCB 1462/86, INDICA CODIGO A SER UTILIZADO PARA INFORMACAO AO REGISTRO COMUM DE OPERACOES (RECOR), NO SEGMENTO DE IRRIGACAO, DAS OPERACOES CONTRATADAS AO AMPARO DO PROGRAMA DE INVESTIMENTOS AGROPECUARIOS (PROINAP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1550"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-21"
 ementa: "EM ADITAMENTO A CARTA/CIRC BCB 1462/86, INDICA CODIGO A SER UTILIZADO PARA INFORMACAO AO REGISTRO COMUM DE OPERACOES (RECOR), NO SEGMENTO DE IRRIGACAO, DAS OPERACOES CONTRATADAS AO AMPARO DO PROGRAMA DE INVESTIMENTOS AGROPECUARIOS (PROINAP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1550"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.550
 

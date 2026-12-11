@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3078"
+id: "bcb:resolucao:3078"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3078"
 titulo: "Resolução Nº 3.078"
-data_publicacao: "2003-04-24"
+data: "2003-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazo de renegociação de dívidas originárias do crédito rural, de que trata a Resolução 2.471, de 1998."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3078"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-24"
 ementa: "Dispõe sobre prazo de renegociação de dívidas originárias do crédito rural, de que trata a Resolução 2.471, de 1998."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3078"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.078
 

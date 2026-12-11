@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5455"
+id: "bcb:comunicado:5455"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5455"
 titulo: "COMUNICADO N. 005455"
-data_publicacao: "1997-01-17"
+data: "1997-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Finan- ceiras e Bolsas de Valores a de- cretacao da liquidacao extrajudi- cial do CONSORCIO NACIONAL TAPA- JOS LTDA., a nomeacao do respec- tivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5455"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-17"
 ementa: "Comunica as Instituicoes Finan- ceiras e Bolsas de Valores a de- cretacao da liquidacao extrajudi- cial do CONSORCIO NACIONAL TAPA- JOS LTDA., a nomeacao do respec- tivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5455"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005455
 

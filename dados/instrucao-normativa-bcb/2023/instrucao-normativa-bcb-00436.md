@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-436"
+id: "bcb:instrucao-normativa-bcb:436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "436"
 titulo: "Instrução Normativa BCB N° 436"
-data_publicacao: "2023-12-07"
+data: "2023-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos operacionais relativos ao Pix Automático, ao Pix Agendado e ao Pix Cobrança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-07"
 ementa: "Estabelece os procedimentos operacionais relativos ao Pix Automático, ao Pix Agendado e ao Pix Cobrança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 436
 

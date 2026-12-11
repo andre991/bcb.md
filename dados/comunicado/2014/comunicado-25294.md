@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25294"
+id: "bcb:comunicado:25294"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25294"
 titulo: "Comunicado Nº 25.294"
-data_publicacao: "2014-02-18"
+data: "2014-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os procedimentos de alteração de velocidade dos canais de dados com a RSFN"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25294"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-18"
 ementa: "Comunica os procedimentos de alteração de velocidade dos canais de dados com a RSFN"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25294"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.294
 

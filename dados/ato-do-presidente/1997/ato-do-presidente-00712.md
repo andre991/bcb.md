@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-712"
+id: "bcb:ato-do-presidente:712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "712"
 titulo: "ATO-PRESI N. 000712"
-data_publicacao: "1997-08-11"
+data: "1997-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da ASTRA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 17.338.450/0001-91), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-11"
 ementa: "I - decretar a liquidacao extrajudicial da ASTRA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 17.338.450/0001-91), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000712
 

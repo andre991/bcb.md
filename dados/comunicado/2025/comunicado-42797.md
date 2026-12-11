@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42797"
+id: "bcb:comunicado:42797"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42797"
 titulo: "Comunicado N° 42.797"
-data_publicacao: "2025-02-05"
+data: "2025-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de constituir administradora de consórcio, conforme requerimento de autorização para funcionamento de 31 de janeiro de 2025 (PE 282449)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42797"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-05"
 ementa: "Divulga intenção de constituir administradora de consórcio, conforme requerimento de autorização para funcionamento de 31 de janeiro de 2025 (PE 282449)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42797"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.797
 

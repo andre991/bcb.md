@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-704"
+id: "bcb:ato-de-diretor:704"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "704"
 titulo: "Ato de Diretor N° 704"
-data_publicacao: "2026-07-23"
+data: "2026-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Designa servidores para compor a Comissão que procederá a inquérito na Frente Corretora de Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=704"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-23"
 ementa: "Designa servidores para compor a Comissão que procederá a inquérito na Frente Corretora de Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=704"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 704
 

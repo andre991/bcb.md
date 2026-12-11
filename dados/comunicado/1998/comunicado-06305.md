@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6305"
+id: "bcb:comunicado:6305"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6305"
 titulo: "COMUNICADO N. 006305"
-data_publicacao: "1998-08-10"
+data: "1998-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Informa atualizacao de manual."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6305"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-10"
 ementa: "Informa atualizacao de manual."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6305"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006305
 

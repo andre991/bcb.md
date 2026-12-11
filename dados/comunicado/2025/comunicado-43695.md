@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43695"
+id: "bcb:comunicado:43695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43695"
 titulo: "Comunicado N° 43.695"
-data_publicacao: "2025-08-18"
+data: "2025-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de administradora de consórcio, conforme consta do pedido de autorização para funcionamento de 5 de agosto de 2025 (PE 292847)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-18"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de administradora de consórcio, conforme consta do pedido de autorização para funcionamento de 5 de agosto de 2025 (PE 292847)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.695
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3121"
+id: "bcb:circular:3121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3121"
 titulo: "Circular Nº 3.121"
-data_publicacao: "2002-04-19"
+data: "2002-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Anexo II do regulamento do Sistema de Transferência de Reservas - STR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-19"
 ementa: "Altera o Anexo II do regulamento do Sistema de Transferência de Reservas - STR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.121
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-533"
+id: "bcb:carta-circular:533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "533"
 titulo: "Carta Circular Nº 533"
-data_publicacao: "1980-12-19"
+data: "1980-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA NORMAS A SEREM OBSERVADAS NA FORMACAO DE LAVOURAS DE CEBOLA ESTABELECIDAS PELO MINISTERIO DA AGRICULTURA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-19"
 ementa: "DIVULGA NORMAS A SEREM OBSERVADAS NA FORMACAO DE LAVOURAS DE CEBOLA ESTABELECIDAS PELO MINISTERIO DA AGRICULTURA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 533
 

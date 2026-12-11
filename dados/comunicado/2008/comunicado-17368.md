@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17368"
+id: "bcb:comunicado:17368"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17368"
 titulo: "COMUNICADO N. 017368"
-data_publicacao: "2008-09-09"
+data: "2008-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 06, 07 e 08 de setembro de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17368"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-09"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 06, 07 e 08 de setembro de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17368"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017368
 

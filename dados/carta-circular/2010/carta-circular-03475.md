@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3475"
+id: "bcb:carta-circular:3475"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3475"
 titulo: "Carta Circular Nº 3.475"
-data_publicacao: "2010-12-17"
+data: "2010-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da divulgação de demonstrações contábeis relativas ao conglomerado financeiro e ao Consolidado Econômico-Financeiro (Conef)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3475"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-17"
 ementa: "Esclarece acerca da divulgação de demonstrações contábeis relativas ao conglomerado financeiro e ao Consolidado Econômico-Financeiro (Conef)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3475"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.475
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-543"
+id: "bcb:resolucao:543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "543"
 titulo: "Resolução Nº 543"
-data_publicacao: "1979-05-23"
+data: "1979-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - AQUISICAO DE SEMENTES MELHORADAS E DEFENSIVOS, FEITAS ATE 180 DIAS ANTES DA APRESENTACAO DA PROPOSTA, DESDE QUE OS INSUMOS SE DESTINEM A SAFRA EM VIA DE FORMACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-05-23"
 ementa: "CREDITO RURAL - AQUISICAO DE SEMENTES MELHORADAS E DEFENSIVOS, FEITAS ATE 180 DIAS ANTES DA APRESENTACAO DA PROPOSTA, DESDE QUE OS INSUMOS SE DESTINEM A SAFRA EM VIA DE FORMACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 543
 

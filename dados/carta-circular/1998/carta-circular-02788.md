@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2788"
+id: "bcb:carta-circular:2788"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2788"
 titulo: "Carta Circular Nº 2.788"
-data_publicacao: "1998-02-19"
+data: "1998-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito da publicação de demonstrações financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2788"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-19"
 ementa: "Esclarece a respeito da publicação de demonstrações financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2788"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.788
 

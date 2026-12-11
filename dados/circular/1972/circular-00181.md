@@ -1,15 +1,20 @@
 ---
-id: "circular-181"
+id: "bcb:circular:181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "181"
 titulo: "Circular Nº 181"
-data_publicacao: "1972-05-30"
+data: "1972-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "ARROZ - NORMAS PARA FINANCIAMENTO DA COMERCIALIZACAO NAS REGIOES SUDESTE, SUL E CENTRO-OESTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-05-30"
 ementa: "ARROZ - NORMAS PARA FINANCIAMENTO DA COMERCIALIZACAO NAS REGIOES SUDESTE, SUL E CENTRO-OESTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 181
 

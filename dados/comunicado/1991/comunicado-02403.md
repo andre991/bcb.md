@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2403"
+id: "bcb:comunicado:2403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2403"
 titulo: "COMUNICADO N. 002403"
-data_publicacao: "1991-05-31"
+data: "1991-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "CANCELA O COMUNICADO N. 2.395, DE 23.05.91, QUE DIVULGOU OS FATORES DIA- RIOS DE REMUNERACAO DOS SALDOS EM CRU- ZADOS NOVOS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-31"
 ementa: "CANCELA O COMUNICADO N. 2.395, DE 23.05.91, QUE DIVULGOU OS FATORES DIA- RIOS DE REMUNERACAO DOS SALDOS EM CRU- ZADOS NOVOS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002403
 

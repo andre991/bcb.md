@@ -1,15 +1,20 @@
 ---
-id: "circular-2956"
+id: "bcb:circular:2956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2956"
 titulo: "Circular Nº 2.956"
-data_publicacao: "1999-12-29"
+data: "1999-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Alterar a sistemática e a forma de instrução de pedidos de autorização prévia e de registro de empréstimos externos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-29"
 ementa: "Alterar a sistemática e a forma de instrução de pedidos de autorização prévia e de registro de empréstimos externos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.956
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3029"
+id: "bcb:circular:3029"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3029"
 titulo: "Circular Nº 3.029"
-data_publicacao: "2001-03-22"
+data: "2001-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO - Dispõe sobre a grafia do valor correspondente aos centavos na emissão de cheques."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3029"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-22"
 ementa: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO - Dispõe sobre a grafia do valor correspondente aos centavos na emissão de cheques."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3029"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.029
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10689"
+id: "bcb:comunicado:10689"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10689"
 titulo: "COMUNICADO N. 010689"
-data_publicacao: "2003-01-30"
+data: "2003-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Igapo Administradora de Consorcios Ltda S.C."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10689"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-30"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Igapo Administradora de Consorcios Ltda S.C."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10689"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010689
 

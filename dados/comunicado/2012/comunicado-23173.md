@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23173"
+id: "bcb:comunicado:23173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23173"
 titulo: "Comunicado Nº 23.173"
-data_publicacao: "2012-11-29"
+data: "2012-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário da Leaseplan Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-29"
 ementa: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário da Leaseplan Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.173
 

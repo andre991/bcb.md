@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3870"
+id: "bcb:comunicado:3870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3870"
 titulo: "COMUNICADO N. 003870"
-data_publicacao: "1994-05-04"
+data: "1994-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS PERIODOS ABAIXO INDICADOS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-04"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS PERIODOS ABAIXO INDICADOS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003870
 

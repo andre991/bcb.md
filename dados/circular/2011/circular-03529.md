@@ -1,15 +1,20 @@
 ---
-id: "circular-3529"
+id: "bcb:circular:3529"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3529"
 titulo: "Circular Nº 3.529"
-data_publicacao: "2011-03-29"
+data: "2011-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o recolhimento compulsório sobre recursos captados pela Caixa Econômica Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3529"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-29"
 ementa: "Dispõe sobre o recolhimento compulsório sobre recursos captados pela Caixa Econômica Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3529"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.529
 

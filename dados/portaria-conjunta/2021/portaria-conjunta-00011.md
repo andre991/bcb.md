@@ -1,15 +1,20 @@
 ---
-id: "portaria-conjunta-11"
+id: "bcb:portaria-conjunta:11"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Portaria Conjunta"
 numero: "11"
 titulo: "Portaria Conjunta N° 11"
-data_publicacao: "2021-10-26"
+data: "2021-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a transferência da gestão do Cadastro Informativo de Créditos não Quitados do Setor Público Federal (Cadin) do Banco Central do Brasil para a Procuradoria-Geral da Fazenda Nacional, nos termos do art. 3º da Lei nº 10.522, de 19 de julho de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=11"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-26"
 ementa: "Dispõe sobre a transferência da gestão do Cadastro Informativo de Créditos não Quitados do Setor Público Federal (Cadin) do Banco Central do Brasil para a Procuradoria-Geral da Fazenda Nacional, nos termos do art. 3º da Lei nº 10.522, de 19 de julho de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Portaria%20Conjunta&numero=11"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Portaria Conjunta N° 11
 

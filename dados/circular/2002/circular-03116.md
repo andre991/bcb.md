@@ -1,15 +1,20 @@
 ---
-id: "circular-3116"
+id: "bcb:circular:3116"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3116"
 titulo: "Circular Nº 3.116"
-data_publicacao: "2002-04-18"
+data: "2002-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos e procedimentos relativos à liquidação de ativos no âmbito do Sistema de Pagamentos Brasileiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3116"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-18"
 ementa: "Estabelece prazos e procedimentos relativos à liquidação de ativos no âmbito do Sistema de Pagamentos Brasileiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3116"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.116
 

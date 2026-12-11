@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2373"
+id: "bcb:carta-circular:2373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2373"
 titulo: "Carta Circular Nº 2.373"
-data_publicacao: "1993-06-16"
+data: "1993-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PRAZOS MINIMOS PARA A CONTRATACAO DE OPERACOES DIRETAS DE CREDITOS EXTERNOS, NAO ABRANGIDAS NA CIRCULAR N. 2.134, DE 12.2.92 E NA CARTACIRCULAR N. 2.372, DE 16.06.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-16"
 ementa: "ESTABELECE PRAZOS MINIMOS PARA A CONTRATACAO DE OPERACOES DIRETAS DE CREDITOS EXTERNOS, NAO ABRANGIDAS NA CIRCULAR N. 2.134, DE 12.2.92 E NA CARTACIRCULAR N. 2.372, DE 16.06.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.373
 

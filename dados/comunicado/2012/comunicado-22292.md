@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22292"
+id: "bcb:comunicado:22292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22292"
 titulo: "Comunicado Nº 22.292"
-data_publicacao: "2012-04-12"
+data: "2012-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no BES Investimento Brasil S.A. - Banco de Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no BES Investimento Brasil S.A. - Banco de Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.292
 

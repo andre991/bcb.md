@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3829"
+id: "bcb:comunicado:3829"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3829"
 titulo: "COMUNICADO N. 003829"
-data_publicacao: "1994-04-12"
+data: "1994-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o fator de remuneracao das con- tas \"Depositos Especiais Remunerados- DER\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3829"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-12"
 ementa: "Divulga o fator de remuneracao das con- tas \"Depositos Especiais Remunerados- DER\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3829"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003829
 

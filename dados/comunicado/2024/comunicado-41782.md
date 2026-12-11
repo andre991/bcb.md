@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41782"
+id: "bcb:comunicado:41782"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41782"
 titulo: "Comunicado N° 41.782"
-data_publicacao: "2024-06-24"
+data: "2024-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados pelas instituições financeiras, instituições de pagamento e demais instituições autorizadas a funcionar pelo Banco Central do Brasil na comunicação a essa Autarquia das informações relativas à contratação de serviços relevantes de processamento e armazenamento de dados e de computação em nuvem de que tratam a Resolução CMN nº 4.893, de 26 de fevereiro de 2021 e a Resolução BCB nº 85, de 8 de abril de 2021 e suas alterações posteriores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41782"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-24"
 ementa: "Divulga procedimentos a serem observados pelas instituições financeiras, instituições de pagamento e demais instituições autorizadas a funcionar pelo Banco Central do Brasil na comunicação a essa Autarquia das informações relativas à contratação de serviços relevantes de processamento e armazenamento de dados e de computação em nuvem de que tratam a Resolução CMN nº 4.893, de 26 de fevereiro de 2021 e a Resolução BCB nº 85, de 8 de abril de 2021 e suas alterações posteriores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41782"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.782
 

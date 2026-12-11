@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28120"
+id: "bcb:comunicado:28120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28120"
 titulo: "Comunicado Nº 28.120"
-data_publicacao: "2015-07-06"
+data: "2015-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco da China Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco da China Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.120
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15970"
+id: "bcb:comunicado:15970"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15970"
 titulo: "COMUNICADO N. 015970"
-data_publicacao: "2007-08-07"
+data: "2007-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 04, 05 e 06 de agosto de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15970"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-07"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 04, 05 e 06 de agosto de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15970"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015970
 

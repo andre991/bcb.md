@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2235"
+id: "bcb:comunicado:2235"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2235"
 titulo: "COMUNICADO N. 002235"
-data_publicacao: "1990-11-29"
+data: "1990-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ESCLARECIMENTO A RESPEITO DA PRESTACAO DE INFORMACOES VIA TRANSACAO PREN500 DO SISBACEN - CIRCULAR N. 1.842, DE 12.11.90, CARTA-CIRCULAR N. 2.122, DE 21.11.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2235"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-29"
 ementa: "DIVULGA ESCLARECIMENTO A RESPEITO DA PRESTACAO DE INFORMACOES VIA TRANSACAO PREN500 DO SISBACEN - CIRCULAR N. 1.842, DE 12.11.90, CARTA-CIRCULAR N. 2.122, DE 21.11.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2235"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002235
 

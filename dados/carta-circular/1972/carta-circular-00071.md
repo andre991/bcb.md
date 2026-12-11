@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-71"
+id: "bcb:carta-circular:71"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "71"
 titulo: "Carta Circular Nº 71"
-data_publicacao: "1972-10-25"
+data: "1972-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A OCORRENCIA DE FALSIFICACAO DE CEDULAS E MOEDAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=71"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-10-25"
 ementa: "DISPOE SOBRE A OCORRENCIA DE FALSIFICACAO DE CEDULAS E MOEDAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=71"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 71
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4314"
+id: "bcb:comunicado:4314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4314"
 titulo: "COMUNICADO N. 004314"
-data_publicacao: "1994-11-30"
+data: "1994-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo a vigorar no periodo de 01.12.94 a 28.02.95, inclusive."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-30"
 ementa: "Divulga a Taxa de Juros de Longo Prazo a vigorar no periodo de 01.12.94 a 28.02.95, inclusive."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004314
 

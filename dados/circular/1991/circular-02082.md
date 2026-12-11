@@ -1,15 +1,20 @@
 ---
-id: "circular-2082"
+id: "bcb:circular:2082"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2082"
 titulo: "Circular Nº 2.082"
-data_publicacao: "1991-11-07"
+data: "1991-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A EXIGIBILIDADE DO CRÉDITO RURAL (MCR 6-2) E APLICAÇÕES COM RECURSOS ORIUNDOS DE DEPÓSITOS ESPECIAIS REMUNERADOS POR PARTE DAS INSTITUIÇÕES INTEGRANTES DOS COMPLEXOS FINANCEIROS ESTADUAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2082"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-07"
 ementa: "DISPÕE SOBRE A EXIGIBILIDADE DO CRÉDITO RURAL (MCR 6-2) E APLICAÇÕES COM RECURSOS ORIUNDOS DE DEPÓSITOS ESPECIAIS REMUNERADOS POR PARTE DAS INSTITUIÇÕES INTEGRANTES DOS COMPLEXOS FINANCEIROS ESTADUAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2082"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.082
 

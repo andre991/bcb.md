@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2134"
+id: "bcb:resolucao:2134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2134"
 titulo: "Resolução Nº 2.134"
-data_publicacao: "1994-12-26"
+data: "1994-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Crédito Rural. Programa de Valorização da Pequena Produção Rural (PROVAPE) Safra 1995."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-26"
 ementa: "Crédito Rural. Programa de Valorização da Pequena Produção Rural (PROVAPE) Safra 1995."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.134
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10939"
+id: "bcb:comunicado:10939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10939"
 titulo: "COMUNICADO N. 010939"
-data_publicacao: "2003-04-15"
+data: "2003-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12, 13 e 14 de abril de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-15"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12, 13 e 14 de abril de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010939
 

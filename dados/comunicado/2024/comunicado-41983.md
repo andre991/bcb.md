@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41983"
+id: "bcb:comunicado:41983"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41983"
 titulo: "Comunicado N° 41.983"
-data_publicacao: "2024-08-13"
+data: "2024-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41983"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-13"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41983"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.983
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-261"
+id: "bcb:ato-do-presidente:261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "261"
 titulo: "ATO-PRESI N. 000261"
-data_publicacao: "1995-04-25"
+data: "1995-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da MAPEL MASSIGNAN EMPREENDIMENTOS E PARTICIPACOES S/C LTDA. (CGC 90.982.406/0001-00), com sede em Erechim (RS);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-25"
 ementa: "I - decretar a liquidacao extrajudicial da MAPEL MASSIGNAN EMPREENDIMENTOS E PARTICIPACOES S/C LTDA. (CGC 90.982.406/0001-00), com sede em Erechim (RS);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000261
 

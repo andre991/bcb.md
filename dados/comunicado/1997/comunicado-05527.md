@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5527"
+id: "bcb:comunicado:5527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5527"
 titulo: "COMUNICADO N. 005527"
-data_publicacao: "1997-02-21"
+data: "1997-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO MAXI-DIVISA S.A., MAXI-DIVISA S.A. DTVM e SHECK CTVM LTDA., a nomeacao do respectivo liquidante e a inci- dencia de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-21"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO MAXI-DIVISA S.A., MAXI-DIVISA S.A. DTVM e SHECK CTVM LTDA., a nomeacao do respectivo liquidante e a inci- dencia de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005527
 

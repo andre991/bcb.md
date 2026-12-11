@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40785"
+id: "bcb:comunicado:40785"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40785"
 titulo: "Comunicado N° 40.785"
-data_publicacao: "2023-10-13"
+data: "2023-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 11 de outubro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40785"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-13"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 11 de outubro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40785"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.785
 

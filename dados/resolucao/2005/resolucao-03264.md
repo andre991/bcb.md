@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3264"
+id: "bcb:resolucao:3264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3264"
 titulo: "Resolução Nº 3.264"
-data_publicacao: "2005-03-03"
+data: "2005-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera prazos relativos ao Programa de Garantia da Atividade Agropecuária (Proagro), para cadastramento de operações, recolhimento de adicional e comprovação de perdas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-03"
 ementa: "Altera prazos relativos ao Programa de Garantia da Atividade Agropecuária (Proagro), para cadastramento de operações, recolhimento de adicional e comprovação de perdas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.264
 

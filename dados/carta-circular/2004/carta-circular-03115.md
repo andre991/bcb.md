@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3115"
+id: "bcb:carta-circular:3115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3115"
 titulo: "Carta Circular Nº 3.115"
-data_publicacao: "2004-01-09"
+data: "2004-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados para a abertura, no Banco Central do Brasil, de conta Reservas Bancárias ou de Conta de Liquidação, de que trata a Circular 3.101, de 28 de março de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-09"
 ementa: "Divulga procedimentos a serem observados para a abertura, no Banco Central do Brasil, de conta Reservas Bancárias ou de Conta de Liquidação, de que trata a Circular 3.101, de 28 de março de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.115
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-633"
+id: "bcb:circular:633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "633"
 titulo: "Circular Nº 633"
-data_publicacao: "1981-05-13"
+data: "1981-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS FISCAIS DE INVESTIMENTO - ATUALIZACAO DO ITEM III DA RESOLUCAO 470, DE 25/04/78. ALTERA O ITEM 26-2-4-8 DO MNI. MANUAL DE NORMAS E INSTRUCOES TENDO EM VISTA O ESTABELECIMENTO DE NOVOS INTERVALOS DE VALOR DE PATRIMONIO LIQUIDO, PARA VIGENCIA A PARTIR DE 01/05/81."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-05-13"
 ementa: "FUNDOS FISCAIS DE INVESTIMENTO - ATUALIZACAO DO ITEM III DA RESOLUCAO 470, DE 25/04/78. ALTERA O ITEM 26-2-4-8 DO MNI. MANUAL DE NORMAS E INSTRUCOES TENDO EM VISTA O ESTABELECIMENTO DE NOVOS INTERVALOS DE VALOR DE PATRIMONIO LIQUIDO, PARA VIGENCIA A PARTIR DE 01/05/81."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 633
 

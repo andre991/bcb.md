@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31552"
+id: "bcb:comunicado:31552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31552"
 titulo: "Comunicado N° 31.552"
-data_publicacao: "2018-01-05"
+data: "2018-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da ALFA ARRENDAMENTO MERCANTIL S.A. e da FINANCEIRA ALFA S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTOS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da ALFA ARRENDAMENTO MERCANTIL S.A. e da FINANCEIRA ALFA S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTOS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.552
 

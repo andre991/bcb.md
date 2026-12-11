@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-554"
+id: "bcb:ato-do-presidente:554"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "554"
 titulo: "ATO-PRESI N. 000554"
-data_publicacao: "1996-07-19"
+data: "1996-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE MACAE LTDA. - CREDI-NORTE (CGC n. 73.634.503/0001-92), com sede na cidade de Macae (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=554"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-19"
 ementa: "I - decretar a liquidacao extrajudicial da COOPERATIVA DE CREDITO RURAL DE MACAE LTDA. - CREDI-NORTE (CGC n. 73.634.503/0001-92), com sede na cidade de Macae (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=554"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000554
 

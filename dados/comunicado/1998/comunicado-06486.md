@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6486"
+id: "bcb:comunicado:6486"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6486"
 titulo: "COMUNICADO N. 006486"
-data_publicacao: "1998-11-30"
+data: "1998-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 27 de novembro de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6486"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-30"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 27 de novembro de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6486"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006486
 

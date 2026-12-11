@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32271"
+id: "bcb:comunicado:32271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32271"
 titulo: "Comunicado N° 32.271"
-data_publicacao: "2018-07-04"
+data: "2018-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os componentes prefixados da Taxa de Juros Rurais dos Fundos Constitucionais de Financiamento (TRFC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-04"
 ementa: "Divulga os componentes prefixados da Taxa de Juros Rurais dos Fundos Constitucionais de Financiamento (TRFC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.271
 

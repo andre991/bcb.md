@@ -1,15 +1,20 @@
 ---
-id: "circular-3687"
+id: "bcb:circular:3687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3687"
 titulo: "Circular Nº 3.687"
-data_publicacao: "2013-12-06"
+data: "2013-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.429, de 14 de janeiro de 2009, que estabelece procedimentos para a remessa de informações relativas às exposições ao risco de mercado e à apuração das respectivas parcelas do Patrimônio de Referência Exigido (PRE), de que tratam as Resoluções ns. 3.464, de 26 de junho de 2007, e 3.490, de 29 de agosto de 2007, para adequá-la ao disposto nas Resoluções ns. 4.192 e 4.193, ambas de 1º de março de 2013, e para eliminar a obrigatoriedade de remessa ao Banco Central do Brasil das informações relativas ao consolidado econômico-financeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-06"
 ementa: "Altera a Circular nº 3.429, de 14 de janeiro de 2009, que estabelece procedimentos para a remessa de informações relativas às exposições ao risco de mercado e à apuração das respectivas parcelas do Patrimônio de Referência Exigido (PRE), de que tratam as Resoluções ns. 3.464, de 26 de junho de 2007, e 3.490, de 29 de agosto de 2007, para adequá-la ao disposto nas Resoluções ns. 4.192 e 4.193, ambas de 1º de março de 2013, e para eliminar a obrigatoriedade de remessa ao Banco Central do Brasil das informações relativas ao consolidado econômico-financeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.687
 

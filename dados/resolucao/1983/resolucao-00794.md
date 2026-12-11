@@ -1,15 +1,20 @@
 ---
-id: "resolucao-794"
+id: "bcb:resolucao:794"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "794"
 titulo: "Resolução Nº 794"
-data_publicacao: "1983-01-11"
+data: "1983-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "ENTIDADES FECHADAS DE PREVIDENCIA PRIVADA - REGULAMENTACAO - RESOLUCAO 460, DE 23/02/78 - PROPOSTA DE REFORMULACAO. VER VOTO BCB 016/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=794"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-11"
 ementa: "ENTIDADES FECHADAS DE PREVIDENCIA PRIVADA - REGULAMENTACAO - RESOLUCAO 460, DE 23/02/78 - PROPOSTA DE REFORMULACAO. VER VOTO BCB 016/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=794"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 794
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-305"
+id: "bcb:ato-de-diretor:305"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "305"
 titulo: "ATO-DE-DIRETOR N. 000305"
-data_publicacao: "2005-07-12"
+data: "2005-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar MAURÍCIO JOSÉ ANCESCHI, carteira de identidade 5.611.611 SSP/SP e CPF 595.156.198-15, das funções de liquidante da REGIONAL CORRETORA, ADMINISTRAÇÃO E CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 50.422.625/0001-10), com sede em Ribeirão Preto (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=305"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-12"
 ementa: "I - dispensar MAURÍCIO JOSÉ ANCESCHI, carteira de identidade 5.611.611 SSP/SP e CPF 595.156.198-15, das funções de liquidante da REGIONAL CORRETORA, ADMINISTRAÇÃO E CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 50.422.625/0001-10), com sede em Ribeirão Preto (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=305"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000305
 

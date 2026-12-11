@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15473"
+id: "bcb:comunicado:15473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15473"
 titulo: "COMUNICADO N. 015473"
-data_publicacao: "2007-03-22"
+data: "2007-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-22"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015473
 

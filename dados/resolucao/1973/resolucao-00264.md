@@ -1,15 +1,20 @@
 ---
-id: "resolucao-264"
+id: "bcb:resolucao:264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "264"
 titulo: "Resolução Nº 264"
-data_publicacao: "1973-08-23"
+data: "1973-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE RENDA SOBRE TITULOS DE RENDA FIXA - ALTERACAO DAS TAXAS INDICADAS NO ARTIGO PRIMEIRO DO DECRETO-LEI 403, DE 30/12/68."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-08-23"
 ementa: "IMPOSTO DE RENDA SOBRE TITULOS DE RENDA FIXA - ALTERACAO DAS TAXAS INDICADAS NO ARTIGO PRIMEIRO DO DECRETO-LEI 403, DE 30/12/68."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 264
 

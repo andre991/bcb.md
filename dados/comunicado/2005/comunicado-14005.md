@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14005"
+id: "bcb:comunicado:14005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14005"
 titulo: "COMUNICADO N. 014005"
-data_publicacao: "2005-12-27"
+data: "2005-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 24, 25 e 26 de dezembro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-27"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 24, 25 e 26 de dezembro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014005
 

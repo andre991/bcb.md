@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27983"
+id: "bcb:comunicado:27983"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27983"
 titulo: "Comunicado Nº 27.983"
-data_publicacao: "2015-06-08"
+data: "2015-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Antecipa prazos para a vigência dos eventos COR0001 IF requisita inclusão ou alteração de Cédula de Crédito Rural e COR0003 IF consulta Cédulas de Crédito Rural, na versão 4.06 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27983"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-08"
 ementa: "Antecipa prazos para a vigência dos eventos COR0001 IF requisita inclusão ou alteração de Cédula de Crédito Rural e COR0003 IF consulta Cédulas de Crédito Rural, na versão 4.06 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27983"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.983
 

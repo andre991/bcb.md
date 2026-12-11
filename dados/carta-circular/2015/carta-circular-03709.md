@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3709"
+id: "bcb:carta-circular:3709"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3709"
 titulo: "Carta Circular Nº 3.709"
-data_publicacao: "2015-06-03"
+data: "2015-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 3.574, de 21 de novembro de 2012, que divulga procedimentos operacionais a serem observados em leilões eletrônicos de moeda estrangeira no mercado interbancário de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3709"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-03"
 ementa: "Altera a Carta Circular nº 3.574, de 21 de novembro de 2012, que divulga procedimentos operacionais a serem observados em leilões eletrônicos de moeda estrangeira no mercado interbancário de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3709"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.709
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11601"
+id: "bcb:comunicado:11601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11601"
 titulo: "COMUNICADO N. 011601"
-data_publicacao: "2003-11-19"
+data: "2003-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente à suspensão da indisponibilidade dos bens objeto do Comunicado 9.522, de 16.05.2002, relativo a Marcas Reunidas Administradora de Consórcios S/C Ltda. - Em liquidação extrajudicial - (CNPJ 53.329.603/0001-06)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-19"
 ementa: "Transmite às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente à suspensão da indisponibilidade dos bens objeto do Comunicado 9.522, de 16.05.2002, relativo a Marcas Reunidas Administradora de Consórcios S/C Ltda. - Em liquidação extrajudicial - (CNPJ 53.329.603/0001-06)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011601
 

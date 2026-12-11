@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2676"
+id: "bcb:carta-circular:2676"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2676"
 titulo: "Carta Circular Nº 2.676"
-data_publicacao: "1996-08-14"
+data: "1996-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece novo prazo para formalizacao de operacoes ao amparo das Resolucoes n.s 2.255, de 11.03.96, e 2.269, de 12.04.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2676"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-14"
 ementa: "Estabelece novo prazo para formalizacao de operacoes ao amparo das Resolucoes n.s 2.255, de 11.03.96, e 2.269, de 12.04.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2676"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.676
 

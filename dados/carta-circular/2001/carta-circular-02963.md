@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2963"
+id: "bcb:carta-circular:2963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2963"
 titulo: "Carta Circular Nº 2.963"
-data_publicacao: "2001-06-01"
+data: "2001-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a celebracao eletronica de operacoes interbancarias de cambio. Fixa horario para registro e confirmacao das operacoes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-01"
 ementa: "Dispoe sobre a celebracao eletronica de operacoes interbancarias de cambio. Fixa horario para registro e confirmacao das operacoes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.963
 

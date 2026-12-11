@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23101"
+id: "bcb:comunicado:23101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23101"
 titulo: "Comunicado Nº 23.101"
-data_publicacao: "2012-11-06"
+data: "2012-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Pequenos Empresários, Microempresários e Microempreendedores do Norte de Minas Ltda. - Sicoob Credinosso"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-06"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Pequenos Empresários, Microempresários e Microempreendedores do Norte de Minas Ltda. - Sicoob Credinosso"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.101
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1447"
+id: "bcb:circular:1447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1447"
 titulo: "Circular Nº 1.447"
-data_publicacao: "1989-02-16"
+data: "1989-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera parcialmente o regulamento anexo à Resolução nº 1.008/1985 referente às operações de Empréstimos de Liquidez aos bancos comercias e caixas econômicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-16"
 ementa: "Altera parcialmente o regulamento anexo à Resolução nº 1.008/1985 referente às operações de Empréstimos de Liquidez aos bancos comercias e caixas econômicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.447
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10383"
+id: "bcb:comunicado:10383"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10383"
 titulo: "COMUNICADO N. 010383"
-data_publicacao: "2002-11-07"
+data: "2002-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos adicionais a serem utilizados na remessa de informações no âmbito do sistema Central de Risco de Crédito - SCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10383"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-07"
 ementa: "Divulga os procedimentos adicionais a serem utilizados na remessa de informações no âmbito do sistema Central de Risco de Crédito - SCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10383"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010383
 

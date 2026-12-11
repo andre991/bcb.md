@@ -1,15 +1,20 @@
 ---
-id: "resolucao-774"
+id: "bcb:resolucao:774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "774"
 titulo: "Resolução Nº 774"
-data_publicacao: "1982-12-16"
+data: "1982-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS DE LIQUIDEZ - BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - ALTERACAO DOS CUSTOS OPERACIONAIS - REFORMULACAO DA SISTEMATICA DE INCIDENCIA DOS CUSTOS DAS OPERACOES DE ASSISTENCIA FINANCEIRA DE LIQUIDEZ PRESTADAS PELO BANCO CENTRAL - AUTORIZACAO AO BANCO NCENTRAL PARA REAJUSTAR SEMESTRALMENTE OS CUSTOS A QUE SE REFERE A RESOLUCAO 374, DE 09/04/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-12-16"
 ementa: "EMPRESTIMOS DE LIQUIDEZ - BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - ALTERACAO DOS CUSTOS OPERACIONAIS - REFORMULACAO DA SISTEMATICA DE INCIDENCIA DOS CUSTOS DAS OPERACOES DE ASSISTENCIA FINANCEIRA DE LIQUIDEZ PRESTADAS PELO BANCO CENTRAL - AUTORIZACAO AO BANCO NCENTRAL PARA REAJUSTAR SEMESTRALMENTE OS CUSTOS A QUE SE REFERE A RESOLUCAO 374, DE 09/04/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 774
 

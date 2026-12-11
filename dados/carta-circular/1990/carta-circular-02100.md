@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2100"
+id: "bcb:carta-circular:2100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2100"
 titulo: "Carta Circular Nº 2.100"
-data_publicacao: "1990-07-10"
+data: "1990-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Institui novo indexador para cálculo de custo e pena sobre deficiência de aplicações em crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-10"
 ementa: "Institui novo indexador para cálculo de custo e pena sobre deficiência de aplicações em crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.100
 

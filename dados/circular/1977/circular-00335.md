@@ -1,15 +1,20 @@
 ---
-id: "circular-335"
+id: "bcb:circular:335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "335"
 titulo: "Circular Nº 335"
-data_publicacao: "1977-01-26"
+data: "1977-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DO CALCARIO AGRICOLA (PROCAL) E PROGRAMA NACIONAL DE ARMAZENAGEM (PRONAZEM) - LINHAS DE CREDITO INDUSTRIAL. ALTERACOES DE CONDICOES OPERACIONAIS. ALTERACAO DO REGULAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-01-26"
 ementa: "PROGRAMA NACIONAL DO CALCARIO AGRICOLA (PROCAL) E PROGRAMA NACIONAL DE ARMAZENAGEM (PRONAZEM) - LINHAS DE CREDITO INDUSTRIAL. ALTERACOES DE CONDICOES OPERACIONAIS. ALTERACAO DO REGULAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 335
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45473"
+id: "bcb:comunicado:45473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45473"
 titulo: "Comunicado N° 45.473"
-data_publicacao: "2026-06-26"
+data: "2026-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da Sefer Investimentos Distribuidora de Títulos e Valores Mobiliários Ltda., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-26"
 ementa: "Comunica a decretação da liquidação extrajudicial da Sefer Investimentos Distribuidora de Títulos e Valores Mobiliários Ltda., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.473
 

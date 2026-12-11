@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7728"
+id: "bcb:comunicado:7728"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7728"
 titulo: "COMUNICADO N. 007728"
-data_publicacao: "2000-07-26"
+data: "2000-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na C. M. Capital Markets Distribuidora de Titulos e Valores Mobiliarios Ltda. e na C. M. Capital Markets Corretora de Cambio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7728"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-26"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na C. M. Capital Markets Distribuidora de Titulos e Valores Mobiliarios Ltda. e na C. M. Capital Markets Corretora de Cambio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7728"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007728
 

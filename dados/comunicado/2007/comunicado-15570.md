@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15570"
+id: "bcb:comunicado:15570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15570"
 titulo: "COMUNICADO N. 015570"
-data_publicacao: "2007-04-10"
+data: "2007-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Bambuí Ltda. - Sicoob Credibam"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-10"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Bambuí Ltda. - Sicoob Credibam"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015570
 

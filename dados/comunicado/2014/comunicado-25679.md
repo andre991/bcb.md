@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25679"
+id: "bcb:comunicado:25679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25679"
 titulo: "Comunicado Nº 25.679"
-data_publicacao: "2014-04-17"
+data: "2014-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região de Guariba."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-17"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região de Guariba."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.679
 

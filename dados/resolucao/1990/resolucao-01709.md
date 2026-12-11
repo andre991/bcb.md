@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1709"
+id: "bcb:resolucao:1709"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1709"
 titulo: "Resolução Nº 1.709"
-data_publicacao: "1990-05-14"
+data: "1990-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A AQUISIÇÃO DOS CERTIFICADOS DE PRIVATIZAÇÃO DE QUE TRATA A LEI Nº 8.018, DE 11.04.90, POR PARTE DAS INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1709"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-14"
 ementa: "REGULAMENTA A AQUISIÇÃO DOS CERTIFICADOS DE PRIVATIZAÇÃO DE QUE TRATA A LEI Nº 8.018, DE 11.04.90, POR PARTE DAS INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1709"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.709
 

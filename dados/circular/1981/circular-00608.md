@@ -1,15 +1,20 @@
 ---
-id: "circular-608"
+id: "bcb:circular:608"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "608"
 titulo: "Circular Nº 608"
-data_publicacao: "1981-02-19"
+data: "1981-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a inclusão de municípios entre os amparados pelas medidas especiais divulgadas pela Circular nº 536/1980."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=608"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-02-19"
 ementa: "Comunica a inclusão de municípios entre os amparados pelas medidas especiais divulgadas pela Circular nº 536/1980."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=608"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 608
 

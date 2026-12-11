@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4088"
+id: "bcb:comunicado:4088"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4088"
 titulo: "COMUNICADO N. 004088"
-data_publicacao: "1994-08-09"
+data: "1994-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracoes na relacao de agen- cias de turismo e meios de hospedagem de turismo credenciados a operar no Segmento de Cambio de Taxas Flutuantes e relacao consolidada com posicao em 29.07.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4088"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-09"
 ementa: "Divulga alteracoes na relacao de agen- cias de turismo e meios de hospedagem de turismo credenciados a operar no Segmento de Cambio de Taxas Flutuantes e relacao consolidada com posicao em 29.07.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4088"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004088
 

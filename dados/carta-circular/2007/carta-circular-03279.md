@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3279"
+id: "bcb:carta-circular:3279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3279"
 titulo: "Carta Circular Nº 3.279"
-data_publicacao: "2007-06-29"
+data: "2007-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema de Registro de Operações de Crédito com o Setor Público - Cadip. Divulga instruções para o registro de contratações de operações de crédito do Programa Caminho da Escola."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-29"
 ementa: "Sistema de Registro de Operações de Crédito com o Setor Público - Cadip. Divulga instruções para o registro de contratações de operações de crédito do Programa Caminho da Escola."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.279
 

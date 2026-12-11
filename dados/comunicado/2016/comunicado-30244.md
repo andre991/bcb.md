@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30244"
+id: "bcb:comunicado:30244"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30244"
 titulo: "Comunicado N° 30.244"
-data_publicacao: "2016-12-14"
+data: "2016-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Topázio S.A."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30244"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-14"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Topázio S.A."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30244"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.244
 

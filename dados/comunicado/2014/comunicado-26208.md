@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26208"
+id: "bcb:comunicado:26208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26208"
 titulo: "Comunicado Nº 26.208"
-data_publicacao: "2014-07-28"
+data: "2014-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da Effectua Capital Distribuidora de Títulos e Valores Mobiliários S.A. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-28"
 ementa: "Divulga Declaração de Propósito relativa à constituição da Effectua Capital Distribuidora de Títulos e Valores Mobiliários S.A. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.208
 

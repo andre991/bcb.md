@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30352"
+id: "bcb:comunicado:30352"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30352"
 titulo: "Comunicado N° 30.352"
-data_publicacao: "2017-01-23"
+data: "2017-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco de Investimentos Credit Suisse (Brasil) S.A., do Banco Credit Suisse (Brasil) S.A., da Credit Suisse (Brasil) S.A. Corretora de Títulos e Valores Mobiliários. e da Credit Suisse (Brasil) Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30352"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco de Investimentos Credit Suisse (Brasil) S.A., do Banco Credit Suisse (Brasil) S.A., da Credit Suisse (Brasil) S.A. Corretora de Títulos e Valores Mobiliários. e da Credit Suisse (Brasil) Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30352"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.352
 

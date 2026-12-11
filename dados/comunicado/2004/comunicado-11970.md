@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11970"
+id: "bcb:comunicado:11970"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11970"
 titulo: "COMUNICADO N. 011970"
-data_publicacao: "2004-03-16"
+data: "2004-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 13, 14 e 15 de março de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11970"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-16"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 13, 14 e 15 de março de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11970"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011970
 

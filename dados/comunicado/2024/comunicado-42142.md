@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42142"
+id: "bcb:comunicado:42142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42142"
 titulo: "Comunicado N° 42.142"
-data_publicacao: "2024-09-17"
+data: "2024-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 14, 15 e 16 de setembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-17"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 14, 15 e 16 de setembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.142
 

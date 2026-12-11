@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5297"
+id: "bcb:comunicado:5297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5297"
 titulo: "COMUNICADO N. 005297"
-data_publicacao: "1996-09-17"
+data: "1996-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 14, 15 e 16 de setembro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-17"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 14, 15 e 16 de setembro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005297
 

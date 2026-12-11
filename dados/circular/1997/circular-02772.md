@@ -1,15 +1,20 @@
 ---
-id: "circular-2772"
+id: "bcb:circular:2772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2772"
 titulo: "Circular Nº 2.772"
-data_publicacao: "1997-08-06"
+data: "1997-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina as operações de cessão de créditos de que trata o art. 11 da Resolução nº 1.962, de 27.08.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-06"
 ementa: "Disciplina as operações de cessão de créditos de que trata o art. 11 da Resolução nº 1.962, de 27.08.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.772
 

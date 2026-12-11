@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10161"
+id: "bcb:comunicado:10161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10161"
 titulo: "COMUNICADO N. 010161"
-data_publicacao: "2002-09-27"
+data: "2002-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Consórcio Nacional Tradição S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Consórcio Nacional Tradição S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010161
 

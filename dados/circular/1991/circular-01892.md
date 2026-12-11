@@ -1,15 +1,20 @@
 ---
-id: "circular-1892"
+id: "bcb:circular:1892"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1892"
 titulo: "Circular Nº 1.892"
-data_publicacao: "1991-02-04"
+data: "1991-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "RESERVAS BANCARIAS - COBRANCA DE CUSTO/PENA - ANTECIPACAO DE DATA PARA MUDANCA DE REFERENCIAL NA COBRANCA DE DEFICIENCIAS, NAS RESERVAS BANCARIAS DE BONUS DO BANCO CENTRAL (BBC) PARA A TAXA REFERENCIAL DE TITULOS FEDERAIS (TRTF), PREVISTA NO ARTIGO 11, INCISO I, DA CIRCULAR 1888, DE 01/02/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1892"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-04"
 ementa: "RESERVAS BANCARIAS - COBRANCA DE CUSTO/PENA - ANTECIPACAO DE DATA PARA MUDANCA DE REFERENCIAL NA COBRANCA DE DEFICIENCIAS, NAS RESERVAS BANCARIAS DE BONUS DO BANCO CENTRAL (BBC) PARA A TAXA REFERENCIAL DE TITULOS FEDERAIS (TRTF), PREVISTA NO ARTIGO 11, INCISO I, DA CIRCULAR 1888, DE 01/02/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1892"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.892
 

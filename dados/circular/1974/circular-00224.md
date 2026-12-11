@@ -1,15 +1,20 @@
 ---
-id: "circular-224"
+id: "bcb:circular:224"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "224"
 titulo: "Circular Nº 224"
-data_publicacao: "1974-01-14"
+data: "1974-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas para utilização dos recursos previstos na Resolução CMN nº 250/1973, no que se refere à subscrição de ações ou debêntures conversíveis em ações, pelos estabelecimentos bancários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=224"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-01-14"
 ementa: "Baixa normas para utilização dos recursos previstos na Resolução CMN nº 250/1973, no que se refere à subscrição de ações ou debêntures conversíveis em ações, pelos estabelecimentos bancários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=224"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 224
 

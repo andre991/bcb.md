@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18156"
+id: "bcb:comunicado:18156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18156"
 titulo: "COMUNICADO N. 018156"
-data_publicacao: "2009-03-10"
+data: "2009-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no BANESTES S.A. - Banco do Estado do Espírito Santo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-10"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no BANESTES S.A. - Banco do Estado do Espírito Santo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018156
 

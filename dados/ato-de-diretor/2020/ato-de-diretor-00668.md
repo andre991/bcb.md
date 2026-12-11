@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-668"
+id: "bcb:ato-de-diretor:668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "668"
 titulo: "Ato de Diretor N° 668"
-data_publicacao: "2020-04-01"
+data: "2020-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e designa servidor para compor Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-01"
 ementa: "Dispensa e designa servidor para compor Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 668
 

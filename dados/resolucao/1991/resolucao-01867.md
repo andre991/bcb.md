@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1867"
+id: "bcb:resolucao:1867"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1867"
 titulo: "Resolução Nº 1.867"
-data_publicacao: "1991-09-23"
+data: "1991-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O ART. 27 DO REGULAMENTO ANEXO IV À RESOLUÇÃO Nº 1.289, DE 20.03.87, QUE DISCIPLINA A CONSTITUIÇÃO E A ADMINISTRAÇÃO DE CARTEIRA DE VALORES MOBILIÁRIOS MANTIDA NO PAÍS POR INVESTIDORES INSTITUCIONAIS ESTRANGEIROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1867"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-23"
 ementa: "ALTERA O ART. 27 DO REGULAMENTO ANEXO IV À RESOLUÇÃO Nº 1.289, DE 20.03.87, QUE DISCIPLINA A CONSTITUIÇÃO E A ADMINISTRAÇÃO DE CARTEIRA DE VALORES MOBILIÁRIOS MANTIDA NO PAÍS POR INVESTIDORES INSTITUCIONAIS ESTRANGEIROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1867"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.867
 

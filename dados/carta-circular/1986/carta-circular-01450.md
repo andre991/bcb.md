@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1450"
+id: "bcb:carta-circular:1450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1450"
 titulo: "Carta Circular Nº 1.450"
-data_publicacao: "1986-08-05"
+data: "1986-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE QUE PODERA SER ADOTADO O PROCEDIMENTO PREVISTO NO PARAGRAFO UNICO DO ART/21, DA RES CMN 1022/85, NAS OPERACOES REALIZADAS EM BOLSAS DE VALORES, RELATIVAMENTE AO PRAZO DE RESGATE DE COTAS PELOS FUNDOS MUTUOS DE ACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-08-05"
 ementa: "DISPOE QUE PODERA SER ADOTADO O PROCEDIMENTO PREVISTO NO PARAGRAFO UNICO DO ART/21, DA RES CMN 1022/85, NAS OPERACOES REALIZADAS EM BOLSAS DE VALORES, RELATIVAMENTE AO PRAZO DE RESGATE DE COTAS PELOS FUNDOS MUTUOS DE ACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.450
 

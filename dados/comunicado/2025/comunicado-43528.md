@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43528"
+id: "bcb:comunicado:43528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43528"
 titulo: "Comunicado N° 43.528"
-data_publicacao: "2025-07-17"
+data: "2025-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de instituição financeira, conforme consta do pedido de alteração de controle de 6 de junho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-17"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de instituição financeira, conforme consta do pedido de alteração de controle de 6 de junho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.528
 

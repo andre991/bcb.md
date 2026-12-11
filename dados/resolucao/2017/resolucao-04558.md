@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4558"
+id: "bcb:resolucao:4558"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4558"
 titulo: "Resolução N° 4.558"
-data_publicacao: "2017-02-23"
+data: "2017-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a cobrança de encargos por parte das instituições financeiras e das sociedades de arrendamento mercantil nas situações de atraso de pagamentos de obrigações por clientes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4558"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-23"
 ementa: "Disciplina a cobrança de encargos por parte das instituições financeiras e das sociedades de arrendamento mercantil nas situações de atraso de pagamentos de obrigações por clientes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4558"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.558
 

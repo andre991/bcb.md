@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22561"
+id: "bcb:comunicado:22561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22561"
 titulo: "Comunicado Nº 22.561"
-data_publicacao: "2012-05-30"
+data: "2012-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção nas empresas HSBC Bank Brasil S.A - Banco Múltiplo; HSBC Corretora de Títulos e Valores Mobiliários SA; HSBC Finance (Brasil) S.A - Banco Múltiplo; HSBC Leasing Arrendamento Mercantil (Brasil) S.A; HSBC (Brasil) Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-30"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção nas empresas HSBC Bank Brasil S.A - Banco Múltiplo; HSBC Corretora de Títulos e Valores Mobiliários SA; HSBC Finance (Brasil) S.A - Banco Múltiplo; HSBC Leasing Arrendamento Mercantil (Brasil) S.A; HSBC (Brasil) Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.561
 

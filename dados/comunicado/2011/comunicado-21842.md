@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21842"
+id: "bcb:comunicado:21842"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21842"
 titulo: "COMUNICADO N. 021842"
-data_publicacao: "2011-12-28"
+data: "2011-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Mercantil do Brasil Financeira S.A. - Crédito, Financiamento e Investimentos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21842"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Mercantil do Brasil Financeira S.A. - Crédito, Financiamento e Investimentos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21842"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021842
 

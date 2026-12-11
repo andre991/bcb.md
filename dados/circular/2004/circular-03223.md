@@ -1,15 +1,20 @@
 ---
-id: "circular-3223"
+id: "bcb:circular:3223"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3223"
 titulo: "Circular Nº 3.223"
-data_publicacao: "2004-02-06"
+data: "2004-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Extingue as exigibilidades relativas ao recolhimento compulsório e ao encaixe obrigatório sobre depósitos judiciais e sobre garantia por fiança bancária."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3223"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-06"
 ementa: "Extingue as exigibilidades relativas ao recolhimento compulsório e ao encaixe obrigatório sobre depósitos judiciais e sobre garantia por fiança bancária."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3223"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.223
 

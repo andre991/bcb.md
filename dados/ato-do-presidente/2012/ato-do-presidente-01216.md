@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1216"
+id: "bcb:ato-do-presidente:1216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1216"
 titulo: "Ato-Presi Nº 1.216"
-data_publicacao: "2012-03-29"
+data: "2012-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial do Banco Mercantil S.A., CNPJ nº 10.824.993/0001-70."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-29"
 ementa: "Declara cessada a liquidação extrajudicial do Banco Mercantil S.A., CNPJ nº 10.824.993/0001-70."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-Presi Nº 1.216
 

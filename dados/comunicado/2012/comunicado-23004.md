@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23004"
+id: "bcb:comunicado:23004"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23004"
 titulo: "Comunicado Nº 23.004"
-data_publicacao: "2012-10-04"
+data: "2012-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Norte Pioneiro - Sicoob Norte Pioneiro"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23004"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Norte Pioneiro - Sicoob Norte Pioneiro"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23004"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.004
 

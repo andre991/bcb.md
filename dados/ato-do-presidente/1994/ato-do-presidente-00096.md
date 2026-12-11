@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-96"
+id: "bcb:ato-do-presidente:96"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "96"
 titulo: "ATO-PRESI N. 000096"
-data_publicacao: "1994-09-30"
+data: "1994-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 03.05.84, publicado no Diario Oficial da Uniao de 04.05.84, a ECONOMIA CREDITO IMOBILIA- RIO S.A. - ECONOMISA, com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=96"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-30"
 ementa: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 03.05.84, publicado no Diario Oficial da Uniao de 04.05.84, a ECONOMIA CREDITO IMOBILIA- RIO S.A. - ECONOMISA, com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=96"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000096
 

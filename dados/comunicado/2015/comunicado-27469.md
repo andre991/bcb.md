@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27469"
+id: "bcb:comunicado:27469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27469"
 titulo: "Comunicado Nº 27.469"
-data_publicacao: "2015-03-19"
+data: "2015-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Amapá S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Amapá S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.469
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4272"
+id: "bcb:resolucao:4272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4272"
 titulo: "Resolução Nº 4.272"
-data_publicacao: "2013-10-02"
+data: "2013-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de operações de crédito rural destinadas à produção de soja, milho e trigo, contratadas por produtores rurais nas Safras 2003/2004 a 2010/2011, nos municípios atingidos por estiagem nos anos de 2005 e 2012, no estado do Rio Grande do Sul."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-02"
 ementa: "Autoriza a renegociação de operações de crédito rural destinadas à produção de soja, milho e trigo, contratadas por produtores rurais nas Safras 2003/2004 a 2010/2011, nos municípios atingidos por estiagem nos anos de 2005 e 2012, no estado do Rio Grande do Sul."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.272
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3732"
+id: "bcb:comunicado:3732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3732"
 titulo: "COMUNICADO N. 003732"
-data_publicacao: "1994-02-18"
+data: "1994-02-18"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-18"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003732
 

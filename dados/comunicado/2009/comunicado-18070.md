@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18070"
+id: "bcb:comunicado:18070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18070"
 titulo: "COMUNICADO N. 018070"
-data_publicacao: "2009-02-13"
+data: "2009-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Cooperativa de Economia e Crédito Mútuo dos Comerciários de Iguatama Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-13"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Cooperativa de Economia e Crédito Mútuo dos Comerciários de Iguatama Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018070
 

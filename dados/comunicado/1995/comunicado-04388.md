@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4388"
+id: "bcb:comunicado:4388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4388"
 titulo: "COMUNICADO N. 004388"
-data_publicacao: "1995-01-11"
+data: "1995-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Lancamento (inicio de comercializacao) de moedas comemorativas da conquista, pela quarta vez, do Campeonato Mundial de Fu- tebol - Adiamento da comercializacao da moeda de ouro"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-11"
 ementa: "Lancamento (inicio de comercializacao) de moedas comemorativas da conquista, pela quarta vez, do Campeonato Mundial de Fu- tebol - Adiamento da comercializacao da moeda de ouro"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004388
 

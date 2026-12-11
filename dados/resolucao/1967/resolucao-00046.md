@@ -1,15 +1,20 @@
 ---
-id: "resolucao-46"
+id: "bcb:resolucao:46"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "46"
 titulo: "Resolução Nº 46"
-data_publicacao: "1967-01-17"
+data: "1967-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO DE GARANTIA DO TEMPO DE SERVICO (FGTS) - NORMAS PARA A EXECUCAO, PELO SISTEMA FINANCEIRO NACIONAL, DOS ENCARGOS DECORRENTES DA INSTITUICAO E DA GESTAO DO FUNDO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=46"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-01-17"
 ementa: "FUNDO DE GARANTIA DO TEMPO DE SERVICO (FGTS) - NORMAS PARA A EXECUCAO, PELO SISTEMA FINANCEIRO NACIONAL, DOS ENCARGOS DECORRENTES DA INSTITUICAO E DA GESTAO DO FUNDO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=46"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 46
 

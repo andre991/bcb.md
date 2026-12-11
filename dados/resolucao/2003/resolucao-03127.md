@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3127"
+id: "bcb:resolucao:3127"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3127"
 titulo: "Resolução Nº 3.127"
-data_publicacao: "2003-10-30"
+data: "2003-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre condições para enquadramento no Programa de Garantia da Atividade Agropecuária (Proagro) de atividade não financiada, vinculada ao Programa de Aquisição de Alimentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3127"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-10-30"
 ementa: "Dispõe sobre condições para enquadramento no Programa de Garantia da Atividade Agropecuária (Proagro) de atividade não financiada, vinculada ao Programa de Aquisição de Alimentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3127"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.127
 

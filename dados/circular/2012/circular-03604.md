@@ -1,15 +1,20 @@
 ---
-id: "circular-3604"
+id: "bcb:circular:3604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3604"
 titulo: "Circular Nº 3.604"
-data_publicacao: "2012-06-28"
+data: "2012-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-28"
 ementa: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.604
 

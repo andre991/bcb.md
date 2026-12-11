@@ -1,15 +1,20 @@
 ---
-id: "circular-2155"
+id: "bcb:circular:2155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2155"
 titulo: "Circular Nº 2.155"
-data_publicacao: "1992-04-08"
+data: "1992-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGA PRAZOS DE FORMALIZAÇÃO E VENCIMENTO DE OPERAÇÃO DE ESTOCAGEM DE PRODUTOS LÁCTEOS LASTREADA COM RECURSOS DOS DEPÓSITOS ESPECIAIS REMUNERADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-08"
 ementa: "PRORROGA PRAZOS DE FORMALIZAÇÃO E VENCIMENTO DE OPERAÇÃO DE ESTOCAGEM DE PRODUTOS LÁCTEOS LASTREADA COM RECURSOS DOS DEPÓSITOS ESPECIAIS REMUNERADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.155
 

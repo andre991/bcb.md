@@ -1,15 +1,20 @@
 ---
-id: "resolucao-669"
+id: "bcb:resolucao:669"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "669"
 titulo: "Resolução Nº 669"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO - EXPANSAO DE 50% NAS OPERACOES, PARA O EXERCICIO DE 1981 - REVOGACAO DA RESOLUCAO 605, DE 02/04/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=669"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO - EXPANSAO DE 50% NAS OPERACOES, PARA O EXERCICIO DE 1981 - REVOGACAO DA RESOLUCAO 605, DE 02/04/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=669"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 669
 

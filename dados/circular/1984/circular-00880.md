@@ -1,15 +1,20 @@
 ---
-id: "circular-880"
+id: "bcb:circular:880"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "880"
 titulo: "Circular Nº 880"
-data_publicacao: "1984-09-03"
+data: "1984-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "TENDO EM VISTA O DISPOSTO NA RES CMN 950/84, FIXA TAXAS DE EQUALIZACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=880"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-03"
 ementa: "TENDO EM VISTA O DISPOSTO NA RES CMN 950/84, FIXA TAXAS DE EQUALIZACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=880"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 880
 

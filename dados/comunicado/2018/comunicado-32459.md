@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32459"
+id: "bcb:comunicado:32459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32459"
 titulo: "Comunicado N° 32.459"
-data_publicacao: "2018-08-23"
+data: "2018-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-23"
 ementa: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.459
 

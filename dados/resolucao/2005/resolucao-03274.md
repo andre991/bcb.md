@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3274"
+id: "bcb:resolucao:3274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3274"
 titulo: "Resolução Nº 3.274"
-data_publicacao: "2005-03-24"
+data: "2005-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação de parcelas de financiamentos, no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), e sobre a aplicação do disposto no MCR 2-69 às operações de investimento do Pronaf, no que tange às prestações com vencimento em 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-24"
 ementa: "Dispõe sobre prorrogação de parcelas de financiamentos, no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), e sobre a aplicação do disposto no MCR 2-69 às operações de investimento do Pronaf, no que tange às prestações com vencimento em 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.274
 

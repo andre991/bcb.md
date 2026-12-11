@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33730"
+id: "bcb:comunicado:33730"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33730"
 titulo: "Comunicado N° 33.730"
-data_publicacao: "2019-06-17"
+data: "2019-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 2/7/2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33730"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-17"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 2/7/2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33730"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.730
 

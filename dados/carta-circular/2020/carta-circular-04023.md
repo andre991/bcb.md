@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4023"
+id: "bcb:carta-circular:4023"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4023"
 titulo: "Carta Circular N° 4.023"
-data_publicacao: "2020-04-09"
+data: "2020-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os horários e os prazos previstos no Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4023"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-09"
 ementa: "Divulga os horários e os prazos previstos no Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4023"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.023
 

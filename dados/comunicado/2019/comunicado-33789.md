@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33789"
+id: "bcb:comunicado:33789"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33789"
 titulo: "Comunicado N° 33.789"
-data_publicacao: "2019-06-28"
+data: "2019-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o terceiro trimestre de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33789"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-28"
 ementa: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o terceiro trimestre de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33789"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.789
 

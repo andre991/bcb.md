@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-169"
+id: "bcb:ato-do-presidente:169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "169"
 titulo: "ATO-PRESI N. 000169"
-data_publicacao: "1994-12-30"
+data: "1994-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ALTINO DA CUNHA das funcoes de liquidante da BRASBANCO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade de Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-30"
 ementa: "I - dispensar o Sr. ALTINO DA CUNHA das funcoes de liquidante da BRASBANCO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade de Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000169
 

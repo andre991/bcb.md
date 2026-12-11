@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1756"
+id: "bcb:resolucao:1756"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1756"
 titulo: "Resolução Nº 1.756"
-data_publicacao: "1990-10-25"
+data: "1990-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGA O PRAZO DE VIGÊNCIA DA ALTERAÇÃO PARA ZERO DAS ALÍQUOTAS DO IMPOSTO DE EXPORTAÇÃO INCIDENTE SOBRE CACAU E SEUS DERIVADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1756"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-25"
 ementa: "PRORROGA O PRAZO DE VIGÊNCIA DA ALTERAÇÃO PARA ZERO DAS ALÍQUOTAS DO IMPOSTO DE EXPORTAÇÃO INCIDENTE SOBRE CACAU E SEUS DERIVADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1756"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.756
 

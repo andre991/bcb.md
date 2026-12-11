@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21692"
+id: "bcb:comunicado:21692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21692"
 titulo: "COMUNICADO N. 021692"
-data_publicacao: "2011-11-16"
+data: "2011-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Unicred Ji-Paraná - Cooperativa de Economia e Crédito Mútuo dos Profissionais de Nível Superior da Área da Saúde de Ji- Paraná e Região Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-16"
 ementa: "Divulga Declaração de Propósito dos administradores da Unicred Ji-Paraná - Cooperativa de Economia e Crédito Mútuo dos Profissionais de Nível Superior da Área da Saúde de Ji- Paraná e Região Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021692
 

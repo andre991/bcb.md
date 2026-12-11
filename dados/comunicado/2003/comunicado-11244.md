@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11244"
+id: "bcb:comunicado:11244"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11244"
 titulo: "COMUNICADO N. 011244"
-data_publicacao: "2003-07-22"
+data: "2003-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores comunicação de autoridade judiciária referente ao levantamento de gravame de indisponibilidade de bens de ex- administradores da Cooperativa de Crédito Rural de Macaé Ltda. - CREDI- NORTE (CNPJ 73.634.503/0001-92)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11244"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-22"
 ementa: "Transmite às instituições financeiras e bolsas de valores comunicação de autoridade judiciária referente ao levantamento de gravame de indisponibilidade de bens de ex- administradores da Cooperativa de Crédito Rural de Macaé Ltda. - CREDI- NORTE (CNPJ 73.634.503/0001-92)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11244"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011244
 

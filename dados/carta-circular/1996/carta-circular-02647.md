@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2647"
+id: "bcb:carta-circular:2647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2647"
 titulo: "Carta Circular Nº 2.647"
-data_publicacao: "1996-05-15"
+data: "1996-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera, no COSIF, procedimentos para o registro de valores em garantia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-15"
 ementa: "Altera, no COSIF, procedimentos para o registro de valores em garantia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.647
 

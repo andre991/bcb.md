@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23005"
+id: "bcb:comunicado:23005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23005"
 titulo: "Comunicado Nº 23.005"
-data_publicacao: "2012-10-04"
+data: "2012-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Acción Microfinanças - Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Acción Microfinanças - Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.005
 

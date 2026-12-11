@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5097"
+id: "bcb:resolucao-cmn:5097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5097"
 titulo: "Resolução CMN N° 5.097"
-data_publicacao: "2023-08-24"
+data: "2023-08-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define os critérios de elegibilidade para as operações de financiamento à inovação e à digitalização com recursos do Fundo de Amparo ao Trabalhador (FAT) repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES), mediante remuneração pela Taxa Referencial (TR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-24"
 ementa: "Define os critérios de elegibilidade para as operações de financiamento à inovação e à digitalização com recursos do Fundo de Amparo ao Trabalhador (FAT) repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES), mediante remuneração pela Taxa Referencial (TR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.097
 

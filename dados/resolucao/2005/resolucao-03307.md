@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3307"
+id: "bcb:resolucao:3307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3307"
 titulo: "Resolução Nº 3.307"
-data_publicacao: "2005-08-31"
+data: "2005-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro de títulos e valores mobiliários de propriedade das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil em sistemas de registro e de liquidação financeira de ativos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-31"
 ementa: "Dispõe sobre o registro de títulos e valores mobiliários de propriedade das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil em sistemas de registro e de liquidação financeira de ativos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.307
 

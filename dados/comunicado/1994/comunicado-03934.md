@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3934"
+id: "bcb:comunicado:3934"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3934"
 titulo: "COMUNICADO N. 003934"
-data_publicacao: "1994-05-31"
+data: "1994-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito do redutor \"R\" de que trata o inciso II do art. 3 da Resolucao n. 2.075, de 26.05.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3934"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-31"
 ementa: "Esclarece a respeito do redutor \"R\" de que trata o inciso II do art. 3 da Resolucao n. 2.075, de 26.05.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3934"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003934
 

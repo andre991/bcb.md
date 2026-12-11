@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-186"
+id: "bcb:ato-de-diretor:186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "186"
 titulo: "ATO-DE-DIRETOR N. 000186"
-data_publicacao: "2002-02-07"
+data: "2002-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DAS ESCOLAS TÉCNICAS E AGROTÉCNICAS FEDERAIS DO ESPÍRITO SANTO LTDA. - COOPETFES - Em liquidação extrajudicial - (CNPJ 01.260.250/0001-23), com sede em Vitória (ES)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-07"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DAS ESCOLAS TÉCNICAS E AGROTÉCNICAS FEDERAIS DO ESPÍRITO SANTO LTDA. - COOPETFES - Em liquidação extrajudicial - (CNPJ 01.260.250/0001-23), com sede em Vitória (ES)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000186
 

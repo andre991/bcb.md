@@ -1,15 +1,20 @@
 ---
-id: "circular-1898"
+id: "bcb:circular:1898"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1898"
 titulo: "Circular Nº 1.898"
-data_publicacao: "1991-02-18"
+data: "1991-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "DEFINE A \"DATA DE ANIVERSÁRIO\" DE TÍTULOS E OBRIGAÇÕES PARA EFEITO DO DISPOSTO NO ART. 6º, PARÁGRAFO 1º, DA MEDIDA PROVISÓRIA Nº 294, DE 31.01.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1898"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-18"
 ementa: "DEFINE A \"DATA DE ANIVERSÁRIO\" DE TÍTULOS E OBRIGAÇÕES PARA EFEITO DO DISPOSTO NO ART. 6º, PARÁGRAFO 1º, DA MEDIDA PROVISÓRIA Nº 294, DE 31.01.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1898"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.898
 

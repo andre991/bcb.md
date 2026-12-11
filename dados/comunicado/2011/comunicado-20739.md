@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20739"
+id: "bcb:comunicado:20739"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20739"
 titulo: "COMUNICADO N. 020739"
-data_publicacao: "2011-03-16"
+data: "2011-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Caixa Estadual S.A. - Agência de Fomento/RS (CaixaRS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20739"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Caixa Estadual S.A. - Agência de Fomento/RS (CaixaRS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20739"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020739
 

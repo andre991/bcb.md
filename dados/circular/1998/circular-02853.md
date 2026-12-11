@@ -1,15 +1,20 @@
 ---
-id: "circular-2853"
+id: "bcb:circular:2853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2853"
 titulo: "Circular Nº 2.853"
-data_publicacao: "1998-12-10"
+data: "1998-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os termos da declaração de conformidade prevista no art. 1º da Circular nº 2.803, de 04.02.98."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-10"
 ementa: "Altera os termos da declaração de conformidade prevista no art. 1º da Circular nº 2.803, de 04.02.98."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.853
 

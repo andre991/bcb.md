@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7704"
+id: "bcb:comunicado:7704"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7704"
 titulo: "COMUNICADO N. 007704"
-data_publicacao: "2000-07-19"
+data: "2000-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na CCCS _ Corretora de Cambio, Titulos e Valores Mobiliarios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7704"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-19"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na CCCS _ Corretora de Cambio, Titulos e Valores Mobiliarios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7704"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007704
 

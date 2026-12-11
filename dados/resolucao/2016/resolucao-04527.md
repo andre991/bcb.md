@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4527"
+id: "bcb:resolucao:4527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4527"
 titulo: "Resolução N° 4.527"
-data_publicacao: "2016-09-29"
+data: "2016-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução nº 3.339, de 26 de janeiro de 2006, que disciplina as operações compromissadas envolvendo títulos de renda fixa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-29"
 ementa: "Altera o Regulamento anexo à Resolução nº 3.339, de 26 de janeiro de 2006, que disciplina as operações compromissadas envolvendo títulos de renda fixa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.527
 

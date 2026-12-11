@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5634"
+id: "bcb:comunicado:5634"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5634"
 titulo: "COMUNICADO N. 005634"
-data_publicacao: "1997-05-15"
+data: "1997-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO VEGA S.A. e da VEGA S.A. CCVM, a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens do controlador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5634"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-15"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO VEGA S.A. e da VEGA S.A. CCVM, a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens do controlador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5634"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005634
 

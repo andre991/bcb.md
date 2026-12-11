@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1864"
+id: "bcb:resolucao:1864"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1864"
 titulo: "Resolução Nº 1.864"
-data_publicacao: "1991-09-05"
+data: "1991-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 - DISPÕE SOBRE O FUNCIONAMENTO DE POSTOS BANCÁRIOS DE ARRECADAÇÃO E PAGAMENTOS (PAP) E DE UNIDADES ADMINISTRATIVAS DESMEMBRADAS, DE QUE TRATA A RESOLUÇÃO Nº 1.621, DE 27.07.89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1864"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-05"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 - DISPÕE SOBRE O FUNCIONAMENTO DE POSTOS BANCÁRIOS DE ARRECADAÇÃO E PAGAMENTOS (PAP) E DE UNIDADES ADMINISTRATIVAS DESMEMBRADAS, DE QUE TRATA A RESOLUÇÃO Nº 1.621, DE 27.07.89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1864"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.864
 

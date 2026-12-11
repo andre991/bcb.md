@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8810"
+id: "bcb:comunicado:8810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8810"
 titulo: "COMUNICADO N. 008810"
-data_publicacao: "2001-09-04"
+data: "2001-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao de autorida- de judiciaria referente a levantamento de indisponibilidade de bens de ex- administrador do Banco Lavra S.A. - Em li- quidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-04"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao de autorida- de judiciaria referente a levantamento de indisponibilidade de bens de ex- administrador do Banco Lavra S.A. - Em li- quidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008810
 

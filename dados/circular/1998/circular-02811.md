@@ -1,15 +1,20 @@
 ---
-id: "circular-2811"
+id: "bcb:circular:2811"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2811"
 titulo: "Circular Nº 2.811"
-data_publicacao: "1998-03-18"
+data: "1998-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga normas relativas aos fundos de investimento financeiro e aos fundos de aplicação em quotas de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2811"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-18"
 ementa: "Revoga normas relativas aos fundos de investimento financeiro e aos fundos de aplicação em quotas de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2811"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.811
 

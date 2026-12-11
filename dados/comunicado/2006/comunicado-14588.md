@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14588"
+id: "bcb:comunicado:14588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14588"
 titulo: "COMUNICADO N. 014588"
-data_publicacao: "2006-06-09"
+data: "2006-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Define procedimentos a serem observados nos dias 13 e 22 de junho de 2006 jogos do Brasil na Copa relativamente as operações interbancárias de cambio (Pcam380/383), Mercado Primário e respec- tivos registros no SISBACEN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-09"
 ementa: "Define procedimentos a serem observados nos dias 13 e 22 de junho de 2006 jogos do Brasil na Copa relativamente as operações interbancárias de cambio (Pcam380/383), Mercado Primário e respec- tivos registros no SISBACEN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014588
 

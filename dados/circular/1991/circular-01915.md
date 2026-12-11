@@ -1,15 +1,20 @@
 ---
-id: "circular-1915"
+id: "bcb:circular:1915"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1915"
 titulo: "Circular Nº 1.915"
-data_publicacao: "1991-03-19"
+data: "1991-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DA INCIDÊNCIA DE IOF NAS OPERAÇÕES DE CESSÃO DE CRÉDITO E DE COMPRA E VENDA DE ATIVOS, QUE CONFIGUREM APLICAÇÕES FINANCEIRAS DE RENDA FIXA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1915"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-19"
 ementa: "ESCLARECE ACERCA DA INCIDÊNCIA DE IOF NAS OPERAÇÕES DE CESSÃO DE CRÉDITO E DE COMPRA E VENDA DE ATIVOS, QUE CONFIGUREM APLICAÇÕES FINANCEIRAS DE RENDA FIXA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1915"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.915
 

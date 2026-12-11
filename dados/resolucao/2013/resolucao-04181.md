@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4181"
+id: "bcb:resolucao:4181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4181"
 titulo: "Resolução Nº 4.181"
-data_publicacao: "2013-01-07"
+data: "2013-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Define os encargos financeiros e o bônus de adimplência das operações realizadas com recursos dos Fundos Constitucionais de Financiamento de que trata o art. 1º da Lei nº 10.177, de 12 de janeiro de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-07"
 ementa: "Define os encargos financeiros e o bônus de adimplência das operações realizadas com recursos dos Fundos Constitucionais de Financiamento de que trata o art. 1º da Lei nº 10.177, de 12 de janeiro de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.181
 

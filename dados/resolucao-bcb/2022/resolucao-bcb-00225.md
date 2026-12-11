@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-225"
+id: "bcb:resolucao-bcb:225"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "225"
 titulo: "Resolução BCB N° 225"
-data_publicacao: "2022-04-13"
+data: "2022-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a autorização para o exercício da função de agente fiduciário em emissão de Letra Imobiliária Garantida (LIG), sobre os procedimentos e as informações necessárias para o depósito de LIG e para o registro ou depósito dos ativos integrantes da carteira de ativos e sobre a prestação de informações aos investidores por parte de instituições emissoras de LIG."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=225"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-13"
 ementa: "Dispõe sobre a autorização para o exercício da função de agente fiduciário em emissão de Letra Imobiliária Garantida (LIG), sobre os procedimentos e as informações necessárias para o depósito de LIG e para o registro ou depósito dos ativos integrantes da carteira de ativos e sobre a prestação de informações aos investidores por parte de instituições emissoras de LIG."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=225"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 225
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1200"
+id: "bcb:ato-do-presidente:1200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1200"
 titulo: "ATO-PRESI N. 001200"
-data_publicacao: "2011-09-15"
+data: "2011-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica decretada a liquidação extrajudicial da Marcos Marcelino Administradora de Consórcios S/S Ltda., CNPJ 22.981.286/0001-76, com sede na cidade de Ananindeua (PA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-15"
 ementa: "Art. 1º Fica decretada a liquidação extrajudicial da Marcos Marcelino Administradora de Consórcios S/S Ltda., CNPJ 22.981.286/0001-76, com sede na cidade de Ananindeua (PA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001200
 

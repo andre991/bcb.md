@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3622"
+id: "bcb:resolucao:3622"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3622"
 titulo: "Resolução Nº 3.622"
-data_publicacao: "2008-10-09"
+data: "2008-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as operações de redesconto e de empréstimo de que trata a Medida Provisória nº 442, de 6 de outubro de 2008, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3622"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-09"
 ementa: "Dispõe sobre as operações de redesconto e de empréstimo de que trata a Medida Provisória nº 442, de 6 de outubro de 2008, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3622"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.622
 

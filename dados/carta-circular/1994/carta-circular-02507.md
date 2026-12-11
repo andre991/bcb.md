@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2507"
+id: "bcb:carta-circular:2507"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2507"
 titulo: "Carta Circular Nº 2.507"
-data_publicacao: "1994-11-03"
+data: "1994-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a abertura de cartas de credito, pelos bancos autorizados, em garantia de pagamento de importacoes brasileiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2507"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-03"
 ementa: "Dispoe sobre a abertura de cartas de credito, pelos bancos autorizados, em garantia de pagamento de importacoes brasileiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2507"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.507
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2828"
+id: "bcb:comunicado:2828"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2828"
 titulo: "COMUNICADO N. 002828"
-data_publicacao: "1992-05-11"
+data: "1992-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS EM CRUZADOS NOVOS CONFORME ABAIXO INDICADO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2828"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-11"
 ementa: "DIVULGA O FATOR DIARIO DE REMUNERACAO DOS SALDOS EM CRUZADOS NOVOS CONFORME ABAIXO INDICADO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2828"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002828
 

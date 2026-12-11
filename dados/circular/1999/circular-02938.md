@@ -1,15 +1,20 @@
 ---
-id: "circular-2938"
+id: "bcb:circular:2938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2938"
 titulo: "Circular Nº 2.938"
-data_publicacao: "1999-10-14"
+data: "1999-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o valor mínimo para exigência de identificação de clientes no sistema Central de Risco de Crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-14"
 ementa: "Altera o valor mínimo para exigência de identificação de clientes no sistema Central de Risco de Crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.938
 

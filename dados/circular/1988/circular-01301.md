@@ -1,15 +1,20 @@
 ---
-id: "circular-1301"
+id: "bcb:circular:1301"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1301"
 titulo: "Circular Nº 1.301"
-data_publicacao: "1988-03-17"
+data: "1988-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO AGROINDUSTRIAL - RESOLUCAO 1132, DE 15/05/86 E CIRCULAR 1062, DE 27/08/86 - FIXACAO DE ENCARGOS FINANCEIROS PARA O PERIODO DE 01/03/88 A 31/08/88: A) PROJETOS LOCALIZADOS NAS AREAS DA SUDAM, SUDENE, ESPIRITO SANTO E VALE DO JEQUITINHONHA (MG) 280% AA; B) PROJETOS LOCALIZADOS NAS DEMAIS REGIOES 282% AA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1301"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-03-17"
 ementa: "CREDITO AGROINDUSTRIAL - RESOLUCAO 1132, DE 15/05/86 E CIRCULAR 1062, DE 27/08/86 - FIXACAO DE ENCARGOS FINANCEIROS PARA O PERIODO DE 01/03/88 A 31/08/88: A) PROJETOS LOCALIZADOS NAS AREAS DA SUDAM, SUDENE, ESPIRITO SANTO E VALE DO JEQUITINHONHA (MG) 280% AA; B) PROJETOS LOCALIZADOS NAS DEMAIS REGIOES 282% AA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1301"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.301
 

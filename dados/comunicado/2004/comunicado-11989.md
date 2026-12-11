@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11989"
+id: "bcb:comunicado:11989"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11989"
 titulo: "COMUNICADO N. 011989"
-data_publicacao: "2004-03-23"
+data: "2004-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 20, 21 e 22 de março de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11989"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-23"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 20, 21 e 22 de março de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11989"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011989
 

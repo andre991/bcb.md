@@ -1,15 +1,20 @@
 ---
-id: "circular-132"
+id: "bcb:circular:132"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "132"
 titulo: "Circular Nº 132"
-data_publicacao: "1969-12-30"
+data: "1969-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DO MANUAL DE CREDITO RURAL (MCR) - INCLUSAO DE CAPITULO ESPECIFICO REGULAMENTANDO AS ESTATISTICAS DAS OPERACOES RURAIS - INSTITUICAO DOS SERVICOS DE APURACAO DE DADOS DAS OPERACOES RURAIS, POR MEIO DE INCLUSAO DE MAPA (ANEXO), QUE DEVERA SER ENCAMINHADO TRIMESTRALMENTE, PELA VIA CONSIDERADA MAIS RAPIDA, A SUA GERENCIA DE COORDENACAO DO CREDITO RURAL E INDUSTRIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=132"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-12-30"
 ementa: "ALTERACAO DO MANUAL DE CREDITO RURAL (MCR) - INCLUSAO DE CAPITULO ESPECIFICO REGULAMENTANDO AS ESTATISTICAS DAS OPERACOES RURAIS - INSTITUICAO DOS SERVICOS DE APURACAO DE DADOS DAS OPERACOES RURAIS, POR MEIO DE INCLUSAO DE MAPA (ANEXO), QUE DEVERA SER ENCAMINHADO TRIMESTRALMENTE, PELA VIA CONSIDERADA MAIS RAPIDA, A SUA GERENCIA DE COORDENACAO DO CREDITO RURAL E INDUSTRIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=132"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 132
 

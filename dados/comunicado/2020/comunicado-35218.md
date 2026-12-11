@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35218"
+id: "bcb:comunicado:35218"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35218"
 titulo: "Comunicado N° 35.218"
-data_publicacao: "2020-02-21"
+data: "2020-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Paraná Banco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35218"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-02-21"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Paraná Banco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35218"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.218
 

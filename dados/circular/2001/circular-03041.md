@@ -1,15 +1,20 @@
 ---
-id: "circular-3041"
+id: "bcb:circular:3041"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3041"
 titulo: "Circular Nº 3.041"
-data_publicacao: "2001-06-20"
+data: "2001-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Sistema Especial de Liquidação e de e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3041"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-20"
 ementa: "Altera o Regulamento do Sistema Especial de Liquidação e de e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3041"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.041
 

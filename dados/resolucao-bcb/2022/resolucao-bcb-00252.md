@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-252"
+id: "bcb:resolucao-bcb:252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "252"
 titulo: "Resolução BCB N° 252"
-data_publicacao: "2022-10-24"
+data: "2022-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Define o quadro demonstrativo de Cargos Comissionados Executivos (CCE) e de Funções Comissionadas Executivas (FCE) e a estrutura regimental do Conselho de Controle de Atividades Financeiras (Coaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-24"
 ementa: "Define o quadro demonstrativo de Cargos Comissionados Executivos (CCE) e de Funções Comissionadas Executivas (FCE) e a estrutura regimental do Conselho de Controle de Atividades Financeiras (Coaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 252
 

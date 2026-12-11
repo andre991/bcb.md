@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12970"
+id: "bcb:comunicado:12970"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12970"
 titulo: "COMUNICADO N. 012970"
-data_publicacao: "2005-02-09"
+data: "2005-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12970"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-09"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12970"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012970
 

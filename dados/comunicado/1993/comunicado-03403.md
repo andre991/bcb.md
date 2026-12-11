@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3403"
+id: "bcb:comunicado:3403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3403"
 titulo: "COMUNICADO N. 003403"
-data_publicacao: "1993-07-12"
+data: "1993-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 08 DE JULHO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-12"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 08 DE JULHO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003403
 

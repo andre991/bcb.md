@@ -1,15 +1,20 @@
 ---
-id: "circular-310"
+id: "bcb:circular:310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "310"
 titulo: "Circular Nº 310"
-data_publicacao: "1976-10-20"
+data: "1976-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estende os benefícios da Circular nº 305/1976 aos municípios que indica, e prorroga para 31/12/1976 o prazo para a contratação de créditos especiais, de que trata a referida circular, em seu item 4, alínea \"g\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-10-20"
 ementa: "Estende os benefícios da Circular nº 305/1976 aos municípios que indica, e prorroga para 31/12/1976 o prazo para a contratação de créditos especiais, de que trata a referida circular, em seu item 4, alínea \"g\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 310
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3956"
+id: "bcb:circular:3956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3956"
 titulo: "Circular N° 3.956"
-data_publicacao: "2019-08-01"
+data: "2019-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.598, de 6 de junho de 2012, que institui o boleto de pagamento e suas espécies e dispõe sobre a sua emissão e apresentação e sobre a sistemática de liquidação das transferências de fundos a eles associadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-01"
 ementa: "Altera a Circular nº 3.598, de 6 de junho de 2012, que institui o boleto de pagamento e suas espécies e dispõe sobre a sua emissão e apresentação e sobre a sistemática de liquidação das transferências de fundos a eles associadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.956
 

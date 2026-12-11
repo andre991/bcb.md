@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19188"
+id: "bcb:comunicado:19188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19188"
 titulo: "COMUNICADO N. 019188"
-data_publicacao: "2009-12-16"
+data: "2009-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados de Jaraguá do Sul e Região - Sicoob Cejascred."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados de Jaraguá do Sul e Região - Sicoob Cejascred."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019188
 

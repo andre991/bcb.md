@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-698"
+id: "bcb:instrucao-normativa-bcb:698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "698"
 titulo: "Instrução Normativa BCB N° 698"
-data_publicacao: "2026-01-06"
+data: "2026-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 108, de 19 de maio de 2021, que estabelece procedimentos para a retirada de circulação de cédulas e moedas metálicas nacionais tidas como falsas ou de legitimidade duvidosa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-06"
 ementa: "Altera a Instrução Normativa BCB nº 108, de 19 de maio de 2021, que estabelece procedimentos para a retirada de circulação de cédulas e moedas metálicas nacionais tidas como falsas ou de legitimidade duvidosa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 698
 

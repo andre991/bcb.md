@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19818"
+id: "bcb:comunicado:19818"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19818"
 titulo: "COMUNICADO N. 019818"
-data_publicacao: "2010-06-16"
+data: "2010-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a estrutura administrativa do Departamento de Organização do Sistema Financeiro - Deorf"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19818"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-16"
 ementa: "Divulga a estrutura administrativa do Departamento de Organização do Sistema Financeiro - Deorf"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19818"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019818
 

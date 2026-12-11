@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21475"
+id: "bcb:comunicado:21475"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21475"
 titulo: "COMUNICADO N. 021475"
-data_publicacao: "2011-09-12"
+data: "2011-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Magliano S.A. CCVM."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21475"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Magliano S.A. CCVM."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21475"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021475
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-833"
+id: "bcb:circular:833"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "833"
 titulo: "Circular Nº 833"
-data_publicacao: "1983-12-26"
+data: "1983-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE INCENTIVOS A PRODUCAO DE BORRACHA NATURAL (PROBOR) - CIRCULAR 789, DE 28/06/83 - CONSOLIDACAO DE DIVIDAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=833"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-26"
 ementa: "PROGRAMA DE INCENTIVOS A PRODUCAO DE BORRACHA NATURAL (PROBOR) - CIRCULAR 789, DE 28/06/83 - CONSOLIDACAO DE DIVIDAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=833"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 833
 

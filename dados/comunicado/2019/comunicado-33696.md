@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33696"
+id: "bcb:comunicado:33696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33696"
 titulo: "Comunicado N° 33.696"
-data_publicacao: "2019-06-11"
+data: "2019-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito de que trata o Requerimento de Criação de CPI nº 1, de 2019, da Câmara do Deputados (CPI - Rompimento da Barragem de Brumadinho)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-11"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito de que trata o Requerimento de Criação de CPI nº 1, de 2019, da Câmara do Deputados (CPI - Rompimento da Barragem de Brumadinho)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.696
 

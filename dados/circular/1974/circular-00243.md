@@ -1,15 +1,20 @@
 ---
-id: "circular-243"
+id: "bcb:circular:243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "243"
 titulo: "Circular Nº 243"
-data_publicacao: "1974-12-31"
+data: "1974-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre a concessão de crédito rural em terras compreendidas na Amazônia Legal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-12-31"
 ementa: "Baixa normas sobre a concessão de crédito rural em terras compreendidas na Amazônia Legal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 243
 

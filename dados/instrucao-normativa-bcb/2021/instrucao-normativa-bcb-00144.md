@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-144"
+id: "bcb:instrucao-normativa-bcb:144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "144"
 titulo: "Instrução Normativa BCB N° 144"
-data_publicacao: "2021-08-20"
+data: "2021-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos, horários e procedimentos operacionais previstos no Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-20"
 ementa: "Estabelece prazos, horários e procedimentos operacionais previstos no Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 144
 

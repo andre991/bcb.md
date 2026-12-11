@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1210"
+id: "bcb:ato-do-presidente:1210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1210"
 titulo: "ATO-PRESI N. 001210"
-data_publicacao: "2011-12-02"
+data: "2011-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica decretada a liquidação extrajudicial da Rótula S.A. Crédito, Financiamento e Investimentos (CNPJ 03.456.984/0001-08), com sede em Leopoldina (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-02"
 ementa: "Art. 1º Fica decretada a liquidação extrajudicial da Rótula S.A. Crédito, Financiamento e Investimentos (CNPJ 03.456.984/0001-08), com sede em Leopoldina (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001210
 

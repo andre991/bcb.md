@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12008"
+id: "bcb:comunicado:12008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12008"
 titulo: "COMUNICADO N. 012008"
-data_publicacao: "2004-03-30"
+data: "2004-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 27, 28 e 29 de março de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-30"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 27, 28 e 29 de março de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012008
 

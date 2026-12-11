@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44937"
+id: "bcb:comunicado:44937"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44937"
 titulo: "Comunicado N° 44.937"
-data_publicacao: "2026-03-20"
+data: "2026-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44937"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-20"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44937"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.937
 

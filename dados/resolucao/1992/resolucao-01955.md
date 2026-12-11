@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1955"
+id: "bcb:resolucao:1955"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1955"
 titulo: "Resolução Nº 1.955"
-data_publicacao: "1992-08-07"
+data: "1992-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA DISPOSITIVOS DO REGULAMENTO DO PROAGRO REFERENTES ÀS ALÍQUOTAS DO ADICIONAL E AO VALOR DE ENQUADRAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1955"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-07"
 ementa: "ALTERA DISPOSITIVOS DO REGULAMENTO DO PROAGRO REFERENTES ÀS ALÍQUOTAS DO ADICIONAL E AO VALOR DE ENQUADRAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1955"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.955
 

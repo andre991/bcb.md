@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2238"
+id: "bcb:comunicado:2238"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2238"
 titulo: "COMUNICADO N. 002238"
-data_publicacao: "1990-11-30"
+data: "1990-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A IMPLANTACAO DE NOVA FACILI- DADE DE ACESSO, POR USUARIOS DE LINHAS COMUTADAS, AO SISTEMA DE INFORMACOES BANCO CENTRAL - SISBACEN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2238"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-30"
 ementa: "COMUNICA A IMPLANTACAO DE NOVA FACILI- DADE DE ACESSO, POR USUARIOS DE LINHAS COMUTADAS, AO SISTEMA DE INFORMACOES BANCO CENTRAL - SISBACEN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2238"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002238
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27518"
+id: "bcb:comunicado:27518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27518"
 titulo: "Comunicado Nº 27.518"
-data_publicacao: "2015-03-24"
+data: "2015-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Rural da Alta Paulista, Sicoob Cocrealpa, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-24"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Rural da Alta Paulista, Sicoob Cocrealpa, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.518
 

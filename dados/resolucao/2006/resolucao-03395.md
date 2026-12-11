@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3395"
+id: "bcb:resolucao:3395"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3395"
 titulo: "Resolução Nº 3.395"
-data_publicacao: "2006-08-18"
+data: "2006-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de bônus de adimplência para os agricultores familiares do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) em financiamento de custeio de algodão, arroz, feijão, mandioca, milho, soja e da atividade leiteira, com vencimento em 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3395"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-18"
 ementa: "Dispõe sobre concessão de bônus de adimplência para os agricultores familiares do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) em financiamento de custeio de algodão, arroz, feijão, mandioca, milho, soja e da atividade leiteira, com vencimento em 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3395"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.395
 

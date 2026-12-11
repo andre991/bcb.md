@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-492"
+id: "bcb:carta-circular:492"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "492"
 titulo: "Carta Circular Nº 492"
-data_publicacao: "1980-09-04"
+data: "1980-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE COBRANCA DE ENCARGOS FINANCEIROS, NAS LINHAS DE CREDITO CONDUZIDAS PELO DESPE, SOBRE VALORES RECOLHIDOS PELOS AGENTES FINANCEIROS COMO DEVOLUCAO DE PARCELAS DE REFINANCIAMENTO, IMPUGNADAS POR IRREGULARIDADES OPERACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=492"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-09-04"
 ementa: "DISPOE SOBRE COBRANCA DE ENCARGOS FINANCEIROS, NAS LINHAS DE CREDITO CONDUZIDAS PELO DESPE, SOBRE VALORES RECOLHIDOS PELOS AGENTES FINANCEIROS COMO DEVOLUCAO DE PARCELAS DE REFINANCIAMENTO, IMPUGNADAS POR IRREGULARIDADES OPERACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=492"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 492
 

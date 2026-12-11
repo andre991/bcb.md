@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3292"
+id: "bcb:resolucao:3292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3292"
 titulo: "Resolução Nº 3.292"
-data_publicacao: "2005-06-23"
+data: "2005-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o terceiro trimestre de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-23"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o terceiro trimestre de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.292
 

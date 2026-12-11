@@ -1,15 +1,20 @@
 ---
-id: "circular-3114"
+id: "bcb:circular:3114"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3114"
 titulo: "Circular Nº 3.114"
-data_publicacao: "2002-04-18"
+data: "2002-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento sobre o Convênio de Pagamentos e Créditos Recíprocos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3114"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-18"
 ementa: "Altera o Regulamento sobre o Convênio de Pagamentos e Créditos Recíprocos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3114"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.114
 

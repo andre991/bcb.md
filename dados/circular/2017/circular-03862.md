@@ -1,15 +1,20 @@
 ---
-id: "circular-3862"
+id: "bcb:circular:3862"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3862"
 titulo: "Circular N° 3.862"
-data_publicacao: "2017-12-07"
+data: "2017-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco na forma simplificada (RWAS5) referente às exposições ao risco de crédito sujeitas à apuração do requerimento de capital mediante abordagem padronizada simplificada (RWARCSimp), de que trata a Resolução nº 4.606, de 19 de outubro de 2017."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3862"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-07"
 ementa: "Estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco na forma simplificada (RWAS5) referente às exposições ao risco de crédito sujeitas à apuração do requerimento de capital mediante abordagem padronizada simplificada (RWARCSimp), de que trata a Resolução nº 4.606, de 19 de outubro de 2017."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3862"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.862
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37373"
+id: "bcb:comunicado:37373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37373"
 titulo: "Comunicado N° 37.373"
-data_publicacao: "2021-07-07"
+data: "2021-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização no arquivo Definições detalhadas das mensagens do Catálogo de Mensagens do SPI, na versão 5.02 do Catálogo de Serviços do SFN, e os procedimentos para a implantação nos ambientes de homologação e de produção do Sistema de Pagamentos Instantâneos (SPI)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-07"
 ementa: "Comunica atualização no arquivo Definições detalhadas das mensagens do Catálogo de Mensagens do SPI, na versão 5.02 do Catálogo de Serviços do SFN, e os procedimentos para a implantação nos ambientes de homologação e de produção do Sistema de Pagamentos Instantâneos (SPI)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.373
 

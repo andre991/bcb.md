@@ -1,15 +1,20 @@
 ---
-id: "circular-3231"
+id: "bcb:circular:3231"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3231"
 titulo: "Circular Nº 3.231"
-data_publicacao: "2004-04-02"
+data: "2004-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o novo Regulamento de Câmbio de Importação, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3231"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-02"
 ementa: "Divulga o novo Regulamento de Câmbio de Importação, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3231"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.231
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-591"
+id: "bcb:circular:591"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "591"
 titulo: "Circular Nº 591"
-data_publicacao: "1980-12-22"
+data: "1980-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO - EXPANSAO DE 50% NAS OPERACOES, PARA O EXERCICIO DE 1981 - REVOGACAO DA RESOLUCAO 605, DE 02/04/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=591"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-22"
 ementa: "BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO - EXPANSAO DE 50% NAS OPERACOES, PARA O EXERCICIO DE 1981 - REVOGACAO DA RESOLUCAO 605, DE 02/04/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=591"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 591
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1225"
+id: "bcb:circular:1225"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1225"
 titulo: "Circular Nº 1.225"
-data_publicacao: "1987-09-09"
+data: "1987-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - FINANCIAMENTO ATRAVES DO PLANO DE EQUIVALENCIA SALARIAL POR CATEGORIA PROFISSIONAL. REAJUSTE DAS PRESTACOES. ESCLARECIMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1225"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-09"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - FINANCIAMENTO ATRAVES DO PLANO DE EQUIVALENCIA SALARIAL POR CATEGORIA PROFISSIONAL. REAJUSTE DAS PRESTACOES. ESCLARECIMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1225"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.225
 

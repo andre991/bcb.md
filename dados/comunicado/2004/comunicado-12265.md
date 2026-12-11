@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12265"
+id: "bcb:comunicado:12265"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12265"
 titulo: "COMUNICADO N. 012265"
-data_publicacao: "2004-06-18"
+data: "2004-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração em administradora de consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12265"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-18"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração em administradora de consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12265"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012265
 

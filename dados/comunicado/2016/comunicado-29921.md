@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29921"
+id: "bcb:comunicado:29921"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29921"
 titulo: "Comunicado N° 29.921"
-data_publicacao: "2016-09-09"
+data: "2016-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07 e 08 de setembro de 2016"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29921"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-09"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07 e 08 de setembro de 2016"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29921"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.921
 

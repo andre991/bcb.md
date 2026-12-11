@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27437"
+id: "bcb:comunicado:27437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27437"
 titulo: "Comunicado Nº 27.437"
-data_publicacao: "2015-03-13"
+data: "2015-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-13"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.437
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3791"
+id: "bcb:circular:3791"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3791"
 titulo: "Circular N° 3.791"
-data_publicacao: "2016-05-20"
+data: "2016-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento da Custódia de Numerário do Banco Central do Brasil, anexo à Circular nº 3.298, de 1º de novembro de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3791"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-20"
 ementa: "Altera o Regulamento da Custódia de Numerário do Banco Central do Brasil, anexo à Circular nº 3.298, de 1º de novembro de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3791"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.791
 

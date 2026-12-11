@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5470"
+id: "bcb:comunicado:5470"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5470"
 titulo: "COMUNICADO N. 005470"
-data_publicacao: "1997-01-24"
+data: "1997-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica prorrogacao do horario limite para constituicao do deposito volunta- rio com recursos dos Fundos de Investi- mento Financeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5470"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-24"
 ementa: "Comunica prorrogacao do horario limite para constituicao do deposito volunta- rio com recursos dos Fundos de Investi- mento Financeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5470"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005470
 

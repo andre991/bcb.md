@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12720"
+id: "bcb:comunicado:12720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12720"
 titulo: "COMUNICADO N. 012720"
-data_publicacao: "2004-12-02"
+data: "2004-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-02"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012720
 

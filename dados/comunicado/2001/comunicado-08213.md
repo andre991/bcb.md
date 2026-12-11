@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8213"
+id: "bcb:comunicado:8213"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8213"
 titulo: "COMUNICADO N. 008213"
-data_publicacao: "2001-02-15"
+data: "2001-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realizacao de operacao junto as instituicoes credenciadas a operar com o DEMAB."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8213"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-15"
 ementa: "Divulga a realizacao de operacao junto as instituicoes credenciadas a operar com o DEMAB."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8213"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008213
 

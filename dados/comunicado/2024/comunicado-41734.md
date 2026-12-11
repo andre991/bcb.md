@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41734"
+id: "bcb:comunicado:41734"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41734"
 titulo: "Comunicado N° 41.734"
-data_publicacao: "2024-06-12"
+data: "2024-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a intenção da Redecard Instituição de Pagamento S.A., inscrita no CNPJ/MF sob o nº 01.425.787/0001-04, de cancelar a autorização para funcionamento do sistema de liquidação “Sistema de Liquidação Doméstica”."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41734"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-12"
 ementa: "Divulga a intenção da Redecard Instituição de Pagamento S.A., inscrita no CNPJ/MF sob o nº 01.425.787/0001-04, de cancelar a autorização para funcionamento do sistema de liquidação “Sistema de Liquidação Doméstica”."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41734"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.734
 

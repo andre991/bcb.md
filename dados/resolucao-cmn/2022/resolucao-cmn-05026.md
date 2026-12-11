@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5026"
+id: "bcb:resolucao-cmn:5026"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5026"
 titulo: "Resolução CMN N° 5.026"
-data_publicacao: "2022-06-29"
+data: "2022-06-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define os encargos financeiros para financiamentos com recursos dos Fundos Constitucionais de Financiamento, de que trata a Seção 8 do Capítulo 7 (Encargos Financeiros e Limites de Crédito), e ajusta normas da Seção 4-A (Metodologia de cálculo das Taxas de Juros Rurais dos Fundos Constitucionais de Financiamento – TRFC) do Capítulo 2 (Condições Básicas) do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5026"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-29"
 ementa: "Define os encargos financeiros para financiamentos com recursos dos Fundos Constitucionais de Financiamento, de que trata a Seção 8 do Capítulo 7 (Encargos Financeiros e Limites de Crédito), e ajusta normas da Seção 4-A (Metodologia de cálculo das Taxas de Juros Rurais dos Fundos Constitucionais de Financiamento – TRFC) do Capítulo 2 (Condições Básicas) do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5026"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.026
 

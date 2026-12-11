@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22304"
+id: "bcb:comunicado:22304"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22304"
 titulo: "Comunicado Nº 22.304"
-data_publicacao: "2012-04-13"
+data: "2012-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da Araguaia Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22304"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-13"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da Araguaia Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22304"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.304
 

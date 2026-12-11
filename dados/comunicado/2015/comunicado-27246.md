@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27246"
+id: "bcb:comunicado:27246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27246"
 titulo: "Comunicado Nº 27.246"
-data_publicacao: "2015-02-12"
+data: "2015-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Regional de Desenvolvimento do Extremo Sul, BRDE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Regional de Desenvolvimento do Extremo Sul, BRDE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.246
 

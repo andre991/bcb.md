@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-207"
+id: "bcb:ato-de-diretor:207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "207"
 titulo: "ATO-DE-DIRETOR N. 000207"
-data_publicacao: "2002-06-28"
+data: "2002-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa UNIÃO DOS REVENDEDORES ADMINISTRADORA DE CONSÓRCIO LTDA. - Em liquidação extrajudicial - (CNPJ 42.178.194/0001-60), com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-28"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa UNIÃO DOS REVENDEDORES ADMINISTRADORA DE CONSÓRCIO LTDA. - Em liquidação extrajudicial - (CNPJ 42.178.194/0001-60), com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000207
 

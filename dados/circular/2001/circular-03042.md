@@ -1,15 +1,20 @@
 ---
-id: "circular-3042"
+id: "bcb:circular:3042"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3042"
 titulo: "Circular Nº 3.042"
-data_publicacao: "2001-06-21"
+data: "2001-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a taxa anual de emissão dos CDBs/RDBs que servem para o cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR) e altera o horário limite para prestação de informações acerca de taxas e valores desses títulos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3042"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-21"
 ementa: "Dispõe sobre a taxa anual de emissão dos CDBs/RDBs que servem para o cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR) e altera o horário limite para prestação de informações acerca de taxas e valores desses títulos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3042"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.042
 

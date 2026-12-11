@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2690"
+id: "bcb:carta-circular:2690"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2690"
 titulo: "Carta Circular Nº 2.690"
-data_publicacao: "1996-10-17"
+data: "1996-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga inclusoes de codigos no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2690"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-17"
 ementa: "Divulga inclusoes de codigos no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2690"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.690
 

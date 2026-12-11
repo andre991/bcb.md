@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3661"
+id: "bcb:resolucao:3661"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3661"
 titulo: "Resolução Nº 3.661"
-data_publicacao: "2008-12-17"
+data: "2008-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução n° 3.568, de 2008, que dispõe sobre o mercado de câmbio, e o Regulamento anexo à Resolução nº 3.040, de 2002, que dispõe sobre os requisitos e procedimentos para a constituição, a autorização para funcionamento, a transferência de controle societário e a reorganização societária, bem como para o cancelamento da autorização para funcionamento das instituições que especifica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3661"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-17"
 ementa: "Altera a Resolução n° 3.568, de 2008, que dispõe sobre o mercado de câmbio, e o Regulamento anexo à Resolução nº 3.040, de 2002, que dispõe sobre os requisitos e procedimentos para a constituição, a autorização para funcionamento, a transferência de controle societário e a reorganização societária, bem como para o cancelamento da autorização para funcionamento das instituições que especifica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3661"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.661
 

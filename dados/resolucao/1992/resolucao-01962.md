@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1962"
+id: "bcb:resolucao:1962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1962"
 titulo: "Resolução Nº 1.962"
-data_publicacao: "1992-08-27"
+data: "1992-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA E CONSOLIDA NORMAS SOBRE CESSÕES DE CRÉDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-27"
 ementa: "ALTERA E CONSOLIDA NORMAS SOBRE CESSÕES DE CRÉDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.962
 

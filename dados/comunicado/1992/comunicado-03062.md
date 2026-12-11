@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3062"
+id: "bcb:comunicado:3062"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3062"
 titulo: "COMUNICADO N. 003062"
-data_publicacao: "1992-10-30"
+data: "1992-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 03 E 04 DE NO- VEMBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3062"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-30"
 ementa: "FIXA A TRD PARA OS DIAS 03 E 04 DE NO- VEMBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3062"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003062
 

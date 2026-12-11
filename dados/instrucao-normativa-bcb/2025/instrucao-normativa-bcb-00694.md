@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-694"
+id: "bcb:instrucao-normativa-bcb:694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "694"
 titulo: "Instrução Normativa BCB N° 694"
-data_publicacao: "2025-12-23"
+data: "2025-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de preenchimento e o Leiaute do documento de código 2030 - Documento de Risco Social, Ambiental e Climático (DRSAC), de que trata a Instrução Normativa BCB nº 222, de 28 de dezembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-23"
 ementa: "Altera as Instruções de preenchimento e o Leiaute do documento de código 2030 - Documento de Risco Social, Ambiental e Climático (DRSAC), de que trata a Instrução Normativa BCB nº 222, de 28 de dezembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 694
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1246"
+id: "bcb:circular:1246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1246"
 titulo: "Circular Nº 1.246"
-data_publicacao: "1987-10-29"
+data: "1987-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - PRAZOS MAXIMOS DE FINANCIAMENTO - AMPLIACAO PARA 9 MESES DOS PRAZOS DE QUE TRATA AS ALINEAS \"A\" E \"B\" DO ITEM I DA RESOLUCAO 1094, DE 20/02/86, COM REDACAO QUE LHE FOI DADA PELO ITEM IV DA RESOLUCAO 1397, DE 22/09/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-29"
 ementa: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - PRAZOS MAXIMOS DE FINANCIAMENTO - AMPLIACAO PARA 9 MESES DOS PRAZOS DE QUE TRATA AS ALINEAS \"A\" E \"B\" DO ITEM I DA RESOLUCAO 1094, DE 20/02/86, COM REDACAO QUE LHE FOI DADA PELO ITEM IV DA RESOLUCAO 1397, DE 22/09/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.246
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-236"
+id: "bcb:resolucao:236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "236"
 titulo: "Resolução Nº 236"
-data_publicacao: "1972-10-19"
+data: "1972-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA MONETARIA - RETENCAO DE PARTE DOS CRUZEIROS GERADOS PELAS OPERACOES DE EMPRESTIMOS EXTERNOS. PROPOSTA DE RECOLHER, AO BANCO CENTRAL, DEPOSITO DE 25% SOBRE AS CONTRATACOES DE EMPRESTIMOS, EM MOEDA, DO EXTERIOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-10-19"
 ementa: "POLITICA MONETARIA - RETENCAO DE PARTE DOS CRUZEIROS GERADOS PELAS OPERACOES DE EMPRESTIMOS EXTERNOS. PROPOSTA DE RECOLHER, AO BANCO CENTRAL, DEPOSITO DE 25% SOBRE AS CONTRATACOES DE EMPRESTIMOS, EM MOEDA, DO EXTERIOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 236
 

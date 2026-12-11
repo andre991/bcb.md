@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14551"
+id: "bcb:comunicado:14551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14551"
 titulo: "COMUNICADO N. 014551"
-data_publicacao: "2006-05-31"
+data: "2006-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 30 de maio de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-31"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 30 de maio de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014551
 

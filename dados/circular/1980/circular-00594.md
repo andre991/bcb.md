@@ -1,15 +1,20 @@
 ---
-id: "circular-594"
+id: "bcb:circular:594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "594"
 titulo: "Circular Nº 594"
-data_publicacao: "1980-12-26"
+data: "1980-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que o pagamento de despesas com a realização de perícias, serviços topográficos e outros, necessários à aferição de perdas em atividade agropecuária será efetuado pelo agente do programa de acordo com a remuneração que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-26"
 ementa: "Comunica que o pagamento de despesas com a realização de perícias, serviços topográficos e outros, necessários à aferição de perdas em atividade agropecuária será efetuado pelo agente do programa de acordo com a remuneração que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 594
 

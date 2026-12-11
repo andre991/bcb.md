@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-617"
+id: "bcb:instrucao-normativa-bcb:617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "617"
 titulo: "Instrução Normativa BCB N° 617"
-data_publicacao: "2025-05-06"
+data: "2025-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 85, de 10 de março de 2021, que estabelece os procedimentos para a remessa das informações relativas às apurações de limites e padrões regulamentares de que trata o art. 3º da Resolução BCB nº 69, de 10 de fevereiro de 2021 e altera o leiaute e as Instruções de preenchimento do documento de código 2062 - Demonstrativo de Limites Operacionais Individuais (DLI), de que trata a Instrução Normativa BCB nº 85, de 10 de março de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-06"
 ementa: "Altera a Instrução Normativa BCB nº 85, de 10 de março de 2021, que estabelece os procedimentos para a remessa das informações relativas às apurações de limites e padrões regulamentares de que trata o art. 3º da Resolução BCB nº 69, de 10 de fevereiro de 2021 e altera o leiaute e as Instruções de preenchimento do documento de código 2062 - Demonstrativo de Limites Operacionais Individuais (DLI), de que trata a Instrução Normativa BCB nº 85, de 10 de março de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 617
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2087"
+id: "bcb:resolucao:2087"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2087"
 titulo: "Resolução Nº 2.087"
-data_publicacao: "1994-06-30"
+data: "1994-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa a taxa de câmbio a ser praticada pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2087"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-30"
 ementa: "Fixa a taxa de câmbio a ser praticada pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2087"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.087
 

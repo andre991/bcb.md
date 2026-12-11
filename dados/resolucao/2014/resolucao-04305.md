@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4305"
+id: "bcb:resolucao:4305"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4305"
 titulo: "Resolução Nº 4.305"
-data_publicacao: "2014-01-30"
+data: "2014-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.050, de 26 de janeiro de 2012, que dispõe sobre o cumprimento do direcionamento de depósitos à vista captados pelas instituições financeiras de que trata a Resolução nº 4.000, de 25 de agosto de 2011, com operações de crédito para aquisição de bens e serviços de tecnologia assistiva destinados a pessoas com deficiência."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4305"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-30"
 ementa: "Altera a Resolução nº 4.050, de 26 de janeiro de 2012, que dispõe sobre o cumprimento do direcionamento de depósitos à vista captados pelas instituições financeiras de que trata a Resolução nº 4.000, de 25 de agosto de 2011, com operações de crédito para aquisição de bens e serviços de tecnologia assistiva destinados a pessoas com deficiência."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4305"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.305
 

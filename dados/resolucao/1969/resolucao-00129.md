@@ -1,15 +1,20 @@
 ---
-id: "resolucao-129"
+id: "bcb:resolucao:129"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "129"
 titulo: "Resolução Nº 129"
-data_publicacao: "1969-11-13"
+data: "1969-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "AMPLIACAO DA MARGEM DE FINANCIAMENTO A ATIVIDADE PECUARIA E MODIFICACAO DE CRITERIOS PARA CALCULO DE RECURSOS PARA COMERCIALIZACAO - ALTERACAO DA RESOLUCAO 97, DE 20/08/97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=129"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-11-13"
 ementa: "AMPLIACAO DA MARGEM DE FINANCIAMENTO A ATIVIDADE PECUARIA E MODIFICACAO DE CRITERIOS PARA CALCULO DE RECURSOS PARA COMERCIALIZACAO - ALTERACAO DA RESOLUCAO 97, DE 20/08/97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=129"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 129
 

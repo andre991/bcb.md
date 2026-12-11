@@ -1,15 +1,20 @@
 ---
-id: "circular-2751"
+id: "bcb:circular:2751"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2751"
 titulo: "Circular Nº 2.751"
-data_publicacao: "1997-04-09"
+data: "1997-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a comprovação da aplicação de créditos obtidos no exterior no financiamento de exportações brasileiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2751"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-09"
 ementa: "Dispõe sobre a comprovação da aplicação de créditos obtidos no exterior no financiamento de exportações brasileiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2751"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.751
 

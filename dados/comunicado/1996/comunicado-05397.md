@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5397"
+id: "bcb:comunicado:5397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5397"
 titulo: "COMUNICADO N. 005397"
-data_publicacao: "1996-11-29"
+data: "1996-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a designacao de substituto de Liquidante, por motivo de ferias."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-29"
 ementa: "Comunica a designacao de substituto de Liquidante, por motivo de ferias."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005397
 

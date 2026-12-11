@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2930"
+id: "bcb:carta-circular:2930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2930"
 titulo: "Carta Circular Nº 2.930"
-data_publicacao: "2000-08-04"
+data: "2000-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui título e subtítulo contábeis na apuração do saldo de moeda escritural e de depósitos a prazo, informados por meio da transação PESP500."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-04"
 ementa: "Inclui título e subtítulo contábeis na apuração do saldo de moeda escritural e de depósitos a prazo, informados por meio da transação PESP500."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.930
 

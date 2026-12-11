@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-317"
+id: "bcb:resolucao-bcb:317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "317"
 titulo: "Resolução BCB N° 317"
-data_publicacao: "2023-04-27"
+data: "2023-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa os prazos máximos para a decisão administrativa dos pedidos de atos públicos de liberação da atividade econômica requeridos ao Banco Central do Brasil e classifica os níveis de risco relacionados à referida liberação, nos termos do disposto no Decreto nº 10.178, de 18 de dezembro de 2019, que regulamenta a Lei nº 13.874, de 20 de setembro de 2019, e revoga as Portarias ns. 108.302, de 17 de setembro de 2020, e 110.741, de 24 de junho de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-27"
 ementa: "Fixa os prazos máximos para a decisão administrativa dos pedidos de atos públicos de liberação da atividade econômica requeridos ao Banco Central do Brasil e classifica os níveis de risco relacionados à referida liberação, nos termos do disposto no Decreto nº 10.178, de 18 de dezembro de 2019, que regulamenta a Lei nº 13.874, de 20 de setembro de 2019, e revoga as Portarias ns. 108.302, de 17 de setembro de 2020, e 110.741, de 24 de junho de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 317
 

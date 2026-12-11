@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33847"
+id: "bcb:comunicado:33847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33847"
 titulo: "Comunicado N° 33.847"
-data_publicacao: "2019-07-11"
+data: "2019-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a relação dos componentes organizacionais do Departamento de Organização do Sistema Financeiro (Deorf) aos quais devem ser apresentados os documentos e as informações necessários à instrução de pleitos relativos às autorizações que especifica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-11"
 ementa: "Divulga a relação dos componentes organizacionais do Departamento de Organização do Sistema Financeiro (Deorf) aos quais devem ser apresentados os documentos e as informações necessários à instrução de pleitos relativos às autorizações que especifica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.847
 

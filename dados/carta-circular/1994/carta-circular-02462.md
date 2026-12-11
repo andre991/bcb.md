@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2462"
+id: "bcb:carta-circular:2462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2462"
 titulo: "Carta Circular Nº 2.462"
-data_publicacao: "1994-05-27"
+data: "1994-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os valores de remuneracao ao Banco do Brasil S.A. pelos servicos de acolhimento e processamento de documentos no Sistema \"Caixa Unica\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-27"
 ementa: "Altera os valores de remuneracao ao Banco do Brasil S.A. pelos servicos de acolhimento e processamento de documentos no Sistema \"Caixa Unica\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.462
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-279"
+id: "bcb:resolucao:279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "279"
 titulo: "Resolução Nº 279"
-data_publicacao: "1974-02-07"
+data: "1974-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "SUSPENDE, A PARTIR DE 08/02/74, O DEPOSITO DE 40% SOBRE O CONTRAVALOR EM CRUZEIROS, RESULTANTE DA NEGOCIACAO DASDIVISAS PROVENIENTES DE EMPRESTIMOS EXTERNOS EM MOEDA, PREVISTO NA RESOLUCAO 265, DE 31/08/73."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-02-07"
 ementa: "SUSPENDE, A PARTIR DE 08/02/74, O DEPOSITO DE 40% SOBRE O CONTRAVALOR EM CRUZEIROS, RESULTANTE DA NEGOCIACAO DASDIVISAS PROVENIENTES DE EMPRESTIMOS EXTERNOS EM MOEDA, PREVISTO NA RESOLUCAO 265, DE 31/08/73."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 279
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15560"
+id: "bcb:comunicado:15560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15560"
 titulo: "COMUNICADO N. 015560"
-data_publicacao: "2007-04-09"
+data: "2007-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa ,de Poupança e Crédito dos Pequenos Empresários, Microempresários e Microempreendedores da Região de Maringá - Sicoob Metropolitano"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa ,de Poupança e Crédito dos Pequenos Empresários, Microempresários e Microempreendedores da Região de Maringá - Sicoob Metropolitano"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015560
 

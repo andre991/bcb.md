@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4491"
+id: "bcb:resolucao:4491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4491"
 titulo: "Resolução N° 4.491"
-data_publicacao: "2016-05-31"
+data: "2016-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.455, de 17 de dezembro de 2015, que dispõe sobre procedimentos contábeis relativos ao reconhecimento dos efeitos das variações cambiais na conversão de demonstrações financeiras de dependência e de entidade coligada ou controlada no exterior e às operações de hedge de variação cambial de dependências ou de investimentos em coligada ou controlada no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-31"
 ementa: "Altera a Resolução nº 4.455, de 17 de dezembro de 2015, que dispõe sobre procedimentos contábeis relativos ao reconhecimento dos efeitos das variações cambiais na conversão de demonstrações financeiras de dependência e de entidade coligada ou controlada no exterior e às operações de hedge de variação cambial de dependências ou de investimentos em coligada ou controlada no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.491
 

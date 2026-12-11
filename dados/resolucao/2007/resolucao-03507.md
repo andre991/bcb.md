@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3507"
+id: "bcb:resolucao:3507"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3507"
 titulo: "Resolução Nº 3.507"
-data_publicacao: "2007-11-01"
+data: "2007-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre linha de crédito especial denominada Financiamento de Recebíveis do Agronegócio (FRA), destinada a financiar a liquidação de dívidas de produtores rurais ou de suas cooperativas com fornecedores de insumos agropecuários e revoga a Resolução nº 3.457, de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3507"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-01"
 ementa: "Dispõe sobre linha de crédito especial denominada Financiamento de Recebíveis do Agronegócio (FRA), destinada a financiar a liquidação de dívidas de produtores rurais ou de suas cooperativas com fornecedores de insumos agropecuários e revoga a Resolução nº 3.457, de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3507"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.507
 

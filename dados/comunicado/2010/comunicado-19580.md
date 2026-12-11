@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19580"
+id: "bcb:comunicado:19580"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19580"
 titulo: "COMUNICADO N. 019580"
-data_publicacao: "2010-04-13"
+data: "2010-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco PSA Finance Brasil S/A e no PSA Finance Arrendamento Mercantil S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19580"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco PSA Finance Brasil S/A e no PSA Finance Arrendamento Mercantil S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19580"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019580
 

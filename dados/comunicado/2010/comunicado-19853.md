@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19853"
+id: "bcb:comunicado:19853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19853"
 titulo: "COMUNICADO N. 019853"
-data_publicacao: "2010-06-24"
+data: "2010-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-24"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019853
 

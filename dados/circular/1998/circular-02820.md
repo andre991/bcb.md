@@ -1,15 +1,20 @@
 ---
-id: "circular-2820"
+id: "bcb:circular:2820"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2820"
 titulo: "Circular Nº 2.820"
-data_publicacao: "1998-05-27"
+data: "1998-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a alíquota do recolhimento compulsório/encaixe obrigatório sobre as operações de que trata a Circular nº 2.511, de 02.12.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2820"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-27"
 ementa: "Altera a alíquota do recolhimento compulsório/encaixe obrigatório sobre as operações de que trata a Circular nº 2.511, de 02.12.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2820"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.820
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36031"
+id: "bcb:comunicado:36031"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36031"
 titulo: "Comunicado N° 36.031"
-data_publicacao: "2020-08-12"
+data: "2020-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 11 de agosto de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36031"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-12"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 11 de agosto de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36031"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.031
 

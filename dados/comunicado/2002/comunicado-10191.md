@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10191"
+id: "bcb:comunicado:10191"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10191"
 titulo: "COMUNICADO N. 010191"
-data_publicacao: "2002-10-03"
+data: "2002-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RESULTADO DO LEILÃO DE VENDA DE MOEDA ESTRANGEIRA NO MER- CADO INTERBANCÁRIO DE CÂMBIO, VIN- CULADO À CONCESSÃO DE ADIANTAMENTOS SOBRE CONTRATOS DE CÂMBIO DE EXPOR- TAÇÃO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10191"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-03"
 ementa: "DIVULGA RESULTADO DO LEILÃO DE VENDA DE MOEDA ESTRANGEIRA NO MER- CADO INTERBANCÁRIO DE CÂMBIO, VIN- CULADO À CONCESSÃO DE ADIANTAMENTOS SOBRE CONTRATOS DE CÂMBIO DE EXPOR- TAÇÃO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10191"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010191
 

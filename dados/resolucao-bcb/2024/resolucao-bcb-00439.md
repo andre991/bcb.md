@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-439"
+id: "bcb:resolucao-bcb:439"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "439"
 titulo: "Resolução BCB N° 439"
-data_publicacao: "2024-11-28"
+data: "2024-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Acresce dispositivo ao Regulamento Anexo I à Resolução BCB nº 374, de 27 de março de 2024, que disciplina o funcionamento das Linhas Financeiras de Liquidez – LFL do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=439"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-28"
 ementa: "Acresce dispositivo ao Regulamento Anexo I à Resolução BCB nº 374, de 27 de março de 2024, que disciplina o funcionamento das Linhas Financeiras de Liquidez – LFL do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=439"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 439
 

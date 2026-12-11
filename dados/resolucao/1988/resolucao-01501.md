@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1501"
+id: "bcb:resolucao:1501"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1501"
 titulo: "Resolução Nº 1.501"
-data_publicacao: "1988-07-27"
+data: "1988-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - ALTERACOES DA RESOLUCAO 1469, DE 21/03/88 - PROPOE QUE: A) SEJA BAIXADO NORMATIVO ALTERANDO A RESOLUCAO 1469 QUE TRATA DO CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO; B) SEJA CONCEDIDO A DIRETORIA DO BANCO CENTRAL A FACULDADE DE NAO PENALIZAR OS EXCESSOS JA APURADOS DECORRENTES DOS CASOS PREVISTOS NO ITEM 7, ALINEA \"B\", DO PRESENTE VOTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1501"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-07-27"
 ementa: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - ALTERACOES DA RESOLUCAO 1469, DE 21/03/88 - PROPOE QUE: A) SEJA BAIXADO NORMATIVO ALTERANDO A RESOLUCAO 1469 QUE TRATA DO CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO; B) SEJA CONCEDIDO A DIRETORIA DO BANCO CENTRAL A FACULDADE DE NAO PENALIZAR OS EXCESSOS JA APURADOS DECORRENTES DOS CASOS PREVISTOS NO ITEM 7, ALINEA \"B\", DO PRESENTE VOTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1501"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.501
 

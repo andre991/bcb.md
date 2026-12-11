@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4187"
+id: "bcb:resolucao:4187"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4187"
 titulo: "Resolução Nº 4.187"
-data_publicacao: "2013-02-19"
+data: "2013-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Extingue o Manual de Normas e Instruções (MNI) e revoga a Resolução nº 469, de 7 de abril de 1978."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4187"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-19"
 ementa: "Extingue o Manual de Normas e Instruções (MNI) e revoga a Resolução nº 469, de 7 de abril de 1978."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4187"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.187
 

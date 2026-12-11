@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2493"
+id: "bcb:carta-circular:2493"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2493"
 titulo: "Carta Circular Nº 2.493"
-data_publicacao: "1994-09-08"
+data: "1994-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o documento n. 23 do MCR, referente ao regulamento do Programa de Garantia da Atividade Agropecuaria (PROAGRO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2493"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-08"
 ementa: "Divulga o documento n. 23 do MCR, referente ao regulamento do Programa de Garantia da Atividade Agropecuaria (PROAGRO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2493"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.493
 

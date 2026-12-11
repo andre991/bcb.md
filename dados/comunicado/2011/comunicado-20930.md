@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20930"
+id: "bcb:comunicado:20930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20930"
 titulo: "COMUNICADO N. 020930"
-data_publicacao: "2011-04-19"
+data: "2011-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Conecta Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-19"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Conecta Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020930
 

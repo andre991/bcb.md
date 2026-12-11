@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13521"
+id: "bcb:comunicado:13521"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13521"
 titulo: "COMUNICADO N. 013521"
-data_publicacao: "2005-07-14"
+data: "2005-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural do Alto Xingu - Sicredi Alto Xingu, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13521"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-14"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural do Alto Xingu - Sicredi Alto Xingu, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13521"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013521
 

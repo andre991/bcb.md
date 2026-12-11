@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-232"
+id: "bcb:ato-de-diretor:232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "232"
 titulo: "ATO-DE-DIRETOR N. 000232"
-data_publicacao: "2003-01-16"
+data: "2003-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - nomear, para proceder a INQUÉRITO na empresa ACAUÃ ADMINISTRADORA DE CONSÓRCIO S/C LTDA. - Em liquidação extrajudicial - (CNPJ 15.939.432/0001-30), com sede em Campo Grande (MS), COMISSÃO composta por EDUARDO USSUI (matrícula 2.754.664-0), na função de Presidente, SÉRGIO ANTÔNIO CRUZ BRAGA (matrícula 9.042.868- 4), na função de Relator, e ARTHUR COX VILELLA (matrícula 1.362.840- 2), como Secretário, todos funcionários do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-16"
 ementa: "I - nomear, para proceder a INQUÉRITO na empresa ACAUÃ ADMINISTRADORA DE CONSÓRCIO S/C LTDA. - Em liquidação extrajudicial - (CNPJ 15.939.432/0001-30), com sede em Campo Grande (MS), COMISSÃO composta por EDUARDO USSUI (matrícula 2.754.664-0), na função de Presidente, SÉRGIO ANTÔNIO CRUZ BRAGA (matrícula 9.042.868- 4), na função de Relator, e ARTHUR COX VILELLA (matrícula 1.362.840- 2), como Secretário, todos funcionários do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000232
 

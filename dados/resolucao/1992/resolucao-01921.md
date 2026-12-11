@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1921"
+id: "bcb:resolucao:1921"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1921"
 titulo: "Resolução Nº 1.921"
-data_publicacao: "1992-04-30"
+data: "1992-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 AUTORIZA A REALIZAÇÃO DE OPERAÇÕES DESTINADAS A PROTEÇÃO CONTRA O RISCO DE VARIAÇÃO DE TAXAS DE JUROS NO MERCADO INTERNACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1921"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-30"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 AUTORIZA A REALIZAÇÃO DE OPERAÇÕES DESTINADAS A PROTEÇÃO CONTRA O RISCO DE VARIAÇÃO DE TAXAS DE JUROS NO MERCADO INTERNACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1921"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.921
 

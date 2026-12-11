@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20757"
+id: "bcb:comunicado:20757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20757"
 titulo: "COMUNICADO N. 020757"
-data_publicacao: "2011-03-21"
+data: "2011-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a normalização do sistema de recepção dos Demonstrativos de Limites Operacionais (DLO) das cooperativas de crédito, referentes à data-base janeiro/2011 e datas- bases subsequentes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-21"
 ementa: "Comunica a normalização do sistema de recepção dos Demonstrativos de Limites Operacionais (DLO) das cooperativas de crédito, referentes à data-base janeiro/2011 e datas- bases subsequentes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020757
 

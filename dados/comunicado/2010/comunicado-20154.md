@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20154"
+id: "bcb:comunicado:20154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20154"
 titulo: "COMUNICADO N. 020154"
-data_publicacao: "2010-09-21"
+data: "2010-09-21"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-21"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020154
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25686"
+id: "bcb:comunicado:25686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25686"
 titulo: "Comunicado Nº 25.686"
-data_publicacao: "2014-04-22"
+data: "2014-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 17 de abril de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-22"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 17 de abril de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.686
 

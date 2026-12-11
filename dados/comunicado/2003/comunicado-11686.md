@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11686"
+id: "bcb:comunicado:11686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11686"
 titulo: "COMUNICADO N. 011686"
-data_publicacao: "2003-12-15"
+data: "2003-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco General Motors S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco General Motors S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011686
 

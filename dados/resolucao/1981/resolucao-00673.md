@@ -1,15 +1,20 @@
 ---
-id: "resolucao-673"
+id: "bcb:resolucao:673"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "673"
 titulo: "Resolução Nº 673"
-data_publicacao: "1981-01-21"
+data: "1981-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "LIBERACAO DAS TAXAS DE JUROS DAS OPERACOES ATIVAS DOS BANCOS COMERCIAIS E DOS BANCOS DE INVESTIMENTO COM EXCECAO DAS RELATIVAS AS OPERACOES TIPICAS DE CREDITO RURAL, AS REALIZADAS MEDIANTE REPASSE DE RECURSOS EXTERNOS, AS REFINANCIDAS COM RECURSOS DE INSTITUICOES FINANCEIRAS OFICIAIS E AS DEMAIS SUJEITAS A REGULAMENTACAO ESPECIFICA - REVOGACAO DA RESOLUCAO 651, DE 12/11/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=673"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-01-21"
 ementa: "LIBERACAO DAS TAXAS DE JUROS DAS OPERACOES ATIVAS DOS BANCOS COMERCIAIS E DOS BANCOS DE INVESTIMENTO COM EXCECAO DAS RELATIVAS AS OPERACOES TIPICAS DE CREDITO RURAL, AS REALIZADAS MEDIANTE REPASSE DE RECURSOS EXTERNOS, AS REFINANCIDAS COM RECURSOS DE INSTITUICOES FINANCEIRAS OFICIAIS E AS DEMAIS SUJEITAS A REGULAMENTACAO ESPECIFICA - REVOGACAO DA RESOLUCAO 651, DE 12/11/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=673"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 673
 

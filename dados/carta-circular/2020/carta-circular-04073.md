@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4073"
+id: "bcb:carta-circular:4073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4073"
 titulo: "Carta Circular N° 4.073"
-data_publicacao: "2020-07-23"
+data: "2020-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 3.605, de 3 de julho de 2013, que altera e consolida os procedimentos a serem observados no registro dos pacotes de serviços tarifados e os respectivos valores, de que trata a Circular nº 3.512, de 25 de novembro de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-23"
 ementa: "Altera a Carta Circular nº 3.605, de 3 de julho de 2013, que altera e consolida os procedimentos a serem observados no registro dos pacotes de serviços tarifados e os respectivos valores, de que trata a Circular nº 3.512, de 25 de novembro de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.073
 

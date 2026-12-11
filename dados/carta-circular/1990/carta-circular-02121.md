@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2121"
+id: "bcb:carta-circular:2121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2121"
 titulo: "Carta Circular Nº 2.121"
-data_publicacao: "1990-11-05"
+data: "1990-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos e condições aplicáveis ao pagamento de comissão de agente devida sobre exportação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-05"
 ementa: "Estabelece procedimentos e condições aplicáveis ao pagamento de comissão de agente devida sobre exportação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.121
 

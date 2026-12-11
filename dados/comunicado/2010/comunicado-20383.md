@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20383"
+id: "bcb:comunicado:20383"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20383"
 titulo: "COMUNICADO N. 020383"
-data_publicacao: "2010-12-09"
+data: "2010-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a fase em que se encontra o projeto de modernização do Sistema Câmbio e informa quanto à transição do sistema atual para o novo sistema"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20383"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-09"
 ementa: "Comunica a fase em que se encontra o projeto de modernização do Sistema Câmbio e informa quanto à transição do sistema atual para o novo sistema"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20383"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020383
 

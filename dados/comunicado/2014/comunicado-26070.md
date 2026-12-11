@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26070"
+id: "bcb:comunicado:26070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26070"
 titulo: "Comunicado Nº 26.070"
-data_publicacao: "2014-07-01"
+data: "2014-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão das Regiões Norte, Noroeste e Leste Fluminense - Sicoob Cred Rio Norte."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-01"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão das Regiões Norte, Noroeste e Leste Fluminense - Sicoob Cred Rio Norte."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.070
 

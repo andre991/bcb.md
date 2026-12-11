@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3975"
+id: "bcb:carta-circular:3975"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3975"
 titulo: "Carta Circular N° 3.975"
-data_publicacao: "2019-09-16"
+data: "2019-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimento de encaminhamento de justificativas relacionadas ao Programa de Garantia da Atividade Agropecuária (Proagro), de que trata o MCR 16-1-3-k, e à solicitação de alteração em registro de operações de Crédito Rural cadastradas no Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3975"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-16"
 ementa: "Estabelece procedimento de encaminhamento de justificativas relacionadas ao Programa de Garantia da Atividade Agropecuária (Proagro), de que trata o MCR 16-1-3-k, e à solicitação de alteração em registro de operações de Crédito Rural cadastradas no Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3975"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.975
 

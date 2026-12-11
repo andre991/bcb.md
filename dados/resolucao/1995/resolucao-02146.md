@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2146"
+id: "bcb:resolucao:2146"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2146"
 titulo: "Resolução Nº 2.146"
-data_publicacao: "1995-03-02"
+data: "1995-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre normas operacionais de Empréstimo do Governo Federal EGF safra 1994/95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2146"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-02"
 ementa: "Dispõe sobre normas operacionais de Empréstimo do Governo Federal EGF safra 1994/95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2146"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.146
 

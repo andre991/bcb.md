@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32157"
+id: "bcb:comunicado:32157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32157"
 titulo: "Comunicado N° 32.157"
-data_publicacao: "2018-06-12"
+data: "2018-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 9, 10 e 11 de junho de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-12"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 9, 10 e 11 de junho de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.157
 

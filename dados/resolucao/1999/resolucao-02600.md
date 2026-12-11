@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2600"
+id: "bcb:resolucao:2600"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2600"
 titulo: "Resolução Nº 2.600"
-data_publicacao: "1999-03-26"
+data: "1999-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre operações de responsabilidade de cooperativas enquadradas no Programa de Revitalização de Cooperativas de Produção Agropecuária RECOOP, de que trata a Medida Provisória nº 1.781-7, de 11 de março de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2600"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-26"
 ementa: "Dispõe sobre operações de responsabilidade de cooperativas enquadradas no Programa de Revitalização de Cooperativas de Produção Agropecuária RECOOP, de que trata a Medida Provisória nº 1.781-7, de 11 de março de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2600"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.600
 

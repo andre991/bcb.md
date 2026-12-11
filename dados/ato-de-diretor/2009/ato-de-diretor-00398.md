@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-398"
+id: "bcb:ato-de-diretor:398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "398"
 titulo: "ATO-DE-DIRETOR N. 000398"
-data_publicacao: "2009-12-09"
+data: "2009-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, JOSÉ ROBERTO ALVES, carteira de identidade 5.177.729 - SSP/SP e CPF 435.894.648-87 das funções de liquidante da BMD S.A. CORRETORA DE CÂMBIO E VALORES MOBILIÁRIOS - Em liquidação extrajudicial - (CNPJ 61.829.644/0001-81), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-09"
 ementa: "I - dispensar, a pedido, JOSÉ ROBERTO ALVES, carteira de identidade 5.177.729 - SSP/SP e CPF 435.894.648-87 das funções de liquidante da BMD S.A. CORRETORA DE CÂMBIO E VALORES MOBILIÁRIOS - Em liquidação extrajudicial - (CNPJ 61.829.644/0001-81), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000398
 

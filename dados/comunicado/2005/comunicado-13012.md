@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13012"
+id: "bcb:comunicado:13012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13012"
 titulo: "COMUNICADO N. 013012"
-data_publicacao: "2005-02-21"
+data: "2005-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-21"
 ementa: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013012
 

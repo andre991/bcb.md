@@ -1,15 +1,20 @@
 ---
-id: "circular-486"
+id: "bcb:circular:486"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "486"
 titulo: "Circular Nº 486"
-data_publicacao: "1979-12-21"
+data: "1979-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO DE DEFESA DE PRODUTOS DE EXPORTACAO - FDPE - CAFE DEFINICAO - DA MODALIDADE DE TRANSFERENCIAS DE RECURSOS AO FUNAGRI - CRONOGRAMAS DE RETORNO DOS VALORES REEMBOLSAVEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=486"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-21"
 ementa: "FUNDO DE DEFESA DE PRODUTOS DE EXPORTACAO - FDPE - CAFE DEFINICAO - DA MODALIDADE DE TRANSFERENCIAS DE RECURSOS AO FUNAGRI - CRONOGRAMAS DE RETORNO DOS VALORES REEMBOLSAVEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=486"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 486
 

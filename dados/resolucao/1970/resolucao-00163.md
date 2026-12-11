@@ -1,15 +1,20 @@
 ---
-id: "resolucao-163"
+id: "bcb:resolucao:163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "163"
 titulo: "Resolução Nº 163"
-data_publicacao: "1970-11-24"
+data: "1970-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Eleva o limite para operações de financiamento ao consumidor ou usuário final de serviços."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-11-24"
 ementa: "Eleva o limite para operações de financiamento ao consumidor ou usuário final de serviços."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 163
 

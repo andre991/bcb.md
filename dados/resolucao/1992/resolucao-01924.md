@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1924"
+id: "bcb:resolucao:1924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1924"
 titulo: "Resolução Nº 1.924"
-data_publicacao: "1992-04-30"
+data: "1992-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS PARA ESCRITURAÇÃO DAS LETRAS HIPOTECÁRIAS DE EMISSÃO DA CAIXA ECONÔMICA FEDERAL QUE FOREM UTILIZADAS PELO FUNDO DE COMPENSAÇÃO DE VARIAÇÕES SALARIAIS, NA FORMA DE PERMUTA, PARA QUITAÇÃO DE DÉBITOS JUNTO AOS AGENTES FINANCEIROS DO SFH DE RESPONSABILIDADE DAQUELE FUNDO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-30"
 ementa: "ESTABELECE CRITÉRIOS PARA ESCRITURAÇÃO DAS LETRAS HIPOTECÁRIAS DE EMISSÃO DA CAIXA ECONÔMICA FEDERAL QUE FOREM UTILIZADAS PELO FUNDO DE COMPENSAÇÃO DE VARIAÇÕES SALARIAIS, NA FORMA DE PERMUTA, PARA QUITAÇÃO DE DÉBITOS JUNTO AOS AGENTES FINANCEIROS DO SFH DE RESPONSABILIDADE DAQUELE FUNDO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.924
 

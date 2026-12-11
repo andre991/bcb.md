@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22328"
+id: "bcb:comunicado:22328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22328"
 titulo: "Comunicado Nº 22.328"
-data_publicacao: "2012-04-19"
+data: "2012-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Itaúna Administradora de Consórcios Ltda"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-19"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Itaúna Administradora de Consórcios Ltda"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.328
 

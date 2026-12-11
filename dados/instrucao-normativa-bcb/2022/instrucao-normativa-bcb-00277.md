@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-277"
+id: "bcb:instrucao-normativa-bcb:277"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "277"
 titulo: "Instrução Normativa BCB N° 277"
-data_publicacao: "2022-04-05"
+data: "2022-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece o modelo do Documento nº 13 - Estatística Bancária Mensal/Global do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=277"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-05"
 ementa: "Estabelece o modelo do Documento nº 13 - Estatística Bancária Mensal/Global do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=277"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 277
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1584"
+id: "bcb:circular:1584"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1584"
 titulo: "Circular Nº 1.584"
-data_publicacao: "1990-02-22"
+data: "1990-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - COMPATIBILIZACAO DO ATUAL SERVICO COM AS DISPOSICOES DA RESOLUCAO 1631, DE 24/08/89, COM A NOVA REDACAO DADA PELA RESOLUCAO 1682, DE 31/01/90. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1584"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-22"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - COMPATIBILIZACAO DO ATUAL SERVICO COM AS DISPOSICOES DA RESOLUCAO 1631, DE 24/08/89, COM A NOVA REDACAO DADA PELA RESOLUCAO 1682, DE 31/01/90. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1584"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.584
 

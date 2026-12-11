@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1111"
+id: "bcb:ato-do-presidente:1111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1111"
 titulo: "ATO-PRESI N. 001111"
-data_publicacao: "2005-12-14"
+data: "2005-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 631, de 21.2.97, publicado no Diário Oficial da União de 24.2.97, a NEGOCIAL S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CNPJ 62.269.352/0001-02), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-14"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 631, de 21.2.97, publicado no Diário Oficial da União de 24.2.97, a NEGOCIAL S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CNPJ 62.269.352/0001-02), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001111
 

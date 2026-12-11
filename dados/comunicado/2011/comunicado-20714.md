@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20714"
+id: "bcb:comunicado:20714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20714"
 titulo: "COMUNICADO N. 020714"
-data_publicacao: "2011-03-10"
+data: "2011-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Leste Capixaba."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-10"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Leste Capixaba."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020714
 

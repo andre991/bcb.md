@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34070"
+id: "bcb:comunicado:34070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34070"
 titulo: "Comunicado N° 34.070"
-data_publicacao: "2019-08-27"
+data: "2019-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 24, 25 e 26 de agosto de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-27"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 24, 25 e 26 de agosto de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.070
 

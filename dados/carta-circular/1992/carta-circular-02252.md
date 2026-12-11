@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2252"
+id: "bcb:carta-circular:2252"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2252"
 titulo: "Carta Circular Nº 2.252"
-data_publicacao: "1992-01-24"
+data: "1992-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS PARA OS DEPOSITOS, NO BANCO CENTRAL DO BRASIL, DE QUE TRATA O ITEM II DA RESOLUCAO N. 1.541, DE 30.11.88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2252"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-24"
 ementa: "ESTABELECE PROCEDIMENTOS PARA OS DEPOSITOS, NO BANCO CENTRAL DO BRASIL, DE QUE TRATA O ITEM II DA RESOLUCAO N. 1.541, DE 30.11.88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2252"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.252
 

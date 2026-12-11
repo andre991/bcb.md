@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4056"
+id: "bcb:comunicado:4056"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4056"
 titulo: "COMUNICADO N. 004056"
-data_publicacao: "1994-07-21"
+data: "1994-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado final dos aprovados no Concurso Publico pa- ra a Carreira Tecnica. - TBC-94/01 -----------------------------"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4056"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-21"
 ementa: "Divulga o resultado final dos aprovados no Concurso Publico pa- ra a Carreira Tecnica. - TBC-94/01 -----------------------------"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4056"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004056
 

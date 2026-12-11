@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3642"
+id: "bcb:resolucao:3642"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3642"
 titulo: "Resolução Nº 3.642"
-data_publicacao: "2008-11-26"
+data: "2008-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Define ativos intangíveis e exclui do cálculo do limite de aplicação de recursos no Ativo Permanente os valores decorrentes da aquisição de direitos sobre folhas de pagamento que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3642"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-26"
 ementa: "Define ativos intangíveis e exclui do cálculo do limite de aplicação de recursos no Ativo Permanente os valores decorrentes da aquisição de direitos sobre folhas de pagamento que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3642"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.642
 

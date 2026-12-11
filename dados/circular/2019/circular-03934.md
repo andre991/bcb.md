@@ -1,15 +1,20 @@
 ---
-id: "circular-3934"
+id: "bcb:circular:3934"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3934"
 titulo: "Circular N° 3.934"
-data_publicacao: "2019-04-03"
+data: "2019-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a vedação do registro de novas emissões de instrumentos para curso no âmbito do Convênio de Pagamentos e Créditos Recíprocos (CCR) e altera a Circular nº 3.871, de 21 de dezembro de 2017."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3934"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-03"
 ementa: "Dispõe sobre a vedação do registro de novas emissões de instrumentos para curso no âmbito do Convênio de Pagamentos e Créditos Recíprocos (CCR) e altera a Circular nº 3.871, de 21 de dezembro de 2017."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3934"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.934
 

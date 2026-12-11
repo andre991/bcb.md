@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32789"
+id: "bcb:comunicado:32789"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32789"
 titulo: "Comunicado N° 32.789"
-data_publicacao: "2018-11-21"
+data: "2018-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32789"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-21"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32789"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.789
 

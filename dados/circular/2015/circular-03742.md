@@ -1,15 +1,20 @@
 ---
-id: "circular-3742"
+id: "bcb:circular:3742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3742"
 titulo: "Circular Nº 3.742"
-data_publicacao: "2015-01-08"
+data: "2015-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações diárias referentes ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial, de que trata a Resolução nº 3.488, de 29 de agosto de 2007, e às parcelas relativas ao risco de mercado dos ativos ponderados pelo risco (RWA), de que trata a Resolução nº 4.193, de 1º de março de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-08"
 ementa: "Dispõe sobre a remessa de informações diárias referentes ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial, de que trata a Resolução nº 3.488, de 29 de agosto de 2007, e às parcelas relativas ao risco de mercado dos ativos ponderados pelo risco (RWA), de que trata a Resolução nº 4.193, de 1º de março de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.742
 

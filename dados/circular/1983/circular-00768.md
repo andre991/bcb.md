@@ -1,15 +1,20 @@
 ---
-id: "circular-768"
+id: "bcb:circular:768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "768"
 titulo: "Circular Nº 768"
-data_publicacao: "1983-03-24"
+data: "1983-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO - CONTROLE DA EXPANSAO DAS APLICACOES - SUBMISSAO A APROVACAO DO BANCO CENTRAL DA PROGRAMACAO DE OPERACOES DEFINIDAS MES A MES A SER OBSERVADA AO LONGO DO TRIMESTRE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-03-24"
 ementa: "BANCOS DE INVESTIMENTO - CONTROLE DA EXPANSAO DAS APLICACOES - SUBMISSAO A APROVACAO DO BANCO CENTRAL DA PROGRAMACAO DE OPERACOES DEFINIDAS MES A MES A SER OBSERVADA AO LONGO DO TRIMESTRE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 768
 

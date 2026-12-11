@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22320"
+id: "bcb:comunicado:22320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22320"
 titulo: "Comunicado Nº 22.320"
-data_publicacao: "2012-04-18"
+data: "2012-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Crefisa S.A. - Crédito, Financiamento e Investimentos"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Crefisa S.A. - Crédito, Financiamento e Investimentos"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.320
 

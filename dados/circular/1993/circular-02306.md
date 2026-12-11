@@ -1,15 +1,20 @@
 ---
-id: "circular-2306"
+id: "bcb:circular:2306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2306"
 titulo: "Circular Nº 2.306"
-data_publicacao: "1993-05-14"
+data: "1993-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "REDEFINE CRITÉRIOS PARA REMUNERAÇÃO DOS RECURSOS DO RECOLHIMENTO COMPULSÓRIO/ENCAIXE OBRIGATÓRIO SOBRE DEPÓSITOS JUDICIAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-14"
 ementa: "REDEFINE CRITÉRIOS PARA REMUNERAÇÃO DOS RECURSOS DO RECOLHIMENTO COMPULSÓRIO/ENCAIXE OBRIGATÓRIO SOBRE DEPÓSITOS JUDICIAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.306
 

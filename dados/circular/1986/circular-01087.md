@@ -1,15 +1,20 @@
 ---
-id: "circular-1087"
+id: "bcb:circular:1087"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1087"
 titulo: "Circular Nº 1.087"
-data_publicacao: "1986-11-03"
+data: "1986-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "VIAGENS INTERNACIONAIS - ENCARGOS FINANCEIROS - LEI 4131, DE 03/09/62, ART/29 - CIRCULAR 1050 - ENCARGO DE 25% SOBRE A COMPRA DE CAMBIO PARA ATENDER A GASTOS COM VIAGENS INTERNACIONAIS E SOBRE A EMISSAO DE PASSAGENS INTERNACIONAIS NO PAIS - JUNTA DE REPRESENTANTES DAS COMPANHIAS AEREAS INTERNACIONAIS NO BRASIL (JURCAIB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1087"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-03"
 ementa: "VIAGENS INTERNACIONAIS - ENCARGOS FINANCEIROS - LEI 4131, DE 03/09/62, ART/29 - CIRCULAR 1050 - ENCARGO DE 25% SOBRE A COMPRA DE CAMBIO PARA ATENDER A GASTOS COM VIAGENS INTERNACIONAIS E SOBRE A EMISSAO DE PASSAGENS INTERNACIONAIS NO PAIS - JUNTA DE REPRESENTANTES DAS COMPANHIAS AEREAS INTERNACIONAIS NO BRASIL (JURCAIB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1087"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.087
 

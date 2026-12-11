@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38403"
+id: "bcb:comunicado:38403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38403"
 titulo: "Comunicado N° 38.403"
-data_publicacao: "2022-03-07"
+data: "2022-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em integrarem o grupo de controle de Sociedade de Crédito Direto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-07"
 ementa: "Divulga nomes de pessoas com interesse em integrarem o grupo de controle de Sociedade de Crédito Direto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.403
 

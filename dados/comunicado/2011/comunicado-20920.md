@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20920"
+id: "bcb:comunicado:20920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20920"
 titulo: "COMUNICADO N. 020920"
-data_publicacao: "2011-04-15"
+data: "2011-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da Cooperativa de Crédito de Livre Admissão da Margem Esquerda do São Francisco e Urucuia Ltda. - CREDICHAPADA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-15"
 ementa: "Divulga Declaração de Propósito de constituição da Cooperativa de Crédito de Livre Admissão da Margem Esquerda do São Francisco e Urucuia Ltda. - CREDICHAPADA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020920
 

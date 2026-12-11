@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1358"
+id: "bcb:resolucao:1358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1358"
 titulo: "Resolução Nº 1.358"
-data_publicacao: "1987-07-14"
+data: "1987-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE ESTABILIZACAO ECONOMICA INSTITUIDO PELO DECRETO-LEI 2335, DE 12/06/87, QUE ATRIBUIU AO CONSELHO MONETARIO NACIONAL O DISCIPLINAMENTO DAS OBRIGACOES DECORRENTES DE CONTRATOS DE SEGURO, NO TOCANTE A APLICACAO DO REGIME DE DEFLACAO NELE PREVISTO - FATOR DE DEFLACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-14"
 ementa: "PROGRAMA DE ESTABILIZACAO ECONOMICA INSTITUIDO PELO DECRETO-LEI 2335, DE 12/06/87, QUE ATRIBUIU AO CONSELHO MONETARIO NACIONAL O DISCIPLINAMENTO DAS OBRIGACOES DECORRENTES DE CONTRATOS DE SEGURO, NO TOCANTE A APLICACAO DO REGIME DE DEFLACAO NELE PREVISTO - FATOR DE DEFLACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.358
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19012"
+id: "bcb:comunicado:19012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19012"
 titulo: "COMUNICADO N. 019012"
-data_publicacao: "2009-10-27"
+data: "2009-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa a cancelamento da autorização para administrar grupos de consórcios da Gandini Consórcio Nacional S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-27"
 ementa: "Divulga Declaração de Propósito relativa a cancelamento da autorização para administrar grupos de consórcios da Gandini Consórcio Nacional S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019012
 

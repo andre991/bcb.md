@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7930"
+id: "bcb:comunicado:7930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7930"
 titulo: "COMUNICADO N. 007930"
-data_publicacao: "2000-10-19"
+data: "2000-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Rural S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-19"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Rural S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007930
 

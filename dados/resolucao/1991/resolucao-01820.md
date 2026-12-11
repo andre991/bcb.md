@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1820"
+id: "bcb:resolucao:1820"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1820"
 titulo: "Resolução Nº 1.820"
-data_publicacao: "1991-04-24"
+data: "1991-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "EXCLUI DO CÔMPUTO DO LIMITE DE IMOBILIZAÇÕES OS VALORES CORRESPONDENTES ÀS REMESSAS PARA CAPITALIZAÇÃO DE AGÊNCIAS DE BANCOS BRASILEIROS NO EXTERIOR, NO ÂMBITO DAS RESOLUÇÕES NºS 1.754 E 1.809."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1820"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-24"
 ementa: "EXCLUI DO CÔMPUTO DO LIMITE DE IMOBILIZAÇÕES OS VALORES CORRESPONDENTES ÀS REMESSAS PARA CAPITALIZAÇÃO DE AGÊNCIAS DE BANCOS BRASILEIROS NO EXTERIOR, NO ÂMBITO DAS RESOLUÇÕES NºS 1.754 E 1.809."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1820"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.820
 

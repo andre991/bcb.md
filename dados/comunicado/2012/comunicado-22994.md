@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22994"
+id: "bcb:comunicado:22994"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22994"
 titulo: "Comunicado Nº 22.994"
-data_publicacao: "2012-10-01"
+data: "2012-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da Soma Tropical Corretora de Câmbio Ltda. e de pretendente a cargo na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22994"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-01"
 ementa: "Divulga Declaração de Propósito relativa à constituição da Soma Tropical Corretora de Câmbio Ltda. e de pretendente a cargo na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22994"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.994
 

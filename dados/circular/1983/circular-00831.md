@@ -1,15 +1,20 @@
 ---
-id: "circular-831"
+id: "bcb:circular:831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "831"
 titulo: "Circular Nº 831"
-data_publicacao: "1983-12-23"
+data: "1983-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES CORRETORAS E DISTRIBUIDORAS CONSTITUIDAS PORQUOTAS DE RESPONSABILIDADE LIMITADA OU SOB A FORMADE FIRMAS INDIVIDUAIS - COMUNICA A OBRIGATORIEDADE DA INCORPORACAO AO CAPITAL SOCIAL, DA CORRECAO MONETARIA DO CAPITAL REALIZADO, NOS QUATRO PRIMEIROS MESES SEGUINTES AO TERMINO DO EXERCICIO SOCIAL - REVOGACAO DA CIRCULAR 657, DE 26/11/81."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-23"
 ementa: "SOCIEDADES CORRETORAS E DISTRIBUIDORAS CONSTITUIDAS PORQUOTAS DE RESPONSABILIDADE LIMITADA OU SOB A FORMADE FIRMAS INDIVIDUAIS - COMUNICA A OBRIGATORIEDADE DA INCORPORACAO AO CAPITAL SOCIAL, DA CORRECAO MONETARIA DO CAPITAL REALIZADO, NOS QUATRO PRIMEIROS MESES SEGUINTES AO TERMINO DO EXERCICIO SOCIAL - REVOGACAO DA CIRCULAR 657, DE 26/11/81."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 831
 

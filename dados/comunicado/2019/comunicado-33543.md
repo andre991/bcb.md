@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33543"
+id: "bcb:comunicado:33543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33543"
 titulo: "Comunicado N° 33.543"
-data_publicacao: "2019-05-10"
+data: "2019-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito Poupança e Investimento do Cerrado de Goiás Sicredi Cerrado GO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-10"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito Poupança e Investimento do Cerrado de Goiás Sicredi Cerrado GO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.543
 

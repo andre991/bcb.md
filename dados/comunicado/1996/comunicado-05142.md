@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5142"
+id: "bcb:comunicado:5142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5142"
 titulo: "COMUNICADO N. 005142"
-data_publicacao: "1996-05-28"
+data: "1996-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da ADMINIS- TRADORA DE CONSORCIOS CAXIENSE LTDA., a nomeacao do respectivo li- quidante e a incidencia de indispo- nibilidade sobre os bens dos contro- ladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-28"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da ADMINIS- TRADORA DE CONSORCIOS CAXIENSE LTDA., a nomeacao do respectivo li- quidante e a incidencia de indispo- nibilidade sobre os bens dos contro- ladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005142
 

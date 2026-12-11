@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2997"
+id: "bcb:carta-circular:2997"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2997"
 titulo: "Carta Circular Nº 2.997"
-data_publicacao: "2002-02-28"
+data: "2002-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga recomendacao para monitoramento intensificado de transacoes financeiras com pais nao cooperane quanto à prevencao e repressao a lavagem de dinheiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2997"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-28"
 ementa: "Divulga recomendacao para monitoramento intensificado de transacoes financeiras com pais nao cooperane quanto à prevencao e repressao a lavagem de dinheiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2997"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.997
 

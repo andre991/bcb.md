@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22945"
+id: "bcb:comunicado:22945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22945"
 titulo: "Comunicado Nº 22.945"
-data_publicacao: "2012-09-14"
+data: "2012-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações sobre o Sistema de Transferência de Arquivos - STA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-14"
 ementa: "Divulga informações sobre o Sistema de Transferência de Arquivos - STA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.945
 

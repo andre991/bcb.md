@@ -1,15 +1,20 @@
 ---
-id: "circular-1155"
+id: "bcb:circular:1155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1155"
 titulo: "Circular Nº 1.155"
-data_publicacao: "1987-03-27"
+data: "1987-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS DE POUPANCA DE PESSOAS JURIDICAS - CREDITO DE RENDIMENTOS - ALTERACAO DA BASE DE CALCULO - PROPOE QUE SEJA FIXADO CRITERIO UNICO, PREVENDO QUE OS RENDIMENTOS DA CADERNETA DE POUPANCA DE PESSOAS JURIDICAS SERAO ESTABELECIDAS COM BASE NO SALDO MINIMO APRESENTADO PELA CONTA DURANTE O TRIMESTRE CORRIDO IMEDIATAMENTE ANTERIOR. ALTERACAO DO ITEM III DA RESOLUCAO 1235, DE 30/12/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-27"
 ementa: "DEPOSITOS DE POUPANCA DE PESSOAS JURIDICAS - CREDITO DE RENDIMENTOS - ALTERACAO DA BASE DE CALCULO - PROPOE QUE SEJA FIXADO CRITERIO UNICO, PREVENDO QUE OS RENDIMENTOS DA CADERNETA DE POUPANCA DE PESSOAS JURIDICAS SERAO ESTABELECIDAS COM BASE NO SALDO MINIMO APRESENTADO PELA CONTA DURANTE O TRIMESTRE CORRIDO IMEDIATAMENTE ANTERIOR. ALTERACAO DO ITEM III DA RESOLUCAO 1235, DE 30/12/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.155
 

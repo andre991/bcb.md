@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22009"
+id: "bcb:comunicado:22009"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22009"
 titulo: "Comunicado Nº 22.009"
-data_publicacao: "2012-02-15"
+data: "2012-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Empresários de Assis Chateaubriand Sicoob Médio Oeste, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22009"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Empresários de Assis Chateaubriand Sicoob Médio Oeste, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22009"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.009
 

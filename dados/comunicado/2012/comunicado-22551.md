@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22551"
+id: "bcb:comunicado:22551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22551"
 titulo: "Comunicado Nº 22.551"
-data_publicacao: "2012-05-29"
+data: "2012-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 26, 27 e 28 de maio de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-29"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 26, 27 e 28 de maio de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.551
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2136"
+id: "bcb:carta-circular:2136"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2136"
 titulo: "Carta Circular Nº 2.136"
-data_publicacao: "1991-01-10"
+data: "1991-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "INFORMA OS PROCEDIMENTOS PARA APRESENTACAO DE DADOS AO BANCO CENTRAL DO BRASIL PARA EFEITO DE CONCILIACAO DA DIVIDA EXTERNA REGISTRADA DO SETOR PRIVADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2136"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-10"
 ementa: "INFORMA OS PROCEDIMENTOS PARA APRESENTACAO DE DADOS AO BANCO CENTRAL DO BRASIL PARA EFEITO DE CONCILIACAO DA DIVIDA EXTERNA REGISTRADA DO SETOR PRIVADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2136"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.136
 

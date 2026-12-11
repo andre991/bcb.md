@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3779"
+id: "bcb:carta-circular:3779"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3779"
 titulo: "Carta Circular N° 3.779"
-data_publicacao: "2016-08-26"
+data: "2016-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga leiautes de arquivos para remessa de informações do Sistema Câmbio, de que trata o art. 63 da Circular nº 3.691, de 16 de dezembro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3779"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-26"
 ementa: "Divulga leiautes de arquivos para remessa de informações do Sistema Câmbio, de que trata o art. 63 da Circular nº 3.691, de 16 de dezembro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3779"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.779
 

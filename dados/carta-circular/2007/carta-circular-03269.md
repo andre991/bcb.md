@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3269"
+id: "bcb:carta-circular:3269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3269"
 titulo: "Carta Circular Nº 3.269"
-data_publicacao: "2007-03-13"
+data: "2007-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubricas no Cosif para registro de informações sobre o cálculo do Patrimônio de Referência (PR), de que trata a Resolução nº 3.444, de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-13"
 ementa: "Cria rubricas no Cosif para registro de informações sobre o cálculo do Patrimônio de Referência (PR), de que trata a Resolução nº 3.444, de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.269
 

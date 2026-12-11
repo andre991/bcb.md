@@ -1,15 +1,20 @@
 ---
-id: "circular-3872"
+id: "bcb:circular:3872"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3872"
 titulo: "Circular N° 3.872"
-data_publicacao: "2017-12-21"
+data: "2017-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prestação de informações aos investidores por parte de instituições emissoras de Letra Imobiliária Garantida (LIG) de que trata a Resolução nº 4.598, de 29 de agosto de 2017."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3872"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-21"
 ementa: "Dispõe sobre a prestação de informações aos investidores por parte de instituições emissoras de Letra Imobiliária Garantida (LIG) de que trata a Resolução nº 4.598, de 29 de agosto de 2017."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3872"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.872
 

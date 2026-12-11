@@ -1,15 +1,20 @@
 ---
-id: "circular-1077"
+id: "bcb:circular:1077"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1077"
 titulo: "Circular Nº 1.077"
-data_publicacao: "1986-10-13"
+data: "1986-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "CONSTITUICAO E FUNCIONAMENTO - CRIACAO DOS FUNDOS DE APLICACOES DE CURTO PRAZO - REGULAMENTO - NOVA MODALIDADE DE FUNDO DE INVESTIMENTO, COM A FINALIDADE DE POSSIBILITAR A REDUCAO DAS APLICACOES NO MERCADO - ADM (CHEQUES ADMINISTRATIVOS), CRIAR NOVA FONTE DE DEMANDA FINAL TITULOS FEDERAIS E DESESTIMULAR OUTRAS APLICACOES PARALELAS - ALTERACAO NO REGULAMENTO DOS FUNDOS MUTUOS DE RENDA FIXA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1077"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-13"
 ementa: "CONSTITUICAO E FUNCIONAMENTO - CRIACAO DOS FUNDOS DE APLICACOES DE CURTO PRAZO - REGULAMENTO - NOVA MODALIDADE DE FUNDO DE INVESTIMENTO, COM A FINALIDADE DE POSSIBILITAR A REDUCAO DAS APLICACOES NO MERCADO - ADM (CHEQUES ADMINISTRATIVOS), CRIAR NOVA FONTE DE DEMANDA FINAL TITULOS FEDERAIS E DESESTIMULAR OUTRAS APLICACOES PARALELAS - ALTERACAO NO REGULAMENTO DOS FUNDOS MUTUOS DE RENDA FIXA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1077"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.077
 

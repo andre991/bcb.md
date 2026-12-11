@@ -1,14 +1,18 @@
 ---
-id: "ato-de-diretor-10"
+id: "bcb:ato-de-diretor:10"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "10"
 titulo: "ATO-DE-DIRETOR N. 000010"
-data_publicacao: "1996-12-04"
+data: "1996-12-04"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=10"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-04"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=10"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000010
 

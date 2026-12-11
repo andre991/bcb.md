@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45205"
+id: "bcb:comunicado:45205"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45205"
 titulo: "Comunicado N° 45.205"
-data_publicacao: "2026-05-08"
+data: "2026-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do requerimento de autorização para alteração de controle societário de 8 de agosto de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45205"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-08"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do requerimento de autorização para alteração de controle societário de 8 de agosto de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45205"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.205
 

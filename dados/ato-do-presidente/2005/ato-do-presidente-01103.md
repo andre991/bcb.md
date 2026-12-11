@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1103"
+id: "bcb:ato-do-presidente:1103"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1103"
 titulo: "ATO-PRESI N. 001103"
-data_publicacao: "2005-09-28"
+data: "2005-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial do CONSÓRCIO NACIONAL OBJETIVA LTDA., inscrita no CNPJ nº 79.197.976/0001-56, com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1103"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-28"
 ementa: "I - decretar a liquidação extrajudicial do CONSÓRCIO NACIONAL OBJETIVA LTDA., inscrita no CNPJ nº 79.197.976/0001-56, com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1103"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001103
 

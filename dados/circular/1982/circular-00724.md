@@ -1,15 +1,20 @@
 ---
-id: "circular-724"
+id: "bcb:circular:724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "724"
 titulo: "Circular Nº 724"
-data_publicacao: "1982-08-16"
+data: "1982-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre taxas de juros em financiamentos para aquisição de barcos pesqueiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-08-16"
 ementa: "Dispõe sobre taxas de juros em financiamentos para aquisição de barcos pesqueiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 724
 

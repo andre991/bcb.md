@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23446"
+id: "bcb:comunicado:23446"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23446"
 titulo: "Comunicado Nº 23.446"
-data_publicacao: "2013-02-04"
+data: "2013-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações sobre o Sistema de Transferência de Arquivos - STA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23446"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-04"
 ementa: "Divulga informações sobre o Sistema de Transferência de Arquivos - STA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23446"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.446
 

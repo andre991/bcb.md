@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18080"
+id: "bcb:comunicado:18080"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18080"
 titulo: "COMUNICADO N. 018080"
-data_publicacao: "2009-02-17"
+data: "2009-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas/nomeada para cargos de órgãos estatutários de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18080"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-17"
 ementa: "Divulga nomes aprovados de pessoas eleitas/nomeada para cargos de órgãos estatutários de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18080"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018080
 

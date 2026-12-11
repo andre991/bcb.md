@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3614"
+id: "bcb:comunicado:3614"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3614"
 titulo: "COMUNICADO N. 003614"
-data_publicacao: "1993-12-03"
+data: "1993-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Zoneamento Geografico. Revoga o Comunicado FIRCE n. 244, de 10.07.89."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3614"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-03"
 ementa: "Zoneamento Geografico. Revoga o Comunicado FIRCE n. 244, de 10.07.89."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3614"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003614
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19406"
+id: "bcb:comunicado:19406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19406"
 titulo: "COMUNICADO N. 019406"
-data_publicacao: "2010-03-04"
+data: "2010-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Vale do São Lourenço - SICREDI VALE DO SÃO LOURENÇO (em processo de mudança de nome para Cooperativa de Crédito de Livre Admissão de Associados Vale do Cerrado - SICREDI VALE DO CERRADO)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Vale do São Lourenço - SICREDI VALE DO SÃO LOURENÇO (em processo de mudança de nome para Cooperativa de Crédito de Livre Admissão de Associados Vale do Cerrado - SICREDI VALE DO CERRADO)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019406
 

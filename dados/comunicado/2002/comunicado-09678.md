@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9678"
+id: "bcb:comunicado:9678"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9678"
 titulo: "COMUNICADO N. 009678"
-data_publicacao: "2002-06-28"
+data: "2002-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Ibibank S.A. _ Banco Multiplo"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9678"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-28"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Ibibank S.A. _ Banco Multiplo"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9678"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009678
 

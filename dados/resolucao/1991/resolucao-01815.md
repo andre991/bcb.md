@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1815"
+id: "bcb:resolucao:1815"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1815"
 titulo: "Resolução Nº 1.815"
-data_publicacao: "1991-04-15"
+data: "1991-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 PERMITE FISCALIZAÇÃO POR AMOSTRAGEM EM OPERAÇÕES DE CRÉDITO RURAL DE VALOR NOMINAL INFERIOR A CR$ 1.000.000,00 (UM MILHÃO DE CRUZEIROS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1815"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-15"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 PERMITE FISCALIZAÇÃO POR AMOSTRAGEM EM OPERAÇÕES DE CRÉDITO RURAL DE VALOR NOMINAL INFERIOR A CR$ 1.000.000,00 (UM MILHÃO DE CRUZEIROS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1815"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.815
 

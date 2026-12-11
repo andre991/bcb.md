@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41003"
+id: "bcb:comunicado:41003"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41003"
 titulo: "Comunicado N° 41.003"
-data_publicacao: "2023-12-08"
+data: "2023-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 7 de dezembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41003"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-08"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 7 de dezembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41003"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.003
 

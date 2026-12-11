@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3959"
+id: "bcb:carta-circular:3959"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3959"
 titulo: "Carta Circular N° 3.959"
-data_publicacao: "2019-07-15"
+data: "2019-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução de preenchimento do documento de código 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital e dos Limites Operacionais (DDR), de que tratam a Circular nº 3.742, de 8 de janeiro de 2015, e a Carta Circular nº 3.694, de 6 de fevereiro de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3959"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-15"
 ementa: "Altera a Instrução de preenchimento do documento de código 2011 - Demonstrativo Diário de Acompanhamento das Parcelas de Requerimento de Capital e dos Limites Operacionais (DDR), de que tratam a Circular nº 3.742, de 8 de janeiro de 2015, e a Carta Circular nº 3.694, de 6 de fevereiro de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3959"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.959
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1821"
+id: "bcb:resolucao:1821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1821"
 titulo: "Resolução Nº 1.821"
-data_publicacao: "1991-04-24"
+data: "1991-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS CONDIÇÕES PARA FINANCIAMENTO DE CUSTEIO DE CEVADA - SAFRA 1991."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-24"
 ementa: "DIVULGA AS CONDIÇÕES PARA FINANCIAMENTO DE CUSTEIO DE CEVADA - SAFRA 1991."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.821
 

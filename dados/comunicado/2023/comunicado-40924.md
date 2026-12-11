@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40924"
+id: "bcb:comunicado:40924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40924"
 titulo: "Comunicado N° 40.924"
-data_publicacao: "2023-11-20"
+data: "2023-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 17 de novembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-20"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 17 de novembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.924
 

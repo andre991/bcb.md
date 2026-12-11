@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24543"
+id: "bcb:comunicado:24543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24543"
 titulo: "Comunicado Nº 24.543"
-data_publicacao: "2013-09-23"
+data: "2013-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Sol Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Sol Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.543
 

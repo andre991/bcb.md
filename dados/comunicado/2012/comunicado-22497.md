@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22497"
+id: "bcb:comunicado:22497"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22497"
 titulo: "Comunicado Nº 22.497"
-data_publicacao: "2012-05-17"
+data: "2012-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Sudeste Paraense - Sicredi Carajás PA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22497"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-17"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Sudeste Paraense - Sicredi Carajás PA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22497"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.497
 

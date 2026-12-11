@@ -1,15 +1,20 @@
 ---
-id: "resolucao-230"
+id: "bcb:resolucao:230"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "230"
 titulo: "Resolução Nº 230"
-data_publicacao: "1972-09-01"
+data: "1972-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTO DO FUNDO DE PARTICIPACAO PARA EXECUCAO DO PROGRAMA DE INTEGRACAO SOCIAL (PIS) - ALTERACAO DA DISTRIBUICAO DOS SALARIOS DO EMPREGADO QUE OBEDECERA A NOVOS PESOS PROPORCIONAIS, ALTERANDO OS ARTIGOS 26, DO REGULAMENTO ANEXO A RESOLUCAO 174, DE 21/02/71, E 16 DO REGULAMENTO ANEXO A RESOLUCAO 183, DE 27/04/71."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=230"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-09-01"
 ementa: "REGULAMENTO DO FUNDO DE PARTICIPACAO PARA EXECUCAO DO PROGRAMA DE INTEGRACAO SOCIAL (PIS) - ALTERACAO DA DISTRIBUICAO DOS SALARIOS DO EMPREGADO QUE OBEDECERA A NOVOS PESOS PROPORCIONAIS, ALTERANDO OS ARTIGOS 26, DO REGULAMENTO ANEXO A RESOLUCAO 174, DE 21/02/71, E 16 DO REGULAMENTO ANEXO A RESOLUCAO 183, DE 27/04/71."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=230"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 230
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32928"
+id: "bcb:comunicado:32928"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32928"
 titulo: "Comunicado N° 32.928"
-data_publicacao: "2018-12-21"
+data: "2018-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 20 de dezembro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32928"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-21"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 20 de dezembro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32928"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.928
 

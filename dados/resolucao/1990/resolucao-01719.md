@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1719"
+id: "bcb:resolucao:1719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1719"
 titulo: "Resolução Nº 1.719"
-data_publicacao: "1990-05-29"
+data: "1990-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A NEGOCIAÇÃO DE TÍTULOS EMITIDOS ANTERIORMENTE A 16.03.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-29"
 ementa: "ESCLARECE SOBRE A NEGOCIAÇÃO DE TÍTULOS EMITIDOS ANTERIORMENTE A 16.03.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.719
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-328"
+id: "bcb:ato-de-diretor:328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "328"
 titulo: "ATO-DE-DIRETOR N. 000328"
-data_publicacao: "2006-03-30"
+data: "2006-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a partir de 31.03.2006, FRANCISCO JOSÉ GROSSL (matrícula 3.430.670-6) da função de Relator da Comissão que procede a INQUERITO na empresa OBJETIVA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial (CNPJ 79.197.976/0001-56), com sede em Curitiba (PR), para a qual foi nomeado pelo ATO DE DIRETOR 320, de 22.11.2005, publicado no Diário Oficial da União de 24.11.2005, em razão de autorização para afastar-se do país com o fim de participar de curso no exterior, conforme despacho do Presidente do Banco Central do Brasil de 08.03.2006, publicado no Diário Oficial da União de 10.03.2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-30"
 ementa: "I - dispensar, a partir de 31.03.2006, FRANCISCO JOSÉ GROSSL (matrícula 3.430.670-6) da função de Relator da Comissão que procede a INQUERITO na empresa OBJETIVA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial (CNPJ 79.197.976/0001-56), com sede em Curitiba (PR), para a qual foi nomeado pelo ATO DE DIRETOR 320, de 22.11.2005, publicado no Diário Oficial da União de 24.11.2005, em razão de autorização para afastar-se do país com o fim de participar de curso no exterior, conforme despacho do Presidente do Banco Central do Brasil de 08.03.2006, publicado no Diário Oficial da União de 10.03.2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000328
 

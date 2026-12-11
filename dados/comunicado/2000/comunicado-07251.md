@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7251"
+id: "bcb:comunicado:7251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7251"
 titulo: "COMUNICADO N. 007251"
-data_publicacao: "2000-01-28"
+data: "2000-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Multas do Sistema de Registros de Opera- coes de credito com o Setor Publico CADIP - Recursos de 2a.instancia"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-28"
 ementa: "Multas do Sistema de Registros de Opera- coes de credito com o Setor Publico CADIP - Recursos de 2a.instancia"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007251
 

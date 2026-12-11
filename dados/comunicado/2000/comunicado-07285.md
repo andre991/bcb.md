@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7285"
+id: "bcb:comunicado:7285"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7285"
 titulo: "COMUNICADO N. 007285"
-data_publicacao: "2000-02-15"
+data: "2000-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de diretor na Polaris Corretora de Cambio S.A. _ em constituicao"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7285"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-15"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de diretor na Polaris Corretora de Cambio S.A. _ em constituicao"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7285"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007285
 

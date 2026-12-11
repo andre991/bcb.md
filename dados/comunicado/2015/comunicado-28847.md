@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28847"
+id: "bcb:comunicado:28847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28847"
 titulo: "Comunicado N° 28.847"
-data_publicacao: "2015-12-07"
+data: "2015-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Santander (Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Santander (Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.847
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7716"
+id: "bcb:comunicado:7716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7716"
 titulo: "COMUNICADO N. 007716"
-data_publicacao: "2000-07-21"
+data: "2000-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao do liquidante da EDEL SEGURADORA S.A. - Em Liquidacao Extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-21"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao do liquidante da EDEL SEGURADORA S.A. - Em Liquidacao Extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007716
 

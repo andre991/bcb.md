@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39810"
+id: "bcb:comunicado:39810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39810"
 titulo: "Comunicado N° 39.810"
-data_publicacao: "2023-02-15"
+data: "2023-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 14 de fevereiro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-15"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 14 de fevereiro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.810
 

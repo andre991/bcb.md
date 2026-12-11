@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3033"
+id: "bcb:carta-circular:3033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3033"
 titulo: "Carta Circular Nº 3.033"
-data_publicacao: "2002-08-07"
+data: "2002-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Cria desdobramento de subgrupo e títulos no Cosif e estabelece outros procedimentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-07"
 ementa: "Cria desdobramento de subgrupo e títulos no Cosif e estabelece outros procedimentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.033
 

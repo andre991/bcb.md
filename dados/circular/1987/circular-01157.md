@@ -1,15 +1,20 @@
 ---
-id: "circular-1157"
+id: "bcb:circular:1157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1157"
 titulo: "Circular Nº 1.157"
-data_publicacao: "1987-04-22"
+data: "1987-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGACAO DE DISPOSITIVO DE CIRCULAR - PROPOE A REVOGACAO DO ITEM 10 DA CIRCULAR 1120, DE 30/01/87, QUE DISPOE SOBRE CONTINGENCIAMENTO DO CREDITO DAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-04-22"
 ementa: "REVOGACAO DE DISPOSITIVO DE CIRCULAR - PROPOE A REVOGACAO DO ITEM 10 DA CIRCULAR 1120, DE 30/01/87, QUE DISPOE SOBRE CONTINGENCIAMENTO DO CREDITO DAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.157
 

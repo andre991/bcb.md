@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3430"
+id: "bcb:carta-circular:3430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3430"
 titulo: "Carta Circular Nº 3.430"
-data_publicacao: "2010-02-11"
+data: "2010-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece aspectos relacionados à prevenção e combate às atividades relacionadas com os crimes previstos na Lei nº 9.613, de 3 de março de 1998, tratados na Circular nº 3.461, de 24 de julho de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-11"
 ementa: "Esclarece aspectos relacionados à prevenção e combate às atividades relacionadas com os crimes previstos na Lei nº 9.613, de 3 de março de 1998, tratados na Circular nº 3.461, de 24 de julho de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.430
 

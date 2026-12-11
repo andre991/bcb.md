@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2660"
+id: "bcb:carta-circular:2660"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2660"
 titulo: "Carta Circular Nº 2.660"
-data_publicacao: "1996-06-24"
+data: "1996-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da captacao antecipada de poupanca popular destinada a aquisicao de linhas telefonicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2660"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-24"
 ementa: "Esclarece acerca da captacao antecipada de poupanca popular destinada a aquisicao de linhas telefonicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2660"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.660
 

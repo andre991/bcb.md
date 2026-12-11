@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4765"
+id: "bcb:comunicado:4765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4765"
 titulo: "COMUNICADO N. 004765"
-data_publicacao: "1995-09-08"
+data: "1995-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 06 de setembro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-08"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 06 de setembro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004765
 

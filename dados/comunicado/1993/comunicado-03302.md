@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3302"
+id: "bcb:comunicado:3302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3302"
 titulo: "COMUNICADO N. 003302"
-data_publicacao: "1993-05-05"
+data: "1993-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NOVO PROCEDIMENTO PARA A MO- VIMENTACAO DE PROCESSOS DO PROAGRO JUL- GADOS E DECIDIDOS PELA CER."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-05"
 ementa: "ESTABELECE NOVO PROCEDIMENTO PARA A MO- VIMENTACAO DE PROCESSOS DO PROAGRO JUL- GADOS E DECIDIDOS PELA CER."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003302
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1289"
+id: "bcb:resolucao:1289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1289"
 titulo: "Resolução Nº 1.289"
-data_publicacao: "1987-03-20"
+data: "1987-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova os Regulamentos que disciplinam a constituição, o funcionamento e a administração de Sociedade de Investimento - Capital Estrangeiro, Fundo de Investimento - Capital Estrangeiro e Carteira de Títulos e Valores Mobiliários mantida no País por entidades mencionadas no art. 2º do Decreto-lei nº 2.285, de 23.07.86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-20"
 ementa: "Aprova os Regulamentos que disciplinam a constituição, o funcionamento e a administração de Sociedade de Investimento - Capital Estrangeiro, Fundo de Investimento - Capital Estrangeiro e Carteira de Títulos e Valores Mobiliários mantida no País por entidades mencionadas no art. 2º do Decreto-lei nº 2.285, de 23.07.86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.289
 

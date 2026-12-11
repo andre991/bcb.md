@@ -1,15 +1,20 @@
 ---
-id: "circular-3298"
+id: "bcb:circular:3298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3298"
 titulo: "Circular Nº 3.298"
-data_publicacao: "2005-11-01"
+data: "2005-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Regulamento da Custódia de Numerário do Banco Central do Brasil e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-01"
 ementa: "Divulga o Regulamento da Custódia de Numerário do Banco Central do Brasil e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.298
 

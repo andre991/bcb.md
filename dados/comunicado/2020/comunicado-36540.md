@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36540"
+id: "bcb:comunicado:36540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36540"
 titulo: "Comunicado N° 36.540"
-data_publicacao: "2020-12-18"
+data: "2020-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos e prazos para a versão 5.02, ordinária, do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-18"
 ementa: "Comunica procedimentos e prazos para a versão 5.02, ordinária, do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.540
 

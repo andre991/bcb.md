@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2142"
+id: "bcb:resolucao:2142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2142"
 titulo: "Resolução Nº 2.142"
-data_publicacao: "1995-02-22"
+data: "1995-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende temporariamente a contratação das operações de arrendamento mercantil especificadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-22"
 ementa: "Suspende temporariamente a contratação das operações de arrendamento mercantil especificadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.142
 

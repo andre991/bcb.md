@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4295"
+id: "bcb:resolucao:4295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4295"
 titulo: "Resolução Nº 4.295"
-data_publicacao: "2013-12-20"
+data: "2013-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do art. 7º da Resolução nº 3.284, de 25 de maio de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-20"
 ementa: "Altera a redação do art. 7º da Resolução nº 3.284, de 25 de maio de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.295
 

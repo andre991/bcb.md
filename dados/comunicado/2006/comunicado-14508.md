@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14508"
+id: "bcb:comunicado:14508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14508"
 titulo: "COMUNICADO N. 014508"
-data_publicacao: "2006-05-17"
+data: "2006-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores das Regiões Metropolitana, Vale dos Sinos e Paranhana - Sicredi Empreendedores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-17"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores das Regiões Metropolitana, Vale dos Sinos e Paranhana - Sicredi Empreendedores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014508
 

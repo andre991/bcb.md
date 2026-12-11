@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4223"
+id: "bcb:resolucao:4223"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4223"
 titulo: "Resolução Nº 4.223"
-data_publicacao: "2013-06-12"
+data: "2013-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os termos e as condições de financiamento para a aquisição de móveis e eletrodomésticos pelo público do Programa Minha Casa, Minha Vida (PMCMV)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4223"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-12"
 ementa: "Estabelece os termos e as condições de financiamento para a aquisição de móveis e eletrodomésticos pelo público do Programa Minha Casa, Minha Vida (PMCMV)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4223"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.223
 

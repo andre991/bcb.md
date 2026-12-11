@@ -1,15 +1,20 @@
 ---
-id: "circular-1534"
+id: "bcb:circular:1534"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1534"
 titulo: "Circular Nº 1.534"
-data_publicacao: "1989-09-15"
+data: "1989-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Mercado de Câmbio de Taxas Flutuantes - Atualização nº 4"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1534"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-09-15"
 ementa: "Mercado de Câmbio de Taxas Flutuantes - Atualização nº 4"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1534"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.534
 

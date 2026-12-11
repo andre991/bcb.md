@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4931"
+id: "bcb:resolucao-cmn:4931"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4931"
 titulo: "Resolução CMN N° 4.931"
-data_publicacao: "2021-07-29"
+data: "2021-07-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Revoga as Resoluções do Conselho Monetário Nacional ns. 3.243, de 28 de outubro de 2004, 3.758, de 9 de julho de 2009, 4.223, de 12 de junho de 2013, 4.273, de 16 de outubro de 2013, e 4.393, de 19 de dezembro de 2014, em atendimento ao Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4931"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-29"
 ementa: "Revoga as Resoluções do Conselho Monetário Nacional ns. 3.243, de 28 de outubro de 2004, 3.758, de 9 de julho de 2009, 4.223, de 12 de junho de 2013, 4.273, de 16 de outubro de 2013, e 4.393, de 19 de dezembro de 2014, em atendimento ao Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4931"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.931
 

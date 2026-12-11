@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24988"
+id: "bcb:comunicado:24988"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24988"
 titulo: "Comunicado Nº 24.988"
-data_publicacao: "2013-12-17"
+data: "2013-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 15 de janeiro de 2014, a autorização para operar no mercado de câmbio detida pela BCM Turismo e Câmbio Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24988"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-17"
 ementa: "Divulga que, em 15 de janeiro de 2014, a autorização para operar no mercado de câmbio detida pela BCM Turismo e Câmbio Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24988"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.988
 

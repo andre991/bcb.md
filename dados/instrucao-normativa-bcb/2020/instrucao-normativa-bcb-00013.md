@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-13"
+id: "bcb:instrucao-normativa-bcb:13"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "13"
 titulo: "Instrução Normativa BCB N° 13"
-data_publicacao: "2020-09-03"
+data: "2020-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a prestação de informação ao Banco Central do Brasil de movimentações em contas em reais tituladas por embaixada, repartição consular ou representação de organismo internacional reconhecido pelo Governo brasileiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=13"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-03"
 ementa: "Divulga procedimentos para a prestação de informação ao Banco Central do Brasil de movimentações em contas em reais tituladas por embaixada, repartição consular ou representação de organismo internacional reconhecido pelo Governo brasileiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=13"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 13
 

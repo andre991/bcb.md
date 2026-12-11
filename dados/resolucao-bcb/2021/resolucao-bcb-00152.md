@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-152"
+id: "bcb:resolucao-bcb:152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "152"
 titulo: "Resolução BCB N° 152"
-data_publicacao: "2021-10-06"
+data: "2021-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 4.032, de 23 de junho de 2020, que dispõe sobre a estrutura inicial responsável pela governança do processo de implementação do Open Banking no País."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-06"
 ementa: "Altera a Circular nº 4.032, de 23 de junho de 2020, que dispõe sobre a estrutura inicial responsável pela governança do processo de implementação do Open Banking no País."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 152
 

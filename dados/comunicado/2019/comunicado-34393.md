@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34393"
+id: "bcb:comunicado:34393"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34393"
 titulo: "Comunicado N° 34.393"
-data_publicacao: "2019-10-09"
+data: "2019-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 8 de outubro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34393"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-09"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 8 de outubro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34393"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.393
 

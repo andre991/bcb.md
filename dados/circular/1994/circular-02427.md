@@ -1,15 +1,20 @@
 ---
-id: "circular-2427"
+id: "bcb:circular:2427"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2427"
 titulo: "Circular Nº 2.427"
-data_publicacao: "1994-06-22"
+data: "1994-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS E PROCEDIMENTOS A SEREM OBSERVADOS POR OCASIÃO DA TROCA DE CRUZEIROS REAIS POR REAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2427"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-22"
 ementa: "ESTABELECE NORMAS E PROCEDIMENTOS A SEREM OBSERVADOS POR OCASIÃO DA TROCA DE CRUZEIROS REAIS POR REAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2427"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.427
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2333"
+id: "bcb:carta-circular:2333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2333"
 titulo: "Carta Circular Nº 2.333"
-data_publicacao: "1992-10-29"
+data: "1992-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PRAZO MINIMO PARA A CONTRATACAO DE OPERACOES DIRETAS DE CREDITOS EXTERNOS, NAO ABRANGIDAS NA CIRCULAR N. 2.134, DE 12.02.92 E NA CARTA-CIRCULAR N. 2.269, DE 24.04.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-29"
 ementa: "ESTABELECE PRAZO MINIMO PARA A CONTRATACAO DE OPERACOES DIRETAS DE CREDITOS EXTERNOS, NAO ABRANGIDAS NA CIRCULAR N. 2.134, DE 12.02.92 E NA CARTA-CIRCULAR N. 2.269, DE 24.04.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.333
 

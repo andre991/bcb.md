@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27134"
+id: "bcb:comunicado:27134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27134"
 titulo: "Comunicado Nº 27.134"
-data_publicacao: "2015-01-22"
+data: "2015-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da Centrocred S.A. Crédito, Financiamento e Investimentos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-22"
 ementa: "Divulga Declaração de Propósito relativa à constituição da Centrocred S.A. Crédito, Financiamento e Investimentos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.134
 

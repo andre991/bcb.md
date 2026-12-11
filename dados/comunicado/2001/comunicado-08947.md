@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8947"
+id: "bcb:comunicado:8947"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8947"
 titulo: "COMUNICADO N. 008947"
-data_publicacao: "2001-10-16"
+data: "2001-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12, 13, 14 e 15 de outubro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8947"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-16"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12, 13, 14 e 15 de outubro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8947"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008947
 

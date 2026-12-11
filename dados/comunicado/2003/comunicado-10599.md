@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10599"
+id: "bcb:comunicado:10599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10599"
 titulo: "COMUNICADO N. 010599"
-data_publicacao: "2003-01-06"
+data: "2003-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGAÇÃO DO BOLETIM - 0016 02/01/2003-FECHAMENTO, PELA TRAN- SAÇÃO PTAX 800"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-06"
 ementa: "DIVULGAÇÃO DO BOLETIM - 0016 02/01/2003-FECHAMENTO, PELA TRAN- SAÇÃO PTAX 800"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010599
 

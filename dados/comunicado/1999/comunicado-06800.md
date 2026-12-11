@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6800"
+id: "bcb:comunicado:6800"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6800"
 titulo: "COMUNICADO N. 006800"
-data_publicacao: "1999-06-22"
+data: "1999-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da MARVEL ADMINISTRACAO DE CONSORCIOS S/C LTDA., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6800"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-22"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da MARVEL ADMINISTRACAO DE CONSORCIOS S/C LTDA., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6800"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006800
 

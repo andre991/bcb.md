@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2804"
+id: "bcb:resolucao:2804"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2804"
 titulo: "Resolução Nº 2.804"
-data_publicacao: "2000-12-21"
+data: "2000-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre controles do risco de liquidez."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2804"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-21"
 ementa: "Dispõe sobre controles do risco de liquidez."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2804"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.804
 

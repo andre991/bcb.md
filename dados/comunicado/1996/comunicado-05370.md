@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5370"
+id: "bcb:comunicado:5370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5370"
 titulo: "COMUNICADO N. 005370"
-data_publicacao: "1996-11-12"
+data: "1996-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 09, 10 e 11 de no- vembro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-12"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 09, 10 e 11 de no- vembro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005370
 

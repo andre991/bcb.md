@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2757"
+id: "bcb:comunicado:2757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2757"
 titulo: "COMUNICADO N. 002757"
-data_publicacao: "1992-03-13"
+data: "1992-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO - ESCLARECIMENTO SOBRE O COMUNICADO N. 2747, DE 12.03.92."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-13"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO - ESCLARECIMENTO SOBRE O COMUNICADO N. 2747, DE 12.03.92."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002757
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2501"
+id: "bcb:comunicado:2501"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2501"
 titulo: "COMUNICADO N. 002501"
-data_publicacao: "1991-08-09"
+data: "1991-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE AGOSTO DE 1991 E A TRD PARA OS DIAS 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 26, 27, 28, 29 E 30 DE AGOSTO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2501"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-09"
 ementa: "FIXA A TR PARA O MES DE AGOSTO DE 1991 E A TRD PARA OS DIAS 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 26, 27, 28, 29 E 30 DE AGOSTO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2501"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002501
 

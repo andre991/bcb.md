@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24668"
+id: "bcb:comunicado:24668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24668"
 titulo: "Comunicado Nº 24.668"
-data_publicacao: "2013-10-16"
+data: "2013-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Pernambucanas Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Pernambucanas Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.668
 

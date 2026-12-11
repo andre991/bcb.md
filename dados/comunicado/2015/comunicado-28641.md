@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28641"
+id: "bcb:comunicado:28641"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28641"
 titulo: "Comunicado N° 28.641"
-data_publicacao: "2015-10-21"
+data: "2015-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 22 de outubro de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28641"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-21"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 22 de outubro de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28641"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.641
 

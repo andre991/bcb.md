@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19602"
+id: "bcb:comunicado:19602"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19602"
 titulo: "COMUNICADO N. 019602"
-data_publicacao: "2010-04-19"
+data: "2010-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cooperativo do Brasil S.A. - Bancoob."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19602"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-19"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cooperativo do Brasil S.A. - Bancoob."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19602"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019602
 

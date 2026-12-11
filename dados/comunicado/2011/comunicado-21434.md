@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21434"
+id: "bcb:comunicado:21434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21434"
 titulo: "COMUNICADO N. 021434"
-data_publicacao: "2011-09-01"
+data: "2011-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa Central de Crédito Rural Horizontes Novos - CREHNOR CENTRAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-01"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa Central de Crédito Rural Horizontes Novos - CREHNOR CENTRAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021434
 

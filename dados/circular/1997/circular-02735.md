@@ -1,15 +1,20 @@
 ---
-id: "circular-2735"
+id: "bcb:circular:2735"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2735"
 titulo: "Circular Nº 2.735"
-data_publicacao: "1997-01-09"
+data: "1997-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Mercado de Câmbio de Taxas Flutuantes Alteração nº 45 - Cartões de Crédito Internacionais e Vendas de Moeda Estrangeira"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2735"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-09"
 ementa: "Mercado de Câmbio de Taxas Flutuantes Alteração nº 45 - Cartões de Crédito Internacionais e Vendas de Moeda Estrangeira"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2735"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.735
 

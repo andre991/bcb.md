@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10971"
+id: "bcb:comunicado:10971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10971"
 titulo: "COMUNICADO N. 010971"
-data_publicacao: "2003-04-28"
+data: "2003-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de \"swap\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-28"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de \"swap\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010971
 

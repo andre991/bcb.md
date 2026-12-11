@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2589"
+id: "bcb:carta-circular:2589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2589"
 titulo: "Carta Circular Nº 2.589"
-data_publicacao: "1995-10-16"
+data: "1995-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Promove modificacoes no Documento n. 24 do Manual de Credito Rural (MCR) e esclarece sobre a aplicabilidade das disposicoes da Resolucao n. 2.194, de 31.08.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-16"
 ementa: "Promove modificacoes no Documento n. 24 do Manual de Credito Rural (MCR) e esclarece sobre a aplicabilidade das disposicoes da Resolucao n. 2.194, de 31.08.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.589
 

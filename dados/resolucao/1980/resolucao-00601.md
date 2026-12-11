@@ -1,15 +1,20 @@
 ---
-id: "resolucao-601"
+id: "bcb:resolucao:601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "601"
 titulo: "Resolução Nº 601"
-data_publicacao: "1980-02-13"
+data: "1980-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "SOJA E SEUS DERIVADOS - ALTERACAO DAS ALIQUOTAS DO IMPOSTO DE EXPORTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-02-13"
 ementa: "SOJA E SEUS DERIVADOS - ALTERACAO DAS ALIQUOTAS DO IMPOSTO DE EXPORTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 601
 

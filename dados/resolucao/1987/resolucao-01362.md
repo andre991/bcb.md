@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1362"
+id: "bcb:resolucao:1362"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1362"
 titulo: "Resolução Nº 1.362"
-data_publicacao: "1987-07-30"
+data: "1987-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "ENTIDADES FECHADAS DE PREVIDENCIA PRIVADA - ALTERACAO DA COMPOSICAO DAS APLICACOES DE RECURSOS - PROPOSTA DE ALTERACAO E CONSOLIDACAO DAS NORMAS EM VIGOR - REVOGACAO DA RESOLUCAO 794, DE 11/01/83, 1168, DE 11/08/86 E 1279, DE 20/03/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1362"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-30"
 ementa: "ENTIDADES FECHADAS DE PREVIDENCIA PRIVADA - ALTERACAO DA COMPOSICAO DAS APLICACOES DE RECURSOS - PROPOSTA DE ALTERACAO E CONSOLIDACAO DAS NORMAS EM VIGOR - REVOGACAO DA RESOLUCAO 794, DE 11/01/83, 1168, DE 11/08/86 E 1279, DE 20/03/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1362"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.362
 

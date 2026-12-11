@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3712"
+id: "bcb:comunicado:3712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3712"
 titulo: "COMUNICADO N. 003712"
-data_publicacao: "1994-02-03"
+data: "1994-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 01 DE FEVEREIRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-03"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 01 DE FEVEREIRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003712
 

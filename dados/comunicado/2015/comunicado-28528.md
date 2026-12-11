@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28528"
+id: "bcb:comunicado:28528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28528"
 titulo: "Comunicado N° 28.528"
-data_publicacao: "2015-09-25"
+data: "2015-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do BES Investimento do Brasil S.A. Banco de Investimento (em processo de mudança de denominação para Haitong Banco de Investimento do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-25"
 ementa: "Divulga Declaração de Propósito de responsabilidade do BES Investimento do Brasil S.A. Banco de Investimento (em processo de mudança de denominação para Haitong Banco de Investimento do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.528
 

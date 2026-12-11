@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3521"
+id: "bcb:comunicado:3521"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3521"
 titulo: "COMUNICADO N. 003521"
-data_publicacao: "1993-09-22"
+data: "1993-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a suspensao do impedimento pa- ra a pratica de operacoes de credito rural e agroindustrial, na forma do MCR 1-6-12 e MCA 1-4-12."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3521"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-22"
 ementa: "Comunica a suspensao do impedimento pa- ra a pratica de operacoes de credito rural e agroindustrial, na forma do MCR 1-6-12 e MCA 1-4-12."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3521"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003521
 

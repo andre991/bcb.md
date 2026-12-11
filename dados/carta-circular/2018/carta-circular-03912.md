@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3912"
+id: "bcb:carta-circular:3912"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3912"
 titulo: "Carta Circular N° 3.912"
-data_publicacao: "2018-10-05"
+data: "2018-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novo leiaute de arquivo para remessa de informações do Sistema Câmbio, de que tratam os artigos 32-A e 63 da Circular nº 3.691, de 16 de dezembro de 2013"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3912"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-05"
 ementa: "Divulga novo leiaute de arquivo para remessa de informações do Sistema Câmbio, de que tratam os artigos 32-A e 63 da Circular nº 3.691, de 16 de dezembro de 2013"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3912"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.912
 

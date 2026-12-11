@@ -1,15 +1,20 @@
 ---
-id: "circular-2659"
+id: "bcb:circular:2659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2659"
 titulo: "Circular Nº 2.659"
-data_publicacao: "1996-02-07"
+data: "1996-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o prazo para utilização do crédito por consorciado contemplado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-07"
 ementa: "Dispõe sobre o prazo para utilização do crédito por consorciado contemplado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.659
 

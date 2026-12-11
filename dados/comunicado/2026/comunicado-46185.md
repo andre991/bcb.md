@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46185"
+id: "bcb:comunicado:46185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46185"
 titulo: "Comunicado N° 46.185"
-data_publicacao: "2026-10-27"
+data: "2026-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-27"
 ementa: "Prorroga o prazo para conclusão de inquérito"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.185
 

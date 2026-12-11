@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3104"
+id: "bcb:carta-circular:3104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3104"
 titulo: "Carta Circular Nº 3.104"
-data_publicacao: "2003-11-04"
+data: "2003-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimento a ser adotado com relação às solicitações judiciais encaminhadas pelo Poder Judiciário e repassadas ao Sistema Financeiro Nacional pelo Banco Central do Brasil, por meio da Internet - BACEN JUD."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-04"
 ementa: "Divulga procedimento a ser adotado com relação às solicitações judiciais encaminhadas pelo Poder Judiciário e repassadas ao Sistema Financeiro Nacional pelo Banco Central do Brasil, por meio da Internet - BACEN JUD."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.104
 

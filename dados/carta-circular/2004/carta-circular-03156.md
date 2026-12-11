@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3156"
+id: "bcb:carta-circular:3156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3156"
 titulo: "Carta Circular Nº 3.156"
-data_publicacao: "2004-12-30"
+data: "2004-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da utilização do crédito em operações de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-30"
 ementa: "Esclarece acerca da utilização do crédito em operações de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.156
 

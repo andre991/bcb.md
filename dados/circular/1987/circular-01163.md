@@ -1,15 +1,20 @@
 ---
-id: "circular-1163"
+id: "bcb:circular:1163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1163"
 titulo: "Circular Nº 1.163"
-data_publicacao: "1987-04-24"
+data: "1987-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "LINHAS DE CREDITO EM MOEDAS ESTRANGEIRAS - FINANCIAMENTO A EXPORTACAO. PROPOE SEJA ABERTA LINHA DE CREDITO ESPECIAL AOS BANCOS AUTORIZADOS A OPERAR EM CAMBIO, PARA FINANCIAMENTO DO REPASSE A ESTE ORGAO DO VALOR DAS COMPRAS DE EXPORTACAO REALIZADAS POR AQUELES ESTABELECIMENTOS PARA ENTREGA FUTURA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-04-24"
 ementa: "LINHAS DE CREDITO EM MOEDAS ESTRANGEIRAS - FINANCIAMENTO A EXPORTACAO. PROPOE SEJA ABERTA LINHA DE CREDITO ESPECIAL AOS BANCOS AUTORIZADOS A OPERAR EM CAMBIO, PARA FINANCIAMENTO DO REPASSE A ESTE ORGAO DO VALOR DAS COMPRAS DE EXPORTACAO REALIZADAS POR AQUELES ESTABELECIMENTOS PARA ENTREGA FUTURA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.163
 

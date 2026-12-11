@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2496"
+id: "bcb:carta-circular:2496"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2496"
 titulo: "Carta Circular Nº 2.496"
-data_publicacao: "1994-09-09"
+data: "1994-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca dos procedimentos para publicacao de demonstracoes financeiras pelas administradoras de consorcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2496"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-09"
 ementa: "Esclarece acerca dos procedimentos para publicacao de demonstracoes financeiras pelas administradoras de consorcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2496"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.496
 

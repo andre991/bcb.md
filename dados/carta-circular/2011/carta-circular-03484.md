@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3484"
+id: "bcb:carta-circular:3484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3484"
 titulo: "Carta Circular Nº 3.484"
-data_publicacao: "2011-01-25"
+data: "2011-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos operacionais a serem observados em leilão de moeda estrangeira no mercado interbancário de câmbio, para liquidação a termo, e altera a Carta-Circular nº 3.395, de 23 de abril de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-25"
 ementa: "Divulga procedimentos operacionais a serem observados em leilão de moeda estrangeira no mercado interbancário de câmbio, para liquidação a termo, e altera a Carta-Circular nº 3.395, de 23 de abril de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.484
 

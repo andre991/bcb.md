@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2728"
+id: "bcb:resolucao:2728"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2728"
 titulo: "Resolução Nº 2.728"
-data_publicacao: "2000-06-14"
+data: "2000-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações nas condições aplicáveis aos financiamentos ao amparo de recursos do Fundo de Terras e da Reforma Agrária - Banco da Terra, de que tratam a Lei Complementar nº 93, de 1998, e o Decreto nº 3.475, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2728"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-14"
 ementa: "Dispõe sobre alterações nas condições aplicáveis aos financiamentos ao amparo de recursos do Fundo de Terras e da Reforma Agrária - Banco da Terra, de que tratam a Lei Complementar nº 93, de 1998, e o Decreto nº 3.475, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2728"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.728
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2073"
+id: "bcb:circular:2073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2073"
 titulo: "Circular Nº 2.073"
-data_publicacao: "1991-10-31"
+data: "1991-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a verificação do atendimento do percentual mínimo de aplicação de recursos dos depósitos especiais remunerados em operações de crédito rural e o depósito junto ao banco central efetuado por insuficiência em aplicações da espécie."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-31"
 ementa: "Altera a verificação do atendimento do percentual mínimo de aplicação de recursos dos depósitos especiais remunerados em operações de crédito rural e o depósito junto ao banco central efetuado por insuficiência em aplicações da espécie."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.073
 

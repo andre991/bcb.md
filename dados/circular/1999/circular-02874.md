@@ -1,15 +1,20 @@
 ---
-id: "circular-2874"
+id: "bcb:circular:2874"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2874"
 titulo: "Circular Nº 2.874"
-data_publicacao: "1999-03-10"
+data: "1999-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Plano Contábil das Instituições do Sistema Financeiro Nacional - COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2874"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-10"
 ementa: "Altera o Plano Contábil das Instituições do Sistema Financeiro Nacional - COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2874"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.874
 

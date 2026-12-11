@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33854"
+id: "bcb:comunicado:33854"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33854"
 titulo: "Comunicado N° 33.854"
-data_publicacao: "2019-07-12"
+data: "2019-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Economia e Crédito Mútuo dos Funcionários e Prestadores de Serviço da Cocred Copercana Canaoeste Sicoob Cred Copercana."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33854"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-12"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Economia e Crédito Mútuo dos Funcionários e Prestadores de Serviço da Cocred Copercana Canaoeste Sicoob Cred Copercana."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33854"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.854
 

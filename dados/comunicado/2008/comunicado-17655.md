@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17655"
+id: "bcb:comunicado:17655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17655"
 titulo: "COMUNICADO N. 017655"
-data_publicacao: "2008-11-10"
+data: "2008-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Fator S.A. Corretora de Valores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-10"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Fator S.A. Corretora de Valores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017655
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3959"
+id: "bcb:resolucao:3959"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3959"
 titulo: "Resolução Nº 3.959"
-data_publicacao: "2011-03-31"
+data: "2011-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.954, de 24 de fevereiro de 2011, que dispõe sobre a contratação de correspondentes no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3959"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-31"
 ementa: "Altera a Resolução nº 3.954, de 24 de fevereiro de 2011, que dispõe sobre a contratação de correspondentes no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3959"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.959
 

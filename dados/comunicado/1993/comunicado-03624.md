@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3624"
+id: "bcb:comunicado:3624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3624"
 titulo: "COMUNICADO N. 003624"
-data_publicacao: "1993-12-08"
+data: "1993-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "LANCAMENTO EM CIRCULACAO DAS MOEDAS DE 50 E 100 CRUZEIROS REAIS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-08"
 ementa: "LANCAMENTO EM CIRCULACAO DAS MOEDAS DE 50 E 100 CRUZEIROS REAIS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003624
 

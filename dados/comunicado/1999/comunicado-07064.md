@@ -1,14 +1,18 @@
 ---
-id: "comunicado-7064"
+id: "bcb:comunicado:7064"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7064"
 titulo: "COMUNICADO N. 007064"
-data_publicacao: "1999-11-18"
+data: "1999-11-18"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7064"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-18"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7064"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007064
 

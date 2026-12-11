@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-17"
+id: "bcb:instrucao-normativa-bcb:17"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "17"
 titulo: "Instrução Normativa BCB N° 17"
-data_publicacao: "2020-09-18"
+data: "2020-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a disponibilização gradual, em ambiente de produção, das funcionalidades e os horários de operação do Sistema de Pagamentos Instantâneos (SPI) que serão observados até o atingimento do seu pleno funcionamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=17"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-18"
 ementa: "Divulga a disponibilização gradual, em ambiente de produção, das funcionalidades e os horários de operação do Sistema de Pagamentos Instantâneos (SPI) que serão observados até o atingimento do seu pleno funcionamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=17"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 17
 

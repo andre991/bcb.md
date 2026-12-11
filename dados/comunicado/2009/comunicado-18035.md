@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18035"
+id: "bcb:comunicado:18035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18035"
 titulo: "COMUNICADO N. 018035"
-data_publicacao: "2009-02-05"
+data: "2009-02-05"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-05"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018035
 

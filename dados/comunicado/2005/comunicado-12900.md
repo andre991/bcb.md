@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12900"
+id: "bcb:comunicado:12900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12900"
 titulo: "COMUNICADO N. 012900"
-data_publicacao: "2005-01-20"
+data: "2005-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 19 de janeiro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-20"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 19 de janeiro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012900
 

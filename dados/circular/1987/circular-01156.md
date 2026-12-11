@@ -1,15 +1,20 @@
 ---
-id: "circular-1156"
+id: "bcb:circular:1156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1156"
 titulo: "Circular Nº 1.156"
-data_publicacao: "1987-04-15"
+data: "1987-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "OTN - DIVULGACAO DO COEFICIENTE DE ATUALIZACAO MENSAL - ITEM III DA RESOLUCAO 1216, DE 24/11/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-04-15"
 ementa: "OTN - DIVULGACAO DO COEFICIENTE DE ATUALIZACAO MENSAL - ITEM III DA RESOLUCAO 1216, DE 24/11/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.156
 

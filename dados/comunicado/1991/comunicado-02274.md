@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2274"
+id: "bcb:comunicado:2274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2274"
 titulo: "COMUNICADO N. 002274"
-data_publicacao: "1991-01-09"
+data: "1991-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGA O COMUNICADO N. 2.272, DE 02.01.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-09"
 ementa: "REVOGA O COMUNICADO N. 2.272, DE 02.01.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002274
 

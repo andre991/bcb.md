@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3018"
+id: "bcb:carta-circular:3018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3018"
 titulo: "Carta Circular Nº 3.018"
-data_publicacao: "2002-04-22"
+data: "2002-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o título 14 do Regulamento do Mercado de Câmbio de Taxas Flutuantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-22"
 ementa: "Altera o título 14 do Regulamento do Mercado de Câmbio de Taxas Flutuantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.018
 

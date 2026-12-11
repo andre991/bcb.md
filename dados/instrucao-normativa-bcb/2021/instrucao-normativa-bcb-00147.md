@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-147"
+id: "bcb:instrucao-normativa-bcb:147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "147"
 titulo: "Instrução Normativa BCB N° 147"
-data_publicacao: "2021-09-02"
+data: "2021-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos a serem observados na remessa do documento Estatísticas Bancárias Internacionais (EBI), de que trata a Resolução BCB nº 132, de 24 de agosto de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-02"
 ementa: "Estabelece os procedimentos a serem observados na remessa do documento Estatísticas Bancárias Internacionais (EBI), de que trata a Resolução BCB nº 132, de 24 de agosto de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 147
 

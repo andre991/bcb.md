@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-337"
+id: "bcb:resolucao-bcb:337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "337"
 titulo: "Resolução BCB N° 337"
-data_publicacao: "2023-08-22"
+data: "2023-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 277, de 31 de dezembro de 2022, que regulamenta a Lei nº 14.286, de 29 de dezembro de 2021, em relação ao mercado de câmbio e ao ingresso no País e à saída do País de valores em reais e em moeda estrangeira, e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-22"
 ementa: "Altera a Resolução BCB nº 277, de 31 de dezembro de 2022, que regulamenta a Lei nº 14.286, de 29 de dezembro de 2021, em relação ao mercado de câmbio e ao ingresso no País e à saída do País de valores em reais e em moeda estrangeira, e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 337
 

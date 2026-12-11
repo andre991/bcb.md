@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2692"
+id: "bcb:carta-circular:2692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2692"
 titulo: "Carta Circular Nº 2.692"
-data_publicacao: "1996-10-18"
+data: "1996-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece datas para a expansao da cobranca eletronica e do processamento eletronico de cheques, altera os prazos de devolucao de cheques em pracas centralizadas e da outras providencias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-18"
 ementa: "Estabelece datas para a expansao da cobranca eletronica e do processamento eletronico de cheques, altera os prazos de devolucao de cheques em pracas centralizadas e da outras providencias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.692
 

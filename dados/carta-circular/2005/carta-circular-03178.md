@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3178"
+id: "bcb:carta-circular:3178"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3178"
 titulo: "Carta Circular Nº 3.178"
-data_publicacao: "2005-03-24"
+data: "2005-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera procedimentos contábeis aplicáveis às operações realizadas no mercado de câmbio e cria, exclui e mantém rubricas no Cosif e altera o Conef."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3178"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-24"
 ementa: "Altera procedimentos contábeis aplicáveis às operações realizadas no mercado de câmbio e cria, exclui e mantém rubricas no Cosif e altera o Conef."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3178"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.178
 

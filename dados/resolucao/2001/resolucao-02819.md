@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2819"
+id: "bcb:resolucao:2819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2819"
 titulo: "Resolução Nº 2.819"
-data_publicacao: "2001-02-22"
+data: "2001-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivo do Regulamento anexo à Resolução 2.690, de 2000, que disciplina a constituição, a organização e o funcionamento das bolsas de valores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-22"
 ementa: "Altera dispositivo do Regulamento anexo à Resolução 2.690, de 2000, que disciplina a constituição, a organização e o funcionamento das bolsas de valores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.819
 

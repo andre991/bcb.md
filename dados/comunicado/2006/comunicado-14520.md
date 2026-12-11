@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14520"
+id: "bcb:comunicado:14520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14520"
 titulo: "COMUNICADO N. 014520"
-data_publicacao: "2006-05-19"
+data: "2006-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio do Consórcio Nacional Apollo S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-19"
 ementa: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio do Consórcio Nacional Apollo S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014520
 

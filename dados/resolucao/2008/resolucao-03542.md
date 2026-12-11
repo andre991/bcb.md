@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3542"
+id: "bcb:resolucao:3542"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3542"
 titulo: "Resolução Nº 3.542"
-data_publicacao: "2008-02-28"
+data: "2008-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os arts. 9º-B e 9º-I da Resolução nº 2.827, de 30 de março de 2001 - Amplia limites para a contratação de operações de crédito para execução de ações de saneamento ambiental e para operações no âmbito do Programa de Atendimento Habitacional (PróMoradia) e dos Projetos Multissetoriais Integrados (PMI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3542"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-28"
 ementa: "Altera os arts. 9º-B e 9º-I da Resolução nº 2.827, de 30 de março de 2001 - Amplia limites para a contratação de operações de crédito para execução de ações de saneamento ambiental e para operações no âmbito do Programa de Atendimento Habitacional (PróMoradia) e dos Projetos Multissetoriais Integrados (PMI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3542"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.542
 

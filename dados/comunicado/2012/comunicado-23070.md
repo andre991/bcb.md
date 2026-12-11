@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23070"
+id: "bcb:comunicado:23070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23070"
 titulo: "Comunicado Nº 23.070"
-data_publicacao: "2012-10-25"
+data: "2012-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco J.P. Morgan S.A., na J.P. Morgan Corretora de Câmbio e Valores Mobiliários S.A., na J.P. Morgan S.A. Distribuidora de Títulos e Valores Mobiliários e no JP Morgan Chase Bank, National Association."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco J.P. Morgan S.A., na J.P. Morgan Corretora de Câmbio e Valores Mobiliários S.A., na J.P. Morgan S.A. Distribuidora de Títulos e Valores Mobiliários e no JP Morgan Chase Bank, National Association."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.070
 

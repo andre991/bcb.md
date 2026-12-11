@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19279"
+id: "bcb:comunicado:19279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19279"
 titulo: "COMUNICADO N. 019279"
-data_publicacao: "2010-01-21"
+data: "2010-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à transferência de controle societário da Concórdia S/A Corretora de Valores Mobiliários, Câmbio e Commodities"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-21"
 ementa: "Divulga Declaração de Propósito relativa à transferência de controle societário da Concórdia S/A Corretora de Valores Mobiliários, Câmbio e Commodities"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019279
 

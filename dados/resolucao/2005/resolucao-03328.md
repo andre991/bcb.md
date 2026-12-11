@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3328"
+id: "bcb:resolucao:3328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3328"
 titulo: "Resolução Nº 3.328"
-data_publicacao: "2005-11-24"
+data: "2005-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera procedimentos para a apuração da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR) no último dia útil do ano."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-24"
 ementa: "Altera procedimentos para a apuração da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR) no último dia útil do ano."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.328
 

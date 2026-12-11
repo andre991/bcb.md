@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2021"
+id: "bcb:resolucao:2021"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2021"
 titulo: "Resolução Nº 2.021"
-data_publicacao: "1993-10-27"
+data: "1993-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o tratamento cambial a ser dispensado às importações da Zona Franca de Manaus."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2021"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-27"
 ementa: "Dispõe sobre o tratamento cambial a ser dispensado às importações da Zona Franca de Manaus."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2021"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.021
 

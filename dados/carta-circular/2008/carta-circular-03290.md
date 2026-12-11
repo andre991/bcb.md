@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3290"
+id: "bcb:carta-circular:3290"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3290"
 titulo: "Carta Circular Nº 3.290"
-data_publicacao: "2008-01-02"
+data: "2008-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema de Registro de Operações de Crédito com o Setor Público (Cadip) - divulga instruções para o registro como inadimplentes no Cadip, de emitentes de dívida mobiliária vencida."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3290"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-02"
 ementa: "Sistema de Registro de Operações de Crédito com o Setor Público (Cadip) - divulga instruções para o registro como inadimplentes no Cadip, de emitentes de dívida mobiliária vencida."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3290"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.290
 

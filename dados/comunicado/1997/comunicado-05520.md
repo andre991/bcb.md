@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5520"
+id: "bcb:comunicado:5520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5520"
 titulo: "COMUNICADO N. 005520"
-data_publicacao: "1997-02-21"
+data: "1997-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da MERCADO DTVM LTDA., a nomeacao do respectivo liquidante e a incidencia de indis- ponibilidade sobre os bens do con- trolador e ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-21"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da MERCADO DTVM LTDA., a nomeacao do respectivo liquidante e a incidencia de indis- ponibilidade sobre os bens do con- trolador e ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005520
 

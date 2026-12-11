@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2586"
+id: "bcb:resolucao:2586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2586"
 titulo: "Resolução Nº 2.586"
-data_publicacao: "1998-12-23"
+data: "1998-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação do prazo de vencimento dos Empréstimos do Governo Federal Sem Opção de Venda (EGF/SOV) relativos a sementes de milho e de sorgo da safra 1997/98."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-23"
 ementa: "Dispõe sobre prorrogação do prazo de vencimento dos Empréstimos do Governo Federal Sem Opção de Venda (EGF/SOV) relativos a sementes de milho e de sorgo da safra 1997/98."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.586
 

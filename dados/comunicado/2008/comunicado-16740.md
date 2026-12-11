@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16740"
+id: "bcb:comunicado:16740"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16740"
 titulo: "COMUNICADO N. 016740"
-data_publicacao: "2008-04-04"
+data: "2008-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Credito de Livre Admissão de Associados da Região de Palmeira das Missões - SICREDI GRANDE PALMEIRA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16740"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Credito de Livre Admissão de Associados da Região de Palmeira das Missões - SICREDI GRANDE PALMEIRA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16740"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016740
 

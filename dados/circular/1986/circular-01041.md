@@ -1,15 +1,20 @@
 ---
-id: "circular-1041"
+id: "bcb:circular:1041"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1041"
 titulo: "Circular Nº 1.041"
-data_publicacao: "1986-06-19"
+data: "1986-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGACAO ATE 31/08/86 PARA A CONTABILIZACAO DOS EFEITOS DOS AJUSTES DE CONVERSAO MONETARIA E DOS REAJUSTES \"PRORATA\" DAS OPERACOES ATIVAS E PASSIVAS, CONTRATADAS ATE 27/02/86, COM OU SEM CLAUSULA DE CORRECAO MONETARIA, PREVISTOS NOS ITENS 6 E 7 DA CIRCULAR 1009, DE 20/03/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1041"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-06-19"
 ementa: "PRORROGACAO ATE 31/08/86 PARA A CONTABILIZACAO DOS EFEITOS DOS AJUSTES DE CONVERSAO MONETARIA E DOS REAJUSTES \"PRORATA\" DAS OPERACOES ATIVAS E PASSIVAS, CONTRATADAS ATE 27/02/86, COM OU SEM CLAUSULA DE CORRECAO MONETARIA, PREVISTOS NOS ITENS 6 E 7 DA CIRCULAR 1009, DE 20/03/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1041"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.041
 

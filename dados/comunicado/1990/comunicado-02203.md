@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2203"
+id: "bcb:comunicado:2203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2203"
 titulo: "COMUNICADO N. 002203"
-data_publicacao: "1990-09-28"
+data: "1990-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA, O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC) E O VALOR REFERENCIAL DE FINANCIAMENTO (VRF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-28"
 ementa: "DIVULGA OS FATORES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA, O VALOR DA UNIDADE PADRAO DE CAPITAL (UPC) E O VALOR REFERENCIAL DE FINANCIAMENTO (VRF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002203
 

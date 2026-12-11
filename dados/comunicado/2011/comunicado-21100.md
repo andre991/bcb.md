@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21100"
+id: "bcb:comunicado:21100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21100"
 titulo: "COMUNICADO N. 021100"
-data_publicacao: "2011-05-26"
+data: "2011-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento de Alagoas S.A. - Afal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento de Alagoas S.A. - Afal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021100
 

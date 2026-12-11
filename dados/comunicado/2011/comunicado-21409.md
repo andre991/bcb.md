@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21409"
+id: "bcb:comunicado:21409"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21409"
 titulo: "COMUNICADO N. 021409"
-data_publicacao: "2011-08-25"
+data: "2011-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Domus Companhia Hipotecária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21409"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-25"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Domus Companhia Hipotecária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21409"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021409
 

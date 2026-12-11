@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4610"
+id: "bcb:comunicado:4610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4610"
 titulo: "COMUNICADO N. 004610"
-data_publicacao: "1995-05-30"
+data: "1995-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Informa sobre a disponibilidade de transacao no Sistema de Informacoes Banco Central (SISBACEN) prevista no art. 5. da Circular n. 2.570, de 10.05.95, e presta outros esclarecimen- tos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-30"
 ementa: "Informa sobre a disponibilidade de transacao no Sistema de Informacoes Banco Central (SISBACEN) prevista no art. 5. da Circular n. 2.570, de 10.05.95, e presta outros esclarecimen- tos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004610
 

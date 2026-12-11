@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-42"
+id: "bcb:instrucao-normativa-bcb:42"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "42"
 titulo: "Instrução Normativa BCB N° 42"
-data_publicacao: "2020-11-11"
+data: "2020-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para remessa de informações que possam afetar a reputação das pessoas especificadas nos incisos I e II do art. 1º da Resolução CMN nº 4.859, de 23 de outubro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=42"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-11"
 ementa: "Divulga procedimentos para remessa de informações que possam afetar a reputação das pessoas especificadas nos incisos I e II do art. 1º da Resolução CMN nº 4.859, de 23 de outubro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=42"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 42
 

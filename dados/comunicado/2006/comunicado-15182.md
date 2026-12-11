@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15182"
+id: "bcb:comunicado:15182"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15182"
 titulo: "COMUNICADO N. 015182"
-data_publicacao: "2006-12-27"
+data: "2006-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção e constituição da empresa Hencorp Commcor Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15182"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção e constituição da empresa Hencorp Commcor Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15182"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015182
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-732"
+id: "bcb:resolucao:732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "732"
 titulo: "Resolução Nº 732"
-data_publicacao: "1982-04-28"
+data: "1982-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO, SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - FIXACAO DA ALIQUOTA ZERO PARA AS OPERACOES DE EGF - EMPRESTIMO DO GOVERNO FEDERAL DE SOJA E SEUS DERIVADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-04-28"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO, SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - FIXACAO DA ALIQUOTA ZERO PARA AS OPERACOES DE EGF - EMPRESTIMO DO GOVERNO FEDERAL DE SOJA E SEUS DERIVADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 732
 

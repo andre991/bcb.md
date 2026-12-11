@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30547"
+id: "bcb:comunicado:30547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30547"
 titulo: "Comunicado N° 30.547"
-data_publicacao: "2017-03-24"
+data: "2017-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a decretacão da liquidacão extrajudicial da Cooperativa de Crédito Rural Horizontes Novos de Novo Sarandi - Crehnor Sarandi, a nomeacão do liquidante extrajudicial e a indisponibilidade dos bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-24"
 ementa: "Divulga a decretacão da liquidacão extrajudicial da Cooperativa de Crédito Rural Horizontes Novos de Novo Sarandi - Crehnor Sarandi, a nomeacão do liquidante extrajudicial e a indisponibilidade dos bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.547
 

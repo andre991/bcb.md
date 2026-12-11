@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-264"
+id: "bcb:ato-do-presidente:264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "264"
 titulo: "ATO-PRESI N. 000264"
-data_publicacao: "1995-04-28"
+data: "1995-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar regime de administracao especial tempo- raria, pelo prazo de 12 (doze) meses, na RONDONIA CREDITO IMOBILIARIO S.A. (CGC n. 04.924.130/0001-71), com sede em Porto Velho (RO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-28"
 ementa: "I - decretar regime de administracao especial tempo- raria, pelo prazo de 12 (doze) meses, na RONDONIA CREDITO IMOBILIARIO S.A. (CGC n. 04.924.130/0001-71), com sede em Porto Velho (RO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000264
 

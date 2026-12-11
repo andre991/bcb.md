@@ -1,15 +1,20 @@
 ---
-id: "resolucao-106"
+id: "bcb:resolucao:106"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "106"
 titulo: "Resolução Nº 106"
-data_publicacao: "1968-12-11"
+data: "1968-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES ANONIMAS DE CAPITAL ABERTO - NORMAS BASICAS A SEREM OBSERVADAS PARA A EMISSAO, PELO BANCO CENTRAL, DE CERTIFICADOS DA CONDICAO DE CAPITAL ABERTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=106"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-12-11"
 ementa: "SOCIEDADES ANONIMAS DE CAPITAL ABERTO - NORMAS BASICAS A SEREM OBSERVADAS PARA A EMISSAO, PELO BANCO CENTRAL, DE CERTIFICADOS DA CONDICAO DE CAPITAL ABERTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=106"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 106
 

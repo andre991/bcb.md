@@ -1,15 +1,20 @@
 ---
-id: "resolucao-82"
+id: "bcb:resolucao:82"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "82"
 titulo: "Resolução Nº 82"
-data_publicacao: "1968-01-03"
+data: "1968-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "IMPORTACOES - ALTERACOES DA SISTEMATICA EM VIGOR - PERMISSAO PARA FECHAMENTO DE CAMBIO TAMBEM APOS A INTERNACAO DA MERCADORIA - OBRIGATORIEDADE DA PREVIA EMISSAO DE GUIA DE IMPORTACAO, LICENCA DE IMPORTACAO OU DECLARACAO, CONFORME O CASO, PARA O FECHAMENTO DO CAMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=82"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-01-03"
 ementa: "IMPORTACOES - ALTERACOES DA SISTEMATICA EM VIGOR - PERMISSAO PARA FECHAMENTO DE CAMBIO TAMBEM APOS A INTERNACAO DA MERCADORIA - OBRIGATORIEDADE DA PREVIA EMISSAO DE GUIA DE IMPORTACAO, LICENCA DE IMPORTACAO OU DECLARACAO, CONFORME O CASO, PARA O FECHAMENTO DO CAMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=82"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 82
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1793"
+id: "bcb:circular:1793"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1793"
 titulo: "Circular Nº 1.793"
-data_publicacao: "1990-08-10"
+data: "1990-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE DESREGULAMENTAÇÃO REVOGAÇÃO DE NORMATIVOS NÃO MAIS APLICÁVEIS AO SISTEMA FINANCEIRO NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1793"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-10"
 ementa: "PROGRAMA DE DESREGULAMENTAÇÃO REVOGAÇÃO DE NORMATIVOS NÃO MAIS APLICÁVEIS AO SISTEMA FINANCEIRO NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1793"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.793
 

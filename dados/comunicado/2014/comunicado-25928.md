@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25928"
+id: "bcb:comunicado:25928"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25928"
 titulo: "Comunicado Nº 25.928"
-data_publicacao: "2014-05-30"
+data: "2014-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica instruções sobre a remessa do documento de código 3026 - Dados Individualizados Complementares de Risco de Crédito, do Sistema de Informações de Crédito (SCR), referente à data-base de dezembro de 2013, e o não envio do documento de código 3025 - Clientes Solicitados pelo Banco Central do Brasil, por parte do Departamento de Monitoramento do Sistema Financeiro (Desig)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25928"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-30"
 ementa: "Comunica instruções sobre a remessa do documento de código 3026 - Dados Individualizados Complementares de Risco de Crédito, do Sistema de Informações de Crédito (SCR), referente à data-base de dezembro de 2013, e o não envio do documento de código 3025 - Clientes Solicitados pelo Banco Central do Brasil, por parte do Departamento de Monitoramento do Sistema Financeiro (Desig)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25928"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.928
 

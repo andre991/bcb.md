@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2566"
+id: "bcb:resolucao:2566"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2566"
 titulo: "Resolução Nº 2.566"
-data_publicacao: "1998-11-06"
+data: "1998-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre condições e procedimentos a serem observados com relação ao processo de alongamento de dívidas originárias de crédito rural, de que tratam a Lei nº 9.138, de 29.11.95, e normativos complementares."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2566"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-06"
 ementa: "Dispõe sobre condições e procedimentos a serem observados com relação ao processo de alongamento de dívidas originárias de crédito rural, de que tratam a Lei nº 9.138, de 29.11.95, e normativos complementares."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2566"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.566
 

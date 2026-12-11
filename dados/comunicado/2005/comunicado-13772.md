@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13772"
+id: "bcb:comunicado:13772"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13772"
 titulo: "COMUNICADO N. 013772"
-data_publicacao: "2005-10-11"
+data: "2005-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores o arquivamento do inquérito realizado na E-FINANCIAL TECNOLOGIA E SERVIÇOS LTDA. e o levantamento do gravame de indisponibilidade sobre os bens de ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13772"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-10-11"
 ementa: "Comunica às instituições financeiras e bolsas de valores o arquivamento do inquérito realizado na E-FINANCIAL TECNOLOGIA E SERVIÇOS LTDA. e o levantamento do gravame de indisponibilidade sobre os bens de ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13772"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013772
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29488"
+id: "bcb:comunicado:29488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29488"
 titulo: "Comunicado N° 29.488"
-data_publicacao: "2016-05-12"
+data: "2016-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Banrisul S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-12"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Banrisul S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.488
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1950"
+id: "bcb:resolucao:1950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1950"
 titulo: "Resolução Nº 1.950"
-data_publicacao: "1992-08-07"
+data: "1992-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE MEDIDAS DE AMPARO A PEQUENOS PRODUTORES DOS ESTADOS DO MATO GROSSO DO SUL E SÃO PAULO PREJUDICADOS POR FENÔMENOS CLIMÁTICOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-07"
 ementa: "DISPÕE SOBRE MEDIDAS DE AMPARO A PEQUENOS PRODUTORES DOS ESTADOS DO MATO GROSSO DO SUL E SÃO PAULO PREJUDICADOS POR FENÔMENOS CLIMÁTICOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.950
 

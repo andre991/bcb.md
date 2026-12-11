@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2924"
+id: "bcb:resolucao:2924"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2924"
 titulo: "Resolução Nº 2.924"
-data_publicacao: "2002-01-17"
+data: "2002-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de Empréstimos do Governo Federal (EGF) para produtos da safra Norte/Nordeste 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2924"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-17"
 ementa: "Dispõe sobre concessão de Empréstimos do Governo Federal (EGF) para produtos da safra Norte/Nordeste 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2924"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.924
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2345"
+id: "bcb:carta-circular:2345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2345"
 titulo: "Carta Circular Nº 2.345"
-data_publicacao: "1993-01-25"
+data: "1993-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a classificação das instituições financeiras e revoga a Carta Circular n. 1.735, de 20.10.87."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-25"
 ementa: "Dispõe sobre a classificação das instituições financeiras e revoga a Carta Circular n. 1.735, de 20.10.87."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.345
 

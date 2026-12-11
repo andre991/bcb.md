@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10346"
+id: "bcb:comunicado:10346"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10346"
 titulo: "COMUNICADO N. 010346"
-data_publicacao: "2002-10-30"
+data: "2002-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações de venda de Notas do do Banco Central do Brasil - Série Especial (NBCE) vinculadas à reali- zação de operações de \"swap\", ambas a cotações preestabelecidas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10346"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-30"
 ementa: "Divulga condições para a realização de operações de venda de Notas do do Banco Central do Brasil - Série Especial (NBCE) vinculadas à reali- zação de operações de \"swap\", ambas a cotações preestabelecidas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10346"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010346
 

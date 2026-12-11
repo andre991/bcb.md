@@ -1,15 +1,20 @@
 ---
-id: "circular-1786"
+id: "bcb:circular:1786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1786"
 titulo: "Circular Nº 1.786"
-data_publicacao: "1990-07-27"
+data: "1990-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "DEFINICAO DA DATA A SER CONSIDERADA COMO CONCLUSAO DE CONTRATO DE FINANCIAMENTO HABITACIONAL COMO SENDO A DO CUMPRIMENTO DE TODAS AS FORMALIDADES IMPOSTAS AO COMPRADOR E AO VENDEDOR, INCLUSIVE O REGISTRO DO CONTRATO NO CARTORIO DE REGISTRO DE IMOVEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-27"
 ementa: "DEFINICAO DA DATA A SER CONSIDERADA COMO CONCLUSAO DE CONTRATO DE FINANCIAMENTO HABITACIONAL COMO SENDO A DO CUMPRIMENTO DE TODAS AS FORMALIDADES IMPOSTAS AO COMPRADOR E AO VENDEDOR, INCLUSIVE O REGISTRO DO CONTRATO NO CARTORIO DE REGISTRO DE IMOVEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.786
 

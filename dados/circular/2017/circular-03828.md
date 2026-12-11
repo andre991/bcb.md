@@ -1,15 +1,20 @@
 ---
-id: "circular-3828"
+id: "bcb:circular:3828"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3828"
 titulo: "Circular N° 3.828"
-data_publicacao: "2017-02-15"
+data: "2017-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.747, de 27 de fevereiro de 2015, que dispõe sobre as condições para registro das informações a respeito das garantias constituídas sobre imóveis, nos termos da Resolução nº 4.088, de 24 de maio de 2012, relativas às operações de crédito que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3828"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-15"
 ementa: "Altera a Circular nº 3.747, de 27 de fevereiro de 2015, que dispõe sobre as condições para registro das informações a respeito das garantias constituídas sobre imóveis, nos termos da Resolução nº 4.088, de 24 de maio de 2012, relativas às operações de crédito que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3828"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.828
 

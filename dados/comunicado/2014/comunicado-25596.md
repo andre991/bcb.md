@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25596"
+id: "bcb:comunicado:25596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25596"
 titulo: "Comunicado Nº 25.596"
-data_publicacao: "2014-04-08"
+data: "2014-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 05, 06 e 07 de abril de 2014."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-08"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 05, 06 e 07 de abril de 2014."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.596
 

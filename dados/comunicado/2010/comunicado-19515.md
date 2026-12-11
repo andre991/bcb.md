@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19515"
+id: "bcb:comunicado:19515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19515"
 titulo: "COMUNICADO N. 019515"
-data_publicacao: "2010-03-31"
+data: "2010-03-31"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-31"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019515
 

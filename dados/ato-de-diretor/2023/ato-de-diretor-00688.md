@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-688"
+id: "bcb:ato-de-diretor:688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "688"
 titulo: "Ato de Diretor N° 688"
-data_publicacao: "2023-12-14"
+data: "2023-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Encerra a liquidação extrajudicial da Dacasa Financeira S.A. Sociedade de Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-14"
 ementa: "Encerra a liquidação extrajudicial da Dacasa Financeira S.A. Sociedade de Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 688
 

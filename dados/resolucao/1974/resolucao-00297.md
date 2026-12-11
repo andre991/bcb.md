@@ -1,15 +1,20 @@
 ---
-id: "resolucao-297"
+id: "bcb:resolucao:297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "297"
 titulo: "Resolução Nº 297"
-data_publicacao: "1974-07-23"
+data: "1974-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS (COMEC) - AMPLIACAO DA COMPOSICAO. INCLUSAO DE REPRESENTANTE DAS SOCIEDADES ANONIMAS DE CAPITAL ABERTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-07-23"
 ementa: "COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS (COMEC) - AMPLIACAO DA COMPOSICAO. INCLUSAO DE REPRESENTANTE DAS SOCIEDADES ANONIMAS DE CAPITAL ABERTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 297
 

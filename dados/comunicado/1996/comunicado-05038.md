@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5038"
+id: "bcb:comunicado:5038"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5038"
 titulo: "COMUNICADO N. 005038"
-data_publicacao: "1996-03-11"
+data: "1996-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para o cadastramento de instituicoes participantes do Sistema Oferta Publica Formal Eletronica (OFPUB), previsto no novo Regu- lamento do Sistema Especial de Liquidacao e de Custodia (SELIC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5038"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-11"
 ementa: "Estabelece procedimentos para o cadastramento de instituicoes participantes do Sistema Oferta Publica Formal Eletronica (OFPUB), previsto no novo Regu- lamento do Sistema Especial de Liquidacao e de Custodia (SELIC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5038"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005038
 

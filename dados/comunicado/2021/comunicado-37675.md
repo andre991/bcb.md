@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37675"
+id: "bcb:comunicado:37675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37675"
 titulo: "Comunicado N° 37.675"
-data_publicacao: "2021-09-15"
+data: "2021-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da JeF Participações S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade da JeF Participações S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.675
 

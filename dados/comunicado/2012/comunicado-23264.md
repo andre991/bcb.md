@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23264"
+id: "bcb:comunicado:23264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23264"
 titulo: "Comunicado Nº 23.264"
-data_publicacao: "2012-12-18"
+data: "2012-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga resultado de leilão de venda conjugado com recompra de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-18"
 ementa: "Divulga resultado de leilão de venda conjugado com recompra de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.264
 

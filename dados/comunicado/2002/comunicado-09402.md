@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9402"
+id: "bcb:comunicado:9402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9402"
 titulo: "COMUNICADO N. 009402"
-data_publicacao: "2002-04-15"
+data: "2002-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao de autorida- de judiciaria referente ao levantamento do gravame de indisponibilidade sobre os bens de ex-administrador da massa falida do Banco Dracma S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-15"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao de autorida- de judiciaria referente ao levantamento do gravame de indisponibilidade sobre os bens de ex-administrador da massa falida do Banco Dracma S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009402
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16236"
+id: "bcb:comunicado:16236"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16236"
 titulo: "COMUNICADO N. 016236"
-data_publicacao: "2007-11-06"
+data: "2007-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 02, 03, 04 e 05 de novembro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16236"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-06"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 02, 03, 04 e 05 de novembro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16236"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016236
 

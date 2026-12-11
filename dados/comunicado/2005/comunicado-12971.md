@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12971"
+id: "bcb:comunicado:12971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12971"
 titulo: "COMUNICADO N. 012971"
-data_publicacao: "2005-02-09"
+data: "2005-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação de venda de títulos da carteira do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-09"
 ementa: "Divulga condições para a realização de operação de venda de títulos da carteira do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012971
 

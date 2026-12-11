@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39177"
+id: "bcb:comunicado:39177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39177"
 titulo: "Comunicado N° 39.177"
-data_publicacao: "2022-09-22"
+data: "2022-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-22"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.177
 

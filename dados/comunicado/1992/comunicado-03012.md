@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3012"
+id: "bcb:comunicado:3012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3012"
 titulo: "COMUNICADO N. 003012"
-data_publicacao: "1992-09-11"
+data: "1992-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE SETEMBRO DE 1992 E A TRD PARA OS DIAS 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 28, 29 E 30 DE SETEMBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-11"
 ementa: "FIXA A TR PARA O MES DE SETEMBRO DE 1992 E A TRD PARA OS DIAS 14, 15, 16, 17, 18, 21, 22, 23, 24, 25, 28, 29 E 30 DE SETEMBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003012
 

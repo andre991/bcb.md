@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15590"
+id: "bcb:comunicado:15590"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15590"
 titulo: "COMUNICADO N. 015590"
-data_publicacao: "2007-04-16"
+data: "2007-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de Administração no Banco de Investimentos Credit Suisse (Brasil) S.A. e na Credit Suisse (Brasil) S.A. Corretora de Títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15590"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de Administração no Banco de Investimentos Credit Suisse (Brasil) S.A. e na Credit Suisse (Brasil) S.A. Corretora de Títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15590"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015590
 

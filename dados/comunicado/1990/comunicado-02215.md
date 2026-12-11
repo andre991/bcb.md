@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2215"
+id: "bcb:comunicado:2215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2215"
 titulo: "COMUNICADO N. 002215"
-data_publicacao: "1990-10-31"
+data: "1990-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA E O VALOR REFERENCIAL DE FINANCIAMENTO (VRF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-31"
 ementa: "DIVULGA OS FATORES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA E O VALOR REFERENCIAL DE FINANCIAMENTO (VRF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002215
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25262"
+id: "bcb:comunicado:25262"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25262"
 titulo: "Comunicado Nº 25.262"
-data_publicacao: "2014-02-11"
+data: "2014-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25262"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-11"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25262"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.262
 

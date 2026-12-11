@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7438"
+id: "bcb:comunicado:7438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7438"
 titulo: "COMUNICADO N. 007438"
-data_publicacao: "2000-04-10"
+data: "2000-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de diretor- presidente no Banco Wachovia S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-10"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de diretor- presidente no Banco Wachovia S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007438
 

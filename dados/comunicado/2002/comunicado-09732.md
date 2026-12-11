@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9732"
+id: "bcb:comunicado:9732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9732"
 titulo: "COMUNICADO N. 009732"
-data_publicacao: "2002-07-10"
+data: "2002-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RESULTADO DO LEILAO DE VENDA CONJUGADO COM LEILAO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCARIO DE CAMBIO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-10"
 ementa: "DIVULGA RESULTADO DO LEILAO DE VENDA CONJUGADO COM LEILAO DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCARIO DE CAMBIO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009732
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41129"
+id: "bcb:comunicado:41129"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41129"
 titulo: "Comunicado N° 41.129"
-data_publicacao: "2024-01-15"
+data: "2024-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Dourada Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41129"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-15"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Dourada Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41129"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.129
 

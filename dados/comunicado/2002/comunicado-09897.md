@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9897"
+id: "bcb:comunicado:9897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9897"
 titulo: "COMUNICADO N. 009897"
-data_publicacao: "2002-08-13"
+data: "2002-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administradora do Consórcio Nacional Liderauto Ltda. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-13"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administradora do Consórcio Nacional Liderauto Ltda. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009897
 

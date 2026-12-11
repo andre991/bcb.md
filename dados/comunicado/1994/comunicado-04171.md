@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4171"
+id: "bcb:comunicado:4171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4171"
 titulo: "COMUNICADO N. 004171"
-data_publicacao: "1994-09-14"
+data: "1994-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 13 DE SETEMBRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-14"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 13 DE SETEMBRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004171
 

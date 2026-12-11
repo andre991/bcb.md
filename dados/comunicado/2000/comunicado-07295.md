@@ -1,14 +1,18 @@
 ---
-id: "comunicado-7295"
+id: "bcb:comunicado:7295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7295"
 titulo: "COMUNICADO N. 007295"
-data_publicacao: "2000-02-17"
+data: "2000-02-17"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-17"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007295
 

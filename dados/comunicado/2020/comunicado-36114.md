@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36114"
+id: "bcb:comunicado:36114"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36114"
 titulo: "Comunicado N° 36.114"
-data_publicacao: "2020-08-28"
+data: "2020-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Conbr Administradora de Consórcios Ltda."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36114"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Conbr Administradora de Consórcios Ltda."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36114"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.114
 

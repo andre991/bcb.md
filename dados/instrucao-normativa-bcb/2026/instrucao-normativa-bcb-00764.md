@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-764"
+id: "bcb:instrucao-normativa-bcb:764"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "764"
 titulo: "Instrução Normativa BCB N° 764"
-data_publicacao: "2026-07-20"
+data: "2026-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a seleção das instituições credenciadas a operar como dealers com o Departamento de Operações do Mercado Aberto (Demab)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=764"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-20"
 ementa: "Estabelece os procedimentos para a seleção das instituições credenciadas a operar como dealers com o Departamento de Operações do Mercado Aberto (Demab)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=764"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 764
 

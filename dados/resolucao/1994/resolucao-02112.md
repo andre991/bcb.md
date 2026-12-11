@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2112"
+id: "bcb:resolucao:2112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2112"
 titulo: "Resolução Nº 2.112"
-data_publicacao: "1994-10-13"
+data: "1994-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as alíquotas do imposto de exportação e dispõe sobre a base de cálculo e a conseqüência do inadimplemento da obrigação tributária."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-13"
 ementa: "Estabelece as alíquotas do imposto de exportação e dispõe sobre a base de cálculo e a conseqüência do inadimplemento da obrigação tributária."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.112
 

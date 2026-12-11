@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-85"
+id: "bcb:ato-do-presidente:85"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "85"
 titulo: "ATO-PRESI N. 000085"
-data_publicacao: "1994-09-16"
+data: "1994-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BRAS- BANCO S.A. BANCO COMERCIAL (CGC n. 62.111.745), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=85"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-16"
 ementa: "I - decretar a liquidacao extrajudicial do BRAS- BANCO S.A. BANCO COMERCIAL (CGC n. 62.111.745), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=85"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000085
 

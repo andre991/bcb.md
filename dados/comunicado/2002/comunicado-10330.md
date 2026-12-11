@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10330"
+id: "bcb:comunicado:10330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10330"
 titulo: "COMUNICADO N. 010330"
-data_publicacao: "2002-10-29"
+data: "2002-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Retifica resultados dos leilões de venda de moeda estrangeira vinculados à concessão de adiantamentos sobre contratos de câmbio de exportação, realizados nos dias 03 e 04 de setembro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-29"
 ementa: "Retifica resultados dos leilões de venda de moeda estrangeira vinculados à concessão de adiantamentos sobre contratos de câmbio de exportação, realizados nos dias 03 e 04 de setembro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010330
 

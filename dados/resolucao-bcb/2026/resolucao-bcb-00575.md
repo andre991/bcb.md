@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-575"
+id: "bcb:resolucao-bcb:575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "575"
 titulo: "Resolução BCB N° 575"
-data_publicacao: "2026-06-18"
+data: "2026-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 277, de 31 de dezembro de 2022, e a Resolução BCB nº 278, de 31 de dezembro de 2022, para dispor sobre contas de depósito em moeda estrangeira tituladas por pessoas jurídicas exportadoras de bens; por pessoas jurídicas residentes de direito privado devedoras de crédito externo; por sociedades sediadas no país com participação direta de não residente em seu capital social; e por pessoas jurídicas não residentes credoras de crédito externo a residentes ou com participação direta no capital de sociedade sediada no país."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-18"
 ementa: "Altera a Resolução BCB nº 277, de 31 de dezembro de 2022, e a Resolução BCB nº 278, de 31 de dezembro de 2022, para dispor sobre contas de depósito em moeda estrangeira tituladas por pessoas jurídicas exportadoras de bens; por pessoas jurídicas residentes de direito privado devedoras de crédito externo; por sociedades sediadas no país com participação direta de não residente em seu capital social; e por pessoas jurídicas não residentes credoras de crédito externo a residentes ou com participação direta no capital de sociedade sediada no país."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 575
 

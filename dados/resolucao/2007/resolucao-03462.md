@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3462"
+id: "bcb:resolucao:3462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3462"
 titulo: "Resolução Nº 3.462"
-data_publicacao: "2007-06-26"
+data: "2007-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o terceiro trimestre de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-26"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o terceiro trimestre de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.462
 

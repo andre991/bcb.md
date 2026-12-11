@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21411"
+id: "bcb:comunicado:21411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21411"
 titulo: "COMUNICADO N. 021411"
-data_publicacao: "2011-08-25"
+data: "2011-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Presta esclarecimento sobre a utilização de Nota Fiscal e de Documento Auxiliar da Nota Fiscal Eletrônica (DANFE) no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-25"
 ementa: "Presta esclarecimento sobre a utilização de Nota Fiscal e de Documento Auxiliar da Nota Fiscal Eletrônica (DANFE) no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021411
 

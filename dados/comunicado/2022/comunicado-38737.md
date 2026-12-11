@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38737"
+id: "bcb:comunicado:38737"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38737"
 titulo: "Comunicado N° 38.737"
-data_publicacao: "2022-06-06"
+data: "2022-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/08/2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38737"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-06"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/08/2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38737"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.737
 

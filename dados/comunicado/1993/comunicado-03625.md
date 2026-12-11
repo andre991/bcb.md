@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3625"
+id: "bcb:comunicado:3625"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3625"
 titulo: "COMUNICADO N. 003625"
-data_publicacao: "1993-12-08"
+data: "1993-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 04, 05 E 06 DE DEZEMBRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3625"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-08"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 04, 05 E 06 DE DEZEMBRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3625"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003625
 

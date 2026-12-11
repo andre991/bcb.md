@@ -1,15 +1,20 @@
 ---
-id: "circular-2591"
+id: "bcb:circular:2591"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2591"
 titulo: "Circular Nº 2.591"
-data_publicacao: "1995-07-12"
+data: "1995-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Excetua do prazo máximo estabelecido na Resolução nº 2.118, de 19.10.94, e do recolhimento compulsório de que trata a Circular nº 2.499, de 20.10.94, as operações do Programa de Geração de Emprego e Renda (PROGER) do Programa Comunidade Solidária, contratadas junto ao Banco do Brasil S.A. e ao Banco do Nordeste do Brasil S.A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2591"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-12"
 ementa: "Excetua do prazo máximo estabelecido na Resolução nº 2.118, de 19.10.94, e do recolhimento compulsório de que trata a Circular nº 2.499, de 20.10.94, as operações do Programa de Geração de Emprego e Renda (PROGER) do Programa Comunidade Solidária, contratadas junto ao Banco do Brasil S.A. e ao Banco do Nordeste do Brasil S.A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2591"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.591
 

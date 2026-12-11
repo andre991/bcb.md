@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23826"
+id: "bcb:comunicado:23826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23826"
 titulo: "Comunicado Nº 23.826"
-data_publicacao: "2013-04-26"
+data: "2013-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cooperativo do Brasil S.A. - Bancoob"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cooperativo do Brasil S.A. - Bancoob"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.826
 

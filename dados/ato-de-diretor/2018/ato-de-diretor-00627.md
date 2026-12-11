@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-627"
+id: "bcb:ato-de-diretor:627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "627"
 titulo: "Ato de Diretor N° 627"
-data_publicacao: "2018-03-29"
+data: "2018-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Designa servidora para integrar a Comissão que procede ao inquérito na empresa S. Hayata Corretora de Câmbio S.A. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-29"
 ementa: "Designa servidora para integrar a Comissão que procede ao inquérito na empresa S. Hayata Corretora de Câmbio S.A. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 627
 

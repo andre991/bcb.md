@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15338"
+id: "bcb:comunicado:15338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15338"
 titulo: "COMUNICADO N. 015338"
-data_publicacao: "2007-02-15"
+data: "2007-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 14 de fevereiro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-15"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 14 de fevereiro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015338
 

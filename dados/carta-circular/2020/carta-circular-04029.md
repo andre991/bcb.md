@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4029"
+id: "bcb:carta-circular:4029"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4029"
 titulo: "Carta Circular N° 4.029"
-data_publicacao: "2020-04-15"
+data: "2020-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga os prazos do cronograma de implantação das alterações do Leiaute e das Instruções de Preenchimento do Documento 3040 - Dados de Risco de Crédito e da descontinuação da remessa do arquivo ACRP100, de que trata a Carta Circular 3.972 de 5 de setembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4029"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-15"
 ementa: "Prorroga os prazos do cronograma de implantação das alterações do Leiaute e das Instruções de Preenchimento do Documento 3040 - Dados de Risco de Crédito e da descontinuação da remessa do arquivo ACRP100, de que trata a Carta Circular 3.972 de 5 de setembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4029"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.029
 

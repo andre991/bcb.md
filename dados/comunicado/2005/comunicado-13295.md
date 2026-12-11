@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13295"
+id: "bcb:comunicado:13295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13295"
 titulo: "COMUNICADO N. 013295"
-data_publicacao: "2005-05-03"
+data: "2005-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Atlas Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-03"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Atlas Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013295
 

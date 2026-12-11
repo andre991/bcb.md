@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25163"
+id: "bcb:comunicado:25163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25163"
 titulo: "Comunicado Nº 25.163"
-data_publicacao: "2014-01-23"
+data: "2014-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado do Rio Grande do Sul S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado do Rio Grande do Sul S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.163
 

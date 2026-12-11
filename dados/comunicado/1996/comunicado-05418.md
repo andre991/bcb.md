@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5418"
+id: "bcb:comunicado:5418"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5418"
 titulo: "COMUNICADO N. 005418"
-data_publicacao: "1996-12-17"
+data: "1996-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 14, 15 e 16 de de- zembro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5418"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-17"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 14, 15 e 16 de de- zembro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5418"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005418
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5074"
+id: "bcb:resolucao-cmn:5074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5074"
 titulo: "Resolução CMN N° 5.074"
-data_publicacao: "2023-05-18"
+data: "2023-05-18"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas no Programa de Modernização da Agricultura e Conservação dos Recursos Naturais (Moderagro), de que trata a Seção 4 do Capítulo 11 (Programas com Recursos do BNDES) do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-18"
 ementa: "Ajusta normas no Programa de Modernização da Agricultura e Conservação dos Recursos Naturais (Moderagro), de que trata a Seção 4 do Capítulo 11 (Programas com Recursos do BNDES) do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.074
 

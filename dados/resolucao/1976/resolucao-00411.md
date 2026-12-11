@@ -1,15 +1,20 @@
 ---
-id: "resolucao-411"
+id: "bcb:resolucao:411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "411"
 titulo: "Resolução Nº 411"
-data_publicacao: "1976-12-23"
+data: "1976-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento do Fundo Geral de Turismo - Fungetur."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-12-23"
 ementa: "Altera o regulamento do Fundo Geral de Turismo - Fungetur."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 411
 

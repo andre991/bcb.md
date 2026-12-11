@@ -1,15 +1,20 @@
 ---
-id: "circular-1324"
+id: "bcb:circular:1324"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1324"
 titulo: "Circular Nº 1.324"
-data_publicacao: "1988-06-30"
+data: "1988-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "OTN - PROPOE A DIVULGACAO DO VALOR NOMINAL MENSAL - JULHO DE 1988 - ITEM V DA RESOLUCAO 1338, DE 15/06/87 - ANEXA TABELA COM VALORES DAS OBRIGACOES EMITIDAS ATE 28/02/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1324"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-06-30"
 ementa: "OTN - PROPOE A DIVULGACAO DO VALOR NOMINAL MENSAL - JULHO DE 1988 - ITEM V DA RESOLUCAO 1338, DE 15/06/87 - ANEXA TABELA COM VALORES DAS OBRIGACOES EMITIDAS ATE 28/02/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1324"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.324
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2243"
+id: "bcb:comunicado:2243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2243"
 titulo: "COMUNICADO N. 002243"
-data_publicacao: "1990-12-04"
+data: "1990-12-04"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-04"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002243
 

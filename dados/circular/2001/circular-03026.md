@@ -1,15 +1,20 @@
 ---
-id: "circular-3026"
+id: "bcb:circular:3026"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3026"
 titulo: "Circular Nº 3.026"
-data_publicacao: "2001-02-01"
+data: "2001-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a observância dos padrões de capital realizado e de patrimônio líquido ajustado (PLA), bem como de limites operacionais previstos nos arts. 1º e 3º da Circular nº 2.861, de 1999, pelas administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3026"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-01"
 ementa: "Dispõe sobre a observância dos padrões de capital realizado e de patrimônio líquido ajustado (PLA), bem como de limites operacionais previstos nos arts. 1º e 3º da Circular nº 2.861, de 1999, pelas administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3026"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.026
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2981"
+id: "bcb:circular:2981"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2981"
 titulo: "Circular Nº 2.981"
-data_publicacao: "2000-04-28"
+data: "2000-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relativamente à autorização para a instalação de dependências, no exterior, e para a participação societária, direta ou indireta, no País e no exterior, por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2981"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-28"
 ementa: "Estabelece procedimentos relativamente à autorização para a instalação de dependências, no exterior, e para a participação societária, direta ou indireta, no País e no exterior, por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2981"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.981
 

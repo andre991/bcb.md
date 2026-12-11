@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-723"
+id: "bcb:instrucao-normativa-bcb:723"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "723"
 titulo: "Instrução Normativa BCB N° 723"
-data_publicacao: "2026-04-16"
+data: "2026-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o Anexo II (Códigos dos Recursos Obrigatórios - MCR 6-2) do Documento 6 (Demonstrativo das Exigibilidades e das Aplicações de Crédito Rural) do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=723"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-16"
 ementa: "Atualiza o Anexo II (Códigos dos Recursos Obrigatórios - MCR 6-2) do Documento 6 (Demonstrativo das Exigibilidades e das Aplicações de Crédito Rural) do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=723"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 723
 

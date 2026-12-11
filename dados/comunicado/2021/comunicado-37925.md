@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37925"
+id: "bcb:comunicado:37925"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37925"
 titulo: "Comunicado N° 37.925"
-data_publicacao: "2021-11-16"
+data: "2021-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 12 de novembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37925"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-16"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 12 de novembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37925"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.925
 

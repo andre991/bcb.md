@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38547"
+id: "bcb:comunicado:38547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38547"
 titulo: "Comunicado N° 38.547"
-data_publicacao: "2022-04-18"
+data: "2022-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 5.04 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-18"
 ementa: "Comunica atualização na versão 5.04 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.547
 

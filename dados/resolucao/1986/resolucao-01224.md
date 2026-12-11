@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1224"
+id: "bcb:resolucao:1224"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1224"
 titulo: "Resolução Nº 1.224"
-data_publicacao: "1986-11-28"
+data: "1986-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "INVESTIMENTO ESTRANGEIRO E MERCADO SECUNDARIO DE VALORES MOBILIARIOS - PROPOSTA DE REGULAMENTACAO PARA DISCIPLINAR A CONSTITUICAO, O FUNCIONAMENTO E ADMINISTRACAO DE FUNDOS DE INVESTIMENTO. CAPITAL ESTRANGEIRO E DE CARTEIRA DE TITULOS E VALORES MOBILIARIOS MANTIDA NO PAIS POR ENTIDADES MENCIONADAS NO ARTIGO SEGUNDO DO DECRETO-LEI 2285, DE 23/07/86 -ANEXA MINUTA DE REGULAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1224"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-28"
 ementa: "INVESTIMENTO ESTRANGEIRO E MERCADO SECUNDARIO DE VALORES MOBILIARIOS - PROPOSTA DE REGULAMENTACAO PARA DISCIPLINAR A CONSTITUICAO, O FUNCIONAMENTO E ADMINISTRACAO DE FUNDOS DE INVESTIMENTO. CAPITAL ESTRANGEIRO E DE CARTEIRA DE TITULOS E VALORES MOBILIARIOS MANTIDA NO PAIS POR ENTIDADES MENCIONADAS NO ARTIGO SEGUNDO DO DECRETO-LEI 2285, DE 23/07/86 -ANEXA MINUTA DE REGULAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1224"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.224
 

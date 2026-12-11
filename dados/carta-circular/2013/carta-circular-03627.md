@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3627"
+id: "bcb:carta-circular:3627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3627"
 titulo: "Carta Circular Nº 3.627"
-data_publicacao: "2013-12-27"
+data: "2013-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para a remessa das informações diárias referentes ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial e à apuração das respectivas parcelas no cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e de Capital Adicional, de que tratam as Resoluções ns. 3.488, de 29 de agosto de 2007, e 4.193, de 1º de março de 2013, e a Circular nº 3.399, de 23 de julho de 2008, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-27"
 ementa: "Dispõe sobre os procedimentos para a remessa das informações diárias referentes ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial e à apuração das respectivas parcelas no cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e de Capital Adicional, de que tratam as Resoluções ns. 3.488, de 29 de agosto de 2007, e 4.193, de 1º de março de 2013, e a Circular nº 3.399, de 23 de julho de 2008, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.627
 

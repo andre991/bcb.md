@@ -1,15 +1,20 @@
 ---
-id: "circular-2280"
+id: "bcb:circular:2280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2280"
 titulo: "Circular Nº 2.280"
-data_publicacao: "1993-02-16"
+data: "1993-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "REDEFINE REGRAS PARA EFEITO DO RECOLHIMENTO COMPULSÓRIO E DO ENCAIXE OBRIGATÓRIO SOBRE RECURSOS À VISTA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-02-16"
 ementa: "REDEFINE REGRAS PARA EFEITO DO RECOLHIMENTO COMPULSÓRIO E DO ENCAIXE OBRIGATÓRIO SOBRE RECURSOS À VISTA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.280
 

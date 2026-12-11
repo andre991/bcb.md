@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3596"
+id: "bcb:resolucao:3596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3596"
 titulo: "Resolução Nº 3.596"
-data_publicacao: "2008-07-31"
+data: "2008-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para linha de crédito especial, com subvenção econômica pela União, para financiamentos e empréstimos a empresas dos setores de pedras ornamentais; beneficiamento de madeira; beneficiamento de couro; calçados e artefatos de couro; de têxteis; de confecção, inclusive linha lar, de móveis de madeira, frutas (in natura e processadas), cerâmicas, softwares e prestação de serviços de tecnologia da informação e bens de capital (exceto veículos automotores para transporte de cargas e passageiros, embarcações, aeronaves, vagões e locomotivas ferroviários e metroviários, tratores, colheitadeiras e máquinas rodoviárias); e prorroga o prazo de contratação das operações de que trata a Resolução nº 3.504, de 26 de outubro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-31"
 ementa: "Estabelece condições para linha de crédito especial, com subvenção econômica pela União, para financiamentos e empréstimos a empresas dos setores de pedras ornamentais; beneficiamento de madeira; beneficiamento de couro; calçados e artefatos de couro; de têxteis; de confecção, inclusive linha lar, de móveis de madeira, frutas (in natura e processadas), cerâmicas, softwares e prestação de serviços de tecnologia da informação e bens de capital (exceto veículos automotores para transporte de cargas e passageiros, embarcações, aeronaves, vagões e locomotivas ferroviários e metroviários, tratores, colheitadeiras e máquinas rodoviárias); e prorroga o prazo de contratação das operações de que trata a Resolução nº 3.504, de 26 de outubro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.596
 

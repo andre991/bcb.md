@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18245"
+id: "bcb:comunicado:18245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18245"
 titulo: "COMUNICADO N. 018245"
-data_publicacao: "2009-03-27"
+data: "2009-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração em Administradora de Consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-27"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração em Administradora de Consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018245
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-193"
+id: "bcb:resolucao-bcb:193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "193"
 titulo: "Resolução BCB N° 193"
-data_publicacao: "2022-02-23"
+data: "2022-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida normativos que dispõem sobre a remessa ao Banco Central do Brasil de informações relativas a captações de recursos no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-23"
 ementa: "Consolida normativos que dispõem sobre a remessa ao Banco Central do Brasil de informações relativas a captações de recursos no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 193
 

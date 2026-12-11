@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3117"
+id: "bcb:resolucao:3117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3117"
 titulo: "Resolução Nº 3.117"
-data_publicacao: "2003-08-27"
+data: "2003-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alteração no prazo de vencimento de Empréstimos do Governo Federal Sem Opção de Venda (EGF/SOV) para café da safra 2002/2003, ao amparo de Recursos Obrigatórios (MCR 6-2) e no limite de crédito de Empréstimos do Governo Federal (EGF) de café, ao amparo de recursos controlados do crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-08-27"
 ementa: "Dispõe sobre alteração no prazo de vencimento de Empréstimos do Governo Federal Sem Opção de Venda (EGF/SOV) para café da safra 2002/2003, ao amparo de Recursos Obrigatórios (MCR 6-2) e no limite de crédito de Empréstimos do Governo Federal (EGF) de café, ao amparo de recursos controlados do crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.117
 

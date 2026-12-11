@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2099"
+id: "bcb:carta-circular:2099"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2099"
 titulo: "Carta Circular Nº 2.099"
-data_publicacao: "1990-07-10"
+data: "1990-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o reajuste de prestações dos contratos de financiamento habitacional de profissionais autônomos, vinculados ao PES/CP, anteriormente corrigidos com base no salário mínimo de referencia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2099"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-10"
 ementa: "Esclarece sobre o reajuste de prestações dos contratos de financiamento habitacional de profissionais autônomos, vinculados ao PES/CP, anteriormente corrigidos com base no salário mínimo de referencia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2099"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.099
 

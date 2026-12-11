@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-377"
+id: "bcb:ato-do-presidente:377"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "377"
 titulo: "ATO-PRESI N. 000377"
-data_publicacao: "1995-09-19"
+data: "1995-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar a Sra. LUCIA CASTRO BOURGUIGNON LUDOLF das funcoes de liquidante da C.R. 500 DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. - Em Liquidacao Extrajudicial, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=377"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-19"
 ementa: "I - dispensar a Sra. LUCIA CASTRO BOURGUIGNON LUDOLF das funcoes de liquidante da C.R. 500 DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. - Em Liquidacao Extrajudicial, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=377"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000377
 

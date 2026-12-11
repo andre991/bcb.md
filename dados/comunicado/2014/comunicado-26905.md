@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26905"
+id: "bcb:comunicado:26905"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26905"
 titulo: "Comunicado Nº 26.905"
-data_publicacao: "2014-12-11"
+data: "2014-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de alteração de controle societário da RB Capital Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26905"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-11"
 ementa: "Divulga Declaração de Propósito de alteração de controle societário da RB Capital Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26905"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.905
 

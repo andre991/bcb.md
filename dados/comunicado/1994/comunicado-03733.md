@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3733"
+id: "bcb:comunicado:3733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3733"
 titulo: "COMUNICADO N. 003733"
-data_publicacao: "1994-02-18"
+data: "1994-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Bonus do Banco Central - B B C."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-18"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Bonus do Banco Central - B B C."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003733
 

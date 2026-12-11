@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27002"
+id: "bcb:comunicado:27002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27002"
 titulo: "Comunicado Nº 27.002"
-data_publicacao: "2014-12-23"
+data: "2014-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito e Investimentos de Livre Admissão do Vale do Ivaí - Sicredi Vale do Ivaí PR"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito e Investimentos de Livre Admissão do Vale do Ivaí - Sicredi Vale do Ivaí PR"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.002
 

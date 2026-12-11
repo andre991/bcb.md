@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11987"
+id: "bcb:comunicado:11987"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11987"
 titulo: "COMUNICADO N. 011987"
-data_publicacao: "2004-03-22"
+data: "2004-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publi- ção do Dicionário de Domínios as- sociado ao Catálogo de Mensagens do Sistema de Pagamentos Brasi- leiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11987"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-22"
 ementa: "Comunica a alteração e a publi- ção do Dicionário de Domínios as- sociado ao Catálogo de Mensagens do Sistema de Pagamentos Brasi- leiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11987"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011987
 

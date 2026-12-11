@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2460"
+id: "bcb:carta-circular:2460"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2460"
 titulo: "Carta Circular Nº 2.460"
-data_publicacao: "1994-05-26"
+data: "1994-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito de cobranca de tarifas em consultas realizadas via terminal eletronico."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2460"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-26"
 ementa: "Esclarece a respeito de cobranca de tarifas em consultas realizadas via terminal eletronico."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2460"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.460
 

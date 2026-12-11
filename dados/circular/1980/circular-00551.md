@@ -1,15 +1,20 @@
 ---
-id: "circular-551"
+id: "bcb:circular:551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "551"
 titulo: "Circular Nº 551"
-data_publicacao: "1980-07-02"
+data: "1980-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE DESIMOBILIZACAO DE ATIVOS - RESOLUCAO 374, DE 09/04/76 - ALTERACAO DA TAXA DO CUSTO MINIMO DAS OPERACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-07-02"
 ementa: "PROGRAMA DE DESIMOBILIZACAO DE ATIVOS - RESOLUCAO 374, DE 09/04/76 - ALTERACAO DA TAXA DO CUSTO MINIMO DAS OPERACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 551
 

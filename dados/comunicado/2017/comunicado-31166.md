@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31166"
+id: "bcb:comunicado:31166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31166"
 titulo: "Comunicado N° 31.166"
-data_publicacao: "2017-09-06"
+data: "2017-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados do Sul de Mato Grosso Sicredi Sul MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados do Sul de Mato Grosso Sicredi Sul MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.166
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3469"
+id: "bcb:carta-circular:3469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3469"
 titulo: "Carta Circular Nº 3.469"
-data_publicacao: "2010-11-08"
+data: "2010-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o \"MCR - Documento 20-1: Proagro Mais - Súmula de Julgamento e de Revisão do Pedido de Cobertura\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-08"
 ementa: "Altera o \"MCR - Documento 20-1: Proagro Mais - Súmula de Julgamento e de Revisão do Pedido de Cobertura\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.469
 

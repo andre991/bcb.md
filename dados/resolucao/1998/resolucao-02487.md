@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2487"
+id: "bcb:resolucao:2487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2487"
 titulo: "Resolução Nº 2.487"
-data_publicacao: "1998-04-30"
+data: "1998-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Fundos de Investimentos Regionais - Exercício Social - Resolução nº 1.660, de 26.10.89."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-30"
 ementa: "Fundos de Investimentos Regionais - Exercício Social - Resolução nº 1.660, de 26.10.89."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.487
 

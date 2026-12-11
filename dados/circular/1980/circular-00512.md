@@ -1,15 +1,20 @@
 ---
-id: "circular-512"
+id: "bcb:circular:512"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "512"
 titulo: "Circular Nº 512"
-data_publicacao: "1980-03-14"
+data: "1980-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE O VALOR BASICO DE CUSTEIO PARA AS LAVOURAS DE TRIGO DA SAFRA 1980 - ESTABELECE QUE A COBERTURA DO PROAGRO PARA CUSTEIO DA LAVOURA DE TRIGO NAO EXCEDERA 80% DO VBC - PROPOE AINDA QUE OS VALORES DE FINANCIAMENTO DAS LAVOURAS DE SEMENTES DE TRIGO SEJAM 20% SUPERIORES AOS VALORES PROPOSTOS PARA OS RESPECTIVOS GRAOS. PROPOSTOS PARA OS RESPECTIVOS GRAOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=512"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-03-14"
 ementa: "ESTABELECE O VALOR BASICO DE CUSTEIO PARA AS LAVOURAS DE TRIGO DA SAFRA 1980 - ESTABELECE QUE A COBERTURA DO PROAGRO PARA CUSTEIO DA LAVOURA DE TRIGO NAO EXCEDERA 80% DO VBC - PROPOE AINDA QUE OS VALORES DE FINANCIAMENTO DAS LAVOURAS DE SEMENTES DE TRIGO SEJAM 20% SUPERIORES AOS VALORES PROPOSTOS PARA OS RESPECTIVOS GRAOS. PROPOSTOS PARA OS RESPECTIVOS GRAOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=512"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 512
 

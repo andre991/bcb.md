@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9819"
+id: "bcb:comunicado:9819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9819"
 titulo: "COMUNICADO N. 009819"
-data_publicacao: "2002-07-30"
+data: "2002-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-30"
 ementa: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009819
 

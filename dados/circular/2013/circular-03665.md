@@ -1,15 +1,20 @@
 ---
-id: "circular-3665"
+id: "bcb:circular:3665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3665"
 titulo: "Circular Nº 3.665"
-data_publicacao: "2013-08-21"
+data: "2013-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a elaboração e a remessa ao Banco Central do Brasil de informações referentes a contas simplificadas e revoga a Circular nº 3.240, de 9 de junho de 2004, e a Carta Circular nº 3.140, de 29 de junho de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-21"
 ementa: "Estabelece procedimentos para a elaboração e a remessa ao Banco Central do Brasil de informações referentes a contas simplificadas e revoga a Circular nº 3.240, de 9 de junho de 2004, e a Carta Circular nº 3.140, de 29 de junho de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.665
 

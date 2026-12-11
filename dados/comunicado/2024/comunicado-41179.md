@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41179"
+id: "bcb:comunicado:41179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41179"
 titulo: "Comunicado N° 41.179"
-data_publicacao: "2024-01-26"
+data: "2024-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em exercer o controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-26"
 ementa: "Divulga nome de pessoas com interesse em exercer o controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.179
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22611"
+id: "bcb:comunicado:22611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22611"
 titulo: "Comunicado Nº 22.611"
-data_publicacao: "2012-06-12"
+data: "2012-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações sobre o Sistema de Transferência de Arquivos - STA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-12"
 ementa: "Divulga informações sobre o Sistema de Transferência de Arquivos - STA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.611
 

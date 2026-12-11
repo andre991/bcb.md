@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1028"
+id: "bcb:ato-do-presidente:1028"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1028"
 titulo: "ATO-PRESI N. 001028"
-data_publicacao: "2003-05-22"
+data: "2003-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial do BANCO ROYAL DE INVESTIMENTO S.A. (CNPJ 21.594.726/0001-70), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1028"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-22"
 ementa: "I - decretar a liquidação extrajudicial do BANCO ROYAL DE INVESTIMENTO S.A. (CNPJ 21.594.726/0001-70), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1028"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001028
 

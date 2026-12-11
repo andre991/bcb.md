@@ -1,15 +1,20 @@
 ---
-id: "circular-506"
+id: "bcb:circular:506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "506"
 titulo: "Circular Nº 506"
-data_publicacao: "1980-02-22"
+data: "1980-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "CUSTEIO PARA LAVOURAS DO ESTADO DE MATO GROSSO DO SUL - ADOCAO DE CONTROLES ESPECIAIS SUGERIDOS PELO GOVERNADOR DO ESTADO - REPRESSAO AO CONTRABANDO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-02-22"
 ementa: "CUSTEIO PARA LAVOURAS DO ESTADO DE MATO GROSSO DO SUL - ADOCAO DE CONTROLES ESPECIAIS SUGERIDOS PELO GOVERNADOR DO ESTADO - REPRESSAO AO CONTRABANDO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 506
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3487"
+id: "bcb:circular:3487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3487"
 titulo: "Circular Nº 3.487"
-data_publicacao: "2010-03-01"
+data: "2010-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.091, de 2002, que trata do recolhimento compulsório e do encaixe obrigatório sobre recursos a prazo, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-01"
 ementa: "Altera a Circular nº 3.091, de 2002, que trata do recolhimento compulsório e do encaixe obrigatório sobre recursos a prazo, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.487
 

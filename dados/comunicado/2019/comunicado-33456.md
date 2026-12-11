@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33456"
+id: "bcb:comunicado:33456"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33456"
 titulo: "Comunicado N° 33.456"
-data_publicacao: "2019-04-25"
+data: "2019-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 24 de abril de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33456"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-25"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 24 de abril de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33456"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.456
 

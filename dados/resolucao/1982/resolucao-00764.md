@@ -1,15 +1,20 @@
 ---
-id: "resolucao-764"
+id: "bcb:resolucao:764"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "764"
 titulo: "Resolução Nº 764"
-data_publicacao: "1982-09-22"
+data: "1982-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "EXCLUI DA CONCEITUACAO DE IMPORTACOES DE SERVICOS, PARA FINS DE INCIDENCIA DE IOF, AS OPERACOES RELATIVAS A REMESSAS EM FAVOR DE RESIDENTES NO BRASIL QUE SE ENCONTRAREM TEMPORARIAMENTE NO EXTERIOR, NOS CASOS QUE ESPECIFICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=764"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-09-22"
 ementa: "EXCLUI DA CONCEITUACAO DE IMPORTACOES DE SERVICOS, PARA FINS DE INCIDENCIA DE IOF, AS OPERACOES RELATIVAS A REMESSAS EM FAVOR DE RESIDENTES NO BRASIL QUE SE ENCONTRAREM TEMPORARIAMENTE NO EXTERIOR, NOS CASOS QUE ESPECIFICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=764"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 764
 

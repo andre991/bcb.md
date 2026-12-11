@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2972"
+id: "bcb:carta-circular:2972"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2972"
 titulo: "Carta Circular Nº 2.972"
-data_publicacao: "2001-08-27"
+data: "2001-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa das informacoes relativas a Circular nº 3.046, de 2001, que trata do acompanhamento e controle da exposicao das operacoes denominadas em Real e remuneradas com base em taxas de juros prefixadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2972"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-27"
 ementa: "Esclarece sobre a remessa das informacoes relativas a Circular nº 3.046, de 2001, que trata do acompanhamento e controle da exposicao das operacoes denominadas em Real e remuneradas com base em taxas de juros prefixadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2972"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.972
 

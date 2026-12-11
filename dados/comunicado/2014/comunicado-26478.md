@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26478"
+id: "bcb:comunicado:26478"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26478"
 titulo: "Comunicado Nº 26.478"
-data_publicacao: "2014-09-22"
+data: "2014-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Goldman Sachs do Brasil Banco Múltiplo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26478"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-22"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Goldman Sachs do Brasil Banco Múltiplo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26478"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.478
 

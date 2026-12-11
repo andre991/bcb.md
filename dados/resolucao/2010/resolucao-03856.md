@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3856"
+id: "bcb:resolucao:3856"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3856"
 titulo: "Resolução Nº 3.856"
-data_publicacao: "2010-05-27"
+data: "2010-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre linhas de crédito destinadas aos financiamentos de custeio, colheita, estocagem de café e para Financiamento para Aquisição de Café (FAC), ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3856"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-27"
 ementa: "Dispõe sobre linhas de crédito destinadas aos financiamentos de custeio, colheita, estocagem de café e para Financiamento para Aquisição de Café (FAC), ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3856"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.856
 

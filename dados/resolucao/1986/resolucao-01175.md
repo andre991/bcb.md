@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1175"
+id: "bcb:resolucao:1175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1175"
 titulo: "Resolução Nº 1.175"
-data_publicacao: "1986-09-04"
+data: "1986-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE PELES EM BRUTO DE SUINOS, COM OU SEM PELOS, SALGADAS, SALGADAS SECAS E SECAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-04"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE PELES EM BRUTO DE SUINOS, COM OU SEM PELOS, SALGADAS, SALGADAS SECAS E SECAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.175
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2214"
+id: "bcb:resolucao:2214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2214"
 titulo: "Resolução Nº 2.214"
-data_publicacao: "1995-11-29"
+data: "1995-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "no art. 2º da Lei nº 8.187, de 1º.06.91, em operações amparadas pelo Programa de Financiamento às Exportações - PROEX."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-29"
 ementa: "no art. 2º da Lei nº 8.187, de 1º.06.91, em operações amparadas pelo Programa de Financiamento às Exportações - PROEX."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.214
 

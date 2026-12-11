@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14708"
+id: "bcb:comunicado:14708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14708"
 titulo: "COMUNICADO N. 014708"
-data_publicacao: "2006-07-21"
+data: "2006-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 20 de julho de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-07-21"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 20 de julho de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014708
 

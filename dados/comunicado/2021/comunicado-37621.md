@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37621"
+id: "bcb:comunicado:37621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37621"
 titulo: "Comunicado N° 37.621"
-data_publicacao: "2021-09-02"
+data: "2021-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a amostra das instituições que devem enviar o documento Estatísticas Bancárias Internacionais (EBI)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-02"
 ementa: "Divulga a amostra das instituições que devem enviar o documento Estatísticas Bancárias Internacionais (EBI)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.621
 

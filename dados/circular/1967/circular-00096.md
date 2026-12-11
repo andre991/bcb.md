@@ -1,15 +1,20 @@
 ---
-id: "circular-96"
+id: "bcb:circular:96"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "96"
 titulo: "Circular Nº 96"
-data_publicacao: "1967-08-25"
+data: "1967-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares às Resoluções ns. 63/1967 e 64/1967 relativamente a empréstimos externos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=96"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-08-25"
 ementa: "Baixa normas complementares às Resoluções ns. 63/1967 e 64/1967 relativamente a empréstimos externos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=96"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 96
 

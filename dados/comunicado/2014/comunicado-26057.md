@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26057"
+id: "bcb:comunicado:26057"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26057"
 titulo: "Comunicado Nº 26.057"
-data_publicacao: "2014-06-27"
+data: "2014-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Manual de Redes do SFN"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26057"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-27"
 ementa: "Comunica publicação de nova versão do Manual de Redes do SFN"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26057"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.057
 

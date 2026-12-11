@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4281"
+id: "bcb:resolucao:4281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4281"
 titulo: "Resolução Nº 4.281"
-data_publicacao: "2013-10-31"
+data: "2013-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos da Resolução nº 4.193, de 1º de março de 2013, que dispõe sobre a apuração dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e institui o Adicional de Capital Principal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-31"
 ementa: "Altera dispositivos da Resolução nº 4.193, de 1º de março de 2013, que dispõe sobre a apuração dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e institui o Adicional de Capital Principal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.281
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1517"
+id: "bcb:circular:1517"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1517"
 titulo: "Circular Nº 1.517"
-data_publicacao: "1989-07-26"
+data: "1989-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "OPERAÇÕES ATIVAS E PASSIVAS REALIZADAS NO MERCADO FINANCEIRO ATÉ 15.01.89 COM CLÁUSULA DE CORREÇÃO MONETÁRIA VINCULADA À VARIAÇÃO DA OTN OU DA OTN FISCAL - FORMA DE ATUALIZAÇÃO"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1517"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-26"
 ementa: "OPERAÇÕES ATIVAS E PASSIVAS REALIZADAS NO MERCADO FINANCEIRO ATÉ 15.01.89 COM CLÁUSULA DE CORREÇÃO MONETÁRIA VINCULADA À VARIAÇÃO DA OTN OU DA OTN FISCAL - FORMA DE ATUALIZAÇÃO"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1517"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.517
 

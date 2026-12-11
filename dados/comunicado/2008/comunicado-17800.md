@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17800"
+id: "bcb:comunicado:17800"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17800"
 titulo: "COMUNICADO N. 017800"
-data_publicacao: "2008-12-12"
+data: "2008-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Novação Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17800"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-12"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Novação Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17800"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017800
 

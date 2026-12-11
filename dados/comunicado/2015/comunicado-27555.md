@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27555"
+id: "bcb:comunicado:27555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27555"
 titulo: "Comunicado Nº 27.555"
-data_publicacao: "2015-03-30"
+data: "2015-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Itaúna e Região Ltda., Sicoob Centro-Oeste."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-30"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Itaúna e Região Ltda., Sicoob Centro-Oeste."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.555
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-54"
+id: "bcb:resolucao:54"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "54"
 titulo: "Resolução Nº 54"
-data_publicacao: "1967-05-11"
+data: "1967-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITOS PARA INVESTIMENTOS - ALTERACAO NOS LIMITES E ENCARGOS FINANCEIROS. REVOGACAO DOS ITENS I, II, E III DA RESOLUCAO 416, DE 26/01/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=54"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-05-11"
 ementa: "CREDITOS PARA INVESTIMENTOS - ALTERACAO NOS LIMITES E ENCARGOS FINANCEIROS. REVOGACAO DOS ITENS I, II, E III DA RESOLUCAO 416, DE 26/01/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=54"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 54
 

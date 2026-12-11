@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4074"
+id: "bcb:carta-circular:4074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4074"
 titulo: "Carta Circular N° 4.074"
-data_publicacao: "2020-07-24"
+data: "2020-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relativos ao envio de documentos e informações, de respostas a exigências e de interposição de recursos, à formalização de exigências, à comunicação da decisão e às demais comunicações relacionadas com a instrução e com o exame de processos de autorização conduzidos pelo Departamento de Organização do Sistema Financeiro (Deorf), e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-24"
 ementa: "Estabelece procedimentos relativos ao envio de documentos e informações, de respostas a exigências e de interposição de recursos, à formalização de exigências, à comunicação da decisão e às demais comunicações relacionadas com a instrução e com o exame de processos de autorização conduzidos pelo Departamento de Organização do Sistema Financeiro (Deorf), e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.074
 

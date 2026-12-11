@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2704"
+id: "bcb:carta-circular:2704"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2704"
 titulo: "Carta Circular Nº 2.704"
-data_publicacao: "1996-12-04"
+data: "1996-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre procedimentos contábeis relativos a novação de dívidas e responsabilidades do Fundo de Compensação de Variações Salariais - FCVS junto às instituições financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2704"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-04"
 ementa: "Esclarece sobre procedimentos contábeis relativos a novação de dívidas e responsabilidades do Fundo de Compensação de Variações Salariais - FCVS junto às instituições financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2704"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.704
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2256"
+id: "bcb:circular:2256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2256"
 titulo: "Circular Nº 2.256"
-data_publicacao: "1992-12-17"
+data: "1992-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE RECURSOS A VISTA - DÁ NOVA REDAÇÃO AO PARÁGRAFO 3º DO ARTIGO 1º DA CIRCULAR 2.043, DE 23/09/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-17"
 ementa: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE RECURSOS A VISTA - DÁ NOVA REDAÇÃO AO PARÁGRAFO 3º DO ARTIGO 1º DA CIRCULAR 2.043, DE 23/09/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.256
 

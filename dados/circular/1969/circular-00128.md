@@ -1,15 +1,20 @@
 ---
-id: "circular-128"
+id: "bcb:circular:128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "128"
 titulo: "Circular Nº 128"
-data_publicacao: "1969-07-16"
+data: "1969-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS APLICAVEIS AOS BANCOS DE DESENVOLVIMENTO ESTADUAIS OU INTERESTADUAIS E AS CARTEIRAS DE DESENVOLVIMENTO EM BANCOS OFICIAIS DOS ESTADOS - COMPLEMENTACAO A RESOLUCAO 93, DE 26/06/68 - AUTORIZA A CAPTACAO DE DEPOSITOS A PRAZO MINIMO DE 6 MESES, COM EMISSAO DE CERTIFICADOS PARA OS DE 12 MESES OU MAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-07-16"
 ementa: "NORMAS APLICAVEIS AOS BANCOS DE DESENVOLVIMENTO ESTADUAIS OU INTERESTADUAIS E AS CARTEIRAS DE DESENVOLVIMENTO EM BANCOS OFICIAIS DOS ESTADOS - COMPLEMENTACAO A RESOLUCAO 93, DE 26/06/68 - AUTORIZA A CAPTACAO DE DEPOSITOS A PRAZO MINIMO DE 6 MESES, COM EMISSAO DE CERTIFICADOS PARA OS DE 12 MESES OU MAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 128
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1181"
+id: "bcb:ato-do-presidente:1181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1181"
 titulo: "ATO-PRESI N. 001181"
-data_publicacao: "2011-02-17"
+data: "2011-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da TEVECAR ADMINISTRAÇÃO LTDA., CNPJ 44.495.851/0001-28, com sede em Bariri (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-17"
 ementa: "I - decretar a liquidação extrajudicial da TEVECAR ADMINISTRAÇÃO LTDA., CNPJ 44.495.851/0001-28, com sede em Bariri (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001181
 

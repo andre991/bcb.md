@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2421"
+id: "bcb:comunicado:2421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2421"
 titulo: "COMUNICADO N. 002421"
-data_publicacao: "1991-06-18"
+data: "1991-06-18"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-18"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002421
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16362"
+id: "bcb:comunicado:16362"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16362"
 titulo: "COMUNICADO N. 016362"
-data_publicacao: "2007-12-18"
+data: "2007-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na CETELEM BRASIL S.A. - Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16362"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na CETELEM BRASIL S.A. - Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16362"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016362
 

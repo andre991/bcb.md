@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1171"
+id: "bcb:resolucao:1171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1171"
 titulo: "Resolução Nº 1.171"
-data_publicacao: "1986-08-27"
+data: "1986-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - 1986 - IMPORTACAO DE CARNES DE SUINO - CONSELHO INTERMINISTERIAL DE ABASTECIMENTO (CINAB) - REDUCAO DA ALIQUOTA PARA ZERO NO IMPOSTO SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - DISPENSA DAS OBRIGACOES DECORRENTES DA RESOLUCAO 767, 06/10/82 E DO COMUNICADO GECAM 312, DE 04/06/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-08-27"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - 1986 - IMPORTACAO DE CARNES DE SUINO - CONSELHO INTERMINISTERIAL DE ABASTECIMENTO (CINAB) - REDUCAO DA ALIQUOTA PARA ZERO NO IMPOSTO SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - DISPENSA DAS OBRIGACOES DECORRENTES DA RESOLUCAO 767, 06/10/82 E DO COMUNICADO GECAM 312, DE 04/06/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.171
 

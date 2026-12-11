@@ -1,15 +1,20 @@
 ---
-id: "circular-2796"
+id: "bcb:circular:2796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2796"
 titulo: "Circular Nº 2.796"
-data_publicacao: "1997-12-23"
+data: "1997-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Veda a formação de grupos de consórcio referenciados em serviços turísticos internacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-23"
 ementa: "Veda a formação de grupos de consórcio referenciados em serviços turísticos internacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.796
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3004"
+id: "bcb:carta-circular:3004"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3004"
 titulo: "Carta Circular Nº 3.004"
-data_publicacao: "2002-04-16"
+data: "2002-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Cria titulos e subtitulos no Cosif para registro de creditos cedidos e altera o registro dos creditos baixados como prejuizo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3004"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-16"
 ementa: "Cria titulos e subtitulos no Cosif para registro de creditos cedidos e altera o registro dos creditos baixados como prejuizo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3004"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.004
 

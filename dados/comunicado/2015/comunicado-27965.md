@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27965"
+id: "bcb:comunicado:27965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27965"
 titulo: "Comunicado Nº 27.965"
-data_publicacao: "2015-06-03"
+data: "2015-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a substituição dos endereços eletrônicos dos Sistemas Ptax e Leilão."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-03"
 ementa: "Comunica a substituição dos endereços eletrônicos dos Sistemas Ptax e Leilão."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.965
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2686"
+id: "bcb:comunicado:2686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2686"
 titulo: "COMUNICADO N. 002686"
-data_publicacao: "1992-01-14"
+data: "1992-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "INCLUI NO MANUAL ENOC A NOVA UNIDADE MONETARIA ADOTADO PELO GOVERNO DA REPU- BLICA ARGENTINA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-14"
 ementa: "INCLUI NO MANUAL ENOC A NOVA UNIDADE MONETARIA ADOTADO PELO GOVERNO DA REPU- BLICA ARGENTINA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002686
 

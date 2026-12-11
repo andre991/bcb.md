@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35387"
+id: "bcb:comunicado:35387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35387"
 titulo: "Comunicado N° 35.387"
-data_publicacao: "2020-03-20"
+data: "2020-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Nu Pagamentos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Nu Pagamentos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.387
 

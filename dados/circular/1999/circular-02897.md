@@ -1,15 +1,20 @@
 ---
-id: "circular-2897"
+id: "bcb:circular:2897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2897"
 titulo: "Circular Nº 2.897"
-data_publicacao: "1999-06-16"
+data: "1999-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a vigência das Circulares nºs 2.733 e 2.734, de 1997."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-16"
 ementa: "Dispõe sobre a vigência das Circulares nºs 2.733 e 2.734, de 1997."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.897
 

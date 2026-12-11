@@ -1,15 +1,20 @@
 ---
-id: "circular-955"
+id: "bcb:circular:955"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "955"
 titulo: "Circular Nº 955"
-data_publicacao: "1985-08-16"
+data: "1985-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO CONTABIL DAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO (COFIN) - REEDICAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=955"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-08-16"
 ementa: "PLANO CONTABIL DAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO (COFIN) - REEDICAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=955"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 955
 

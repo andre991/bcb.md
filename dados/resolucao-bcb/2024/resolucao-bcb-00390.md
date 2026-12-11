@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-390"
+id: "bcb:resolucao-bcb:390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "390"
 titulo: "Resolução BCB N° 390"
-data_publicacao: "2024-06-12"
+data: "2024-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 92, de 6 de maio de 2021, que dispõe sobre a utilização do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil – Cosif pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil e sobre a estrutura do elenco de contas do Cosif a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-12"
 ementa: "Altera a Resolução BCB nº 92, de 6 de maio de 2021, que dispõe sobre a utilização do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil – Cosif pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil e sobre a estrutura do elenco de contas do Cosif a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 390
 

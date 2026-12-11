@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44832"
+id: "bcb:comunicado:44832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44832"
 titulo: "Comunicado N° 44.832"
-data_publicacao: "2026-03-06"
+data: "2026-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-06"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.832
 

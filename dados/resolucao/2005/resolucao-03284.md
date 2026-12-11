@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3284"
+id: "bcb:resolucao:3284"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3284"
 titulo: "Resolução Nº 3.284"
-data_publicacao: "2005-05-25"
+data: "2005-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Reconhece a situação de que trata o art. 4º, caput e alínea \"c\", do Decreto-lei nº 1.290, de 3 de dezembro de 1973, e consolida as normas que dispõem sobre a forma de aplicação das disponibilidades oriundas de receitas próprias das empresas públicas e das sociedades de economia mista integrantes da Administração Federal Indireta."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3284"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-25"
 ementa: "Reconhece a situação de que trata o art. 4º, caput e alínea \"c\", do Decreto-lei nº 1.290, de 3 de dezembro de 1973, e consolida as normas que dispõem sobre a forma de aplicação das disponibilidades oriundas de receitas próprias das empresas públicas e das sociedades de economia mista integrantes da Administração Federal Indireta."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3284"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.284
 

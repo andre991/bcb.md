@@ -1,15 +1,20 @@
 ---
-id: "circular-3659"
+id: "bcb:circular:3659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3659"
 titulo: "Circular Nº 3.659"
-data_publicacao: "2013-06-25"
+data: "2013-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.548, de 8 de julho de 2011, que redefine e consolida as regras do recolhimento compulsório sobre posição vendida de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-25"
 ementa: "Altera a Circular nº 3.548, de 8 de julho de 2011, que redefine e consolida as regras do recolhimento compulsório sobre posição vendida de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.659
 

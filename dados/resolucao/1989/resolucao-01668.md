@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1668"
+id: "bcb:resolucao:1668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1668"
 titulo: "Resolução Nº 1.668"
-data_publicacao: "1989-11-30"
+data: "1989-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ALTERACAO DA BASE DE CALCULO PARA REMUNERACAO DE SERVICOS PRESTADOS POR EMPRESAS DE ASSISTENCIA TECNICA A NIVEL DE IMOVEL E OS LIMITES PARA RESSARCIMENTO DO CUSTO DE MEDICAO DE LAVOURAS OU PASTAGENS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-11-30"
 ementa: "CREDITO RURAL - ALTERACAO DA BASE DE CALCULO PARA REMUNERACAO DE SERVICOS PRESTADOS POR EMPRESAS DE ASSISTENCIA TECNICA A NIVEL DE IMOVEL E OS LIMITES PARA RESSARCIMENTO DO CUSTO DE MEDICAO DE LAVOURAS OU PASTAGENS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.668
 

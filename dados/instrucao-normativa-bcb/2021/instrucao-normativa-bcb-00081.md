@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-81"
+id: "bcb:instrucao-normativa-bcb:81"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "81"
 titulo: "Instrução Normativa BCB N° 81"
-data_publicacao: "2021-02-23"
+data: "2021-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os procedimentos para a remessa das informações relativas às apurações de limites e padrões regulamentares de que trata o art. 1º da Resolução BCB nº 69, de 10 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=81"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-23"
 ementa: "Consolida os procedimentos para a remessa das informações relativas às apurações de limites e padrões regulamentares de que trata o art. 1º da Resolução BCB nº 69, de 10 de fevereiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=81"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 81
 

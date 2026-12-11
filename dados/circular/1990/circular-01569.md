@@ -1,15 +1,20 @@
 ---
-id: "circular-1569"
+id: "bcb:circular:1569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1569"
 titulo: "Circular Nº 1.569"
-data_publicacao: "1990-01-30"
+data: "1990-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "ARBITRAGEM INTERNACIONAL DE OURO - EXPORTACAO DE JOIAS, GEMAS E ARTEFATOS DE OURO E PEDRAS PRECIOSAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-30"
 ementa: "ARBITRAGEM INTERNACIONAL DE OURO - EXPORTACAO DE JOIAS, GEMAS E ARTEFATOS DE OURO E PEDRAS PRECIOSAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.569
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3729"
+id: "bcb:circular:3729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3729"
 titulo: "Circular Nº 3.729"
-data_publicacao: "2014-11-17"
+data: "2014-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a denominação do Sistema de Registro de Denúncias, Reclamações e Pedidos de Informação (RDR), instituído pela Circular nº 3.289, de 31 de agosto de 2005, e o tratamento de registros nesse sistema."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-17"
 ementa: "Altera a denominação do Sistema de Registro de Denúncias, Reclamações e Pedidos de Informação (RDR), instituído pela Circular nº 3.289, de 31 de agosto de 2005, e o tratamento de registros nesse sistema."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.729
 

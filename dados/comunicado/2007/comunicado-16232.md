@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16232"
+id: "bcb:comunicado:16232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16232"
 titulo: "COMUNICADO N. 016232"
-data_publicacao: "2007-11-01"
+data: "2007-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições e bolsas de Valores solicitação da Superintendência de Seguros Privados - SUSEP, referente a indisponibilidade de bens de ex- administradores da Preferencial Cia. de Seguros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-01"
 ementa: "Transmite às instituições e bolsas de Valores solicitação da Superintendência de Seguros Privados - SUSEP, referente a indisponibilidade de bens de ex- administradores da Preferencial Cia. de Seguros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016232
 

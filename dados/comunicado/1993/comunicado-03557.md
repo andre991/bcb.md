@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3557"
+id: "bcb:comunicado:3557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3557"
 titulo: "COMUNICADO N. 003557"
-data_publicacao: "1993-10-20"
+data: "1993-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 16, 17 E 18 DE OUTUBRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-20"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 16, 17 E 18 DE OUTUBRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003557
 

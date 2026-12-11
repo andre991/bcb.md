@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29910"
+id: "bcb:comunicado:29910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29910"
 titulo: "Comunicado N° 29.910"
-data_publicacao: "2016-09-06"
+data: "2016-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica errata na versão 4.08 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-06"
 ementa: "Comunica errata na versão 4.08 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.910
 

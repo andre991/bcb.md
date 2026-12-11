@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4260"
+id: "bcb:resolucao:4260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4260"
 titulo: "Resolução Nº 4.260"
-data_publicacao: "2013-08-22"
+data: "2013-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito rural, com recursos dos Fundos Constitucionais de Financiamento do Nordeste (FNE) e do Norte (FNO), para liquidação de operações de crédito rural de custeio e de investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-22"
 ementa: "Institui linha de crédito rural, com recursos dos Fundos Constitucionais de Financiamento do Nordeste (FNE) e do Norte (FNO), para liquidação de operações de crédito rural de custeio e de investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.260
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12879"
+id: "bcb:comunicado:12879"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12879"
 titulo: "COMUNICADO N. 012879"
-data_publicacao: "2005-01-14"
+data: "2005-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Casa do Rádio Administradora de Consórcios Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12879"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-14"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial da Casa do Rádio Administradora de Consórcios Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e dos ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12879"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012879
 

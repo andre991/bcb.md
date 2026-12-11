@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-100"
+id: "bcb:ato-do-presidente:100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "100"
 titulo: "ATO-PRESI N. 000100"
-data_publicacao: "1994-10-14"
+data: "1994-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do CONSORCIO NACIONAL GARIBALDDI - ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CGC 78.713.716/0001-23), com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-14"
 ementa: "I - decretar a liquidacao extrajudicial do CONSORCIO NACIONAL GARIBALDDI - ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CGC 78.713.716/0001-23), com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000100
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1278"
+id: "bcb:resolucao:1278"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1278"
 titulo: "Resolução Nº 1.278"
-data_publicacao: "1987-03-20"
+data: "1987-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "CAPTACAO E APLICACAO DE RECURSOS PELAS SOCIEDADES DE ARRENDAMENTO MERCANTIL - AUTORIZACAO PARA RESCISAO OU TRANSFORMACAO DE CONTRATOS DE \"LEASING\", BEM COMO A ALTERACAO DAS CONDICOES DE OPERACOES JA CONTRATADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1278"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-20"
 ementa: "CAPTACAO E APLICACAO DE RECURSOS PELAS SOCIEDADES DE ARRENDAMENTO MERCANTIL - AUTORIZACAO PARA RESCISAO OU TRANSFORMACAO DE CONTRATOS DE \"LEASING\", BEM COMO A ALTERACAO DAS CONDICOES DE OPERACOES JA CONTRATADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1278"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.278
 

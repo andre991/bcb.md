@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3891"
+id: "bcb:resolucao:3891"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3891"
 titulo: "Resolução Nº 3.891"
-data_publicacao: "2010-07-29"
+data: "2010-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o inciso X do § 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001, e revoga a Resolução nº 3.802, de 28 de outubro de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3891"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-29"
 ementa: "Altera o inciso X do § 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001, e revoga a Resolução nº 3.802, de 28 de outubro de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3891"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.891
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-855"
+id: "bcb:circular:855"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "855"
 titulo: "Circular Nº 855"
-data_publicacao: "1984-04-17"
+data: "1984-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "ESTIAGEM - PRORROGACAO PARA 30/06/84 DO PRAZO DE FORMALIZACAO DA CONSOLIDACAO DE DIVIDAS DE QUE TRATA A RESOLUCAO 829, DE 11/01/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=855"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-04-17"
 ementa: "ESTIAGEM - PRORROGACAO PARA 30/06/84 DO PRAZO DE FORMALIZACAO DA CONSOLIDACAO DE DIVIDAS DE QUE TRATA A RESOLUCAO 829, DE 11/01/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=855"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 855
 

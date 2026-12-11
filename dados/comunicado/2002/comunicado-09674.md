@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9674"
+id: "bcb:comunicado:9674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9674"
 titulo: "COMUNICADO N. 009674"
-data_publicacao: "2002-06-27"
+data: "2002-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos a serem utili - zados na remessa de informações no âmbi- to do sistema Central de Risco de Crédi- to - SCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-27"
 ementa: "Divulga os procedimentos a serem utili - zados na remessa de informações no âmbi- to do sistema Central de Risco de Crédi- to - SCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009674
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19240"
+id: "bcb:comunicado:19240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19240"
 titulo: "COMUNICADO N. 019240"
-data_publicacao: "2010-01-04"
+data: "2010-01-04"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-04"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019240
 

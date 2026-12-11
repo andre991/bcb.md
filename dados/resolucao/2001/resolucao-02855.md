@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2855"
+id: "bcb:resolucao:2855"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2855"
 titulo: "Resolução Nº 2.855"
-data_publicacao: "2001-07-03"
+data: "2001-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Programa de Incentivo ao Uso de Corretivos de Solos (PROSOLO), instituído pela Resolução nº 2.534, de 1998."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2855"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-03"
 ementa: "Dispõe sobre o Programa de Incentivo ao Uso de Corretivos de Solos (PROSOLO), instituído pela Resolução nº 2.534, de 1998."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2855"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.855
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1712"
+id: "bcb:resolucao:1712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1712"
 titulo: "Resolução Nº 1.712"
-data_publicacao: "1990-05-15"
+data: "1990-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGA A RESOLUÇÃO Nº 1.706, DE 14.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-15"
 ementa: "REVOGA A RESOLUÇÃO Nº 1.706, DE 14.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.712
 

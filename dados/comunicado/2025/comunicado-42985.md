@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42985"
+id: "bcb:comunicado:42985"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42985"
 titulo: "Comunicado N° 42.985"
-data_publicacao: "2025-03-24"
+data: "2025-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 21 de março de 2025."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42985"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-24"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 21 de março de 2025."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42985"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.985
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7837"
+id: "bcb:comunicado:7837"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7837"
 titulo: "COMUNICADO N. 007837"
-data_publicacao: "2000-09-11"
+data: "2000-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Kartel Distribuidora de Titulos e Valores Mobiliarios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7837"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-11"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Kartel Distribuidora de Titulos e Valores Mobiliarios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7837"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007837
 

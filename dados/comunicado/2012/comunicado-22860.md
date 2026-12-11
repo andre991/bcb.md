@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22860"
+id: "bcb:comunicado:22860"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22860"
 titulo: "Comunicado Nº 22.860"
-data_publicacao: "2012-08-20"
+data: "2012-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO NORTE DO PARANÁ - SICOOB NORTE DO PARANÁ"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22860"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO NORTE DO PARANÁ - SICOOB NORTE DO PARANÁ"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22860"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.860
 

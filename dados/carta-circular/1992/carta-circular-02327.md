@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2327"
+id: "bcb:carta-circular:2327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2327"
 titulo: "Carta Circular Nº 2.327"
-data_publicacao: "1992-10-14"
+data: "1992-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O TETO DE FINANCIAMENTO NO SEGMENTO RURAL DO PRODECER II."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-14"
 ementa: "ALTERA O TETO DE FINANCIAMENTO NO SEGMENTO RURAL DO PRODECER II."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.327
 

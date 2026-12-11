@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5359"
+id: "bcb:comunicado:5359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5359"
 titulo: "COMUNICADO N. 005359"
-data_publicacao: "1996-11-06"
+data: "1996-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 05 de novembro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-06"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 05 de novembro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005359
 

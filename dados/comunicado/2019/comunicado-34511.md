@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34511"
+id: "bcb:comunicado:34511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34511"
 titulo: "Comunicado N° 34.511"
-data_publicacao: "2019-10-24"
+data: "2019-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade o Banco Regional de Desenvolvimento do Extremo Sul BRDE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-24"
 ementa: "Divulga Declaração de Propósito de responsabilidade o Banco Regional de Desenvolvimento do Extremo Sul BRDE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.511
 

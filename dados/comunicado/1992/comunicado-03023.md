@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3023"
+id: "bcb:comunicado:3023"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3023"
 titulo: "COMUNICADO N. 003023"
-data_publicacao: "1992-09-29"
+data: "1992-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A LIBERACAO DO ACESSO A TRAN- SACAO PCOS210 DO SISBACEN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3023"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-29"
 ementa: "COMUNICA A LIBERACAO DO ACESSO A TRAN- SACAO PCOS210 DO SISBACEN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3023"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003023
 

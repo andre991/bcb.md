@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4486"
+id: "bcb:resolucao:4486"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4486"
 titulo: "Resolução N° 4.486"
-data_publicacao: "2016-05-06"
+data: "2016-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Define encargos financeiros e limites de crédito dos programas de investimento agropecuários amparados por recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), a partir de 1º de julho de 2016."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4486"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-06"
 ementa: "Define encargos financeiros e limites de crédito dos programas de investimento agropecuários amparados por recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), a partir de 1º de julho de 2016."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4486"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.486
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3945"
+id: "bcb:carta-circular:3945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3945"
 titulo: "Carta Circular N° 3.945"
-data_publicacao: "2019-04-12"
+data: "2019-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações relativas à avaliação direta da qualidade do atendimento prestado pela ouvidoria a clientes e usuários de que trata a Circular nº 3.881, de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-12"
 ementa: "Dispõe sobre a remessa de informações relativas à avaliação direta da qualidade do atendimento prestado pela ouvidoria a clientes e usuários de que trata a Circular nº 3.881, de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.945
 

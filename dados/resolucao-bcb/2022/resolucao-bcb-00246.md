@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-246"
+id: "bcb:resolucao-bcb:246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "246"
 titulo: "Resolução BCB N° 246"
-data_publicacao: "2022-09-26"
+data: "2022-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece limites máximos para a tarifa de intercâmbio e veda o estabelecimento de prazos máximos diferentes para a disponibilização de recursos para o usuário final recebedor nos arranjos de pagamento domésticos, de compra, de contas de pagamento pré-pagas e de depósito e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-26"
 ementa: "Estabelece limites máximos para a tarifa de intercâmbio e veda o estabelecimento de prazos máximos diferentes para a disponibilização de recursos para o usuário final recebedor nos arranjos de pagamento domésticos, de compra, de contas de pagamento pré-pagas e de depósito e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 246
 

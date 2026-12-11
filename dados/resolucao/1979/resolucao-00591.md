@@ -1,15 +1,20 @@
 ---
-id: "resolucao-591"
+id: "bcb:resolucao:591"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "591"
 titulo: "Resolução Nº 591"
-data_publicacao: "1979-12-07"
+data: "1979-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTO DE CAPITAL DE GIRO AS PEQUENAS E MEDIDAS EMPRESAS INDUSTRIAIS, COMERCIAIS E DE PRESTACAO DE SERVICOS - ALTERACAO - ALTERACAO DOS CUSTOS - NOVA REDACAO AO ITEM III DA RESOLUCAO 388, DE 15/09/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=591"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-07"
 ementa: "FINANCIAMENTO DE CAPITAL DE GIRO AS PEQUENAS E MEDIDAS EMPRESAS INDUSTRIAIS, COMERCIAIS E DE PRESTACAO DE SERVICOS - ALTERACAO - ALTERACAO DOS CUSTOS - NOVA REDACAO AO ITEM III DA RESOLUCAO 388, DE 15/09/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=591"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 591
 

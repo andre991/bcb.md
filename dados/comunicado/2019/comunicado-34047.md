@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34047"
+id: "bcb:comunicado:34047"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34047"
 titulo: "Comunicado N° 34.047"
-data_publicacao: "2019-08-22"
+data: "2019-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a realização de leilão de venda à vista de dólares dos Estados Unidos referenciado à taxa Ptax."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34047"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-22"
 ementa: "Comunica a realização de leilão de venda à vista de dólares dos Estados Unidos referenciado à taxa Ptax."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34047"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.047
 

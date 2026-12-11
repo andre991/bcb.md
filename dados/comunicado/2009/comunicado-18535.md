@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18535"
+id: "bcb:comunicado:18535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18535"
 titulo: "COMUNICADO N. 018535"
-data_publicacao: "2009-06-02"
+data: "2009-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-02"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018535
 

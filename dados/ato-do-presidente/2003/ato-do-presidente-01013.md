@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1013"
+id: "bcb:ato-do-presidente:1013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1013"
 titulo: "ATO-PRESI N. 001013"
-data_publicacao: "2003-03-06"
+data: "2003-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 212, de 13.02.95, publicado no Diário Oficial da União de 14.02.95, o BANCO COMERCIAL BANCESA S.A. (CNPJ 07.814.999/0001-51), com sede em Fortaleza (CE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-06"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 212, de 13.02.95, publicado no Diário Oficial da União de 14.02.95, o BANCO COMERCIAL BANCESA S.A. (CNPJ 07.814.999/0001-51), com sede em Fortaleza (CE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001013
 

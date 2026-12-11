@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1961"
+id: "bcb:resolucao:1961"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1961"
 titulo: "Resolução Nº 1.961"
-data_publicacao: "1992-08-19"
+data: "1992-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "CRIA OS BÔNUS DO BANCO CENTRAL DO BRASIL - SÉRIE ESPECIAL (BBCE), PARA FINS DE EXECUÇÃO DE POLÍTICA MONETÁRIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1961"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-19"
 ementa: "CRIA OS BÔNUS DO BANCO CENTRAL DO BRASIL - SÉRIE ESPECIAL (BBCE), PARA FINS DE EXECUÇÃO DE POLÍTICA MONETÁRIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1961"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.961
 

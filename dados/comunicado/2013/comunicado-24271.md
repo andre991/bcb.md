@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24271"
+id: "bcb:comunicado:24271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24271"
 titulo: "Comunicado Nº 24.271"
-data_publicacao: "2013-07-31"
+data: "2013-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito Mútuo de Livre Admissão de Associados do Agreste e Sertão Central do Estado de Pernambuco - Unicred Centro Pernambucana."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-31"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito Mútuo de Livre Admissão de Associados do Agreste e Sertão Central do Estado de Pernambuco - Unicred Centro Pernambucana."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.271
 

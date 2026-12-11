@@ -1,15 +1,20 @@
 ---
-id: "circular-60"
+id: "bcb:circular:60"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "60"
 titulo: "Circular Nº 60"
-data_publicacao: "1966-12-09"
+data: "1966-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas sobre o serviço de cobrança pelos bancos de prêmios e conexos resultantes de contrato de seguro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=60"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-12-09"
 ementa: "Altera normas sobre o serviço de cobrança pelos bancos de prêmios e conexos resultantes de contrato de seguro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=60"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 60
 

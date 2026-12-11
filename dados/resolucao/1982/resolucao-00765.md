@@ -1,15 +1,20 @@
 ---
-id: "resolucao-765"
+id: "bcb:resolucao:765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "765"
 titulo: "Resolução Nº 765"
-data_publicacao: "1982-09-23"
+data: "1982-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE CHAPAS GROSSAS DE ACO CARBONO, CLASSIFICADO NAS POSICOES 73-13-01-00, 73-13-01-01, 73-13-01-99 E 73-13-05-01, DA NOMENCLATURA BRASILEIRA DE MERCADORIAS (NBM), EXCLUSIVAMENTE NAS VENDAS AOS ESTADOS UNIDOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-09-23"
 ementa: "IMPOSTO DE EXPORTACAO - INCIDENCIA SOBRE CHAPAS GROSSAS DE ACO CARBONO, CLASSIFICADO NAS POSICOES 73-13-01-00, 73-13-01-01, 73-13-01-99 E 73-13-05-01, DA NOMENCLATURA BRASILEIRA DE MERCADORIAS (NBM), EXCLUSIVAMENTE NAS VENDAS AOS ESTADOS UNIDOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 765
 

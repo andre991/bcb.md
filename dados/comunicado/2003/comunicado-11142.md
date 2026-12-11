@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11142"
+id: "bcb:comunicado:11142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11142"
 titulo: "COMUNICADO N. 011142"
-data_publicacao: "2003-06-16"
+data: "2003-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Micro e Pequenos Empresários e Microempreendedores de Araguari Ltda. Aracoop."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Micro e Pequenos Empresários e Microempreendedores de Araguari Ltda. Aracoop."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011142
 

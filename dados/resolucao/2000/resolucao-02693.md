@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2693"
+id: "bcb:resolucao:2693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2693"
 titulo: "Resolução Nº 2.693"
-data_publicacao: "2000-02-24"
+data: "2000-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação dos recursos garantidores das provisões técnicas dos resseguradores locais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-24"
 ementa: "Dispõe sobre a aplicação dos recursos garantidores das provisões técnicas dos resseguradores locais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.693
 

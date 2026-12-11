@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4018"
+id: "bcb:resolucao:4018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4018"
 titulo: "Resolução Nº 4.018"
-data_publicacao: "2011-09-29"
+data: "2011-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.263, de 24 de fevereiro de 2005, que dispõe sobre os acordos para compensação e liquidação de obrigações no âmbito do Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-29"
 ementa: "Altera a Resolução nº 3.263, de 24 de fevereiro de 2005, que dispõe sobre os acordos para compensação e liquidação de obrigações no âmbito do Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.018
 

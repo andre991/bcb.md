@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5065"
+id: "bcb:resolucao-cmn:5065"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5065"
 titulo: "Resolução CMN N° 5.065"
-data_publicacao: "2023-03-30"
+data: "2023-03-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera dispositivos da Seção 4 (Metodologia de cálculo das Taxas de Juros do Crédito Rural - TCR) e da Seção 4-A (Metodologia de cálculo das Taxas de Juros Rurais dos Fundos Constitucionais de Financiamento - TRFC), ambas do Capítulo 2 (Condições Básicas) do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5065"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-30"
 ementa: "Altera dispositivos da Seção 4 (Metodologia de cálculo das Taxas de Juros do Crédito Rural - TCR) e da Seção 4-A (Metodologia de cálculo das Taxas de Juros Rurais dos Fundos Constitucionais de Financiamento - TRFC), ambas do Capítulo 2 (Condições Básicas) do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5065"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.065
 

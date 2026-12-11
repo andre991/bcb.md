@@ -1,15 +1,20 @@
 ---
-id: "circular-2167"
+id: "bcb:circular:2167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2167"
 titulo: "Circular Nº 2.167"
-data_publicacao: "1992-04-29"
+data: "1992-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA A UTILIZAÇÃO COMO REFERENCIAL DAS TAXAS DOS DEPÓSITOS INTERFINANCEIROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-29"
 ementa: "FACULTA A UTILIZAÇÃO COMO REFERENCIAL DAS TAXAS DOS DEPÓSITOS INTERFINANCEIROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.167
 

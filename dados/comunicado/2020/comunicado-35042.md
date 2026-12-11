@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35042"
+id: "bcb:comunicado:35042"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35042"
 titulo: "Comunicado N° 35.042"
-data_publicacao: "2020-01-16"
+data: "2020-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 15 de janeiro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35042"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-16"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 15 de janeiro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35042"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.042
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9400"
+id: "bcb:comunicado:9400"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9400"
 titulo: "COMUNICADO N. 009400"
-data_publicacao: "2002-04-15"
+data: "2002-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece que permanecem sendo aceitos lancamentos valorizados na conta Re- servas Bancarias no periodo de 15 a 19 de abril de 2002, e revoga o Comunica- do 9.391, de 11 de abril de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9400"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-15"
 ementa: "Esclarece que permanecem sendo aceitos lancamentos valorizados na conta Re- servas Bancarias no periodo de 15 a 19 de abril de 2002, e revoga o Comunica- do 9.391, de 11 de abril de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9400"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009400
 

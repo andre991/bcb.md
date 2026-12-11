@@ -1,15 +1,20 @@
 ---
-id: "circular-2671"
+id: "bcb:circular:2671"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2671"
 titulo: "Circular Nº 2.671"
-data_publicacao: "1996-03-01"
+data: "1996-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (SELIC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2671"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-01"
 ementa: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (SELIC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2671"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.671
 

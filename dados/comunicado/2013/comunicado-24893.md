@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24893"
+id: "bcb:comunicado:24893"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24893"
 titulo: "Comunicado Nº 24.893"
-data_publicacao: "2013-11-27"
+data: "2013-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 28 de novembro de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24893"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-27"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 28 de novembro de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24893"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.893
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15468"
+id: "bcb:comunicado:15468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15468"
 titulo: "COMUNICADO N. 015468"
-data_publicacao: "2007-03-21"
+data: "2007-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a integrar o grupo de controle societário da SLW - Corretora de Valores e Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-21"
 ementa: "Divulga Declaração de Propósito de pretendente a integrar o grupo de controle societário da SLW - Corretora de Valores e Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015468
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26041"
+id: "bcb:comunicado:26041"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26041"
 titulo: "Comunicado Nº 26.041"
-data_publicacao: "2014-06-24"
+data: "2014-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estende o programa de leilões de swap cambial e de venda de dólares com compromisso de recompra estabelecido pelo Comunicado 25.003, de 18 de dezembro de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26041"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-24"
 ementa: "Estende o programa de leilões de swap cambial e de venda de dólares com compromisso de recompra estabelecido pelo Comunicado 25.003, de 18 de dezembro de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26041"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.041
 

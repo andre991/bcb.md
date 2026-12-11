@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25970"
+id: "bcb:comunicado:25970"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25970"
 titulo: "Comunicado Nº 25.970"
-data_publicacao: "2014-06-06"
+data: "2014-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco PSA Finance Brasil S.A. e na PSA Finance Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25970"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco PSA Finance Brasil S.A. e na PSA Finance Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25970"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.970
 

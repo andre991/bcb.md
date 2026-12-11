@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5321"
+id: "bcb:comunicado:5321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5321"
 titulo: "COMUNICADO N. 005321"
-data_publicacao: "1996-10-07"
+data: "1996-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de novos codigos de empreendimentos para registro de opera- coes de credito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-07"
 ementa: "Divulga relacao de novos codigos de empreendimentos para registro de opera- coes de credito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005321
 

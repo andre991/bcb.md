@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1130"
+id: "bcb:resolucao:1130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1130"
 titulo: "Resolução Nº 1.130"
-data_publicacao: "1986-05-15"
+data: "1986-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - OPERACOES DE CREDITO. FIXACAO DOS NOVOS PERCENTUAIS DE EXIGIBILIDADE DO CREDITO RURAL E OUTRAS DISPOSICOES CORRELATAS, EM FUNCAO DO ADVENTO DO DECRETO-LEI 2284, DE 10/03/86, E SEUS REFLEXOS NA ECONOMIA. ALTERACAO DO MANUAL DE CREDITO RURAL. NEXA VOTO BCB 173/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-15"
 ementa: "CREDITO RURAL - OPERACOES DE CREDITO. FIXACAO DOS NOVOS PERCENTUAIS DE EXIGIBILIDADE DO CREDITO RURAL E OUTRAS DISPOSICOES CORRELATAS, EM FUNCAO DO ADVENTO DO DECRETO-LEI 2284, DE 10/03/86, E SEUS REFLEXOS NA ECONOMIA. ALTERACAO DO MANUAL DE CREDITO RURAL. NEXA VOTO BCB 173/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.130
 

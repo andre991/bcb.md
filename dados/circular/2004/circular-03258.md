@@ -1,15 +1,20 @@
 ---
-id: "circular-3258"
+id: "bcb:circular:3258"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3258"
 titulo: "Circular Nº 3.258"
-data_publicacao: "2004-09-17"
+data: "2004-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para antecipação de pagamento de operações registradas ao amparo das Circulares 2.731, de 13.12.1996, 2.816, de 15.04.1998 e 3.027, de 22.02.2001 e da CartaCircular 2.795, de 15.04.1998."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3258"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-17"
 ementa: "Estabelece condições para antecipação de pagamento de operações registradas ao amparo das Circulares 2.731, de 13.12.1996, 2.816, de 15.04.1998 e 3.027, de 22.02.2001 e da CartaCircular 2.795, de 15.04.1998."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3258"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.258
 

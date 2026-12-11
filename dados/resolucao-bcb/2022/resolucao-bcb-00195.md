@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-195"
+id: "bcb:resolucao-bcb:195"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "195"
 titulo: "Resolução BCB N° 195"
-data_publicacao: "2022-03-03"
+data: "2022-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o Regulamento do Sistema de Pagamentos Instantâneos (SPI) e da Conta Pagamentos Instantâneos (Conta PI)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=195"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-03"
 ementa: "Aprova o Regulamento do Sistema de Pagamentos Instantâneos (SPI) e da Conta Pagamentos Instantâneos (Conta PI)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=195"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 195
 

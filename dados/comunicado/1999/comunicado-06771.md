@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6771"
+id: "bcb:comunicado:6771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6771"
 titulo: "COMUNICADO N. 006771"
-data_publicacao: "1999-06-02"
+data: "1999-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da empresa FROTA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens do controlador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-02"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da empresa FROTA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens do controlador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006771
 

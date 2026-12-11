@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45039"
+id: "bcb:comunicado:45039"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45039"
 titulo: "Comunicado N° 45.039"
-data_publicacao: "2026-04-09"
+data: "2026-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 04/05/2026"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45039"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-09"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 04/05/2026"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45039"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.039
 

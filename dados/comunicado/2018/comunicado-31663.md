@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31663"
+id: "bcb:comunicado:31663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31663"
 titulo: "Comunicado N° 31.663"
-data_publicacao: "2018-02-15"
+data: "2018-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 10, 11, 12, 13 e 14 de fevereiro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-15"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 10, 11, 12, 13 e 14 de fevereiro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.663
 

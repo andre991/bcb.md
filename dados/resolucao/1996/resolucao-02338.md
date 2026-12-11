@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2338"
+id: "bcb:resolucao:2338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2338"
 titulo: "Resolução Nº 2.338"
-data_publicacao: "1996-12-02"
+data: "1996-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação de prazos de vencimento de operações contratadas com recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), de que trata a Resolução nº 2.333, de 05.11.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-02"
 ementa: "Dispõe sobre prorrogação de prazos de vencimento de operações contratadas com recursos do Fundo de Defesa da Economia Cafeeira (FUNCAFÉ), de que trata a Resolução nº 2.333, de 05.11.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.338
 

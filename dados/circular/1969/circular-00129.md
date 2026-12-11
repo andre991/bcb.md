@@ -1,15 +1,20 @@
 ---
-id: "circular-129"
+id: "bcb:circular:129"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "129"
 titulo: "Circular Nº 129"
-data_publicacao: "1969-09-22"
+data: "1969-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "NOVA REGULAMENTACAO PARA CONTROLE DOS RECURSOS DAS RESOLUCOES 69, DE 22/09/67, E 97, DE 20/08/68 - CONTROLE DAS EXIGIBILIDADES E APLICACOES EM OPERACOES DE CREDITO RURAL - REVOGACAO DA CIRCULAR 125, DE 27/02/69."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=129"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-09-22"
 ementa: "NOVA REGULAMENTACAO PARA CONTROLE DOS RECURSOS DAS RESOLUCOES 69, DE 22/09/67, E 97, DE 20/08/68 - CONTROLE DAS EXIGIBILIDADES E APLICACOES EM OPERACOES DE CREDITO RURAL - REVOGACAO DA CIRCULAR 125, DE 27/02/69."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=129"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 129
 

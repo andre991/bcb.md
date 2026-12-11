@@ -1,15 +1,20 @@
 ---
-id: "circular-3483"
+id: "bcb:circular:3483"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3483"
 titulo: "Circular Nº 3.483"
-data_publicacao: "2010-01-22"
+data: "2010-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a participação de servidor na sessão ordinária do Comitê de Política Monetária (Copom) dos dias 26 e 27 de janeiro de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3483"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-22"
 ementa: "Autoriza a participação de servidor na sessão ordinária do Comitê de Política Monetária (Copom) dos dias 26 e 27 de janeiro de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3483"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.483
 

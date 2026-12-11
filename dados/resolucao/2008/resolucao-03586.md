@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3586"
+id: "bcb:resolucao:3586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3586"
 titulo: "Resolução Nº 3.586"
-data_publicacao: "2008-06-30"
+data: "2008-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Define fatores de ponderação para fins de cumprimento da exigibilidade do MCR 6-2, relativamente às operações contratadas nas condições do Pronaf e do Proger Rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-30"
 ementa: "Define fatores de ponderação para fins de cumprimento da exigibilidade do MCR 6-2, relativamente às operações contratadas nas condições do Pronaf e do Proger Rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.586
 

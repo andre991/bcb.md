@@ -1,15 +1,20 @@
 ---
-id: "circular-17"
+id: "bcb:circular:17"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "17"
 titulo: "Circular Nº 17"
-data_publicacao: "1965-12-04"
+data: "1965-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre o depósito a prazo fixo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=17"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-12-04"
 ementa: "Baixa normas sobre o depósito a prazo fixo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=17"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 17
 

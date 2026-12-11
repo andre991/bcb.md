@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41982"
+id: "bcb:comunicado:41982"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41982"
 titulo: "Comunicado N° 41.982"
-data_publicacao: "2024-08-13"
+data: "2024-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 22 de janeiro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41982"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-13"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 22 de janeiro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41982"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.982
 

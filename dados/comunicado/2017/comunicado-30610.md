@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30610"
+id: "bcb:comunicado:30610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30610"
 titulo: "Comunicado N° 30.610"
-data_publicacao: "2017-04-10"
+data: "2017-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-10"
 ementa: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.610
 

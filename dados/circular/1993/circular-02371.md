@@ -1,15 +1,20 @@
 ---
-id: "circular-2371"
+id: "bcb:circular:2371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2371"
 titulo: "Circular Nº 2.371"
-data_publicacao: "1993-10-07"
+data: "1993-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogacão de prazos para cumprimento da exigibilidade de que trata o MCR 6-2-15."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-07"
 ementa: "Dispõe sobre prorrogacão de prazos para cumprimento da exigibilidade de que trata o MCR 6-2-15."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.371
 

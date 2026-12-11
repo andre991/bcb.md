@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19152"
+id: "bcb:comunicado:19152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19152"
 titulo: "COMUNICADO N. 019152"
-data_publicacao: "2009-12-07"
+data: "2009-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para administrar grupos de consórcio, concedida à empresa GRG Administradora Nacional de Consórcio S/C Ltda., em consonância com o disposto no parágrafo único do artigo 19 da Circular 3.433, de 3 de fevereiro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-07"
 ementa: "Divulga intenção de cancelar a autorização para administrar grupos de consórcio, concedida à empresa GRG Administradora Nacional de Consórcio S/C Ltda., em consonância com o disposto no parágrafo único do artigo 19 da Circular 3.433, de 3 de fevereiro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019152
 

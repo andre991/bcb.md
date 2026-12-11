@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9587"
+id: "bcb:comunicado:9587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9587"
 titulo: "COMUNICADO N. 009587"
-data_publicacao: "2002-06-06"
+data: "2002-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a co- brança dos valores, relativos à cus- tódia de títulos no período de 22 de abril a 30 de junho de 2002, devidos pelos participantes do Sistema Espe- cial de Liquidação e de Custódia (Selic)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-06"
 ementa: "Divulga os procedimentos para a co- brança dos valores, relativos à cus- tódia de títulos no período de 22 de abril a 30 de junho de 2002, devidos pelos participantes do Sistema Espe- cial de Liquidação e de Custódia (Selic)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009587
 

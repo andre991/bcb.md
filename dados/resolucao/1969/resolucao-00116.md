@@ -1,15 +1,20 @@
 ---
-id: "resolucao-116"
+id: "bcb:resolucao:116"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "116"
 titulo: "Resolução Nº 116"
-data_publicacao: "1969-05-21"
+data: "1969-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMO EXTERNO - ALTERACAO DA ALINEA B DO ITEM II DA RESOLUCAO 104."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=116"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-05-21"
 ementa: "EMPRESTIMO EXTERNO - ALTERACAO DA ALINEA B DO ITEM II DA RESOLUCAO 104."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=116"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 116
 

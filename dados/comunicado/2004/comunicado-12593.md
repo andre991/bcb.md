@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12593"
+id: "bcb:comunicado:12593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12593"
 titulo: "COMUNICADO N. 012593"
-data_publicacao: "2004-10-19"
+data: "2004-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 16, 17 e 18 de outubro de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-19"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 16, 17 e 18 de outubro de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012593
 

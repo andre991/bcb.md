@@ -1,15 +1,20 @@
 ---
-id: "circular-2592"
+id: "bcb:circular:2592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2592"
 titulo: "Circular Nº 2.592"
-data_publicacao: "1995-07-13"
+data: "1995-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a renegociação de empréstimos concedidos por entidades fechadas de previdência privada a seus participantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-13"
 ementa: "Dispõe sobre a renegociação de empréstimos concedidos por entidades fechadas de previdência privada a seus participantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.592
 

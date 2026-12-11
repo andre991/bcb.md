@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4849"
+id: "bcb:resolucao-cmn:4849"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4849"
 titulo: "Resolução CMN N° 4.849"
-data_publicacao: "2020-08-27"
+data: "2020-08-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define as taxas de juros para os financiamentos ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4849"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-27"
 ementa: "Define as taxas de juros para os financiamentos ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4849"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.849
 

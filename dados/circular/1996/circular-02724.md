@@ -1,15 +1,20 @@
 ---
-id: "circular-2724"
+id: "bcb:circular:2724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2724"
 titulo: "Circular Nº 2.724"
-data_publicacao: "1996-09-30"
+data: "1996-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições das operações de assistência financeira aos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas, de que trata a Resolução nº 2.308, de 28.08.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-30"
 ementa: "Altera condições das operações de assistência financeira aos bancos múltiplos com carteira comercial, bancos comerciais e caixas econômicas, de que trata a Resolução nº 2.308, de 28.08.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.724
 

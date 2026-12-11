@@ -1,15 +1,20 @@
 ---
-id: "circular-1855"
+id: "bcb:circular:1855"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1855"
 titulo: "Circular Nº 1.855"
-data_publicacao: "1990-12-06"
+data: "1990-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "PUBLICACAO DE DEMONSTRACOES FINANCEIRAS EM ORGAO DE IMPRENSA OFICIAL - COMPATIBILIZACAO DO ITEM 1.22.3.2 DO COSIF COM O ARTIGO 2 DA INSTRUCAO NORMATIVA 8/86 DO DNRC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1855"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-06"
 ementa: "PUBLICACAO DE DEMONSTRACOES FINANCEIRAS EM ORGAO DE IMPRENSA OFICIAL - COMPATIBILIZACAO DO ITEM 1.22.3.2 DO COSIF COM O ARTIGO 2 DA INSTRUCAO NORMATIVA 8/86 DO DNRC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1855"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.855
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5976"
+id: "bcb:comunicado:5976"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5976"
 titulo: "COMUNICADO N. 005976"
-data_publicacao: "1997-12-30"
+data: "1997-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Apresenta esclarecimentos acerca da operacionalizacao das resolucoes ns. 2443 e 2461, ambas do Conselho Moneta- rio Nacional, que tratam do contingen- ciamento do credito ao Setor Publico"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5976"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-30"
 ementa: "Apresenta esclarecimentos acerca da operacionalizacao das resolucoes ns. 2443 e 2461, ambas do Conselho Moneta- rio Nacional, que tratam do contingen- ciamento do credito ao Setor Publico"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5976"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005976
 

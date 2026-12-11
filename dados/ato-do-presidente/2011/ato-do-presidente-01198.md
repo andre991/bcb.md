@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1198"
+id: "bcb:ato-do-presidente:1198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1198"
 titulo: "ATO-PRESI N. 001198"
-data_publicacao: "2011-08-24"
+data: "2011-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica decretada a liquidação extrajudicial da Equipe S.A. Distribuidora de Títulos e Valores Mobiliários (CNPJ 33.739.715/0001-10), com sede na cidade do Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-24"
 ementa: "Art. 1º Fica decretada a liquidação extrajudicial da Equipe S.A. Distribuidora de Títulos e Valores Mobiliários (CNPJ 33.739.715/0001-10), com sede na cidade do Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001198
 

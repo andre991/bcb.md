@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3139"
+id: "bcb:carta-circular:3139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3139"
 titulo: "Carta Circular Nº 3.139"
-data_publicacao: "2004-06-29"
+data: "2004-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos relativos ao Sistema de Informações de Crédito do Banco Central -SCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-29"
 ementa: "Divulga procedimentos relativos ao Sistema de Informações de Crédito do Banco Central -SCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.139
 

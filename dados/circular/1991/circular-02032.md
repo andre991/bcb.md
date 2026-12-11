@@ -1,15 +1,20 @@
 ---
-id: "circular-2032"
+id: "bcb:circular:2032"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2032"
 titulo: "Circular Nº 2.032"
-data_publicacao: "1991-09-04"
+data: "1991-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "ESTENDE AOS BANCOS DE DESENVOLVIMENTO O RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A PRAZO, DE QUE TRATA A CIRCULAR 2020, DR 19/08/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2032"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-04"
 ementa: "ESTENDE AOS BANCOS DE DESENVOLVIMENTO O RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A PRAZO, DE QUE TRATA A CIRCULAR 2020, DR 19/08/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2032"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.032
 

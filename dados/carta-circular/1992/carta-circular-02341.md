@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2341"
+id: "bcb:carta-circular:2341"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2341"
 titulo: "Carta Circular Nº 2.341"
-data_publicacao: "1992-12-22"
+data: "1992-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O DEMONSTRATIVO DO EXIGIVEL - ENCAIXE OBRIGATORIO - POUPANCA RURAL, INSTITUIDO PELA CARTA/CIRCULAR 1850, DE 09/11/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2341"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-22"
 ementa: "ALTERA O DEMONSTRATIVO DO EXIGIVEL - ENCAIXE OBRIGATORIO - POUPANCA RURAL, INSTITUIDO PELA CARTA/CIRCULAR 1850, DE 09/11/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2341"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.341
 

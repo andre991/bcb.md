@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24206"
+id: "bcb:comunicado:24206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24206"
 titulo: "Comunicado Nº 24.206"
-data_publicacao: "2013-07-17"
+data: "2013-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Crédito Rural de Economia Solidária do Sertão Central de Pernambuco - Ecosol Sertão Central de Pernambuco, em consonância com o disposto nos incisos I e III e parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-17"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa de Crédito Rural de Economia Solidária do Sertão Central de Pernambuco - Ecosol Sertão Central de Pernambuco, em consonância com o disposto nos incisos I e III e parágrafo único do artigo 40 da Resolução nº 3.859, de 27 de maio de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.206
 

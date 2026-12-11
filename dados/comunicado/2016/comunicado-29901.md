@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29901"
+id: "bcb:comunicado:29901"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29901"
 titulo: "Comunicado N° 29.901"
-data_publicacao: "2016-09-02"
+data: "2016-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Get Money Corretora de Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29901"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Get Money Corretora de Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29901"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.901
 

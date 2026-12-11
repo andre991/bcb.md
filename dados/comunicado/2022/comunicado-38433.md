@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38433"
+id: "bcb:comunicado:38433"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38433"
 titulo: "Comunicado N° 38.433"
-data_publicacao: "2022-03-14"
+data: "2022-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 11 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38433"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-14"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 11 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38433"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.433
 

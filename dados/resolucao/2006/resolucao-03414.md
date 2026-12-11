@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3414"
+id: "bcb:resolucao:3414"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3414"
 titulo: "Resolução Nº 3.414"
-data_publicacao: "2006-10-04"
+data: "2006-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de prazo para as instituições financeiras formalizarem os aditivos referentes às reprogramações de prestações de operações de que tratam as Resoluções 3.363, 3.373 e 3.376, todas de 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3414"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-04"
 ementa: "Dispõe sobre a concessão de prazo para as instituições financeiras formalizarem os aditivos referentes às reprogramações de prestações de operações de que tratam as Resoluções 3.363, 3.373 e 3.376, todas de 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3414"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.414
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18624"
+id: "bcb:comunicado:18624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18624"
 titulo: "COMUNICADO N. 018624"
-data_publicacao: "2009-06-23"
+data: "2009-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito dos Engenheiros e Arquitetos das Micro-Regiões de Goiânia e Anápolis Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-23"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito dos Engenheiros e Arquitetos das Micro-Regiões de Goiânia e Anápolis Ltda., em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018624
 

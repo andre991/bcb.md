@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-880"
+id: "bcb:ato-do-presidente:880"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "880"
 titulo: "ATO-PRESI N. 000880"
-data_publicacao: "1999-10-29"
+data: "1999-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar ABDIEL ANDRIOLO DE ANDRADE das funcoes de liquidante das empresas GIROBANK S.A. CREDITO, FINANCIAMENTO E INVESTIMENTO (CNPJ n. 61.002.259/0001-66), GIROBANK DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CNPJ n. 62.279.682/0001-70) e GIROBANK ADMINISTRADORA DE CONSORCIOS LTDA. (CNPJ n. 66.650.425/0001- 54), todas em liquidacao extrajudicial, com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=880"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-29"
 ementa: "I - dispensar ABDIEL ANDRIOLO DE ANDRADE das funcoes de liquidante das empresas GIROBANK S.A. CREDITO, FINANCIAMENTO E INVESTIMENTO (CNPJ n. 61.002.259/0001-66), GIROBANK DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CNPJ n. 62.279.682/0001-70) e GIROBANK ADMINISTRADORA DE CONSORCIOS LTDA. (CNPJ n. 66.650.425/0001- 54), todas em liquidacao extrajudicial, com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=880"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000880
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20892"
+id: "bcb:comunicado:20892"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20892"
 titulo: "COMUNICADO N. 020892"
-data_publicacao: "2011-04-11"
+data: "2011-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Citibank S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20892"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Citibank S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20892"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020892
 

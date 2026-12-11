@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1932"
+id: "bcb:resolucao:1932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1932"
 titulo: "Resolução Nº 1.932"
-data_publicacao: "1992-06-11"
+data: "1992-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "APROVA A CONTRATAÇÃO DE EGF SOB CONDIÇÕES ESPECIAIS PARA COMERCIALIZAÇÃO DE MILHO DESTINADO À EXPORTAÇÃO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-11"
 ementa: "APROVA A CONTRATAÇÃO DE EGF SOB CONDIÇÕES ESPECIAIS PARA COMERCIALIZAÇÃO DE MILHO DESTINADO À EXPORTAÇÃO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.932
 

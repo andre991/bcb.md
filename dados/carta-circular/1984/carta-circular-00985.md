@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-985"
+id: "bcb:carta-circular:985"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "985"
 titulo: "Carta Circular Nº 985"
-data_publicacao: "1984-01-18"
+data: "1984-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=985"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-01-18"
 ementa: "Atualiza o MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=985"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 985
 

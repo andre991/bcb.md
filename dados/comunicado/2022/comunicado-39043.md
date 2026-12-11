@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39043"
+id: "bcb:comunicado:39043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39043"
 titulo: "Comunicado N° 39.043"
-data_publicacao: "2022-08-22"
+data: "2022-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 19 de agosto de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-22"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 19 de agosto de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.043
 

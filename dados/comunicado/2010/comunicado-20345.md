@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20345"
+id: "bcb:comunicado:20345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20345"
 titulo: "COMUNICADO N. 020345"
-data_publicacao: "2010-11-26"
+data: "2010-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Fram Capital Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Fram Capital Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020345
 

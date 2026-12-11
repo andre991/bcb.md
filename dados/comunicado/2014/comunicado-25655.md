@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25655"
+id: "bcb:comunicado:25655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25655"
 titulo: "Comunicado Nº 25.655"
-data_publicacao: "2014-04-16"
+data: "2014-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Campos Altos Ltda. - SICOOB CREDIAGRO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Campos Altos Ltda. - SICOOB CREDIAGRO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.655
 

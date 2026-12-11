@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2534"
+id: "bcb:resolucao:2534"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2534"
 titulo: "Resolução Nº 2.534"
-data_publicacao: "1998-08-17"
+data: "1998-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Programa de Incentivo ao Uso de Corretivos de Solos (PROSOLO), ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2534"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-17"
 ementa: "Institui o Programa de Incentivo ao Uso de Corretivos de Solos (PROSOLO), ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2534"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.534
 

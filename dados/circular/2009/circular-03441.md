@@ -1,15 +1,20 @@
 ---
-id: "circular-3441"
+id: "bcb:circular:3441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3441"
 titulo: "Circular Nº 3.441"
-data_publicacao: "2009-03-02"
+data: "2009-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivo da Circular nº 3.281, de 4 de abril de 2005, que trata da obrigatoriedade de indicação de responsável por assuntos relativos ao Sistema de Pagamentos Brasileiro (SPB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-02"
 ementa: "Altera dispositivo da Circular nº 3.281, de 4 de abril de 2005, que trata da obrigatoriedade de indicação de responsável por assuntos relativos ao Sistema de Pagamentos Brasileiro (SPB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.441
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8155"
+id: "bcb:comunicado:8155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8155"
 titulo: "COMUNICADO N. 008155"
-data_publicacao: "2001-01-22"
+data: "2001-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA NOMES APROVADOS DE PESSOAS ELEITAS/NOMEADAS PARA CARGOS DE ORGAOS ESTATUTARIOS DE INSTITUIçõES FINANCEIRAS E DEMAIS SOCIEDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-22"
 ementa: "DIVULGA NOMES APROVADOS DE PESSOAS ELEITAS/NOMEADAS PARA CARGOS DE ORGAOS ESTATUTARIOS DE INSTITUIçõES FINANCEIRAS E DEMAIS SOCIEDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008155
 

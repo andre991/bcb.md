@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-213"
+id: "bcb:ato-de-diretor:213"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "213"
 titulo: "ATO-DE-DIRETOR N. 000213"
-data_publicacao: "2002-08-30"
+data: "2002-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUÉRITO na empresa CONSÓRCIO NACIONAL DE UTILIDADES UTILAR UTICAR S/C LTDA. - Em liquidação extrajudicial - (CNPJ 33.638.701/0001-00), com sede em Goiânia (GO), COMISSÃO composta por RAIMUNDO NONATO ALMEIDA FILHO (matrícula 8.393.928-8), na função de Presidente, RONALDO SÉRGIO GONÇALVES (matrícula 8.770.092-1), na função de Relator, e LEONTINO ALVES DOS SANTOS (matrícula 6.230.458-5), como Secretário, todos funcionários do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=213"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-30"
 ementa: "nomear, para proceder a INQUÉRITO na empresa CONSÓRCIO NACIONAL DE UTILIDADES UTILAR UTICAR S/C LTDA. - Em liquidação extrajudicial - (CNPJ 33.638.701/0001-00), com sede em Goiânia (GO), COMISSÃO composta por RAIMUNDO NONATO ALMEIDA FILHO (matrícula 8.393.928-8), na função de Presidente, RONALDO SÉRGIO GONÇALVES (matrícula 8.770.092-1), na função de Relator, e LEONTINO ALVES DOS SANTOS (matrícula 6.230.458-5), como Secretário, todos funcionários do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=213"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000213
 

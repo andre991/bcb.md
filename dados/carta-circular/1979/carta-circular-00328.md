@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-328"
+id: "bcb:carta-circular:328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "328"
 titulo: "Carta Circular Nº 328"
-data_publicacao: "1979-06-22"
+data: "1979-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A LIBERACAO DE PARCELAS DE EMPRESTIMOS DIRETAMENTE AOS PEQUENOS E MINIPRODUTORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-06-22"
 ementa: "DISPOE SOBRE A LIBERACAO DE PARCELAS DE EMPRESTIMOS DIRETAMENTE AOS PEQUENOS E MINIPRODUTORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 328
 

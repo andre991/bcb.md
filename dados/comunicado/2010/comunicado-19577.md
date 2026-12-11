@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19577"
+id: "bcb:comunicado:19577"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19577"
 titulo: "COMUNICADO N. 019577"
-data_publicacao: "2010-04-13"
+data: "2010-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19577"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-13"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19577"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019577
 

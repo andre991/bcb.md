@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2755"
+id: "bcb:carta-circular:2755"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2755"
 titulo: "Carta Circular Nº 2.755"
-data_publicacao: "1997-08-04"
+data: "1997-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de municipios dos Estados de Goias, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Parana, Rio Grande do Sul e Tocantins, para os efeitos do zoneamento agricola das lavouras de milho e soja, de que trata a Resolucao n. 2.403, de 25.06.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2755"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-04"
 ementa: "Divulga relacao de municipios dos Estados de Goias, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Parana, Rio Grande do Sul e Tocantins, para os efeitos do zoneamento agricola das lavouras de milho e soja, de que trata a Resolucao n. 2.403, de 25.06.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2755"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.755
 

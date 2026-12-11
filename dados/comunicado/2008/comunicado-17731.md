@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17731"
+id: "bcb:comunicado:17731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17731"
 titulo: "COMUNICADO N. 017731"
-data_publicacao: "2008-11-26"
+data: "2008-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2008, relativamente às operações de câmbio e respectivos registros no Sisbacen."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-26"
 ementa: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2008, relativamente às operações de câmbio e respectivos registros no Sisbacen."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017731
 

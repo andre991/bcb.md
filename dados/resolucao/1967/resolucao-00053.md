@@ -1,15 +1,20 @@
 ---
-id: "resolucao-53"
+id: "bcb:resolucao:53"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "53"
 titulo: "Resolução Nº 53"
-data_publicacao: "1967-05-11"
+data: "1967-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "CRESCIMENTO DE INSTITUICOES FINANCEIRAS ESTRANGEIRAS EXISTENTES NO PAIS - AQUISICAO DE CONTROLE ACIONARIO DE BANCOS NACIONAIS POR GRUPOS ESTRANGEIROS - MEDIDAS RESTRITIVAS PARA APLICACAO DE RECURSOS DE GRUPOS ESTRANGEIROS NO PAIS - FIXACAO DE PRAZO PARA QUE AS INSTITUICOES FINANCEIRAS SE AJUSTEM AO LIMITE PERMITIDO PARA APLICACAO DO CAPITAL ESTRANGEIRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=53"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-05-11"
 ementa: "CRESCIMENTO DE INSTITUICOES FINANCEIRAS ESTRANGEIRAS EXISTENTES NO PAIS - AQUISICAO DE CONTROLE ACIONARIO DE BANCOS NACIONAIS POR GRUPOS ESTRANGEIROS - MEDIDAS RESTRITIVAS PARA APLICACAO DE RECURSOS DE GRUPOS ESTRANGEIROS NO PAIS - FIXACAO DE PRAZO PARA QUE AS INSTITUICOES FINANCEIRAS SE AJUSTEM AO LIMITE PERMITIDO PARA APLICACAO DO CAPITAL ESTRANGEIRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=53"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 53
 

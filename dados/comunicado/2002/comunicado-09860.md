@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9860"
+id: "bcb:comunicado:9860"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9860"
 titulo: "COMUNICADO N. 009860"
-data_publicacao: "2002-08-06"
+data: "2002-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 03, 04 e 05 de agosto de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9860"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-06"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 03, 04 e 05 de agosto de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9860"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009860
 

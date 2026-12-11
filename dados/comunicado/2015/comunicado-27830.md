@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27830"
+id: "bcb:comunicado:27830"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27830"
 titulo: "Comunicado Nº 27.830"
-data_publicacao: "2015-05-08"
+data: "2015-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de Mato Grosso S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27830"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de Mato Grosso S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27830"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.830
 

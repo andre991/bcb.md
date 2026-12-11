@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1682"
+id: "bcb:resolucao:1682"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1682"
 titulo: "Resolução Nº 1.682"
-data_publicacao: "1990-01-31"
+data: "1990-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dá nova redação ao regulamento anexo à Resolução nº 1.631, de 24.08.89, e estabelece nova data para sua entrada em vigor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1682"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-31"
 ementa: "Dá nova redação ao regulamento anexo à Resolução nº 1.631, de 24.08.89, e estabelece nova data para sua entrada em vigor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1682"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.682
 

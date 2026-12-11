@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2256"
+id: "bcb:carta-circular:2256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2256"
 titulo: "Carta Circular Nº 2.256"
-data_publicacao: "1992-02-19"
+data: "1992-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - DIVULGA PRAZO PARA DEVOLUCAO DE FICHAS DE COBRANCA COMPENSAVEL RECEBIDAS FORA DO PRAZO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-19"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - DIVULGA PRAZO PARA DEVOLUCAO DE FICHAS DE COBRANCA COMPENSAVEL RECEBIDAS FORA DO PRAZO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.256
 

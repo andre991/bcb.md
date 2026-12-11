@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2443"
+id: "bcb:carta-circular:2443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2443"
 titulo: "Carta Circular Nº 2.443"
-data_publicacao: "1994-03-11"
+data: "1994-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Retifica os encargos financeiros aplicados aos financiamentos do PRONAGRI no periodo de 01.07.93 a 31.12.93 e divulga os aplicaveis no periodo de 01.01.94 a 30.06.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-11"
 ementa: "Retifica os encargos financeiros aplicados aos financiamentos do PRONAGRI no periodo de 01.07.93 a 31.12.93 e divulga os aplicaveis no periodo de 01.01.94 a 30.06.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.443
 

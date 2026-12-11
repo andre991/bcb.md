@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31314"
+id: "bcb:comunicado:31314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31314"
 titulo: "Comunicado N° 31.314"
-data_publicacao: "2017-10-23"
+data: "2017-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados do Sul de Mato Grosso - Sicredi Sul MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados do Sul de Mato Grosso - Sicredi Sul MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.314
 

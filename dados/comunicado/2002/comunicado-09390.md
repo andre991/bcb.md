@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9390"
+id: "bcb:comunicado:9390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9390"
 titulo: "COMUNICADO N. 009390"
-data_publicacao: "2002-04-10"
+data: "2002-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da observância das disposições da Circular 3.001, de 2000, que dispõe sobre o registro de valores correspondentes a recebimentos e pagamentos por conta de terceiros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-10"
 ementa: "Esclarece acerca da observância das disposições da Circular 3.001, de 2000, que dispõe sobre o registro de valores correspondentes a recebimentos e pagamentos por conta de terceiros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009390
 

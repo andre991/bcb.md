@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21618"
+id: "bcb:comunicado:21618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21618"
 titulo: "COMUNICADO N. 021618"
-data_publicacao: "2011-10-25"
+data: "2011-10-25"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-25"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021618
 

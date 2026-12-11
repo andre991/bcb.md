@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16473"
+id: "bcb:comunicado:16473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16473"
 titulo: "COMUNICADO N. 016473"
-data_publicacao: "2008-01-29"
+data: "2008-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 26, 27 e 28 de janeiro de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-29"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 26, 27 e 28 de janeiro de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016473
 

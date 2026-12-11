@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4689"
+id: "bcb:resolucao:4689"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4689"
 titulo: "Resolução N° 4.689"
-data_publicacao: "2018-09-25"
+data: "2018-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 9º da Resolução nº 4.674, de 26 de junho de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4689"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-25"
 ementa: "Altera o art. 9º da Resolução nº 4.674, de 26 de junho de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4689"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.689
 

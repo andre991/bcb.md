@@ -1,15 +1,20 @@
 ---
-id: "circular-3404"
+id: "bcb:circular:3404"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3404"
 titulo: "Circular Nº 3.404"
-data_publicacao: "2008-09-18"
+data: "2008-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Circular nº 3.192, de 5 de junho de 2003, que dispõe sobre a prestação de serviços de auditoria independente para as administradoras de consórcio e respectivos grupos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3404"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-18"
 ementa: "Altera o Regulamento anexo à Circular nº 3.192, de 5 de junho de 2003, que dispõe sobre a prestação de serviços de auditoria independente para as administradoras de consórcio e respectivos grupos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3404"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.404
 

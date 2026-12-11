@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1145"
+id: "bcb:ato-do-presidente:1145"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1145"
 titulo: "ATO-PRESI N. 001145"
-data_publicacao: "2008-07-10"
+data: "2008-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "I) - decretar a liquidação extrajudicial da EMPREENDIMENTOS MAFRA LTDA. (CNPJ 21.997.259/0001-29), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1145"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-10"
 ementa: "I) - decretar a liquidação extrajudicial da EMPREENDIMENTOS MAFRA LTDA. (CNPJ 21.997.259/0001-29), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1145"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001145
 

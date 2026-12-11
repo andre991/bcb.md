@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-364"
+id: "bcb:instrucao-normativa-bcb:364"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "364"
 titulo: "Instrução Normativa BCB N° 364"
-data_publicacao: "2023-03-27"
+data: "2023-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Define conceitos de praça de lotação e de praça de exercício e descreve seus efeitos sobre os processos de gestão de pessoas e organização do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=364"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-27"
 ementa: "Define conceitos de praça de lotação e de praça de exercício e descreve seus efeitos sobre os processos de gestão de pessoas e organização do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=364"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 364
 

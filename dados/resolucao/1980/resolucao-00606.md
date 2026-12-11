@@ -1,15 +1,20 @@
 ---
-id: "resolucao-606"
+id: "bcb:resolucao:606"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "606"
 titulo: "Resolução Nº 606"
-data_publicacao: "1980-04-02"
+data: "1980-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - EXCLUSAO DE DIVERSOS PRODUTOS CONSTANTES NA RELACAO ANEXA A RESOLUCAO 596, DE 16/01/80, E REDUCAO DA ALIQUOTA RELATIVA A OUTROS PRODUTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=606"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-04-02"
 ementa: "IMPOSTO DE EXPORTACAO - EXCLUSAO DE DIVERSOS PRODUTOS CONSTANTES NA RELACAO ANEXA A RESOLUCAO 596, DE 16/01/80, E REDUCAO DA ALIQUOTA RELATIVA A OUTROS PRODUTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=606"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 606
 

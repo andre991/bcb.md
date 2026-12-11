@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3571"
+id: "bcb:resolucao:3571"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3571"
 titulo: "Resolução Nº 3.571"
-data_publicacao: "2008-05-29"
+data: "2008-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazo de contratação até 30 de setembro de 2008 e fixa fatores de ponderação sobre o saldo das operações contratadas no âmbito do Financiamento de Recebíveis do Agronegócio (FRA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3571"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-29"
 ementa: "Estabelece prazo de contratação até 30 de setembro de 2008 e fixa fatores de ponderação sobre o saldo das operações contratadas no âmbito do Financiamento de Recebíveis do Agronegócio (FRA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3571"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.571
 

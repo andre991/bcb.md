@@ -1,15 +1,20 @@
 ---
-id: "circular-1831"
+id: "bcb:circular:1831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1831"
 titulo: "Circular Nº 1.831"
-data_publicacao: "1990-10-25"
+data: "1990-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO - ENCAIXE OBRIGATORIO - COBRANCA E ARRECADACAO DE TRIBUTOS E ASSEMELHADOS - RECEBIMENTOS DE TRIBUTOS FEDERAIS - CRITERIO DIFERENCIADO NA APURACAO DA MEDIA DOS VALORES SUJEITOS A EXIGENCIA - EXCLUSAO DOS VALORES INSCRITOS NO SUBTITULO \"IOF A RECOLHER\" DO COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-25"
 ementa: "RECOLHIMENTO COMPULSORIO - ENCAIXE OBRIGATORIO - COBRANCA E ARRECADACAO DE TRIBUTOS E ASSEMELHADOS - RECEBIMENTOS DE TRIBUTOS FEDERAIS - CRITERIO DIFERENCIADO NA APURACAO DA MEDIA DOS VALORES SUJEITOS A EXIGENCIA - EXCLUSAO DOS VALORES INSCRITOS NO SUBTITULO \"IOF A RECOLHER\" DO COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.831
 

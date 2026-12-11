@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34503"
+id: "bcb:comunicado:34503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34503"
 titulo: "Comunicado N° 34.503"
-data_publicacao: "2019-10-24"
+data: "2019-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 23 de outubro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-24"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 23 de outubro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.503
 

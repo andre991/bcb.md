@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3400"
+id: "bcb:resolucao:3400"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3400"
 titulo: "Resolução Nº 3.400"
-data_publicacao: "2006-09-06"
+data: "2006-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o valor máximo da garantia proporcionada pelo Fundo Garantidor de Créditos - FGC e a redução do percentual da contribuição mensal ordinária devida pelas instituições associadas ao referido fundo, bem como acerca da inclusão das contas destinadas ao registro e controle dos fluxos de pagamentos de salários, aposentadorias e similares entre os créditos cobertos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3400"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-06"
 ementa: "Dispõe sobre o valor máximo da garantia proporcionada pelo Fundo Garantidor de Créditos - FGC e a redução do percentual da contribuição mensal ordinária devida pelas instituições associadas ao referido fundo, bem como acerca da inclusão das contas destinadas ao registro e controle dos fluxos de pagamentos de salários, aposentadorias e similares entre os créditos cobertos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3400"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.400
 

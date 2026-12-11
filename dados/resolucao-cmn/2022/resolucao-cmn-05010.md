@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5010"
+id: "bcb:resolucao-cmn:5010"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5010"
 titulo: "Resolução CMN N° 5.010"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Revoga a Resolução nº 3.914, de 20 de outubro de 2010, que veda a realização de operações de aluguel, troca e empréstimo de títulos, valores mobiliários e ouro ativo financeiro realizadas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil a investidor não residente, nas situações que especifica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5010"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Revoga a Resolução nº 3.914, de 20 de outubro de 2010, que veda a realização de operações de aluguel, troca e empréstimo de títulos, valores mobiliários e ouro ativo financeiro realizadas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil a investidor não residente, nas situações que especifica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5010"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.010
 

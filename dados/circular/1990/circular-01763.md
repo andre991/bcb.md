@@ -1,15 +1,20 @@
 ---
-id: "circular-1763"
+id: "bcb:circular:1763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1763"
 titulo: "Circular Nº 1.763"
-data_publicacao: "1990-06-20"
+data: "1990-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DOS CUSTOS DAS OPERACOES DA LINHA ESPECIAL DE LIQUIDEZ INSTITUIDA PELA RESOLUCAO 1717, DE 29/05/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-20"
 ementa: "ALTERACAO DOS CUSTOS DAS OPERACOES DA LINHA ESPECIAL DE LIQUIDEZ INSTITUIDA PELA RESOLUCAO 1717, DE 29/05/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.763
 

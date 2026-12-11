@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23531"
+id: "bcb:comunicado:23531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23531"
 titulo: "Comunicado Nº 23.531"
-data_publicacao: "2013-02-27"
+data: "2013-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural de Palmeiras Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Rural de Palmeiras Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.531
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3012"
+id: "bcb:resolucao:3012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3012"
 titulo: "Resolução Nº 3.012"
-data_publicacao: "2002-08-28"
+data: "2002-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre substituição de garantias, em operações de EGF, e sobre crédito para comercialização de milho, ao amparo dos Recursos Obrigatórios (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-28"
 ementa: "Dispõe sobre substituição de garantias, em operações de EGF, e sobre crédito para comercialização de milho, ao amparo dos Recursos Obrigatórios (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.012
 

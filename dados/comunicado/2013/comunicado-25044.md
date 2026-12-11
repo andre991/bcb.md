@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25044"
+id: "bcb:comunicado:25044"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25044"
 titulo: "Comunicado Nº 25.044"
-data_publicacao: "2013-12-27"
+data: "2013-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de novas versões do Manual de Redes do SFN e do Catálogo de Serviços do SFN, e alterações no Dicionário de Domínios e na Relação de Códigos de Erros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25044"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-27"
 ementa: "Comunica publicação de novas versões do Manual de Redes do SFN e do Catálogo de Serviços do SFN, e alterações no Dicionário de Domínios e na Relação de Códigos de Erros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25044"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.044
 

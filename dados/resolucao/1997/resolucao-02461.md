@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2461"
+id: "bcb:resolucao:2461"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2461"
 titulo: "Resolução Nº 2.461"
-data_publicacao: "1997-12-26"
+data: "1997-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras para o contingenciamento do crédito ao setor público e estabelece limites para realização de operações"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2461"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-26"
 ementa: "Redefine regras para o contingenciamento do crédito ao setor público e estabelece limites para realização de operações"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2461"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.461
 

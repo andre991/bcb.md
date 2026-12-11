@@ -1,15 +1,20 @@
 ---
-id: "circular-3758"
+id: "bcb:circular:3758"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3758"
 titulo: "Circular Nº 3.758"
-data_publicacao: "2015-05-28"
+data: "2015-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga dispositivos da Circular nº 3.614, de 14 de novembro de 2012, que dispõe sobre as condições de emissão de Letra de Crédito Imobiliário (LCI) e autoriza sua emissão por banco de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3758"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-28"
 ementa: "Revoga dispositivos da Circular nº 3.614, de 14 de novembro de 2012, que dispõe sobre as condições de emissão de Letra de Crédito Imobiliário (LCI) e autoriza sua emissão por banco de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3758"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.758
 

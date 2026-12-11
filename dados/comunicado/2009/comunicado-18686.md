@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18686"
+id: "bcb:comunicado:18686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18686"
 titulo: "COMUNICADO N. 018686"
-data_publicacao: "2009-07-10"
+data: "2009-07-10"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-10"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018686
 

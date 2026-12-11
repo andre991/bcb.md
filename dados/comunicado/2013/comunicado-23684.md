@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23684"
+id: "bcb:comunicado:23684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23684"
 titulo: "Comunicado Nº 23.684"
-data_publicacao: "2013-04-01"
+data: "2013-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Banestes Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-01"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Banestes Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.684
 

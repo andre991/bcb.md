@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2248"
+id: "bcb:resolucao:2248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2248"
 titulo: "Resolução Nº 2.248"
-data_publicacao: "1996-02-08"
+data: "1996-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre aplicação de recursos de capital estrangeiro em quotas de Fundos de Investimento Imobiliário, constituídos de acordo com a Instrução CVM nº 205, de 14.01.94, e regulamentação subseqüente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-08"
 ementa: "Dispõe sobre aplicação de recursos de capital estrangeiro em quotas de Fundos de Investimento Imobiliário, constituídos de acordo com a Instrução CVM nº 205, de 14.01.94, e regulamentação subseqüente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.248
 

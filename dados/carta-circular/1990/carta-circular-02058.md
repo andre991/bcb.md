@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2058"
+id: "bcb:carta-circular:2058"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2058"
 titulo: "Carta Circular Nº 2.058"
-data_publicacao: "1990-03-21"
+data: "1990-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a insubsistência de normas em decorrência das disposições da Resolução n° 1.690, de 18.03.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2058"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-21"
 ementa: "Comunica a insubsistência de normas em decorrência das disposições da Resolução n° 1.690, de 18.03.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2058"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.058
 

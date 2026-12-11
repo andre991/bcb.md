@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10647"
+id: "bcb:comunicado:10647"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10647"
 titulo: "COMUNICADO N. 010647"
-data_publicacao: "2003-01-20"
+data: "2003-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banestes S.A. Banco do Estado do Espírito Santo"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10647"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banestes S.A. Banco do Estado do Espírito Santo"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10647"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010647
 

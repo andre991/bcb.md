@@ -1,15 +1,20 @@
 ---
-id: "circular-3111"
+id: "bcb:circular:3111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3111"
 titulo: "Circular Nº 3.111"
-data_publicacao: "2002-04-17"
+data: "2002-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a celebração e a liquidação de operações de câmbio interbancárias via Sisbacen (interbancário eletrônico)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-17"
 ementa: "Divulga os procedimentos para a celebração e a liquidação de operações de câmbio interbancárias via Sisbacen (interbancário eletrônico)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.111
 

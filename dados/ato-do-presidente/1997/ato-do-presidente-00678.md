@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-678"
+id: "bcb:ato-do-presidente:678"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "678"
 titulo: "ATO-PRESI N. 000678"
-data_publicacao: "1997-05-20"
+data: "1997-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. VALERIO DE OLIVEIRA SOUZA das funcoes de liquidante das empresas CONSORCIO NORTE SUL LTDA. (CGC n. 25.693.912/0001-17) e NOVA DISTRIBUIDORA DE TITULOS E VALORES MO- BILIARIOS LTDA. (CGC n. 17.357.864/0001-68), ambas em liquidacao ex- trajudicial, com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=678"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-20"
 ementa: "I - dispensar o Sr. VALERIO DE OLIVEIRA SOUZA das funcoes de liquidante das empresas CONSORCIO NORTE SUL LTDA. (CGC n. 25.693.912/0001-17) e NOVA DISTRIBUIDORA DE TITULOS E VALORES MO- BILIARIOS LTDA. (CGC n. 17.357.864/0001-68), ambas em liquidacao ex- trajudicial, com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=678"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000678
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19593"
+id: "bcb:comunicado:19593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19593"
 titulo: "COMUNICADO N. 019593"
-data_publicacao: "2010-04-16"
+data: "2010-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários da Região Metropolitana de Natal - CREDCOM/RN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários da Região Metropolitana de Natal - CREDCOM/RN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019593
 

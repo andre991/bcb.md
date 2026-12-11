@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2083"
+id: "bcb:carta-circular:2083"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2083"
 titulo: "Carta Circular Nº 2.083"
-data_publicacao: "1990-05-04"
+data: "1990-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Substitui documento relacionado com a conversão de cruzados novos para cruzeiros - Lei n° 8.024, de 12.04.90 e Circulares n°s 1.656, de 06.04.90 e 1.680, de 19.04.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2083"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-04"
 ementa: "Substitui documento relacionado com a conversão de cruzados novos para cruzeiros - Lei n° 8.024, de 12.04.90 e Circulares n°s 1.656, de 06.04.90 e 1.680, de 19.04.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2083"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.083
 

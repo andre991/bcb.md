@@ -1,15 +1,20 @@
 ---
-id: "circular-3096"
+id: "bcb:circular:3096"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3096"
 titulo: "Circular Nº 3.096"
-data_publicacao: "2002-03-06"
+data: "2002-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro e avaliação contábil de títulos e valores mobiliários e de instrumentos financeiros derivativos pelos fundos de investimento destinado a um único investidor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3096"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-06"
 ementa: "Dispõe sobre o registro e avaliação contábil de títulos e valores mobiliários e de instrumentos financeiros derivativos pelos fundos de investimento destinado a um único investidor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3096"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.096
 

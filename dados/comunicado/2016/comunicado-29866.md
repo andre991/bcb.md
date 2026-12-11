@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29866"
+id: "bcb:comunicado:29866"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29866"
 titulo: "Comunicado N° 29.866"
-data_publicacao: "2016-08-26"
+data: "2016-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Chloe Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29866"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Chloe Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29866"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.866
 

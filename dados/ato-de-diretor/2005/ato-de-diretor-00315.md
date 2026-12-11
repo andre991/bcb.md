@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-315"
+id: "bcb:ato-de-diretor:315"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "315"
 titulo: "ATO-DE-DIRETOR N. 000315"
-data_publicacao: "2005-09-19"
+data: "2005-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 10 (dez) dias, o prazo para conclusão do inquérito procedido na CASA DO RÁDIO ADMINISTRADORA DE CONSÓRCIOS LTDA., em liquidação extrajudicial (CNPJ 25.692.740/0001-67), com sede em Belo Horizonte (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=315"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-19"
 ementa: "prorrogar, por 10 (dez) dias, o prazo para conclusão do inquérito procedido na CASA DO RÁDIO ADMINISTRADORA DE CONSÓRCIOS LTDA., em liquidação extrajudicial (CNPJ 25.692.740/0001-67), com sede em Belo Horizonte (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=315"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000315
 

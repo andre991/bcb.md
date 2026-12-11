@@ -1,15 +1,20 @@
 ---
-id: "circular-2485"
+id: "bcb:circular:2485"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2485"
 titulo: "Circular Nº 2.485"
-data_publicacao: "1994-09-22"
+data: "1994-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A CONSTITUIÇÃO E O FUNCIONAMENTO DE FUNDOS DE INVESTIMENTO NO EXTERIOR E AUTORIZA A APLICAÇÃO DE RECURSOS DOS CONDOMÍNIOS QUE ESPECIFICA NA AQUISIÇÃO DE QUOTAS DESSES FUNDOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2485"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-22"
 ementa: "REGULAMENTA A CONSTITUIÇÃO E O FUNCIONAMENTO DE FUNDOS DE INVESTIMENTO NO EXTERIOR E AUTORIZA A APLICAÇÃO DE RECURSOS DOS CONDOMÍNIOS QUE ESPECIFICA NA AQUISIÇÃO DE QUOTAS DESSES FUNDOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2485"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.485
 

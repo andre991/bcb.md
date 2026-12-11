@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3857"
+id: "bcb:carta-circular:3857"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3857"
 titulo: "Carta Circular N° 3.857"
-data_publicacao: "2017-12-22"
+data: "2017-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação da Carta Circular nº 3.819, de 04 de maio de 2017, que altera o Leiaute e as Instruções de Preenchimento do Documento 3040 - Dados de Risco de Crédito, de que tratam a Circular nº 3.567, de 12 de dezembro de 2011, e a Carta Circular nº 3.540, de 23 de fevereiro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3857"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-22"
 ementa: "Altera a redação da Carta Circular nº 3.819, de 04 de maio de 2017, que altera o Leiaute e as Instruções de Preenchimento do Documento 3040 - Dados de Risco de Crédito, de que tratam a Circular nº 3.567, de 12 de dezembro de 2011, e a Carta Circular nº 3.540, de 23 de fevereiro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3857"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.857
 

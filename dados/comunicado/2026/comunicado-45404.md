@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45404"
+id: "bcb:comunicado:45404"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45404"
 titulo: "Comunicado N° 45.404"
-data_publicacao: "2026-06-17"
+data: "2026-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 16 de junho de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45404"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-17"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 16 de junho de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45404"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.404
 

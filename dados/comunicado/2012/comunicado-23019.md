@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23019"
+id: "bcb:comunicado:23019"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23019"
 titulo: "Comunicado Nº 23.019"
-data_publicacao: "2012-10-09"
+data: "2012-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23019"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-09"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23019"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.019
 

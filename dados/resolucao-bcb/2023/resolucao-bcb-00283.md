@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-283"
+id: "bcb:resolucao-bcb:283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "283"
 titulo: "Resolução BCB N° 283"
-data_publicacao: "2023-01-04"
+data: "2023-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos necessários à execução da transferência de recursos para a efetivação da portabilidade de operações de crédito e de arrendamento mercantil financeiro de que trata a Resolução CMN nº 5.057, de 15 de dezembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-04"
 ementa: "Dispõe sobre os procedimentos necessários à execução da transferência de recursos para a efetivação da portabilidade de operações de crédito e de arrendamento mercantil financeiro de que trata a Resolução CMN nº 5.057, de 15 de dezembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 283
 

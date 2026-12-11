@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43659"
+id: "bcb:comunicado:43659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43659"
 titulo: "Comunicado N° 43.659"
-data_publicacao: "2025-08-12"
+data: "2025-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-12"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.659
 

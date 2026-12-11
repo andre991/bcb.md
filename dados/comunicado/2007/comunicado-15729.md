@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15729"
+id: "bcb:comunicado:15729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15729"
 titulo: "COMUNICADO N. 015729"
-data_publicacao: "2007-05-25"
+data: "2007-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na BRB - Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na BRB - Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015729
 

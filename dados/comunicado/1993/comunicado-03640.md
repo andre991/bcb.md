@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3640"
+id: "bcb:comunicado:3640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3640"
 titulo: "COMUNICADO N. 003640"
-data_publicacao: "1993-12-21"
+data: "1993-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos a serem obser- vados nos dias 24 e 31 de dezembro de 1993, relativamente as operacoes de cam- bio e respectivos registros no SISBACEN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-21"
 ementa: "Divulga os procedimentos a serem obser- vados nos dias 24 e 31 de dezembro de 1993, relativamente as operacoes de cam- bio e respectivos registros no SISBACEN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003640
 

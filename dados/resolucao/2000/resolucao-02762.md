@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2762"
+id: "bcb:resolucao:2762"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2762"
 titulo: "Resolução Nº 2.762"
-data_publicacao: "2000-08-02"
+data: "2000-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições do Regulamento Anexo I à Resolução nº 2.099, de 1994, que disciplina a autorização para funcionamento, transferência de controle societário e reorganização das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2762"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-02"
 ementa: "Altera disposições do Regulamento Anexo I à Resolução nº 2.099, de 1994, que disciplina a autorização para funcionamento, transferência de controle societário e reorganização das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2762"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.762
 

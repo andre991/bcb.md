@@ -1,15 +1,20 @@
 ---
-id: "circular-799"
+id: "bcb:circular:799"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "799"
 titulo: "Circular Nº 799"
-data_publicacao: "1983-07-18"
+data: "1983-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Faz esclarecimentos sobre a Resolução nº 844/1983 que limita as taxas cobradas pelos bancos comerciais em suas operações ativas, bem como limita as taxas de juros cobradas pelos Bancos Comerciais, de Investimento e de Desenvolvimento, em suas operações sujeitas à correção monetária idêntica aos índices de variações das ORTNs."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=799"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-18"
 ementa: "Faz esclarecimentos sobre a Resolução nº 844/1983 que limita as taxas cobradas pelos bancos comerciais em suas operações ativas, bem como limita as taxas de juros cobradas pelos Bancos Comerciais, de Investimento e de Desenvolvimento, em suas operações sujeitas à correção monetária idêntica aos índices de variações das ORTNs."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=799"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 799
 

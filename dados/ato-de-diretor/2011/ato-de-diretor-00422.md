@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-422"
+id: "bcb:ato-de-diretor:422"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "422"
 titulo: "ATO-DE-DIRETOR N. 000422"
-data_publicacao: "2011-07-08"
+data: "2011-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica dispensado, por motivo de férias, a partir do dia 18.07.2011, o servidor WILSON FERREIRA RIBEIRO (matrícula 9.874.070-9), da função de Relator da Comissão que procede a INQUÉRITO na LIBRA AMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 27.148.394/0001-86), em liquidação extrajudicial, com sede no Rio de Janeiro (RJ), para a qual foi nomeado pelo ATO DE DIRETOR 415, de 5.01.2011, publicado no Diário Oficial da União de 6.01.2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=422"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-08"
 ementa: "Art. 1º Fica dispensado, por motivo de férias, a partir do dia 18.07.2011, o servidor WILSON FERREIRA RIBEIRO (matrícula 9.874.070-9), da função de Relator da Comissão que procede a INQUÉRITO na LIBRA AMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 27.148.394/0001-86), em liquidação extrajudicial, com sede no Rio de Janeiro (RJ), para a qual foi nomeado pelo ATO DE DIRETOR 415, de 5.01.2011, publicado no Diário Oficial da União de 6.01.2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=422"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000422
 

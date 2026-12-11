@@ -1,15 +1,20 @@
 ---
-id: "resolucao-192"
+id: "bcb:resolucao:192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "192"
 titulo: "Resolução Nº 192"
-data_publicacao: "1971-07-28"
+data: "1971-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES SEGURADORAS - REGULAMENTACAO DAS APLICACOES DAS RESERVAS TECNICAS CONSTITUIDAS - REVOGACAO DAS RESOLUCOES 113, DE 28/04/69, 142, DE 23/03/70, 180, DE 29/03/71, 190, DE 20/05/71."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-07-28"
 ementa: "SOCIEDADES SEGURADORAS - REGULAMENTACAO DAS APLICACOES DAS RESERVAS TECNICAS CONSTITUIDAS - REVOGACAO DAS RESOLUCOES 113, DE 28/04/69, 142, DE 23/03/70, 180, DE 29/03/71, 190, DE 20/05/71."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 192
 

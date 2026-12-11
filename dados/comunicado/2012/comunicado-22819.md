@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22819"
+id: "bcb:comunicado:22819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22819"
 titulo: "Comunicado Nº 22.819"
-data_publicacao: "2012-08-09"
+data: "2012-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da BFB LEASING S.A. - ARRENDAMENTO MERCANTIL"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-09"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da BFB LEASING S.A. - ARRENDAMENTO MERCANTIL"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.819
 

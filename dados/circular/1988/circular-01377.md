@@ -1,15 +1,20 @@
 ---
-id: "circular-1377"
+id: "bcb:circular:1377"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1377"
 titulo: "Circular Nº 1.377"
-data_publicacao: "1988-11-11"
+data: "1988-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "CARTEIRA DE CAMBIO NORMAS CONTABEIS (COCAM) - REFORMULACAO DO DOCUMENTO. PROPOSTA PARA OBTENCAO DE INFORMACOES MAIS EXATAS POR INTERMEDIO DO BALANCETE ANALITICO DA CARTEIRA DE CAMBIO. REVOGACAO A PARTIR DE 01/01/89 DA CIRCULAR 1090, DE 1311/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1377"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-11"
 ementa: "CARTEIRA DE CAMBIO NORMAS CONTABEIS (COCAM) - REFORMULACAO DO DOCUMENTO. PROPOSTA PARA OBTENCAO DE INFORMACOES MAIS EXATAS POR INTERMEDIO DO BALANCETE ANALITICO DA CARTEIRA DE CAMBIO. REVOGACAO A PARTIR DE 01/01/89 DA CIRCULAR 1090, DE 1311/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1377"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.377
 

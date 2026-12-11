@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-124"
+id: "bcb:ato-de-diretor:124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "124"
 titulo: "ATO-DE-DIRETOR N. 000124"
-data_publicacao: "1999-06-25"
+data: "1999-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "I _ dispensar ERWIN CLARK DE JULIUS HATTLER da Comissao nomeada para proceder a INQUERITO na empresa GERAES ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 25.463.506/0001-68), em liquidacao extrajudicial, com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-25"
 ementa: "I _ dispensar ERWIN CLARK DE JULIUS HATTLER da Comissao nomeada para proceder a INQUERITO na empresa GERAES ADMINISTRADORA DE CONSORCIOS LTDA. (CGC n. 25.463.506/0001-68), em liquidacao extrajudicial, com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000124
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26317"
+id: "bcb:comunicado:26317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26317"
 titulo: "Comunicado Nº 26.317"
-data_publicacao: "2014-08-18"
+data: "2014-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na RPW Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-18"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na RPW Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.317
 

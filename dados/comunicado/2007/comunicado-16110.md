@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16110"
+id: "bcb:comunicado:16110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16110"
 titulo: "COMUNICADO N. 016110"
-data_publicacao: "2007-09-19"
+data: "2007-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Cisco Capital do Brasil Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-19"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Cisco Capital do Brasil Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016110
 

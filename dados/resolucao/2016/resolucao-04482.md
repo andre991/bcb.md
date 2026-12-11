@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4482"
+id: "bcb:resolucao:4482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4482"
 titulo: "Resolução N° 4.482"
-data_publicacao: "2016-05-02"
+data: "2016-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções ns. 4.314 e 4.315, ambas de 27 de março de 2014, que autorizam a renegociação de operações de crédito contratadas ao amparo de recursos dos Fundos Constitucionais de Financiamento do Centro-Oeste (FCO), Nordeste (FNE) e Norte (FNO)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-02"
 ementa: "Altera as Resoluções ns. 4.314 e 4.315, ambas de 27 de março de 2014, que autorizam a renegociação de operações de crédito contratadas ao amparo de recursos dos Fundos Constitucionais de Financiamento do Centro-Oeste (FCO), Nordeste (FNE) e Norte (FNO)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.482
 

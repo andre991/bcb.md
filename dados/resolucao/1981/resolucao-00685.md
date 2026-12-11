@@ -1,15 +1,20 @@
 ---
-id: "resolucao-685"
+id: "bcb:resolucao:685"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "685"
 titulo: "Resolução Nº 685"
-data_publicacao: "1981-03-18"
+data: "1981-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "RETIRADA DO IMPOSTO DE EXPORTACAO DO ALGODAO NAO CARDADO NEM PENTEADO E DO ALGODAO CARDADO OU PENTEADO - SUBSTITUICAO DA RELACAO ANEXA A RESOLUCAO 682, DE 28/01/81 - REVOGACAO DA RESOLUCAO 682."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=685"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-18"
 ementa: "RETIRADA DO IMPOSTO DE EXPORTACAO DO ALGODAO NAO CARDADO NEM PENTEADO E DO ALGODAO CARDADO OU PENTEADO - SUBSTITUICAO DA RELACAO ANEXA A RESOLUCAO 682, DE 28/01/81 - REVOGACAO DA RESOLUCAO 682."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=685"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 685
 

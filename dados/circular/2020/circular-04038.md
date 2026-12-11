@@ -1,15 +1,20 @@
 ---
-id: "circular-4038"
+id: "bcb:circular:4038"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4038"
 titulo: "Circular N° 4.038"
-data_publicacao: "2020-07-28"
+data: "2020-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos do Regulamento Anexo à Circular nº 3.057, de 31 de agosto de 2001, do Regulamento do Sistema de Transferência de Reservas (STR), anexo à Circular nº 3.100, de 28 de março de 2002, da Circular nº 3.438, de 2 de março de 2009, da Circular nº 3.489, de 18 de março de 2010, da Circular nº 3.704, de 24 de abril de 2014, e da Circular nº 3.917, de 22 de novembro de 2018, em razão da implantação do Sistema de Pagamentos Instantâneos (SPI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4038"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-28"
 ementa: "Altera dispositivos do Regulamento Anexo à Circular nº 3.057, de 31 de agosto de 2001, do Regulamento do Sistema de Transferência de Reservas (STR), anexo à Circular nº 3.100, de 28 de março de 2002, da Circular nº 3.438, de 2 de março de 2009, da Circular nº 3.489, de 18 de março de 2010, da Circular nº 3.704, de 24 de abril de 2014, e da Circular nº 3.917, de 22 de novembro de 2018, em razão da implantação do Sistema de Pagamentos Instantâneos (SPI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4038"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.038
 

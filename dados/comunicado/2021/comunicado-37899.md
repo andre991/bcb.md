@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37899"
+id: "bcb:comunicado:37899"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37899"
 titulo: "Comunicado N° 37.899"
-data_publicacao: "2021-11-05"
+data: "2021-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37899"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-05"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37899"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.899
 

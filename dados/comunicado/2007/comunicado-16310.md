@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16310"
+id: "bcb:comunicado:16310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16310"
 titulo: "COMUNICADO N. 016310"
-data_publicacao: "2007-11-28"
+data: "2007-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a sistemática para efetuar cadastramento para transmissão de arquivos do Sistema de Informações de Crédito do Banco Central - SCR"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-28"
 ementa: "Comunica a sistemática para efetuar cadastramento para transmissão de arquivos do Sistema de Informações de Crédito do Banco Central - SCR"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016310
 

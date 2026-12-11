@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5944"
+id: "bcb:comunicado:5944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5944"
 titulo: "COMUNICADO N. 005944"
-data_publicacao: "1997-12-10"
+data: "1997-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Define os codigos a serem utiliza- dos no SELIC, relativamente as No- tas do Tesouro Nacional Series A1 a A9 - NTN-A1 a NTN-A9."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-10"
 ementa: "Define os codigos a serem utiliza- dos no SELIC, relativamente as No- tas do Tesouro Nacional Series A1 a A9 - NTN-A1 a NTN-A9."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005944
 

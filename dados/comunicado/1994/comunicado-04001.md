@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4001"
+id: "bcb:comunicado:4001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4001"
 titulo: "COMUNICADO N. 004001"
-data_publicacao: "1994-06-29"
+data: "1994-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre operacionalizacao e funcionamento dos sistemas \"RESERVAS BANCARIAS\", \"POUPANCA\", \"FAF\" e \"DER\", a partir da entrada em vigor do real."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-29"
 ementa: "Esclarece sobre operacionalizacao e funcionamento dos sistemas \"RESERVAS BANCARIAS\", \"POUPANCA\", \"FAF\" e \"DER\", a partir da entrada em vigor do real."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004001
 

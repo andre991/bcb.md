@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16075"
+id: "bcb:comunicado:16075"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16075"
 titulo: "COMUNICADO N. 016075"
-data_publicacao: "2007-09-06"
+data: "2007-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa eleita para cargo de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16075"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-06"
 ementa: "Divulga nome aprovado de pessoa eleita para cargo de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16075"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016075
 

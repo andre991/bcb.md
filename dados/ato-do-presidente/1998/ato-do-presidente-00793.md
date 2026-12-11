@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-793"
+id: "bcb:ato-do-presidente:793"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "793"
 titulo: "ATO-PRESI N. 000793"
-data_publicacao: "1998-03-26"
+data: "1998-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao ex- t r a j udicial da BASTEC TECNOLOGIA E SERVICOS LTDA. (CGC n. 80.572.944/0001-72), com sede em Curitiba (PR), ora sob regime de intervencao, determinado pelo Ato PRESI N. 653, de 26.03.97, publica- do no D.O.U. de 27.03.97 e prorrogado pelo Ato PRESI N. 744, de 24.09.97, publicado no D.O.U. de 25.09.97;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=793"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-26"
 ementa: "I - decretar, por extensao, a liquidacao ex- t r a j udicial da BASTEC TECNOLOGIA E SERVICOS LTDA. (CGC n. 80.572.944/0001-72), com sede em Curitiba (PR), ora sob regime de intervencao, determinado pelo Ato PRESI N. 653, de 26.03.97, publica- do no D.O.U. de 27.03.97 e prorrogado pelo Ato PRESI N. 744, de 24.09.97, publicado no D.O.U. de 25.09.97;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=793"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000793
 

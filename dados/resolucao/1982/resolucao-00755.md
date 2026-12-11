@@ -1,15 +1,20 @@
 ---
-id: "resolucao-755"
+id: "bcb:resolucao:755"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "755"
 titulo: "Resolução Nº 755"
-data_publicacao: "1982-08-12"
+data: "1982-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "DEBENTURES - DISCIPLINA EMISSAO PARA SUBSCRICAO PUBLICA E PARTICULAR DETERMINANDO ANUENCIA PREVIA DA COMISSAO DE VALORES MOBILIARIOS, CABENDO A ESTA E AO BANCO CENTRAL A FISCALIZACAO DO DISPOSTO NESTA RESOLUCAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=755"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-08-12"
 ementa: "DEBENTURES - DISCIPLINA EMISSAO PARA SUBSCRICAO PUBLICA E PARTICULAR DETERMINANDO ANUENCIA PREVIA DA COMISSAO DE VALORES MOBILIARIOS, CABENDO A ESTA E AO BANCO CENTRAL A FISCALIZACAO DO DISPOSTO NESTA RESOLUCAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=755"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 755
 

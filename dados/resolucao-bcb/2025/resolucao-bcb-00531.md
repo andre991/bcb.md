@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-531"
+id: "bcb:resolucao-bcb:531"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "531"
 titulo: "Resolução BCB N° 531"
-data_publicacao: "2025-12-11"
+data: "2025-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida a Política de Transparência do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=531"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-11"
 ementa: "Altera e consolida a Política de Transparência do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=531"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 531
 

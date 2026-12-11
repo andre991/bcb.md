@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-724"
+id: "bcb:ato-do-presidente:724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "724"
 titulo: "ATO-PRESI N. 000724"
-data_publicacao: "1997-09-02"
+data: "1997-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na empresa LEASING PROGRESSO S.A. ARRENDAMENTO MERCANTIL - Em Liquidacao Extrajudicial, com sede em Belo Horizonte (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-02"
 ementa: "arquivar o INQUERITO a que procedeu na empresa LEASING PROGRESSO S.A. ARRENDAMENTO MERCANTIL - Em Liquidacao Extrajudicial, com sede em Belo Horizonte (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000724
 

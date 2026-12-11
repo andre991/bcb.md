@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16181"
+id: "bcb:comunicado:16181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16181"
 titulo: "COMUNICADO N. 016181"
-data_publicacao: "2007-10-11"
+data: "2007-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 10 de outubro de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-11"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 10 de outubro de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016181
 

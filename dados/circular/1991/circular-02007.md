@@ -1,15 +1,20 @@
 ---
-id: "circular-2007"
+id: "bcb:circular:2007"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2007"
 titulo: "Circular Nº 2.007"
-data_publicacao: "1991-08-08"
+data: "1991-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITERIOS E PROCEDIMENTOS COMPLEMENTARES A RESOLUCAO 1852, RELATIVOS A ABERTURA E MANUTENCAO DE DEPENDENCIAS E A PARTICIPACOES SOCIETARIAS DE INSTITUICOES FINANCEIRAS NO EXTERIOR - REVOGACAO DA CIRCULAR 685, DE 30/03/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2007"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-08"
 ementa: "ESTABELECE CRITERIOS E PROCEDIMENTOS COMPLEMENTARES A RESOLUCAO 1852, RELATIVOS A ABERTURA E MANUTENCAO DE DEPENDENCIAS E A PARTICIPACOES SOCIETARIAS DE INSTITUICOES FINANCEIRAS NO EXTERIOR - REVOGACAO DA CIRCULAR 685, DE 30/03/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2007"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.007
 

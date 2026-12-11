@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3363"
+id: "bcb:carta-circular:3363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3363"
 titulo: "Carta Circular Nº 3.363"
-data_publicacao: "2008-12-19"
+data: "2008-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera prazos para comprovação de perdas em empreendimentos amparados pelo Proagro nos estados do Paraná, do Rio Grande do Sul e de Santa Catarina - Safra 2008/2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-19"
 ementa: "Altera prazos para comprovação de perdas em empreendimentos amparados pelo Proagro nos estados do Paraná, do Rio Grande do Sul e de Santa Catarina - Safra 2008/2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.363
 

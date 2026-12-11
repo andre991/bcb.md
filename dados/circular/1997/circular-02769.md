@@ -1,15 +1,20 @@
 ---
-id: "circular-2769"
+id: "bcb:circular:2769"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2769"
 titulo: "Circular Nº 2.769"
-data_publicacao: "1997-07-30"
+data: "1997-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo de entrada em vigor da Circular nº 2.766, de 03.07.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2769"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-30"
 ementa: "Prorroga o prazo de entrada em vigor da Circular nº 2.766, de 03.07.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2769"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.769
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3626"
+id: "bcb:carta-circular:3626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3626"
 titulo: "Carta Circular Nº 3.626"
-data_publicacao: "2013-12-27"
+data: "2013-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alterações nas Instruções de Preenchimento do documento de código 2041 - Demonstrativo de Limites Operacionais (DLO), de que trata a Carta Circular nº 3.616, de 12 de novembro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-27"
 ementa: "Divulga alterações nas Instruções de Preenchimento do documento de código 2041 - Demonstrativo de Limites Operacionais (DLO), de que trata a Carta Circular nº 3.616, de 12 de novembro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.626
 

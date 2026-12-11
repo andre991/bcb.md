@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22044"
+id: "bcb:comunicado:22044"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22044"
 titulo: "Comunicado Nº 22.044"
-data_publicacao: "2012-02-23"
+data: "2012-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Sol Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22044"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Sol Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22044"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.044
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3548"
+id: "bcb:carta-circular:3548"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3548"
 titulo: "Carta Circular Nº 3.548"
-data_publicacao: "2012-04-11"
+data: "2012-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubrica no Consolidado Econômico-Financeiro (Conef) para registro de dividendos adicionais propostos e estabelece aglutinação nessa rubrica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3548"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-11"
 ementa: "Cria rubrica no Consolidado Econômico-Financeiro (Conef) para registro de dividendos adicionais propostos e estabelece aglutinação nessa rubrica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3548"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.548
 

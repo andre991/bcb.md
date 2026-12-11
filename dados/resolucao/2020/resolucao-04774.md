@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4774"
+id: "bcb:resolucao:4774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4774"
 titulo: "Resolução N° 4.774"
-data_publicacao: "2020-01-07"
+data: "2020-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Retira a fixação de percentual de encaixe obrigatório sobre recursos captados em depósitos de poupança do Manual de Crédito Rural e da Resolução nº 4.676, de 31 de julho de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-07"
 ementa: "Retira a fixação de percentual de encaixe obrigatório sobre recursos captados em depósitos de poupança do Manual de Crédito Rural e da Resolução nº 4.676, de 31 de julho de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.774
 

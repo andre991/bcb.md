@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25624"
+id: "bcb:comunicado:25624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25624"
 titulo: "Comunicado Nº 25.624"
-data_publicacao: "2014-04-10"
+data: "2014-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados de Campo Grande e Região - Sicredi Campo Grande MS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-10"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados de Campo Grande e Região - Sicredi Campo Grande MS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.624
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-248"
+id: "bcb:circular:248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "248"
 titulo: "Circular Nº 248"
-data_publicacao: "1975-04-02"
+data: "1975-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Cancela a Circular nº 241/74, tendo em vista que a mesma já produziu os seus efeitos."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-04-02"
 ementa: "Cancela a Circular nº 241/74, tendo em vista que a mesma já produziu os seus efeitos."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 248
 

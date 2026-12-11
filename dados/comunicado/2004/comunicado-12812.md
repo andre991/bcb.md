@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12812"
+id: "bcb:comunicado:12812"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12812"
 titulo: "COMUNICADO N. 012812"
-data_publicacao: "2004-12-27"
+data: "2004-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Econave S/C Administração de Negócios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12812"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-27"
 ementa: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Econave S/C Administração de Negócios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12812"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012812
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42964"
+id: "bcb:comunicado:42964"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42964"
 titulo: "Comunicado N° 42.964"
-data_publicacao: "2025-03-19"
+data: "2025-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumirem a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 12 de agosto de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42964"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-19"
 ementa: "Divulga nome de pessoas com interesse em assumirem a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 12 de agosto de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42964"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.964
 

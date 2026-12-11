@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-843"
+id: "bcb:ato-do-presidente:843"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "843"
 titulo: "ATO-PRESI N. 000843"
-data_publicacao: "1999-03-23"
+data: "1999-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO CREFISUL S.A. (CGC n. 52.940.350/0001-31), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=843"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-23"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO CREFISUL S.A. (CGC n. 52.940.350/0001-31), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=843"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000843
 

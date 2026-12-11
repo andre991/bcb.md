@@ -1,15 +1,20 @@
 ---
-id: "resolucao-505"
+id: "bcb:resolucao:505"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "505"
 titulo: "Resolução Nº 505"
-data_publicacao: "1978-12-20"
+data: "1978-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 443, DE 14/09/77 - ISENCAO DO RECOLHIMENTO RESTITUIVEL PARA IMPORTACAO DE ANTRACITO CRU."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=505"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-12-20"
 ementa: "RESOLUCAO 443, DE 14/09/77 - ISENCAO DO RECOLHIMENTO RESTITUIVEL PARA IMPORTACAO DE ANTRACITO CRU."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=505"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 505
 

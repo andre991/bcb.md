@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2834"
+id: "bcb:resolucao:2834"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2834"
 titulo: "Resolução Nº 2.834"
-data_publicacao: "2001-04-25"
+data: "2001-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ampliação da abrangência da Resolução nº 2.782, de 2000, para atender as safras agrícolas 2001/2002 e do Nordeste 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2834"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-25"
 ementa: "Dispõe sobre ampliação da abrangência da Resolução nº 2.782, de 2000, para atender as safras agrícolas 2001/2002 e do Nordeste 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2834"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.834
 

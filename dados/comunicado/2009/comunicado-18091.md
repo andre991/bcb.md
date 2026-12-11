@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18091"
+id: "bcb:comunicado:18091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18091"
 titulo: "COMUNICADO N. 018091"
-data_publicacao: "2009-02-19"
+data: "2009-02-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018091
 

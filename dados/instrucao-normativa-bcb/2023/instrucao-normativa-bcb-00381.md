@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-381"
+id: "bcb:instrucao-normativa-bcb:381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "381"
 titulo: "Instrução Normativa BCB N° 381"
-data_publicacao: "2023-05-15"
+data: "2023-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os procedimentos para a remessa por meio de arquivo ao Banco Central do Brasil de informações relativas a ingressos de moeda estrangeira com valores em reais preestabelecidos no exterior e operações de compra e de venda de moeda estrangeira, de que tratam, respectivamente, o inciso I, do art. 81, e o § 3º, do art. 78, da Resolução BCB nº 277, de 31 de dezembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-15"
 ementa: "Consolida os procedimentos para a remessa por meio de arquivo ao Banco Central do Brasil de informações relativas a ingressos de moeda estrangeira com valores em reais preestabelecidos no exterior e operações de compra e de venda de moeda estrangeira, de que tratam, respectivamente, o inciso I, do art. 81, e o § 3º, do art. 78, da Resolução BCB nº 277, de 31 de dezembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 381
 

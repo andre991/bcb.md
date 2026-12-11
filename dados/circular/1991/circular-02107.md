@@ -1,15 +1,20 @@
 ---
-id: "circular-2107"
+id: "bcb:circular:2107"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2107"
 titulo: "Circular Nº 2.107"
-data_publicacao: "1991-12-30"
+data: "1991-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA AOS BANCOS MÚLTIPLOS COM CARTEIRA DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO E ÀS SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO A CONSTITUIÇÃO E ADMINISTRAÇÃO DE FUNDO DE APLICAÇÃO FINANCEIRA E DE FUNDO DE INVESTIMENTO EM QUOTAS DE FUNDOS DE APLICAÇÃO FINANCEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2107"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-30"
 ementa: "FACULTA AOS BANCOS MÚLTIPLOS COM CARTEIRA DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO E ÀS SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO A CONSTITUIÇÃO E ADMINISTRAÇÃO DE FUNDO DE APLICAÇÃO FINANCEIRA E DE FUNDO DE INVESTIMENTO EM QUOTAS DE FUNDOS DE APLICAÇÃO FINANCEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2107"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.107
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2410"
+id: "bcb:resolucao:2410"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2410"
 titulo: "Resolução Nº 2.410"
-data_publicacao: "1997-07-31"
+data: "1997-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre financiamentos rurais de custeio sob a modalidade de crédito rotativo, ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2410"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-31"
 ementa: "Dispõe sobre financiamentos rurais de custeio sob a modalidade de crédito rotativo, ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2410"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.410
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2540"
+id: "bcb:carta-circular:2540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2540"
 titulo: "Carta Circular Nº 2.540"
-data_publicacao: "1995-05-04"
+data: "1995-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Presta esclarecimentos sobre enquadramento de operacoes no PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-04"
 ementa: "Presta esclarecimentos sobre enquadramento de operacoes no PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.540
 

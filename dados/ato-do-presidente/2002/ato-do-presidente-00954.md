@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-954"
+id: "bcb:ato-do-presidente:954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "954"
 titulo: "ATO-PRESI N. 000954"
-data_publicacao: "2002-02-07"
+data: "2002-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da ADMINISTRADORA TRILHO OTERO LTDA. (CNPJ 88.390.166/0001-02), com sede em Pelotas (RS);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-07"
 ementa: "I - decretar a liquidação extrajudicial da ADMINISTRADORA TRILHO OTERO LTDA. (CNPJ 88.390.166/0001-02), com sede em Pelotas (RS);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000954
 

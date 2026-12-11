@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42862"
+id: "bcb:comunicado:42862"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42862"
 titulo: "Comunicado N° 42.862"
-data_publicacao: "2025-02-20"
+data: "2025-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de autorização para funcionamento de 9 de outubro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42862"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-20"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de autorização para funcionamento de 9 de outubro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42862"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.862
 

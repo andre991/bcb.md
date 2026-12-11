@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2288"
+id: "bcb:comunicado:2288"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2288"
 titulo: "COMUNICADO N. 002288"
-data_publicacao: "1991-01-31"
+data: "1991-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA E O VALOR REFERENCIAL DE FINANCIAMENTO (VRF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2288"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-31"
 ementa: "DIVULGA OS INDICES DE ATUALIZACAO DOS SALDOS DAS CONTAS DE POUPANCA E O VALOR REFERENCIAL DE FINANCIAMENTO (VRF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2288"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002288
 

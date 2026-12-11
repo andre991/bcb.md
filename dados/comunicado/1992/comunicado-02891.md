@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2891"
+id: "bcb:comunicado:2891"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2891"
 titulo: "COMUNICADO N. 002891"
-data_publicacao: "1992-06-26"
+data: "1992-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DAS APLICACOES DE RE- CURSOS QUE ESPECIFICA EM TITULOS PUBLI- COS FEDERAIS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2891"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-26"
 ementa: "ESCLARECE ACERCA DAS APLICACOES DE RE- CURSOS QUE ESPECIFICA EM TITULOS PUBLI- COS FEDERAIS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2891"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002891
 

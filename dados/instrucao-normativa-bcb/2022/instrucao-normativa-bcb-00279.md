@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-279"
+id: "bcb:instrucao-normativa-bcb:279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "279"
 titulo: "Instrução Normativa BCB N° 279"
-data_publicacao: "2022-04-13"
+data: "2022-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende, temporariamente, o decurso dos prazos aos quais se sujeitam os requerentes em processos de pedido de adesão ao Pix, de que trata a Instrução Normativa BCB n° 203, de 10 de dezembro de 2021."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-13"
 ementa: "Suspende, temporariamente, o decurso dos prazos aos quais se sujeitam os requerentes em processos de pedido de adesão ao Pix, de que trata a Instrução Normativa BCB n° 203, de 10 de dezembro de 2021."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 279
 

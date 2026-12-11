@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27461"
+id: "bcb:comunicado:27461"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27461"
 titulo: "Comunicado Nº 27.461"
-data_publicacao: "2015-03-18"
+data: "2015-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições participantes do sistema Bacen Jud 2.0 que o novo layout dos arquivos de remessa de dados relativos a ordens judiciais transmitidas pelo sistema está disponível na página do Banco Central do Brasil na internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27461"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-18"
 ementa: "Comunica às instituições participantes do sistema Bacen Jud 2.0 que o novo layout dos arquivos de remessa de dados relativos a ordens judiciais transmitidas pelo sistema está disponível na página do Banco Central do Brasil na internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27461"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.461
 

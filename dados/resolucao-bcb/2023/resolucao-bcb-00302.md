@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-302"
+id: "bcb:resolucao-bcb:302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "302"
 titulo: "Resolução BCB N° 302"
-data_publicacao: "2023-03-16"
+data: "2023-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos sobre o atendimento, pelas unidades do Banco Central do Brasil, de solicitações, recomendações e determinações expedidas por órgãos internos e externos de controle, bem como sobre a prestação de informações ao Presidente e à Diretoria Colegiada sobre as atividades da Auditoria Interna do Banco Central do Brasil (Audit)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-16"
 ementa: "Estabelece procedimentos sobre o atendimento, pelas unidades do Banco Central do Brasil, de solicitações, recomendações e determinações expedidas por órgãos internos e externos de controle, bem como sobre a prestação de informações ao Presidente e à Diretoria Colegiada sobre as atividades da Auditoria Interna do Banco Central do Brasil (Audit)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 302
 

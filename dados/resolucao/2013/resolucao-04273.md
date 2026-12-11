@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4273"
+id: "bcb:resolucao:4273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4273"
 titulo: "Resolução Nº 4.273"
-data_publicacao: "2013-10-16"
+data: "2013-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Anexo da Resolução nº 4.223, de 12 de junho de 2013, que estabelece os termos e as condições de financiamento para a aquisição de móveis e eletrodomésticos pelo público do Programa Minha Casa, Minha Vida (PMCMV)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-16"
 ementa: "Altera o Anexo da Resolução nº 4.223, de 12 de junho de 2013, que estabelece os termos e as condições de financiamento para a aquisição de móveis e eletrodomésticos pelo público do Programa Minha Casa, Minha Vida (PMCMV)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.273
 

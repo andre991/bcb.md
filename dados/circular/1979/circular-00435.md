@@ -1,15 +1,20 @@
 ---
-id: "circular-435"
+id: "bcb:circular:435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "435"
 titulo: "Circular Nº 435"
-data_publicacao: "1979-05-23"
+data: "1979-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "CONCEITUACAO DE UTILITARIOS E CAMIONETAS - PARA OS EFEITOS DA RESOLUCAO 538, DE 16/05/79, QUE TRATA DO FINANCIAMENTO DE BENS PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-05-23"
 ementa: "CONCEITUACAO DE UTILITARIOS E CAMIONETAS - PARA OS EFEITOS DA RESOLUCAO 538, DE 16/05/79, QUE TRATA DO FINANCIAMENTO DE BENS PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 435
 

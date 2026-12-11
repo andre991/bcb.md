@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16182"
+id: "bcb:comunicado:16182"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16182"
 titulo: "COMUNICADO N. 016182"
-data_publicacao: "2007-10-11"
+data: "2007-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica orientações sobre a prestação de informação de que trata a Circular 3.367, de 2007, relativa ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16182"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-11"
 ementa: "Comunica orientações sobre a prestação de informação de que trata a Circular 3.367, de 2007, relativa ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16182"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016182
 

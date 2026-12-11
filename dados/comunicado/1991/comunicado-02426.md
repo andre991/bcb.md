@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2426"
+id: "bcb:comunicado:2426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2426"
 titulo: "COMUNICADO N. 002426"
-data_publicacao: "1991-06-21"
+data: "1991-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "INFORMA A RESPEITO DA REVALIDACAO DE CERTIFICADOS VISANDO O PAGAMENTO DE JU- ROS SOBRE DEBITO AFETADO DO SETOR PU- BLICO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-21"
 ementa: "INFORMA A RESPEITO DA REVALIDACAO DE CERTIFICADOS VISANDO O PAGAMENTO DE JU- ROS SOBRE DEBITO AFETADO DO SETOR PU- BLICO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002426
 

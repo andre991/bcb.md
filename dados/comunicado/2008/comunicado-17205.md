@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17205"
+id: "bcb:comunicado:17205"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17205"
 titulo: "COMUNICADO N. 017205"
-data_publicacao: "2008-08-05"
+data: "2008-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração da Randon Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17205"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-05"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração da Randon Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17205"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017205
 

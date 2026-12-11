@@ -1,15 +1,20 @@
 ---
-id: "circular-664"
+id: "bcb:circular:664"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "664"
 titulo: "Circular Nº 664"
-data_publicacao: "1981-12-21"
+data: "1981-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa para as instituições do Sistema Financeiro Nacional, do Sistema de Distribuição de Títulos e Valores Mobiliários e do Sistema Nacional de Crédito Rural, instruções sobre a forma de coleta e de tratamento dos dados e informações necessários ao desempenho de suas atribuições."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=664"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-21"
 ementa: "Baixa para as instituições do Sistema Financeiro Nacional, do Sistema de Distribuição de Títulos e Valores Mobiliários e do Sistema Nacional de Crédito Rural, instruções sobre a forma de coleta e de tratamento dos dados e informações necessários ao desempenho de suas atribuições."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=664"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 664
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23018"
+id: "bcb:comunicado:23018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23018"
 titulo: "Comunicado Nº 23.018"
-data_publicacao: "2012-10-08"
+data: "2012-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Modal S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-08"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Modal S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.018
 

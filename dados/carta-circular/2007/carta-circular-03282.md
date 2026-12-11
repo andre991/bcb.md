@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3282"
+id: "bcb:carta-circular:3282"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3282"
 titulo: "Carta Circular Nº 3.282"
-data_publicacao: "2007-09-11"
+data: "2007-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa das informações relativas a exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial, em bases consolidadas, de que trata a Circular 3.351, de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3282"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-11"
 ementa: "Estabelece procedimentos para a remessa das informações relativas a exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial, em bases consolidadas, de que trata a Circular 3.351, de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3282"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.282
 

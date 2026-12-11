@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1169"
+id: "bcb:ato-do-presidente:1169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1169"
 titulo: "ATO-PRESI N. 001169"
-data_publicacao: "2010-08-06"
+data: "2010-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que a CARAVELLO S.A. CORRETORA DE CÂMBIO (CNPJ 03.136.334/0001-85), com sede no Rio de Janeiro (RJ) foi submetida pelo Ato Presi nº 1.127, de 7 de fevereiro de 2007, publicado no Diário Oficial da União de 9 de fevereiro de 2007;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-06"
 ementa: "I - declarar cessada a liquidação extrajudicial a que a CARAVELLO S.A. CORRETORA DE CÂMBIO (CNPJ 03.136.334/0001-85), com sede no Rio de Janeiro (RJ) foi submetida pelo Ato Presi nº 1.127, de 7 de fevereiro de 2007, publicado no Diário Oficial da União de 9 de fevereiro de 2007;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001169
 

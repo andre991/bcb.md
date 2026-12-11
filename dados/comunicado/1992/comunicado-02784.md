@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2784"
+id: "bcb:comunicado:2784"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2784"
 titulo: "COMUNICADO N. 002784"
-data_publicacao: "1992-04-02"
+data: "1992-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS CON- FORME ABAIXO INDICADO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2784"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-02"
 ementa: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS CON- FORME ABAIXO INDICADO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2784"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002784
 

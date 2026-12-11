@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2665"
+id: "bcb:resolucao:2665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2665"
 titulo: "Resolução Nº 2.665"
-data_publicacao: "1999-11-03"
+data: "1999-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP, de que tratam a Medida Provisória nº 1.898-15, de 1999, e o Decreto nº 2.936, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-03"
 ementa: "Dispõe sobre o Programa de Revitalização de Cooperativas de Produção Agropecuária - RECOOP, de que tratam a Medida Provisória nº 1.898-15, de 1999, e o Decreto nº 2.936, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.665
 

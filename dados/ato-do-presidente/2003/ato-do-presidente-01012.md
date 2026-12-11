@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1012"
+id: "bcb:ato-do-presidente:1012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1012"
 titulo: "ATO-PRESI N. 001012"
-data_publicacao: "2003-03-05"
+data: "2003-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 676, de 15.05.97, publicado no Diário Oficial da União de 16.05.97, o BANFORT - BANCO FORTALEZA S.A. (CNPJ 07.216.674/0001-77), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-05"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 676, de 15.05.97, publicado no Diário Oficial da União de 16.05.97, o BANFORT - BANCO FORTALEZA S.A. (CNPJ 07.216.674/0001-77), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001012
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-595"
+id: "bcb:circular:595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "595"
 titulo: "Circular Nº 595"
-data_publicacao: "1980-12-29"
+data: "1980-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE GARANTIA DE PRECOS MINIMOS - AUTORIZACAO AS INSTITUICOES FINANCEIRAS CREDENCIADAS COMO AGENTES FINANCEIROS, PARA REALIZAR EMPRESTIMOS DO GOVERNO FEDERAL (EGF) A INDUSTRIAS BENEFICIADORES E COMERCIANTES COM RECURSOS LIVRES, SOB AS NORMAS EM VIGOR. ESTE VOTO FOI APROVADO NO CONTEXTO DO VOTO CMN 654/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-29"
 ementa: "POLITICA DE GARANTIA DE PRECOS MINIMOS - AUTORIZACAO AS INSTITUICOES FINANCEIRAS CREDENCIADAS COMO AGENTES FINANCEIROS, PARA REALIZAR EMPRESTIMOS DO GOVERNO FEDERAL (EGF) A INDUSTRIAS BENEFICIADORES E COMERCIANTES COM RECURSOS LIVRES, SOB AS NORMAS EM VIGOR. ESTE VOTO FOI APROVADO NO CONTEXTO DO VOTO CMN 654/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 595
 

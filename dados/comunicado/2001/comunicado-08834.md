@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8834"
+id: "bcb:comunicado:8834"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8834"
 titulo: "COMUNICADO N. 008834"
-data_publicacao: "2001-09-11"
+data: "2001-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07, 08, 09 e 10 de setembro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8834"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-11"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 07, 08, 09 e 10 de setembro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8834"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008834
 

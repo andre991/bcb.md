@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2321"
+id: "bcb:resolucao:2321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2321"
 titulo: "Resolução Nº 2.321"
-data_publicacao: "1996-10-09"
+data: "1996-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre condições e procedimentos especiais a serem observados na concessão de financiamentos rurais e de enquadramento no PROAGRO de operações ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF) - Assistência Financeira (MCR 8-10)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-09"
 ementa: "Dispõe sobre condições e procedimentos especiais a serem observados na concessão de financiamentos rurais e de enquadramento no PROAGRO de operações ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF) - Assistência Financeira (MCR 8-10)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.321
 

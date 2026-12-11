@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1365"
+id: "bcb:resolucao:1365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1365"
 titulo: "Resolução Nº 1.365"
-data_publicacao: "1987-07-30"
+data: "1987-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS MUTUOS DE ACOES - SUSPENSAO DEFINITIVA DA COMPULSORIEDADE DA APLICACAO DE 25% DOS RECURSOS EM TITULOS DA DIVIDA PUBLICA FEDERAL - ALTERACAO DA RESOLUCAO 1280, DE 20/03/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-30"
 ementa: "FUNDOS MUTUOS DE ACOES - SUSPENSAO DEFINITIVA DA COMPULSORIEDADE DA APLICACAO DE 25% DOS RECURSOS EM TITULOS DA DIVIDA PUBLICA FEDERAL - ALTERACAO DA RESOLUCAO 1280, DE 20/03/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.365
 

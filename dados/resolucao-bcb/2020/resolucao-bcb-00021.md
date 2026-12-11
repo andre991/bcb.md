@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-21"
+id: "bcb:resolucao-bcb:21"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "21"
 titulo: "Resolução BCB N° 21"
-data_publicacao: "2020-10-02"
+data: "2020-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.916, de 22 de novembro de 2018, que define e consolida as regras do recolhimento compulsório sobre recursos a prazo, para modificar a alíquota usada na apuração da exigibilidade do recolhimento compulsório a partir de dezembro de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=21"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-02"
 ementa: "Altera a Circular nº 3.916, de 22 de novembro de 2018, que define e consolida as regras do recolhimento compulsório sobre recursos a prazo, para modificar a alíquota usada na apuração da exigibilidade do recolhimento compulsório a partir de dezembro de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=21"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 21
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-572"
+id: "bcb:resolucao:572"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "572"
 titulo: "Resolução Nº 572"
-data_publicacao: "1979-10-24"
+data: "1979-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - - ALTERACAO DE NORMAS - LEI 5969, DE 11/12/73 E LEI 6685, DE 03/09/79 - ELEVACAO DO TETO DE COBERTURA E ALTERACAO NA SISTEMATICA DE COBRANCA ADICIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=572"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-10-24"
 ementa: "PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) - - ALTERACAO DE NORMAS - LEI 5969, DE 11/12/73 E LEI 6685, DE 03/09/79 - ELEVACAO DO TETO DE COBERTURA E ALTERACAO NA SISTEMATICA DE COBRANCA ADICIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=572"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 572
 

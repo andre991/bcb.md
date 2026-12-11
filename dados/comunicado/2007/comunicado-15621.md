@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15621"
+id: "bcb:comunicado:15621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15621"
 titulo: "COMUNICADO N. 015621"
-data_publicacao: "2007-04-25"
+data: "2007-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 24 de abril de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-25"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 24 de abril de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015621
 

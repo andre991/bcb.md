@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20097"
+id: "bcb:comunicado:20097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20097"
 titulo: "COMUNICADO N. 020097"
-data_publicacao: "2010-09-02"
+data: "2010-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 2 de setembro de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-02"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 2 de setembro de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020097
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14377"
+id: "bcb:comunicado:14377"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14377"
 titulo: "COMUNICADO N. 014377"
-data_publicacao: "2006-04-12"
+data: "2006-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Economia e Credito Mútuo dos Empresário de Ribeirão Preto e Região - Sicoob Cooperac"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14377"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-12"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Economia e Credito Mútuo dos Empresário de Ribeirão Preto e Região - Sicoob Cooperac"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14377"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014377
 

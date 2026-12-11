@@ -1,15 +1,20 @@
 ---
-id: "circular-2343"
+id: "bcb:circular:2343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2343"
 titulo: "Circular Nº 2.343"
-data_publicacao: "1993-07-21"
+data: "1993-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE CÂMBIO DE TAXAS FLUTUANTES ATUALIZAÇÃO Nº 28"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-21"
 ementa: "MERCADO DE CÂMBIO DE TAXAS FLUTUANTES ATUALIZAÇÃO Nº 28"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.343
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-89"
+id: "bcb:instrucao-normativa-bcb:89"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "89"
 titulo: "Instrução Normativa BCB N° 89"
-data_publicacao: "2021-03-19"
+data: "2021-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulos contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=89"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-19"
 ementa: "Cria títulos e subtítulos contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=89"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 89
 

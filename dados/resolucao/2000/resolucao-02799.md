@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2799"
+id: "bcb:resolucao:2799"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2799"
 titulo: "Resolução Nº 2.799"
-data_publicacao: "2000-12-06"
+data: "2000-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine os critérios aplicáveis às operações do sistema de equalização de taxas de juros do Programa de Financiamento às Exportações PROEX."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2799"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-06"
 ementa: "Redefine os critérios aplicáveis às operações do sistema de equalização de taxas de juros do Programa de Financiamento às Exportações PROEX."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2799"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.799
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2147"
+id: "bcb:circular:2147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2147"
 titulo: "Circular Nº 2.147"
-data_publicacao: "1992-03-24"
+data: "1992-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA ENCARGOS FINANCEIROS E BENEFICIÁRIOS DAS OPERAÇÕES DE CRÉDITO RURAL COM RECURSOS DE DEPÓSITOS VINCULADOS (MCR 6-3)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-24"
 ementa: "ALTERA ENCARGOS FINANCEIROS E BENEFICIÁRIOS DAS OPERAÇÕES DE CRÉDITO RURAL COM RECURSOS DE DEPÓSITOS VINCULADOS (MCR 6-3)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.147
 

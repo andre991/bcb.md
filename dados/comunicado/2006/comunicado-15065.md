@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15065"
+id: "bcb:comunicado:15065"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15065"
 titulo: "COMUNICADO N. 015065"
-data_publicacao: "2006-11-20"
+data: "2006-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15065"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-20"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15065"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015065
 

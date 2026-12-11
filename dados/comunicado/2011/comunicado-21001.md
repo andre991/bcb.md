@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21001"
+id: "bcb:comunicado:21001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21001"
 titulo: "COMUNICADO N. 021001"
-data_publicacao: "2011-05-04"
+data: "2011-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Norte Pioneiro - Sicoob Norte Pioneiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Norte Pioneiro - Sicoob Norte Pioneiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021001
 

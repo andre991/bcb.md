@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24630"
+id: "bcb:comunicado:24630"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24630"
 titulo: "Comunicado Nº 24.630"
-data_publicacao: "2013-10-09"
+data: "2013-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 08 de outubro de 2013"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24630"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-09"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 08 de outubro de 2013"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24630"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.630
 

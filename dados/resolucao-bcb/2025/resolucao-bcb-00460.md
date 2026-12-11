@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-460"
+id: "bcb:resolucao-bcb:460"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "460"
 titulo: "Resolução BCB N° 460"
-data_publicacao: "2025-03-25"
+data: "2025-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Encerra a publicação do Relatório de Economia Bancária – REB e revoga a Resolução BCB nº 56, de 16 de dezembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=460"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-25"
 ementa: "Encerra a publicação do Relatório de Economia Bancária – REB e revoga a Resolução BCB nº 56, de 16 de dezembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=460"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 460
 

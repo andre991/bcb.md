@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19047"
+id: "bcb:comunicado:19047"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19047"
 titulo: "COMUNICADO N. 019047"
-data_publicacao: "2009-11-05"
+data: "2009-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Ático Distribuidora de Títulos e Valores Mobiliários Ltda. e de pretendente a cargo na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19047"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-05"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Ático Distribuidora de Títulos e Valores Mobiliários Ltda. e de pretendente a cargo na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19047"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019047
 

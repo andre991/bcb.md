@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39672"
+id: "bcb:comunicado:39672"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39672"
 titulo: "Comunicado N° 39.672"
-data_publicacao: "2023-01-13"
+data: "2023-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação da versão 2.0.1 das especificações dos Canais de Atendimento dos Dados Abertos do Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39672"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-13"
 ementa: "Comunica a publicação da versão 2.0.1 das especificações dos Canais de Atendimento dos Dados Abertos do Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39672"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.672
 

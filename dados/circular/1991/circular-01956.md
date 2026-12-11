@@ -1,15 +1,20 @@
 ---
-id: "circular-1956"
+id: "bcb:circular:1956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1956"
 titulo: "Circular Nº 1.956"
-data_publicacao: "1991-05-10"
+data: "1991-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - CREDITO AO CONSUMIDOR E CREDITO PESSOAL - CONTINGENCIAMENTO - EXCLUSAO DAS OPERACOES COM RECURSOS DA FINAME RURAL NOS FINANCIAMENTO A PESSOAS FISICAS PARA AQUISICAO DE MAQUINAS E EQUIPAMENTOS PARA O SETOR AGRICOLA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-10"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - CREDITO AO CONSUMIDOR E CREDITO PESSOAL - CONTINGENCIAMENTO - EXCLUSAO DAS OPERACOES COM RECURSOS DA FINAME RURAL NOS FINANCIAMENTO A PESSOAS FISICAS PARA AQUISICAO DE MAQUINAS E EQUIPAMENTOS PARA O SETOR AGRICOLA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.956
 

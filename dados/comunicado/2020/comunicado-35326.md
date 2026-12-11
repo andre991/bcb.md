@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35326"
+id: "bcb:comunicado:35326"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35326"
 titulo: "Comunicado N° 35.326"
-data_publicacao: "2020-03-13"
+data: "2020-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o disposto na Resolução nº 4.778, de 29 de janeiro de 2020, que admite o cumprimento da exigibilidade de crédito rural dos Recursos Obrigatórios (MCR 6-2) com operações de investimento realizadas com beneficiários do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), contratadas de 1º de fevereiro a 30 de junho de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35326"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-13"
 ementa: "Esclarece sobre o disposto na Resolução nº 4.778, de 29 de janeiro de 2020, que admite o cumprimento da exigibilidade de crédito rural dos Recursos Obrigatórios (MCR 6-2) com operações de investimento realizadas com beneficiários do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), contratadas de 1º de fevereiro a 30 de junho de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35326"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.326
 

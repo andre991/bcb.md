@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-340"
+id: "bcb:instrucao-normativa-bcb:340"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "340"
 titulo: "Instrução Normativa BCB N° 340"
-data_publicacao: "2022-12-27"
+data: "2022-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 5.0 do Manual de Resolução de Disputas, que compõe o Regulamento do Pix."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=340"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-27"
 ementa: "Divulga a versão 5.0 do Manual de Resolução de Disputas, que compõe o Regulamento do Pix."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=340"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 340
 

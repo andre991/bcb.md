@@ -1,15 +1,20 @@
 ---
-id: "circular-3991"
+id: "bcb:circular:3991"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3991"
 titulo: "Circular N° 3.991"
-data_publicacao: "2020-03-19"
+data: "2020-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o horário de atendimento ao público nas dependências das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil enquanto perdurar a situação de risco à saúde pública decorrente do novo Coronavírus (Covid-19)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3991"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-19"
 ementa: "Dispõe sobre o horário de atendimento ao público nas dependências das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil enquanto perdurar a situação de risco à saúde pública decorrente do novo Coronavírus (Covid-19)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3991"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.991
 

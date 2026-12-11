@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18093"
+id: "bcb:comunicado:18093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18093"
 titulo: "COMUNICADO N. 018093"
-data_publicacao: "2009-02-19"
+data: "2009-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Médicos e Demais Profissionais da Área de Saúde da Região Noroeste de São Paulo, em transformação para cooperativa de crédito de livre admissão de associados com mudança de denominação social."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-19"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Médicos e Demais Profissionais da Área de Saúde da Região Noroeste de São Paulo, em transformação para cooperativa de crédito de livre admissão de associados com mudança de denominação social."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018093
 

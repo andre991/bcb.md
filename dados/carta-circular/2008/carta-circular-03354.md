@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3354"
+id: "bcb:carta-circular:3354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3354"
 titulo: "Carta Circular Nº 3.354"
-data_publicacao: "2008-11-27"
+data: "2008-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Define tipo de custódia no Sistema Especial de Liquidação e de Custódia (Selic) para títulos públicos federais vinculados a garantia suplementar a empréstimo em moeda estrangeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-27"
 ementa: "Define tipo de custódia no Sistema Especial de Liquidação e de Custódia (Selic) para títulos públicos federais vinculados a garantia suplementar a empréstimo em moeda estrangeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.354
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9765"
+id: "bcb:comunicado:9765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9765"
 titulo: "COMUNICADO N. 009765"
-data_publicacao: "2002-07-17"
+data: "2002-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 18 de julho de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-17"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 18 de julho de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009765
 

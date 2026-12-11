@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23990"
+id: "bcb:comunicado:23990"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23990"
 titulo: "Comunicado Nº 23.990"
-data_publicacao: "2013-05-24"
+data: "2013-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 25 de junho de 2013, a autorização para operar no mercado de câmbio detida pela Blumer Operações de Turismo e Câmbio Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23990"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-24"
 ementa: "Divulga que, em 25 de junho de 2013, a autorização para operar no mercado de câmbio detida pela Blumer Operações de Turismo e Câmbio Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23990"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.990
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7983"
+id: "bcb:comunicado:7983"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7983"
 titulo: "COMUNICADO N. 007983"
-data_publicacao: "2000-11-09"
+data: "2000-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Promo Capital S.A. Sociedade de Credito, Financiamento e Investimento. _ Em constitituicao."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7983"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-09"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Promo Capital S.A. Sociedade de Credito, Financiamento e Investimento. _ Em constitituicao."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7983"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007983
 

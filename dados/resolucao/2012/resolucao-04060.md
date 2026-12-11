@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4060"
+id: "bcb:resolucao:4060"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4060"
 titulo: "Resolução Nº 4.060"
-data_publicacao: "2012-03-29"
+data: "2012-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas do Programa de Incentivo à Irrigação e à Armazenagem (Moderinfra) e do Programa para Redução da Emissão de Gases de Efeito Estufa na Agricultura (Programa ABC), ao amparo de recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4060"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-29"
 ementa: "Ajusta as normas do Programa de Incentivo à Irrigação e à Armazenagem (Moderinfra) e do Programa para Redução da Emissão de Gases de Efeito Estufa na Agricultura (Programa ABC), ao amparo de recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4060"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.060
 

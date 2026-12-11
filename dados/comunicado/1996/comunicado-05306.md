@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5306"
+id: "bcb:comunicado:5306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5306"
 titulo: "COMUNICADO N. 005306"
-data_publicacao: "1996-09-24"
+data: "1996-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 21, 22 e 23 de setembro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-24"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 21, 22 e 23 de setembro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005306
 

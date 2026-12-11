@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10374"
+id: "bcb:comunicado:10374"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10374"
 titulo: "COMUNICADO N. 010374"
-data_publicacao: "2002-11-06"
+data: "2002-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas/nomeadas para cargos de orgaos estatutarios de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10374"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-06"
 ementa: "Divulga nomes aprovados de pessoas eleitas/nomeadas para cargos de orgaos estatutarios de instituições financeiras e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10374"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010374
 

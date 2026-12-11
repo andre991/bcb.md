@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38929"
+id: "bcb:comunicado:38929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38929"
 titulo: "Comunicado N° 38.929"
-data_publicacao: "2022-07-27"
+data: "2022-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento do Norte do Paraná e Sul de São Paulo - Sicredi Norte Sul PR/SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-07-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento do Norte do Paraná e Sul de São Paulo - Sicredi Norte Sul PR/SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.929
 

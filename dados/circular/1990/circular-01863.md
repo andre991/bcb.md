@@ -1,15 +1,20 @@
 ---
-id: "circular-1863"
+id: "bcb:circular:1863"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1863"
 titulo: "Circular Nº 1.863"
-data_publicacao: "1990-12-14"
+data: "1990-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "LIMITE DE ENDIVIDAMENTO - ESCLARECE QUE NAO INTEGRAM A BASE DE CALCULO OS TITULOS CONTABEIS RELATIVOS AO REGISTRO DE VALORES EM CRUZADOS NOVOS A ORDEM DO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1863"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-14"
 ementa: "LIMITE DE ENDIVIDAMENTO - ESCLARECE QUE NAO INTEGRAM A BASE DE CALCULO OS TITULOS CONTABEIS RELATIVOS AO REGISTRO DE VALORES EM CRUZADOS NOVOS A ORDEM DO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1863"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.863
 

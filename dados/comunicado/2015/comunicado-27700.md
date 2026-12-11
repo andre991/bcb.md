@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27700"
+id: "bcb:comunicado:27700"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27700"
 titulo: "Comunicado Nº 27.700"
-data_publicacao: "2015-04-23"
+data: "2015-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 21 e 22 de abril de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27700"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-23"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 21 e 22 de abril de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27700"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.700
 

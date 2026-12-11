@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4972"
+id: "bcb:resolucao-cmn:4972"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4972"
 titulo: "Resolução CMN N° 4.972"
-data_publicacao: "2021-12-16"
+data: "2021-12-16"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define limite global anual para contratação de operações de crédito com os órgãos e entidades do setor público em 2022, 2023 e 2024, a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4972"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-16"
 ementa: "Define limite global anual para contratação de operações de crédito com os órgãos e entidades do setor público em 2022, 2023 e 2024, a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4972"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.972
 

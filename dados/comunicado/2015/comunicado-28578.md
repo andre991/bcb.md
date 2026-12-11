@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28578"
+id: "bcb:comunicado:28578"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28578"
 titulo: "Comunicado N° 28.578"
-data_publicacao: "2015-10-06"
+data: "2015-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados de Campo Grande e Região Sicredi Campo Grande MS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28578"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados de Campo Grande e Região Sicredi Campo Grande MS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28578"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.578
 

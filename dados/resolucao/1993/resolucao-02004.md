@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2004"
+id: "bcb:resolucao:2004"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2004"
 titulo: "Resolução Nº 2.004"
-data_publicacao: "1993-07-13"
+data: "1993-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE O ACORDO DE REESTRUTURAÇÃO DA DÍVIDA EXTERNA BRASILEIRA E DISPENSA DE DEPÓSITO NO BANCO CENTRAL DO BRASIL AS OPERAÇÕES DE QUE SE TRATA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2004"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-13"
 ementa: "DISPÕE SOBRE O ACORDO DE REESTRUTURAÇÃO DA DÍVIDA EXTERNA BRASILEIRA E DISPENSA DE DEPÓSITO NO BANCO CENTRAL DO BRASIL AS OPERAÇÕES DE QUE SE TRATA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2004"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.004
 

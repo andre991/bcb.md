@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42209"
+id: "bcb:comunicado:42209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42209"
 titulo: "Comunicado N° 42.209"
-data_publicacao: "2024-10-01"
+data: "2024-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 28, 29 e 30 de setembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-01"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 28, 29 e 30 de setembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.209
 

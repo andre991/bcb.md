@@ -1,15 +1,20 @@
 ---
-id: "circular-2420"
+id: "bcb:circular:2420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2420"
 titulo: "Circular Nº 2.420"
-data_publicacao: "1994-04-29"
+data: "1994-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a constituição e o funcionamento de Fundos de Renda Fixa - Curto Prazo e de Fundos de Investimento em Quotas de Fundos de Renda Fixa - Curto Prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-29"
 ementa: "Regulamenta a constituição e o funcionamento de Fundos de Renda Fixa - Curto Prazo e de Fundos de Investimento em Quotas de Fundos de Renda Fixa - Curto Prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.420
 

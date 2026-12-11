@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8382"
+id: "bcb:comunicado:8382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8382"
 titulo: "COMUNICADO N. 008382"
-data_publicacao: "2001-04-23"
+data: "2001-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores determinacao de auto- ridade judiciaria referente ao levanta- mento do gravame de indisponibilidade de bens de ex-administradores da Auxilium S.A., Financiamento, Credito e Investi- mento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-23"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores determinacao de auto- ridade judiciaria referente ao levanta- mento do gravame de indisponibilidade de bens de ex-administradores da Auxilium S.A., Financiamento, Credito e Investi- mento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008382
 

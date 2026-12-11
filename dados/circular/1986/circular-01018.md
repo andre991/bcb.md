@@ -1,15 +1,20 @@
 ---
-id: "circular-1018"
+id: "bcb:circular:1018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1018"
 titulo: "Circular Nº 1.018"
-data_publicacao: "1986-04-04"
+data: "1986-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS - HORARIO DE ATENDIMENTO AO PUBLICO - CIRCULAR 1014, DE 23/03/86 - INSTITUICOES DA AREA DO MERCADO DE CAPITAIS - BANCOS DE INVESTIMENTO (BI), SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO (SCFI), SOCIEDADES DE ARRENDAMENTO MERCANTIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-04-04"
 ementa: "INSTITUICOES FINANCEIRAS - HORARIO DE ATENDIMENTO AO PUBLICO - CIRCULAR 1014, DE 23/03/86 - INSTITUICOES DA AREA DO MERCADO DE CAPITAIS - BANCOS DE INVESTIMENTO (BI), SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO (SCFI), SOCIEDADES DE ARRENDAMENTO MERCANTIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.018
 

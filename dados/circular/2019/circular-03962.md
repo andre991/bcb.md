@@ -1,15 +1,20 @@
 ---
-id: "circular-3962"
+id: "bcb:circular:3962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3962"
 titulo: "Circular N° 3.962"
-data_publicacao: "2019-09-24"
+data: "2019-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos aplicáveis aos processos de autorização para funcionamento, de cancelamento da autorização para funcionamento, de autorização para alteração de controle societário e para reorganização societária das Sociedades de Crédito ao Microempreendedor e à Empresa de Pequeno Porte."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-24"
 ementa: "Dispõe sobre os procedimentos aplicáveis aos processos de autorização para funcionamento, de cancelamento da autorização para funcionamento, de autorização para alteração de controle societário e para reorganização societária das Sociedades de Crédito ao Microempreendedor e à Empresa de Pequeno Porte."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.962
 

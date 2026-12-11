@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2429"
+id: "bcb:resolucao:2429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2429"
 titulo: "Resolução Nº 2.429"
-data_publicacao: "1997-10-02"
+data: "1997-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de prazo adicional para operações de EGF/COV."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-02"
 ementa: "Dispõe sobre concessão de prazo adicional para operações de EGF/COV."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.429
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22596"
+id: "bcb:comunicado:22596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22596"
 titulo: "Comunicado Nº 22.596"
-data_publicacao: "2012-06-06"
+data: "2012-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novos códigos de empreendimentos para registro de operações de crédito rural no Recor formalizadas com base na Resolução 4.028, de 18.11.2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-06"
 ementa: "Divulga novos códigos de empreendimentos para registro de operações de crédito rural no Recor formalizadas com base na Resolução 4.028, de 18.11.2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.596
 

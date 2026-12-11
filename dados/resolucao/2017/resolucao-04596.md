@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4596"
+id: "bcb:resolucao:4596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4596"
 titulo: "Resolução N° 4.596"
-data_publicacao: "2017-08-28"
+data: "2017-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre empréstimos ou adiantamentos vedados às instituições financeiras e às demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-28"
 ementa: "Dispõe sobre empréstimos ou adiantamentos vedados às instituições financeiras e às demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.596
 

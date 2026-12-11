@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32679"
+id: "bcb:comunicado:32679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32679"
 titulo: "Comunicado N° 32.679"
-data_publicacao: "2018-10-17"
+data: "2018-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-17"
 ementa: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.679
 

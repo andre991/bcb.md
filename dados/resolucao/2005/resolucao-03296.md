@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3296"
+id: "bcb:resolucao:3296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3296"
 titulo: "Resolução Nº 3.296"
-data_publicacao: "2005-06-30"
+data: "2005-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas de financiamentos ao amparo de recursos controlados do crédito rural, a partir da safra 2005/2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-30"
 ementa: "Dispõe sobre ajustes nas normas de financiamentos ao amparo de recursos controlados do crédito rural, a partir da safra 2005/2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.296
 

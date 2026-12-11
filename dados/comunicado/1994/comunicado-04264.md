@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4264"
+id: "bcb:comunicado:4264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4264"
 titulo: "COMUNICADO N. 004264"
-data_publicacao: "1994-11-04"
+data: "1994-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 02 e 03 de novembro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-04"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 02 e 03 de novembro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004264
 

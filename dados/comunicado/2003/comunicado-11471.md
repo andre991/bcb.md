@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11471"
+id: "bcb:comunicado:11471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11471"
 titulo: "COMUNICADO N. 011471"
-data_publicacao: "2003-09-30"
+data: "2003-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a suspensão da eficácia das disposições das Resoluções 2.693, 2.694, 2.695 e 2.734, todas de 2000, e da Circular 2.971, de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-30"
 ementa: "Comunica a suspensão da eficácia das disposições das Resoluções 2.693, 2.694, 2.695 e 2.734, todas de 2000, e da Circular 2.971, de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011471
 

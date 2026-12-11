@@ -1,15 +1,20 @@
 ---
-id: "circular-2000"
+id: "bcb:circular:2000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2000"
 titulo: "Circular Nº 2.000"
-data_publicacao: "1991-08-02"
+data: "1991-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazo e condições para a celebração e liquidação de operações de câmbio de exportações financiadas com recursos do programa de financiamento às exportações - PROEX."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-02"
 ementa: "Estabelece prazo e condições para a celebração e liquidação de operações de câmbio de exportações financiadas com recursos do programa de financiamento às exportações - PROEX."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.000
 

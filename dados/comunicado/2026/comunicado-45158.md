@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45158"
+id: "bcb:comunicado:45158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45158"
 titulo: "Comunicado N° 45.158"
-data_publicacao: "2026-04-30"
+data: "2026-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em maio de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-30"
 ementa: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em maio de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.158
 

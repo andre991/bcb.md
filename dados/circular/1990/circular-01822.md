@@ -1,15 +1,20 @@
 ---
-id: "circular-1822"
+id: "bcb:circular:1822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1822"
 titulo: "Circular Nº 1.822"
-data_publicacao: "1990-09-24"
+data: "1990-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A BASE DE CÁLCULO DA EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-24"
 ementa: "ALTERA A BASE DE CÁLCULO DA EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.822
 

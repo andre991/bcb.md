@@ -1,15 +1,20 @@
 ---
-id: "resolucao-464"
+id: "bcb:resolucao:464"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "464"
 titulo: "Resolução Nº 464"
-data_publicacao: "1978-02-23"
+data: "1978-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "REAJUSTE DAS TAXAS DE CORRETAGEM PARA OPERACOES DE INTERMEDIACAO EM BOLSAS DE VALORES - CORRECAO MONETARIA DOS LIMITES DAS FAIXAS ONDE INCIDEM AS TAXAS DE CORRETAGEM - CRIACAO DO FUNDO ESPECIAL PARA FINANCIAMENTO DE PROGRAMAS DE EDUCACAO OU PROMOCAO DO MERCADO ACIONARIO, APROVADOS PELO COMITE DE DIVULGACAO DO MERCADO DE CAPITAIS (CODIMEC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=464"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-02-23"
 ementa: "REAJUSTE DAS TAXAS DE CORRETAGEM PARA OPERACOES DE INTERMEDIACAO EM BOLSAS DE VALORES - CORRECAO MONETARIA DOS LIMITES DAS FAIXAS ONDE INCIDEM AS TAXAS DE CORRETAGEM - CRIACAO DO FUNDO ESPECIAL PARA FINANCIAMENTO DE PROGRAMAS DE EDUCACAO OU PROMOCAO DO MERCADO ACIONARIO, APROVADOS PELO COMITE DE DIVULGACAO DO MERCADO DE CAPITAIS (CODIMEC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=464"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 464
 

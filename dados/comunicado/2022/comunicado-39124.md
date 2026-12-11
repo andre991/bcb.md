@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39124"
+id: "bcb:comunicado:39124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39124"
 titulo: "Comunicado N° 39.124"
-data_publicacao: "2022-09-09"
+data: "2022-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-09"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.124
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22634"
+id: "bcb:comunicado:22634"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22634"
 titulo: "Comunicado Nº 22.634"
-data_publicacao: "2012-06-19"
+data: "2012-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Área da Saúde e Empresários da Região Oeste do Paraná Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22634"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Área da Saúde e Empresários da Região Oeste do Paraná Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22634"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.634
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-202"
+id: "bcb:resolucao:202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "202"
 titulo: "Resolução Nº 202"
-data_publicacao: "1971-12-20"
+data: "1971-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DISTRIBUIDORAS - LIMITES DE CAPITAL MINIMO, DE QUE TRATA O ITEM II DA RESOLUCAO 76, DE 22/11/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-12-20"
 ementa: "SOCIEDADES DISTRIBUIDORAS - LIMITES DE CAPITAL MINIMO, DE QUE TRATA O ITEM II DA RESOLUCAO 76, DE 22/11/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 202
 

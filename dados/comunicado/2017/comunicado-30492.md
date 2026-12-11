@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30492"
+id: "bcb:comunicado:30492"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30492"
 titulo: "Comunicado N° 30.492"
-data_publicacao: "2017-03-07"
+data: "2017-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a forma de encaminhamento de consultas, esclarecimentos e solicitações de informações acerca de assuntos da competência do Departamento de Monitoramento do Sistema Financeiro (Desig)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30492"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-07"
 ementa: "Divulga a forma de encaminhamento de consultas, esclarecimentos e solicitações de informações acerca de assuntos da competência do Departamento de Monitoramento do Sistema Financeiro (Desig)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30492"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.492
 

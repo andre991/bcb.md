@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20292"
+id: "bcb:comunicado:20292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20292"
 titulo: "COMUNICADO N. 020292"
-data_publicacao: "2010-11-08"
+data: "2010-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Alto e Médio São Francisco Ltda. - SICOOB SÃO FRANCISCO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-08"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Alto e Médio São Francisco Ltda. - SICOOB SÃO FRANCISCO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020292
 

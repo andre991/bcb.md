@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-313"
+id: "bcb:ato-do-presidente:313"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "313"
 titulo: "ATO-PRESI N. 000313"
-data_publicacao: "1995-06-30"
+data: "1995-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOSE COSTA DO MONTE das funcoes de liquidante do BANCO BANCORP S.A., ora sob regime de liquidacao ex- trajudicial, com sede na cidade do Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=313"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-30"
 ementa: "I - dispensar o Sr. JOSE COSTA DO MONTE das funcoes de liquidante do BANCO BANCORP S.A., ora sob regime de liquidacao ex- trajudicial, com sede na cidade do Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=313"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000313
 

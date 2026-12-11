@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-958"
+id: "bcb:ato-do-presidente:958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "958"
 titulo: "ATO-PRESI N. 000958"
-data_publicacao: "2002-02-21"
+data: "2002-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da BEMFACIL ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 68.327.295/0001 49), com sede em Ribeirão Preto (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-21"
 ementa: "I - decretar a liquidação extrajudicial da BEMFACIL ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. (CNPJ 68.327.295/0001 49), com sede em Ribeirão Preto (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000958
 

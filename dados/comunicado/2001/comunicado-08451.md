@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8451"
+id: "bcb:comunicado:8451"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8451"
 titulo: "COMUNICADO N. 008451"
-data_publicacao: "2001-05-18"
+data: "2001-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco do Estado do Rio Grande do Sul S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8451"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-18"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco do Estado do Rio Grande do Sul S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8451"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008451
 

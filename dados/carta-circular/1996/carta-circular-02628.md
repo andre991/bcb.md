@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2628"
+id: "bcb:carta-circular:2628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2628"
 titulo: "Carta Circular Nº 2.628"
-data_publicacao: "1996-02-28"
+data: "1996-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera datas para o inicio da compensacao eletronica de cheques de valor acima do valor limite definido para as sessoes de troca especifica e de Documentos de Credito - DOC, modelos \"C\" e \"E\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-28"
 ementa: "Altera datas para o inicio da compensacao eletronica de cheques de valor acima do valor limite definido para as sessoes de troca especifica e de Documentos de Credito - DOC, modelos \"C\" e \"E\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.628
 

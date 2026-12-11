@@ -1,15 +1,20 @@
 ---
-id: "circular-1453"
+id: "bcb:circular:1453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1453"
 titulo: "Circular Nº 1.453"
-data_publicacao: "1989-02-28"
+data: "1989-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os limites para realização de operações compromissadas, envolvendo títulos públicos, de que trata a Resolução nº 1.088/1986 em seu Regulamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-28"
 ementa: "Altera os limites para realização de operações compromissadas, envolvendo títulos públicos, de que trata a Resolução nº 1.088/1986 em seu Regulamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.453
 

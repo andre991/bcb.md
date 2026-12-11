@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9868"
+id: "bcb:comunicado:9868"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9868"
 titulo: "COMUNICADO N. 009868"
-data_publicacao: "2002-08-08"
+data: "2002-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga autorização para funcionamento da Centralclearing de Compensação e Liquidação S.A. - Central"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9868"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-08"
 ementa: "Divulga autorização para funcionamento da Centralclearing de Compensação e Liquidação S.A. - Central"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9868"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009868
 

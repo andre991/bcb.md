@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3527"
+id: "bcb:carta-circular:3527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3527"
 titulo: "Carta Circular Nº 3.527"
-data_publicacao: "2011-12-22"
+data: "2011-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera procedimento a ser observado na remessa de informações ao Sistema de Informações de Créditos (SCR), de que trata a Circular nº 3.567, de 12 de dezembro de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-22"
 ementa: "Altera procedimento a ser observado na remessa de informações ao Sistema de Informações de Créditos (SCR), de que trata a Circular nº 3.567, de 12 de dezembro de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.527
 

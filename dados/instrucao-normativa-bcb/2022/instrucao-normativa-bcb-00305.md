@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-305"
+id: "bcb:instrucao-normativa-bcb:305"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "305"
 titulo: "Instrução Normativa BCB N° 305"
-data_publicacao: "2022-09-15"
+data: "2022-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 4.0 do Manual de Segurança do Open Finance."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=305"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-15"
 ementa: "Divulga a versão 4.0 do Manual de Segurança do Open Finance."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=305"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 305
 

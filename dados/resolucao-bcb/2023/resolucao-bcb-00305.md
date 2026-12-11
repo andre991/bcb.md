@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-305"
+id: "bcb:resolucao-bcb:305"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "305"
 titulo: "Resolução BCB N° 305"
-data_publicacao: "2023-03-23"
+data: "2023-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o acesso antecipado por parte de autoridades governamentais às estatísticas macroeconômicas oficiais compiladas e disseminadas pelo Departamento de Estatísticas (Dstat)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=305"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-23"
 ementa: "Regulamenta o acesso antecipado por parte de autoridades governamentais às estatísticas macroeconômicas oficiais compiladas e disseminadas pelo Departamento de Estatísticas (Dstat)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=305"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 305
 

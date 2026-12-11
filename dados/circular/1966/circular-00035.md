@@ -1,15 +1,20 @@
 ---
-id: "circular-35"
+id: "bcb:circular:35"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "35"
 titulo: "Circular Nº 35"
-data_publicacao: "1966-04-20"
+data: "1966-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS EM ADITAMENTO A CIRCULAR BCB 27/66, QUE TRATA DE FINANCIAMENTO DE CAPITAL DE GIRO E FINANCIAMENTO DE VENDAS A CONSUMIDORES DE BENS DE CONSUMO DURAVEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=35"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-04-20"
 ementa: "BAIXA NORMAS EM ADITAMENTO A CIRCULAR BCB 27/66, QUE TRATA DE FINANCIAMENTO DE CAPITAL DE GIRO E FINANCIAMENTO DE VENDAS A CONSUMIDORES DE BENS DE CONSUMO DURAVEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=35"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 35
 

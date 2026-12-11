@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-57"
+id: "bcb:resolucao-bcb:57"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "57"
 titulo: "Resolução BCB N° 57"
-data_publicacao: "2020-12-16"
+data: "2020-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 4º da Circular nº 3.682, de 4 de novembro de 2013, para modificar a forma de prestação das informações pelos instituidores de arranjo de pagamento não integrante do Sistema de Pagamentos Brasileiro (SPB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=57"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-16"
 ementa: "Altera o art. 4º da Circular nº 3.682, de 4 de novembro de 2013, para modificar a forma de prestação das informações pelos instituidores de arranjo de pagamento não integrante do Sistema de Pagamentos Brasileiro (SPB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=57"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 57
 

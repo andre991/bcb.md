@@ -1,15 +1,20 @@
 ---
-id: "circular-2160"
+id: "bcb:circular:2160"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2160"
 titulo: "Circular Nº 2.160"
-data_publicacao: "1992-04-15"
+data: "1992-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "ESTENDE ÀS ADMINISTRADORAS DE CONSÓRCIO OS CRITÉRIOS PREVISTOS NA CIRCULAR Nº 831, DE 23.12.83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2160"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-15"
 ementa: "ESTENDE ÀS ADMINISTRADORAS DE CONSÓRCIO OS CRITÉRIOS PREVISTOS NA CIRCULAR Nº 831, DE 23.12.83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2160"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.160
 

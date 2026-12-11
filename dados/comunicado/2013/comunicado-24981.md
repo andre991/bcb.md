@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24981"
+id: "bcb:comunicado:24981"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24981"
 titulo: "Comunicado Nº 24.981"
-data_publicacao: "2013-12-13"
+data: "2013-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24981"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-13"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24981"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.981
 

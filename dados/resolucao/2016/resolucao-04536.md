@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4536"
+id: "bcb:resolucao:4536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4536"
 titulo: "Resolução N° 4.536"
-data_publicacao: "2016-11-24"
+data: "2016-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.263, de 5 de setembro de 2013, que dispõe sobre as condições de emissão de Certificado de Operações Estruturadas (COE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-24"
 ementa: "Altera a Resolução nº 4.263, de 5 de setembro de 2013, que dispõe sobre as condições de emissão de Certificado de Operações Estruturadas (COE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.536
 

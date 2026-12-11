@@ -1,15 +1,20 @@
 ---
-id: "circular-2906"
+id: "bcb:circular:2906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2906"
 titulo: "Circular Nº 2.906"
-data_publicacao: "1999-07-07"
+data: "1999-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca do resgate de quotas de fundos de investimento financeiro e de fundos de aplicação em quotas de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-07"
 ementa: "Dispõe acerca do resgate de quotas de fundos de investimento financeiro e de fundos de aplicação em quotas de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.906
 

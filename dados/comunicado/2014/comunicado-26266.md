@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26266"
+id: "bcb:comunicado:26266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26266"
 titulo: "Comunicado Nº 26.266"
-data_publicacao: "2014-08-07"
+data: "2014-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Fidis S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-07"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Fidis S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.266
 

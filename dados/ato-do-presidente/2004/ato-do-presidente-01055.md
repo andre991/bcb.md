@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1055"
+id: "bcb:ato-do-presidente:1055"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1055"
 titulo: "ATO-PRESI N. 001055"
-data_publicacao: "2004-03-18"
+data: "2004-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido pelo Ato PRESI 256, de 12.04.95, publicado no Diário Oficial da União de 13.04.95, o BANCO AGRIMISA S.A. (CNPJ 24.986.770/0001-13), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1055"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-18"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido pelo Ato PRESI 256, de 12.04.95, publicado no Diário Oficial da União de 13.04.95, o BANCO AGRIMISA S.A. (CNPJ 24.986.770/0001-13), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1055"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001055
 

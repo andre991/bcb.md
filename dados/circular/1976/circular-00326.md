@@ -1,15 +1,20 @@
 ---
-id: "circular-326"
+id: "bcb:circular:326"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "326"
 titulo: "Circular Nº 326"
-data_publicacao: "1976-12-27"
+data: "1976-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estende os benefícios da Circular nº 305/1976, aos municípios que indica, e prorroga prazos referentes à contratação de operações e/ou prorrogação de dívidas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=326"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-12-27"
 ementa: "Estende os benefícios da Circular nº 305/1976, aos municípios que indica, e prorroga prazos referentes à contratação de operações e/ou prorrogação de dívidas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=326"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 326
 

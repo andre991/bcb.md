@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2850"
+id: "bcb:carta-circular:2850"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2850"
 titulo: "Carta Circular Nº 2.850"
-data_publicacao: "1999-05-14"
+data: "1999-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O DEMONSTRATIVO \"SFH - CONTRATOS COM COBERTURA DO FCVS\", INSTITUIDO PELA CIRCULAR NO 2.649, DE 27.12.95 - DESTINADO A AVALIAR E ACOMPANHAR A DIVIDA VENCIDA E VINCENDA DO FUNDO DE COMPENSACAO DE VARIACOES SALARIAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2850"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-14"
 ementa: "ALTERA O DEMONSTRATIVO \"SFH - CONTRATOS COM COBERTURA DO FCVS\", INSTITUIDO PELA CIRCULAR NO 2.649, DE 27.12.95 - DESTINADO A AVALIAR E ACOMPANHAR A DIVIDA VENCIDA E VINCENDA DO FUNDO DE COMPENSACAO DE VARIACOES SALARIAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2850"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.850
 

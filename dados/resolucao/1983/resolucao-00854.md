@@ -1,15 +1,20 @@
 ---
-id: "resolucao-854"
+id: "bcb:resolucao:854"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "854"
 titulo: "Resolução Nº 854"
-data_publicacao: "1983-09-14"
+data: "1983-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "CAMBIO MANUAL - REDUCAO DO LIMITE PARA VENDAS DE CAMBIO PARA ATENDER A GASTOS PESSOAIS DE VIAJANTES AO EXTERIOR - ESTABELECIMENTO DE NOVOS LIMITES - ALTERACAO DA RESOLUCAO 084, DE 03/01/68."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=854"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-09-14"
 ementa: "CAMBIO MANUAL - REDUCAO DO LIMITE PARA VENDAS DE CAMBIO PARA ATENDER A GASTOS PESSOAIS DE VIAJANTES AO EXTERIOR - ESTABELECIMENTO DE NOVOS LIMITES - ALTERACAO DA RESOLUCAO 084, DE 03/01/68."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=854"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 854
 

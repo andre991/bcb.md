@@ -1,15 +1,20 @@
 ---
-id: "resolucao-352"
+id: "bcb:resolucao:352"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "352"
 titulo: "Resolução Nº 352"
-data_publicacao: "1975-12-02"
+data: "1975-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece dotação especial para incentivo à exportação, mediante aplicação, pela Cacex, de recursos do Finex."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=352"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-12-02"
 ementa: "Estabelece dotação especial para incentivo à exportação, mediante aplicação, pela Cacex, de recursos do Finex."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=352"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 352
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1209"
+id: "bcb:circular:1209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1209"
 titulo: "Circular Nº 1.209"
-data_publicacao: "1987-07-22"
+data: "1987-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 1338, DE 15/06/87 - RENDIMENTO DAS LETRAS DO BANCO CENTRAL (LBC). ATUALIZACAO DE DEPOSITOS DE POUPANCA. FORMA DE APURACAO A PARTIR DE AGOSTO DE 1987."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-22"
 ementa: "RESOLUCAO 1338, DE 15/06/87 - RENDIMENTO DAS LETRAS DO BANCO CENTRAL (LBC). ATUALIZACAO DE DEPOSITOS DE POUPANCA. FORMA DE APURACAO A PARTIR DE AGOSTO DE 1987."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.209
 

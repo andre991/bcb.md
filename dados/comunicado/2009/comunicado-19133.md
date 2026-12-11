@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19133"
+id: "bcb:comunicado:19133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19133"
 titulo: "COMUNICADO N. 019133"
-data_publicacao: "2009-12-02"
+data: "2009-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos de direção no Banco Merrill Lynch de Investimentos S.A. e na Merrill Lynch S.A. Corretora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos de direção no Banco Merrill Lynch de Investimentos S.A. e na Merrill Lynch S.A. Corretora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019133
 

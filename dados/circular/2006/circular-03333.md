@@ -1,15 +1,20 @@
 ---
-id: "circular-3333"
+id: "bcb:circular:3333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3333"
 titulo: "Circular Nº 3.333"
-data_publicacao: "2006-12-05"
+data: "2006-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o limite de exposição em ouro e em ativos e passivos referenciados em variação cambial, de que trata a Resolução 2.606, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-05"
 ementa: "Altera o limite de exposição em ouro e em ativos e passivos referenciados em variação cambial, de que trata a Resolução 2.606, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.333
 

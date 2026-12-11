@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2829"
+id: "bcb:resolucao:2829"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2829"
 titulo: "Resolução Nº 2.829"
-data_publicacao: "2001-03-30"
+data: "2001-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova regulamento estabelecendo as diretrizes pertinentes à aplicação dos recursos das entidades fechadas de previdência privada."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2829"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-30"
 ementa: "Aprova regulamento estabelecendo as diretrizes pertinentes à aplicação dos recursos das entidades fechadas de previdência privada."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2829"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.829
 

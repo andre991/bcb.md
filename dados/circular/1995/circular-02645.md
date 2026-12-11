@@ -1,15 +1,20 @@
 ---
-id: "circular-2645"
+id: "bcb:circular:2645"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2645"
 titulo: "Circular Nº 2.645"
-data_publicacao: "1995-11-29"
+data: "1995-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os encargos financeiros da Linha de Empréstimo Especial instituída pela Resolução nº 2.123, de 30.11.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2645"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-29"
 ementa: "Altera os encargos financeiros da Linha de Empréstimo Especial instituída pela Resolução nº 2.123, de 30.11.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2645"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.645
 

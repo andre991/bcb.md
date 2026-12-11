@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35667"
+id: "bcb:comunicado:35667"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35667"
 titulo: "Comunicado N° 35.667"
-data_publicacao: "2020-05-13"
+data: "2020-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35667"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-13"
 ementa: "Prorroga o prazo para conclusão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35667"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.667
 

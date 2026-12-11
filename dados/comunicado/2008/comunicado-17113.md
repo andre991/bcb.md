@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17113"
+id: "bcb:comunicado:17113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17113"
 titulo: "COMUNICADO N. 017113"
-data_publicacao: "2008-07-15"
+data: "2008-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da Avanti S.A. - Sociedade de Crédito, Financiamento e Investimento e de pretendentes a cargos na sua diretoria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-15"
 ementa: "Divulga Declaração de Propósito de constituição da Avanti S.A. - Sociedade de Crédito, Financiamento e Investimento e de pretendentes a cargos na sua diretoria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017113
 

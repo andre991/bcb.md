@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27182"
+id: "bcb:comunicado:27182"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27182"
 titulo: "Comunicado Nº 27.182"
-data_publicacao: "2015-02-02"
+data: "2015-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Intl Fcstone Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27182"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Intl Fcstone Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27182"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.182
 

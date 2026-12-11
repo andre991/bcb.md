@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5026"
+id: "bcb:comunicado:5026"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5026"
 titulo: "COMUNICADO N. 005026"
-data_publicacao: "1996-02-29"
+data: "1996-02-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo - TJLP a vigorar no periodo de 01.03.96 a 31.05.96, inclusive."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5026"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-29"
 ementa: "Divulga a Taxa de Juros de Longo Prazo - TJLP a vigorar no periodo de 01.03.96 a 31.05.96, inclusive."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5026"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005026
 

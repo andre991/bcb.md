@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-204"
+id: "bcb:ato-de-diretor:204"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "204"
 titulo: "ATO-DE-DIRETOR N. 000204"
-data_publicacao: "2002-06-28"
+data: "2002-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa UNIAUTO ADMINISTRADORA DE CONSÓRCIOS LTDA. - Em liquidação extrajudicial - (CNPJ 21.334.974/0001-81), com sede em Belo Horizonte (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=204"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-28"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa UNIAUTO ADMINISTRADORA DE CONSÓRCIOS LTDA. - Em liquidação extrajudicial - (CNPJ 21.334.974/0001-81), com sede em Belo Horizonte (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=204"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000204
 

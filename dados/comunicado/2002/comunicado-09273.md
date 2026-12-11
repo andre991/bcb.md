@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9273"
+id: "bcb:comunicado:9273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9273"
 titulo: "COMUNICADO N. 009273"
-data_publicacao: "2002-02-21"
+data: "2002-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquida- cao extrajudicial da Uniauto Administrado- ra de Consorcios Ltda., a nomeacao do res- pectivo liquidante e a incidencia de in- disponibilidade sobre os bens do controla- dor e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-21"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquida- cao extrajudicial da Uniauto Administrado- ra de Consorcios Ltda., a nomeacao do res- pectivo liquidante e a incidencia de in- disponibilidade sobre os bens do controla- dor e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009273
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-873"
+id: "bcb:resolucao:873"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "873"
 titulo: "Resolução Nº 873"
-data_publicacao: "1983-12-20"
+data: "1983-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS - MOVIMENTACAO DAS RESERVAS BANCARIAS - BANCOS COMERCIAIS - DETERMINA QUE, NO ENCERRAMENTO DO EXPEDIENTE DIARIO, O SALDO DAS RESERVAS BANCARIAS NAO PODERA SER INFERIOR A 80% DO VALOR DO EXIGIVEL DO RECOLHIMENTO COMPULSORIO INDICADO PARA O PERIODO - PROPOE A REDUCAO DE 30% PARA 20% DA POSSIBILIDADE DE SAQUE NAS RESERVAS BANCARIAS PELOS BANCOS COMERCIAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=873"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-20"
 ementa: "DEPOSITOS COMPULSORIOS - MOVIMENTACAO DAS RESERVAS BANCARIAS - BANCOS COMERCIAIS - DETERMINA QUE, NO ENCERRAMENTO DO EXPEDIENTE DIARIO, O SALDO DAS RESERVAS BANCARIAS NAO PODERA SER INFERIOR A 80% DO VALOR DO EXIGIVEL DO RECOLHIMENTO COMPULSORIO INDICADO PARA O PERIODO - PROPOE A REDUCAO DE 30% PARA 20% DA POSSIBILIDADE DE SAQUE NAS RESERVAS BANCARIAS PELOS BANCOS COMERCIAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=873"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 873
 

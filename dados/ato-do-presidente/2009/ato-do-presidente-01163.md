@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1163"
+id: "bcb:ato-do-presidente:1163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1163"
 titulo: "ATO-PRESI N. 001163"
-data_publicacao: "2009-11-30"
+data: "2009-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - Declarar cessada a liquidação extrajudicial a que SANTOS CORRETORA DE CÂMBIO E VALORES S.A. (CNPJ 61.658.811/0001-79), com sede em São Paulo (SP), foi submetida pelo Ato PRESI nº 1.096, de 04 de maio de 2005, publicado no Diário Oficial da União de 06 de maio de 2005;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-30"
 ementa: "I - Declarar cessada a liquidação extrajudicial a que SANTOS CORRETORA DE CÂMBIO E VALORES S.A. (CNPJ 61.658.811/0001-79), com sede em São Paulo (SP), foi submetida pelo Ato PRESI nº 1.096, de 04 de maio de 2005, publicado no Diário Oficial da União de 06 de maio de 2005;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001163
 

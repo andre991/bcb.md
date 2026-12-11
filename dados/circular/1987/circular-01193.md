@@ -1,15 +1,20 @@
 ---
-id: "circular-1193"
+id: "bcb:circular:1193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1193"
 titulo: "Circular Nº 1.193"
-data_publicacao: "1987-06-24"
+data: "1987-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO BRASILEIRO DE FINANCIAMENTO - FASE III - FIXACAO DE TETO PARA REEMPRESTIMOS AO SETOR PRIVADO, DE US$100 MILHOES, PARA O MES DE JUNHO DE 1987, DE RECURSOS DE DEPOSITOS CONSTITUIDOS NOS TERMOS DO ITEM I-A DA RESOLUCAO 1189, DE 08/09/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-24"
 ementa: "PLANO BRASILEIRO DE FINANCIAMENTO - FASE III - FIXACAO DE TETO PARA REEMPRESTIMOS AO SETOR PRIVADO, DE US$100 MILHOES, PARA O MES DE JUNHO DE 1987, DE RECURSOS DE DEPOSITOS CONSTITUIDOS NOS TERMOS DO ITEM I-A DA RESOLUCAO 1189, DE 08/09/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.193
 

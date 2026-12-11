@@ -1,15 +1,20 @@
 ---
-id: "circular-426"
+id: "bcb:circular:426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "426"
 titulo: "Circular Nº 426"
-data_publicacao: "1979-03-15"
+data: "1979-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICAO DO PLANO CONTABIL DAS SOCIEDADES DISTRIBUIDORAS (CODIS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-03-15"
 ementa: "INSTITUICAO DO PLANO CONTABIL DAS SOCIEDADES DISTRIBUIDORAS (CODIS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 426
 

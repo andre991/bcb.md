@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5336"
+id: "bcb:resolucao-cmn:5336"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5336"
 titulo: "Resolução CMN N° 5.336"
-data_publicacao: "2026-08-27"
+data: "2026-08-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.292, de 16 de abril de 2026, que estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras das linhas de financiamento de que trata a Medida Provisória nº 1.345, de 24 de março de 2026, convertida na Lei nº 15.473, de 22 de julho de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5336"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-27"
 ementa: "Altera a Resolução CMN nº 5.292, de 16 de abril de 2026, que estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras das linhas de financiamento de que trata a Medida Provisória nº 1.345, de 24 de março de 2026, convertida na Lei nº 15.473, de 22 de julho de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5336"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.336
 

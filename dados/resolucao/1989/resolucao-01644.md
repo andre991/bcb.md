@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1644"
+id: "bcb:resolucao:1644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1644"
 titulo: "Resolução Nº 1.644"
-data_publicacao: "1989-09-26"
+data: "1989-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "APLICACOES COM RECURSOS OBRIGATORIOS - FIXACAO DE NOVA SISTEMATICA PARA CALCULO DO PISO DE APLICACOES OBRIGATORIAS EM CREDITO RURAL, COM BASE NA MEDIA DOS DEPOSITOS LIQUIDOS A VISTA NO TRIMESTRE IMEDIATAMENTE ANTERIOR AO MES DA REFERIDA POSICAO, SE SUPERIOR, OBSERVADA A SEGUINTE DISTRIBUICAO PERCENTUAL POR TIPO DE INSTITUICAO FINANCEIRA: BANCOS PEQUENOS - 30%, BANCOS MEDIOS - 70% E BANCOS GRANDES - 100%."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-09-26"
 ementa: "APLICACOES COM RECURSOS OBRIGATORIOS - FIXACAO DE NOVA SISTEMATICA PARA CALCULO DO PISO DE APLICACOES OBRIGATORIAS EM CREDITO RURAL, COM BASE NA MEDIA DOS DEPOSITOS LIQUIDOS A VISTA NO TRIMESTRE IMEDIATAMENTE ANTERIOR AO MES DA REFERIDA POSICAO, SE SUPERIOR, OBSERVADA A SEGUINTE DISTRIBUICAO PERCENTUAL POR TIPO DE INSTITUICAO FINANCEIRA: BANCOS PEQUENOS - 30%, BANCOS MEDIOS - 70% E BANCOS GRANDES - 100%."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.644
 

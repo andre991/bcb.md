@@ -1,15 +1,20 @@
 ---
-id: "circular-375"
+id: "bcb:circular:375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "375"
 titulo: "Circular Nº 375"
-data_publicacao: "1978-06-06"
+data: "1978-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "PADRONIZACAO DE CHEQUE - INSCRICAO DO NUMERO DO CGC OU CPF - PRORROGACAO DO PRAZO - CIRCULAR 348, DE 13/11/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-06-06"
 ementa: "PADRONIZACAO DE CHEQUE - INSCRICAO DO NUMERO DO CGC OU CPF - PRORROGACAO DO PRAZO - CIRCULAR 348, DE 13/11/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 375
 

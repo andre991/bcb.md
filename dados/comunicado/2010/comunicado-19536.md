@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19536"
+id: "bcb:comunicado:19536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19536"
 titulo: "COMUNICADO N. 019536"
-data_publicacao: "2010-04-06"
+data: "2010-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo de Micro e Pequenos Empresários e Microempreendedores da Região do Médio Paraíba Ltda. - SICOOB FLUMICRED."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo de Micro e Pequenos Empresários e Microempreendedores da Região do Médio Paraíba Ltda. - SICOOB FLUMICRED."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019536
 

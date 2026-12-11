@@ -1,15 +1,20 @@
 ---
-id: "resolucao-439"
+id: "bcb:resolucao:439"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "439"
 titulo: "Resolução Nº 439"
-data_publicacao: "1977-07-20"
+data: "1977-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "COBAN - COMISSAO CONSULTIVA BANCARIA E COMEC - COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS - COMPOSICAO - INCLUSAO DA CVM - COMISSAO DE VALORES MOBILIARIOS NA COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS - INDICACAO DE REPRESENTANTES E SUPLENTES - COBAN - GERALDO HESS E MARCO ANTONIO SAMPAIO MOREIRA LEITE - COMEC - NEY OSCAR RIBEIRO DE CARVALHO E EMANUEL SOTELINO SHIFFERLE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=439"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-07-20"
 ementa: "COBAN - COMISSAO CONSULTIVA BANCARIA E COMEC - COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS - COMPOSICAO - INCLUSAO DA CVM - COMISSAO DE VALORES MOBILIARIOS NA COMISSAO CONSULTIVA DE MERCADO DE CAPITAIS - INDICACAO DE REPRESENTANTES E SUPLENTES - COBAN - GERALDO HESS E MARCO ANTONIO SAMPAIO MOREIRA LEITE - COMEC - NEY OSCAR RIBEIRO DE CARVALHO E EMANUEL SOTELINO SHIFFERLE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=439"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 439
 

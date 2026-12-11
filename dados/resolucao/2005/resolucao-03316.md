@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3316"
+id: "bcb:resolucao:3316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3316"
 titulo: "Resolução Nº 3.316"
-data_publicacao: "2005-09-08"
+data: "2005-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre redirecionamento de recursos da linha de crédito destinada ao financiamento da colheita e da estocagem de café do período agrícola 2004/2005, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), de que trata a Resolução 3.306, de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-08"
 ementa: "Dispõe sobre redirecionamento de recursos da linha de crédito destinada ao financiamento da colheita e da estocagem de café do período agrícola 2004/2005, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), de que trata a Resolução 3.306, de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.316
 

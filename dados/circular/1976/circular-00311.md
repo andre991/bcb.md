@@ -1,15 +1,20 @@
 ---
-id: "circular-311"
+id: "bcb:circular:311"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "311"
 titulo: "Circular Nº 311"
-data_publicacao: "1976-10-21"
+data: "1976-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO IMOBILIARIO - NORMAS COMPLEMENTARES A RESOLUCAO 386, DE 21/07/76, QUE DISCIPLINA AS OPERACOES DE CREDITO IMOBILIARIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=311"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-10-21"
 ementa: "MERCADO IMOBILIARIO - NORMAS COMPLEMENTARES A RESOLUCAO 386, DE 21/07/76, QUE DISCIPLINA AS OPERACOES DE CREDITO IMOBILIARIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=311"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 311
 

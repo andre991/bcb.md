@@ -1,15 +1,20 @@
 ---
-id: "circular-199"
+id: "bcb:circular:199"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "199"
 titulo: "Circular Nº 199"
-data_publicacao: "1973-01-25"
+data: "1973-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa o manual que disciplina as operações do Fundo de Desenvolvimento do Mercado de Capitais - FUMCAP"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=199"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-01-25"
 ementa: "Baixa o manual que disciplina as operações do Fundo de Desenvolvimento do Mercado de Capitais - FUMCAP"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=199"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 199
 

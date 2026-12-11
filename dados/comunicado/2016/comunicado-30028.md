@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30028"
+id: "bcb:comunicado:30028"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30028"
 titulo: "Comunicado N° 30.028"
-data_publicacao: "2016-10-11"
+data: "2016-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 08, 09 e 10 de outubro de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30028"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-11"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 08, 09 e 10 de outubro de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30028"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.028
 

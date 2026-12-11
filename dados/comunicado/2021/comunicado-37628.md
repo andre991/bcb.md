@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37628"
+id: "bcb:comunicado:37628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37628"
 titulo: "Comunicado N° 37.628"
-data_publicacao: "2021-09-03"
+data: "2021-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Vert Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Vert Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.628
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4483"
+id: "bcb:resolucao:4483"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4483"
 titulo: "Resolução N° 4.483"
-data_publicacao: "2016-05-03"
+data: "2016-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas a serem aplicadas às operações contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) a partir de 1º de julho de 2016."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4483"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-03"
 ementa: "Ajusta as normas a serem aplicadas às operações contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) a partir de 1º de julho de 2016."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4483"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.483
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4553"
+id: "bcb:resolucao:4553"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4553"
 titulo: "Resolução N° 4.553"
-data_publicacao: "2017-01-30"
+data: "2017-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a segmentação do conjunto das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil para fins de aplicação proporcional da regulação prudencial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4553"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-30"
 ementa: "Estabelece a segmentação do conjunto das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil para fins de aplicação proporcional da regulação prudencial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4553"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.553
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2692"
+id: "bcb:circular:2692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2692"
 titulo: "Circular Nº 2.692"
-data_publicacao: "1996-06-20"
+data: "1996-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização do Censo de Capitais Estrangeiros no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-20"
 ementa: "Divulga a realização do Censo de Capitais Estrangeiros no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.692
 

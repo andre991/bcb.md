@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9072"
+id: "bcb:comunicado:9072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9072"
 titulo: "COMUNICADO N. 009072"
-data_publicacao: "2001-12-05"
+data: "2001-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a levantamento de indisponibilidade de bens de ex-administrador da UNIMED DE SAO PAULO COOPERATIVA DE TRABALHO MEDICO - Sob Regime de Direcao Fiscal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-05"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a levantamento de indisponibilidade de bens de ex-administrador da UNIMED DE SAO PAULO COOPERATIVA DE TRABALHO MEDICO - Sob Regime de Direcao Fiscal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009072
 

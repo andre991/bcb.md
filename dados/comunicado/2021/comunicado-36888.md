@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36888"
+id: "bcb:comunicado:36888"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36888"
 titulo: "Comunicado N° 36.888"
-data_publicacao: "2021-03-15"
+data: "2021-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/05/2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36888"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-15"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/05/2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36888"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.888
 

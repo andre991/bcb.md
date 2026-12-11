@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-146"
+id: "bcb:resolucao-bcb:146"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "146"
 titulo: "Resolução BCB N° 146"
-data_publicacao: "2021-09-28"
+data: "2021-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios gerais para elaboração e remessa de documentos contábeis ao Banco Central do Brasil pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil e sobre os procedimentos específicos a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil na elaboração e remessa de documentos contábeis ao Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=146"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-28"
 ementa: "Dispõe sobre os critérios gerais para elaboração e remessa de documentos contábeis ao Banco Central do Brasil pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil e sobre os procedimentos específicos a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil na elaboração e remessa de documentos contábeis ao Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=146"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 146
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3"
+id: "bcb:carta-circular:3"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3"
 titulo: "Carta Circular Nº 3"
-data_publicacao: "1968-03-26"
+data: "1968-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA NORMAS PERMITINDO QUE OS ESTABELECIMENTOS BANCARIOS E CAIXAS ECONOMICAS CONTINUEM A PRESTAR OS SERVICOS DE RECOLHIMENTO E ENTREGA DE NUMERARIO A DOMICILIO, INDEPENDENTEMENTE DE AUTORIZACOES ESPECIFICAS DO BCB."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-03-26"
 ementa: "COMUNICA NORMAS PERMITINDO QUE OS ESTABELECIMENTOS BANCARIOS E CAIXAS ECONOMICAS CONTINUEM A PRESTAR OS SERVICOS DE RECOLHIMENTO E ENTREGA DE NUMERARIO A DOMICILIO, INDEPENDENTEMENTE DE AUTORIZACOES ESPECIFICAS DO BCB."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3
 

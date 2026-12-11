@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4381"
+id: "bcb:resolucao:4381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4381"
 titulo: "Resolução Nº 4.381"
-data_publicacao: "2014-11-14"
+data: "2014-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.170, de 20 de dezembro de 2012, que estabelece as condições para a contratação dos financiamentos passíveis de subvenção econômica de que trata a Lei nº 12.096, de 24 de novembro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-14"
 ementa: "Altera a Resolução nº 4.170, de 20 de dezembro de 2012, que estabelece as condições para a contratação dos financiamentos passíveis de subvenção econômica de que trata a Lei nº 12.096, de 24 de novembro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.381
 

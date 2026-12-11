@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5069"
+id: "bcb:resolucao-cmn:5069"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5069"
 titulo: "Resolução CMN N° 5.069"
-data_publicacao: "2023-04-20"
+data: "2023-04-20"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre o funcionamento do Sistema de Pagamentos em Moeda Local (SML) e estabelece diretrizes para regulamentação de convênios bilaterais entre participantes do referido sistema celebrados no âmbito do Mercosul."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5069"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-20"
 ementa: "Dispõe sobre o funcionamento do Sistema de Pagamentos em Moeda Local (SML) e estabelece diretrizes para regulamentação de convênios bilaterais entre participantes do referido sistema celebrados no âmbito do Mercosul."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5069"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.069
 

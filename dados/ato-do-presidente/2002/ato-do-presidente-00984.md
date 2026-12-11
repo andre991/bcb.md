@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-984"
+id: "bcb:ato-do-presidente:984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "984"
 titulo: "ATO-PRESI N. 000984"
-data_publicacao: "2002-08-21"
+data: "2002-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 898, de 13.07.2000, publicado no Diário Oficial da União de 14.07.2000, a PRIME EMPREENDIMENTOS COMERCIAIS LTDA. (CNPJ 54.649.033/0001-96), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-21"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 898, de 13.07.2000, publicado no Diário Oficial da União de 14.07.2000, a PRIME EMPREENDIMENTOS COMERCIAIS LTDA. (CNPJ 54.649.033/0001-96), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000984
 

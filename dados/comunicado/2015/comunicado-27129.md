@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27129"
+id: "bcb:comunicado:27129"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27129"
 titulo: "Comunicado Nº 27.129"
-data_publicacao: "2015-01-21"
+data: "2015-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a nova estrutura do Departamento de Controle e Análise de Processos Administrativos Punitivos (Decap)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27129"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-21"
 ementa: "Divulga a nova estrutura do Departamento de Controle e Análise de Processos Administrativos Punitivos (Decap)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27129"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.129
 

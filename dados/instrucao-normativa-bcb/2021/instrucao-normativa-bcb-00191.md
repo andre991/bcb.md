@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-191"
+id: "bcb:instrucao-normativa-bcb:191"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "191"
 titulo: "Instrução Normativa BCB N° 191"
-data_publicacao: "2021-11-29"
+data: "2021-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 4.007, de 21 de fevereiro de 2020, para incluir nova modalidade de contratação no âmbito do Sistema de Registro de Operações de Crédito com o Setor Público (Cadip), conforme disposto na Resolução CMN nº 4.964, de 25 de novembro de 2021."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=191"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-29"
 ementa: "Altera a Carta Circular nº 4.007, de 21 de fevereiro de 2020, para incluir nova modalidade de contratação no âmbito do Sistema de Registro de Operações de Crédito com o Setor Público (Cadip), conforme disposto na Resolução CMN nº 4.964, de 25 de novembro de 2021."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=191"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 191
 

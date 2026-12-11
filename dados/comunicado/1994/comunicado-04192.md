@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4192"
+id: "bcb:comunicado:4192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4192"
 titulo: "COMUNICADO N. 004192"
-data_publicacao: "1994-09-23"
+data: "1994-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Presta esclarecimentos sobre a liquida- cao antecipada de emprestimos em moeda e financiamentos a importacao, faculta- da pela Resolucao n. 2.105, de 31.08.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-23"
 ementa: "Presta esclarecimentos sobre a liquida- cao antecipada de emprestimos em moeda e financiamentos a importacao, faculta- da pela Resolucao n. 2.105, de 31.08.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004192
 

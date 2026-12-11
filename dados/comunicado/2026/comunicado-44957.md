@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44957"
+id: "bcb:comunicado:44957"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44957"
 titulo: "Comunicado N° 44.957"
-data_publicacao: "2026-03-24"
+data: "2026-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44957"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-24"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44957"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.957
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1757"
+id: "bcb:resolucao:1757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1757"
 titulo: "Resolução Nº 1.757"
-data_publicacao: "1990-10-29"
+data: "1990-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS PARA A ESCRITURAÇÃO DE ENCARGOS DOS TÍTULOS E VALORES MOBILIÁRIOS QUE ESPECIFICA, OBJETO DE REPACTUAÇÃO ATÉ 31.12.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-29"
 ementa: "ESTABELECE CRITÉRIOS PARA A ESCRITURAÇÃO DE ENCARGOS DOS TÍTULOS E VALORES MOBILIÁRIOS QUE ESPECIFICA, OBJETO DE REPACTUAÇÃO ATÉ 31.12.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.757
 

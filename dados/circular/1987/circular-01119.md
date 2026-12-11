@@ -1,15 +1,20 @@
 ---
-id: "circular-1119"
+id: "bcb:circular:1119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1119"
 titulo: "Circular Nº 1.119"
-data_publicacao: "1987-01-30"
+data: "1987-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DO CREDITO - LIMITADO A PERCENTUAIS ESTABELECIDOS, INCIDENTES SOBRE O TOTAL DAS OPERACOES DE CREDITO DOS BANCOS COMERCIAIS E CAIXAS ECONOMICAS E A PESSOA FISICA - EXCETO AS OPERACOES DE CREDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-30"
 ementa: "CONTINGENCIAMENTO DO CREDITO - LIMITADO A PERCENTUAIS ESTABELECIDOS, INCIDENTES SOBRE O TOTAL DAS OPERACOES DE CREDITO DOS BANCOS COMERCIAIS E CAIXAS ECONOMICAS E A PESSOA FISICA - EXCETO AS OPERACOES DE CREDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.119
 

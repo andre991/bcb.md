@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-127"
+id: "bcb:ato-do-presidente:127"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "127"
 titulo: "ATO-PRESI N. 000127"
-data_publicacao: "1994-11-18"
+data: "1994-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da SELLER DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 58.097.452/0001-13), com sede em Sao Paulo-SP;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=127"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-18"
 ementa: "I - decretar a liquidacao extrajudicial da SELLER DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 58.097.452/0001-13), com sede em Sao Paulo-SP;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=127"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000127
 

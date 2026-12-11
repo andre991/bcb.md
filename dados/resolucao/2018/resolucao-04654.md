@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4654"
+id: "bcb:resolucao:4654"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4654"
 titulo: "Resolução N° 4.654"
-data_publicacao: "2018-04-26"
+data: "2018-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.598, de 29 de agosto de 2017, que dispõe sobre a emissão de Letras Imobiliárias Garantidas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4654"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-26"
 ementa: "Altera a Resolução nº 4.598, de 29 de agosto de 2017, que dispõe sobre a emissão de Letras Imobiliárias Garantidas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4654"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.654
 

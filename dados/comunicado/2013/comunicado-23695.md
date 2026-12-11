@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23695"
+id: "bcb:comunicado:23695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23695"
 titulo: "Comunicado Nº 23.695"
-data_publicacao: "2013-04-02"
+data: "2013-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco CNH Capital."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco CNH Capital."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.695
 

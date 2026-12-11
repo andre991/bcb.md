@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40228"
+id: "bcb:comunicado:40228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40228"
 titulo: "Comunicado N° 40.228"
-data_publicacao: "2023-05-30"
+data: "2023-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-30"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.228
 

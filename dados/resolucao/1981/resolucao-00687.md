@@ -1,15 +1,20 @@
 ---
-id: "resolucao-687"
+id: "bcb:resolucao:687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "687"
 titulo: "Resolução Nº 687"
-data_publicacao: "1981-03-18"
+data: "1981-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas que tratam das reservas técnicas das entidades de previdência privada."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-18"
 ementa: "Altera normas que tratam das reservas técnicas das entidades de previdência privada."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 687
 

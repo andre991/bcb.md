@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1409"
+id: "bcb:resolucao:1409"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1409"
 titulo: "Resolução Nº 1.409"
-data_publicacao: "1987-10-29"
+data: "1987-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "LIMITES MINIMOS DE CAPITAL REALIZADO E PATRIMONIO LIQUIDO DAS INSTITUICOES AUTORIZADAS A FUNCIONAR NA AREA DE MERCADO DE CAPITAIS - RESOLUCAO 1339, DE 15/06/87 - SOCIEDADES CORRETORAS E SOCIEDADES DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS - ESTABELECE FAIXAS DE ATUACAO, SEGUNDO AS ATIVIDADES DESENVOLVIDAS - ALTERACAO DOS ITENS XI E XIV DA RESOLUCAO 13339."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1409"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-29"
 ementa: "LIMITES MINIMOS DE CAPITAL REALIZADO E PATRIMONIO LIQUIDO DAS INSTITUICOES AUTORIZADAS A FUNCIONAR NA AREA DE MERCADO DE CAPITAIS - RESOLUCAO 1339, DE 15/06/87 - SOCIEDADES CORRETORAS E SOCIEDADES DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS - ESTABELECE FAIXAS DE ATUACAO, SEGUNDO AS ATIVIDADES DESENVOLVIDAS - ALTERACAO DOS ITENS XI E XIV DA RESOLUCAO 13339."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1409"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.409
 

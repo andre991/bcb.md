@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3560"
+id: "bcb:comunicado:3560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3560"
 titulo: "COMUNICADO N. 003560"
-data_publicacao: "1993-10-22"
+data: "1993-10-22"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-22"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003560
 

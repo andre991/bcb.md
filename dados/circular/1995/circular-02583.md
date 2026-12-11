@@ -1,15 +1,20 @@
 ---
-id: "circular-2583"
+id: "bcb:circular:2583"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2583"
 titulo: "Circular Nº 2.583"
-data_publicacao: "1995-06-21"
+data: "1995-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Institui a necessidade de publicação de informações relativas a operações realizadas nos mercados de derivativos e esclarece acerca do disposto no art. 5º da Resolução nº 2.138, de 29.12.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2583"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-21"
 ementa: "Institui a necessidade de publicação de informações relativas a operações realizadas nos mercados de derivativos e esclarece acerca do disposto no art. 5º da Resolução nº 2.138, de 29.12.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2583"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.583
 

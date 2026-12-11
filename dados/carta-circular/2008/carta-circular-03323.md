@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3323"
+id: "bcb:carta-circular:3323"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3323"
 titulo: "Carta Circular Nº 3.323"
-data_publicacao: "2008-06-11"
+data: "2008-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulos contábeis no Cosif para o registro contábil de opções com ajuste diário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3323"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-11"
 ementa: "Cria títulos e subtítulos contábeis no Cosif para o registro contábil de opções com ajuste diário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3323"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.323
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4060"
+id: "bcb:carta-circular:4060"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4060"
 titulo: "Carta Circular N° 4.060"
-data_publicacao: "2020-06-23"
+data: "2020-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a respeito da prestação de informações de que trata a Circular nº 3.975, de 8 de janeiro de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4060"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-23"
 ementa: "Divulga procedimentos a respeito da prestação de informações de que trata a Circular nº 3.975, de 8 de janeiro de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4060"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.060
 

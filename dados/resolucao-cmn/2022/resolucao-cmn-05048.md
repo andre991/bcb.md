@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5048"
+id: "bcb:resolucao-cmn:5048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5048"
 titulo: "Resolução CMN N° 5.048"
-data_publicacao: "2022-11-25"
+data: "2022-11-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Revoga atos normativos já revogados tacitamente ou cujos efeitos tenham se exaurido no tempo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-25"
 ementa: "Revoga atos normativos já revogados tacitamente ou cujos efeitos tenham se exaurido no tempo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.048
 

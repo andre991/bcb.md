@@ -1,15 +1,20 @@
 ---
-id: "circular-1045"
+id: "bcb:circular:1045"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1045"
 titulo: "Circular Nº 1.045"
-data_publicacao: "1986-07-03"
+data: "1986-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE ESTABILIZACAO ECONOMICA - PLANO CRUZADO - FINANCIAMENTOS PARA AQUISICAO DE BENS E SERVICOS - REDUCAO DO PRAZO - RESOLUCAO 1147, DE 26/06/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1045"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-03"
 ementa: "PROGRAMA DE ESTABILIZACAO ECONOMICA - PLANO CRUZADO - FINANCIAMENTOS PARA AQUISICAO DE BENS E SERVICOS - REDUCAO DO PRAZO - RESOLUCAO 1147, DE 26/06/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1045"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.045
 

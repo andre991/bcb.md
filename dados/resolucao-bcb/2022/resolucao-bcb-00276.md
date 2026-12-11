@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-276"
+id: "bcb:resolucao-bcb:276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "276"
 titulo: "Resolução BCB N° 276"
-data_publicacao: "2022-12-27"
+data: "2022-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 269, de 1º de dezembro de 2022, para ajustar a data de entrada em vigor de alguns dispositivos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-27"
 ementa: "Altera a Resolução BCB nº 269, de 1º de dezembro de 2022, para ajustar a data de entrada em vigor de alguns dispositivos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 276
 

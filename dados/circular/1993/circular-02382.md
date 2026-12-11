@@ -1,15 +1,20 @@
 ---
-id: "circular-2382"
+id: "bcb:circular:2382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2382"
 titulo: "Circular Nº 2.382"
-data_publicacao: "1993-11-25"
+data: "1993-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a constituição e o funcionamento de Fundos de Renda Fixa Capital Estrangeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-25"
 ementa: "Regulamenta a constituição e o funcionamento de Fundos de Renda Fixa Capital Estrangeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.382
 

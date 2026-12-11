@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9202"
+id: "bcb:comunicado:9202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9202"
 titulo: "COMUNICADO N. 009202"
-data_publicacao: "2002-01-22"
+data: "2002-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 19, 20 e 21 de janeiro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-22"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 19, 20 e 21 de janeiro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009202
 

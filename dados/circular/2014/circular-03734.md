@@ -1,15 +1,20 @@
 ---
-id: "circular-3734"
+id: "bcb:circular:3734"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3734"
 titulo: "Circular Nº 3.734"
-data_publicacao: "2014-11-26"
+data: "2014-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Sistema de Pagamentos em Moeda Local (SML) entre o Banco Central do Brasil (BCB) e o Banco Central do Uruguai (BCU)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3734"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-26"
 ementa: "Dispõe sobre o Sistema de Pagamentos em Moeda Local (SML) entre o Banco Central do Brasil (BCB) e o Banco Central do Uruguai (BCU)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3734"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.734
 

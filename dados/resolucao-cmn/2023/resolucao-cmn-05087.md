@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5087"
+id: "bcb:resolucao-cmn:5087"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5087"
 titulo: "Resolução CMN N° 5.087"
-data_publicacao: "2023-06-29"
+data: "2023-06-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Revoga o disposto no MCR 6-2-4, altera os percentuais atuais de exigibilidade de direcionamento dos Recursos Obrigatórios e da Poupança Rural, aplicáveis a partir de 3 de julho de 2023, estabelece exigibilidade adicional de aplicação em crédito rural sobre os recursos à vista para o período de cumprimento de 3 de julho de 2023 a 30 de junho de 2024, altera os subdirecionamentos dos Recursos Obrigatórios destinados à contratação de operações no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp), ajusta os fatores de ponderação incidentes sobre as operações de custeio ao amparo do Pronaf, altera o percentual de direcionamento das Letras de Crédito do Agronegócio (LCA) e sua forma de cumprimento, permite a aplicação de recursos captados por emissão das LCA (MCR 6-7) em operações sujeitas à subvenção econômica da União, sob a forma de equalização de encargos financeiros, e prorroga, para o ano agrícola 2023/2024, a faculdade de as instituições financeiras realizarem financiamentos no âmbito do Programa ABC, que passa a se denominar RenovAgro, e no âmbito do Programa para Construção e Ampliação de Armazéns (PCA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5087"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-29"
 ementa: "Revoga o disposto no MCR 6-2-4, altera os percentuais atuais de exigibilidade de direcionamento dos Recursos Obrigatórios e da Poupança Rural, aplicáveis a partir de 3 de julho de 2023, estabelece exigibilidade adicional de aplicação em crédito rural sobre os recursos à vista para o período de cumprimento de 3 de julho de 2023 a 30 de junho de 2024, altera os subdirecionamentos dos Recursos Obrigatórios destinados à contratação de operações no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp), ajusta os fatores de ponderação incidentes sobre as operações de custeio ao amparo do Pronaf, altera o percentual de direcionamento das Letras de Crédito do Agronegócio (LCA) e sua forma de cumprimento, permite a aplicação de recursos captados por emissão das LCA (MCR 6-7) em operações sujeitas à subvenção econômica da União, sob a forma de equalização de encargos financeiros, e prorroga, para o ano agrícola 2023/2024, a faculdade de as instituições financeiras realizarem financiamentos no âmbito do Programa ABC, que passa a se denominar RenovAgro, e no âmbito do Programa para Construção e Ampliação de Armazéns (PCA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5087"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.087
 

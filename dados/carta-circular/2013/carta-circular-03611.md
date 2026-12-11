@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3611"
+id: "bcb:carta-circular:3611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3611"
 titulo: "Carta Circular Nº 3.611"
-data_publicacao: "2013-09-02"
+data: "2013-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os títulos e subtítulos do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif), utilizados como base de cálculo das contribuições ordinárias e especiais das instituições associadas ao Fundo Garantidor de Crédito (FGC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-02"
 ementa: "Divulga os títulos e subtítulos do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif), utilizados como base de cálculo das contribuições ordinárias e especiais das instituições associadas ao Fundo Garantidor de Crédito (FGC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.611
 

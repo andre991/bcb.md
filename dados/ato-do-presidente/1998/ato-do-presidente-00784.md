@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-784"
+id: "bcb:ato-do-presidente:784"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "784"
 titulo: "ATO-PRESI N. 000784"
-data_publicacao: "1998-02-16"
+data: "1998-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao ex- trajudicial da MILBANCO CORRETORA DE CAMBIO E VALORES S.A. (CGC n. 17.830.340/0001-42), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=784"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-16"
 ementa: "I - decretar, por extensao, a liquidacao ex- trajudicial da MILBANCO CORRETORA DE CAMBIO E VALORES S.A. (CGC n. 17.830.340/0001-42), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=784"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000784
 

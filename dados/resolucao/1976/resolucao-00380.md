@@ -1,15 +1,20 @@
 ---
-id: "resolucao-380"
+id: "bcb:resolucao:380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "380"
 titulo: "Resolução Nº 380"
-data_publicacao: "1976-06-04"
+data: "1976-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "DECRETO LEI-1470, DE 04/06/76 - INSTITUICAO DE DEPOSITO DE CR$12.000,00 (DOZE MIL CRUZEIROS) EM CASO DE VIAGEM AO EXTERIOR - REGULAMENTACAO DE SUSPENSAO DE AUTORIZACOES PARA REMESSAS DESTINADAS AO PAGAMENTO DE DESPESAS TERRESTRES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-06-04"
 ementa: "DECRETO LEI-1470, DE 04/06/76 - INSTITUICAO DE DEPOSITO DE CR$12.000,00 (DOZE MIL CRUZEIROS) EM CASO DE VIAGEM AO EXTERIOR - REGULAMENTACAO DE SUSPENSAO DE AUTORIZACOES PARA REMESSAS DESTINADAS AO PAGAMENTO DE DESPESAS TERRESTRES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 380
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-716"
+id: "bcb:resolucao:716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "716"
 titulo: "Resolução Nº 716"
-data_publicacao: "1981-12-22"
+data: "1981-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - ALTERACAO DE VALORES E PRAZOS MAXIMOS DE FINANCIAMENTOS - REVOGACAO DAS RESOLUCOES 450, DE 16/11/77, 567, DE 20/09/79 E 576, DE 29/11/79, BEM COMO AS CIRCULARES 435, DE 23/05/79 E 477, DE 05/12/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-22"
 ementa: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - ALTERACAO DE VALORES E PRAZOS MAXIMOS DE FINANCIAMENTOS - REVOGACAO DAS RESOLUCOES 450, DE 16/11/77, 567, DE 20/09/79 E 576, DE 29/11/79, BEM COMO AS CIRCULARES 435, DE 23/05/79 E 477, DE 05/12/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 716
 

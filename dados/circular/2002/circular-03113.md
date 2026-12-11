@@ -1,15 +1,20 @@
 ---
-id: "circular-3113"
+id: "bcb:circular:3113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3113"
 titulo: "Circular Nº 3.113"
-data_publicacao: "2002-04-18"
+data: "2002-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a regulamentação cambial, tendo em vista a reestruturação do Sistema de Pagamentos Brasileiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-18"
 ementa: "Altera a regulamentação cambial, tendo em vista a reestruturação do Sistema de Pagamentos Brasileiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.113
 

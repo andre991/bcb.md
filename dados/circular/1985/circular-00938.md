@@ -1,15 +1,20 @@
 ---
-id: "circular-938"
+id: "bcb:circular:938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "938"
 titulo: "Circular Nº 938"
-data_publicacao: "1985-06-21"
+data: "1985-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS EM MOEDA ESTRANGEIRA - RESOLUCAO 432, DE 23/06/77 -ALTERA O ITEM 7 DA CIRCULAR 349, DE 23/06/77, ESTABELECENDO QUE OS VALORES DEPOSITADOS PODERAO SER SACADOS PARA PAGAMENTO DO PRINCIPAL, JUROS E COMISSOES DE EMPRESTIMOS EXTERNOS SEM OBEDIENCIA A INTERVALOS ENTRE DATAS DE CONSTITUICAO OU RETIRADAS DE DEPOSITOS - REVOGA A CIRCULAR 704, DE 18/06/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-21"
 ementa: "DEPOSITOS EM MOEDA ESTRANGEIRA - RESOLUCAO 432, DE 23/06/77 -ALTERA O ITEM 7 DA CIRCULAR 349, DE 23/06/77, ESTABELECENDO QUE OS VALORES DEPOSITADOS PODERAO SER SACADOS PARA PAGAMENTO DO PRINCIPAL, JUROS E COMISSOES DE EMPRESTIMOS EXTERNOS SEM OBEDIENCIA A INTERVALOS ENTRE DATAS DE CONSTITUICAO OU RETIRADAS DE DEPOSITOS - REVOGA A CIRCULAR 704, DE 18/06/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 938
 

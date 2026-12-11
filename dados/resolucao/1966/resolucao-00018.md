@@ -1,15 +1,20 @@
 ---
-id: "resolucao-18"
+id: "bcb:resolucao:18"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "18"
 titulo: "Resolução Nº 18"
-data_publicacao: "1966-02-18"
+data: "1966-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Bancos privados de investimento ou de desenvolvimento - Normas de constituicao e funcionamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=18"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-02-18"
 ementa: "Bancos privados de investimento ou de desenvolvimento - Normas de constituicao e funcionamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=18"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 18
 

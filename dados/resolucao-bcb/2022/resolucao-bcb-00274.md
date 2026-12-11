@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-274"
+id: "bcb:resolucao-bcb:274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "274"
 titulo: "Resolução BCB N° 274"
-data_publicacao: "2022-12-13"
+data: "2022-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 131, de 20 de agosto de 2021, que consolida as normas sobre o rito do processo administrativo sancionador, a aplicação de penalidades, o termo de compromisso, as medidas acautelatórias, a multa cominatória e o acordo administrativo em processo de supervisão, previstos na Lei nº 13.506, de 13 de novembro de 2017, e os parâmetros para a aplicação das penalidades administrativas previstas na Lei nº 9.613, de 3 de março de 1998, para adequar a aplicação de penalidades às infrações previstas na Lei nº 14.286, de 29 de dezembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-13"
 ementa: "Altera a Resolução BCB nº 131, de 20 de agosto de 2021, que consolida as normas sobre o rito do processo administrativo sancionador, a aplicação de penalidades, o termo de compromisso, as medidas acautelatórias, a multa cominatória e o acordo administrativo em processo de supervisão, previstos na Lei nº 13.506, de 13 de novembro de 2017, e os parâmetros para a aplicação das penalidades administrativas previstas na Lei nº 9.613, de 3 de março de 1998, para adequar a aplicação de penalidades às infrações previstas na Lei nº 14.286, de 29 de dezembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 274
 

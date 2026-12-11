@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2484"
+id: "bcb:comunicado:2484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2484"
 titulo: "COMUNICADO N. 002484"
-data_publicacao: "1991-08-01"
+data: "1991-08-01"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-01"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002484
 

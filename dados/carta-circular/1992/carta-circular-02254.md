@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2254"
+id: "bcb:carta-circular:2254"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2254"
 titulo: "Carta Circular Nº 2.254"
-data_publicacao: "1992-02-05"
+data: "1992-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS: DIVULGA A CLASSIFICACAO DOS BANCOS COM DIREITO A GUICHES NA CAMARA DE COMPENSACAO DE SAO PAULO (SP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2254"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-05"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS: DIVULGA A CLASSIFICACAO DOS BANCOS COM DIREITO A GUICHES NA CAMARA DE COMPENSACAO DE SAO PAULO (SP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2254"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.254
 

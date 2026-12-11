@@ -1,15 +1,20 @@
 ---
-id: "circular-3237"
+id: "bcb:circular:3237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3237"
 titulo: "Circular Nº 3.237"
-data_publicacao: "2004-05-12"
+data: "2004-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova novo Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-12"
 ementa: "Aprova novo Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.237
 

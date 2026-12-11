@@ -1,15 +1,20 @@
 ---
-id: "circular-1443"
+id: "bcb:circular:1443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1443"
 titulo: "Circular Nº 1.443"
-data_publicacao: "1989-02-15"
+data: "1989-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o índice de atualização monetária das operações de crédito e de arrendamento mercantil, de que trata a Circular nº 1.439/1989, e dispõe que as instituições financeiras pertencentes a um mesmo conglomerado podem compensar entre si eventuais margens e excessos de aplicação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-15"
 ementa: "Altera o índice de atualização monetária das operações de crédito e de arrendamento mercantil, de que trata a Circular nº 1.439/1989, e dispõe que as instituições financeiras pertencentes a um mesmo conglomerado podem compensar entre si eventuais margens e excessos de aplicação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.443
 

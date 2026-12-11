@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22747"
+id: "bcb:comunicado:22747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22747"
 titulo: "Comunicado Nº 22.747"
-data_publicacao: "2012-07-20"
+data: "2012-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento das cédulas de 10 e 20 reais da Segunda Família de Cédulas do Real, de circulação comum."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-20"
 ementa: "Divulga o lançamento das cédulas de 10 e 20 reais da Segunda Família de Cédulas do Real, de circulação comum."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.747
 

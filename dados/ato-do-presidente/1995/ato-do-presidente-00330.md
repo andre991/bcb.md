@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-330"
+id: "bcb:ato-do-presidente:330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "330"
 titulo: "ATO-PRESI N. 000330"
-data_publicacao: "1995-07-12"
+data: "1995-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. WILSON JANUARIO IENO das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-12"
 ementa: "I - dispensar o Sr. WILSON JANUARIO IENO das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000330
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1135"
+id: "bcb:circular:1135"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1135"
 titulo: "Circular Nº 1.135"
-data_publicacao: "1987-02-27"
+data: "1987-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "ENCAIXE OBRIGATORIO SOBRE DEPOSITOS DE POUPANCA - RESOLUCAO 1220, DE 24/11/86. ALTERACAO NA FORMA DE REMUNERACAO DOS DEPOSITOS. REVOGACAO DO ITEM 5 DA CIRCULAR 1098, DE 16/12/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1135"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-02-27"
 ementa: "ENCAIXE OBRIGATORIO SOBRE DEPOSITOS DE POUPANCA - RESOLUCAO 1220, DE 24/11/86. ALTERACAO NA FORMA DE REMUNERACAO DOS DEPOSITOS. REVOGACAO DO ITEM 5 DA CIRCULAR 1098, DE 16/12/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1135"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.135
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36838"
+id: "bcb:comunicado:36838"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36838"
 titulo: "Comunicado N° 36.838"
-data_publicacao: "2021-03-03"
+data: "2021-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36838"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-03"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36838"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.838
 

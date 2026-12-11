@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4852"
+id: "bcb:resolucao-cmn:4852"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4852"
 titulo: "Resolução CMN N° 4.852"
-data_publicacao: "2020-08-27"
+data: "2020-08-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera o Regulamento Anexo I à Resolução nº 4.373, de 29 de setembro de 2014, que dispõe sobre aplicações de investidor não residente no Brasil nos mercados financeiro e de capitais no País e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4852"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-27"
 ementa: "Altera o Regulamento Anexo I à Resolução nº 4.373, de 29 de setembro de 2014, que dispõe sobre aplicações de investidor não residente no Brasil nos mercados financeiro e de capitais no País e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4852"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.852
 

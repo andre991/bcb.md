@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-177"
+id: "bcb:ato-do-presidente:177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "177"
 titulo: "ATO-PRESI N. 000177"
-data_publicacao: "1995-01-04"
+data: "1995-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 05.04.84, publicado no Diario Oficial da Uniao de 06.04.84, a CONTINENTAL S.A. DISTRIBUI- DORA DE TITULOS E VALORES MOBILIARIOS, com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-04"
 ementa: "I - declarar cessada, a partir desta data, a liquida- cao extrajudicial a que foi submetida, por Ato de 05.04.84, publicado no Diario Oficial da Uniao de 06.04.84, a CONTINENTAL S.A. DISTRIBUI- DORA DE TITULOS E VALORES MOBILIARIOS, com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000177
 

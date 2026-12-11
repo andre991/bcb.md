@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-451"
+id: "bcb:resolucao-bcb:451"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "451"
 titulo: "Resolução BCB N° 451"
-data_publicacao: "2025-01-15"
+data: "2025-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alterações no Regimento Interno do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=451"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-15"
 ementa: "Divulga alterações no Regimento Interno do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=451"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 451
 

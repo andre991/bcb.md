@@ -1,15 +1,20 @@
 ---
-id: "circular-24"
+id: "bcb:circular:24"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "24"
 titulo: "Circular Nº 24"
-data_publicacao: "1966-02-25"
+data: "1966-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Veda às instituições financeiras de aplicar ou promover a colocação, no exterior, de recursos coletados no país."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=24"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-02-25"
 ementa: "Veda às instituições financeiras de aplicar ou promover a colocação, no exterior, de recursos coletados no país."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=24"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 24
 

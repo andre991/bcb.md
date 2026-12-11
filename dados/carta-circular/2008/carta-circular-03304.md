@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3304"
+id: "bcb:carta-circular:3304"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3304"
 titulo: "Carta Circular Nº 3.304"
-data_publicacao: "2008-03-05"
+data: "2008-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa das informações diárias de que tratam as Circulares 2.972, de 2000, 3.367, de 2007, e 3.378, de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3304"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-05"
 ementa: "Estabelece procedimentos para a remessa das informações diárias de que tratam as Circulares 2.972, de 2000, 3.367, de 2007, e 3.378, de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3304"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.304
 

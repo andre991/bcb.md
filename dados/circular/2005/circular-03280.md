@@ -1,15 +1,20 @@
 ---
-id: "circular-3280"
+id: "bcb:circular:3280"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3280"
 titulo: "Circular Nº 3.280"
-data_publicacao: "2005-03-09"
+data: "2005-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Regulamento do Mercado de Câmbio e Capitais Internacionais, contemplando as operações em moeda nacional ou estrangeira realizadas entre pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País e pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no exterior e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3280"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-09"
 ementa: "Divulga o Regulamento do Mercado de Câmbio e Capitais Internacionais, contemplando as operações em moeda nacional ou estrangeira realizadas entre pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País e pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no exterior e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3280"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.280
 

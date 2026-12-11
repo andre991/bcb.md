@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3008"
+id: "bcb:comunicado:3008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3008"
 titulo: "COMUNICADO N. 003008"
-data_publicacao: "1992-09-10"
+data: "1992-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 11 DE SETEMBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-10"
 ementa: "FIXA A TRD PARA O DIA 11 DE SETEMBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003008
 

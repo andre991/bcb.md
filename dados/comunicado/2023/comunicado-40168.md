@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40168"
+id: "bcb:comunicado:40168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40168"
 titulo: "Comunicado N° 40.168"
-data_publicacao: "2023-05-16"
+data: "2023-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 13, 14 e 15 de maio de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-16"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 13, 14 e 15 de maio de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.168
 

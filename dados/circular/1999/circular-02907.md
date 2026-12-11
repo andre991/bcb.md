@@ -1,15 +1,20 @@
 ---
-id: "circular-2907"
+id: "bcb:circular:2907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2907"
 titulo: "Circular Nº 2.907"
-data_publicacao: "1999-07-01"
+data: "1999-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece limite para dispensa de cumprimento da exigibilidade de recolhimento compulsório/encaixe obrigatório em títulos públicos federais vinculados no Sistema Especial de Liquidação e de Custódia (SELIC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-01"
 ementa: "Estabelece limite para dispensa de cumprimento da exigibilidade de recolhimento compulsório/encaixe obrigatório em títulos públicos federais vinculados no Sistema Especial de Liquidação e de Custódia (SELIC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.907
 

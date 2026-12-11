@@ -1,15 +1,20 @@
 ---
-id: "circular-133"
+id: "bcb:circular:133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "133"
 titulo: "Circular Nº 133"
-data_publicacao: "1970-04-09"
+data: "1970-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "MANUAL DE CREDITO RURAL (MCR) - SUBSTITUICAO DO CAPITULO VI \"OPERACOES DE COMERCIALIZACAO\", ANEXO A CIRCULAR 120, DE 20/08/68 PELAS NOVAS INSTRUCOES, NAS QUAIS FORAM HARMONIZADAS AS NORMAS ATE ENTAO VIGENTES COM AS DIRETRIZES APROVADAS PELO CONSELHO MONETARIO NACIONAL, NA FORMA DA RESOLUCAO 140, DE 23/03/70."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-04-09"
 ementa: "MANUAL DE CREDITO RURAL (MCR) - SUBSTITUICAO DO CAPITULO VI \"OPERACOES DE COMERCIALIZACAO\", ANEXO A CIRCULAR 120, DE 20/08/68 PELAS NOVAS INSTRUCOES, NAS QUAIS FORAM HARMONIZADAS AS NORMAS ATE ENTAO VIGENTES COM AS DIRETRIZES APROVADAS PELO CONSELHO MONETARIO NACIONAL, NA FORMA DA RESOLUCAO 140, DE 23/03/70."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 133
 

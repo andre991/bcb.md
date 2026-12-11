@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4063"
+id: "bcb:resolucao:4063"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4063"
 titulo: "Resolução Nº 4.063"
-data_publicacao: "2012-04-12"
+data: "2012-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas aplicáveis às operações do sistema de equalização de taxas de juros do Programa de Financiamento às Exportações (Proex)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4063"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-12"
 ementa: "Altera e consolida as normas aplicáveis às operações do sistema de equalização de taxas de juros do Programa de Financiamento às Exportações (Proex)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4063"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.063
 

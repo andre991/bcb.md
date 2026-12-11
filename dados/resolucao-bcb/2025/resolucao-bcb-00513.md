@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-513"
+id: "bcb:resolucao-bcb:513"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "513"
 titulo: "Resolução BCB N° 513"
-data_publicacao: "2025-10-21"
+data: "2025-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os conceitos e os critérios contábeis a serem observados pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil na mensuração, no reconhecimento, na baixa e na evidenciação contábeis de ativos e de passivos de sustentabilidade e sobre a evidenciação em notas explicativas de informações adicionais relacionadas aos ativos e passivos de sustentabilidade a ser observada pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=513"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-21"
 ementa: "Dispõe sobre os conceitos e os critérios contábeis a serem observados pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil na mensuração, no reconhecimento, na baixa e na evidenciação contábeis de ativos e de passivos de sustentabilidade e sobre a evidenciação em notas explicativas de informações adicionais relacionadas aos ativos e passivos de sustentabilidade a ser observada pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=513"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 513
 

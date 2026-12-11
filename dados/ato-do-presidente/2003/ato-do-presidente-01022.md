@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1022"
+id: "bcb:ato-do-presidente:1022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1022"
 titulo: "ATO-PRESI N. 001022"
-data_publicacao: "2003-03-20"
+data: "2003-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 864, de 22.06.99, publicado no Diário Oficial da União de 23.06.99, a MARVEL ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA (CNPJ 57.738.270/0001-11), com sede em Santos (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-20"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 864, de 22.06.99, publicado no Diário Oficial da União de 23.06.99, a MARVEL ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA (CNPJ 57.738.270/0001-11), com sede em Santos (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001022
 

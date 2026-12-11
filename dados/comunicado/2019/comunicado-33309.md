@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33309"
+id: "bcb:comunicado:33309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33309"
 titulo: "Comunicado N° 33.309"
-data_publicacao: "2019-03-25"
+data: "2019-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Carmo do Rio Claro Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-03-25"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Carmo do Rio Claro Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.309
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-186"
+id: "bcb:resolucao:186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "186"
 titulo: "Resolução Nº 186"
-data_publicacao: "1971-05-20"
+data: "1971-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "INSTALACAO DE AGENCIAS BANCARIAS EM BRASILIA (DF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-05-20"
 ementa: "INSTALACAO DE AGENCIAS BANCARIAS EM BRASILIA (DF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 186
 

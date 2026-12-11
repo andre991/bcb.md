@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2851"
+id: "bcb:comunicado:2851"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2851"
 titulo: "COMUNICADO N. 002851"
-data_publicacao: "1992-06-02"
+data: "1992-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 03 E 04 DE JU- NHO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2851"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-02"
 ementa: "FIXA A TRD PARA OS DIAS 03 E 04 DE JU- NHO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2851"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002851
 

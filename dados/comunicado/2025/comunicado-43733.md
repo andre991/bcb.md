@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43733"
+id: "bcb:comunicado:43733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43733"
 titulo: "Comunicado N° 43.733"
-data_publicacao: "2025-08-22"
+data: "2025-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar Mista de Inquérito (CPMI) criada pelos Requerimento (CN) nº 7, de 2025, com a finalidade de investigar o mecanismo bilionário de fraudes identificado no Instituto Nacional do Seguro Social (INSS), envolvendo descontos irregulares em benefícios de aposentados e pensionistas (CPMI do INSS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-22"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar Mista de Inquérito (CPMI) criada pelos Requerimento (CN) nº 7, de 2025, com a finalidade de investigar o mecanismo bilionário de fraudes identificado no Instituto Nacional do Seguro Social (INSS), envolvendo descontos irregulares em benefícios de aposentados e pensionistas (CPMI do INSS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.733
 

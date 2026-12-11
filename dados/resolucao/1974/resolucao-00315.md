@@ -1,15 +1,20 @@
 ---
-id: "resolucao-315"
+id: "bcb:resolucao:315"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "315"
 titulo: "Resolução Nº 315"
-data_publicacao: "1974-12-31"
+data: "1974-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DA QUOTA DE CONTRIBUICAO INCIDENTE SOBRE OS PRECOS \"AD VALOREM\" DE EXPORTACAO DO QUARTZO EM LASCA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=315"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-12-31"
 ementa: "ALTERACAO DA QUOTA DE CONTRIBUICAO INCIDENTE SOBRE OS PRECOS \"AD VALOREM\" DE EXPORTACAO DO QUARTZO EM LASCA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=315"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 315
 

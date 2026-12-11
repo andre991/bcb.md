@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8109"
+id: "bcb:comunicado:8109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8109"
 titulo: "COMUNICADO N. 008109"
-data_publicacao: "2000-12-28"
+data: "2000-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco BNP Paribas Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-28"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco BNP Paribas Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008109
 

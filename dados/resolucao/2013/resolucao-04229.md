@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4229"
+id: "bcb:resolucao:4229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4229"
 titulo: "Resolução Nº 4.229"
-data_publicacao: "2013-06-18"
+data: "2013-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas de financiamento com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé) a partir de 1º de julho de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-18"
 ementa: "Dispõe sobre ajustes nas normas de financiamento com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé) a partir de 1º de julho de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.229
 

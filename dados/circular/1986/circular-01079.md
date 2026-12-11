@@ -1,15 +1,20 @@
 ---
-id: "circular-1079"
+id: "bcb:circular:1079"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1079"
 titulo: "Circular Nº 1.079"
-data_publicacao: "1986-10-21"
+data: "1986-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - BOVINOCULTURA DE CORTE - MEDIDAS COMPLEMENTARES A RESOLUCAO 1195, DE 24/09/86 - VEDACAO DO CREDITO A PECUARIA DE CORTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1079"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-21"
 ementa: "CREDITO RURAL - BOVINOCULTURA DE CORTE - MEDIDAS COMPLEMENTARES A RESOLUCAO 1195, DE 24/09/86 - VEDACAO DO CREDITO A PECUARIA DE CORTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1079"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.079
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19961"
+id: "bcb:comunicado:19961"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19961"
 titulo: "COMUNICADO N. 019961"
-data_publicacao: "2010-07-26"
+data: "2010-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Yamaha Motor do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19961"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Yamaha Motor do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19961"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019961
 

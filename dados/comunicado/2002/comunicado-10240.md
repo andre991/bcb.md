@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10240"
+id: "bcb:comunicado:10240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10240"
 titulo: "COMUNICADO N. 010240"
-data_publicacao: "2002-10-10"
+data: "2002-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na HSBC Distribuidora de Titulos e Valores Mobiliarios (Brasil) Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-10"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na HSBC Distribuidora de Titulos e Valores Mobiliarios (Brasil) Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010240
 

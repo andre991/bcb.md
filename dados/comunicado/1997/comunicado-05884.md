@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5884"
+id: "bcb:comunicado:5884"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5884"
 titulo: "COMUNICADO N. 005884"
-data_publicacao: "1997-11-04"
+data: "1997-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 01, 02 e 03 de novembro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5884"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-04"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 01, 02 e 03 de novembro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5884"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005884
 

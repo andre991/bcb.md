@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20744"
+id: "bcb:comunicado:20744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20744"
 titulo: "COMUNICADO N. 020744"
-data_publicacao: "2011-03-16"
+data: "2011-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Pioneira da Serra Gaúcha - SICREDI Pioneira RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Pioneira da Serra Gaúcha - SICREDI Pioneira RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020744
 

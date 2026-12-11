@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1842"
+id: "bcb:resolucao:1842"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1842"
 titulo: "Resolução Nº 1.842"
-data_publicacao: "1991-07-16"
+data: "1991-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A CLASSIFICAÇÃO DE PRODUTORES PARA EFEITOS DO CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1842"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-16"
 ementa: "DISPOE SOBRE A CLASSIFICAÇÃO DE PRODUTORES PARA EFEITOS DO CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1842"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.842
 

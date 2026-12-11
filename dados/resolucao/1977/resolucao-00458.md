@@ -1,15 +1,20 @@
 ---
-id: "resolucao-458"
+id: "bcb:resolucao:458"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "458"
 titulo: "Resolução Nº 458"
-data_publicacao: "1977-12-21"
+data: "1977-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADE DE INVESTIMENTO - DECRETO-LEI 1401, DE 07/05/75 E FUNDOS DE INVESTIMENTO AUTORIZADOS A FUNCIONAR PELO BANCO CENTRAL - NORMAS CONTABEIS E DE AUDITORIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=458"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-12-21"
 ementa: "SOCIEDADE DE INVESTIMENTO - DECRETO-LEI 1401, DE 07/05/75 E FUNDOS DE INVESTIMENTO AUTORIZADOS A FUNCIONAR PELO BANCO CENTRAL - NORMAS CONTABEIS E DE AUDITORIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=458"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 458
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3617"
+id: "bcb:carta-circular:3617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3617"
 titulo: "Carta Circular Nº 3.617"
-data_publicacao: "2013-11-13"
+data: "2013-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dá nova redação ao § 3º, do art. 2º da Carta Circular nº 3.540, de 23 de fevereiro de 2012, altera o leiaute e as instruções de preenchimento do documento de código 3040 – Dados de Risco de Crédito, de que tratam a Circular nº 3.567, de 12 de dezembro de 2011, e a referida Carta Circular, e esclarece critérios para distribuição dos valores de vencimento dos créditos a vencer e para o valor dos créditos vencidos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-13"
 ementa: "Dá nova redação ao § 3º, do art. 2º da Carta Circular nº 3.540, de 23 de fevereiro de 2012, altera o leiaute e as instruções de preenchimento do documento de código 3040 – Dados de Risco de Crédito, de que tratam a Circular nº 3.567, de 12 de dezembro de 2011, e a referida Carta Circular, e esclarece critérios para distribuição dos valores de vencimento dos créditos a vencer e para o valor dos créditos vencidos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.617
 

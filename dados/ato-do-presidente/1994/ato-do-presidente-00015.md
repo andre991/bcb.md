@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-15"
+id: "bcb:ato-do-presidente:15"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "15"
 titulo: "ATO-PRESI N. 000015"
-data_publicacao: "1994-03-28"
+data: "1994-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da DANDAUTO ADMINISTRADORA DE CONSORCIOS S/C LTDA., CGC n. 77.444.669/0001-05, com sede em Cianorte (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=15"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-28"
 ementa: "I - decretar a liquidacao extrajudicial da DANDAUTO ADMINISTRADORA DE CONSORCIOS S/C LTDA., CGC n. 77.444.669/0001-05, com sede em Cianorte (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=15"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000015
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1009"
+id: "bcb:circular:1009"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1009"
 titulo: "Circular Nº 1.009"
-data_publicacao: "1986-03-20"
+data: "1986-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Demonstrações financeiras - reforma econômia e monetária. Procedimentos a serem adotados para elaboração de balancete. Decreto-lei nº 2.283, de 10/3/1986."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1009"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-03-20"
 ementa: "Demonstrações financeiras - reforma econômia e monetária. Procedimentos a serem adotados para elaboração de balancete. Decreto-lei nº 2.283, de 10/3/1986."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1009"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.009
 

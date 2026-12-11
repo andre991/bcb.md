@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2957"
+id: "bcb:carta-circular:2957"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2957"
 titulo: "Carta Circular Nº 2.957"
-data_publicacao: "2001-02-22"
+data: "2001-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o titulo 7 (Afeganistao) do Regulamento sobre Paises com Disposicoes Cambiais Especiais Talibas / Usama bin Laden."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2957"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-22"
 ementa: "Altera o titulo 7 (Afeganistao) do Regulamento sobre Paises com Disposicoes Cambiais Especiais Talibas / Usama bin Laden."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2957"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.957
 

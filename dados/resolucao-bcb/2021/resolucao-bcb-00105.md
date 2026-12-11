@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-105"
+id: "bcb:resolucao-bcb:105"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "105"
 titulo: "Resolução BCB N° 105"
-data_publicacao: "2021-06-09"
+data: "2021-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o Regulamento do Sistema de Transferência de Reservas (STR), da conta Reservas Bancárias e da Conta de Liquidação no Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=105"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-09"
 ementa: "Aprova o Regulamento do Sistema de Transferência de Reservas (STR), da conta Reservas Bancárias e da Conta de Liquidação no Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=105"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 105
 

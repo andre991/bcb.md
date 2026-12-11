@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-35"
+id: "bcb:ato-do-presidente:35"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "35"
 titulo: "ATO-PRESI N. 000035"
-data_publicacao: "1994-06-21"
+data: "1994-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOSE ALOYSIO ROCHA MARTINS GUERRA das funcoes de liquidante da CAIXA ECONOMICA DO ESTADO DE MINAS GERAIS - Em Liquidacao Extrajudicial, com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=35"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-21"
 ementa: "I - dispensar o Sr. JOSE ALOYSIO ROCHA MARTINS GUERRA das funcoes de liquidante da CAIXA ECONOMICA DO ESTADO DE MINAS GERAIS - Em Liquidacao Extrajudicial, com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=35"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000035
 

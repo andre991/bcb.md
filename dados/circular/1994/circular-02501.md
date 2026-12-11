@@ -1,15 +1,20 @@
 ---
-id: "circular-2501"
+id: "bcb:circular:2501"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2501"
 titulo: "Circular Nº 2.501"
-data_publicacao: "1994-10-26"
+data: "1994-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre autorização para instalar agências no País e para criar rede associada de Posto de Atendimento Bancário Eletrônico, bem como sobre remessa de informações pertinentes a início de atividades, mudança de endereço, paralisação, reinício e encerramento de agências, postos de atendimento e Unidades Administrativas Desmembradas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2501"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-26"
 ementa: "Dispõe sobre autorização para instalar agências no País e para criar rede associada de Posto de Atendimento Bancário Eletrônico, bem como sobre remessa de informações pertinentes a início de atividades, mudança de endereço, paralisação, reinício e encerramento de agências, postos de atendimento e Unidades Administrativas Desmembradas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2501"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.501
 

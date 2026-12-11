@@ -1,15 +1,20 @@
 ---
-id: "circular-2117"
+id: "bcb:circular:2117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2117"
 titulo: "Circular Nº 2.117"
-data_publicacao: "1992-01-08"
+data: "1992-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "VEDA A APLICACAO AUTOMATICA, EM DEPOSITOS DE POUPANCA, DE RECURSOS ORIUNDOS DA PRESTACAO DE SERVICOS DE COBRANCA E ARRECADACAO POR PARTE DAS INSTITUICOES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-08"
 ementa: "VEDA A APLICACAO AUTOMATICA, EM DEPOSITOS DE POUPANCA, DE RECURSOS ORIUNDOS DA PRESTACAO DE SERVICOS DE COBRANCA E ARRECADACAO POR PARTE DAS INSTITUICOES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.117
 

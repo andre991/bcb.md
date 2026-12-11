@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19067"
+id: "bcb:comunicado:19067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19067"
 titulo: "COMUNICADO N. 019067"
-data_publicacao: "2009-11-13"
+data: "2009-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Presta esclarecimentos sobre preço do produto para apuração das receitas e das perdas não amparadas no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-13"
 ementa: "Presta esclarecimentos sobre preço do produto para apuração das receitas e das perdas não amparadas no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019067
 

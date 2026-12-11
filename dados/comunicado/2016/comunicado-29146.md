@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29146"
+id: "bcb:comunicado:29146"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29146"
 titulo: "Comunicado N° 29.146"
-data_publicacao: "2016-02-26"
+data: "2016-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29146"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-26"
 ementa: "Comunica as alterações e as publicações do Dicionário de Domínios e da Relação de Códigos de Erros associados ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29146"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.146
 

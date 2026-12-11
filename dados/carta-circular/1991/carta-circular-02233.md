@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2233"
+id: "bcb:carta-circular:2233"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2233"
 titulo: "Carta Circular Nº 2.233"
-data_publicacao: "1991-11-12"
+data: "1991-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - ESTABELECE NOVOS PROCEDIMENTOS OPERACIONAIS PARA O SERVICO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2233"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-12"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - ESTABELECE NOVOS PROCEDIMENTOS OPERACIONAIS PARA O SERVICO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2233"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.233
 

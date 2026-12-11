@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26548"
+id: "bcb:comunicado:26548"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26548"
 titulo: "Comunicado Nº 26.548"
-data_publicacao: "2014-10-06"
+data: "2014-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 30 de outubro de 2014, a autorização para operar no mercado de câmbio detida pela Pacific Tour Câmbio, Passagens e Turismo Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26548"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-06"
 ementa: "Divulga que, em 30 de outubro de 2014, a autorização para operar no mercado de câmbio detida pela Pacific Tour Câmbio, Passagens e Turismo Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26548"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.548
 

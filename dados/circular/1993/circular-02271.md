@@ -1,15 +1,20 @@
 ---
-id: "circular-2271"
+id: "bcb:circular:2271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2271"
 titulo: "Circular Nº 2.271"
-data_publicacao: "1993-01-29"
+data: "1993-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE A OBRIGATORIEDADE DA ELABORAÇÃO, PUBLICAÇÃO E REMESSA PELAS ADMINISTRADORAS DE CONSÓRCIO DE DEMONSTRAÇÕES FINANCEIRAS AO BANCO CENTRAL, ESCLARECE CRITÉRIOS DE AVALIAÇÃO E APROPRIAÇÃO CONTÁBIL E CONSOLIDA NORMAS DE CONTABILIDADE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-29"
 ementa: "ESTABELECE A OBRIGATORIEDADE DA ELABORAÇÃO, PUBLICAÇÃO E REMESSA PELAS ADMINISTRADORAS DE CONSÓRCIO DE DEMONSTRAÇÕES FINANCEIRAS AO BANCO CENTRAL, ESCLARECE CRITÉRIOS DE AVALIAÇÃO E APROPRIAÇÃO CONTÁBIL E CONSOLIDA NORMAS DE CONTABILIDADE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.271
 

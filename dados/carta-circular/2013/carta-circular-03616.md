@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3616"
+id: "bcb:carta-circular:3616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3616"
 titulo: "Carta Circular Nº 3.616"
-data_publicacao: "2013-11-12"
+data: "2013-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para a remessa das informações relativas às apurações de limites de que trata a Circular nº 3.398, de 23 de julho de 2008, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-12"
 ementa: "Dispõe sobre os procedimentos para a remessa das informações relativas às apurações de limites de que trata a Circular nº 3.398, de 23 de julho de 2008, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.616
 

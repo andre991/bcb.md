@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13163"
+id: "bcb:comunicado:13163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13163"
 titulo: "COMUNICADO N. 013163"
-data_publicacao: "2005-03-28"
+data: "2005-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a forma de autorização para operações de câmbio de exportação contratadas e/ou liquidadas mediante entrega de moeda estrangeira em espé- cie ou em cheques de viagem."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-28"
 ementa: "Divulga a forma de autorização para operações de câmbio de exportação contratadas e/ou liquidadas mediante entrega de moeda estrangeira em espé- cie ou em cheques de viagem."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013163
 

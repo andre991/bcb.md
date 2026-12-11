@@ -1,15 +1,20 @@
 ---
-id: "resolucao-720"
+id: "bcb:resolucao:720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "720"
 titulo: "Resolução Nº 720"
-data_publicacao: "1981-12-22"
+data: "1981-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS SOBRE CREDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-22"
 ementa: "BAIXA NORMAS SOBRE CREDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 720
 

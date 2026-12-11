@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3149"
+id: "bcb:resolucao:3149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3149"
 titulo: "Resolução Nº 3.149"
-data_publicacao: "2003-11-28"
+data: "2003-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de crédito para a comercialização de trigo ao amparo da Linha Especial de Crédito (LEC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-28"
 ementa: "Dispõe sobre concessão de crédito para a comercialização de trigo ao amparo da Linha Especial de Crédito (LEC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.149
 

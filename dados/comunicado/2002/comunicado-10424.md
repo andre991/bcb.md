@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10424"
+id: "bcb:comunicado:10424"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10424"
 titulo: "COMUNICADO N. 010424"
-data_publicacao: "2002-11-20"
+data: "2002-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 21 de novembro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10424"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-20"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 21 de novembro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10424"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010424
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18795"
+id: "bcb:comunicado:18795"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18795"
 titulo: "COMUNICADO N. 018795"
-data_publicacao: "2009-08-11"
+data: "2009-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Supra Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18795"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-11"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Supra Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18795"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018795
 

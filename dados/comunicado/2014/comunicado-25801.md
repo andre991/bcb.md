@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25801"
+id: "bcb:comunicado:25801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25801"
 titulo: "Comunicado Nº 25.801"
-data_publicacao: "2014-05-08"
+data: "2014-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados do Vale do Rio Pardo - Sicredi Vale do Rio Pardo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados do Vale do Rio Pardo - Sicredi Vale do Rio Pardo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.801
 

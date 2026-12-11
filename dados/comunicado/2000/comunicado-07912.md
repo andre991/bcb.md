@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7912"
+id: "bcb:comunicado:7912"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7912"
 titulo: "COMUNICADO N. 007912"
-data_publicacao: "2000-10-11"
+data: "2000-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores determinacao de autoridade judiciaria referente a empresa Geraes Administradora de Consorcios Ltda. Em Falencia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7912"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-11"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores determinacao de autoridade judiciaria referente a empresa Geraes Administradora de Consorcios Ltda. Em Falencia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7912"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007912
 

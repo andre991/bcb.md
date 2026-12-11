@@ -1,15 +1,20 @@
 ---
-id: "circular-1790"
+id: "bcb:circular:1790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1790"
 titulo: "Circular Nº 1.790"
-data_publicacao: "1990-08-02"
+data: "1990-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS COMPLEMENTARES PARA O CONTINGENCIAMENTO DAS OPERAÇÕES DE CRÉDITO AO CONSUMIDOR E DE CRÉDITO PESSOAL, INCLUSIVE SOB A FORMA DE CRÉDITO ROTATIVO, PRATICADAS COM PESSOAS FÍSICAS, PREVISTO NA RESOLUÇÃO Nº 1.715, DE 29.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-02"
 ementa: "ESTABELECE NORMAS COMPLEMENTARES PARA O CONTINGENCIAMENTO DAS OPERAÇÕES DE CRÉDITO AO CONSUMIDOR E DE CRÉDITO PESSOAL, INCLUSIVE SOB A FORMA DE CRÉDITO ROTATIVO, PRATICADAS COM PESSOAS FÍSICAS, PREVISTO NA RESOLUÇÃO Nº 1.715, DE 29.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.790
 

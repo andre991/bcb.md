@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19211"
+id: "bcb:comunicado:19211"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19211"
 titulo: "COMUNICADO N. 019211"
-data_publicacao: "2009-12-23"
+data: "2009-12-23"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19211"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-23"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19211"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019211
 

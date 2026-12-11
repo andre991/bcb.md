@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26675"
+id: "bcb:comunicado:26675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26675"
 titulo: "Comunicado Nº 26.675"
-data_publicacao: "2014-10-29"
+data: "2014-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Intrader Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-29"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Intrader Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.675
 

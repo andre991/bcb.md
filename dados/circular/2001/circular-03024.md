@@ -1,15 +1,20 @@
 ---
-id: "circular-3024"
+id: "bcb:circular:3024"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3024"
 titulo: "Circular Nº 3.024"
-data_publicacao: "2001-01-18"
+data: "2001-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a constituição de grupos de consórcio referenciados em serviços turísticos internacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3024"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-18"
 ementa: "Autoriza a constituição de grupos de consórcio referenciados em serviços turísticos internacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3024"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.024
 

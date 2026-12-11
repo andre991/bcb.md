@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7426"
+id: "bcb:comunicado:7426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7426"
 titulo: "COMUNICADO N. 007426"
-data_publicacao: "2000-04-05"
+data: "2000-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no HSBC Bank Brasil S.A. - Banco Multiplo"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-05"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no HSBC Bank Brasil S.A. - Banco Multiplo"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007426
 

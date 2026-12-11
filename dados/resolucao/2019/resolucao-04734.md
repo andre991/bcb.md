@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4734"
+id: "bcb:resolucao:4734"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4734"
 titulo: "Resolução N° 4.734"
-data_publicacao: "2019-06-27"
+data: "2019-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições e procedimentos para a realização de operações de desconto de recebíveis de arranjo de pagamento integrante do Sistema de Pagamentos Brasileiro baseado em conta pós-paga e de depósito à vista e de operações de crédito garantidas por esses recebíveis, por parte das instituições financeiras; e altera o art. 2º da Resolução nº 4.593, de 28 de agosto de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4734"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-27"
 ementa: "Estabelece condições e procedimentos para a realização de operações de desconto de recebíveis de arranjo de pagamento integrante do Sistema de Pagamentos Brasileiro baseado em conta pós-paga e de depósito à vista e de operações de crédito garantidas por esses recebíveis, por parte das instituições financeiras; e altera o art. 2º da Resolução nº 4.593, de 28 de agosto de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4734"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.734
 

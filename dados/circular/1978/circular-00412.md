@@ -1,15 +1,20 @@
 ---
-id: "circular-412"
+id: "bcb:circular:412"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "412"
 titulo: "Circular Nº 412"
-data_publicacao: "1978-12-29"
+data: "1978-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO CONTABIL DAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO (COFIN) - MINUTA DE CIRCULAR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=412"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-12-29"
 ementa: "PLANO CONTABIL DAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO (COFIN) - MINUTA DE CIRCULAR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=412"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 412
 

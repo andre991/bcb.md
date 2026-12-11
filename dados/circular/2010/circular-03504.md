@@ -1,15 +1,20 @@
 ---
-id: "circular-3504"
+id: "bcb:circular:3504"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3504"
 titulo: "Circular Nº 3.504"
-data_publicacao: "2010-08-06"
+data: "2010-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a designação de diretor responsável pelo fornecimento de informações por instituições financeiras e pelas demais autorizadas a funcionar pelo Banco Central do Brasil e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3504"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-06"
 ementa: "Dispõe sobre a designação de diretor responsável pelo fornecimento de informações por instituições financeiras e pelas demais autorizadas a funcionar pelo Banco Central do Brasil e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3504"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.504
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2029"
+id: "bcb:circular:2029"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2029"
 titulo: "Circular Nº 2.029"
-data_publicacao: "1991-09-04"
+data: "1991-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo de implantação dos \"bloquetos de cobrança\" - modelos \"A\", \"B\" E \"C\", estabelecido pela Circular nº 1.994, de 25.07.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2029"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-04"
 ementa: "Altera o prazo de implantação dos \"bloquetos de cobrança\" - modelos \"A\", \"B\" E \"C\", estabelecido pela Circular nº 1.994, de 25.07.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2029"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.029
 

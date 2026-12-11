@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2657"
+id: "bcb:resolucao:2657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2657"
 titulo: "Resolução Nº 2.657"
-data_publicacao: "1999-10-06"
+data: "1999-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre créditos de custeio da safra 1999/2000, destinado aos beneficiários enquadrados no Grupo \"A\" do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-06"
 ementa: "Dispõe sobre créditos de custeio da safra 1999/2000, destinado aos beneficiários enquadrados no Grupo \"A\" do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.657
 

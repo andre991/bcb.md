@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2235"
+id: "bcb:resolucao:2235"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2235"
 titulo: "Resolução Nº 2.235"
-data_publicacao: "1996-01-31"
+data: "1996-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Estende às parcelas de principal e juros vencidas até 31.12.90, relativas à dívida do setor privado, a autorização para remessa concedida pela Resolução nº 1.838, de 26.06.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2235"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-31"
 ementa: "Estende às parcelas de principal e juros vencidas até 31.12.90, relativas à dívida do setor privado, a autorização para remessa concedida pela Resolução nº 1.838, de 26.06.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2235"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.235
 

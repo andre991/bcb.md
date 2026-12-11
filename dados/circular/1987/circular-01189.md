@@ -1,15 +1,20 @@
 ---
-id: "circular-1189"
+id: "bcb:circular:1189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1189"
 titulo: "Circular Nº 1.189"
-data_publicacao: "1987-06-15"
+data: "1987-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "DECRETO-LEI 2335, DE 12/06/87 - APLICACAO DO FATOR DE DEFLACAO EM OPERACOES ATIVAS E PASSIVAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-15"
 ementa: "DECRETO-LEI 2335, DE 12/06/87 - APLICACAO DO FATOR DE DEFLACAO EM OPERACOES ATIVAS E PASSIVAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.189
 

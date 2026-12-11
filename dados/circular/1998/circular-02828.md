@@ -1,15 +1,20 @@
 ---
-id: "circular-2828"
+id: "bcb:circular:2828"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2828"
 titulo: "Circular Nº 2.828"
-data_publicacao: "1998-07-16"
+data: "1998-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece que as operações de crédito cursadas ao amparo da Circular nº 2.677, de 10.04.96, devem obedecer os critérios fixados pela Resolução nº 2.515, de 29.06.98."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2828"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-16"
 ementa: "Estabelece que as operações de crédito cursadas ao amparo da Circular nº 2.677, de 10.04.96, devem obedecer os critérios fixados pela Resolução nº 2.515, de 29.06.98."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2828"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.828
 

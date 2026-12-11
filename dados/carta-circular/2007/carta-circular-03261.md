@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3261"
+id: "bcb:carta-circular:3261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3261"
 titulo: "Carta Circular Nº 3.261"
-data_publicacao: "2007-01-04"
+data: "2007-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para o registro de contratações de operações de crédito no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-01-04"
 ementa: "Divulga instruções para o registro de contratações de operações de crédito no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.261
 

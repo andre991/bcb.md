@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2377"
+id: "bcb:resolucao:2377"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2377"
 titulo: "Resolução Nº 2.377"
-data_publicacao: "1997-04-24"
+data: "1997-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a exigibilidade de aplicações em crédito rural (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2377"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-24"
 ementa: "Dispõe sobre a exigibilidade de aplicações em crédito rural (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2377"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.377
 

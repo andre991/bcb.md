@@ -1,15 +1,20 @@
 ---
-id: "circular-2291"
+id: "bcb:circular:2291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2291"
 titulo: "Circular Nº 2.291"
-data_publicacao: "1993-03-19"
+data: "1993-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA AS NORMAS DO MANUAL DE CRÉDITO RURAL (MCR) - CAPÍTULO 4, SEÇÃO 1."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-19"
 ementa: "ATUALIZA AS NORMAS DO MANUAL DE CRÉDITO RURAL (MCR) - CAPÍTULO 4, SEÇÃO 1."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.291
 

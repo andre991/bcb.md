@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29644"
+id: "bcb:comunicado:29644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29644"
 titulo: "Comunicado N° 29.644"
-data_publicacao: "2016-06-27"
+data: "2016-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 24 de junho de 2016"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-27"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 24 de junho de 2016"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.644
 

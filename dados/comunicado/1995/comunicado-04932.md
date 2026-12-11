@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4932"
+id: "bcb:comunicado:4932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4932"
 titulo: "COMUNICADO N. 004932"
-data_publicacao: "1995-12-20"
+data: "1995-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem obser- vados no dia 29.12.95 relativamente as operacoes de cambio e respectivos re- gistros no SISBACEN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-20"
 ementa: "Define os procedimentos a serem obser- vados no dia 29.12.95 relativamente as operacoes de cambio e respectivos re- gistros no SISBACEN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004932
 

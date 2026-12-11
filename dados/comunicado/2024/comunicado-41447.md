@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41447"
+id: "bcb:comunicado:41447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41447"
 titulo: "Comunicado N° 41.447"
-data_publicacao: "2024-04-03"
+data: "2024-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir o controle de Sociedade de Crédito Direto"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-03"
 ementa: "Divulga nome de pessoas com interesse em assumir o controle de Sociedade de Crédito Direto"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.447
 

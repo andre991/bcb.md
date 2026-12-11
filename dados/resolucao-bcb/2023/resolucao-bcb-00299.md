@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-299"
+id: "bcb:resolucao-bcb:299"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "299"
 titulo: "Resolução BCB N° 299"
-data_publicacao: "2023-03-14"
+data: "2023-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Constitui o Comitê de Administração (Coad) do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=299"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-14"
 ementa: "Constitui o Comitê de Administração (Coad) do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=299"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 299
 

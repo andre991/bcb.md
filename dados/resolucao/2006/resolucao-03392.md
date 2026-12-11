@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3392"
+id: "bcb:resolucao:3392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3392"
 titulo: "Resolução Nº 3.392"
-data_publicacao: "2006-08-18"
+data: "2006-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre cobertura de perdas pelo Programa de Garantia da Atividade Agropecuária (Proagro), exclusivamente na safra 2004/2005, na forma do art. 12 da Lei 11.322, de 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-18"
 ementa: "Dispõe sobre cobertura de perdas pelo Programa de Garantia da Atividade Agropecuária (Proagro), exclusivamente na safra 2004/2005, na forma do art. 12 da Lei 11.322, de 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.392
 

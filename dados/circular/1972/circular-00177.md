@@ -1,15 +1,20 @@
 ---
-id: "circular-177"
+id: "bcb:circular:177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "177"
 titulo: "Circular Nº 177"
-data_publicacao: "1972-04-07"
+data: "1972-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "INSTALACAO DE POSTOS DE CAMBIO MANUAL EM ORGANIZACOESHOTELEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-04-07"
 ementa: "INSTALACAO DE POSTOS DE CAMBIO MANUAL EM ORGANIZACOESHOTELEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 177
 

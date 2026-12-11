@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21881"
+id: "bcb:comunicado:21881"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21881"
 titulo: "COMUNICADO N. 021881"
-data_publicacao: "2012-01-10"
+data: "2012-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações nas instruções de preenchimento e nos esquemas de validação do Demonstrativo de Risco de Mercado (DRM), de que trata a Circular nº 3.568, de 21 de dezembro de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21881"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-10"
 ementa: "Comunica alterações nas instruções de preenchimento e nos esquemas de validação do Demonstrativo de Risco de Mercado (DRM), de que trata a Circular nº 3.568, de 21 de dezembro de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21881"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021881
 

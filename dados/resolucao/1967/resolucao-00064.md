@@ -1,15 +1,20 @@
 ---
-id: "resolucao-64"
+id: "bcb:resolucao:64"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "64"
 titulo: "Resolução Nº 64"
-data_publicacao: "1967-08-23"
+data: "1967-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "INCLUSAO DO BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO ENTRE OS BANCOS REFERIDOS NO ITEM I DA RESOLUCAO 63, DE 21/08/67, NAS OPERACOES DE REPASSE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=64"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-08-23"
 ementa: "INCLUSAO DO BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO ENTRE OS BANCOS REFERIDOS NO ITEM I DA RESOLUCAO 63, DE 21/08/67, NAS OPERACOES DE REPASSE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=64"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 64
 

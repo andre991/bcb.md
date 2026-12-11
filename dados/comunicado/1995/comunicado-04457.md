@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4457"
+id: "bcb:comunicado:4457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4457"
 titulo: "COMUNICADO N. 004457"
-data_publicacao: "1995-02-20"
+data: "1995-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 17 de fevereiro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-20"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 17 de fevereiro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004457
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33738"
+id: "bcb:comunicado:33738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33738"
 titulo: "Comunicado N° 33.738"
-data_publicacao: "2019-06-18"
+data: "2019-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Global Exchange do Brasil Sociedade Corretora de Câmbio LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Global Exchange do Brasil Sociedade Corretora de Câmbio LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.738
 

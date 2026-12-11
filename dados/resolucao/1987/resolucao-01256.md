@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1256"
+id: "bcb:resolucao:1256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1256"
 titulo: "Resolução Nº 1.256"
-data_publicacao: "1987-01-28"
+data: "1987-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES SEGURADORAS - APLICACOES DOS RECURSOS GARANTIDORES DAS RESERVAS TECNICAS. PROPOSTA DE ALTERACAO E CONSOLIDACAO DAS NORMAS EM VIGOR. REVOGACAO DAS RESOLUCOES 338, DE 13/08/75, 687, DE 18/03/81 E 1024, DE 05/06/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-28"
 ementa: "SOCIEDADES SEGURADORAS - APLICACOES DOS RECURSOS GARANTIDORES DAS RESERVAS TECNICAS. PROPOSTA DE ALTERACAO E CONSOLIDACAO DAS NORMAS EM VIGOR. REVOGACAO DAS RESOLUCOES 338, DE 13/08/75, 687, DE 18/03/81 E 1024, DE 05/06/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.256
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2132"
+id: "bcb:circular:2132"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2132"
 titulo: "Circular Nº 2.132"
-data_publicacao: "1992-02-06"
+data: "1992-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações diárias ao Banco Central do Brasil pelas instituições financeiras integrantes do Sistema Financeiro Nacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2132"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-06"
 ementa: "Dispõe sobre a remessa de informações diárias ao Banco Central do Brasil pelas instituições financeiras integrantes do Sistema Financeiro Nacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2132"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.132
 

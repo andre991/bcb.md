@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30812"
+id: "bcb:comunicado:30812"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30812"
 titulo: "Comunicado N° 30.812"
-data_publicacao: "2017-05-31"
+data: "2017-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 1º de junho de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30812"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-31"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 1º de junho de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30812"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.812
 

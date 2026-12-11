@@ -1,15 +1,20 @@
 ---
-id: "circular-2369"
+id: "bcb:circular:2369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2369"
 titulo: "Circular Nº 2.369"
-data_publicacao: "1993-09-29"
+data: "1993-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Admite a utilização de recursos das contas de Depósitos Especiais Remunerados para lastrear operações de custeio que especifica, altera condição de remuneração do recolhimento compulsório sobre esses Depósitos, bem como consolida a regulamentação respectiva."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-29"
 ementa: "Admite a utilização de recursos das contas de Depósitos Especiais Remunerados para lastrear operações de custeio que especifica, altera condição de remuneração do recolhimento compulsório sobre esses Depósitos, bem como consolida a regulamentação respectiva."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.369
 

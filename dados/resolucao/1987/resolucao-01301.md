@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1301"
+id: "bcb:resolucao:1301"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1301"
 titulo: "Resolução Nº 1.301"
-data_publicacao: "1987-04-06"
+data: "1987-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "APROVA O NOVO REGULAMENTO DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), QUE SUBSTITUI O CAPITULO 4 DO TITULO 4 DO MNI, INSTITUIDO PELA RES CMN 816/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1301"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-04-06"
 ementa: "APROVA O NOVO REGULAMENTO DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), QUE SUBSTITUI O CAPITULO 4 DO TITULO 4 DO MNI, INSTITUIDO PELA RES CMN 816/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1301"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.301
 

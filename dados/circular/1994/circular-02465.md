@@ -1,15 +1,20 @@
 ---
-id: "circular-2465"
+id: "bcb:circular:2465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2465"
 titulo: "Circular Nº 2.465"
-data_publicacao: "1994-08-18"
+data: "1994-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a possibilidade de as instituições financeiras anteciparem o horário de atendimento ao público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-18"
 ementa: "Dispõe sobre a possibilidade de as instituições financeiras anteciparem o horário de atendimento ao público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.465
 

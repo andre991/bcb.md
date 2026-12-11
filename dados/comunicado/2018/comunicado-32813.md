@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32813"
+id: "bcb:comunicado:32813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32813"
 titulo: "Comunicado N° 32.813"
-data_publicacao: "2018-11-27"
+data: "2018-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga horários a serem observados, em 24 e 31 de dezembro de 2018, no âmbito da liquidação financeira da Centralizadora da Compensação de Cheques - Compe."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-27"
 ementa: "Divulga horários a serem observados, em 24 e 31 de dezembro de 2018, no âmbito da liquidação financeira da Centralizadora da Compensação de Cheques - Compe."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.813
 

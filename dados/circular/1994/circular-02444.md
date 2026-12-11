@@ -1,15 +1,20 @@
 ---
-id: "circular-2444"
+id: "bcb:circular:2444"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2444"
 titulo: "Circular Nº 2.444"
-data_publicacao: "1994-07-06"
+data: "1994-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a devolução, no Serviço de Compensação de Cheques e Outros Papéis (SCCOP), de cheques de valor superior a R$100,00 (cem reais), sem a identificação do beneficiário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2444"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-06"
 ementa: "Regulamenta a devolução, no Serviço de Compensação de Cheques e Outros Papéis (SCCOP), de cheques de valor superior a R$100,00 (cem reais), sem a identificação do beneficiário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2444"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.444
 

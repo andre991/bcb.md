@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-910"
+id: "bcb:ato-do-presidente:910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "910"
 titulo: "ATO-PRESI N. 000910"
-data_publicacao: "2000-12-06"
+data: "2000-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar PIO ANTONIO NOGUEIRA das funcoes de liquidante da SEQUEVEL ADMINISTRADORA DE CONSORCIOS S/C LTDA. - Em Liquidacao Extrajudicial - (CNPJ 77.107.100/0001-46), com sede em Aracatuba (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-06"
 ementa: "I - dispensar PIO ANTONIO NOGUEIRA das funcoes de liquidante da SEQUEVEL ADMINISTRADORA DE CONSORCIOS S/C LTDA. - Em Liquidacao Extrajudicial - (CNPJ 77.107.100/0001-46), com sede em Aracatuba (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000910
 

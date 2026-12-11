@@ -1,15 +1,20 @@
 ---
-id: "circular-2378"
+id: "bcb:circular:2378"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2378"
 titulo: "Circular Nº 2.378"
-data_publicacao: "1993-11-11"
+data: "1993-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para o pagamento de encargos sobre obrigações externas de médio e longo prazos, de responsabilidade do Setor Público, objeto de conversão em dólares dos Estados Unidos"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2378"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-11"
 ementa: "Estabelece procedimentos para o pagamento de encargos sobre obrigações externas de médio e longo prazos, de responsabilidade do Setor Público, objeto de conversão em dólares dos Estados Unidos"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2378"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.378
 

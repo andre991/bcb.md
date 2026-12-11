@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4771"
+id: "bcb:resolucao:4771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4771"
 titulo: "Resolução N° 4.771"
-data_publicacao: "2019-12-19"
+data: "2019-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos para autorização e cancelamento de autorização de débitos em conta de depósitos e em conta-salário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-19"
 ementa: "Dispõe sobre procedimentos para autorização e cancelamento de autorização de débitos em conta de depósitos e em conta-salário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.771
 

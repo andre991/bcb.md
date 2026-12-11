@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8320"
+id: "bcb:comunicado:8320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8320"
 titulo: "COMUNICADO N. 008320"
-data_publicacao: "2001-03-29"
+data: "2001-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Volkswagen Leasing S.A. _ Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-29"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Volkswagen Leasing S.A. _ Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008320
 

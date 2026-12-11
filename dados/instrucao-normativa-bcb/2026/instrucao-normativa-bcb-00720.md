@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-720"
+id: "bcb:instrucao-normativa-bcb:720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "720"
 titulo: "Instrução Normativa BCB N° 720"
-data_publicacao: "2026-04-02"
+data: "2026-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 5.0 do Manual de Segurança do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-02"
 ementa: "Divulga a versão 5.0 do Manual de Segurança do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 720
 

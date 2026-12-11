@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28645"
+id: "bcb:comunicado:28645"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28645"
 titulo: "Comunicado N° 28.645"
-data_publicacao: "2015-10-22"
+data: "2015-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28645"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-22"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28645"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.645
 

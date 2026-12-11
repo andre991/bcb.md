@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23510"
+id: "bcb:comunicado:23510"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23510"
 titulo: "Comunicado Nº 23.510"
-data_publicacao: "2013-02-21"
+data: "2013-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Hencorp Commcor Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23510"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-21"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Hencorp Commcor Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23510"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.510
 

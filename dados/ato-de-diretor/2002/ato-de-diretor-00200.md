@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-200"
+id: "bcb:ato-de-diretor:200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "200"
 titulo: "ATO-DE-DIRETOR N. 000200"
-data_publicacao: "2002-06-14"
+data: "2002-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUÉRITO na empresa AUTOPOUP ADMINISTRAÇÃO E PARTICIPAÇÕES S/C LTDA. - Em liquidação extrajudicial - (CNPJ 52.170.966/0001-70), com sede em São Paulo (SP), COMISSÃO composta por ROBERTO FLAVIO ALVES CORDEIRO (matrícula 8.651.728-7), na função de Presidente, DILSON CARVALHO DA CUNHA FILHO (matrícula 2.429.104- 8), na função de Relator, e ARTHUR COX VILLELA (matrícula 1.362.840- 2), como Secretário, todos funcionários do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-14"
 ementa: "nomear, para proceder a INQUÉRITO na empresa AUTOPOUP ADMINISTRAÇÃO E PARTICIPAÇÕES S/C LTDA. - Em liquidação extrajudicial - (CNPJ 52.170.966/0001-70), com sede em São Paulo (SP), COMISSÃO composta por ROBERTO FLAVIO ALVES CORDEIRO (matrícula 8.651.728-7), na função de Presidente, DILSON CARVALHO DA CUNHA FILHO (matrícula 2.429.104- 8), na função de Relator, e ARTHUR COX VILLELA (matrícula 1.362.840- 2), como Secretário, todos funcionários do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000200
 

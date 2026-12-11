@@ -1,15 +1,20 @@
 ---
-id: "circular-2030"
+id: "bcb:circular:2030"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2030"
 titulo: "Circular Nº 2.030"
-data_publicacao: "1991-09-04"
+data: "1991-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A TRANSFERENCIA DE TITULARIDADE DE CRUZADOS NOVOS - LEI 8218, DE 29/08/91 - ADMITE A UTILIZACAO DE CRUZADOS NOVOS PERTENCENTES A TERCEIROS, MEDIANTE TRANSFERENCIA DE TITULARIDADE ENTRE PESSOAS FISICAS E JURIDICAS - ALTERACAO DO PARAGRAFO 1, ARTIGO 1 DA CIRCULAR 2005, DE 08/08/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2030"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-04"
 ementa: "DISPOE SOBRE A TRANSFERENCIA DE TITULARIDADE DE CRUZADOS NOVOS - LEI 8218, DE 29/08/91 - ADMITE A UTILIZACAO DE CRUZADOS NOVOS PERTENCENTES A TERCEIROS, MEDIANTE TRANSFERENCIA DE TITULARIDADE ENTRE PESSOAS FISICAS E JURIDICAS - ALTERACAO DO PARAGRAFO 1, ARTIGO 1 DA CIRCULAR 2005, DE 08/08/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2030"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.030
 

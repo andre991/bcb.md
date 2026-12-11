@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-144"
+id: "bcb:resolucao-bcb:144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "144"
 titulo: "Resolução BCB N° 144"
-data_publicacao: "2021-09-24"
+data: "2021-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida e modifica a disciplina das operações de empréstimo por meio de Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros (LTEL-LFG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-24"
 ementa: "Consolida e modifica a disciplina das operações de empréstimo por meio de Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros (LTEL-LFG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 144
 

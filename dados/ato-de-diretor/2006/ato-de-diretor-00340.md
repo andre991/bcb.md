@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-340"
+id: "bcb:ato-de-diretor:340"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "340"
 titulo: "ATO-DE-DIRETOR N. 000340"
-data_publicacao: "2006-12-21"
+data: "2006-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na empresa CONSÓRCIO NACIONAL CIDADELA LTDA. - Em liquidação extrajudicial (CNPJ 82.282.401/0001-46), com sede em Curitiba (PR), COMISSÃO composta por RAIMUNDO NONATO ALMEIDA FILHO (Matrícula 8.393.928-8) na função de Presidente, RONALDO SERGIO GONÇALVES (Matrícula 8.770.092-1) na função de Relator e RICARDO LUIS CARLSON (Matrícula 8.604.914-3), na função de Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=340"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-21"
 ementa: "I - designar, para proceder a INQUÉRITO na empresa CONSÓRCIO NACIONAL CIDADELA LTDA. - Em liquidação extrajudicial (CNPJ 82.282.401/0001-46), com sede em Curitiba (PR), COMISSÃO composta por RAIMUNDO NONATO ALMEIDA FILHO (Matrícula 8.393.928-8) na função de Presidente, RONALDO SERGIO GONÇALVES (Matrícula 8.770.092-1) na função de Relator e RICARDO LUIS CARLSON (Matrícula 8.604.914-3), na função de Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=340"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000340
 

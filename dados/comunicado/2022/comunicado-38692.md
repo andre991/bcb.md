@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38692"
+id: "bcb:comunicado:38692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38692"
 titulo: "Comunicado N° 38.692"
-data_publicacao: "2022-05-24"
+data: "2022-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/07/2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-05-24"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/07/2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.692
 

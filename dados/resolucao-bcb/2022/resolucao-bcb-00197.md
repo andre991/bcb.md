@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-197"
+id: "bcb:resolucao-bcb:197"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "197"
 titulo: "Resolução BCB N° 197"
-data_publicacao: "2022-03-11"
+data: "2022-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Classifica o conglomerado prudencial integrado por ao menos uma instituição que realize serviço de pagamento e estabelece a segmentação para os conglomerados prudenciais classificados como Tipo 3 para fins de aplicação proporcional da regulação prudencial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=197"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-11"
 ementa: "Classifica o conglomerado prudencial integrado por ao menos uma instituição que realize serviço de pagamento e estabelece a segmentação para os conglomerados prudenciais classificados como Tipo 3 para fins de aplicação proporcional da regulação prudencial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=197"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 197
 

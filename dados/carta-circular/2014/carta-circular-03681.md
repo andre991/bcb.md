@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3681"
+id: "bcb:carta-circular:3681"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3681"
 titulo: "Carta Circular Nº 3.681"
-data_publicacao: "2014-11-24"
+data: "2014-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para a remessa das informações de que trata o art. 1º da Circular nº 3.726, de 6 de novembro de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3681"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-24"
 ementa: "Dispõe sobre os procedimentos para a remessa das informações de que trata o art. 1º da Circular nº 3.726, de 6 de novembro de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3681"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.681
 

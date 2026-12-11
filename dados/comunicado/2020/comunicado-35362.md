@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35362"
+id: "bcb:comunicado:35362"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35362"
 titulo: "Comunicado N° 35.362"
-data_publicacao: "2020-03-18"
+data: "2020-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35362"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-18"
 ementa: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35362"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.362
 

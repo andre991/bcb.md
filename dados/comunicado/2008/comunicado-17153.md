@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17153"
+id: "bcb:comunicado:17153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17153"
 titulo: "COMUNICADO N. 017153"
-data_publicacao: "2008-07-23"
+data: "2008-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-23"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017153
 

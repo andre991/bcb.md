@@ -1,15 +1,20 @@
 ---
-id: "circular-589"
+id: "bcb:circular:589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "589"
 titulo: "Circular Nº 589"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS DOS BANCOS COMERCIAIS - DIFERENCIACAO DE TAXA EM FUNCAO DO PORTE DO BANCO - CLASSIFICACAO DOS BANCOS POR PORTE EM GRANDES, MEDIOS E PEQUENOS - ALTERACOES NA SISTEMATICA DE RECOLHIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "DEPOSITOS COMPULSORIOS DOS BANCOS COMERCIAIS - DIFERENCIACAO DE TAXA EM FUNCAO DO PORTE DO BANCO - CLASSIFICACAO DOS BANCOS POR PORTE EM GRANDES, MEDIOS E PEQUENOS - ALTERACOES NA SISTEMATICA DE RECOLHIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 589
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3430"
+id: "bcb:resolucao:3430"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3430"
 titulo: "Resolução Nº 3.430"
-data_publicacao: "2006-12-26"
+data: "2006-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DE CRÉDITO AO SETOR PÚBLICO - Inclui o art. 9°-H na Resolução nº 2.827, de 30 de março de 2001 - Estabelecimento de Linha de Financiamento do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), para a Modernização da Administração das Receitas e da Gestão Fiscal, Financeira e Patrimonial das Administrações Estaduais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3430"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-26"
 ementa: "CONTINGENCIAMENTO DE CRÉDITO AO SETOR PÚBLICO - Inclui o art. 9°-H na Resolução nº 2.827, de 30 de março de 2001 - Estabelecimento de Linha de Financiamento do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), para a Modernização da Administração das Receitas e da Gestão Fiscal, Financeira e Patrimonial das Administrações Estaduais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3430"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.430
 

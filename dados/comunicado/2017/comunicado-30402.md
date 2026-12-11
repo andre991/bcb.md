@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30402"
+id: "bcb:comunicado:30402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30402"
 titulo: "Comunicado N° 30.402"
-data_publicacao: "2017-02-03"
+data: "2017-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito Orientado aos Rodoviários do Estado de Alagoas - COOCREAL."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito Orientado aos Rodoviários do Estado de Alagoas - COOCREAL."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.402
 

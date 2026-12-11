@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1860"
+id: "bcb:resolucao:1860"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1860"
 titulo: "Resolução Nº 1.860"
-data_publicacao: "1991-08-28"
+data: "1991-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A APLICAÇÃO DE RECURSOS DAS ENTIDADES DE PREVIDÊNCIA PRIVADA, SOCIEDADES SEGURADORAS E SOCIEDADES DE CAPITALIZAÇÃO EM LETRAS HIPOTECÁRIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1860"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-28"
 ementa: "DISPÕE SOBRE A APLICAÇÃO DE RECURSOS DAS ENTIDADES DE PREVIDÊNCIA PRIVADA, SOCIEDADES SEGURADORAS E SOCIEDADES DE CAPITALIZAÇÃO EM LETRAS HIPOTECÁRIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1860"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.860
 

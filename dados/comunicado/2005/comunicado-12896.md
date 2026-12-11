@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12896"
+id: "bcb:comunicado:12896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12896"
 titulo: "COMUNICADO N. 012896"
-data_publicacao: "2005-01-19"
+data: "2005-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de janeiro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-19"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de janeiro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012896
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5096"
+id: "bcb:resolucao-cmn:5096"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5096"
 titulo: "Resolução CMN N° 5.096"
-data_publicacao: "2023-08-24"
+data: "2023-08-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera o limite global anual para contratação de operações de crédito com os órgãos e entidades do setor público em 2023, a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5096"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-24"
 ementa: "Altera o limite global anual para contratação de operações de crédito com os órgãos e entidades do setor público em 2023, a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5096"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.096
 

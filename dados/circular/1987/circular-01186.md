@@ -1,15 +1,20 @@
 ---
-id: "circular-1186"
+id: "bcb:circular:1186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1186"
 titulo: "Circular Nº 1.186"
-data_publicacao: "1987-06-11"
+data: "1987-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS EM MOEDAS ESTRANGEIRAS - RESOLUCAO 1209, DE 30/10/86 - LUCROS, DIVIDENDOS, RETORNOS E GANHOS DE CAPITAL - PROPOE COMO ALTERNATIVA, O ACOLHIMENTO EM DEPOSITO SOB A RESOLUCAO 1209, DE 30/10/86, DE VALORES JA DISPONIVEIS PARA REMESSA AO EXTERIOR A TITULO DE LUCROS, DIVIDENDOS E RETORNOS DE CAPITAL, INDEPENDENTEMENTE DE VALOR, E DE GANHOS DE CAPITAL INFERIORES A US$10 MILHOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-11"
 ementa: "DEPOSITOS EM MOEDAS ESTRANGEIRAS - RESOLUCAO 1209, DE 30/10/86 - LUCROS, DIVIDENDOS, RETORNOS E GANHOS DE CAPITAL - PROPOE COMO ALTERNATIVA, O ACOLHIMENTO EM DEPOSITO SOB A RESOLUCAO 1209, DE 30/10/86, DE VALORES JA DISPONIVEIS PARA REMESSA AO EXTERIOR A TITULO DE LUCROS, DIVIDENDOS E RETORNOS DE CAPITAL, INDEPENDENTEMENTE DE VALOR, E DE GANHOS DE CAPITAL INFERIORES A US$10 MILHOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.186
 

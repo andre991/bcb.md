@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33683"
+id: "bcb:comunicado:33683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33683"
 titulo: "Comunicado N° 33.683"
-data_publicacao: "2019-06-06"
+data: "2019-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos e prazos para a versão 4.14, ordinária, do Catálogo de Serviços do SFN"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-06"
 ementa: "Comunica procedimentos e prazos para a versão 4.14, ordinária, do Catálogo de Serviços do SFN"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.683
 

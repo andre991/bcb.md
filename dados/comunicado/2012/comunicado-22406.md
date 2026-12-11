@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22406"
+id: "bcb:comunicado:22406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22406"
 titulo: "Comunicado Nº 22.406"
-data_publicacao: "2012-05-04"
+data: "2012-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores do Norte de Minas Ltda. - Sicoob Credinosso."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores do Norte de Minas Ltda. - Sicoob Credinosso."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.406
 

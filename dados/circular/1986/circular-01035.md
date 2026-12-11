@@ -1,15 +1,20 @@
 ---
-id: "circular-1035"
+id: "bcb:circular:1035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1035"
 titulo: "Circular Nº 1.035"
-data_publicacao: "1986-05-22"
+data: "1986-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o programa de irrigação do nordeste (Proine), que passa a constituir o capítulo 27 do MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-22"
 ementa: "Institui o programa de irrigação do nordeste (Proine), que passa a constituir o capítulo 27 do MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.035
 

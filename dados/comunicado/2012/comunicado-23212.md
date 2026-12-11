@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23212"
+id: "bcb:comunicado:23212"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23212"
 titulo: "Comunicado Nº 23.212"
-data_publicacao: "2012-12-06"
+data: "2012-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco CSF S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23212"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-06"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco CSF S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23212"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.212
 

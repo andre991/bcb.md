@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3104"
+id: "bcb:resolucao:3104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3104"
 titulo: "Resolução Nº 3.104"
-data_publicacao: "2003-06-25"
+data: "2003-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a abertura de contas especiais de depósitos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-25"
 ementa: "Dispõe sobre a abertura de contas especiais de depósitos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.104
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17392"
+id: "bcb:comunicado:17392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17392"
 titulo: "COMUNICADO N. 017392"
-data_publicacao: "2008-09-16"
+data: "2008-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 13, 14 e 15 de setembro de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-16"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 13, 14 e 15 de setembro de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017392
 

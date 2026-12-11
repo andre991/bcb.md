@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4773"
+id: "bcb:comunicado:4773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4773"
 titulo: "COMUNICADO N. 004773"
-data_publicacao: "1995-09-14"
+data: "1995-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 13 de setembro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-14"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 13 de setembro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004773
 

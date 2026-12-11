@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7489"
+id: "bcb:comunicado:7489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7489"
 titulo: "COMUNICADO N. 007489"
-data_publicacao: "2000-05-04"
+data: "2000-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29 e 30 de abril, 01 e 02 de maio de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-04"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29 e 30 de abril, 01 e 02 de maio de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007489
 

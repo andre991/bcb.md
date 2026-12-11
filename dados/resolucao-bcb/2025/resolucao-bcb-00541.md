@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-541"
+id: "bcb:resolucao-bcb:541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "541"
 titulo: "Resolução BCB N° 541"
-data_publicacao: "2025-12-18"
+data: "2025-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 406, de 2 de agosto de 2024, que dispõe sobre o compartilhamento do serviço de iniciação de transação de pagamento sem o redirecionamento para outros ambientes ou sistemas eletrônicos, inclusive de outras instituições, no âmbito do Open Finance."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-18"
 ementa: "Altera a Resolução BCB nº 406, de 2 de agosto de 2024, que dispõe sobre o compartilhamento do serviço de iniciação de transação de pagamento sem o redirecionamento para outros ambientes ou sistemas eletrônicos, inclusive de outras instituições, no âmbito do Open Finance."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 541
 

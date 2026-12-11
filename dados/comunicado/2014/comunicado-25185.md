@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25185"
+id: "bcb:comunicado:25185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25185"
 titulo: "Comunicado Nº 25.185"
-data_publicacao: "2014-01-28"
+data: "2014-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento das moedas comemorativas de ouro, prata e cuproníquel, em alusão à Copa do Mundo da FIFA Brasil 2014TM."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-28"
 ementa: "Divulga o lançamento das moedas comemorativas de ouro, prata e cuproníquel, em alusão à Copa do Mundo da FIFA Brasil 2014TM."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.185
 

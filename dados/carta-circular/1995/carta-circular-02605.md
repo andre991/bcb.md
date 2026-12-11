@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2605"
+id: "bcb:carta-circular:2605"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2605"
 titulo: "Carta Circular Nº 2.605"
-data_publicacao: "1995-12-12"
+data: "1995-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre contratos de cessao de direitos creditorios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2605"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-12"
 ementa: "Esclarece sobre contratos de cessao de direitos creditorios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2605"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.605
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8216"
+id: "bcb:comunicado:8216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8216"
 titulo: "COMUNICADO N. 008216"
-data_publicacao: "2001-02-19"
+data: "2001-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica decisoes do Banco Central do Brasil, relativas a implementacao da Reestruturacao do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-19"
 ementa: "Comunica decisoes do Banco Central do Brasil, relativas a implementacao da Reestruturacao do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008216
 

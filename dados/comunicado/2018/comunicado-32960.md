@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32960"
+id: "bcb:comunicado:32960"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32960"
 titulo: "Comunicado N° 32.960"
-data_publicacao: "2018-12-28"
+data: "2018-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de Santa Catarina S/A - BADESC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32960"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de Santa Catarina S/A - BADESC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32960"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.960
 

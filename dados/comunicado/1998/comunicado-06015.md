@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6015"
+id: "bcb:comunicado:6015"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6015"
 titulo: "COMUNICADO N. 006015"
-data_publicacao: "1998-01-29"
+data: "1998-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito da OLIMPIA DISTRIBUIDO- RA DE TITULOS E VALORES MOBILIARIOS LTDA. e o levantamento da indisponi- b i lidade de bens do ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6015"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-29"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito da OLIMPIA DISTRIBUIDO- RA DE TITULOS E VALORES MOBILIARIOS LTDA. e o levantamento da indisponi- b i lidade de bens do ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6015"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006015
 

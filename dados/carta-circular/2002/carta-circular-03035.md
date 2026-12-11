@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3035"
+id: "bcb:carta-circular:3035"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3035"
 titulo: "Carta Circular Nº 3.035"
-data_publicacao: "2002-08-21"
+data: "2002-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento sobre Contrato de Câmbio e Classificação de Operações do Mercado de Câmbio de Taxas Livres."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3035"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-21"
 ementa: "Altera o Regulamento sobre Contrato de Câmbio e Classificação de Operações do Mercado de Câmbio de Taxas Livres."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3035"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.035
 

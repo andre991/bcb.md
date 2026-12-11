@@ -1,15 +1,20 @@
 ---
-id: "circular-1770"
+id: "bcb:circular:1770"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1770"
 titulo: "Circular Nº 1.770"
-data_publicacao: "1990-07-05"
+data: "1990-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITO A VISTA E SOB AVISO - ATRASO NA ENTREGA DE DEMONSTRATIVO - DEFINICAO DE PENALIDADE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1770"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-05"
 ementa: "RECOLHIMENTO COMPULSORIO E ENCAIXE OBRIGATORIO SOBRE DEPOSITO A VISTA E SOB AVISO - ATRASO NA ENTREGA DE DEMONSTRATIVO - DEFINICAO DE PENALIDADE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1770"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.770
 

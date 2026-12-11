@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26387"
+id: "bcb:comunicado:26387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26387"
 titulo: "Comunicado Nº 26.387"
-data_publicacao: "2014-09-02"
+data: "2014-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados do Planalto Central - Sicredi Planalto Central."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados do Planalto Central - Sicredi Planalto Central."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.387
 

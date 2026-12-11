@@ -1,15 +1,20 @@
 ---
-id: "circular-547"
+id: "bcb:circular:547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "547"
 titulo: "Circular Nº 547"
-data_publicacao: "1980-06-25"
+data: "1980-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "LIVROS IMPORTADOS - DIREITOS AUTORAIS - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - CIRCULAR 530 DE 08/05/80 - ISENCAO - MINUTA DE CIRCULAR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-06-25"
 ementa: "LIVROS IMPORTADOS - DIREITOS AUTORAIS - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - CIRCULAR 530 DE 08/05/80 - ISENCAO - MINUTA DE CIRCULAR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 547
 

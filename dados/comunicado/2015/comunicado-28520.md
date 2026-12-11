@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28520"
+id: "bcb:comunicado:28520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28520"
 titulo: "Comunicado N° 28.520"
-data_publicacao: "2015-09-24"
+data: "2015-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-24"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/10/2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.520
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2409"
+id: "bcb:circular:2409"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2409"
 titulo: "Circular Nº 2.409"
-data_publicacao: "1994-03-03"
+data: "1994-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Exige amparo documental para as transferências para o exterior em moeda nacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2409"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-03"
 ementa: "Exige amparo documental para as transferências para o exterior em moeda nacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2409"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.409
 

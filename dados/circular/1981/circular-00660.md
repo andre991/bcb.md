@@ -1,15 +1,20 @@
 ---
-id: "circular-660"
+id: "bcb:circular:660"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "660"
 titulo: "Circular Nº 660"
-data_publicacao: "1981-12-04"
+data: "1981-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "REPASSES NO PAIS DE RECURSOS EXTERNOS CAPTADOS SOB AS RESOLUCOES 63 E 64 - REDUZ PARA 3 MESES O PRAZO PARA O REPASSE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=660"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-04"
 ementa: "REPASSES NO PAIS DE RECURSOS EXTERNOS CAPTADOS SOB AS RESOLUCOES 63 E 64 - REDUZ PARA 3 MESES O PRAZO PARA O REPASSE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=660"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 660
 

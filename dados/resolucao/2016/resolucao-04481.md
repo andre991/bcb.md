@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4481"
+id: "bcb:resolucao:4481"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4481"
 titulo: "Resolução N° 4.481"
-data_publicacao: "2016-05-02"
+data: "2016-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.171, de 20 de dezembro de 2012, que estabelece critérios, condições e prazos para a concessão de financiamentos ao amparo dos recursos do Fundo de Desenvolvimento da Amazônia (FDA), do Fundo de Desenvolvimento do Nordeste (FDNE) e do Fundo de Desenvolvimento do Centro-Oeste (FDCO), entre outras condições."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4481"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-02"
 ementa: "Altera a Resolução nº 4.171, de 20 de dezembro de 2012, que estabelece critérios, condições e prazos para a concessão de financiamentos ao amparo dos recursos do Fundo de Desenvolvimento da Amazônia (FDA), do Fundo de Desenvolvimento do Nordeste (FDNE) e do Fundo de Desenvolvimento do Centro-Oeste (FDCO), entre outras condições."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4481"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.481
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-775"
+id: "bcb:instrucao-normativa-bcb:775"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "775"
 titulo: "Instrução Normativa BCB N° 775"
-data_publicacao: "2026-09-11"
+data: "2026-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a natureza operacional da recepção, por meio dos sistemas de registro ou de depósito centralizado de duplicatas escriturais, e do redirecionamento ao escriturador das informações enviadas pelos agentes financiadores sobre os contratos, de que trata o caput do art. 12-A da Resolução BCB nº 339, de 24 de agosto de 2023, durante o prazo previsto no § 4º do referido artigo, bem como sobre os critérios de priorização para aplicação dos efeitos desses contratos às agendas de duplicatas do sacador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=775"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-11"
 ementa: "Dispõe sobre a natureza operacional da recepção, por meio dos sistemas de registro ou de depósito centralizado de duplicatas escriturais, e do redirecionamento ao escriturador das informações enviadas pelos agentes financiadores sobre os contratos, de que trata o caput do art. 12-A da Resolução BCB nº 339, de 24 de agosto de 2023, durante o prazo previsto no § 4º do referido artigo, bem como sobre os critérios de priorização para aplicação dos efeitos desses contratos às agendas de duplicatas do sacador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=775"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 775
 

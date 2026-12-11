@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3235"
+id: "bcb:carta-circular:3235"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3235"
 titulo: "Carta Circular Nº 3.235"
-data_publicacao: "2006-05-17"
+data: "2006-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para a classificação de cédulas e moedas nacionais, o recolhimento de numerário à Instituição Custodiante e ao Banco Central do Brasil e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3235"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-17"
 ementa: "Estabelece critérios para a classificação de cédulas e moedas nacionais, o recolhimento de numerário à Instituição Custodiante e ao Banco Central do Brasil e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3235"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.235
 

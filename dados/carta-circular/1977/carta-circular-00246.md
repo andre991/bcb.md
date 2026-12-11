@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-246"
+id: "bcb:carta-circular:246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "246"
 titulo: "Carta Circular Nº 246"
-data_publicacao: "1977-11-28"
+data: "1977-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE PRORROGACAO DE FINANCIAMENTO DESTINADO A ATIVIDADES PECUARIAS NOS MUNICIPIOS QUE INDICA, QUANDO SE CARACTERIZAR A INCAPACIDADE DE PAGAMENTO DOS MUTUARIOS, EM VIRTUDE DE PERDAS OCASIONADAS PELA ESTIAGEM DE 1976/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-11-28"
 ementa: "DISPOE SOBRE PRORROGACAO DE FINANCIAMENTO DESTINADO A ATIVIDADES PECUARIAS NOS MUNICIPIOS QUE INDICA, QUANDO SE CARACTERIZAR A INCAPACIDADE DE PAGAMENTO DOS MUTUARIOS, EM VIRTUDE DE PERDAS OCASIONADAS PELA ESTIAGEM DE 1976/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 246
 

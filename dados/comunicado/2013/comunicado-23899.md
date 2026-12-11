@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23899"
+id: "bcb:comunicado:23899"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23899"
 titulo: "Comunicado Nº 23.899"
-data_publicacao: "2013-05-08"
+data: "2013-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Investcred Unibanco S.A. e na Financeira Itaú CBD S.A., Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23899"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Investcred Unibanco S.A. e na Financeira Itaú CBD S.A., Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23899"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.899
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2423"
+id: "bcb:circular:2423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2423"
 titulo: "Circular Nº 2.423"
-data_publicacao: "1994-06-01"
+data: "1994-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Define regras transitórias para efeito dos recolhimentos compulsórios e dos encaixes obrigatórios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-01"
 ementa: "Define regras transitórias para efeito dos recolhimentos compulsórios e dos encaixes obrigatórios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.423
 

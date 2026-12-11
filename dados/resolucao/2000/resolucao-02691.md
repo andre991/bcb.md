@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2691"
+id: "bcb:resolucao:2691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2691"
 titulo: "Resolução Nº 2.691"
-data_publicacao: "2000-02-24"
+data: "2000-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre exigibilidade de aplicações em crédito rural (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-24"
 ementa: "Dispõe sobre exigibilidade de aplicações em crédito rural (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.691
 

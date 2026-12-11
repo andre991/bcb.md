@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9087"
+id: "bcb:comunicado:9087"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9087"
 titulo: "COMUNICADO N. 009087"
-data_publicacao: "2001-12-07"
+data: "2001-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de novos codigos de empreendimentos para registro de ope- racoes de credito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9087"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-07"
 ementa: "Divulga relacao de novos codigos de empreendimentos para registro de ope- racoes de credito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9087"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009087
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2261"
+id: "bcb:resolucao:2261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2261"
 titulo: "Resolução Nº 2.261"
-data_publicacao: "1996-03-28"
+data: "1996-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos do Regulamento anexo à Resolução nº 1.980, de 30.04.93"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-28"
 ementa: "Altera dispositivos do Regulamento anexo à Resolução nº 1.980, de 30.04.93"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.261
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38008"
+id: "bcb:comunicado:38008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38008"
 titulo: "Comunicado N° 38.008"
-data_publicacao: "2021-12-06"
+data: "2021-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-06"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.008
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20131"
+id: "bcb:comunicado:20131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20131"
 titulo: "COMUNICADO N. 020131"
-data_publicacao: "2010-09-13"
+data: "2010-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Sociedade Corretora de Câmbio MHM Ltda. e de pretendente a cargo na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-13"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Sociedade Corretora de Câmbio MHM Ltda. e de pretendente a cargo na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020131
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3537"
+id: "bcb:circular:3537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3537"
 titulo: "Circular Nº 3.537"
-data_publicacao: "2011-05-25"
+data: "2011-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.506, de 23 de setembro de 2010, que dispõe sobre a metodologia de apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-25"
 ementa: "Altera a Circular nº 3.506, de 23 de setembro de 2010, que dispõe sobre a metodologia de apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.537
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-612"
+id: "bcb:resolucao:612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "612"
 titulo: "Resolução Nº 612"
-data_publicacao: "1980-05-08"
+data: "1980-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA NORMAS SOBRE OPERACOES DE CAMBIO, RELATIVAS A IMPORTACAO DE BENS E SERVICOS, E ESCLARECE A NAO INCIDENCIA DE IOF NAS OPERACOES DE CAMBIO QUE RELACIONA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-08"
 ementa: "ALTERA NORMAS SOBRE OPERACOES DE CAMBIO, RELATIVAS A IMPORTACAO DE BENS E SERVICOS, E ESCLARECE A NAO INCIDENCIA DE IOF NAS OPERACOES DE CAMBIO QUE RELACIONA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 612
 

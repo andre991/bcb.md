@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12312"
+id: "bcb:comunicado:12312"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12312"
 titulo: "COMUNICADO N. 012312"
-data_publicacao: "2004-07-06"
+data: "2004-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 03, 04 e 05 de julho de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12312"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-06"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 03, 04 e 05 de julho de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12312"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012312
 

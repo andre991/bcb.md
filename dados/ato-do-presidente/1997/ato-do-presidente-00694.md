@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-694"
+id: "bcb:ato-do-presidente:694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "694"
 titulo: "ATO-PRESI N. 000694"
-data_publicacao: "1997-06-17"
+data: "1997-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a liquidacao extrajudicial a que foi submetida, por Ato de 17.04.96, publicado no Diario Oficial da Uniao de 18.04.96, a BFI-DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 57.977.928/0001-48), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-17"
 ementa: "I - declarar cessada, a partir desta data, a liquidacao extrajudicial a que foi submetida, por Ato de 17.04.96, publicado no Diario Oficial da Uniao de 18.04.96, a BFI-DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 57.977.928/0001-48), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000694
 

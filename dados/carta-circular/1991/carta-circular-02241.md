@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2241"
+id: "bcb:carta-circular:2241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2241"
 titulo: "Carta Circular Nº 2.241"
-data_publicacao: "1991-12-19"
+data: "1991-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. PERMITE A CONTRATACAO DE CAMBIO POR PESSOA DIVERSA DA DO IMPORTADOR CONSTANTE NA GUIA DE IMPORTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-19"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO. PERMITE A CONTRATACAO DE CAMBIO POR PESSOA DIVERSA DA DO IMPORTADOR CONSTANTE NA GUIA DE IMPORTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.241
 

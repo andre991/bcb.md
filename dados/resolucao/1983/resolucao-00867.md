@@ -1,15 +1,20 @@
 ---
-id: "resolucao-867"
+id: "bcb:resolucao:867"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "867"
 titulo: "Resolução Nº 867"
-data_publicacao: "1983-12-20"
+data: "1983-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - OPERACOES DE FINANCIAMENTO DE PREMIOS DE SEGUROS COM PESSOAS JURIDICAS, DESDE QUE A COMPANHIA SEGURADORA NAO SEJA LIGADA A BANCO COMERCIAL E SE COOBRIGUE NA OPERACAO- ALTERACAO DA RESOLUCAO 763, DE 14/09/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=867"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-20"
 ementa: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - OPERACOES DE FINANCIAMENTO DE PREMIOS DE SEGUROS COM PESSOAS JURIDICAS, DESDE QUE A COMPANHIA SEGURADORA NAO SEJA LIGADA A BANCO COMERCIAL E SE COOBRIGUE NA OPERACAO- ALTERACAO DA RESOLUCAO 763, DE 14/09/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=867"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 867
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32013"
+id: "bcb:comunicado:32013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32013"
 titulo: "Comunicado N° 32.013"
-data_publicacao: "2018-05-11"
+data: "2018-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Região de Varginha Ltda. - Sicoob Credivar."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Região de Varginha Ltda. - Sicoob Credivar."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.013
 

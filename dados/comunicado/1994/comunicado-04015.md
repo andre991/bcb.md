@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4015"
+id: "bcb:comunicado:4015"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4015"
 titulo: "COMUNICADO N. 004015"
-data_publicacao: "1994-07-01"
+data: "1994-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa o valor da Unidade Padrao de Fi- nanciamento (UPF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4015"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-01"
 ementa: "Fixa o valor da Unidade Padrao de Fi- nanciamento (UPF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4015"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004015
 

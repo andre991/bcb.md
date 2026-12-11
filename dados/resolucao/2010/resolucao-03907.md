@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3907"
+id: "bcb:resolucao:3907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3907"
 titulo: "Resolução Nº 3.907"
-data_publicacao: "2010-09-30"
+data: "2010-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Acrescenta o art. 9º-U à Resolução nº 2.827, de 30 de março de 2001, e autoriza a contratação de financiamento por empresas estaduais de energia elétrica sediadas em estados-sede dos jogos da Copa do Mundo FIFA 2014 (COPA 2014), para empreendimentos de geração, transmissão e distribuição de eletricidade."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-30"
 ementa: "Acrescenta o art. 9º-U à Resolução nº 2.827, de 30 de março de 2001, e autoriza a contratação de financiamento por empresas estaduais de energia elétrica sediadas em estados-sede dos jogos da Copa do Mundo FIFA 2014 (COPA 2014), para empreendimentos de geração, transmissão e distribuição de eletricidade."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.907
 

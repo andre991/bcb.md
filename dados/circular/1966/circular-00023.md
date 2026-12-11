@@ -1,15 +1,20 @@
 ---
-id: "circular-23"
+id: "bcb:circular:23"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "23"
 titulo: "Circular Nº 23"
-data_publicacao: "1966-01-14"
+data: "1966-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a sistemática dos depósitos de garantia relativas às vendas de câmbio para liquidação futura de moedas conversíveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=23"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-01-14"
 ementa: "Altera a sistemática dos depósitos de garantia relativas às vendas de câmbio para liquidação futura de moedas conversíveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=23"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 23
 

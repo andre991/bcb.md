@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42125"
+id: "bcb:comunicado:42125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42125"
 titulo: "Comunicado N° 42.125"
-data_publicacao: "2024-09-12"
+data: "2024-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o calendário das reuniões ordinárias do Comitê de Estabilidade Financeira (Comef) para o ano de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-12"
 ementa: "Divulga o calendário das reuniões ordinárias do Comitê de Estabilidade Financeira (Comef) para o ano de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.125
 

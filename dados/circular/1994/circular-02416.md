@@ -1,15 +1,20 @@
 ---
-id: "circular-2416"
+id: "bcb:circular:2416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2416"
 titulo: "Circular Nº 2.416"
-data_publicacao: "1994-04-06"
+data: "1994-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a entrega dos Demonstrativos Consolidados das Operações sob Controle, de que trata a Circular nº 2.358, de 18.08.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-06"
 ementa: "Dispõe sobre a entrega dos Demonstrativos Consolidados das Operações sob Controle, de que trata a Circular nº 2.358, de 18.08.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.416
 

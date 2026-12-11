@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-896"
+id: "bcb:ato-do-presidente:896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "896"
 titulo: "ATO-PRESI N. 000896"
-data_publicacao: "2000-07-06"
+data: "2000-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada, a partir desta data, a li- quidacao extrajudicial a que foi submetida, pelo Ato PRESI N. 213, de 13.02.95, publicado no Diario Oficial da Uniao de 14.02.95, a BANCESA - CORRETORA DE CAMBIO TITULOS E VALORES MOBILIARIOS LTDA. (CNPJ n. 05.351.887/0001-86), com sede em Fortaleza (CE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-06"
 ementa: "I - declarar cessada, a partir desta data, a li- quidacao extrajudicial a que foi submetida, pelo Ato PRESI N. 213, de 13.02.95, publicado no Diario Oficial da Uniao de 14.02.95, a BANCESA - CORRETORA DE CAMBIO TITULOS E VALORES MOBILIARIOS LTDA. (CNPJ n. 05.351.887/0001-86), com sede em Fortaleza (CE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000896
 

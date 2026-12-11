@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2664"
+id: "bcb:carta-circular:2664"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2664"
 titulo: "Carta Circular Nº 2.664"
-data_publicacao: "1996-06-28"
+data: "1996-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao das instituicoes financeiras pertencentes aos grupos \"A\" e \"B\", para fins do recolhimento compulsorio e do encaixe obrigatorio sobre recursos a vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2664"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-28"
 ementa: "Divulga relacao das instituicoes financeiras pertencentes aos grupos \"A\" e \"B\", para fins do recolhimento compulsorio e do encaixe obrigatorio sobre recursos a vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2664"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.664
 

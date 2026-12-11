@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2717"
+id: "bcb:carta-circular:2717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2717"
 titulo: "Carta Circular Nº 2.717"
-data_publicacao: "1997-01-23"
+data: "1997-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a remessa de informacoes adicionais a respeito de captacoes e saldos dos CDB e RDB emitidos pelas instituicoes financeiras integrantes da amostra constituida para fins de calculo da TBF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-23"
 ementa: "Dispoe sobre a remessa de informacoes adicionais a respeito de captacoes e saldos dos CDB e RDB emitidos pelas instituicoes financeiras integrantes da amostra constituida para fins de calculo da TBF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.717
 

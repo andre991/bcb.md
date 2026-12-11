@@ -1,15 +1,20 @@
 ---
-id: "circular-3088"
+id: "bcb:circular:3088"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3088"
 titulo: "Circular Nº 3.088"
-data_publicacao: "2002-03-01"
+data: "2002-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine e consolida as regras do recolhimento compulsório e do encaixe obrigatório sobre depósitos judiciais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3088"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-01"
 ementa: "Redefine e consolida as regras do recolhimento compulsório e do encaixe obrigatório sobre depósitos judiciais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3088"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.088
 

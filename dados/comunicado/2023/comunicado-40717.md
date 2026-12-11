@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40717"
+id: "bcb:comunicado:40717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40717"
 titulo: "Comunicado N° 40.717"
-data_publicacao: "2023-09-26"
+data: "2023-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-26"
 ementa: "Divulga nome de pessoa com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.717
 

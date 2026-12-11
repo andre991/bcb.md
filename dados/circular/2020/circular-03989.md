@@ -1,15 +1,20 @@
 ---
-id: "circular-3989"
+id: "bcb:circular:3989"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3989"
 titulo: "Circular N° 3.989"
-data_publicacao: "2020-03-16"
+data: "2020-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a transparência de informações para os usuários finais e participantes dos arranjos de pagamentos de que tratam a Lei nº 12.865, de 9 de outubro de 2013, e a Circular nº 3.682, de 4 de novembro de 2013; estabelece prazo mínimo para manifestação dos participantes de arranjos de pagamentos sobre propostas de alteração dos regulamentos desses arranjos; e institui o BR Code, padrão de código de resposta rápida (QR Code) a ser utilizado pelos arranjos que façam uso desta tecnologia para a iniciação de pagamentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3989"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-16"
 ementa: "Dispõe sobre a transparência de informações para os usuários finais e participantes dos arranjos de pagamentos de que tratam a Lei nº 12.865, de 9 de outubro de 2013, e a Circular nº 3.682, de 4 de novembro de 2013; estabelece prazo mínimo para manifestação dos participantes de arranjos de pagamentos sobre propostas de alteração dos regulamentos desses arranjos; e institui o BR Code, padrão de código de resposta rápida (QR Code) a ser utilizado pelos arranjos que façam uso desta tecnologia para a iniciação de pagamentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3989"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.989
 

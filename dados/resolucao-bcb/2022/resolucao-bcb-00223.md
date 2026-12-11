@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-223"
+id: "bcb:resolucao-bcb:223"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "223"
 titulo: "Resolução BCB N° 223"
-data_publicacao: "2022-03-30"
+data: "2022-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a retenção, pelas instituições autorizadas pelo Banco Central do Brasil que realizam operações de meio circulante, detentoras de conta Reservas Bancárias ou Conta de Liquidação, de cédulas e moedas metálicas nacionais tidas como falsas ou de legitimidade duvidosa encontradas no numerário sob sua responsabilidade e revoga as normas que especifica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=223"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-30"
 ementa: "Dispõe sobre a retenção, pelas instituições autorizadas pelo Banco Central do Brasil que realizam operações de meio circulante, detentoras de conta Reservas Bancárias ou Conta de Liquidação, de cédulas e moedas metálicas nacionais tidas como falsas ou de legitimidade duvidosa encontradas no numerário sob sua responsabilidade e revoga as normas que especifica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=223"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 223
 

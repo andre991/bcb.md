@@ -1,15 +1,20 @@
 ---
-id: "circular-773"
+id: "bcb:circular:773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "773"
 titulo: "Circular Nº 773"
-data_publicacao: "1983-05-06"
+data: "1983-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA A AGROINDUSTRIA DE ACUCAR E ALCOOL DO NORDESTE - DIRETRIZES ESPECIAIS PARA A SAFRA DE 1983 E 1984, COM OBJETIVO DE ASSEGURAR O FINANCIAMENTO A FORNECEDORES DE CANA, USINAS E DESTILARIAS DO NORDESTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-05-06"
 ementa: "ASSISTENCIA FINANCEIRA A AGROINDUSTRIA DE ACUCAR E ALCOOL DO NORDESTE - DIRETRIZES ESPECIAIS PARA A SAFRA DE 1983 E 1984, COM OBJETIVO DE ASSEGURAR O FINANCIAMENTO A FORNECEDORES DE CANA, USINAS E DESTILARIAS DO NORDESTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 773
 

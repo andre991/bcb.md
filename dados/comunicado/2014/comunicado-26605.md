@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26605"
+id: "bcb:comunicado:26605"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26605"
 titulo: "Comunicado Nº 26.605"
-data_publicacao: "2014-10-16"
+data: "2014-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 13 de novembro de 2014, a autorização para operar no mercado de câmbio detida pela New Sands Câmbio, Viagens e Turismo Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26605"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-16"
 ementa: "Divulga que, em 13 de novembro de 2014, a autorização para operar no mercado de câmbio detida pela New Sands Câmbio, Viagens e Turismo Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26605"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.605
 

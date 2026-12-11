@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15244"
+id: "bcb:comunicado:15244"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15244"
 titulo: "COMUNICADO N. 015244"
-data_publicacao: "2007-01-16"
+data: "2007-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco do Estado de Sergipe S/A - Banese"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15244"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-01-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco do Estado de Sergipe S/A - Banese"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15244"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015244
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30543"
+id: "bcb:comunicado:30543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30543"
 titulo: "Comunicado N° 30.543"
-data_publicacao: "2017-03-23"
+data: "2017-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 11 de abril de 2017, a autorização para operar no mercado de câmbio detida pela Mar Del Plata Turismo e Câmbio Ltda., CNPJ 04.516.489/0001-00, perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-23"
 ementa: "Divulga que, em 11 de abril de 2017, a autorização para operar no mercado de câmbio detida pela Mar Del Plata Turismo e Câmbio Ltda., CNPJ 04.516.489/0001-00, perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.543
 

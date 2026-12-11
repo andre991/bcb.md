@@ -1,15 +1,20 @@
 ---
-id: "resolucao-485"
+id: "bcb:resolucao:485"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "485"
 titulo: "Resolução Nº 485"
-data_publicacao: "1978-07-19"
+data: "1978-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 443, DE 14/09/77 - ALTERACAO DOS SUBITENS 15 E 16 DO ITEM IV. RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES DE PARTES, PECAS, MATERIAS PRIMAS E COMPONENTES AERONAUTICOS, SEM SIMILAR NACIONAL. PROPOE A ALTERACAO ACIMA, ALEM DE ESTENDER O BENEFICIO RESULTANTE A IMPORTACAO, JA EFETUADA PELA EMBRAER, DE MATERIA PRIMA PARA A FABRICACAO DE AERONAVES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=485"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-07-19"
 ementa: "RESOLUCAO 443, DE 14/09/77 - ALTERACAO DOS SUBITENS 15 E 16 DO ITEM IV. RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES DE PARTES, PECAS, MATERIAS PRIMAS E COMPONENTES AERONAUTICOS, SEM SIMILAR NACIONAL. PROPOE A ALTERACAO ACIMA, ALEM DE ESTENDER O BENEFICIO RESULTANTE A IMPORTACAO, JA EFETUADA PELA EMBRAER, DE MATERIA PRIMA PARA A FABRICACAO DE AERONAVES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=485"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 485
 

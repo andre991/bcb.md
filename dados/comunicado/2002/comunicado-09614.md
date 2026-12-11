@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9614"
+id: "bcb:comunicado:9614"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9614"
 titulo: "COMUNICADO N. 009614"
-data_publicacao: "2002-06-14"
+data: "2002-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Informa novo horário de divulgação do resultado da oferta pública obje- to do Comunicado nº 9.613, de 13 de junho de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9614"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-14"
 ementa: "Informa novo horário de divulgação do resultado da oferta pública obje- to do Comunicado nº 9.613, de 13 de junho de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9614"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009614
 

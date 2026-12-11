@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6579"
+id: "bcb:comunicado:6579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6579"
 titulo: "COMUNICADO N. 006579"
-data_publicacao: "1999-01-26"
+data: "1999-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao do liquidante da SOCIEDADE ASSISTENCIAL SIGMUND FREUD _ em liquidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-26"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao do liquidante da SOCIEDADE ASSISTENCIAL SIGMUND FREUD _ em liquidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006579
 

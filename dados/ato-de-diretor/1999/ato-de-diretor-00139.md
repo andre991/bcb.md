@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-139"
+id: "bcb:ato-de-diretor:139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "139"
 titulo: "ATO-DE-DIRETOR N. 000139"
-data_publicacao: "1999-11-29"
+data: "1999-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa COOPERATIVA DE CREDITO RURAL DE NOVA FRIBURGO LTDA. (CNPJ n. 86.811.130/0001-20), em liquidacao extrajudicial, com sede em Nova Friburgo (RJ), COMISSAO composta por ROBERTO RICARDO BUARQUE CARNEIRO (matricula n. 8.682.728-6), na funcao de Presidente, JORGE GERALDO GONCALVES DE FARIA (matricula n. 5.146.828-X) e PAULO ROBERTO SCHETTINI (matricula n. 8.177.008-1), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-29"
 ementa: "nomear, para proceder a INQUERITO na empresa COOPERATIVA DE CREDITO RURAL DE NOVA FRIBURGO LTDA. (CNPJ n. 86.811.130/0001-20), em liquidacao extrajudicial, com sede em Nova Friburgo (RJ), COMISSAO composta por ROBERTO RICARDO BUARQUE CARNEIRO (matricula n. 8.682.728-6), na funcao de Presidente, JORGE GERALDO GONCALVES DE FARIA (matricula n. 5.146.828-X) e PAULO ROBERTO SCHETTINI (matricula n. 8.177.008-1), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000139
 

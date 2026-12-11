@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19157"
+id: "bcb:comunicado:19157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19157"
 titulo: "COMUNICADO N. 019157"
-data_publicacao: "2009-12-09"
+data: "2009-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2009, relativamente às operações de câmbio e respectivos registros no Sisbacen."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-09"
 ementa: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2009, relativamente às operações de câmbio e respectivos registros no Sisbacen."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019157
 

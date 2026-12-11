@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43420"
+id: "bcb:comunicado:43420"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43420"
 titulo: "Comunicado N° 43.420"
-data_publicacao: "2025-07-01"
+data: "2025-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43420"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-01"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43420"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.420
 

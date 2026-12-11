@@ -1,15 +1,20 @@
 ---
-id: "circular-2431"
+id: "bcb:circular:2431"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2431"
 titulo: "Circular Nº 2.431"
-data_publicacao: "1994-06-27"
+data: "1994-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas e procedimentos a serem observados por ocasião da mudança do padrão monetário para real."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2431"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-27"
 ementa: "Estabelece normas e procedimentos a serem observados por ocasião da mudança do padrão monetário para real."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2431"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.431
 

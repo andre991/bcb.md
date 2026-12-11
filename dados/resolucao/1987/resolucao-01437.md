@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1437"
+id: "bcb:resolucao:1437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1437"
 titulo: "Resolução Nº 1.437"
-data_publicacao: "1987-12-28"
+data: "1987-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE VALORES BASICOS PARA FINANCIAMENTO DO CUSTEIO AGRICOLA DE DIVERSOS PRODUTOS PARA AS REGIOES NORDESTE E NORTE, ESTADO DO PARA E TERRITORIO FEDERAL DE RORAIMA, SAFRA 1988 - PROPOE RESTRINGIR O CREDITO AOS PRODUTORES QUE DECLAREM DISPOR DE ACOMPANHAMENTO DA ASSISTENCIA TECNICA E APTIDAO PARA UTILIZAR TECNOLOGIA DE COMBATE AO \"BICUDO\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-28"
 ementa: "CREDITO RURAL - ESTABELECE VALORES BASICOS PARA FINANCIAMENTO DO CUSTEIO AGRICOLA DE DIVERSOS PRODUTOS PARA AS REGIOES NORDESTE E NORTE, ESTADO DO PARA E TERRITORIO FEDERAL DE RORAIMA, SAFRA 1988 - PROPOE RESTRINGIR O CREDITO AOS PRODUTORES QUE DECLAREM DISPOR DE ACOMPANHAMENTO DA ASSISTENCIA TECNICA E APTIDAO PARA UTILIZAR TECNOLOGIA DE COMBATE AO \"BICUDO\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.437
 

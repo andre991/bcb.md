@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-143"
+id: "bcb:ato-de-diretor:143"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "143"
 titulo: "ATO-DE-DIRETOR N. 000143"
-data_publicacao: "2000-02-10"
+data: "2000-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa ASSAHI SERVICOS S/C LTDA. _ Em Liquidacao Extrajudicial (CNPJ n. 24.132.722/0001-68), com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=143"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-10"
 ementa: "Prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa ASSAHI SERVICOS S/C LTDA. _ Em Liquidacao Extrajudicial (CNPJ n. 24.132.722/0001-68), com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=143"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000143
 

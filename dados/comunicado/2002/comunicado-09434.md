@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9434"
+id: "bcb:comunicado:9434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9434"
 titulo: "COMUNICADO N. 009434"
-data_publicacao: "2002-04-22"
+data: "2002-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a indisponibilidade de bens de administrado- res da Nota Administracao e Participacao Ltda. - Sob regime de direcao fiscal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-22"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a indisponibilidade de bens de administrado- res da Nota Administracao e Participacao Ltda. - Sob regime de direcao fiscal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009434
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39138"
+id: "bcb:comunicado:39138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39138"
 titulo: "Comunicado N° 39.138"
-data_publicacao: "2022-09-13"
+data: "2022-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-09-13"
 ementa: "Divulga nome de pessoa com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.138
 

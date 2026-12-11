@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4927"
+id: "bcb:resolucao-cmn:4927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4927"
 titulo: "Resolução CMN N° 4.927"
-data_publicacao: "2021-06-24"
+data: "2021-06-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 4.870, de 27 de novembro de 2020, que dispõe sobre o registro e o depósito da Cédula de Produto Rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-24"
 ementa: "Altera a Resolução CMN nº 4.870, de 27 de novembro de 2020, que dispõe sobre o registro e o depósito da Cédula de Produto Rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.927
 

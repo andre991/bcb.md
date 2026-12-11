@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2172"
+id: "bcb:resolucao:2172"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2172"
 titulo: "Resolução Nº 2.172"
-data_publicacao: "1995-06-30"
+data: "1995-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza os bancos múltiplos com carteira comercial, os bancos comerciais e as caixas econômicas a acolherem depósitos a prazo de reaplicação automática."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2172"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-30"
 ementa: "Autoriza os bancos múltiplos com carteira comercial, os bancos comerciais e as caixas econômicas a acolherem depósitos a prazo de reaplicação automática."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2172"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.172
 

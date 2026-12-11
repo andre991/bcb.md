@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6152"
+id: "bcb:comunicado:6152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6152"
 titulo: "COMUNICADO N. 006152"
-data_publicacao: "1998-05-06"
+data: "1998-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores, a exclusao do nome do Sr. DANTON DE ALENCAR do Comunicado n. 006036."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-06"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores, a exclusao do nome do Sr. DANTON DE ALENCAR do Comunicado n. 006036."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006152
 

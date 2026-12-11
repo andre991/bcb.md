@@ -1,15 +1,20 @@
 ---
-id: "resolucao-600"
+id: "bcb:resolucao:600"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "600"
 titulo: "Resolução Nº 600"
-data_publicacao: "1980-02-05"
+data: "1980-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - REDUCAO DAS ALIQUOTAS DO IMPOSTO DE EXPORTACAO, PARA RESGUARDAR OS INTERESSES DOS EXPORTADORES E ATENDER A REIVINDICACOES DO SETOR FUMAGEIRO NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=600"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-02-05"
 ementa: "IMPOSTO DE EXPORTACAO - REDUCAO DAS ALIQUOTAS DO IMPOSTO DE EXPORTACAO, PARA RESGUARDAR OS INTERESSES DOS EXPORTADORES E ATENDER A REIVINDICACOES DO SETOR FUMAGEIRO NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=600"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 600
 

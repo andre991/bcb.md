@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38128"
+id: "bcb:comunicado:38128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38128"
 titulo: "Comunicado N° 38.128"
-data_publicacao: "2021-12-30"
+data: "2021-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 29 de dezembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-30"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 29 de dezembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.128
 

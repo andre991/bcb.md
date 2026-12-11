@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21331"
+id: "bcb:comunicado:21331"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21331"
 titulo: "COMUNICADO N. 021331"
-data_publicacao: "2011-08-03"
+data: "2011-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os limites para consulta às informações de clientes no âmbito do Sistema de Informações de Créditos (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21331"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-03"
 ementa: "Comunica os limites para consulta às informações de clientes no âmbito do Sistema de Informações de Créditos (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21331"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021331
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8292"
+id: "bcb:comunicado:8292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8292"
 titulo: "COMUNICADO N. 008292"
-data_publicacao: "2001-03-21"
+data: "2001-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 22 de marco de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-21"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 22 de marco de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008292
 

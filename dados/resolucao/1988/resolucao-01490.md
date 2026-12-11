@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1490"
+id: "bcb:resolucao:1490"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1490"
 titulo: "Resolução Nº 1.490"
-data_publicacao: "1988-05-26"
+data: "1988-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "PRECOS MINIMOS - REDUCAO DA TAXA DE JUROS DOS EGF DE FARINHA, FECULA E RASPAS DE MANDIOCA, DE 12% PARA 7% A.A. - PROPOE QUE OS ENCARGOS FINANCEIROS DOS EGFS SEJAM EQUIVALENTES A VARIACAO MENSAL DAS OTN - OBRIGACOES DO TESOURO NACIONAL MAIS 7% AA., TAL COMO ESTA FIXADO PARA OUTROS PRODUTOS \"IN NATURA\", COMO O MILHO, O FEIJAO E O SORGO, DENTRE OUTROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1490"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-05-26"
 ementa: "PRECOS MINIMOS - REDUCAO DA TAXA DE JUROS DOS EGF DE FARINHA, FECULA E RASPAS DE MANDIOCA, DE 12% PARA 7% A.A. - PROPOE QUE OS ENCARGOS FINANCEIROS DOS EGFS SEJAM EQUIVALENTES A VARIACAO MENSAL DAS OTN - OBRIGACOES DO TESOURO NACIONAL MAIS 7% AA., TAL COMO ESTA FIXADO PARA OUTROS PRODUTOS \"IN NATURA\", COMO O MILHO, O FEIJAO E O SORGO, DENTRE OUTROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1490"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.490
 

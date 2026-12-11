@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8639"
+id: "bcb:comunicado:8639"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8639"
 titulo: "COMUNICADO N. 008639"
-data_publicacao: "2001-07-12"
+data: "2001-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 16 a 20.07.2001"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8639"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-12"
 ementa: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 16 a 20.07.2001"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8639"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008639
 

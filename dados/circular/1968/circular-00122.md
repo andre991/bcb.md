@@ -1,15 +1,20 @@
 ---
-id: "circular-122"
+id: "bcb:circular:122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "122"
 titulo: "Circular Nº 122"
-data_publicacao: "1968-09-19"
+data: "1968-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "INSTALACAO DE POSTOS ESPECIAIS DE PRESTACAO DE SERVICOS PELOS BANCOS COMERCIAIS, VISANDO UNIFORMIZAR O PROCEDIMENTO DOS ESTABELECIMENTOS DE CREDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-09-19"
 ementa: "INSTALACAO DE POSTOS ESPECIAIS DE PRESTACAO DE SERVICOS PELOS BANCOS COMERCIAIS, VISANDO UNIFORMIZAR O PROCEDIMENTO DOS ESTABELECIMENTOS DE CREDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 122
 

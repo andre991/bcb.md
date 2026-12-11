@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3686"
+id: "bcb:resolucao:3686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3686"
 titulo: "Resolução Nº 3.686"
-data_publicacao: "2009-02-19"
+data: "2009-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 9º-B e 9º-I da Resolução nº 2.827, de 30 de março de 2001 - Amplia limites para a contratação de operações de crédito para execução de ações de saneamento ambiental e para operações no âmbito do Programa de Atendimento Habitacional (PróMoradia) e dos Projetos Multissetoriais Integrados (PMI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-19"
 ementa: "Altera o art. 9º-B e 9º-I da Resolução nº 2.827, de 30 de março de 2001 - Amplia limites para a contratação de operações de crédito para execução de ações de saneamento ambiental e para operações no âmbito do Programa de Atendimento Habitacional (PróMoradia) e dos Projetos Multissetoriais Integrados (PMI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.686
 

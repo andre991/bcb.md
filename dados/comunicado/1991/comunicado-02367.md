@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2367"
+id: "bcb:comunicado:2367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2367"
 titulo: "COMUNICADO N. 002367"
-data_publicacao: "1991-04-16"
+data: "1991-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-16"
 ementa: "COMUNICA O EXTRAVIO DE CERTIFICADOS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002367
 

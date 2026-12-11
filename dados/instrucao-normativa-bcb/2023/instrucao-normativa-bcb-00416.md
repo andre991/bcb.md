@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-416"
+id: "bcb:instrucao-normativa-bcb:416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "416"
 titulo: "Instrução Normativa BCB N° 416"
-data_publicacao: "2023-10-19"
+data: "2023-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 411, de 25 de setembro de 2023, que estabelece os procedimentos para a remessa de informações diárias ao Banco Central do Brasil referentes aos Certificados de Depósito Bancário (CDBs), Recibos de Depósito Bancário (RDBs) e depósitos de aviso prévio de emissão própria, de que trata o art. 2º, inciso IV, da Resolução BCB nº 208, de 22 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-19"
 ementa: "Altera a Instrução Normativa BCB nº 411, de 25 de setembro de 2023, que estabelece os procedimentos para a remessa de informações diárias ao Banco Central do Brasil referentes aos Certificados de Depósito Bancário (CDBs), Recibos de Depósito Bancário (RDBs) e depósitos de aviso prévio de emissão própria, de que trata o art. 2º, inciso IV, da Resolução BCB nº 208, de 22 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 416
 

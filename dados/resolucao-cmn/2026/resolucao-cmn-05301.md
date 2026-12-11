@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5301"
+id: "bcb:resolucao-cmn:5301"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5301"
 titulo: "Resolução CMN N° 5.301"
-data_publicacao: "2026-05-05"
+data: "2026-05-05"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.209, de 30 de abril de 2025, que estabelece os encargos financeiros, os prazos de financiamento e as comissões devidas pelo tomador de financiamento, a título da administração e risco das operações de financiamento com recursos do Fundo Social destinadas ao Programa Minha Casa, Minha Vida – PMCMV."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5301"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-05"
 ementa: "Altera a Resolução CMN nº 5.209, de 30 de abril de 2025, que estabelece os encargos financeiros, os prazos de financiamento e as comissões devidas pelo tomador de financiamento, a título da administração e risco das operações de financiamento com recursos do Fundo Social destinadas ao Programa Minha Casa, Minha Vida – PMCMV."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5301"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.301
 

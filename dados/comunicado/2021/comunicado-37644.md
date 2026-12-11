@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37644"
+id: "bcb:comunicado:37644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37644"
 titulo: "Comunicado N° 37.644"
-data_publicacao: "2021-09-09"
+data: "2021-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 7 e 8 de setembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-09"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 7 e 8 de setembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.644
 

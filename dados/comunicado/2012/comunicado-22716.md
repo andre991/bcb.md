@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22716"
+id: "bcb:comunicado:22716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22716"
 titulo: "Comunicado Nº 22.716"
-data_publicacao: "2012-07-11"
+data: "2012-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Standard de Investimentos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Standard de Investimentos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.716
 

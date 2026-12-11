@@ -1,15 +1,20 @@
 ---
-id: "resolucao-conjunta-22"
+id: "bcb:resolucao-conjunta:22"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Conjunta"
 numero: "22"
 titulo: "Resolução Conjunta N° 22"
-data_publicacao: "2026-11-25"
+data: "2026-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para a negociação de direitos creditórios por instituições financeiras, sociedades de arrendamento mercantil e instituições autorizadas a funcionar pelo Banco Central do Brasil e dispõe sobre as obrigações relativas à prestação de informações ao Banco Central do Brasil e ao atendimento do devedor."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=22"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-25"
 ementa: "Estabelece condições para a negociação de direitos creditórios por instituições financeiras, sociedades de arrendamento mercantil e instituições autorizadas a funcionar pelo Banco Central do Brasil e dispõe sobre as obrigações relativas à prestação de informações ao Banco Central do Brasil e ao atendimento do devedor."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=22"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Conjunta N° 22
 

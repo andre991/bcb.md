@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8471"
+id: "bcb:comunicado:8471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8471"
 titulo: "COMUNICADO N. 008471"
-data_publicacao: "2001-05-23"
+data: "2001-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 24 de maio de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-23"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 24 de maio de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008471
 

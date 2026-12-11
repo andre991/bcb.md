@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-692"
+id: "bcb:ato-do-presidente:692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "692"
 titulo: "ATO-PRESI N. 000692"
-data_publicacao: "1997-06-17"
+data: "1997-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a partir de 03.06.97, o Sr. ANTONIO MARTINS DA CUNHA FILHO do Conselho Diretor do BANCO NACIONAL DE INVESTIMENTOS S.A. (CGC n. 33.222.241/0001-34), em regime de admi- nistracao especial temporaria, com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-17"
 ementa: "I - dispensar, a partir de 03.06.97, o Sr. ANTONIO MARTINS DA CUNHA FILHO do Conselho Diretor do BANCO NACIONAL DE INVESTIMENTOS S.A. (CGC n. 33.222.241/0001-34), em regime de admi- nistracao especial temporaria, com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000692
 

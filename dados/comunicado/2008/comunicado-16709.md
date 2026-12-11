@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16709"
+id: "bcb:comunicado:16709"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16709"
 titulo: "COMUNICADO N. 016709"
-data_publicacao: "2008-03-28"
+data: "2008-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa Crédito de Livre Admissão de Associados de Carlos Barbosa - SICREDI Serrana RS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16709"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa Crédito de Livre Admissão de Associados de Carlos Barbosa - SICREDI Serrana RS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16709"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016709
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5633"
+id: "bcb:comunicado:5633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5633"
 titulo: "COMUNICADO N. 005633"
-data_publicacao: "1997-05-15"
+data: "1997-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO EMPRESARIAL S.A. e da EMPRESARIAL DTVM LTDA., a nomeacao do respectivo liquidante e a incidencia de indis- ponibilidade sobre os bens dos con- troladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-15"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial do BANCO EMPRESARIAL S.A. e da EMPRESARIAL DTVM LTDA., a nomeacao do respectivo liquidante e a incidencia de indis- ponibilidade sobre os bens dos con- troladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005633
 

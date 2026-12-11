@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36796"
+id: "bcb:comunicado:36796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36796"
 titulo: "Comunicado N° 36.796"
-data_publicacao: "2021-02-25"
+data: "2021-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-25"
 ementa: "Divulga a realização de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.796
 

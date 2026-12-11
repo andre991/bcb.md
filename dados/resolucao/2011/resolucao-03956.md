@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3956"
+id: "bcb:resolucao:3956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3956"
 titulo: "Resolução Nº 3.956"
-data_publicacao: "2011-03-29"
+data: "2011-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Resolução nº 1.857, de 15 de agosto de 1991."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-29"
 ementa: "Revoga a Resolução nº 1.857, de 15 de agosto de 1991."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.956
 

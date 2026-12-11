@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-173"
+id: "bcb:instrucao-normativa-bcb:173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "173"
 titulo: "Instrução Normativa BCB N° 173"
-data_publicacao: "2021-10-13"
+data: "2021-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação das Cartas Circulares ns. 3.850, 3.852 e 3.853, ambas de 19 de dezembro de 2017, que detalham rubricas contábeis a serem utilizadas na apuração do Patrimônio de Referência Simplificado (PRS5) e a serem utilizadas no cálculo das parcelas dos ativos ponderados pelo risco na forma simplificada (RWAS5) referentes à exposição em ouro, em moeda estrangeira e em ativos sujeitos à variação cambial mediante abordagem padronizada simplificada (RWACAMSimp) e às exposições ao risco de crédito sujeitas à apuração do requerimento mínimo de capital mediante abordagem padronizada simplificada (RWARCSimp), respectivamente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-13"
 ementa: "Altera a redação das Cartas Circulares ns. 3.850, 3.852 e 3.853, ambas de 19 de dezembro de 2017, que detalham rubricas contábeis a serem utilizadas na apuração do Patrimônio de Referência Simplificado (PRS5) e a serem utilizadas no cálculo das parcelas dos ativos ponderados pelo risco na forma simplificada (RWAS5) referentes à exposição em ouro, em moeda estrangeira e em ativos sujeitos à variação cambial mediante abordagem padronizada simplificada (RWACAMSimp) e às exposições ao risco de crédito sujeitas à apuração do requerimento mínimo de capital mediante abordagem padronizada simplificada (RWARCSimp), respectivamente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 173
 

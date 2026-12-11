@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4880"
+id: "bcb:resolucao-cmn:4880"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4880"
 titulo: "Resolução CMN N° 4.880"
-data_publicacao: "2020-12-23"
+data: "2020-12-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre o horário de atendimento ao público nas dependências das instituições autorizadas a funcionar pelo Banco Central do Brasil, bem como sobre os dias úteis para fins de operações praticadas no mercado financeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4880"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-23"
 ementa: "Dispõe sobre o horário de atendimento ao público nas dependências das instituições autorizadas a funcionar pelo Banco Central do Brasil, bem como sobre os dias úteis para fins de operações praticadas no mercado financeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4880"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.880
 

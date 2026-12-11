@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16901"
+id: "bcb:comunicado:16901"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16901"
 titulo: "COMUNICADO N. 016901"
-data_publicacao: "2008-05-15"
+data: "2008-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Atrium S/A Distribuidora de Títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16901"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Atrium S/A Distribuidora de Títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16901"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016901
 

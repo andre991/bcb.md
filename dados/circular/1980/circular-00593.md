@@ -1,15 +1,20 @@
 ---
-id: "circular-593"
+id: "bcb:circular:593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "593"
 titulo: "Circular Nº 593"
-data_publicacao: "1980-12-24"
+data: "1980-12-24"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO GERAL PARA A AGRICULTURA E INDUSTRIA (FUNAGRI) - INSTITUICAO DO PROGRAMA DE DESENVOLVIMENTO AGROINDUSTRIAL (PRODAGRI) E CRIACAO DA SUBCONTA \"FUNDO NACIONAL DE REFINANCIAMENTO INDUSTRIAL (FNRI)\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-24"
 ementa: "FUNDO GERAL PARA A AGRICULTURA E INDUSTRIA (FUNAGRI) - INSTITUICAO DO PROGRAMA DE DESENVOLVIMENTO AGROINDUSTRIAL (PRODAGRI) E CRIACAO DA SUBCONTA \"FUNDO NACIONAL DE REFINANCIAMENTO INDUSTRIAL (FNRI)\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 593
 

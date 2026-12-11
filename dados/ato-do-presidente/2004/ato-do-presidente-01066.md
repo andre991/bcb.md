@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1066"
+id: "bcb:ato-do-presidente:1066"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1066"
 titulo: "ATO-PRESI N. 001066"
-data_publicacao: "2004-05-19"
+data: "2004-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato-Presi 915, de 27.03.2001, publicado no Diário Oficial da União de 29.03.2001, a ARAUCÁRIA CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A. (CNPJ 81.742.017/0001-16), com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1066"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-19"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato-Presi 915, de 27.03.2001, publicado no Diário Oficial da União de 29.03.2001, a ARAUCÁRIA CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A. (CNPJ 81.742.017/0001-16), com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1066"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001066
 

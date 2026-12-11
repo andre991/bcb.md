@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3159"
+id: "bcb:resolucao:3159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3159"
 titulo: "Resolução Nº 3.159"
-data_publicacao: "2003-12-17"
+data: "2003-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de Empréstimos do Governo Federal Sem Opção de Venda (EGF/SOV) para uva industrial, safra 2003/2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-17"
 ementa: "Dispõe sobre concessão de Empréstimos do Governo Federal Sem Opção de Venda (EGF/SOV) para uva industrial, safra 2003/2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.159
 

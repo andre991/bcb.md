@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40007"
+id: "bcb:comunicado:40007"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40007"
 titulo: "Comunicado N° 40.007"
-data_publicacao: "2023-04-04"
+data: "2023-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) DISBRAVE ADMINISTRADORA DE CONSÓRCIOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40007"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-04"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) DISBRAVE ADMINISTRADORA DE CONSÓRCIOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40007"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.007
 

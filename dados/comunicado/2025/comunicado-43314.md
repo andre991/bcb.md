@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43314"
+id: "bcb:comunicado:43314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43314"
 titulo: "Comunicado N° 43.314"
-data_publicacao: "2025-06-12"
+data: "2025-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 5.10 do Catálogo de Serviços do SFN e alteração do Dicionário de Domínios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-12"
 ementa: "Comunica atualização na versão 5.10 do Catálogo de Serviços do SFN e alteração do Dicionário de Domínios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.314
 

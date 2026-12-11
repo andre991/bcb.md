@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18396"
+id: "bcb:comunicado:18396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18396"
 titulo: "COMUNICADO N. 018396"
-data_publicacao: "2009-04-29"
+data: "2009-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a taxa Selic, a partir de 30 de abril de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-29"
 ementa: "Divulga a meta para a taxa Selic, a partir de 30 de abril de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018396
 

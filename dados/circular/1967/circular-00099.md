@@ -1,15 +1,20 @@
 ---
-id: "circular-99"
+id: "bcb:circular:99"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "99"
 titulo: "Circular Nº 99"
-data_publicacao: "1967-10-24"
+data: "1967-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "DEFINE A CONTABILIZACAO DAS OBRIGACOES DO TESOURO NACIONAL - TIPO REAJUSTAVEL, ADQUIRIDAS EM CONFORMIDADE COM AS NORMAS CONSUBSTANCIADAS NA CIRCULAR 85, DE 31/03/67, DO BANCO CENTRAL NO ATIVO DISPONIVEL, SOB A RUBRICA \"OUTRAS ESPECIES\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=99"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-10-24"
 ementa: "DEFINE A CONTABILIZACAO DAS OBRIGACOES DO TESOURO NACIONAL - TIPO REAJUSTAVEL, ADQUIRIDAS EM CONFORMIDADE COM AS NORMAS CONSUBSTANCIADAS NA CIRCULAR 85, DE 31/03/67, DO BANCO CENTRAL NO ATIVO DISPONIVEL, SOB A RUBRICA \"OUTRAS ESPECIES\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=99"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 99
 

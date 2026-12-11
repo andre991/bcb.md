@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3206"
+id: "bcb:comunicado:3206"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3206"
 titulo: "COMUNICADO N. 003206"
-data_publicacao: "1993-02-25"
+data: "1993-02-25"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3206"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-02-25"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3206"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003206
 

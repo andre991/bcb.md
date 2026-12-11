@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2535"
+id: "bcb:carta-circular:2535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2535"
 titulo: "Carta Circular Nº 2.535"
-data_publicacao: "1995-03-31"
+data: "1995-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da aplicacao das disposicoes dos arts. 5. e 6. da Circular n. 2.511, de 02.12.94, e da Circular n. 2.542, de 01.02.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-31"
 ementa: "Esclarece acerca da aplicacao das disposicoes dos arts. 5. e 6. da Circular n. 2.511, de 02.12.94, e da Circular n. 2.542, de 01.02.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.535
 

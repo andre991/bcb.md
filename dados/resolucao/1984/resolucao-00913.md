@@ -1,15 +1,20 @@
 ---
-id: "resolucao-913"
+id: "bcb:resolucao:913"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "913"
 titulo: "Resolução Nº 913"
-data_publicacao: "1984-04-05"
+data: "1984-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova Regulamento que disciplina a microfilmagem de documentos de instituições financeiras e demais entidades sob controle e fiscalização do BCB e da CVM."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=913"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-04-05"
 ementa: "Aprova Regulamento que disciplina a microfilmagem de documentos de instituições financeiras e demais entidades sob controle e fiscalização do BCB e da CVM."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=913"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 913
 

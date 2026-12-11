@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28320"
+id: "bcb:comunicado:28320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28320"
 titulo: "Comunicado Nº 28.320"
-data_publicacao: "2015-08-19"
+data: "2015-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Barigui S/A Crédito, Financiamento e Investimentos e na Barigui Companhia Hipotecária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Barigui S/A Crédito, Financiamento e Investimentos e na Barigui Companhia Hipotecária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.320
 

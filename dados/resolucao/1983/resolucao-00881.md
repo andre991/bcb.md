@@ -1,15 +1,20 @@
 ---
-id: "resolucao-881"
+id: "bcb:resolucao:881"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "881"
 titulo: "Resolução Nº 881"
-data_publicacao: "1983-12-20"
+data: "1983-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS DE LIQUIDEZ - ATUALIZACAO DOS LIMITES OPERACIONAIS E MUDANCA NA ESTRUTURA DAS TAXAS DOS EMPRESTIMOS DE LIQUIDEZ A QUE TEM ACESSO OS BANCOS COMERCIAIS - PROPOE QUE - OBSERVADA NORMA JA CONSAGRADA - SEJA MANTIDO O LIMITE ATUAL AQUELE ESTABELECIMENTO QUE VENHA A TER SEU TETO REDUZIDO EM CONSEQUENCIA DA ADOCAO DO CRITERIO DE CALCULO IMPOSTO NO ITEM 5 DESTE VOTO - ALTERACAO DA RESOLUCAO 550, DE 21/06/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=881"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-20"
 ementa: "EMPRESTIMOS DE LIQUIDEZ - ATUALIZACAO DOS LIMITES OPERACIONAIS E MUDANCA NA ESTRUTURA DAS TAXAS DOS EMPRESTIMOS DE LIQUIDEZ A QUE TEM ACESSO OS BANCOS COMERCIAIS - PROPOE QUE - OBSERVADA NORMA JA CONSAGRADA - SEJA MANTIDO O LIMITE ATUAL AQUELE ESTABELECIMENTO QUE VENHA A TER SEU TETO REDUZIDO EM CONSEQUENCIA DA ADOCAO DO CRITERIO DE CALCULO IMPOSTO NO ITEM 5 DESTE VOTO - ALTERACAO DA RESOLUCAO 550, DE 21/06/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=881"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 881
 

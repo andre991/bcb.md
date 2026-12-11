@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35808"
+id: "bcb:comunicado:35808"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35808"
 titulo: "Comunicado N° 35.808"
-data_publicacao: "2020-06-15"
+data: "2020-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica prazo diverso de implementação em ambiente de produção dos serviços da versão 5.00 do Catálogo de Serviços do SFN relacionados ao Sistema de Pagamentos Instantâneos (SPI)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35808"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-15"
 ementa: "Comunica prazo diverso de implementação em ambiente de produção dos serviços da versão 5.00 do Catálogo de Serviços do SFN relacionados ao Sistema de Pagamentos Instantâneos (SPI)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35808"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.808
 

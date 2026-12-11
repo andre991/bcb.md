@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37279"
+id: "bcb:comunicado:37279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37279"
 titulo: "Comunicado N° 37.279"
-data_publicacao: "2021-06-16"
+data: "2021-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Correparti Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-16"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Correparti Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.279
 

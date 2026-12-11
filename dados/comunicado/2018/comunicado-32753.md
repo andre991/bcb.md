@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32753"
+id: "bcb:comunicado:32753"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32753"
 titulo: "Comunicado N° 32.753"
-data_publicacao: "2018-11-07"
+data: "2018-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Original S.A. e Banco Original do Agronegócio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32753"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Original S.A. e Banco Original do Agronegócio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32753"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.753
 

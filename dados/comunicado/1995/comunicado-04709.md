@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4709"
+id: "bcb:comunicado:4709"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4709"
 titulo: "COMUNICADO N. 004709"
-data_publicacao: "1995-08-04"
+data: "1995-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basi- ca financeira-TBF relativas ao dia 03 de agosto de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4709"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-04"
 ementa: "Divulga a taxa referencial-TR e a taxa basi- ca financeira-TBF relativas ao dia 03 de agosto de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4709"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004709
 

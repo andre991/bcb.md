@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19318"
+id: "bcb:comunicado:19318"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19318"
 titulo: "COMUNICADO N. 019318"
-data_publicacao: "2010-02-01"
+data: "2010-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa RCF Corretora de Câmbio Ltda. e de pretendente a cargo na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19318"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-01"
 ementa: "Divulga Declaração de Propósito de constituição da empresa RCF Corretora de Câmbio Ltda. e de pretendente a cargo na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19318"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019318
 

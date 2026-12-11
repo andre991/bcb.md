@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4958"
+id: "bcb:resolucao-cmn:4958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4958"
 titulo: "Resolução CMN N° 4.958"
-data_publicacao: "2021-10-21"
+data: "2021-10-21"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre os requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e sobre o Adicional de Capital Principal (ACP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-21"
 ementa: "Dispõe sobre os requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e sobre o Adicional de Capital Principal (ACP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.958
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35631"
+id: "bcb:comunicado:35631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35631"
 titulo: "Comunicado N° 35.631"
-data_publicacao: "2020-05-05"
+data: "2020-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Alfa Corretora de Câmbio e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Alfa Corretora de Câmbio e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.631
 

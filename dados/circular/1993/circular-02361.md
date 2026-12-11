@@ -1,15 +1,20 @@
 ---
-id: "circular-2361"
+id: "bcb:circular:2361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2361"
 titulo: "Circular Nº 2.361"
-data_publicacao: "1993-09-01"
+data: "1993-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo de entrega dos documentos instituídos pela Circular nº 2.358, de 18.08.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-09-01"
 ementa: "Prorroga o prazo de entrega dos documentos instituídos pela Circular nº 2.358, de 18.08.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.361
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-476"
+id: "bcb:resolucao:476"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "476"
 titulo: "Resolução Nº 476"
-data_publicacao: "1978-05-17"
+data: "1978-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "VOTO CMN 113/78 - DECRETO-LEI 1598, 27/12/77, ARTIGOS 25 E 26 NORMAS CONTABEIS A SEREM OBSERVADAS POR INSTITUICOES FINANCEIRAS E DEMAIS INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL, PARA EFEITO DE INVESTIMENTOS EM SOCIEDADES COLIGADAS OU CONTROLADAS - AVALIACAO PELO VALOR DE PATRIMONIO LIQUIDO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=476"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-05-17"
 ementa: "VOTO CMN 113/78 - DECRETO-LEI 1598, 27/12/77, ARTIGOS 25 E 26 NORMAS CONTABEIS A SEREM OBSERVADAS POR INSTITUICOES FINANCEIRAS E DEMAIS INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL, PARA EFEITO DE INVESTIMENTOS EM SOCIEDADES COLIGADAS OU CONTROLADAS - AVALIACAO PELO VALOR DE PATRIMONIO LIQUIDO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=476"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 476
 

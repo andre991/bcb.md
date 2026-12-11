@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24011"
+id: "bcb:comunicado:24011"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24011"
 titulo: "Comunicado Nº 24.011"
-data_publicacao: "2013-05-29"
+data: "2013-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga substituição temporária de liquidante"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24011"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-29"
 ementa: "Divulga substituição temporária de liquidante"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24011"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.011
 

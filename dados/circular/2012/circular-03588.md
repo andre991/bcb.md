@@ -1,15 +1,20 @@
 ---
-id: "circular-3588"
+id: "bcb:circular:3588"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3588"
 titulo: "Circular Nº 3.588"
-data_publicacao: "2012-03-27"
+data: "2012-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.570, de 23 de dezembro de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3588"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-27"
 ementa: "Altera a Circular nº 3.570, de 23 de dezembro de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3588"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.588
 

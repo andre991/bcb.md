@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1952"
+id: "bcb:resolucao:1952"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1952"
 titulo: "Resolução Nº 1.952"
-data_publicacao: "1992-08-07"
+data: "1992-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A FIXAÇÃO DE ESQUEMA DE DESEMBOLSO, EM CRÉDITO RURAL E AGROINDUSTRIAL, COM EQUIVALÊNCIA EM UNIDADE DE REFERÊNCIA RURAL E AGROINDUSTRIAL (UREF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1952"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-07"
 ementa: "DISPÕE SOBRE A FIXAÇÃO DE ESQUEMA DE DESEMBOLSO, EM CRÉDITO RURAL E AGROINDUSTRIAL, COM EQUIVALÊNCIA EM UNIDADE DE REFERÊNCIA RURAL E AGROINDUSTRIAL (UREF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1952"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.952
 

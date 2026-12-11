@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1643"
+id: "bcb:resolucao:1643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1643"
 titulo: "Resolução Nº 1.643"
-data_publicacao: "1989-09-15"
+data: "1989-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PROGRAMA NACIONAL DE DESENVOLVIMENTO AGROINDUSTRIAL (PNDA) E PROGRAMA NACIONAL DE DESENVOLVIMENTO RURAL (PNDR) - CORRECAO MONETARIA DOS EMPRESTIMOS DA SECRETARIA DO TESOURO NACIONAL (STN) - ATUALIZACAO PELA VARIACAO DO VALOR DIARIO DO BONUS DO TESOURO NACIONAL (BTN FISCAL)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-09-15"
 ementa: "CREDITO RURAL - PROGRAMA NACIONAL DE DESENVOLVIMENTO AGROINDUSTRIAL (PNDA) E PROGRAMA NACIONAL DE DESENVOLVIMENTO RURAL (PNDR) - CORRECAO MONETARIA DOS EMPRESTIMOS DA SECRETARIA DO TESOURO NACIONAL (STN) - ATUALIZACAO PELA VARIACAO DO VALOR DIARIO DO BONUS DO TESOURO NACIONAL (BTN FISCAL)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.643
 

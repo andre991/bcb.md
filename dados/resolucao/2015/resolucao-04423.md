@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4423"
+id: "bcb:resolucao:4423"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4423"
 titulo: "Resolução Nº 4.423"
-data_publicacao: "2015-06-25"
+data: "2015-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Define os encargos financeiros e o bônus de adimplência das operações rurais realizadas com recursos dos Fundos Constitucionais de Financiamento para o período de 1º de julho de 2015 a 30 de junho de 2016."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4423"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-25"
 ementa: "Define os encargos financeiros e o bônus de adimplência das operações rurais realizadas com recursos dos Fundos Constitucionais de Financiamento para o período de 1º de julho de 2015 a 30 de junho de 2016."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4423"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.423
 

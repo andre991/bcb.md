@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18362"
+id: "bcb:comunicado:18362"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18362"
 titulo: "COMUNICADO N. 018362"
-data_publicacao: "2009-04-22"
+data: "2009-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Araxá Ltda. - Unicred Credicomércio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18362"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Araxá Ltda. - Unicred Credicomércio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18362"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018362
 

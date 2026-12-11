@@ -1,15 +1,20 @@
 ---
-id: "circular-978"
+id: "bcb:circular:978"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "978"
 titulo: "Circular Nº 978"
-data_publicacao: "1985-12-18"
+data: "1985-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO BRASILEIRO DE FINANCIAMENTO - MEDIDAS TRANSITORIAS - EMPRESTIMOS, EXCLUSIVAMENTE, A MUTUARIOS DO SETOR PRIVADO, OBSERVADO O TETO DE US$50 MILHOES PARA O MES DE JANEIRO DE 1986."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=978"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-18"
 ementa: "PLANO BRASILEIRO DE FINANCIAMENTO - MEDIDAS TRANSITORIAS - EMPRESTIMOS, EXCLUSIVAMENTE, A MUTUARIOS DO SETOR PRIVADO, OBSERVADO O TETO DE US$50 MILHOES PARA O MES DE JANEIRO DE 1986."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=978"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 978
 

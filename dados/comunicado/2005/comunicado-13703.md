@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13703"
+id: "bcb:comunicado:13703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13703"
 titulo: "COMUNICADO N. 013703"
-data_publicacao: "2005-09-09"
+data: "2005-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Raul Soares Ltda., em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-09"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Raul Soares Ltda., em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013703
 

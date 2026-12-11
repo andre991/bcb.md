@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3367"
+id: "bcb:comunicado:3367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3367"
 titulo: "COMUNICADO N. 003367"
-data_publicacao: "1993-06-16"
+data: "1993-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A SUSPENSAO DO IMPEDIMENTO PA- RA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL, NA FORMA DO MCR 1-6-12 E MCA 1-4-12."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-16"
 ementa: "COMUNICA A SUSPENSAO DO IMPEDIMENTO PA- RA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL, NA FORMA DO MCR 1-6-12 E MCA 1-4-12."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003367
 

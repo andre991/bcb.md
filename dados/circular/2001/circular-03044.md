@@ -1,15 +1,20 @@
 ---
-id: "circular-3044"
+id: "bcb:circular:3044"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3044"
 titulo: "Circular Nº 3.044"
-data_publicacao: "2001-07-05"
+data: "2001-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3044"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-05"
 ementa: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3044"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.044
 

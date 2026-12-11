@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4702"
+id: "bcb:comunicado:4702"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4702"
 titulo: "COMUNICADO N. 004702"
-data_publicacao: "1995-07-31"
+data: "1995-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Cria contas especificas no Sistema Es- pecial de Liquidacao e de Custodia (SE- LIC), para registrar os titulos inte- grantes da carteira de fundos de inves- timento financeiro regulamentados pela Circular n. 2.594, de 21.07.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4702"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-31"
 ementa: "Cria contas especificas no Sistema Es- pecial de Liquidacao e de Custodia (SE- LIC), para registrar os titulos inte- grantes da carteira de fundos de inves- timento financeiro regulamentados pela Circular n. 2.594, de 21.07.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4702"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004702
 

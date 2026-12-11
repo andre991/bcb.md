@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-715"
+id: "bcb:instrucao-normativa-bcb:715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "715"
 titulo: "Instrução Normativa BCB N° 715"
-data_publicacao: "2026-03-06"
+data: "2026-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos acerca da dedução da exigibilidade de recolhimento compulsório sobre recursos à vista e sobre recursos a prazo, de que trata a Resolução BCB nº 551, de 3 de março de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-06"
 ementa: "Divulga esclarecimentos acerca da dedução da exigibilidade de recolhimento compulsório sobre recursos à vista e sobre recursos a prazo, de que trata a Resolução BCB nº 551, de 3 de março de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 715
 

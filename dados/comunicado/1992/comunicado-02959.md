@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2959"
+id: "bcb:comunicado:2959"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2959"
 titulo: "COMUNICADO N. 002959"
-data_publicacao: "1992-08-07"
+data: "1992-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA CREDENCIAMENTO DE EMPRESA DE TRANSPORTE AEREO INTERNACIONAL NOS TER- MOS DO COMUNICADO DECAM N. 1.025, DE 10.07.87."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2959"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-07"
 ementa: "DIVULGA CREDENCIAMENTO DE EMPRESA DE TRANSPORTE AEREO INTERNACIONAL NOS TER- MOS DO COMUNICADO DECAM N. 1.025, DE 10.07.87."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2959"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002959
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18402"
+id: "bcb:comunicado:18402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18402"
 titulo: "COMUNICADO N. 018402"
-data_publicacao: "2009-04-30"
+data: "2009-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de taxas para concessão de empréstimo em moeda estrangeira pelo Banco Central do Brasil a instituições financeiras bancárias autorizadas a operar no mercado de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-30"
 ementa: "Divulga a realização de leilão de taxas para concessão de empréstimo em moeda estrangeira pelo Banco Central do Brasil a instituições financeiras bancárias autorizadas a operar no mercado de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018402
 

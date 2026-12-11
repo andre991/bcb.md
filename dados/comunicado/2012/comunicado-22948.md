@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22948"
+id: "bcb:comunicado:22948"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22948"
 titulo: "Comunicado Nº 22.948"
-data_publicacao: "2012-09-17"
+data: "2012-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22948"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-17"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22948"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.948
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16957"
+id: "bcb:comunicado:16957"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16957"
 titulo: "COMUNICADO N. 016957"
-data_publicacao: "2008-05-29"
+data: "2008-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa Crédito de Livre Admissão de Associados Norte Mato- Grossense - SICREDI Norte - MT"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16957"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-29"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa Crédito de Livre Admissão de Associados Norte Mato- Grossense - SICREDI Norte - MT"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16957"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016957
 

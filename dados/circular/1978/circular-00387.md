@@ -1,15 +1,20 @@
 ---
-id: "circular-387"
+id: "bcb:circular:387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "387"
 titulo: "Circular Nº 387"
-data_publicacao: "1978-07-20"
+data: "1978-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO CONTABIL DOS BANCOS COMERCIAIS - COBAN."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-07-20"
 ementa: "PLANO CONTABIL DOS BANCOS COMERCIAIS - COBAN."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 387
 

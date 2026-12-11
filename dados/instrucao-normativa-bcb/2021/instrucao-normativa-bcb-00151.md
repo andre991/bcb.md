@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-151"
+id: "bcb:instrucao-normativa-bcb:151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "151"
 titulo: "Instrução Normativa BCB N° 151"
-data_publicacao: "2021-09-03"
+data: "2021-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos operacionais para a cobrança e o pagamento da tarifa de intercâmbio que incide sobre cada Pix com finalidade de saque ou de troco."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-03"
 ementa: "Estabelece os procedimentos operacionais para a cobrança e o pagamento da tarifa de intercâmbio que incide sobre cada Pix com finalidade de saque ou de troco."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 151
 

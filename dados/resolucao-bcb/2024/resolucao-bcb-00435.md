@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-435"
+id: "bcb:resolucao-bcb:435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "435"
 titulo: "Resolução BCB N° 435"
-data_publicacao: "2024-11-28"
+data: "2024-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 2, de 12 de agosto de 2020, que dispõe sobre os critérios gerais para elaboração e divulgação de demonstrações financeiras individuais e consolidadas pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil e sobre os procedimentos para elaboração, divulgação e remessa de demonstrações financeiras que devem ser observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-28"
 ementa: "Altera a Resolução BCB nº 2, de 12 de agosto de 2020, que dispõe sobre os critérios gerais para elaboração e divulgação de demonstrações financeiras individuais e consolidadas pelas administradoras de consórcio, pelas instituições de pagamento, pelas sociedades corretoras de títulos e valores mobiliários, pelas sociedades distribuidoras de títulos e valores mobiliários e pelas sociedades corretoras de câmbio autorizadas a funcionar pelo Banco Central do Brasil e sobre os procedimentos para elaboração, divulgação e remessa de demonstrações financeiras que devem ser observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 435
 

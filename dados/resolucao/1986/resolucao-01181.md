@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1181"
+id: "bcb:resolucao:1181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1181"
 titulo: "Resolução Nº 1.181"
-data_publicacao: "1986-09-04"
+data: "1986-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES RELATIVAS A UMA QUOTA DE 5000 TONELADAS DE \"PIGMENTOS A BASE DE DIOXIDO DE TITANIO, COM MODIFICADORES, TIPO RUTILO\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-04"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES RELATIVAS A UMA QUOTA DE 5000 TONELADAS DE \"PIGMENTOS A BASE DE DIOXIDO DE TITANIO, COM MODIFICADORES, TIPO RUTILO\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.181
 

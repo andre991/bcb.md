@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4320"
+id: "bcb:resolucao:4320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4320"
 titulo: "Resolução Nº 4.320"
-data_publicacao: "2014-03-27"
+data: "2014-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.516, de 6 de dezembro de 2007, que dispõe sobre liquidação antecipada de contratos de concessão de crédito e de arrendamento mercantil financeiro e estabelece critérios para cálculo do valor presente para amortização ou liquidação desses contratos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-27"
 ementa: "Altera a Resolução nº 3.516, de 6 de dezembro de 2007, que dispõe sobre liquidação antecipada de contratos de concessão de crédito e de arrendamento mercantil financeiro e estabelece critérios para cálculo do valor presente para amortização ou liquidação desses contratos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.320
 

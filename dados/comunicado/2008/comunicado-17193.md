@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17193"
+id: "bcb:comunicado:17193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17193"
 titulo: "COMUNICADO N. 017193"
-data_publicacao: "2008-08-01"
+data: "2008-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos para solicitação de inserção de serviços na Rede do Sistema Financeiro Nacional - RSFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-01"
 ementa: "Comunica procedimentos para solicitação de inserção de serviços na Rede do Sistema Financeiro Nacional - RSFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017193
 

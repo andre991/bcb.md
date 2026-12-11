@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36247"
+id: "bcb:comunicado:36247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36247"
 titulo: "Comunicado N° 36.247"
-data_publicacao: "2020-10-05"
+data: "2020-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/11/2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-05"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/11/2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.247
 

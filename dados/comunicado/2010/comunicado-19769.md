@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19769"
+id: "bcb:comunicado:19769"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19769"
 titulo: "COMUNICADO N. 019769"
-data_publicacao: "2010-05-31"
+data: "2010-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Luz Ltda. - SICOOB CREDILUZ."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19769"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-31"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Luz Ltda. - SICOOB CREDILUZ."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19769"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019769
 

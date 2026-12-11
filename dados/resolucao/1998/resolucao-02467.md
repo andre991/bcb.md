@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2467"
+id: "bcb:resolucao:2467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2467"
 titulo: "Resolução Nº 2.467"
-data_publicacao: "1998-02-19"
+data: "1998-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta às entidades fechadas de previdência privada a integralização, com ações, de quotas de fundos mútuos de investimento em ações - carteira livre."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-19"
 ementa: "Faculta às entidades fechadas de previdência privada a integralização, com ações, de quotas de fundos mútuos de investimento em ações - carteira livre."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.467
 

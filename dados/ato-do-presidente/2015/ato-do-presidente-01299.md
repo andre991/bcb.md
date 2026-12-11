@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1299"
+id: "bcb:ato-do-presidente:1299"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1299"
 titulo: "Ato do Presidente N° 1.299"
-data_publicacao: "2015-09-03"
+data: "2015-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Morada Administradora de Cartões de Crédito Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1299"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-03"
 ementa: "Declara cessada a liquidação extrajudicial da Morada Administradora de Cartões de Crédito Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1299"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.299
 

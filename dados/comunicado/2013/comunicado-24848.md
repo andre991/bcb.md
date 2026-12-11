@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24848"
+id: "bcb:comunicado:24848"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24848"
 titulo: "Comunicado Nº 24.848"
-data_publicacao: "2013-11-21"
+data: "2013-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração/direção na Ático Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24848"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração/direção na Ático Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24848"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.848
 

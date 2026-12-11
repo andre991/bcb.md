@@ -1,15 +1,20 @@
 ---
-id: "circular-2668"
+id: "bcb:circular:2668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2668"
 titulo: "Circular Nº 2.668"
-data_publicacao: "1996-02-28"
+data: "1996-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Especifica operações não sujeitas ao disposto no art. 1º da Resolução nº 2.118/94, e nos arts. 1º e 2º da Circular nº 2.499/94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-28"
 ementa: "Especifica operações não sujeitas ao disposto no art. 1º da Resolução nº 2.118/94, e nos arts. 1º e 2º da Circular nº 2.499/94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.668
 

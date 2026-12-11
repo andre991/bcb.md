@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4569"
+id: "bcb:resolucao:4569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4569"
 titulo: "Resolução N° 4.569"
-data_publicacao: "2017-05-26"
+data: "2017-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o depósito de garantias no exterior para aplicações de investidores não residentes no Brasil nos mercados financeiro e de capitais no País, cursadas no âmbito de câmaras e de prestadores de serviços de compensação e de liquidação, e altera a Resolução nº 4.373, de 29 de setembro de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-26"
 ementa: "Dispõe sobre o depósito de garantias no exterior para aplicações de investidores não residentes no Brasil nos mercados financeiro e de capitais no País, cursadas no âmbito de câmaras e de prestadores de serviços de compensação e de liquidação, e altera a Resolução nº 4.373, de 29 de setembro de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.569
 

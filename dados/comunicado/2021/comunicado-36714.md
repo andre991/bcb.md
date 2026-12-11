@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36714"
+id: "bcb:comunicado:36714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36714"
 titulo: "Comunicado N° 36.714"
-data_publicacao: "2021-02-02"
+data: "2021-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 30 e 31 de janeiro e 1 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-02"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 30 e 31 de janeiro e 1 de fevereiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.714
 

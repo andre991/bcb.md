@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2715"
+id: "bcb:carta-circular:2715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2715"
 titulo: "Carta Circular Nº 2.715"
-data_publicacao: "1997-01-15"
+data: "1997-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a cobrança de tarifas pela utilização de documento de crédito DOC \"D\" e cheque específico previstos na Circular nº 2.733, de 02.01.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-15"
 ementa: "Dispõe sobre a cobrança de tarifas pela utilização de documento de crédito DOC \"D\" e cheque específico previstos na Circular nº 2.733, de 02.01.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.715
 

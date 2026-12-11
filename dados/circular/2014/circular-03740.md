@@ -1,15 +1,20 @@
 ---
-id: "circular-3740"
+id: "bcb:circular:3740"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3740"
 titulo: "Circular Nº 3.740"
-data_publicacao: "2014-12-24"
+data: "2014-12-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.429, de 14 de janeiro de 2009, que estabelece procedimentos para a remessa de informações relativas às exposições ao risco de mercado e à apuração das respectivas parcelas no cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3740"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-24"
 ementa: "Altera a Circular nº 3.429, de 14 de janeiro de 2009, que estabelece procedimentos para a remessa de informações relativas às exposições ao risco de mercado e à apuração das respectivas parcelas no cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3740"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.740
 

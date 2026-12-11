@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3053"
+id: "bcb:carta-circular:3053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3053"
 titulo: "Carta Circular Nº 3.053"
-data_publicacao: "2002-11-07"
+data: "2002-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a celebração eletrônica de operações de câmbio interbancárias e fixa horário para registro e confirmação das operações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-07"
 ementa: "Dispõe sobre a celebração eletrônica de operações de câmbio interbancárias e fixa horário para registro e confirmação das operações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.053
 

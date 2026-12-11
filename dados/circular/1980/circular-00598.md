@@ -1,15 +1,20 @@
 ---
-id: "circular-598"
+id: "bcb:circular:598"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "598"
 titulo: "Circular Nº 598"
-data_publicacao: "1980-12-31"
+data: "1980-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza os roteiros para instrução de processos de interesse das instituições subordinadas à área bancária e baixa normas complementares."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=598"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-31"
 ementa: "Atualiza os roteiros para instrução de processos de interesse das instituições subordinadas à área bancária e baixa normas complementares."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=598"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 598
 

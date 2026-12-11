@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-37"
+id: "bcb:ato-de-diretor:37"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "37"
 titulo: "ATO-DE-DIRETOR N. 000037"
-data_publicacao: "1997-04-24"
+data: "1997-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa QUINAN ADMINISTRADORA DE CONSORCIOS LTDA.(CGC n. 33.637.547/0001-51), em liquidacao extrajudi- cial, com sede em Goiania (GO), COMISSAO composta pelo Sr. EDUARDO AUGUSTO QUADROS E ALMEIDA, (matricula n. 2.725.095-4), na funcao de Presidente, e pelos Srs. FRANCISCO JOSE BIZERRA DE CARVALHO (matricu- la n. 3.429.888-6) e LEONARDO LIMA E SA (matricula n. 6.208.383-X), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=37"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-24"
 ementa: "nomear, para proceder a INQUERITO na empresa QUINAN ADMINISTRADORA DE CONSORCIOS LTDA.(CGC n. 33.637.547/0001-51), em liquidacao extrajudi- cial, com sede em Goiania (GO), COMISSAO composta pelo Sr. EDUARDO AUGUSTO QUADROS E ALMEIDA, (matricula n. 2.725.095-4), na funcao de Presidente, e pelos Srs. FRANCISCO JOSE BIZERRA DE CARVALHO (matricu- la n. 3.429.888-6) e LEONARDO LIMA E SA (matricula n. 6.208.383-X), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=37"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000037
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28980"
+id: "bcb:comunicado:28980"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28980"
 titulo: "Comunicado N° 28.980"
-data_publicacao: "2016-01-08"
+data: "2016-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial de Banco Azteca do Brasil S.A., a nomeação do respectivo liquidante e a indisponibilidade dos bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28980"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-08"
 ementa: "Comunica a decretação da liquidação extrajudicial de Banco Azteca do Brasil S.A., a nomeação do respectivo liquidante e a indisponibilidade dos bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28980"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.980
 

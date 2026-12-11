@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1635"
+id: "bcb:resolucao:1635"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1635"
 titulo: "Resolução Nº 1.635"
-data_publicacao: "1989-08-28"
+data: "1989-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "PISO DE APLICACOES NO CREDITO RURAL - FIXACAO DE CRITERIOS PARA ATUACAO DAS INSTITUICOES FINANCEIRAS A PARTIR DE 01/08/89 - ESTABELECE NOVAS NORMAS QUE REGERAO O PISO DE APLICACOES OBRIGATORIAS EM CREDITO RURAL, ESTABELECIDO PELA RESOLUCAO 1505, DE 04/08/88 - REVOGACAO DAS RESOLUCOES 1130 E 1131, DE 15/05/86, 1188, DE 05/09/86, 1204, DE 30/10/86, 1255, DE 28/01/87, DE 28/01/87, 1347, DE 18/06/87, 1349, DE 01/07/87, 1454, DE 27/01/88, 1498, DE 27/07/87, 1505, DE 04/08/88, 1585, DE 01/03//89, 1599, DE 03/04/89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1635"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-28"
 ementa: "PISO DE APLICACOES NO CREDITO RURAL - FIXACAO DE CRITERIOS PARA ATUACAO DAS INSTITUICOES FINANCEIRAS A PARTIR DE 01/08/89 - ESTABELECE NOVAS NORMAS QUE REGERAO O PISO DE APLICACOES OBRIGATORIAS EM CREDITO RURAL, ESTABELECIDO PELA RESOLUCAO 1505, DE 04/08/88 - REVOGACAO DAS RESOLUCOES 1130 E 1131, DE 15/05/86, 1188, DE 05/09/86, 1204, DE 30/10/86, 1255, DE 28/01/87, DE 28/01/87, 1347, DE 18/06/87, 1349, DE 01/07/87, 1454, DE 27/01/88, 1498, DE 27/07/87, 1505, DE 04/08/88, 1585, DE 01/03//89, 1599, DE 03/04/89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1635"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.635
 

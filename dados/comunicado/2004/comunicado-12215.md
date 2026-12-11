@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12215"
+id: "bcb:comunicado:12215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12215"
 titulo: "COMUNICADO N. 012215"
-data_publicacao: "2004-06-02"
+data: "2004-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Agência de Fomento do Amapá S/A - AFAP"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Agência de Fomento do Amapá S/A - AFAP"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012215
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3552"
+id: "bcb:carta-circular:3552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3552"
 titulo: "Carta Circular Nº 3.552"
-data_publicacao: "2012-05-17"
+data: "2012-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a forma de envio de informações diárias relativas a negociações com depósitos a prazo, realizadas com base na Taxa Básica Financeira (TBF), em conformidade ao que dispõe o art. 2º da Circular nº 2.132, de 6 de fevereiro de 1992."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-17"
 ementa: "Divulga a forma de envio de informações diárias relativas a negociações com depósitos a prazo, realizadas com base na Taxa Básica Financeira (TBF), em conformidade ao que dispõe o art. 2º da Circular nº 2.132, de 6 de fevereiro de 1992."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.552
 

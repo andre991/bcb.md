@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2996"
+id: "bcb:resolucao:2996"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2996"
 titulo: "Resolução Nº 2.996"
-data_publicacao: "2002-07-03"
+data: "2002-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre direcionamento dos recursos controlados do crédito rural, financiamentos de custeio e de comercialização e estabelece outras condições para o crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2996"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-03"
 ementa: "Dispõe sobre direcionamento dos recursos controlados do crédito rural, financiamentos de custeio e de comercialização e estabelece outras condições para o crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2996"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.996
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2752"
+id: "bcb:circular:2752"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2752"
 titulo: "Circular Nº 2.752"
-data_publicacao: "1997-04-23"
+data: "1997-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a fixação de critério para a cobrança de multa por atraso ou retificação de informações relativas ao recolhimento compulsório/encaixe obrigatório."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2752"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-23"
 ementa: "Dispõe sobre a fixação de critério para a cobrança de multa por atraso ou retificação de informações relativas ao recolhimento compulsório/encaixe obrigatório."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2752"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.752
 

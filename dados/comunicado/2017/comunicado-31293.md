@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31293"
+id: "bcb:comunicado:31293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31293"
 titulo: "Comunicado N° 31.293"
-data_publicacao: "2017-10-16"
+data: "2017-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições participantes alteração no Sistema BACEN JUD 2.0 e revogação do Comunicado nº 30.265, de 22.12.2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-16"
 ementa: "Comunica às instituições participantes alteração no Sistema BACEN JUD 2.0 e revogação do Comunicado nº 30.265, de 22.12.2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.293
 

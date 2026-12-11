@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18684"
+id: "bcb:comunicado:18684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18684"
 titulo: "COMUNICADO N. 018684"
-data_publicacao: "2009-07-09"
+data: "2009-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banestes S.A. - Banco do Estado do Espírito Santo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banestes S.A. - Banco do Estado do Espírito Santo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018684
 

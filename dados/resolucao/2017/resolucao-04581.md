@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4581"
+id: "bcb:resolucao:4581"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4581"
 titulo: "Resolução N° 4.581"
-data_publicacao: "2017-06-07"
+data: "2017-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as regras de subdirecionamento dos recursos captados por meio de emissão da Letra de Crédito do Agronegócio (LCA) e introduz outros ajustes na Seção 6-7 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4581"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-07"
 ementa: "Altera as regras de subdirecionamento dos recursos captados por meio de emissão da Letra de Crédito do Agronegócio (LCA) e introduz outros ajustes na Seção 6-7 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4581"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.581
 

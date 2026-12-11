@@ -1,15 +1,20 @@
 ---
-id: "circular-1221"
+id: "bcb:circular:1221"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1221"
 titulo: "Circular Nº 1.221"
-data_publicacao: "1987-08-27"
+data: "1987-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS DE POUPANCA - PROPOSTA DE EQUIPARACAO A PESSOAS FISICAS PARA EFEITO DE CREDITO DE RENDIMENTOS - ALTERACAO DA RESOLUCAO 1235, DE 30/12/86, A FIM DE EXCLUIR AS PESSOAS JURIDICAS SEM FINS LUCRATIVOS PARA EFEITO DA PERIODICIDADE DOS CREDITOS DE RENDIMENTOS NAS CONTAS DE POUPANCA LIVRE - PROPOE QUE PARA EFEITO DESSES DEPOSITOS SEJAM OBSERVADOS OS PROCEDIMENTOS DE QUE TRATA A RESOLUCAO 1236, DE 30/12/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1221"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-27"
 ementa: "DEPOSITOS DE POUPANCA - PROPOSTA DE EQUIPARACAO A PESSOAS FISICAS PARA EFEITO DE CREDITO DE RENDIMENTOS - ALTERACAO DA RESOLUCAO 1235, DE 30/12/86, A FIM DE EXCLUIR AS PESSOAS JURIDICAS SEM FINS LUCRATIVOS PARA EFEITO DA PERIODICIDADE DOS CREDITOS DE RENDIMENTOS NAS CONTAS DE POUPANCA LIVRE - PROPOE QUE PARA EFEITO DESSES DEPOSITOS SEJAM OBSERVADOS OS PROCEDIMENTOS DE QUE TRATA A RESOLUCAO 1236, DE 30/12/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1221"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.221
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3680"
+id: "bcb:comunicado:3680"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3680"
 titulo: "COMUNICADO N. 003680"
-data_publicacao: "1994-01-13"
+data: "1994-01-13"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3680"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-13"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3680"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003680
 

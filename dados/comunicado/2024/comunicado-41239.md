@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41239"
+id: "bcb:comunicado:41239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41239"
 titulo: "Comunicado N° 41.239"
-data_publicacao: "2024-02-09"
+data: "2024-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações relativas ao pedido de cancelamento de autorização para funcionamento da Pan Administradora de Consórcio Ltda., de 30 de janeiro de 2024 (PE 263749)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-02-09"
 ementa: "Divulga informações relativas ao pedido de cancelamento de autorização para funcionamento da Pan Administradora de Consórcio Ltda., de 30 de janeiro de 2024 (PE 263749)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.239
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-11"
+id: "bcb:circular:11"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "11"
 titulo: "Circular Nº 11"
-data_publicacao: "1965-09-08"
+data: "1965-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a estrutura básica do Banco Central a partir de 3/9/1965."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=11"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-09-08"
 ementa: "Comunica a estrutura básica do Banco Central a partir de 3/9/1965."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=11"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 11
 

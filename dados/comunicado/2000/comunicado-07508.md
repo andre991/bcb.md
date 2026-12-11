@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7508"
+id: "bcb:comunicado:7508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7508"
 titulo: "COMUNICADO N. 007508"
-data_publicacao: "2000-05-09"
+data: "2000-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Badesc - Agencia Catarinense de Fomento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-09"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Badesc - Agencia Catarinense de Fomento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007508
 

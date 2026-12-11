@@ -1,15 +1,20 @@
 ---
-id: "circular-1988"
+id: "bcb:circular:1988"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1988"
 titulo: "Circular Nº 1.988"
-data_publicacao: "1991-07-16"
+data: "1991-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga decisão da diretoria relacionada com o plano de conversão da dívida externa para fins ambientais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1988"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-16"
 ementa: "Divulga decisão da diretoria relacionada com o plano de conversão da dívida externa para fins ambientais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1988"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.988
 

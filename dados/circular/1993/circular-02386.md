@@ -1,15 +1,20 @@
 ---
-id: "circular-2386"
+id: "bcb:circular:2386"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2386"
 titulo: "Circular Nº 2.386"
-data_publicacao: "1993-12-02"
+data: "1993-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova Regulamento anexo que disciplina a constituição e o funcionamento de grupos de consórcio referenciados em bens móveis duráveis que especifica e estabelece critérios para a administração de grupos da espécie."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2386"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-02"
 ementa: "Aprova Regulamento anexo que disciplina a constituição e o funcionamento de grupos de consórcio referenciados em bens móveis duráveis que especifica e estabelece critérios para a administração de grupos da espécie."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2386"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.386
 

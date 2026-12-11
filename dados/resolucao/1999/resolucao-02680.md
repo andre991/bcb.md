@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2680"
+id: "bcb:resolucao:2680"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2680"
 titulo: "Resolução Nº 2.680"
-data_publicacao: "1999-12-21"
+data: "1999-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de Empréstimo do Governo Federal para produtos da safra Norte/ Nordeste 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2680"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-21"
 ementa: "Dispõe sobre concessão de Empréstimo do Governo Federal para produtos da safra Norte/ Nordeste 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2680"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.680
 

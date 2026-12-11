@@ -1,15 +1,20 @@
 ---
-id: "circular-3201"
+id: "bcb:circular:3201"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3201"
 titulo: "Circular Nº 3.201"
-data_publicacao: "2003-08-20"
+data: "2003-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos a serem observados pelas cooperativas de crédito para instrução de processos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3201"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-08-20"
 ementa: "Dispõe sobre procedimentos a serem observados pelas cooperativas de crédito para instrução de processos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3201"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.201
 

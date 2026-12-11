@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22652"
+id: "bcb:comunicado:22652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22652"
 titulo: "Comunicado Nº 22.652"
-data_publicacao: "2012-06-25"
+data: "2012-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde e Empresários da Região do Iguaçu"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Profissionais da Saúde e Empresários da Região do Iguaçu"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.652
 

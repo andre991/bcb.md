@@ -1,15 +1,20 @@
 ---
-id: "resolucao-366"
+id: "bcb:resolucao:366"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "366"
 titulo: "Resolução Nº 366"
-data_publicacao: "1976-04-09"
+data: "1976-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o Regulamento anexo, que disciplina os compromissos de recompra ou compra e de revenda ou venda de títulos de renda fixa negociados no mercado de capitais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=366"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-04-09"
 ementa: "Aprova o Regulamento anexo, que disciplina os compromissos de recompra ou compra e de revenda ou venda de títulos de renda fixa negociados no mercado de capitais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=366"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 366
 

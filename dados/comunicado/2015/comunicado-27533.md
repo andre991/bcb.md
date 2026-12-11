@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27533"
+id: "bcb:comunicado:27533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27533"
 titulo: "Comunicado Nº 27.533"
-data_publicacao: "2015-03-26"
+data: "2015-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o levantamento do gravame de indisponibilidade sobre os bens do controlador e dos ex-administradores do Banco Vega S.A e a continuidade do gravame de indisponibilidade sobre os bens dos ex-administradores da Vega S.A. Corretora de Câmbio e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-26"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o levantamento do gravame de indisponibilidade sobre os bens do controlador e dos ex-administradores do Banco Vega S.A e a continuidade do gravame de indisponibilidade sobre os bens dos ex-administradores da Vega S.A. Corretora de Câmbio e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.533
 

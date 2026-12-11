@@ -1,15 +1,20 @@
 ---
-id: "circular-1660"
+id: "bcb:circular:1660"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1660"
 titulo: "Circular Nº 1.660"
-data_publicacao: "1990-04-10"
+data: "1990-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - PORTARIA MEFP 102, DE 05/04/90 - REGULAMENTACAO DA CONVERSAO ADICIONAL DE CRUZADOS NOVOS EM CRUZEIROS PARA ARMADORES DE PESCA, PESSOAS FISICAS REGISTRADAS NO INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS RENOVAVEIS (IBAMA) QUE TENHAM DISPONIBILIDADES, PARA FINS DE PAGAMENTO DE SALARIOS DO MES DE MARCO DE 1990."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1660"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-10"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - PORTARIA MEFP 102, DE 05/04/90 - REGULAMENTACAO DA CONVERSAO ADICIONAL DE CRUZADOS NOVOS EM CRUZEIROS PARA ARMADORES DE PESCA, PESSOAS FISICAS REGISTRADAS NO INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS RENOVAVEIS (IBAMA) QUE TENHAM DISPONIBILIDADES, PARA FINS DE PAGAMENTO DE SALARIOS DO MES DE MARCO DE 1990."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1660"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.660
 

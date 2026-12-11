@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2083"
+id: "bcb:comunicado:2083"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2083"
 titulo: "COMUNICADO N. 002083"
-data_publicacao: "1990-04-23"
+data: "1990-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "DEFINE REGISTROS CONTABEIS PARA DEPO- SITOS EM MOEDAS ESTRANGEIRAS, NO BANCO CENTRAL, NO EXTERIOR, NOS TERMOS DAS CIRCULARES N. 1.612, DE 21.3.90, E N. 1.684, DE 20.4.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2083"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-23"
 ementa: "DEFINE REGISTROS CONTABEIS PARA DEPO- SITOS EM MOEDAS ESTRANGEIRAS, NO BANCO CENTRAL, NO EXTERIOR, NOS TERMOS DAS CIRCULARES N. 1.612, DE 21.3.90, E N. 1.684, DE 20.4.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2083"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002083
 

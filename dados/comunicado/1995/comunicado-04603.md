@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4603"
+id: "bcb:comunicado:4603"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4603"
 titulo: "COMUNICADO N. 004603"
-data_publicacao: "1995-05-26"
+data: "1995-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 25 de maio de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4603"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-26"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 25 de maio de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4603"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004603
 

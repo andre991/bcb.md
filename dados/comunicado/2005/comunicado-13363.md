@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13363"
+id: "bcb:comunicado:13363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13363"
 titulo: "COMUNICADO N. 013363"
-data_publicacao: "2005-05-18"
+data: "2005-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Ponto Frio Leasing S.A. Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-18"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Ponto Frio Leasing S.A. Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013363
 

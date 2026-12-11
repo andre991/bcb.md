@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2709"
+id: "bcb:carta-circular:2709"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2709"
 titulo: "Carta Circular Nº 2.709"
-data_publicacao: "1996-12-27"
+data: "1996-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a inclusao de codigos de grupo no Regulamento do Contrato de Cambio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2709"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-27"
 ementa: "Divulga a inclusao de codigos de grupo no Regulamento do Contrato de Cambio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2709"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.709
 

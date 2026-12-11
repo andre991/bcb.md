@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22589"
+id: "bcb:comunicado:22589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22589"
 titulo: "Comunicado Nº 22.589"
-data_publicacao: "2012-06-05"
+data: "2012-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica instruções sobre o envio do documento de código 3026, do Sistema de Informações de Créditos (SCR), referente à data-base de dezembro de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-05"
 ementa: "Comunica instruções sobre o envio do documento de código 3026, do Sistema de Informações de Créditos (SCR), referente à data-base de dezembro de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.589
 

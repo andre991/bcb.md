@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28446"
+id: "bcb:comunicado:28446"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28446"
 titulo: "Comunicado N° 28.446"
-data_publicacao: "2015-09-14"
+data: "2015-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Cacique S/A e do Banco Pecunia S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28446"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-14"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Cacique S/A e do Banco Pecunia S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28446"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.446
 

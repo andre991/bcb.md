@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29181"
+id: "bcb:comunicado:29181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29181"
 titulo: "Comunicado N° 29.181"
-data_publicacao: "2016-03-07"
+data: "2016-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 4 de março de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-07"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 4 de março de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.181
 

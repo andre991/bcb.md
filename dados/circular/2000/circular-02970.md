@@ -1,15 +1,20 @@
 ---
-id: "circular-2970"
+id: "bcb:circular:2970"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2970"
 titulo: "Circular Nº 2.970"
-data_publicacao: "2000-03-16"
+data: "2000-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo para implementação e atendimento às disposições da Circular 2.957, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2970"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-16"
 ementa: "Altera o prazo para implementação e atendimento às disposições da Circular 2.957, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2970"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.970
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-839"
+id: "bcb:resolucao:839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "839"
 titulo: "Resolução Nº 839"
-data_publicacao: "1983-06-09"
+data: "1983-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa comissão para cobrir as despesas de custeio realizadas pelo Banco do Brasil e CEF, referente às tarefas previstas no regulamento do fundo de participacao PIS/PASEP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-09"
 ementa: "Fixa comissão para cobrir as despesas de custeio realizadas pelo Banco do Brasil e CEF, referente às tarefas previstas no regulamento do fundo de participacao PIS/PASEP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 839
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-329"
+id: "bcb:ato-do-presidente:329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "329"
 titulo: "ATO-PRESI N. 000329"
-data_publicacao: "1995-07-10"
+data: "1995-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da ADMINIS- TRADORA UBAENSE DE CONSORCIOS LTDA. (CGC n. 17.989.104/0001-73), com sede em Uba (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-10"
 ementa: "I - decretar a liquidacao extrajudicial da ADMINIS- TRADORA UBAENSE DE CONSORCIOS LTDA. (CGC n. 17.989.104/0001-73), com sede em Uba (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000329
 

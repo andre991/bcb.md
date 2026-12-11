@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-217"
+id: "bcb:resolucao-bcb:217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "217"
 titulo: "Resolução BCB N° 217"
-data_publicacao: "2022-03-30"
+data: "2022-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as condições para o registro das informações relativas às garantias constituídas sobre veículos automotores e imóveis, bem como das informações sobre a propriedade de veículos automotores, relacionadas às operações que especifica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-30"
 ementa: "Dispõe sobre as condições para o registro das informações relativas às garantias constituídas sobre veículos automotores e imóveis, bem como das informações sobre a propriedade de veículos automotores, relacionadas às operações que especifica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 217
 

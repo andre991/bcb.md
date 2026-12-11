@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23342"
+id: "bcb:comunicado:23342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23342"
 titulo: "Comunicado Nº 23.342"
-data_publicacao: "2013-01-07"
+data: "2013-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 04 de janeiro de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-07"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 04 de janeiro de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.342
 

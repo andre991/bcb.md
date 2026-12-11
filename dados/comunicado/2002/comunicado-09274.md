@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9274"
+id: "bcb:comunicado:9274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9274"
 titulo: "COMUNICADO N. 009274"
-data_publicacao: "2002-02-21"
+data: "2002-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquida- cao extrajudicial do Consorcio Nacional Litoral S/C Ltda., a nomeacao do respecti- vo liquidante e a incidencia de indisponi- bilidade sobre os bens do controlador e do ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-21"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquida- cao extrajudicial do Consorcio Nacional Litoral S/C Ltda., a nomeacao do respecti- vo liquidante e a incidencia de indisponi- bilidade sobre os bens do controlador e do ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009274
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4847"
+id: "bcb:resolucao-cmn:4847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4847"
 titulo: "Resolução CMN N° 4.847"
-data_publicacao: "2020-08-24"
+data: "2020-08-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre o Programa Emergencial de Acesso a Crédito na modalidade de garantia de recebíveis (Peac-Maquininhas), instituído pela Lei nº 14.042, de 19 de agosto de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-24"
 ementa: "Dispõe sobre o Programa Emergencial de Acesso a Crédito na modalidade de garantia de recebíveis (Peac-Maquininhas), instituído pela Lei nº 14.042, de 19 de agosto de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.847
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-599"
+id: "bcb:circular:599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "599"
 titulo: "Circular Nº 599"
-data_publicacao: "1981-01-12"
+data: "1981-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - REGULAMENTACAO DA RESOLUCAO 672, DE 22/01/81. OPERACOES DE CAMBIO RELATIVAS AS IMPORTACOES DE MERCADORIAS PELA ZONA FRANCA DE MANAUS E OUTRAS OPERACOES RELATIVAS AS IMPORTACOES DE BENS E SERVICOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-01-12"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - REGULAMENTACAO DA RESOLUCAO 672, DE 22/01/81. OPERACOES DE CAMBIO RELATIVAS AS IMPORTACOES DE MERCADORIAS PELA ZONA FRANCA DE MANAUS E OUTRAS OPERACOES RELATIVAS AS IMPORTACOES DE BENS E SERVICOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 599
 

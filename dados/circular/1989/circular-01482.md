@@ -1,15 +1,20 @@
 ---
-id: "circular-1482"
+id: "bcb:circular:1482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1482"
 titulo: "Circular Nº 1.482"
-data_publicacao: "1989-05-16"
+data: "1989-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o regulamento que disciplina a constituição e o funcionamento de Fundos de Investimento em Ouro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-05-16"
 ementa: "Aprova o regulamento que disciplina a constituição e o funcionamento de Fundos de Investimento em Ouro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.482
 

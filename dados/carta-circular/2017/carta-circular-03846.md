@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3846"
+id: "bcb:carta-circular:3846"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3846"
 titulo: "Carta Circular N° 3.846"
-data_publicacao: "2017-12-01"
+data: "2017-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e altera rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de reservas livres no Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3846"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-01"
 ementa: "Cria e altera rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro de reservas livres no Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3846"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.846
 

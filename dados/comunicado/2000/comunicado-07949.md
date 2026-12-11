@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7949"
+id: "bcb:comunicado:7949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7949"
 titulo: "COMUNICADO N. 007949"
-data_publicacao: "2000-10-25"
+data: "2000-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo estabelecido na Audiencia Publica n. 11, de 28 de setembro de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-25"
 ementa: "Prorroga o prazo estabelecido na Audiencia Publica n. 11, de 28 de setembro de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007949
 

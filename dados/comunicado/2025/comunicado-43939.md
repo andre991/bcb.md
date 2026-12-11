@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43939"
+id: "bcb:comunicado:43939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43939"
 titulo: "Comunicado N° 43.939"
-data_publicacao: "2025-09-29"
+data: "2025-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Ame Digital Brasil Instituição de Pagamento Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-29"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Ame Digital Brasil Instituição de Pagamento Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.939
 

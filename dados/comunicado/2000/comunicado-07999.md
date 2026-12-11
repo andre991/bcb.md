@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7999"
+id: "bcb:comunicado:7999"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7999"
 titulo: "COMUNICADO N. 007999"
-data_publicacao: "2000-11-16"
+data: "2000-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realizacao de operacao junto as instituicoes credenciadas a operar com o DEMAB."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7999"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-16"
 ementa: "Divulga a realizacao de operacao junto as instituicoes credenciadas a operar com o DEMAB."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7999"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007999
 

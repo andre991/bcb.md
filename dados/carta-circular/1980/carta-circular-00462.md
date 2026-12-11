@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-462"
+id: "bcb:carta-circular:462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "462"
 titulo: "Carta Circular Nº 462"
-data_publicacao: "1980-07-04"
+data: "1980-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA ALTERACAO NAS OPERACOES RELATIVAS A COMERCIALIZACAO DE ARROZ E FEIJAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-07-04"
 ementa: "COMUNICA ALTERACAO NAS OPERACOES RELATIVAS A COMERCIALIZACAO DE ARROZ E FEIJAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 462
 

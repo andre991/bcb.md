@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33117"
+id: "bcb:comunicado:33117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33117"
 titulo: "Comunicado N° 33.117"
-data_publicacao: "2019-02-06"
+data: "2019-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização para administrar grupos de consórcio, da Contempla Administradora de Consórcio Ltda., em consonância com o disposto no artigo 19, inciso I e §1º, da Circular nº 3.433, de 3 de fevereiro de 2009. PE 149547."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-06"
 ementa: "Divulga intenção de cancelar autorização para administrar grupos de consórcio, da Contempla Administradora de Consórcio Ltda., em consonância com o disposto no artigo 19, inciso I e §1º, da Circular nº 3.433, de 3 de fevereiro de 2009. PE 149547."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.117
 

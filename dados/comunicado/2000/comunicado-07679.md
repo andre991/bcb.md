@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7679"
+id: "bcb:comunicado:7679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7679"
 titulo: "COMUNICADO N. 007679"
-data_publicacao: "2000-07-10"
+data: "2000-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Itau S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-10"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Itau S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007679
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8957"
+id: "bcb:comunicado:8957"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8957"
 titulo: "COMUNICADO N. 008957"
-data_publicacao: "2001-10-18"
+data: "2001-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento tempora- rio do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8957"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-18"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento tempora- rio do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8957"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008957
 

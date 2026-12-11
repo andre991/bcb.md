@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28295"
+id: "bcb:comunicado:28295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28295"
 titulo: "Comunicado Nº 28.295"
-data_publicacao: "2015-08-13"
+data: "2015-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial do Banco BRJ S.A., a nomeação do respectivo liquidante e a indisponibilidade dos bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-13"
 ementa: "Comunica a decretação da liquidação extrajudicial do Banco BRJ S.A., a nomeação do respectivo liquidante e a indisponibilidade dos bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.295
 

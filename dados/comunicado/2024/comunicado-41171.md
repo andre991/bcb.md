@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41171"
+id: "bcb:comunicado:41171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41171"
 titulo: "Comunicado N° 41.171"
-data_publicacao: "2024-01-25"
+data: "2024-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-25"
 ementa: "Divulga nome de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.171
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3361"
+id: "bcb:carta-circular:3361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3361"
 titulo: "Carta Circular Nº 3.361"
-data_publicacao: "2008-12-19"
+data: "2008-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca do registro contábil de operações de venda ou de transferência de ativos financeiros de que trata a Resolução nº 3.533, de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-19"
 ementa: "Esclarece acerca do registro contábil de operações de venda ou de transferência de ativos financeiros de que trata a Resolução nº 3.533, de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.361
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3786"
+id: "bcb:circular:3786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3786"
 titulo: "Circular N° 3.786"
-data_publicacao: "2016-03-10"
+data: "2016-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.567, de 12 de dezembro de 2011, que dispõe sobre o fornecimento de informações relativas a operações de crédito ao Sistema de Informações de Créditos (SCR), de que trata a Resolução nº 3.658, de 17 de dezembro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-10"
 ementa: "Altera a Circular nº 3.567, de 12 de dezembro de 2011, que dispõe sobre o fornecimento de informações relativas a operações de crédito ao Sistema de Informações de Créditos (SCR), de que trata a Resolução nº 3.658, de 17 de dezembro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.786
 

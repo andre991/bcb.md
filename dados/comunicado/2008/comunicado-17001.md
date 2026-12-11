@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17001"
+id: "bcb:comunicado:17001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17001"
 titulo: "COMUNICADO N. 017001"
-data_publicacao: "2008-06-11"
+data: "2008-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Carrefour S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Carrefour S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017001
 

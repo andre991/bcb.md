@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-83"
+id: "bcb:ato-do-presidente:83"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "83"
 titulo: "ATO-PRESI N. 000083"
-data_publicacao: "1994-09-09"
+data: "1994-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o Inquerito a que procedeu na PADRAO S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS, sob intervencao, tendo em vista as conclusoes dos pareceres que o apreciaram."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=83"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-09"
 ementa: "arquivar o Inquerito a que procedeu na PADRAO S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS, sob intervencao, tendo em vista as conclusoes dos pareceres que o apreciaram."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=83"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000083
 

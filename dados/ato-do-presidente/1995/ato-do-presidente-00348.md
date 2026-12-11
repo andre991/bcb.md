@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-348"
+id: "bcb:ato-do-presidente:348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "348"
 titulo: "ATO-PRESI N. 000348"
-data_publicacao: "1995-08-08"
+data: "1995-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. WALDEMIR BANA das funcoes de liquidante da UNIPLAN ADMINISTRADORA DE CONSORCIOS S/C LTDA., ora sob regime de liquidacao extrajudicial, com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-08"
 ementa: "I - dispensar o Sr. WALDEMIR BANA das funcoes de liquidante da UNIPLAN ADMINISTRADORA DE CONSORCIOS S/C LTDA., ora sob regime de liquidacao extrajudicial, com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000348
 

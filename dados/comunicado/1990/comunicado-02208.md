@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2208"
+id: "bcb:comunicado:2208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2208"
 titulo: "COMUNICADO N. 002208"
-data_publicacao: "1990-10-16"
+data: "1990-10-16"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-16"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002208
 

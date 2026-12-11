@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1365"
+id: "bcb:carta-circular:1365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1365"
 titulo: "Carta Circular Nº 1.365"
-data_publicacao: "1986-02-28"
+data: "1986-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS COMPLEMENTARES A RES CMN 1100/86, QUE DISPOE QUE A UNIDADE DO SISTEMA MONETARIO BRASILEIRO DEIXA DE SER \"CRUZEIRO\" PASSANDO A DENOMINAR-SE \"CRUZADO\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-02-28"
 ementa: "BAIXA NORMAS COMPLEMENTARES A RES CMN 1100/86, QUE DISPOE QUE A UNIDADE DO SISTEMA MONETARIO BRASILEIRO DEIXA DE SER \"CRUZEIRO\" PASSANDO A DENOMINAR-SE \"CRUZADO\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.365
 

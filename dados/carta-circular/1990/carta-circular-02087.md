@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2087"
+id: "bcb:carta-circular:2087"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2087"
 titulo: "Carta Circular Nº 2.087"
-data_publicacao: "1990-05-15"
+data: "1990-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações efetuadas no Catálogo de Documentos - CADOC, instituído pela Circular n° 1.481, de 11.05.89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2087"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-15"
 ementa: "Comunica alterações efetuadas no Catálogo de Documentos - CADOC, instituído pela Circular n° 1.481, de 11.05.89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2087"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.087
 

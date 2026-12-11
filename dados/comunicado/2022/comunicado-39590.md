@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39590"
+id: "bcb:comunicado:39590"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39590"
 titulo: "Comunicado N° 39.590"
-data_publicacao: "2022-12-23"
+data: "2022-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39590"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-23"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39590"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.590
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38262"
+id: "bcb:comunicado:38262"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38262"
 titulo: "Comunicado N° 38.262"
-data_publicacao: "2022-01-31"
+data: "2022-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38262"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-31"
 ementa: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38262"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.262
 

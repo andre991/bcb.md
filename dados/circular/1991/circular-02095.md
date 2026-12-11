@@ -1,15 +1,20 @@
 ---
-id: "circular-2095"
+id: "bcb:circular:2095"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2095"
 titulo: "Circular Nº 2.095"
-data_publicacao: "1991-12-05"
+data: "1991-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE O ENQUADRAMENTO DE SUPLEMENTAÇÃO DE CRÉDITO NO PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2095"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-05"
 ementa: "DISPÕE SOBRE O ENQUADRAMENTO DE SUPLEMENTAÇÃO DE CRÉDITO NO PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2095"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.095
 

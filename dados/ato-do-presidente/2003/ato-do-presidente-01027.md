@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1027"
+id: "bcb:ato-do-presidente:1027"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1027"
 titulo: "ATO-PRESI N. 001027"
-data_publicacao: "2003-05-22"
+data: "2003-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da empresa BELA VISTA ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 90.862.921/0001- 56), com sede em Santa Rosa (RS);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1027"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-22"
 ementa: "I - decretar a liquidação extrajudicial da empresa BELA VISTA ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 90.862.921/0001- 56), com sede em Santa Rosa (RS);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1027"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001027
 

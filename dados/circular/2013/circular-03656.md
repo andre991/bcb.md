@@ -1,15 +1,20 @@
 ---
-id: "circular-3656"
+id: "bcb:circular:3656"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3656"
 titulo: "Circular Nº 3.656"
-data_publicacao: "2013-04-02"
+data: "2013-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.598, de 6 de junho de 2012, que institui o boleto de pagamento e suas espécies e dispõe sobre a sua emissão e apresentação e sobre a sistemática de liquidação das transferências de fundos a eles associados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3656"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-02"
 ementa: "Altera a Circular nº 3.598, de 6 de junho de 2012, que institui o boleto de pagamento e suas espécies e dispõe sobre a sua emissão e apresentação e sobre a sistemática de liquidação das transferências de fundos a eles associados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3656"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.656
 

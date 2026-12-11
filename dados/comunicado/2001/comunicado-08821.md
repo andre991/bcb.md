@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8821"
+id: "bcb:comunicado:8821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8821"
 titulo: "COMUNICADO N. 008821"
-data_publicacao: "2001-09-06"
+data: "2001-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Bradesco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-06"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Bradesco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008821
 

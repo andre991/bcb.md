@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20092"
+id: "bcb:comunicado:20092"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20092"
 titulo: "COMUNICADO N. 020092"
-data_publicacao: "2010-09-01"
+data: "2010-09-01"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20092"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-01"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20092"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020092
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3517"
+id: "bcb:circular:3517"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3517"
 titulo: "Circular Nº 3.517"
-data_publicacao: "2010-12-07"
+data: "2010-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.461, de 24 de julho de 2009, que consolida as regras sobre os procedimentos a serem adotados na prevenção e combate às atividades relacionadas com os crimes previstos na Lei nº 9.613, de 3 de março de 1998."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3517"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-07"
 ementa: "Altera a Circular nº 3.461, de 24 de julho de 2009, que consolida as regras sobre os procedimentos a serem adotados na prevenção e combate às atividades relacionadas com os crimes previstos na Lei nº 9.613, de 3 de março de 1998."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3517"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.517
 

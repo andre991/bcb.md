@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1711"
+id: "bcb:resolucao:1711"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1711"
 titulo: "Resolução Nº 1.711"
-data_publicacao: "1990-05-15"
+data: "1990-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA RECOLHIMENTO, AO BANCO CENTRAL DO BRASIL, DOS RECURSOS CORRESPONDENTES ÀS QUOTAS DE FUNDOS DE APLICAÇÕES DE CURTO PRAZO EMITIDAS SOB A FORMA AO PORTADOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1711"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-15"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA RECOLHIMENTO, AO BANCO CENTRAL DO BRASIL, DOS RECURSOS CORRESPONDENTES ÀS QUOTAS DE FUNDOS DE APLICAÇÕES DE CURTO PRAZO EMITIDAS SOB A FORMA AO PORTADOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1711"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.711
 

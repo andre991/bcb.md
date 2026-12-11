@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1300"
+id: "bcb:resolucao:1300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1300"
 titulo: "Resolução Nº 1.300"
-data_publicacao: "1987-03-31"
+data: "1987-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE NORMAS E VALORES PARA O FINANCIAMENTO DE CUSTEIO DAS CULTURAS DE TRIGO DE SEQUEIRO E TRITICALE NOS ESTADOS DO MATO GROSSO DO SUL, SAO PAULO, PARANA, SANTA CATARINA E RIO GRANDE DO SUL E TRIGO IRRIGADO EM TODO O TERRITORIO NACIONAL - SAFRA DE 1987."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-31"
 ementa: "CREDITO RURAL - ESTABELECE NORMAS E VALORES PARA O FINANCIAMENTO DE CUSTEIO DAS CULTURAS DE TRIGO DE SEQUEIRO E TRITICALE NOS ESTADOS DO MATO GROSSO DO SUL, SAO PAULO, PARANA, SANTA CATARINA E RIO GRANDE DO SUL E TRIGO IRRIGADO EM TODO O TERRITORIO NACIONAL - SAFRA DE 1987."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.300
 

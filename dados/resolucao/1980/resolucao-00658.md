@@ -1,15 +1,20 @@
 ---
-id: "resolucao-658"
+id: "bcb:resolucao:658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "658"
 titulo: "Resolução Nº 658"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL - BANCOS DE INVESTIMENTO, SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO, SOCIEDADES DISTRIBUIDORAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL - REAJUSTES DOS NIVEIS DE CAPITAIS MINIMOS - REVOGACAO DA RESOLUCAO 404, DE 23/12/76, DA RESOLUCAO 405, DE 23/12/76, DA RESOLUCAO 373 DE 09/04/76, E ALTERACAO DA RESOLUCAO 351, DE 17/11/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL - BANCOS DE INVESTIMENTO, SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO, SOCIEDADES DISTRIBUIDORAS E SOCIEDADES DE ARRENDAMENTO MERCANTIL - REAJUSTES DOS NIVEIS DE CAPITAIS MINIMOS - REVOGACAO DA RESOLUCAO 404, DE 23/12/76, DA RESOLUCAO 405, DE 23/12/76, DA RESOLUCAO 373 DE 09/04/76, E ALTERACAO DA RESOLUCAO 351, DE 17/11/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 658
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7137"
+id: "bcb:comunicado:7137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7137"
 titulo: "COMUNICADO N. 007137"
-data_publicacao: "1999-12-13"
+data: "1999-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de administracao na Levycam Corretora de Cambio e Valores Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-13"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de administracao na Levycam Corretora de Cambio e Valores Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007137
 

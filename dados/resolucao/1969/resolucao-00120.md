@@ -1,15 +1,20 @@
 ---
-id: "resolucao-120"
+id: "bcb:resolucao:120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "120"
 titulo: "Resolução Nº 120"
-data_publicacao: "1969-07-25"
+data: "1969-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "CONTRATOS DE CAMBIO - PRAZO PARA SUA LIQUIDACAO - OPERACOES FINANCEIRAS EXCLUSIVAMENTE PARA ENTREGA PRONTA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-07-25"
 ementa: "CONTRATOS DE CAMBIO - PRAZO PARA SUA LIQUIDACAO - OPERACOES FINANCEIRAS EXCLUSIVAMENTE PARA ENTREGA PRONTA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 120
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2140"
+id: "bcb:resolucao:2140"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2140"
 titulo: "Resolução Nº 2.140"
-data_publicacao: "1994-12-29"
+data: "1994-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Redução de alíquota do imposto de exportação para os países do Mercosul."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2140"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-29"
 ementa: "Redução de alíquota do imposto de exportação para os países do Mercosul."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2140"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.140
 

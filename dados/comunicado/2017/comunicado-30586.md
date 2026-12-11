@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30586"
+id: "bcb:comunicado:30586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30586"
 titulo: "Comunicado N° 30.586"
-data_publicacao: "2017-04-04"
+data: "2017-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Sadoc Corretora de Câmbio Ltda."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-04"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Sadoc Corretora de Câmbio Ltda."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.586
 

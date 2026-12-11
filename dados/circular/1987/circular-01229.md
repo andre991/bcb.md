@@ -1,15 +1,20 @@
 ---
-id: "circular-1229"
+id: "bcb:circular:1229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1229"
 titulo: "Circular Nº 1.229"
-data_publicacao: "1987-09-21"
+data: "1987-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS AOS BANCOS COMERCIAIS, DE INVESTIMENTO, CAIXAS ECONOMICAS E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO, DISCIPLINANDO AS OPERACOES DE CREDITO REALIZADAS COM PESSOAS FISICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-21"
 ementa: "BAIXA NORMAS AOS BANCOS COMERCIAIS, DE INVESTIMENTO, CAIXAS ECONOMICAS E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO, DISCIPLINANDO AS OPERACOES DE CREDITO REALIZADAS COM PESSOAS FISICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.229
 

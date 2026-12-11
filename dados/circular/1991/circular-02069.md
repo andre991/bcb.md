@@ -1,15 +1,20 @@
 ---
-id: "circular-2069"
+id: "bcb:circular:2069"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2069"
 titulo: "Circular Nº 2.069"
-data_publicacao: "1991-11-01"
+data: "1991-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RELAÇÃO DAS INSTITUIÇÕES FINANCEIRAS INTEGRANTES DA NOVA AMOSTRA CONSTITUÍDA PARA FINS DE CÁLCULO DA TR, CONSOLIDA DISPOSIÇÕES DA CIRCULAR Nº 1.948/91 E REVOGA REFERIDO NORMATIVO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2069"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-01"
 ementa: "DIVULGA RELAÇÃO DAS INSTITUIÇÕES FINANCEIRAS INTEGRANTES DA NOVA AMOSTRA CONSTITUÍDA PARA FINS DE CÁLCULO DA TR, CONSOLIDA DISPOSIÇÕES DA CIRCULAR Nº 1.948/91 E REVOGA REFERIDO NORMATIVO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2069"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.069
 

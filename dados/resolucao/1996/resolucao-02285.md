@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2285"
+id: "bcb:resolucao:2285"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2285"
 titulo: "Resolução Nº 2.285"
-data_publicacao: "1996-06-05"
+data: "1996-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o inciso X do art. 4º da Resolução nº 2.008, de 28.07.93, fixando novos limites para operações com recursos do Fundo de Garantia do Tempo de Serviço (FGTS) nos exercícios de 1996 e 1997, com o setor público."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2285"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-05"
 ementa: "Altera o inciso X do art. 4º da Resolução nº 2.008, de 28.07.93, fixando novos limites para operações com recursos do Fundo de Garantia do Tempo de Serviço (FGTS) nos exercícios de 1996 e 1997, com o setor público."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2285"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.285
 

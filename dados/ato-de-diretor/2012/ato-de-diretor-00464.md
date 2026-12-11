@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-464"
+id: "bcb:ato-de-diretor:464"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "464"
 titulo: "Ato-de-Diretor Nº 464"
-data_publicacao: "2012-10-26"
+data: "2012-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo da Comissão de Inquérito e nomeia novo integrante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=464"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-26"
 ementa: "Prorroga o prazo da Comissão de Inquérito e nomeia novo integrante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=464"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-de-Diretor Nº 464
 

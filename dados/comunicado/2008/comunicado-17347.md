@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17347"
+id: "bcb:comunicado:17347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17347"
 titulo: "COMUNICADO N. 017347"
-data_publicacao: "2008-09-02"
+data: "2008-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no UNIBANCO - União de Bancos Brasileiros S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no UNIBANCO - União de Bancos Brasileiros S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017347
 

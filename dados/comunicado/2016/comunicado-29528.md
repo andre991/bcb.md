@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29528"
+id: "bcb:comunicado:29528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29528"
 titulo: "Comunicado N° 29.528"
-data_publicacao: "2016-05-25"
+data: "2016-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Corretora Amazonense de Cambio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-25"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Corretora Amazonense de Cambio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.528
 

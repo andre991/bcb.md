@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6652"
+id: "bcb:comunicado:6652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6652"
 titulo: "COMUNICADO N. 006652"
-data_publicacao: "1999-03-17"
+data: "1999-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 16 de marco de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-17"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 16 de marco de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006652
 

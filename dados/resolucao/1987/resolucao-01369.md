@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1369"
+id: "bcb:resolucao:1369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1369"
 titulo: "Resolução Nº 1.369"
-data_publicacao: "1987-07-30"
+data: "1987-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS EM MOEDAS ESTRANGEIRAS - CIRCULAR 1091, DE 14/11/76 E RESOLUCAO 432, DE 23/06/77. CONDICOES E LIMITES PARA DEPOSITOS. IMPORTACAO COM CARTA DE CREDITO POR INSTITUICOES OFICIAIS DE ENSINO E PESQUISA TECNOLOGICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-30"
 ementa: "DEPOSITOS EM MOEDAS ESTRANGEIRAS - CIRCULAR 1091, DE 14/11/76 E RESOLUCAO 432, DE 23/06/77. CONDICOES E LIMITES PARA DEPOSITOS. IMPORTACAO COM CARTA DE CREDITO POR INSTITUICOES OFICIAIS DE ENSINO E PESQUISA TECNOLOGICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.369
 

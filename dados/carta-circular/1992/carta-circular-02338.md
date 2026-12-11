@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2338"
+id: "bcb:carta-circular:2338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2338"
 titulo: "Carta Circular Nº 2.338"
-data_publicacao: "1992-11-30"
+data: "1992-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS VALORES BASICOS DE CUSTEIO (VBC) PARA A LAVOURA DE CACAU, SAFRA 1993 (1. SEMESTRE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-30"
 ementa: "DIVULGA OS VALORES BASICOS DE CUSTEIO (VBC) PARA A LAVOURA DE CACAU, SAFRA 1993 (1. SEMESTRE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.338
 

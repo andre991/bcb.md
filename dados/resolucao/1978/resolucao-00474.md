@@ -1,15 +1,20 @@
 ---
-id: "resolucao-474"
+id: "bcb:resolucao:474"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "474"
 titulo: "Resolução Nº 474"
-data_publicacao: "1978-04-25"
+data: "1978-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO RESTITUIVEL DEVIDO PELO CONSUMIDOR DE OLEO COMBUSTIVEL - RESOLUCAO 413, DE 24/01/77 - CONSTITUICAO DE GARANTIA DE OPERACAO DE CREDITO COM RECIBOS DESSE RECOLHIMENTO - AUTORIZACAO AOS TITULARES DOS RECIBOS A UTILIZA-LOS COMO GARANTIA DE OPERACOES DE CREDITO POR ELES REALIZADAS COM INSTITUICOES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=474"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-04-25"
 ementa: "RECOLHIMENTO RESTITUIVEL DEVIDO PELO CONSUMIDOR DE OLEO COMBUSTIVEL - RESOLUCAO 413, DE 24/01/77 - CONSTITUICAO DE GARANTIA DE OPERACAO DE CREDITO COM RECIBOS DESSE RECOLHIMENTO - AUTORIZACAO AOS TITULARES DOS RECIBOS A UTILIZA-LOS COMO GARANTIA DE OPERACOES DE CREDITO POR ELES REALIZADAS COM INSTITUICOES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=474"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 474
 

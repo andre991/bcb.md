@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-246"
+id: "bcb:instrucao-normativa-bcb:246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "246"
 titulo: "Instrução Normativa BCB N° 246"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga normativos relacionados a obrigações previstas nos artigos 9°, 10 e 11 da Lei n° 9.613, de 03 de março de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Revoga normativos relacionados a obrigações previstas nos artigos 9°, 10 e 11 da Lei n° 9.613, de 03 de março de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 246
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19936"
+id: "bcb:comunicado:19936"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19936"
 titulo: "COMUNICADO N. 019936"
-data_publicacao: "2010-07-20"
+data: "2010-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito dos Empresários de Cascavel Sicoob Cascavel, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19936"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-20"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito dos Empresários de Cascavel Sicoob Cascavel, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19936"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019936
 

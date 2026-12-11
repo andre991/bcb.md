@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18810"
+id: "bcb:comunicado:18810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18810"
 titulo: "COMUNICADO N. 018810"
-data_publicacao: "2009-08-17"
+data: "2009-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito dos Médicos e Demais Profissionais da Área da Saúde e de Contabilistas de Blumenau e Vale do Itajaí Ltda. - Unicred Blumenau, em transformação para cooperativa de crédito de empresários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-17"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito dos Médicos e Demais Profissionais da Área da Saúde e de Contabilistas de Blumenau e Vale do Itajaí Ltda. - Unicred Blumenau, em transformação para cooperativa de crédito de empresários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018810
 

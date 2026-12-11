@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3582"
+id: "bcb:carta-circular:3582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3582"
 titulo: "Carta Circular Nº 3.582"
-data_publicacao: "2013-01-18"
+data: "2013-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulo contábil no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para controle do cumprimento da exigibilidade de recolhimento compulsório."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-18"
 ementa: "Cria títulos e subtítulo contábil no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para controle do cumprimento da exigibilidade de recolhimento compulsório."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.582
 

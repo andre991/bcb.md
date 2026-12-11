@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-592"
+id: "bcb:ato-de-diretor:592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "592"
 titulo: "Ato de Diretor N° 592"
-data_publicacao: "2016-05-20"
+data: "2016-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e designa servidor para compor Comissão de Inquérito e prorroga o prazo para conclusão dos trabalhos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-20"
 ementa: "Dispensa e designa servidor para compor Comissão de Inquérito e prorroga o prazo para conclusão dos trabalhos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 592
 

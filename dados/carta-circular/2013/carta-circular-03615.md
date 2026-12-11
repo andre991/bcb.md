@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3615"
+id: "bcb:carta-circular:3615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3615"
 titulo: "Carta Circular Nº 3.615"
-data_publicacao: "2013-10-31"
+data: "2013-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a identificação de depositante para fins de abertura de contas de depósitos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-31"
 ementa: "Esclarece sobre a identificação de depositante para fins de abertura de contas de depósitos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.615
 

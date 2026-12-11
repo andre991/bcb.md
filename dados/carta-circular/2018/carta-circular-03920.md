@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3920"
+id: "bcb:carta-circular:3920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3920"
 titulo: "Carta Circular N° 3.920"
-data_publicacao: "2018-11-27"
+data: "2018-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a respeito da prestação de informações e ao cálculo da exigibilidade de recolhimento compulsório sobre recursos à vista, de que trata a Circular nº 3.917, de 22 de novembro de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-27"
 ementa: "Divulga procedimentos a respeito da prestação de informações e ao cálculo da exigibilidade de recolhimento compulsório sobre recursos à vista, de que trata a Circular nº 3.917, de 22 de novembro de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.920
 

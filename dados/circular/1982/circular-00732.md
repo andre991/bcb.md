@@ -1,15 +1,20 @@
 ---
-id: "circular-732"
+id: "bcb:circular:732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "732"
 titulo: "Circular Nº 732"
-data_publicacao: "1982-09-16"
+data: "1982-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica, aos bancos de investimento, alterações introduzidas no Plano Contábil dos Bancos de Investimento (COBIN)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-09-16"
 ementa: "Comunica, aos bancos de investimento, alterações introduzidas no Plano Contábil dos Bancos de Investimento (COBIN)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 732
 

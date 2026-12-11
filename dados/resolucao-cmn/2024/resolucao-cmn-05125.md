@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5125"
+id: "bcb:resolucao-cmn:5125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5125"
 titulo: "Resolução CMN N° 5.125"
-data_publicacao: "2024-04-08"
+data: "2024-04-08"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera, no âmbito do regulamento do Programa de Garantia da Atividade Agropecuária (Proagro), regras atinentes ao processo de apresentação e de análise de comprovantes de aquisição de insumos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-08"
 ementa: "Altera, no âmbito do regulamento do Programa de Garantia da Atividade Agropecuária (Proagro), regras atinentes ao processo de apresentação e de análise de comprovantes de aquisição de insumos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.125
 

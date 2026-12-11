@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4848"
+id: "bcb:resolucao-cmn:4848"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4848"
 titulo: "Resolução CMN N° 4.848"
-data_publicacao: "2020-08-27"
+data: "2020-08-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta os preços de referência para as operações de comercialização constantes da Seção 3 (Atividade Pesqueira e Aquícola) do Capítulo 4 (Finalidades Especiais); a região de abrangência do preço garantidor do sorgo ao amparo do Programa de Garantia de Preços para a Agricultura Familiar (PGPAF); e o item 12 da Seção 18 (Normas Transitórias) do Capítulo 10 do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4848"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-27"
 ementa: "Ajusta os preços de referência para as operações de comercialização constantes da Seção 3 (Atividade Pesqueira e Aquícola) do Capítulo 4 (Finalidades Especiais); a região de abrangência do preço garantidor do sorgo ao amparo do Programa de Garantia de Preços para a Agricultura Familiar (PGPAF); e o item 12 da Seção 18 (Normas Transitórias) do Capítulo 10 do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4848"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.848
 

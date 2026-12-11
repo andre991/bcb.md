@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10068"
+id: "bcb:comunicado:10068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10068"
 titulo: "COMUNICADO N. 010068"
-data_publicacao: "2002-09-12"
+data: "2002-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os novos preços de venda das moedas de ouro e prata, comemorativas dos 500 Anos do Descobrimento do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-12"
 ementa: "Divulga os novos preços de venda das moedas de ouro e prata, comemorativas dos 500 Anos do Descobrimento do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010068
 

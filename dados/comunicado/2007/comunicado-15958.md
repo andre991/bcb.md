@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15958"
+id: "bcb:comunicado:15958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15958"
 titulo: "COMUNICADO N. 015958"
-data_publicacao: "2007-08-03"
+data: "2007-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novos procedimentos para a comunicação das instituições autorizadas a operar em câmbio com o Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-03"
 ementa: "Divulga novos procedimentos para a comunicação das instituições autorizadas a operar em câmbio com o Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015958
 

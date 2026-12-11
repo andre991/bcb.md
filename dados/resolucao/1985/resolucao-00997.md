@@ -1,15 +1,20 @@
 ---
-id: "resolucao-997"
+id: "bcb:resolucao:997"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "997"
 titulo: "Resolução Nº 997"
-data_publicacao: "1985-01-08"
+data: "1985-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "EXPORTACAO DE CAFE - SUBSTITUICAO DA QUOTA DE CONTRIBUICAO POR IMPOSTO DE EXPORTACAO - PARA FINS DE DETERMINACAO DO CONTRAVALOR EM CRUZEIROS DA BASE DE CALCULO DO IMPOSTO INCIDENTE SOBRE AS EXPORTACOES DE CAFE, SERA UTILIZADA A TAXA DE CAMBIO FIXADA PELO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=997"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-01-08"
 ementa: "EXPORTACAO DE CAFE - SUBSTITUICAO DA QUOTA DE CONTRIBUICAO POR IMPOSTO DE EXPORTACAO - PARA FINS DE DETERMINACAO DO CONTRAVALOR EM CRUZEIROS DA BASE DE CALCULO DO IMPOSTO INCIDENTE SOBRE AS EXPORTACOES DE CAFE, SERA UTILIZADA A TAXA DE CAMBIO FIXADA PELO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=997"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 997
 

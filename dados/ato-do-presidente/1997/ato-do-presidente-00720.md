@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-720"
+id: "bcb:ato-do-presidente:720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "720"
 titulo: "ATO-PRESI N. 000720"
-data_publicacao: "1997-08-11"
+data: "1997-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 28.07.94, publicado no Diario Oficial da Uniao de 29.07.94, a HERCULES CORRETORA DE VALORES LTDA. (CGC n. 18.371.583/0001-22), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-11"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 28.07.94, publicado no Diario Oficial da Uniao de 29.07.94, a HERCULES CORRETORA DE VALORES LTDA. (CGC n. 18.371.583/0001-22), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000720
 

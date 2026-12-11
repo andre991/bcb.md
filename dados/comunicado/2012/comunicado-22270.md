@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22270"
+id: "bcb:comunicado:22270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22270"
 titulo: "Comunicado Nº 22.270"
-data_publicacao: "2012-04-09"
+data: "2012-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados São José do Cerrito - Sicoob Credicaru SC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados São José do Cerrito - Sicoob Credicaru SC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.270
 

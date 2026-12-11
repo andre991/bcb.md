@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3812"
+id: "bcb:resolucao:3812"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3812"
 titulo: "Resolução Nº 3.812"
-data_publicacao: "2009-11-26"
+data: "2009-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece em 3 (três) anos o prazo para reembolso de operações de custeio de açafrão e palmeira real (palmito) no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e inclui caminhões entre os itens financiáveis do Pronaf Mais Alimentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3812"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-26"
 ementa: "Estabelece em 3 (três) anos o prazo para reembolso de operações de custeio de açafrão e palmeira real (palmito) no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e inclui caminhões entre os itens financiáveis do Pronaf Mais Alimentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3812"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.812
 

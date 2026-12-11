@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3665"
+id: "bcb:comunicado:3665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3665"
 titulo: "COMUNICADO N. 003665"
-data_publicacao: "1994-01-03"
+data: "1994-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 29 DE DEZEMBRO DE 1993"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-03"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 29 DE DEZEMBRO DE 1993"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003665
 

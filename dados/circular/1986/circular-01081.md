@@ -1,15 +1,20 @@
 ---
-id: "circular-1081"
+id: "bcb:circular:1081"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1081"
 titulo: "Circular Nº 1.081"
-data_publicacao: "1986-10-30"
+data: "1986-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES COMPROMISSADAS - PROPOE A ELEVACAO DO LIMITE PARA OPERACOES COM LETRAS DO BANCO CENTRAL E COM TITULOS PRIVADOS. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1081"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-30"
 ementa: "OPERACOES COMPROMISSADAS - PROPOE A ELEVACAO DO LIMITE PARA OPERACOES COM LETRAS DO BANCO CENTRAL E COM TITULOS PRIVADOS. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1081"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.081
 

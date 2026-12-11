@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9648"
+id: "bcb:comunicado:9648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9648"
 titulo: "COMUNICADO N. 009648"
-data_publicacao: "2002-06-20"
+data: "2002-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alterações nas características físicas das moedas metálicas de 50 centavos e de 1 Real."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-20"
 ementa: "Divulga alterações nas características físicas das moedas metálicas de 50 centavos e de 1 Real."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009648
 

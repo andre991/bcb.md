@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38373"
+id: "bcb:comunicado:38373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38373"
 titulo: "Comunicado N° 38.373"
-data_publicacao: "2022-02-24"
+data: "2022-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a decisão do valor do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil) e os aspectos nela considerados, conforme Regulamento anexo à Resolução BCB nº 173, de 9 de dezembro de 2021 (\"Regulamento do Comef\")."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-24"
 ementa: "Divulga a decisão do valor do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil) e os aspectos nela considerados, conforme Regulamento anexo à Resolução BCB nº 173, de 9 de dezembro de 2021 (\"Regulamento do Comef\")."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.373
 

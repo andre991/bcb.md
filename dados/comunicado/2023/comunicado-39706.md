@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39706"
+id: "bcb:comunicado:39706"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39706"
 titulo: "Comunicado N° 39.706"
-data_publicacao: "2023-01-20"
+data: "2023-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39706"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-20"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39706"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.706
 

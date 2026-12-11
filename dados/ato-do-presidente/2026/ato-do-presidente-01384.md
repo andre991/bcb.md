@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1384"
+id: "bcb:ato-do-presidente:1384"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1384"
 titulo: "Ato do Presidente N° 1.384"
-data_publicacao: "2026-04-16"
+data: "2026-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Cooperativa de Crédito, Poupança e Serviços Financeiros – Creditag."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1384"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-16"
 ementa: "Decreta a liquidação extrajudicial da Cooperativa de Crédito, Poupança e Serviços Financeiros – Creditag."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1384"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.384
 

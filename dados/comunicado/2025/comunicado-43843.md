@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43843"
+id: "bcb:comunicado:43843"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43843"
 titulo: "Comunicado N° 43.843"
-data_publicacao: "2025-09-11"
+data: "2025-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação da versão 2.0.0 das especificações de Pilar 3 dos Dados Abertos do Sistema Financeiro Nacional, conforme disposto na Resolução BCB nº 54, de 16 de dezembro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43843"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-11"
 ementa: "Comunica a publicação da versão 2.0.0 das especificações de Pilar 3 dos Dados Abertos do Sistema Financeiro Nacional, conforme disposto na Resolução BCB nº 54, de 16 de dezembro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43843"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.843
 

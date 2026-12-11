@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12300"
+id: "bcb:comunicado:12300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12300"
 titulo: "COMUNICADO N. 012300"
-data_publicacao: "2004-06-30"
+data: "2004-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Ing Bank N.V."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-30"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Ing Bank N.V."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012300
 

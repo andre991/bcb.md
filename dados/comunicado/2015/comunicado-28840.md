@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28840"
+id: "bcb:comunicado:28840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28840"
 titulo: "Comunicado N° 28.840"
-data_publicacao: "2015-12-04"
+data: "2015-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2015, relativamente às operações de câmbio e respectivos registros e à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-04"
 ementa: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2015, relativamente às operações de câmbio e respectivos registros e à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.840
 

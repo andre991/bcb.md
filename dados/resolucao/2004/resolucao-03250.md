@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3250"
+id: "bcb:resolucao:3250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3250"
 titulo: "Resolução Nº 3.250"
-data_publicacao: "2004-12-16"
+data: "2004-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza investimentos brasileiros no exterior mediante realização de conferência internacional de ações, por meio de dação ou permuta de participação societária detida por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no Brasil, decorrente de venda de controle acionário de empresa brasileira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-16"
 ementa: "Autoriza investimentos brasileiros no exterior mediante realização de conferência internacional de ações, por meio de dação ou permuta de participação societária detida por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no Brasil, decorrente de venda de controle acionário de empresa brasileira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.250
 

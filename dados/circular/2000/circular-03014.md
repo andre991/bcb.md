@@ -1,15 +1,20 @@
 ---
-id: "circular-3014"
+id: "bcb:circular:3014"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3014"
 titulo: "Circular Nº 3.014"
-data_publicacao: "2000-12-06"
+data: "2000-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Institui procedimento alternativo para o registro de operações com títulos federais no Sistema Especial de Liquidação e de Custódia (SELIC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3014"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-06"
 ementa: "Institui procedimento alternativo para o registro de operações com títulos federais no Sistema Especial de Liquidação e de Custódia (SELIC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3014"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.014
 

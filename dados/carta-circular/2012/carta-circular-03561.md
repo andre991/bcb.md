@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3561"
+id: "bcb:carta-circular:3561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3561"
 titulo: "Carta Circular Nº 3.561"
-data_publicacao: "2012-07-25"
+data: "2012-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Define procedimentos a serem observados na remessa do documento de código 4150 - Estatística Econômico-Financeira (ESTFIN) pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-25"
 ementa: "Define procedimentos a serem observados na remessa do documento de código 4150 - Estatística Econômico-Financeira (ESTFIN) pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.561
 

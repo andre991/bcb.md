@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22575"
+id: "bcb:comunicado:22575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22575"
 titulo: "Comunicado Nº 22.575"
-data_publicacao: "2012-06-01"
+data: "2012-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento do Espírito Santo S/A - Bandes"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-01"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco de Desenvolvimento do Espírito Santo S/A - Bandes"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.575
 

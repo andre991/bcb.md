@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-298"
+id: "bcb:ato-do-presidente:298"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "298"
 titulo: "ATO-PRESI N. 000298"
-data_publicacao: "1995-06-07"
+data: "1995-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar regime de administracao especial tempora- ria, pelo prazo de 12 (doze) meses, na BANERJ - DISTRIBUIDORA DE TI- TULOS E VALORES MOBILIARIOS S.A. (CGC n. 33.885.724/0001-19), com se- de no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=298"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-07"
 ementa: "I - decretar regime de administracao especial tempora- ria, pelo prazo de 12 (doze) meses, na BANERJ - DISTRIBUIDORA DE TI- TULOS E VALORES MOBILIARIOS S.A. (CGC n. 33.885.724/0001-19), com se- de no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=298"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000298
 

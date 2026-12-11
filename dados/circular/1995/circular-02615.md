@@ -1,15 +1,20 @@
 ---
-id: "circular-2615"
+id: "bcb:circular:2615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2615"
 titulo: "Circular Nº 2.615"
-data_publicacao: "1995-10-10"
+data: "1995-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa em Reais o valor da multa de que trata o art. 2º da Circular nº 2.408, de 02.03.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-10"
 ementa: "Fixa em Reais o valor da multa de que trata o art. 2º da Circular nº 2.408, de 02.03.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.615
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2671"
+id: "bcb:carta-circular:2671"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2671"
 titulo: "Carta Circular Nº 2.671"
-data_publicacao: "1996-07-18"
+data: "1996-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre condicoes e procedimentos a serem observados na formalizacao das operacoes de alongamento de dividas originarias de credito rural, de que tratam a Lei n. 9.138, de 29.11.95, e a Resolucao n. 2.238, de 31.01.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2671"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-18"
 ementa: "Esclarece sobre condicoes e procedimentos a serem observados na formalizacao das operacoes de alongamento de dividas originarias de credito rural, de que tratam a Lei n. 9.138, de 29.11.95, e a Resolucao n. 2.238, de 31.01.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2671"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.671
 

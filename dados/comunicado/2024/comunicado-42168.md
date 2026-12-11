@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42168"
+id: "bcb:comunicado:42168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42168"
 titulo: "Comunicado N° 42.168"
-data_publicacao: "2024-09-20"
+data: "2024-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 8.2.2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-20"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 8.2.2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.168
 

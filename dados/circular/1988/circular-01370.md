@@ -1,15 +1,20 @@
 ---
-id: "circular-1370"
+id: "bcb:circular:1370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1370"
 titulo: "Circular Nº 1.370"
-data_publicacao: "1988-10-26"
+data: "1988-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO A AVICULTURA - PRORROGACAO DE PARCELAS DE CREDITO RURAL VENCIDAS OU VINCENDAS ATE 31/12/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-10-26"
 ementa: "CREDITO A AVICULTURA - PRORROGACAO DE PARCELAS DE CREDITO RURAL VENCIDAS OU VINCENDAS ATE 31/12/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.370
 

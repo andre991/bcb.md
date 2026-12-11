@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42397"
+id: "bcb:comunicado:42397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42397"
 titulo: "Comunicado N° 42.397"
-data_publicacao: "2024-11-11"
+data: "2024-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-11"
 ementa: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo (GAFI/FATF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.397
 

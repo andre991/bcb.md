@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33778"
+id: "bcb:comunicado:33778"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33778"
 titulo: "Comunicado N° 33.778"
-data_publicacao: "2019-06-26"
+data: "2019-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Pintos S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33778"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Pintos S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33778"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.778
 

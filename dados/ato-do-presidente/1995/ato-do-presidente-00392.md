@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-392"
+id: "bcb:ato-do-presidente:392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "392"
 titulo: "ATO-PRESI N. 000392"
-data_publicacao: "1995-10-18"
+data: "1995-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu na BANCESA - CORRETORA DE CAMBIO TITULOS E VALORES MOBILIARIOS LTDA - Em Liquidacao Extrajudicial, com sede em Fortaleza (CE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-18"
 ementa: "arquivar o INQUERITO a que procedeu na BANCESA - CORRETORA DE CAMBIO TITULOS E VALORES MOBILIARIOS LTDA - Em Liquidacao Extrajudicial, com sede em Fortaleza (CE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000392
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-715"
+id: "bcb:resolucao:715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "715"
 titulo: "Resolução Nº 715"
-data_publicacao: "1981-12-22"
+data: "1981-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO NACIONAL DA HABITACAO - ALTERACAO DO INCISO TERCEIRO DA ALINEA \"C\" DO ITEN IV DA RESOLUCAO 460, DE 23/02/78, A QUAL DISCIPLINA A APLICACAO DOS RECURSOS DAS ENTIDADES FECHADAS DE PREVIDENCIA PRIVADA - AS APLICACOES EM TERRENOS, FEITAS PELAS ENTIDADES FICARAO DESVINCULADAS DA EXIGENCIA DE SER A CONSTRUCAO FINANCIADA EXCLUSIVAMENTE COM RECURSOS DO SFH."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-22"
 ementa: "BANCO NACIONAL DA HABITACAO - ALTERACAO DO INCISO TERCEIRO DA ALINEA \"C\" DO ITEN IV DA RESOLUCAO 460, DE 23/02/78, A QUAL DISCIPLINA A APLICACAO DOS RECURSOS DAS ENTIDADES FECHADAS DE PREVIDENCIA PRIVADA - AS APLICACOES EM TERRENOS, FEITAS PELAS ENTIDADES FICARAO DESVINCULADAS DA EXIGENCIA DE SER A CONSTRUCAO FINANCIADA EXCLUSIVAMENTE COM RECURSOS DO SFH."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 715
 

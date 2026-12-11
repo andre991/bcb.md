@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32713"
+id: "bcb:comunicado:32713"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32713"
 titulo: "Comunicado N° 32.713"
-data_publicacao: "2018-10-26"
+data: "2018-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Paulista S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32713"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Paulista S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32713"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.713
 

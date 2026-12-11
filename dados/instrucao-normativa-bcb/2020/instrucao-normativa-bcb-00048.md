@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-48"
+id: "bcb:instrucao-normativa-bcb:48"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "48"
 titulo: "Instrução Normativa BCB N° 48"
-data_publicacao: "2020-11-24"
+data: "2020-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga Cartas Circulares relacionadas ao processo de adesão ao Pix e ao Sistema de Pagamentos Instantâneos (SPI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=48"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-24"
 ementa: "Revoga Cartas Circulares relacionadas ao processo de adesão ao Pix e ao Sistema de Pagamentos Instantâneos (SPI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=48"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 48
 

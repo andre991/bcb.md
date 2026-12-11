@@ -1,15 +1,20 @@
 ---
-id: "circular-2012"
+id: "bcb:circular:2012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2012"
 titulo: "Circular Nº 2.012"
-data_publicacao: "1991-08-08"
+data: "1991-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA PROCEDIMENTOS PARA ELIMINAÇÃO GRADATIVA DA DIFERENÇA APURADA NO MONTANTE DA PROVISÃO PARA CRÉDITOS DE LIQUIDAÇÃO DUVIDOSA DE QUE TRATA O ART. 10 DA RESOLUÇÃO Nº 1.748, DE 30.08.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-08"
 ementa: "ALTERA PROCEDIMENTOS PARA ELIMINAÇÃO GRADATIVA DA DIFERENÇA APURADA NO MONTANTE DA PROVISÃO PARA CRÉDITOS DE LIQUIDAÇÃO DUVIDOSA DE QUE TRATA O ART. 10 DA RESOLUÇÃO Nº 1.748, DE 30.08.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.012
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29699"
+id: "bcb:comunicado:29699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29699"
 titulo: "Comunicado N° 29.699"
-data_publicacao: "2016-07-12"
+data: "2016-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 09, 10 e 11 de julho de 2016"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-12"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 09, 10 e 11 de julho de 2016"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.699
 

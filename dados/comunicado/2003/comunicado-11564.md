@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11564"
+id: "bcb:comunicado:11564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11564"
 titulo: "COMUNICADO N. 011564"
-data_publicacao: "2003-11-03"
+data: "2003-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a utilização dos serviços da RedeCEC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-03"
 ementa: "Divulga procedimentos para a utilização dos serviços da RedeCEC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011564
 

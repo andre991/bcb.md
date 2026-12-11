@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-598"
+id: "bcb:instrucao-normativa-bcb:598"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "598"
 titulo: "Instrução Normativa BCB N° 598"
-data_publicacao: "2025-03-26"
+data: "2025-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 584, de 28 de janeiro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=598"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-26"
 ementa: "Altera a Instrução Normativa BCB nº 584, de 28 de janeiro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=598"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 598
 

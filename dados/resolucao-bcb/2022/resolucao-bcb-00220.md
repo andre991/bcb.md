@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-220"
+id: "bcb:resolucao-bcb:220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "220"
 titulo: "Resolução BCB N° 220"
-data_publicacao: "2022-03-30"
+data: "2022-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga atos normativos em atendimento às disposições do Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-30"
 ementa: "Revoga atos normativos em atendimento às disposições do Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 220
 

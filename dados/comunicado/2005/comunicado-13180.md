@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13180"
+id: "bcb:comunicado:13180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13180"
 titulo: "COMUNICADO N. 013180"
-data_publicacao: "2005-03-31"
+data: "2005-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimento acerca da remessa de informações relativas ao recolhimento compulsório e ao encaixe obrigatório sobre recur- sos à vista."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-31"
 ementa: "Divulga esclarecimento acerca da remessa de informações relativas ao recolhimento compulsório e ao encaixe obrigatório sobre recur- sos à vista."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013180
 

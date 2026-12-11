@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32610"
+id: "bcb:comunicado:32610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32610"
 titulo: "Comunicado N° 32.610"
-data_publicacao: "2018-09-28"
+data: "2018-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Supplier S.A. - Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Supplier S.A. - Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.610
 

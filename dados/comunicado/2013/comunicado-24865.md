@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24865"
+id: "bcb:comunicado:24865"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24865"
 titulo: "Comunicado Nº 24.865"
-data_publicacao: "2013-11-25"
+data: "2013-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Fundo Garantidor do Cooperativismo de Crédito (FGCoop)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24865"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-25"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Fundo Garantidor do Cooperativismo de Crédito (FGCoop)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24865"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.865
 

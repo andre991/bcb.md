@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4741"
+id: "bcb:resolucao:4741"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4741"
 titulo: "Resolução N° 4.741"
-data_publicacao: "2019-08-29"
+data: "2019-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas gerais do crédito rural que tratam dos financiamentos para pesca e aquicultura."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4741"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-29"
 ementa: "Ajusta normas gerais do crédito rural que tratam dos financiamentos para pesca e aquicultura."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4741"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.741
 

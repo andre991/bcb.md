@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41725"
+id: "bcb:comunicado:41725"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41725"
 titulo: "Comunicado N° 41.725"
-data_publicacao: "2024-06-11"
+data: "2024-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 8, 9 e 10 de junho de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41725"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-11"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 8, 9 e 10 de junho de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41725"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.725
 

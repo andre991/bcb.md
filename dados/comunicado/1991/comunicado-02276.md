@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2276"
+id: "bcb:comunicado:2276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2276"
 titulo: "COMUNICADO N. 002276"
-data_publicacao: "1991-01-10"
+data: "1991-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "INCLUI NO MANUAL ENOC A NOVA UNIDADE MONETARIA ADOTADA PELO GOVERNO DA REPU- BLICA DO PERU."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-01-10"
 ementa: "INCLUI NO MANUAL ENOC A NOVA UNIDADE MONETARIA ADOTADA PELO GOVERNO DA REPU- BLICA DO PERU."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002276
 

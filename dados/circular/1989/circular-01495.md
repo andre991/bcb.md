@@ -1,15 +1,20 @@
 ---
-id: "circular-1495"
+id: "bcb:circular:1495"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1495"
 titulo: "Circular Nº 1.495"
-data_publicacao: "1989-06-15"
+data: "1989-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre manutenção da taxa de juros em contratos firmados no âmbito do Sistema Financeiro da Habitação - SFH."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1495"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-06-15"
 ementa: "Dispõe sobre manutenção da taxa de juros em contratos firmados no âmbito do Sistema Financeiro da Habitação - SFH."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1495"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.495
 

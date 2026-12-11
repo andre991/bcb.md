@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37852"
+id: "bcb:comunicado:37852"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37852"
 titulo: "Comunicado N° 37.852"
-data_publicacao: "2021-10-26"
+data: "2021-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 23, 24 e 25 de outubro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37852"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-26"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 23, 24 e 25 de outubro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37852"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.852
 

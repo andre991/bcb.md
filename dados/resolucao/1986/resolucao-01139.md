@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1139"
+id: "bcb:resolucao:1139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1139"
 titulo: "Resolução Nº 1.139"
-data_publicacao: "1986-06-26"
+data: "1986-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "ASSOCIACAO LATINO-AMERICANA DE INTEGRACAO (ALADI) - REDUCAO PARA ZERO DA ALIQUOTA DE IOF INCIDENTE SOBRE IMPORTACAO DOS PRODUTOS CONSTANTES DAS LISTAS DE ABERTURA DE MERCADOS, OUTORGADAS PELO BRASIL EM FAVOR DA BOLIVIA, DO EQUADOR E DO PARAGUAI - REVOGACAO DA RESOLUCAO 852, DE 22/08/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-06-26"
 ementa: "ASSOCIACAO LATINO-AMERICANA DE INTEGRACAO (ALADI) - REDUCAO PARA ZERO DA ALIQUOTA DE IOF INCIDENTE SOBRE IMPORTACAO DOS PRODUTOS CONSTANTES DAS LISTAS DE ABERTURA DE MERCADOS, OUTORGADAS PELO BRASIL EM FAVOR DA BOLIVIA, DO EQUADOR E DO PARAGUAI - REVOGACAO DA RESOLUCAO 852, DE 22/08/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.139
 

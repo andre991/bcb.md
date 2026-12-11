@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-355"
+id: "bcb:ato-de-diretor:355"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "355"
 titulo: "ATO-DE-DIRETOR N. 000355"
-data_publicacao: "2008-07-08"
+data: "2008-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, JOSÉ CHELLES, carteira de identidade 2.854.280 - SSP/SP e CPF 033.311.138-91, das funções de liquidante do BANCO SÃO JORGE S.A. - Em liquidação extrajudicial - (CNPJ 60.663.655/0001-71), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=355"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-08"
 ementa: "I - dispensar, a pedido, JOSÉ CHELLES, carteira de identidade 2.854.280 - SSP/SP e CPF 033.311.138-91, das funções de liquidante do BANCO SÃO JORGE S.A. - Em liquidação extrajudicial - (CNPJ 60.663.655/0001-71), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=355"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000355
 

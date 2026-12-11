@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26609"
+id: "bcb:comunicado:26609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26609"
 titulo: "Comunicado Nº 26.609"
-data_publicacao: "2014-10-16"
+data: "2014-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-16"
 ementa: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.609
 

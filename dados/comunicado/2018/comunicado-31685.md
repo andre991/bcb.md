@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31685"
+id: "bcb:comunicado:31685"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31685"
 titulo: "Comunicado N° 31.685"
-data_publicacao: "2018-02-21"
+data: "2018-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 20 de fevereiro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31685"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-21"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 20 de fevereiro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31685"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.685
 

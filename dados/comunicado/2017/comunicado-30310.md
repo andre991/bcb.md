@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30310"
+id: "bcb:comunicado:30310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30310"
 titulo: "Comunicado N° 30.310"
-data_publicacao: "2017-01-09"
+data: "2017-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 6 de janeiro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-09"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 6 de janeiro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.310
 

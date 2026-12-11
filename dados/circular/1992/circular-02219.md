@@ -1,15 +1,20 @@
 ---
-id: "circular-2219"
+id: "bcb:circular:2219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2219"
 titulo: "Circular Nº 2.219"
-data_publicacao: "1992-08-28"
+data: "1992-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA A TAXA FIXADA NO ITEM III DO ART. 3º DA RESOLUÇÃO Nº 1.805, DE 27.03.91, QUE ESTABELECEU A METODOLOGIA DE APURAÇÃO DA TAXA REFERENCIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-28"
 ementa: "ALTERA A TAXA FIXADA NO ITEM III DO ART. 3º DA RESOLUÇÃO Nº 1.805, DE 27.03.91, QUE ESTABELECEU A METODOLOGIA DE APURAÇÃO DA TAXA REFERENCIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.219
 

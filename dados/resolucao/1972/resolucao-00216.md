@@ -1,15 +1,20 @@
 ---
-id: "resolucao-216"
+id: "bcb:resolucao:216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "216"
 titulo: "Resolução Nº 216"
-data_publicacao: "1972-03-23"
+data: "1972-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO DE PARTICIPACAO DO PIS - PROGRAMA DE INTEGRACAO SOCIAL - NORMAS PARA SAQUES DE JUROS, CORRECAO MONETARIA E QUOTA PARTE DOS RESULTADOS LIQUIDOS DAS OPERACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-03-23"
 ementa: "FUNDO DE PARTICIPACAO DO PIS - PROGRAMA DE INTEGRACAO SOCIAL - NORMAS PARA SAQUES DE JUROS, CORRECAO MONETARIA E QUOTA PARTE DOS RESULTADOS LIQUIDOS DAS OPERACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 216
 

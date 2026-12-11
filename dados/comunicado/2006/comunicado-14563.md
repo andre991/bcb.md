@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14563"
+id: "bcb:comunicado:14563"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14563"
 titulo: "COMUNICADO N. 014563"
-data_publicacao: "2006-06-02"
+data: "2006-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14563"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-02"
 ementa: "Designa substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14563"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014563
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2173"
+id: "bcb:comunicado:2173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2173"
 titulo: "COMUNICADO N. 002173"
-data_publicacao: "1990-09-03"
+data: "1990-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS SOBRE INDE- NIZACAO DO PROAGRO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-03"
 ementa: "PRESTA ESCLARECIMENTOS SOBRE INDE- NIZACAO DO PROAGRO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002173
 

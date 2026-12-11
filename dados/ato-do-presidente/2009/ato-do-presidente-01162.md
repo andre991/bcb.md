@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1162"
+id: "bcb:ato-do-presidente:1162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1162"
 titulo: "ATO-PRESI N. 001162"
-data_publicacao: "2009-11-11"
+data: "2009-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que a TEDESCO ADMINISTRADORA DE BENS S/C LTDA. (CNPJ 54.708.375/0001-30), com sede em São Manuel-SP, foi submetida pelo Ato PRESI 1.079, de 21 de outubro de 2004, publicado no Diário Oficial da União de 22 de outubro de 2004;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-11"
 ementa: "I - declarar cessada a liquidação extrajudicial a que a TEDESCO ADMINISTRADORA DE BENS S/C LTDA. (CNPJ 54.708.375/0001-30), com sede em São Manuel-SP, foi submetida pelo Ato PRESI 1.079, de 21 de outubro de 2004, publicado no Diário Oficial da União de 22 de outubro de 2004;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001162
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2761"
+id: "bcb:carta-circular:2761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2761"
 titulo: "Carta Circular Nº 2.761"
-data_publicacao: "1997-08-25"
+data: "1997-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de municipios para os efeitos do zoneamento agricola, de que trata a Resolucao n. 2.403, de 25.06.97, para as lavouras de milho no Estado do Rio Grande do Sul e feijao das aguas no Estado do Parana."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-08-25"
 ementa: "Divulga relacao de municipios para os efeitos do zoneamento agricola, de que trata a Resolucao n. 2.403, de 25.06.97, para as lavouras de milho no Estado do Rio Grande do Sul e feijao das aguas no Estado do Parana."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.761
 

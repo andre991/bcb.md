@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3819"
+id: "bcb:resolucao:3819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3819"
 titulo: "Resolução Nº 3.819"
-data_publicacao: "2009-12-16"
+data: "2009-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida normas relativas à linha de crédito instituída ao amparo de recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), destinada ao financiamento de capital de giro para agroindústrias, indústrias de máquinas e equipamentos agrícolas e cooperativas agropecuárias e altera o prazo de contratação das operações enquadradas na referida linha."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-16"
 ementa: "Consolida normas relativas à linha de crédito instituída ao amparo de recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), destinada ao financiamento de capital de giro para agroindústrias, indústrias de máquinas e equipamentos agrícolas e cooperativas agropecuárias e altera o prazo de contratação das operações enquadradas na referida linha."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.819
 

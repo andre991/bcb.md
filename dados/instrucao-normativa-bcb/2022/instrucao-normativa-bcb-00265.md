@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-265"
+id: "bcb:instrucao-normativa-bcb:265"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "265"
 titulo: "Instrução Normativa BCB N° 265"
-data_publicacao: "2022-03-31"
+data: "2022-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a avaliação direta da qualidade do atendimento prestado pelo componente organizacional de ouvidoria a clientes e usuários e sobre a remessa dessas informações ao Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=265"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-31"
 ementa: "Dispõe sobre a avaliação direta da qualidade do atendimento prestado pelo componente organizacional de ouvidoria a clientes e usuários e sobre a remessa dessas informações ao Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=265"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 265
 

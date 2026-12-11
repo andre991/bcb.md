@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4829"
+id: "bcb:comunicado:4829"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4829"
 titulo: "COMUNICADO N. 004829"
-data_publicacao: "1995-10-16"
+data: "1995-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o impedimento para prestar servicos para o Progra- ma de Garantia da Atividade Agropecuaria-PROAGRO, na forma do MCR 7-9-13."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4829"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-16"
 ementa: "Comunica o impedimento para prestar servicos para o Progra- ma de Garantia da Atividade Agropecuaria-PROAGRO, na forma do MCR 7-9-13."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4829"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004829
 

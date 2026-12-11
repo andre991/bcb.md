@@ -1,15 +1,20 @@
 ---
-id: "circular-1979"
+id: "bcb:circular:1979"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1979"
 titulo: "Circular Nº 1.979"
-data_publicacao: "1991-06-27"
+data: "1991-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A CAPTAÇÃO DE RECURSOS EXTERNOS, COM ESTABELECIMENTO DE VÍNCULO A EXPORTAÇÕES - RES. Nº 1.834, DE 26.06.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1979"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-27"
 ementa: "DISPÕE SOBRE A CAPTAÇÃO DE RECURSOS EXTERNOS, COM ESTABELECIMENTO DE VÍNCULO A EXPORTAÇÕES - RES. Nº 1.834, DE 26.06.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1979"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.979
 

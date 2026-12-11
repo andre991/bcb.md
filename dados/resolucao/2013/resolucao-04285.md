@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4285"
+id: "bcb:resolucao:4285"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4285"
 titulo: "Resolução Nº 4.285"
-data_publicacao: "2013-11-22"
+data: "2013-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução n° 4.260, de 22 de agosto de 2013, que institui linha de crédito rural, com recursos dos Fundos Constitucionais de Financiamento do Nordeste (FNE) e do Norte (FNO), para liquidação de operações de crédito rural de custeio e de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4285"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-22"
 ementa: "Altera a Resolução n° 4.260, de 22 de agosto de 2013, que institui linha de crédito rural, com recursos dos Fundos Constitucionais de Financiamento do Nordeste (FNE) e do Norte (FNO), para liquidação de operações de crédito rural de custeio e de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4285"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.285
 

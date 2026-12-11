@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19222"
+id: "bcb:comunicado:19222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19222"
 titulo: "COMUNICADO N. 019222"
-data_publicacao: "2009-12-28"
+data: "2009-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa a cancelamento da autorização para administrar grupos de consórcios da Monza Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-28"
 ementa: "Divulga Declaração de Propósito relativa a cancelamento da autorização para administrar grupos de consórcios da Monza Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019222
 

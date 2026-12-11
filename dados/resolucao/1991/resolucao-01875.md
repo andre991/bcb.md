@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1875"
+id: "bcb:resolucao:1875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1875"
 titulo: "Resolução Nº 1.875"
-data_publicacao: "1991-10-09"
+data: "1991-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA FINANCIAMENTO DE LAVOURAS DA SAFRA DE VERÃO 1991/1992."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-09"
 ementa: "ATUALIZA OS VALORES BÁSICOS DE CUSTEIO (VBC) PARA FINANCIAMENTO DE LAVOURAS DA SAFRA DE VERÃO 1991/1992."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.875
 

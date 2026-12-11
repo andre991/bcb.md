@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5950"
+id: "bcb:comunicado:5950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5950"
 titulo: "COMUNICADO N. 005950"
-data_publicacao: "1997-12-15"
+data: "1997-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito da ATIVACAO DISTRIBUI- DORA DE TITULOS E VALORES MOBILIA- RIOS LTDA. e o levantamento da in- disponibilidade de bens dos contro- ladores e ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-15"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito da ATIVACAO DISTRIBUI- DORA DE TITULOS E VALORES MOBILIA- RIOS LTDA. e o levantamento da in- disponibilidade de bens dos contro- ladores e ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005950
 

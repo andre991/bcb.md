@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-162"
+id: "bcb:instrucao-normativa-bcb:162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "162"
 titulo: "Instrução Normativa BCB N° 162"
-data_publicacao: "2021-10-01"
+data: "2021-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a respeito da prestação de informações de que trata a Resolução BCB nº 145, de 24 de setembro de 2021, que define e consolida as regras do recolhimento compulsório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-01"
 ementa: "Divulga procedimentos a respeito da prestação de informações de que trata a Resolução BCB nº 145, de 24 de setembro de 2021, que define e consolida as regras do recolhimento compulsório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 162
 

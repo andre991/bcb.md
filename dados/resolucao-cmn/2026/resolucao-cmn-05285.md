@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5285"
+id: "bcb:resolucao-cmn:5285"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5285"
 titulo: "Resolução CMN N° 5.285"
-data_publicacao: "2026-03-13"
+data: "2026-03-13"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras das linhas de financiamento de que trata o art. 1º da Medida Provisória nº 1.337, de 6 de março de 2026, destinadas a pessoas físicas ou jurídicas afetadas pelos eventos climáticos ocorridos, em fevereiro e março de 2026, nos municípios que tiveram estado de calamidade pública reconhecido pelo Poder Executivo federal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5285"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-13"
 ementa: "Estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras das linhas de financiamento de que trata o art. 1º da Medida Provisória nº 1.337, de 6 de março de 2026, destinadas a pessoas físicas ou jurídicas afetadas pelos eventos climáticos ocorridos, em fevereiro e março de 2026, nos municípios que tiveram estado de calamidade pública reconhecido pelo Poder Executivo federal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5285"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.285
 

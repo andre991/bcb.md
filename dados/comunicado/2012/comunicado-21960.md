@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21960"
+id: "bcb:comunicado:21960"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21960"
 titulo: "Comunicado Nº 21.960"
-data_publicacao: "2012-02-06"
+data: "2012-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários ou contratuais de instituições financeiras, administradoras de consórcio e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21960"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-06"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários ou contratuais de instituições financeiras, administradoras de consórcio e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21960"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.960
 

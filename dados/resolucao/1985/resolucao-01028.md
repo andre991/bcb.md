@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1028"
+id: "bcb:resolucao:1028"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1028"
 titulo: "Resolução Nº 1.028"
-data_publicacao: "1985-06-28"
+data: "1985-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DA SAFRA CAFEEIRA DE 1985 1986 - DIRETRIZES E PROGRAMAS - FIXACAO DOS PRECOS DE GARANTIA - ESQUEMAS FINANCEIROS - ESTABELECE QUE PARA O CALCULO DO IMPOSTO INCIDENTE SOBRE AS EXPORTACOES DE CAFE SERA UTILIZADA A TAXA DE CAMBIO FIXADA PELO BANCO CENTRAL NA DATA DA EMISSAO DA GUIA DE EXPORTACAO PELA CACEX ATE 31/12/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1028"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-28"
 ementa: "PLANO DA SAFRA CAFEEIRA DE 1985 1986 - DIRETRIZES E PROGRAMAS - FIXACAO DOS PRECOS DE GARANTIA - ESQUEMAS FINANCEIROS - ESTABELECE QUE PARA O CALCULO DO IMPOSTO INCIDENTE SOBRE AS EXPORTACOES DE CAFE SERA UTILIZADA A TAXA DE CAMBIO FIXADA PELO BANCO CENTRAL NA DATA DA EMISSAO DA GUIA DE EXPORTACAO PELA CACEX ATE 31/12/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1028"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.028
 

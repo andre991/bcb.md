@@ -1,15 +1,20 @@
 ---
-id: "circular-459"
+id: "bcb:circular:459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "459"
 titulo: "Circular Nº 459"
-data_publicacao: "1979-09-10"
+data: "1979-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - REDUCAO DAS TAXAS COBRADAS EM OPERACOES ATIVAS DE CREDITO DE QUE TRATA A RESOLUCAO 561, DE 30/08/79, REALIZADAS A TAXAS DE MERCADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-10"
 ementa: "BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - REDUCAO DAS TAXAS COBRADAS EM OPERACOES ATIVAS DE CREDITO DE QUE TRATA A RESOLUCAO 561, DE 30/08/79, REALIZADAS A TAXAS DE MERCADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 459
 

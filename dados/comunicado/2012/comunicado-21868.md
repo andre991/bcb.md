@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21868"
+id: "bcb:comunicado:21868"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21868"
 titulo: "COMUNICADO N. 021868"
-data_publicacao: "2012-01-04"
+data: "2012-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Aposentados Pensionistas e Idosos Ligados ao Sindicato Nacional dos Aposentados Pensionistas e Idosos da Força Sindical - SICOOB COOPERNAPI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21868"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Aposentados Pensionistas e Idosos Ligados ao Sindicato Nacional dos Aposentados Pensionistas e Idosos da Força Sindical - SICOOB COOPERNAPI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21868"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021868
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-919"
+id: "bcb:circular:919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "919"
 titulo: "Circular Nº 919"
-data_publicacao: "1985-03-01"
+data: "1985-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - SOLICITA INCLUIR, NO COMPUTO DOS RECURSOS PROPRIOS, A PROVISAO PARA PAGAMENTO DO IMPOSTO DE RENDA, CLASSIFICADA NO PASSIVO EXIGIVEL A LONGO PRAZO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-03-01"
 ementa: "BANCOS COMERCIAIS - SOLICITA INCLUIR, NO COMPUTO DOS RECURSOS PROPRIOS, A PROVISAO PARA PAGAMENTO DO IMPOSTO DE RENDA, CLASSIFICADA NO PASSIVO EXIGIVEL A LONGO PRAZO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 919
 

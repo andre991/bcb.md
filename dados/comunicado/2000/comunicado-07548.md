@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7548"
+id: "bcb:comunicado:7548"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7548"
 titulo: "COMUNICADO N. 007548"
-data_publicacao: "2000-05-17"
+data: "2000-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a liberacao da indisponibilidade dos bens dos ex-administradores da empresa BROOKLIN DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. - Em Liquidacao Ordinaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7548"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-17"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a liberacao da indisponibilidade dos bens dos ex-administradores da empresa BROOKLIN DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. - Em Liquidacao Ordinaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7548"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007548
 

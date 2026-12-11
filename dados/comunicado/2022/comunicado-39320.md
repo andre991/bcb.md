@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39320"
+id: "bcb:comunicado:39320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39320"
 titulo: "Comunicado N° 39.320"
-data_publicacao: "2022-10-21"
+data: "2022-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-10-21"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.320
 

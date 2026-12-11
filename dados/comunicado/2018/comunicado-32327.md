@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32327"
+id: "bcb:comunicado:32327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32327"
 titulo: "Comunicado N° 32.327"
-data_publicacao: "2018-07-18"
+data: "2018-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento e Desenvolvimento do Estado do Piauí S.A. PIAUÍ FOMENTO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento e Desenvolvimento do Estado do Piauí S.A. PIAUÍ FOMENTO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.327
 

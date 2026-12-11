@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-274"
+id: "bcb:ato-do-presidente:274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "274"
 titulo: "ATO-PRESI N. 000274"
-data_publicacao: "1995-05-17"
+data: "1995-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. CARLOS ALOYSIO PEREZ das funcoes de liquidante da BRASBANCO DISTRIBUIDORA DE TITULOS E VALORES MOBI- LIARIOS LTDA, ora sob regime de liquidacao extrajudicial, com sede na cidade de Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-17"
 ementa: "I - dispensar o Sr. CARLOS ALOYSIO PEREZ das funcoes de liquidante da BRASBANCO DISTRIBUIDORA DE TITULOS E VALORES MOBI- LIARIOS LTDA, ora sob regime de liquidacao extrajudicial, com sede na cidade de Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000274
 

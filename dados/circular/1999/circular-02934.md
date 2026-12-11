@@ -1,15 +1,20 @@
 ---
-id: "circular-2934"
+id: "bcb:circular:2934"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2934"
 titulo: "Circular Nº 2.934"
-data_publicacao: "1999-10-04"
+data: "1999-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o fator de ponderação de risco constante da Tabela de Classificação dos Ativos do Regulamento Anexo IV à Resolução nº 2.099, de 1994, e cria títulos contábeis no COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2934"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-04"
 ementa: "Altera o fator de ponderação de risco constante da Tabela de Classificação dos Ativos do Regulamento Anexo IV à Resolução nº 2.099, de 1994, e cria títulos contábeis no COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2934"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.934
 

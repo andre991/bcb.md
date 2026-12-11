@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2210"
+id: "bcb:carta-circular:2210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2210"
 titulo: "Carta Circular Nº 2.210"
-data_publicacao: "1991-08-29"
+data: "1991-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulos no Cosif."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-29"
 ementa: "Cria subtítulos no Cosif."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.210
 

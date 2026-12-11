@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44086"
+id: "bcb:comunicado:44086"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44086"
 titulo: "Comunicado N° 44.086"
-data_publicacao: "2025-10-23"
+data: "2025-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 22 de outubro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44086"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-23"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 22 de outubro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44086"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.086
 

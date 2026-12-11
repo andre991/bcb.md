@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2624"
+id: "bcb:carta-circular:2624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2624"
 titulo: "Carta Circular Nº 2.624"
-data_publicacao: "1996-02-14"
+data: "1996-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITERIOS APLICAVEIS AS OPERACOES DE PAGAMENTO ANTECIPADO DE EXPORTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-14"
 ementa: "ESTABELECE CRITERIOS APLICAVEIS AS OPERACOES DE PAGAMENTO ANTECIPADO DE EXPORTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.624
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35738"
+id: "bcb:comunicado:35738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35738"
 titulo: "Comunicado N° 35.738"
-data_publicacao: "2020-05-29"
+data: "2020-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-29"
 ementa: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.738
 

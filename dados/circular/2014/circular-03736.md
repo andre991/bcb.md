@@ -1,15 +1,20 @@
 ---
-id: "circular-3736"
+id: "bcb:circular:3736"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3736"
 titulo: "Circular Nº 3.736"
-data_publicacao: "2014-11-27"
+data: "2014-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece cronograma e condições para registro das operações de cessão de créditos que especifica, nos termos da Resolução nº 3.998, de 28 de julho de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3736"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-27"
 ementa: "Estabelece cronograma e condições para registro das operações de cessão de créditos que especifica, nos termos da Resolução nº 3.998, de 28 de julho de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3736"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.736
 

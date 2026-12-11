@@ -1,15 +1,20 @@
 ---
-id: "circular-56"
+id: "bcb:circular:56"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "56"
 titulo: "Circular Nº 56"
-data_publicacao: "1966-10-28"
+data: "1966-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO, DO TIPO MISTO E BANCOS DE INVESTIMENTO - OPERACOES CONTRATADAS COM CLAUSULA DE CORRECAO MONETARIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=56"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-10-28"
 ementa: "SOCIEDADE DE CREDITO, FINANCIAMENTO E INVESTIMENTO, DO TIPO MISTO E BANCOS DE INVESTIMENTO - OPERACOES CONTRATADAS COM CLAUSULA DE CORRECAO MONETARIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=56"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 56
 

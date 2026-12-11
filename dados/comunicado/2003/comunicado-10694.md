@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10694"
+id: "bcb:comunicado:10694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10694"
 titulo: "COMUNICADO N. 010694"
-data_publicacao: "2003-01-31"
+data: "2003-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargos de direcao no Banestes S.A - Banco do Estado do Espirito Santo e Banestes Leasing S.A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-31"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargos de direcao no Banestes S.A - Banco do Estado do Espirito Santo e Banestes Leasing S.A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010694
 

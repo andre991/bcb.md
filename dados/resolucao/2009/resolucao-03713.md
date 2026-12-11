@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3713"
+id: "bcb:resolucao:3713"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3713"
 titulo: "Resolução Nº 3.713"
-data_publicacao: "2009-04-16"
+data: "2009-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nos programas de investimento agropecuário com recursos repassados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e autoriza a concessão de Linha Especial de Crédito (LEC) destinada à avicultura de corte e suinocultura em regime de parceria."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3713"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-16"
 ementa: "Dispõe sobre ajustes nos programas de investimento agropecuário com recursos repassados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e autoriza a concessão de Linha Especial de Crédito (LEC) destinada à avicultura de corte e suinocultura em regime de parceria."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3713"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.713
 

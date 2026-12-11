@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5039"
+id: "bcb:comunicado:5039"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5039"
 titulo: "COMUNICADO N. 005039"
-data_publicacao: "1996-03-11"
+data: "1996-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 08 de marco de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5039"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-11"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 08 de marco de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5039"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005039
 

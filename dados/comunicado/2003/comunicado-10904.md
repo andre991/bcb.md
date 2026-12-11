@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10904"
+id: "bcb:comunicado:10904"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10904"
 titulo: "COMUNICADO N. 010904"
-data_publicacao: "2003-04-03"
+data: "2003-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os horários e os prazos previstos no Regulamento do Sistema Especial de Liquidação e de Custó- dia (Selic)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10904"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-03"
 ementa: "Divulga os horários e os prazos previstos no Regulamento do Sistema Especial de Liquidação e de Custó- dia (Selic)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10904"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010904
 

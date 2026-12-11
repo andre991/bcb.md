@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8447"
+id: "bcb:comunicado:8447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8447"
 titulo: "COMUNICADO N. 008447"
-data_publicacao: "2001-05-17"
+data: "2001-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Dresdner Asset Management Brasil S/A Distribuidora de Titulos e Valores Mobiliarios"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-17"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Dresdner Asset Management Brasil S/A Distribuidora de Titulos e Valores Mobiliarios"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008447
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34600"
+id: "bcb:comunicado:34600"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34600"
 titulo: "Comunicado N° 34.600"
-data_publicacao: "2019-11-05"
+data: "2019-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) DEUTSCHE SPARKASSEN LEASING DO BRASIL S.A. - SOCIEDADE DE ARRENDAMENTO MERCANTIL"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34600"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) DEUTSCHE SPARKASSEN LEASING DO BRASIL S.A. - SOCIEDADE DE ARRENDAMENTO MERCANTIL"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34600"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.600
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14526"
+id: "bcb:comunicado:14526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14526"
 titulo: "COMUNICADO N. 014526"
-data_publicacao: "2006-05-22"
+data: "2006-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Mercantil do Brasil Leasing S.A. Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-22"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Mercantil do Brasil Leasing S.A. Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014526
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2608"
+id: "bcb:carta-circular:2608"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2608"
 titulo: "Carta Circular Nº 2.608"
-data_publicacao: "1995-12-29"
+data: "1995-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece datas para a expansao da compensacao eletronica de bloquetos de cobranca, para o inicio da compensacao eletronica de cheques de valor acima do valor limite definido para as sessoes de troca especifica e para a implantacao do Documento de Credito - DOC e da outras providencias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2608"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-29"
 ementa: "Estabelece datas para a expansao da compensacao eletronica de bloquetos de cobranca, para o inicio da compensacao eletronica de cheques de valor acima do valor limite definido para as sessoes de troca especifica e para a implantacao do Documento de Credito - DOC e da outras providencias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2608"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.608
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3528"
+id: "bcb:resolucao:3528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3528"
 titulo: "Resolução Nº 3.528"
-data_publicacao: "2008-01-14"
+data: "2008-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazo adicional, até 30 de abril de 2008, para contratação das operações de crédito ao amparo da linha de crédito especial denominada Financiamento de Recebíveis do Agronegócio (FRA)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-14"
 ementa: "Estabelece prazo adicional, até 30 de abril de 2008, para contratação das operações de crédito ao amparo da linha de crédito especial denominada Financiamento de Recebíveis do Agronegócio (FRA)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.528
 

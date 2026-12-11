@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6563"
+id: "bcb:comunicado:6563"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6563"
 titulo: "COMUNICADO N. 006563"
-data_publicacao: "1999-01-15"
+data: "1999-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE AS INTERVENCOES DO BANCO CENTRAL DO BRASIL NOS MERCADOS INTER- BANCARIOS DE CAMBIO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6563"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-15"
 ementa: "DISPOE SOBRE AS INTERVENCOES DO BANCO CENTRAL DO BRASIL NOS MERCADOS INTER- BANCARIOS DE CAMBIO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6563"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006563
 

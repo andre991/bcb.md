@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40919"
+id: "bcb:comunicado:40919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40919"
 titulo: "Comunicado N° 40.919"
-data_publicacao: "2023-11-17"
+data: "2023-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-17"
 ementa: "Prorroga o prazo para conclusão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.919
 

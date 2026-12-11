@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4113"
+id: "bcb:comunicado:4113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4113"
 titulo: "COMUNICADO N. 004113"
-data_publicacao: "1994-08-17"
+data: "1994-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 16 DE AGOSTO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-17"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 16 DE AGOSTO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004113
 

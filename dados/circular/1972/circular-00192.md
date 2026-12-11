@@ -1,15 +1,20 @@
 ---
-id: "circular-192"
+id: "bcb:circular:192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "192"
 titulo: "Circular Nº 192"
-data_publicacao: "1972-11-23"
+data: "1972-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "POSTOS ESPECIAIS DE PRESTACAO DE SERVICOS - BANCOS COMERCIAIS - NORMAS PARA INSTALACAO E FUNCIONAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-11-23"
 ementa: "POSTOS ESPECIAIS DE PRESTACAO DE SERVICOS - BANCOS COMERCIAIS - NORMAS PARA INSTALACAO E FUNCIONAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 192
 

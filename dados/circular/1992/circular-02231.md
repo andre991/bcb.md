@@ -1,15 +1,20 @@
 ---
-id: "circular-2231"
+id: "bcb:circular:2231"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2231"
 titulo: "Circular Nº 2.231"
-data_publicacao: "1992-09-25"
+data: "1992-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 SISTEMA INTEGRADO DE COMÉRCIO EXTERIOR (SISCOMEX) - DIVULGA OS REGULAMENTOS QUE PASSARÃO A REGER AS OPERAÇÕES DE CÂMBIO DE EXPORTAÇÃO, O USO E A ELABORAÇÃO DOS CONTRATOS DE CÂMBIO, BEM COMO A CLASSIFICAÇÃO DAS OPERAÇÕES EM GERAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2231"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-25"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 SISTEMA INTEGRADO DE COMÉRCIO EXTERIOR (SISCOMEX) - DIVULGA OS REGULAMENTOS QUE PASSARÃO A REGER AS OPERAÇÕES DE CÂMBIO DE EXPORTAÇÃO, O USO E A ELABORAÇÃO DOS CONTRATOS DE CÂMBIO, BEM COMO A CLASSIFICAÇÃO DAS OPERAÇÕES EM GERAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2231"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.231
 

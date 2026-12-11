@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-155"
+id: "bcb:ato-do-presidente:155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "155"
 titulo: "ATO-PRESI N. 000155"
-data_publicacao: "1994-12-15"
+data: "1994-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da ADMINISTRA- DORA DE BENS BELENENSE LTDA. S/C (CGC n. 60.473.394/0001-27), com se- de em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-15"
 ementa: "I - decretar a liquidacao extrajudicial da ADMINISTRA- DORA DE BENS BELENENSE LTDA. S/C (CGC n. 60.473.394/0001-27), com se- de em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000155
 

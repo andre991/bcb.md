@@ -1,15 +1,20 @@
 ---
-id: "circular-1133"
+id: "bcb:circular:1133"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1133"
 titulo: "Circular Nº 1.133"
-data_publicacao: "1987-02-26"
+data: "1987-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "LINHA ESPECIAL DE FINANCIAMENTO DE CURTO PRAZO CONCEDIDA AOS BANCOS COMERCIAIS PELO BANCO CENTRAL, DE QUE TRATA A RESOLUCAO 1227, DE 03/12/86. ALTERACAO. REVOGACAO DA CIRCULAR 1094, DE 03/12/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1133"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-02-26"
 ementa: "LINHA ESPECIAL DE FINANCIAMENTO DE CURTO PRAZO CONCEDIDA AOS BANCOS COMERCIAIS PELO BANCO CENTRAL, DE QUE TRATA A RESOLUCAO 1227, DE 03/12/86. ALTERACAO. REVOGACAO DA CIRCULAR 1094, DE 03/12/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1133"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.133
 

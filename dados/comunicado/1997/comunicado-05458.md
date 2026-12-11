@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5458"
+id: "bcb:comunicado:5458"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5458"
 titulo: "COMUNICADO N. 005458"
-data_publicacao: "1997-01-20"
+data: "1997-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA CONDICOES PARA ACOLHIMENTO DE PROPOSTAS DE INSTITUICOES FINAN- CEIRAS PARA COMPRA DE BONUS DO BAN- CO CENTRAL DO BRASIL (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5458"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-01-20"
 ementa: "DIVULGA CONDICOES PARA ACOLHIMENTO DE PROPOSTAS DE INSTITUICOES FINAN- CEIRAS PARA COMPRA DE BONUS DO BAN- CO CENTRAL DO BRASIL (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5458"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005458
 

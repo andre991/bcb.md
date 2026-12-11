@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2851"
+id: "bcb:resolucao:2851"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2851"
 titulo: "Resolução Nº 2.851"
-data_publicacao: "2001-07-03"
+data: "2001-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão Empréstimo do Governo Federal (EGF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2851"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-03"
 ementa: "Dispõe sobre concessão Empréstimo do Governo Federal (EGF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2851"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.851
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27466"
+id: "bcb:comunicado:27466"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27466"
 titulo: "Comunicado Nº 27.466"
-data_publicacao: "2015-03-19"
+data: "2015-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados do Alto Uruguai Catarinense, Sicoob Crediauc, SC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27466"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados do Alto Uruguai Catarinense, Sicoob Crediauc, SC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27466"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.466
 

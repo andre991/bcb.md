@@ -1,15 +1,20 @@
 ---
-id: "resolucao-627"
+id: "bcb:resolucao:627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "627"
 titulo: "Resolução Nº 627"
-data_publicacao: "1980-07-17"
+data: "1980-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - REDUCAO DAS ALIQUOTAS INCIDENTES SOBRE O CACAU E SEUS DERIVADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-07-17"
 ementa: "IMPOSTO DE EXPORTACAO - REDUCAO DAS ALIQUOTAS INCIDENTES SOBRE O CACAU E SEUS DERIVADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 627
 

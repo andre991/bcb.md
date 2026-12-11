@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12209"
+id: "bcb:comunicado:12209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12209"
 titulo: "COMUNICADO N. 012209"
-data_publicacao: "2004-06-01"
+data: "2004-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação junto às instituições credenciadas a operar com o Demab."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-01"
 ementa: "Divulga condições para a realização de operação junto às instituições credenciadas a operar com o Demab."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012209
 

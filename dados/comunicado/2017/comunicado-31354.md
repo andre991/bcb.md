@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31354"
+id: "bcb:comunicado:31354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31354"
 titulo: "Comunicado N° 31.354"
-data_publicacao: "2017-11-07"
+data: "2017-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários ordem judicial de levantamento da indisponibilidade de bens."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-07"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários ordem judicial de levantamento da indisponibilidade de bens."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.354
 

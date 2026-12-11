@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-397"
+id: "bcb:ato-do-presidente:397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "397"
 titulo: "ATO-PRESI N. 000397"
-data_publicacao: "1995-10-26"
+data: "1995-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao extrajudicial da EXINFOR - INFORMATICA, SERVICOS E PARTICIPACOES S/C LTDA. (CGC n. 68.477.066/0001-00), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-26"
 ementa: "I - decretar, por extensao, a liquidacao extrajudicial da EXINFOR - INFORMATICA, SERVICOS E PARTICIPACOES S/C LTDA. (CGC n. 68.477.066/0001-00), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000397
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23210"
+id: "bcb:comunicado:23210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23210"
 titulo: "Comunicado Nº 23.210"
-data_publicacao: "2012-12-06"
+data: "2012-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituições financeiras e bolsas de valores a decretacao de intervencao na Cooperativa de Credito Rural do Litoral Vale do Itajaí e Norte Catarinense - Credialves, a nomeação do respectivo interventor e a incidencia de indisponibilidade sobre os bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-06"
 ementa: "Comunica as instituições financeiras e bolsas de valores a decretacao de intervencao na Cooperativa de Credito Rural do Litoral Vale do Itajaí e Norte Catarinense - Credialves, a nomeação do respectivo interventor e a incidencia de indisponibilidade sobre os bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.210
 

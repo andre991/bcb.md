@@ -1,15 +1,20 @@
 ---
-id: "circular-2595"
+id: "bcb:circular:2595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2595"
 titulo: "Circular Nº 2.595"
-data_publicacao: "1995-07-27"
+data: "1995-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Institui depósito obrigatório no Banco Central incidente sobre o Patrimônio Líquido do Fundo de Investimento Financeiro-Curto Prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-27"
 ementa: "Institui depósito obrigatório no Banco Central incidente sobre o Patrimônio Líquido do Fundo de Investimento Financeiro-Curto Prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.595
 

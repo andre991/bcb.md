@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4456"
+id: "bcb:resolucao:4456"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4456"
 titulo: "Resolução N° 4.456"
-data_publicacao: "2015-12-17"
+data: "2015-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o primeiro trimestre de 2016."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4456"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-17"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o primeiro trimestre de 2016."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4456"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.456
 

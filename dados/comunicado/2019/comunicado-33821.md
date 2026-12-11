@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33821"
+id: "bcb:comunicado:33821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33821"
 titulo: "Comunicado N° 33.821"
-data_publicacao: "2019-07-05"
+data: "2019-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Yamaha Motor do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Yamaha Motor do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.821
 

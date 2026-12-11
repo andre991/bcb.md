@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6407"
+id: "bcb:comunicado:6407"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6407"
 titulo: "COMUNICADO N. 006407"
-data_publicacao: "1998-10-06"
+data: "1998-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 03, 04 e 05 de outubro de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6407"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-06"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 03, 04 e 05 de outubro de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6407"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006407
 

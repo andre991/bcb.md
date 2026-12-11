@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31575"
+id: "bcb:comunicado:31575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31575"
 titulo: "Comunicado N° 31.575"
-data_publicacao: "2018-01-17"
+data: "2018-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco PAN S.A, Pan Arrendamento Mercantil S.A. e Pan Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-17"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco PAN S.A, Pan Arrendamento Mercantil S.A. e Pan Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.575
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14940"
+id: "bcb:comunicado:14940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14940"
 titulo: "COMUNICADO N. 014940"
-data_publicacao: "2006-10-03"
+data: "2006-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novos códigos de empreendimentos para o registro de operações de crédito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-03"
 ementa: "Divulga novos códigos de empreendimentos para o registro de operações de crédito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014940
 

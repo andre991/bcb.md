@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3275"
+id: "bcb:carta-circular:3275"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3275"
 titulo: "Carta Circular Nº 3.275"
-data_publicacao: "2007-05-02"
+data: "2007-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os documentos 20 e 20-1 do MCR - \"Proagro Tradicional - Súmula de Julgamento do Pedido de Cobertura\" e \"Proagro Mais - Súmula de Julgamento do Pedido de Cobertura\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3275"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-02"
 ementa: "Altera os documentos 20 e 20-1 do MCR - \"Proagro Tradicional - Súmula de Julgamento do Pedido de Cobertura\" e \"Proagro Mais - Súmula de Julgamento do Pedido de Cobertura\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3275"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.275
 

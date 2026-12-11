@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23208"
+id: "bcb:comunicado:23208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23208"
 titulo: "Comunicado Nº 23.208"
-data_publicacao: "2012-12-05"
+data: "2012-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital - UPC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-05"
 ementa: "Divulga o valor da Unidade Padrão de Capital - UPC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.208
 

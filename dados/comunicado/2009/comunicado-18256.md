@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18256"
+id: "bcb:comunicado:18256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18256"
 titulo: "COMUNICADO N. 018256"
-data_publicacao: "2009-03-30"
+data: "2009-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a implementação da nova crítica \"H4 - DIVERGÊNCIA ENTRE ESTFIN E BALANCETE - PROVISÕES\", a partir da data-base de março de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-30"
 ementa: "Comunica a implementação da nova crítica \"H4 - DIVERGÊNCIA ENTRE ESTFIN E BALANCETE - PROVISÕES\", a partir da data-base de março de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018256
 

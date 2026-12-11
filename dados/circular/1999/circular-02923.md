@@ -1,15 +1,20 @@
 ---
-id: "circular-2923"
+id: "bcb:circular:2923"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2923"
 titulo: "Circular Nº 2.923"
-data_publicacao: "1999-08-24"
+data: "1999-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para atendimento às disposições do art. 9º da Circular nº 2.893, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2923"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-24"
 ementa: "Prorroga o prazo para atendimento às disposições do art. 9º da Circular nº 2.893, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2923"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.923
 

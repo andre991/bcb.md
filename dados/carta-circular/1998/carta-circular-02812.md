@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2812"
+id: "bcb:carta-circular:2812"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2812"
 titulo: "Carta Circular Nº 2.812"
-data_publicacao: "1998-08-26"
+data: "1998-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a exclusao das participacoes societarias que especifica para efeito da verificacao do atendimento ao limite de aplicacao no ativo permanente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2812"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-26"
 ementa: "Esclarece sobre a exclusao das participacoes societarias que especifica para efeito da verificacao do atendimento ao limite de aplicacao no ativo permanente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2812"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.812
 

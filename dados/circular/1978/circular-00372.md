@@ -1,15 +1,20 @@
 ---
-id: "circular-372"
+id: "bcb:circular:372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "372"
 titulo: "Circular Nº 372"
-data_publicacao: "1978-04-20"
+data: "1978-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a padronização de contas dos estabelecimentos bancários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-04-20"
 ementa: "Altera a padronização de contas dos estabelecimentos bancários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 372
 

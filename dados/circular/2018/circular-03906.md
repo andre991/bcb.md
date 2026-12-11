@@ -1,15 +1,20 @@
 ---
-id: "circular-3906"
+id: "bcb:circular:3906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3906"
 titulo: "Circular N° 3.906"
-data_publicacao: "2018-07-02"
+data: "2018-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.874, de 3 de janeiro de 2018, que dispõe sobre a divulgação da Taxa de Juros dos Fundos Constitucionais (TFC), de que tratam a Lei nº 13.682, de 19 de junho de 2018, e a Resolução nº 4.622, de 2 de janeiro de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-02"
 ementa: "Altera a Circular nº 3.874, de 3 de janeiro de 2018, que dispõe sobre a divulgação da Taxa de Juros dos Fundos Constitucionais (TFC), de que tratam a Lei nº 13.682, de 19 de junho de 2018, e a Resolução nº 4.622, de 2 de janeiro de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.906
 

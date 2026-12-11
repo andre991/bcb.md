@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4065"
+id: "bcb:resolucao:4065"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4065"
 titulo: "Resolução Nº 4.065"
-data_publicacao: "2012-04-12"
+data: "2012-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.010, de 14 de setembro de 2011, para incluir setores dentro de linha de crédito com subvenção da União e elevar limite de desembolso por grupo econômico."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4065"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-12"
 ementa: "Altera a Resolução nº 4.010, de 14 de setembro de 2011, para incluir setores dentro de linha de crédito com subvenção da União e elevar limite de desembolso por grupo econômico."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4065"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.065
 

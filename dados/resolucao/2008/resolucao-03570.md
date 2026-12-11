@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3570"
+id: "bcb:resolucao:3570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3570"
 titulo: "Resolução Nº 3.570"
-data_publicacao: "2008-05-29"
+data: "2008-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos constantes do anexo da Resolução nº 3.559, de 28 de março de 2008, para promover ajustes nas normas operacionais do Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-29"
 ementa: "Altera dispositivos constantes do anexo da Resolução nº 3.559, de 28 de março de 2008, para promover ajustes nas normas operacionais do Programa Nacional de Fortalecimento da Agricultura Familiar - Pronaf."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.570
 

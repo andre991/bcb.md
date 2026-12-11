@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2490"
+id: "bcb:carta-circular:2490"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2490"
 titulo: "Carta Circular Nº 2.490"
-data_publicacao: "1994-09-08"
+data: "1994-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos contábeis no COSIF para registro de valores indenizáveis pelo PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2490"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-08"
 ementa: "Cria títulos contábeis no COSIF para registro de valores indenizáveis pelo PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2490"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.490
 

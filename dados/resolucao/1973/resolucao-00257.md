@@ -1,15 +1,20 @@
 ---
-id: "resolucao-257"
+id: "bcb:resolucao:257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "257"
 titulo: "Resolução Nº 257"
-data_publicacao: "1973-05-17"
+data: "1973-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO DE GARANTIA POR TEMPO DE SERVICO (FGTS) - REVOGACAO DA LETRA \"F\" DO ITEM III DA RESOLUCAO 46, DE 17/01/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-05-17"
 ementa: "FUNDO DE GARANTIA POR TEMPO DE SERVICO (FGTS) - REVOGACAO DA LETRA \"F\" DO ITEM III DA RESOLUCAO 46, DE 17/01/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 257
 

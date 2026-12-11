@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-293"
+id: "bcb:ato-de-diretor:293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "293"
 titulo: "ATO-DE-DIRETOR N. 000293"
-data_publicacao: "2005-03-28"
+data: "2005-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão dos inquéritos procedidos no BANCO SANTOS S.A. (CNPJ 58.257.619/0001-66) e na SANTOS CORRETORA DE CÂMBIO E VALORES S.A. (CNPJ 61.658.811/0001- 79), ambos sob intervenção e com sede em São Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-28"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão dos inquéritos procedidos no BANCO SANTOS S.A. (CNPJ 58.257.619/0001-66) e na SANTOS CORRETORA DE CÂMBIO E VALORES S.A. (CNPJ 61.658.811/0001- 79), ambos sob intervenção e com sede em São Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000293
 

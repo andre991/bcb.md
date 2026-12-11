@@ -1,15 +1,20 @@
 ---
-id: "circular-3053"
+id: "bcb:circular:3053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3053"
 titulo: "Circular Nº 3.053"
-data_publicacao: "2001-08-09"
+data: "2001-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os critérios de seleção das instituições credenciadas a operar com o Departamento de Operações do Mercado Aberto(DEMAB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-09"
 ementa: "Estabelece os critérios de seleção das instituições credenciadas a operar com o Departamento de Operações do Mercado Aberto(DEMAB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.053
 

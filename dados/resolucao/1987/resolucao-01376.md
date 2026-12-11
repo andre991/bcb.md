@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1376"
+id: "bcb:resolucao:1376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1376"
 titulo: "Resolução Nº 1.376"
-data_publicacao: "1987-08-19"
+data: "1987-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - FIXACAO DOS VALORES BASICOS DE CUSTEIO PARA FINANCIAMENTOS DO CUSTEIO DA SAFRA 1987 1988 DE CASTANHA DE CAJU E CERA DE CARNAUBA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-19"
 ementa: "CREDITO RURAL - FIXACAO DOS VALORES BASICOS DE CUSTEIO PARA FINANCIAMENTOS DO CUSTEIO DA SAFRA 1987 1988 DE CASTANHA DE CAJU E CERA DE CARNAUBA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.376
 

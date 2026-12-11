@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1207"
+id: "bcb:resolucao:1207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1207"
 titulo: "Resolução Nº 1.207"
-data_publicacao: "1986-10-30"
+data: "1986-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO A ZERO DA ALIQUOTA INCIDENTE NAS OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE DIISOCIANATO DE TOLUENO 80/20 - ALTERACAO DO ITEM I DA RESOLUCAO 1163, DE 24/07/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-10-30"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO A ZERO DA ALIQUOTA INCIDENTE NAS OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE DIISOCIANATO DE TOLUENO 80/20 - ALTERACAO DO ITEM I DA RESOLUCAO 1163, DE 24/07/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.207
 

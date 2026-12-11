@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29250"
+id: "bcb:comunicado:29250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29250"
 titulo: "Comunicado N° 29.250"
-data_publicacao: "2016-03-21"
+data: "2016-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de março de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-21"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 18 de março de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.250
 

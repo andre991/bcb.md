@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2122"
+id: "bcb:resolucao:2122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2122"
 titulo: "Resolução Nº 2.122"
-data_publicacao: "1994-11-30"
+data: "1994-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova a constituição, a organização e o funcionamento de companhias hipotecárias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-30"
 ementa: "Aprova a constituição, a organização e o funcionamento de companhias hipotecárias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.122
 

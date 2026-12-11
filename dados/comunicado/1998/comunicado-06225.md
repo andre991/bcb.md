@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6225"
+id: "bcb:comunicado:6225"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6225"
 titulo: "COMUNICADO N. 006225"
-data_publicacao: "1998-06-18"
+data: "1998-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Informa a disponibilizacao da transacao PLIM600 - \"Consulta aos Limites Operacionais\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6225"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-18"
 ementa: "Informa a disponibilizacao da transacao PLIM600 - \"Consulta aos Limites Operacionais\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6225"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006225
 

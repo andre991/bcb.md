@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21335"
+id: "bcb:comunicado:21335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21335"
 titulo: "COMUNICADO N. 021335"
-data_publicacao: "2011-08-04"
+data: "2011-08-04"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-04"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021335
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-768"
+id: "bcb:carta-circular:768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "768"
 titulo: "Carta Circular Nº 768"
-data_publicacao: "1982-06-17"
+data: "1982-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA O PERCENTUAL DE CRESCIMENTO DAS OPERACOES SOB CONTROLE PARA OS BANCOS DE INVESTIMENTO E SOCIEDADES DE ARRENDAMENTO MERCANTIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-17"
 ementa: "FIXA O PERCENTUAL DE CRESCIMENTO DAS OPERACOES SOB CONTROLE PARA OS BANCOS DE INVESTIMENTO E SOCIEDADES DE ARRENDAMENTO MERCANTIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 768
 

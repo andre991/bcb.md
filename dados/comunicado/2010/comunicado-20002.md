@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20002"
+id: "bcb:comunicado:20002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20002"
 titulo: "COMUNICADO N. 020002"
-data_publicacao: "2010-08-05"
+data: "2010-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Mútuo dos Empresários do Município de Guarulhos e Região - SICREDI EMPRESÁRIOS DE GUARULHOS SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Mútuo dos Empresários do Município de Guarulhos e Região - SICREDI EMPRESÁRIOS DE GUARULHOS SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020002
 

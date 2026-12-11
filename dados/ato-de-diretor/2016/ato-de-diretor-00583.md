@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-583"
+id: "bcb:ato-de-diretor:583"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "583"
 titulo: "Ato de Diretor N° 583"
-data_publicacao: "2016-03-08"
+data: "2016-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=583"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-08"
 ementa: "Prorroga o prazo para conclusão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=583"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 583
 

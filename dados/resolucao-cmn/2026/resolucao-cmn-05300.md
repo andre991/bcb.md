@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5300"
+id: "bcb:resolucao-cmn:5300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5300"
 titulo: "Resolução CMN N° 5.300"
-data_publicacao: "2026-05-05"
+data: "2026-05-05"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras aplicáveis às linhas de financiamento para aquisição dos itens de que trata o art. 3º da Medida Provisória nº 1.353, de 30 de abril de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-05"
 ementa: "Estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras aplicáveis às linhas de financiamento para aquisição dos itens de que trata o art. 3º da Medida Provisória nº 1.353, de 30 de abril de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.300
 

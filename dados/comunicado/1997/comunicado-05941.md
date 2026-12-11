@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5941"
+id: "bcb:comunicado:5941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5941"
 titulo: "COMUNICADO N. 005941"
-data_publicacao: "1997-12-09"
+data: "1997-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS-TR E AS TAXAS BASICAS FINANCEIRAS-TBF REFERENTES AOS DIAS 06, 07 E 08 DE DEZEMBRO DE 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-09"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS-TR E AS TAXAS BASICAS FINANCEIRAS-TBF REFERENTES AOS DIAS 06, 07 E 08 DE DEZEMBRO DE 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005941
 

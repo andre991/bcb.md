@@ -1,15 +1,20 @@
 ---
-id: "circular-3574"
+id: "bcb:circular:3574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3574"
 titulo: "Circular Nº 3.574"
-data_publicacao: "2012-01-25"
+data: "2012-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece período de entrega da declaração de Capitais Brasileiros no Exterior (CBE) referente às datas-base de 31 de dezembro de 2011, de 31 de março de 2012, de 30 de junho de 2012 e de 30 de setembro de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-25"
 ementa: "Estabelece período de entrega da declaração de Capitais Brasileiros no Exterior (CBE) referente às datas-base de 31 de dezembro de 2011, de 31 de março de 2012, de 30 de junho de 2012 e de 30 de setembro de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.574
 

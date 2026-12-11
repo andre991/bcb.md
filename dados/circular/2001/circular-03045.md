@@ -1,15 +1,20 @@
 ---
-id: "circular-3045"
+id: "bcb:circular:3045"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3045"
 titulo: "Circular Nº 3.045"
-data_publicacao: "2001-07-12"
+data: "2001-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial (TR) e da Taxa Básica Financeira (TBF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3045"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-12"
 ementa: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial (TR) e da Taxa Básica Financeira (TBF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3045"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.045
 

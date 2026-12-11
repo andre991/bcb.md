@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8522"
+id: "bcb:comunicado:8522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8522"
 titulo: "COMUNICADO N. 008522"
-data_publicacao: "2001-06-08"
+data: "2001-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Define procedimento alternativo a ser observado pelos participantes, relativamente ao envio/recepção de mensagens ao SELIC, durante o perío do de realização dos testes integra dos para o Sistema de Pagamentos Brasileiro e altera cronograma de testes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-08"
 ementa: "Define procedimento alternativo a ser observado pelos participantes, relativamente ao envio/recepção de mensagens ao SELIC, durante o perío do de realização dos testes integra dos para o Sistema de Pagamentos Brasileiro e altera cronograma de testes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008522
 

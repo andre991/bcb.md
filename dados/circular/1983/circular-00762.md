@@ -1,15 +1,20 @@
 ---
-id: "circular-762"
+id: "bcb:circular:762"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "762"
 titulo: "Circular Nº 762"
-data_publicacao: "1983-02-23"
+data: "1983-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MCR e revoga os normativos que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=762"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-02-23"
 ementa: "Atualiza o MCR e revoga os normativos que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=762"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 762
 

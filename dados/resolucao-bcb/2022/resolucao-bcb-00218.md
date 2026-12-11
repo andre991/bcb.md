@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-218"
+id: "bcb:resolucao-bcb:218"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "218"
 titulo: "Resolução BCB N° 218"
-data_publicacao: "2022-03-30"
+data: "2022-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as condições para registro e depósito centralizado da Letra de Crédito do Agronegócio (LCA) e dos direitos creditórios a ela vinculados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=218"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-30"
 ementa: "Dispõe sobre as condições para registro e depósito centralizado da Letra de Crédito do Agronegócio (LCA) e dos direitos creditórios a ela vinculados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=218"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 218
 

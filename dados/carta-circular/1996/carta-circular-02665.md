@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2665"
+id: "bcb:carta-circular:2665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2665"
 titulo: "Carta Circular Nº 2.665"
-data_publicacao: "1996-07-02"
+data: "1996-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos relativos a contratos de cambio de exportacao vinculados ao Programa de Financiamento a Exportacao PROEX."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-02"
 ementa: "Divulga procedimentos relativos a contratos de cambio de exportacao vinculados ao Programa de Financiamento a Exportacao PROEX."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.665
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27273"
+id: "bcb:comunicado:27273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27273"
 titulo: "Comunicado Nº 27.273"
-data_publicacao: "2015-02-19"
+data: "2015-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados da Região da Produção - Sicredi."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-19"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados da Região da Produção - Sicredi."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.273
 

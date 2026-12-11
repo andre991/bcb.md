@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1307"
+id: "bcb:resolucao:1307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1307"
 titulo: "Resolução Nº 1.307"
-data_publicacao: "1987-04-23"
+data: "1987-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "FIXACAO DE LIMITES PARA O DIFERENCIAL MAXIMO ENTRE AS TAXAS DE CAPTACAO E DE CONTRATACAO DE OPERACOES DE CREDITO A PESSOAS JURIDICAS, PRATICADAS PELAS INSTITUICOES FINANCEIFAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-04-23"
 ementa: "FIXACAO DE LIMITES PARA O DIFERENCIAL MAXIMO ENTRE AS TAXAS DE CAPTACAO E DE CONTRATACAO DE OPERACOES DE CREDITO A PESSOAS JURIDICAS, PRATICADAS PELAS INSTITUICOES FINANCEIFAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.307
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-887"
+id: "bcb:ato-do-presidente:887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "887"
 titulo: "ATO-PRESI N. 000887"
-data_publicacao: "2000-01-20"
+data: "2000-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, GILBERTO LOSCILHA das funcoes de liquidante das empresas BANCO BAMERINDUS DO BRASIL S.A. (CGC n. 76.543.115/0001-94), BAMERINDUS S.A. PARTICIPACOES EMPREENDIMENTOS (CGC n. 76.543.156/0001-80), BASTEC TECNOLOGIA E SERVICOS LTDA. (CGC n. 80.572.944/0001-72) e FUNDACAO BAMERINDUS DE ASSISTENCIA SOCIAL (CGC n. 75.058.990/0001-18), todas em liquidacao extrajudicial, com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-20"
 ementa: "I - dispensar, a pedido, GILBERTO LOSCILHA das funcoes de liquidante das empresas BANCO BAMERINDUS DO BRASIL S.A. (CGC n. 76.543.115/0001-94), BAMERINDUS S.A. PARTICIPACOES EMPREENDIMENTOS (CGC n. 76.543.156/0001-80), BASTEC TECNOLOGIA E SERVICOS LTDA. (CGC n. 80.572.944/0001-72) e FUNDACAO BAMERINDUS DE ASSISTENCIA SOCIAL (CGC n. 75.058.990/0001-18), todas em liquidacao extrajudicial, com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000887
 

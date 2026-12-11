@@ -1,15 +1,20 @@
 ---
-id: "circular-155"
+id: "bcb:circular:155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "155"
 titulo: "Circular Nº 155"
-data_publicacao: "1971-02-19"
+data: "1971-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "FOMENTO AS ATIVIDADES PECUARIAS - NOVA POLITICA DE CREDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-02-19"
 ementa: "FOMENTO AS ATIVIDADES PECUARIAS - NOVA POLITICA DE CREDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 155
 

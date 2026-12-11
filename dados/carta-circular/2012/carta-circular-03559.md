@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3559"
+id: "bcb:carta-circular:3559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3559"
 titulo: "Carta Circular Nº 3.559"
-data_publicacao: "2012-06-25"
+data: "2012-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização do Censo Anual de Capitais Estrangeiros no País 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-25"
 ementa: "Divulga a realização do Censo Anual de Capitais Estrangeiros no País 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.559
 

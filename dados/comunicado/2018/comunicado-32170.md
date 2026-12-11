@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32170"
+id: "bcb:comunicado:32170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32170"
 titulo: "Comunicado N° 32.170"
-data_publicacao: "2018-06-14"
+data: "2018-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-14"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.170
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3851"
+id: "bcb:resolucao:3851"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3851"
 titulo: "Resolução Nº 3.851"
-data_publicacao: "2010-04-29"
+data: "2010-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as condições para a concessão de financiamentos passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) destinados à aquisição e produção de bens de capital, à produção de bens de consumo para exportação e à inovação tecnológica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3851"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-29"
 ementa: "Estabelece as condições para a concessão de financiamentos passíveis de subvenção econômica pela União ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) destinados à aquisição e produção de bens de capital, à produção de bens de consumo para exportação e à inovação tecnológica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3851"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.851
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1967"
+id: "bcb:resolucao:1967"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1967"
 titulo: "Resolução Nº 1.967"
-data_publicacao: "1992-09-30"
+data: "1992-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO BRASILEIRO DE FINANCIAMENTO NEGOCIAÇÕES NO ÂMBITO DO CLUBE DE PARIS - FASE IV."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1967"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-30"
 ementa: "PLANO BRASILEIRO DE FINANCIAMENTO NEGOCIAÇÕES NO ÂMBITO DO CLUBE DE PARIS - FASE IV."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1967"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.967
 

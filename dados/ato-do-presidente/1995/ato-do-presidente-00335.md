@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-335"
+id: "bcb:ato-do-presidente:335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "335"
 titulo: "ATO-PRESI N. 000335"
-data_publicacao: "1995-07-31"
+data: "1995-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. ALTINO DA CUNHA do Conselho Diretor do BANCO DO ESTADO DE SAO PAULO S.A., sob regime de administracao especial tempo- raria e com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-31"
 ementa: "dispensar o Sr. ALTINO DA CUNHA do Conselho Diretor do BANCO DO ESTADO DE SAO PAULO S.A., sob regime de administracao especial tempo- raria e com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000335
 

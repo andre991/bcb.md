@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29297"
+id: "bcb:comunicado:29297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29297"
 titulo: "Comunicado N° 29.297"
-data_publicacao: "2016-03-31"
+data: "2016-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/05/2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-31"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/05/2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.297
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1658"
+id: "bcb:circular:1658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1658"
 titulo: "Circular Nº 1.658"
-data_publicacao: "1990-04-09"
+data: "1990-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - ALTERACAO DA CIRCULAR 1601, DE 27/04/89 - QUE FIXA NOVAS ALIQUOTAS DE RECOLHIMENTO COMPULSORIO E DE ENCAIXE OBRIGATORIO SOBRE DEPOSITO A VISTA E SOB AVISO E CRITERIOS A SEREM OBSERVADOS NA APURACAO DAS EXIGIBILIDADES - ALTERACAO DOS PERIODOS DE CALCULO E MOVIMENTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-09"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - ALTERACAO DA CIRCULAR 1601, DE 27/04/89 - QUE FIXA NOVAS ALIQUOTAS DE RECOLHIMENTO COMPULSORIO E DE ENCAIXE OBRIGATORIO SOBRE DEPOSITO A VISTA E SOB AVISO E CRITERIOS A SEREM OBSERVADOS NA APURACAO DAS EXIGIBILIDADES - ALTERACAO DOS PERIODOS DE CALCULO E MOVIMENTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.658
 

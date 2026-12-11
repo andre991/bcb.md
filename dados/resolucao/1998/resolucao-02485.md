@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2485"
+id: "bcb:resolucao:2485"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2485"
 titulo: "Resolução Nº 2.485"
-data_publicacao: "1998-04-30"
+data: "1998-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Racionalização das normas aplicáveis ao Sistema Financeiro da Habitação (SFH). Revogação de normas editadas pelo extinto Banco Nacional da Habitação (BNH)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2485"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-30"
 ementa: "Racionalização das normas aplicáveis ao Sistema Financeiro da Habitação (SFH). Revogação de normas editadas pelo extinto Banco Nacional da Habitação (BNH)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2485"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.485
 

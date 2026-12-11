@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20403"
+id: "bcb:comunicado:20403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20403"
 titulo: "COMUNICADO N. 020403"
-data_publicacao: "2010-12-15"
+data: "2010-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de ex-administrador da CAPITÂNEA DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. (CNPJ 62.063.813/0001- 88)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-15"
 ementa: "Transmite às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de ex-administrador da CAPITÂNEA DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA. (CNPJ 62.063.813/0001- 88)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020403
 

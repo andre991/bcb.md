@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36474"
+id: "bcb:comunicado:36474"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36474"
 titulo: "Comunicado N° 36.474"
-data_publicacao: "2020-12-03"
+data: "2020-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 04/01/2021."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36474"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-03"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 04/01/2021."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36474"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.474
 

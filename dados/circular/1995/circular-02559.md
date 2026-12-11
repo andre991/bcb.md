@@ -1,15 +1,20 @@
 ---
-id: "circular-2559"
+id: "bcb:circular:2559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2559"
 titulo: "Circular Nº 2.559"
-data_publicacao: "1995-04-20"
+data: "1995-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos mínimos para as renovações ou prorrogações de operações de crédito externo mediante lançamento de títulos no exterior e para efeito de redução do imposto de renda sobre as remessas de juros, comissões e despesas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-20"
 ementa: "Estabelece prazos mínimos para as renovações ou prorrogações de operações de crédito externo mediante lançamento de títulos no exterior e para efeito de redução do imposto de renda sobre as remessas de juros, comissões e despesas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.559
 

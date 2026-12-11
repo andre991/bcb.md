@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12993"
+id: "bcb:comunicado:12993"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12993"
 titulo: "COMUNICADO N. 012993"
-data_publicacao: "2005-02-16"
+data: "2005-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito dos Empresários de Assis Chateaubriand - Sicoob Médio Oeste"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12993"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito dos Empresários de Assis Chateaubriand - Sicoob Médio Oeste"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12993"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012993
 

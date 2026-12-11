@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2432"
+id: "bcb:resolucao:2432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2432"
 titulo: "Resolução Nº 2.432"
-data_publicacao: "1997-10-13"
+data: "1997-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de Empréstimo do Governo Federal Sem Opção de Venda (EGF/SOV) para produtos das safras 1997 e 1997/1998."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-13"
 ementa: "Dispõe sobre concessão de Empréstimo do Governo Federal Sem Opção de Venda (EGF/SOV) para produtos das safras 1997 e 1997/1998."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.432
 

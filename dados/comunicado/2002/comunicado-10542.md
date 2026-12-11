@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10542"
+id: "bcb:comunicado:10542"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10542"
 titulo: "COMUNICADO N. 010542"
-data_publicacao: "2002-12-18"
+data: "2002-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de administracao em administradoras de consorcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10542"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-18"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de administracao em administradoras de consorcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10542"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010542
 

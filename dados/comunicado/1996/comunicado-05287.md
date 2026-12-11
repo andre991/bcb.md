@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5287"
+id: "bcb:comunicado:5287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5287"
 titulo: "COMUNICADO N. 005287"
-data_publicacao: "1996-09-10"
+data: "1996-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 07, 08 e 09 de setembro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-10"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 07, 08 e 09 de setembro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005287
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5945"
+id: "bcb:comunicado:5945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5945"
 titulo: "COMUNICADO N. 005945"
-data_publicacao: "1997-12-11"
+data: "1997-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores, em aditamento ao Comunicado n. 005748, a inciden- cia da indisponibilidade sobre os bens de ex-administradores da empre- sa VALOR CCTVM LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-11"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores, em aditamento ao Comunicado n. 005748, a inciden- cia da indisponibilidade sobre os bens de ex-administradores da empre- sa VALOR CCTVM LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005945
 

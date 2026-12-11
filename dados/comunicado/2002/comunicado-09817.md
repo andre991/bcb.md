@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9817"
+id: "bcb:comunicado:9817"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9817"
 titulo: "COMUNICADO N. 009817"
-data_publicacao: "2002-07-30"
+data: "2002-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 27, 28 e 29 de julho de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9817"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-30"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 27, 28 e 29 de julho de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9817"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009817
 

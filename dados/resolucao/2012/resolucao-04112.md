@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4112"
+id: "bcb:resolucao:4112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4112"
 titulo: "Resolução Nº 4.112"
-data_publicacao: "2012-07-10"
+data: "2012-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a criação de linha de crédito de investimento, no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), com bônus de adimplência, para agricultores familiares de municípios da Região Sul afetados por seca ou estiagem."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-10"
 ementa: "Autoriza a criação de linha de crédito de investimento, no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), com bônus de adimplência, para agricultores familiares de municípios da Região Sul afetados por seca ou estiagem."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.112
 

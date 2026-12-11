@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35536"
+id: "bcb:comunicado:35536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35536"
 titulo: "Comunicado N° 35.536"
-data_publicacao: "2020-04-20"
+data: "2020-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco CSF S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco CSF S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.536
 

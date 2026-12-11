@@ -1,15 +1,20 @@
 ---
-id: "circular-3966"
+id: "bcb:circular:3966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3966"
 titulo: "Circular N° 3.966"
-data_publicacao: "2019-10-02"
+data: "2019-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os critérios para a mensuração do valor justo de elementos patrimoniais e de resultado pelas administradoras de consórcio e instituições de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-02"
 ementa: "Dispõe sobre os critérios para a mensuração do valor justo de elementos patrimoniais e de resultado pelas administradoras de consórcio e instituições de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.966
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21691"
+id: "bcb:comunicado:21691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21691"
 titulo: "COMUNICADO N. 021691"
-data_publicacao: "2011-11-16"
+data: "2011-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de assunção de controle societário da Sinosserra Administradora de Consórcios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-16"
 ementa: "Divulga Declaração de Propósito de assunção de controle societário da Sinosserra Administradora de Consórcios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021691
 

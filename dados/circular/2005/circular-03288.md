@@ -1,15 +1,20 @@
 ---
-id: "circular-3288"
+id: "bcb:circular:3288"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3288"
 titulo: "Circular Nº 3.288"
-data_publicacao: "2005-07-26"
+data: "2005-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Circular 1.322, de 1988, que estabelece especificações técnicas para envio de documentos previstos no Plano Contábil das Instituições do Sistema Financeiro Nacional - Cosif."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3288"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-26"
 ementa: "Revoga a Circular 1.322, de 1988, que estabelece especificações técnicas para envio de documentos previstos no Plano Contábil das Instituições do Sistema Financeiro Nacional - Cosif."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3288"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.288
 

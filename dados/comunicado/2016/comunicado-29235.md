@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29235"
+id: "bcb:comunicado:29235"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29235"
 titulo: "Comunicado N° 29.235"
-data_publicacao: "2016-03-16"
+data: "2016-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Ruy Lage Sociedade Corretora de Títulos Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29235"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-16"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Ruy Lage Sociedade Corretora de Títulos Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29235"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.235
 

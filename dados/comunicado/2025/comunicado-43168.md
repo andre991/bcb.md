@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43168"
+id: "bcb:comunicado:43168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43168"
 titulo: "Comunicado N° 43.168"
-data_publicacao: "2025-05-12"
+data: "2025-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da Nuvei do Brasil Instituição de Pagamento Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-12"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da Nuvei do Brasil Instituição de Pagamento Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.168
 

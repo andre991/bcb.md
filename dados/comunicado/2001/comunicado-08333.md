@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8333"
+id: "bcb:comunicado:8333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8333"
 titulo: "COMUNICADO N. 008333"
-data_publicacao: "2001-04-02"
+data: "2001-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Indicacao de representante tecnico para acompanhar a implantacao da rede SPB"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-02"
 ementa: "Indicacao de representante tecnico para acompanhar a implantacao da rede SPB"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008333
 

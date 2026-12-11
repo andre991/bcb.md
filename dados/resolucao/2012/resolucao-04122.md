@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4122"
+id: "bcb:resolucao:4122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4122"
 titulo: "Resolução Nº 4.122"
-data_publicacao: "2012-08-02"
+data: "2012-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece requisitos e procedimentos para constituição, autorização para funcionamento, cancelamento de autorização, alterações de controle, reorganizações societárias e condições para o exercício de cargos em órgãos estatutários ou contratuais das instituições que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-02"
 ementa: "Estabelece requisitos e procedimentos para constituição, autorização para funcionamento, cancelamento de autorização, alterações de controle, reorganizações societárias e condições para o exercício de cargos em órgãos estatutários ou contratuais das instituições que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.122
 

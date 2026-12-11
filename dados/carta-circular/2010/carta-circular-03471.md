@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3471"
+id: "bcb:carta-circular:3471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3471"
 titulo: "Carta Circular Nº 3.471"
-data_publicacao: "2010-11-11"
+data: "2010-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para a remessa das informações relativas às apurações de que trata a Circular nº 3.398, de 2008, e para as comunicações e registro das opções de que trata a Circular nº 3.508, de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-11"
 ementa: "Dispõe sobre os procedimentos para a remessa das informações relativas às apurações de que trata a Circular nº 3.398, de 2008, e para as comunicações e registro das opções de que trata a Circular nº 3.508, de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.471
 

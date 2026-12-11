@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1736"
+id: "bcb:resolucao:1736"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1736"
 titulo: "Resolução Nº 1.736"
-data_publicacao: "1990-08-16"
+data: "1990-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS PARA FINANCIAMENTO DE CUSTEIO GARANTIDO POR CAUÇÃO DE APÓLICE DE SEGURO OU DE CONTRATO DE VENDA NO MERCADO FUTURO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1736"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-16"
 ementa: "ESTABELECE CRITÉRIOS PARA FINANCIAMENTO DE CUSTEIO GARANTIDO POR CAUÇÃO DE APÓLICE DE SEGURO OU DE CONTRATO DE VENDA NO MERCADO FUTURO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1736"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.736
 

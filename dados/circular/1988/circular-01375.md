@@ -1,15 +1,20 @@
 ---
-id: "circular-1375"
+id: "bcb:circular:1375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1375"
 titulo: "Circular Nº 1.375"
-data_publicacao: "1988-11-03"
+data: "1988-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "CONTAS REMUNERADAS - CONTABILIZACAO. PROPOSTA DE CRIACAO DE TITULO CONTABIL NO PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL (COSIF), ADEQUADO AO REGISTRO DESSAS OPERACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-03"
 ementa: "CONTAS REMUNERADAS - CONTABILIZACAO. PROPOSTA DE CRIACAO DE TITULO CONTABIL NO PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL (COSIF), ADEQUADO AO REGISTRO DESSAS OPERACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.375
 

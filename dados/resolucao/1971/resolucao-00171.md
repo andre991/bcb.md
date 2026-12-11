@@ -1,15 +1,20 @@
 ---
-id: "resolucao-171"
+id: "bcb:resolucao:171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "171"
 titulo: "Resolução Nº 171"
-data_publicacao: "1971-01-22"
+data: "1971-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "ENDIVIDAMENTO PUBLICO - AUTORIZACAO AOS BANCOS PRIVADOS, CUJO CAPITAL E RESERVAS LIVRES SEJAM IGUAIS OU SUPERIORES A CR$200.000.000,00, E OS BANCOS OFICIAIS, A REALIZAREM OPERACOES DE CREDITO, POR ANTECIPACAO DA RECEITA ORCAMENTARIA AOS ESTADOS E MUNICIPIOS - CONDICOES - CONTINUAM EM VIGOR AS DISPOSICOES DA RESOLUCAO 101, DE 23/10/68."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-01-22"
 ementa: "ENDIVIDAMENTO PUBLICO - AUTORIZACAO AOS BANCOS PRIVADOS, CUJO CAPITAL E RESERVAS LIVRES SEJAM IGUAIS OU SUPERIORES A CR$200.000.000,00, E OS BANCOS OFICIAIS, A REALIZAREM OPERACOES DE CREDITO, POR ANTECIPACAO DA RECEITA ORCAMENTARIA AOS ESTADOS E MUNICIPIOS - CONDICOES - CONTINUAM EM VIGOR AS DISPOSICOES DA RESOLUCAO 101, DE 23/10/68."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 171
 

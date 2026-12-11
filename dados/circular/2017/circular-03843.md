@@ -1,15 +1,20 @@
 ---
-id: "circular-3843"
+id: "bcb:circular:3843"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3843"
 titulo: "Circular N° 3.843"
-data_publicacao: "2017-08-23"
+data: "2017-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Circular nº 3.682, de 4 de novembro de 2013, no que diz respeito ao prazo-limite para a implantação da liquidação centralizada para os arranjos sujeitos a essa forma de liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3843"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-23"
 ementa: "Altera o Regulamento anexo à Circular nº 3.682, de 4 de novembro de 2013, no que diz respeito ao prazo-limite para a implantação da liquidação centralizada para os arranjos sujeitos a essa forma de liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3843"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.843
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6833"
+id: "bcb:comunicado:6833"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6833"
 titulo: "COMUNICADO N. 006833"
-data_publicacao: "1999-07-09"
+data: "1999-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE AS ELEVACOES DE VALO RES E AS ALTERACOES DE PRAZOS DAS OPERACOES DE CREDITO CONTRATADAS COM O SETOR PUBLICO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6833"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-09"
 ementa: "DISPOE SOBRE AS ELEVACOES DE VALO RES E AS ALTERACOES DE PRAZOS DAS OPERACOES DE CREDITO CONTRATADAS COM O SETOR PUBLICO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6833"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006833
 

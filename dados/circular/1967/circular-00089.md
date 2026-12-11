@@ -1,15 +1,20 @@
 ---
-id: "circular-89"
+id: "bcb:circular:89"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "89"
 titulo: "Circular Nº 89"
-data_publicacao: "1967-04-28"
+data: "1967-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "DECRETO-LEI 157 - ESQUEMA PARA APLICAO DE RECURSOS ORIUNDOS DO DECRETO-LEI 157, DE 10/02/67, QUE CRIOU AS CONDICOES OBJETIVAS DE FORTALECIMENTO AO CAPITAL DE GIRO DAS EMPRESAS. NORMAS COMPLEMENTARES A RESOLUCAO 49, DE 10/03/67. VER VOTO CMN SNR/67, DE 20/04/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=89"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-04-28"
 ementa: "DECRETO-LEI 157 - ESQUEMA PARA APLICAO DE RECURSOS ORIUNDOS DO DECRETO-LEI 157, DE 10/02/67, QUE CRIOU AS CONDICOES OBJETIVAS DE FORTALECIMENTO AO CAPITAL DE GIRO DAS EMPRESAS. NORMAS COMPLEMENTARES A RESOLUCAO 49, DE 10/03/67. VER VOTO CMN SNR/67, DE 20/04/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=89"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 89
 

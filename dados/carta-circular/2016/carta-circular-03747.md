@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3747"
+id: "bcb:carta-circular:3747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3747"
 titulo: "Carta Circular N° 3.747"
-data_publicacao: "2016-01-06"
+data: "2016-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das instituições financeiras pertencentes ao \"Grupo A\" e ao \"Grupo B\", para fins do recolhimento compulsório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-06"
 ementa: "Divulga relação das instituições financeiras pertencentes ao \"Grupo A\" e ao \"Grupo B\", para fins do recolhimento compulsório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.747
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-189"
+id: "bcb:circular:189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "189"
 titulo: "Circular Nº 189"
-data_publicacao: "1972-09-01"
+data: "1972-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "TARIFAS DE SERVICOS BANCARIOS - REGRAS QUANTO A SUA APLICACAO EM CONVENIOS BILATERAIS TAIS COMO CONTAS DE AGUA, ENERGIA ELETRICA, GAS, TELEFONE E CARNES - NORMAS COMPLEMENTARES A RESOLUCAO 225, DE 04/07/72."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-09-01"
 ementa: "TARIFAS DE SERVICOS BANCARIOS - REGRAS QUANTO A SUA APLICACAO EM CONVENIOS BILATERAIS TAIS COMO CONTAS DE AGUA, ENERGIA ELETRICA, GAS, TELEFONE E CARNES - NORMAS COMPLEMENTARES A RESOLUCAO 225, DE 04/07/72."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 189
 

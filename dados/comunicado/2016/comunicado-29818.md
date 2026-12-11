@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29818"
+id: "bcb:comunicado:29818"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29818"
 titulo: "Comunicado N° 29.818"
-data_publicacao: "2016-08-15"
+data: "2016-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Futurainvest Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29818"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Futurainvest Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29818"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.818
 

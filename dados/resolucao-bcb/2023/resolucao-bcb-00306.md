@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-306"
+id: "bcb:resolucao-bcb:306"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "306"
 titulo: "Resolução BCB N° 306"
-data_publicacao: "2023-03-23"
+data: "2023-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera circulares e resoluções BCB que dispõem sobre o Processo Interno de Avaliação da Adequação de Capital (Icaap) e o Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp), sobre a base de dados de risco operacional, sobre a divulgação do Relatório de Pilar 3, sobre o Relatório de Riscos e Oportunidades Sociais, Ambientais e Climáticas (Relatório GRSAC), sobre critérios para a classificação de instrumentos na carteira de negociação ou na carteira bancária, sobre os requisitos de governança relativos às mesas de operações em que são gerenciados os instrumentos sujeitos ao risco de mercado, sobre as exigências para o reconhecimento de transferências internas de risco e sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações de conglomerado prudencial classificado como Tipo 3."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=306"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-23"
 ementa: "Altera circulares e resoluções BCB que dispõem sobre o Processo Interno de Avaliação da Adequação de Capital (Icaap) e o Processo Interno Simplificado de Avaliação da Adequação de Capital (IcaapSimp), sobre a base de dados de risco operacional, sobre a divulgação do Relatório de Pilar 3, sobre o Relatório de Riscos e Oportunidades Sociais, Ambientais e Climáticas (Relatório GRSAC), sobre critérios para a classificação de instrumentos na carteira de negociação ou na carteira bancária, sobre os requisitos de governança relativos às mesas de operações em que são gerenciados os instrumentos sujeitos ao risco de mercado, sobre as exigências para o reconhecimento de transferências internas de risco e sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações de conglomerado prudencial classificado como Tipo 3."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=306"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 306
 

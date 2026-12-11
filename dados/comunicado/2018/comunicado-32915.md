@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32915"
+id: "bcb:comunicado:32915"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32915"
 titulo: "Comunicado N° 32.915"
-data_publicacao: "2018-12-20"
+data: "2018-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Finaxis S.A e da Finaxis Corretora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32915"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Finaxis S.A e da Finaxis Corretora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32915"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.915
 

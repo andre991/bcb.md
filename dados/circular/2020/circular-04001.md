@@ -1,15 +1,20 @@
 ---
-id: "circular-4001"
+id: "bcb:circular:4001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4001"
 titulo: "Circular N° 4.001"
-data_publicacao: "2020-04-13"
+data: "2020-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.916, de 22 de novembro de 2018, que define e consolida as regras do recolhimento compulsório sobre recursos a prazo, para estabelecer dedução da exigibilidade do recolhimento compulsório de parcela da aquisição de Letras Financeiras de emissão própria no mercado secundário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-13"
 ementa: "Altera a Circular nº 3.916, de 22 de novembro de 2018, que define e consolida as regras do recolhimento compulsório sobre recursos a prazo, para estabelecer dedução da exigibilidade do recolhimento compulsório de parcela da aquisição de Letras Financeiras de emissão própria no mercado secundário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.001
 

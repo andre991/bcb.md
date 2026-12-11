@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5107"
+id: "bcb:resolucao-cmn:5107"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5107"
 titulo: "Resolução CMN N° 5.107"
-data_publicacao: "2023-10-26"
+data: "2023-10-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Autoriza a prorrogação das operações de crédito rural de custeio de trigo contratadas no ano agrícola 2022/2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5107"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-26"
 ementa: "Autoriza a prorrogação das operações de crédito rural de custeio de trigo contratadas no ano agrícola 2022/2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5107"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.107
 

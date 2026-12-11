@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-533"
+id: "bcb:resolucao-bcb:533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "533"
 titulo: "Resolução BCB N° 533"
-data_publicacao: "2025-12-16"
+data: "2025-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 302, de 16 de março de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-16"
 ementa: "Altera a Resolução BCB nº 302, de 16 de março de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 533
 

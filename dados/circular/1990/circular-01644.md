@@ -1,15 +1,20 @@
 ---
-id: "circular-1644"
+id: "bcb:circular:1644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1644"
 titulo: "Circular Nº 1.644"
-data_publicacao: "1990-03-30"
+data: "1990-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA DECISÃO DA DIRETORIA RELACIONADA COM DEPÓSITOS NO BANCO CENTRAL DE VALORES DEVIDOS A INSTITUIÇÕES INTEGRANTES DO \" CLUBE DE PARIS\""
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-30"
 ementa: "DIVULGA DECISÃO DA DIRETORIA RELACIONADA COM DEPÓSITOS NO BANCO CENTRAL DE VALORES DEVIDOS A INSTITUIÇÕES INTEGRANTES DO \" CLUBE DE PARIS\""
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.644
 

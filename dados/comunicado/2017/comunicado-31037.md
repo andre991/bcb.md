@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31037"
+id: "bcb:comunicado:31037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31037"
 titulo: "Comunicado N° 31.037"
-data_publicacao: "2017-07-31"
+data: "2017-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado do Rio de Janeiro S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-07-31"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado do Rio de Janeiro S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.037
 

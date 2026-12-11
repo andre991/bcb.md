@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4877"
+id: "bcb:resolucao-cmn:4877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4877"
 titulo: "Resolução CMN N° 4.877"
-data_publicacao: "2020-12-23"
+data: "2020-12-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre os critérios gerais para mensuração e reconhecimento de obrigações sociais e trabalhistas pelas instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-23"
 ementa: "Dispõe sobre os critérios gerais para mensuração e reconhecimento de obrigações sociais e trabalhistas pelas instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.877
 

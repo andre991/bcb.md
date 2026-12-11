@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-743"
+id: "bcb:instrucao-normativa-bcb:743"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "743"
 titulo: "Instrução Normativa BCB N° 743"
-data_publicacao: "2026-06-11"
+data: "2026-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 513, de 30 de agosto de 2024, que estabelece os procedimentos operacionais relativos ao Pix Automático, ao Pix Agendado e ao Pix Cobrança, para ajustar dispositivos relacionados ao agendamento e à liquidação da ordem de pagamento no âmbito do Pix Automático; e revoga atos normativos cujos efeitos se exauriram ao longo do tempo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=743"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-11"
 ementa: "Altera a Instrução Normativa BCB nº 513, de 30 de agosto de 2024, que estabelece os procedimentos operacionais relativos ao Pix Automático, ao Pix Agendado e ao Pix Cobrança, para ajustar dispositivos relacionados ao agendamento e à liquidação da ordem de pagamento no âmbito do Pix Automático; e revoga atos normativos cujos efeitos se exauriram ao longo do tempo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=743"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 743
 

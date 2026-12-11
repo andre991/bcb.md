@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6518"
+id: "bcb:comunicado:6518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6518"
 titulo: "COMUNICADO N. 006518"
-data_publicacao: "1998-12-16"
+data: "1998-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de Assistencia do Banco Central (TBAN) a partir de 17.12.1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-16"
 ementa: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de Assistencia do Banco Central (TBAN) a partir de 17.12.1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006518
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-803"
+id: "bcb:ato-do-presidente:803"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "803"
 titulo: "ATO-PRESI N. 000803"
-data_publicacao: "1998-05-15"
+data: "1998-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao ex- trajudicial da BBC LEASING - ARRENDAMENTO MERCANTIL S.A. (CGC n. 37.623.907/0001-17), com sede em Aparecida de Goiania (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=803"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-15"
 ementa: "I - decretar, por extensao, a liquidacao ex- trajudicial da BBC LEASING - ARRENDAMENTO MERCANTIL S.A. (CGC n. 37.623.907/0001-17), com sede em Aparecida de Goiania (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=803"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000803
 

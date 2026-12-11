@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5207"
+id: "bcb:resolucao-cmn:5207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5207"
 titulo: "Resolução CMN N° 5.207"
-data_publicacao: "2025-04-30"
+data: "2025-04-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 4.958, de 21 de outubro de 2021, que dispõe sobre a apuração dos requerimentos mínimos de Patrimônio de Referência – PR, de Nível I e de Capital Principal e sobre o Adicional de Capital Principal – ACP, e a Resolução nº 4.557, de 23 de fevereiro de 2017, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-30"
 ementa: "Altera a Resolução CMN nº 4.958, de 21 de outubro de 2021, que dispõe sobre a apuração dos requerimentos mínimos de Patrimônio de Referência – PR, de Nível I e de Capital Principal e sobre o Adicional de Capital Principal – ACP, e a Resolução nº 4.557, de 23 de fevereiro de 2017, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.207
 

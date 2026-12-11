@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1015"
+id: "bcb:resolucao:1015"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1015"
 titulo: "Resolução Nº 1.015"
-data_publicacao: "1985-06-05"
+data: "1985-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE COUROS SUINOS, COM OU SEM PELO (NBM 41.01.10.00), A PARTIR DE 07/06/85 ATE 06/06/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1015"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-06-05"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE COUROS SUINOS, COM OU SEM PELO (NBM 41.01.10.00), A PARTIR DE 07/06/85 ATE 06/06/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1015"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.015
 

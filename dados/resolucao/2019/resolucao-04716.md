@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4716"
+id: "bcb:resolucao:4716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4716"
 titulo: "Resolução N° 4.716"
-data_publicacao: "2019-04-25"
+data: "2019-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece regras para autorização de captação de poupança rural por cooperativas de crédito e disciplina o cumprimento da exigibilidade de aplicação em crédito rural e do encaixe obrigatório advindos dessa captação, de que trata a Seção 4 do Capítulo 6 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-25"
 ementa: "Estabelece regras para autorização de captação de poupança rural por cooperativas de crédito e disciplina o cumprimento da exigibilidade de aplicação em crédito rural e do encaixe obrigatório advindos dessa captação, de que trata a Seção 4 do Capítulo 6 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.716
 

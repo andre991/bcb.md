@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-609"
+id: "bcb:instrucao-normativa-bcb:609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "609"
 titulo: "Instrução Normativa BCB N° 609"
-data_publicacao: "2025-04-11"
+data: "2025-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as informações que devem constar no relatório de que trata o art. 123, § 3º, inciso III da Resolução BCB nº 303, de 16 de março de 2023, faculta a etapa de análise preliminar e esclarece sobre a avaliação da candidatura."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-11"
 ementa: "Dispõe sobre as informações que devem constar no relatório de que trata o art. 123, § 3º, inciso III da Resolução BCB nº 303, de 16 de março de 2023, faculta a etapa de análise preliminar e esclarece sobre a avaliação da candidatura."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 609
 

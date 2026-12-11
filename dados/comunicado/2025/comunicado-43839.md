@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43839"
+id: "bcb:comunicado:43839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43839"
 titulo: "Comunicado N° 43.839"
-data_publicacao: "2025-09-11"
+data: "2025-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-11"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.839
 

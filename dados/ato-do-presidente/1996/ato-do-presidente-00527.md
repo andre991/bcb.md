@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-527"
+id: "bcb:ato-do-presidente:527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "527"
 titulo: "ATO-PRESI N. 000527"
-data_publicacao: "1996-05-16"
+data: "1996-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 09.02.93, publicado no Diario Oficial da Uniao de 11.02.93, a SBC - SOCIEDADE BRASILEIRA DE CONSOR- CIOS ADMINISTRADORA DE BENS LTDA. (CGC n. 03.657.491/0001-36), com sede em Brasilia (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-16"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 09.02.93, publicado no Diario Oficial da Uniao de 11.02.93, a SBC - SOCIEDADE BRASILEIRA DE CONSOR- CIOS ADMINISTRADORA DE BENS LTDA. (CGC n. 03.657.491/0001-36), com sede em Brasilia (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000527
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28948"
+id: "bcb:comunicado:28948"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28948"
 titulo: "Comunicado N° 28.948"
-data_publicacao: "2015-12-29"
+data: "2015-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Intrader Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28948"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-29"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Intrader Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28948"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.948
 

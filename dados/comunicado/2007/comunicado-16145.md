@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16145"
+id: "bcb:comunicado:16145"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16145"
 titulo: "COMUNICADO N. 016145"
-data_publicacao: "2007-09-28"
+data: "2007-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Pine S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16145"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-09-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Pine S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16145"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016145
 

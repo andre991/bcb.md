@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2226"
+id: "bcb:carta-circular:2226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2226"
 titulo: "Carta Circular Nº 2.226"
-data_publicacao: "1991-10-24"
+data: "1991-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA E DIVULGA AS INSTRUCOES DE PREENCHIMENTO DO DEMONSTRATIVO DE CONTROLE DO CUMPRIMENTO DA EXIGIBILIDADE DE APLICACOES EM CREDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-24"
 ementa: "ALTERA E DIVULGA AS INSTRUCOES DE PREENCHIMENTO DO DEMONSTRATIVO DE CONTROLE DO CUMPRIMENTO DA EXIGIBILIDADE DE APLICACOES EM CREDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.226
 

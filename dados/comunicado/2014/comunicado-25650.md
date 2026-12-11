@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25650"
+id: "bcb:comunicado:25650"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25650"
 titulo: "Comunicado Nº 25.650"
-data_publicacao: "2014-04-15"
+data: "2014-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Empresários de Ji-Paraná/RO - SICOOB EMPRECRED"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25650"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Empresários de Ji-Paraná/RO - SICOOB EMPRECRED"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25650"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.650
 

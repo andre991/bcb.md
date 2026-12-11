@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41465"
+id: "bcb:comunicado:41465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41465"
 titulo: "Comunicado N° 41.465"
-data_publicacao: "2024-04-08"
+data: "2024-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) DIBRAN DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) DIBRAN DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.465
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2644"
+id: "bcb:circular:2644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2644"
 titulo: "Circular Nº 2.644"
-data_publicacao: "1995-11-29"
+data: "1995-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera valor limite dos cheques trocados nas sessões específicas do Serviço de Compensação de Cheques e Outros Papéis (SCCOP) e da outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-29"
 ementa: "Altera valor limite dos cheques trocados nas sessões específicas do Serviço de Compensação de Cheques e Outros Papéis (SCCOP) e da outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.644
 

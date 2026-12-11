@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25512"
+id: "bcb:comunicado:25512"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25512"
 titulo: "Comunicado Nº 25.512"
-data_publicacao: "2014-03-26"
+data: "2014-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no BR Partners Banco de Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25512"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no BR Partners Banco de Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25512"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.512
 

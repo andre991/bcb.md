@@ -1,15 +1,20 @@
 ---
-id: "circular-313"
+id: "bcb:circular:313"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "313"
 titulo: "Circular Nº 313"
-data_publicacao: "1976-11-01"
+data: "1976-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas que deverão ser observadas a partir de 1/1/1977, no registro contábil dos atos e fatos administrativos com vínculo à carteira de câmbio, bem como na apuração dos resultados de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=313"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-11-01"
 ementa: "Baixa normas que deverão ser observadas a partir de 1/1/1977, no registro contábil dos atos e fatos administrativos com vínculo à carteira de câmbio, bem como na apuração dos resultados de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=313"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 313
 

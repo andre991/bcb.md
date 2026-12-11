@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32492"
+id: "bcb:comunicado:32492"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32492"
 titulo: "Comunicado N° 32.492"
-data_publicacao: "2018-08-30"
+data: "2018-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da BRX Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32492"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade da BRX Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32492"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.492
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1993"
+id: "bcb:circular:1993"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1993"
 titulo: "Circular Nº 1.993"
-data_publicacao: "1991-07-22"
+data: "1991-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "DETERMINA AS CONDIÇÕES EM QUE SE PODE EFETIVAR A VENDA ANTECIPADA DE CÂMBIO A VIAJANTE - MERCADO DE CÂMBIO DE TAXAS FLUTUANTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1993"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-22"
 ementa: "DETERMINA AS CONDIÇÕES EM QUE SE PODE EFETIVAR A VENDA ANTECIPADA DE CÂMBIO A VIAJANTE - MERCADO DE CÂMBIO DE TAXAS FLUTUANTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1993"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.993
 

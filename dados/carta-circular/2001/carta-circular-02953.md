@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2953"
+id: "bcb:carta-circular:2953"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2953"
 titulo: "Carta Circular Nº 2.953"
-data_publicacao: "2001-01-24"
+data: "2001-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e altera títulos, subtítulos e desdobramentos de subgrupo no COSIF e no CONEF para registro de instrumentos híbridos de capital e dívida, de dívidas subordinadas e de ações preferenciais resgatáveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2953"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-24"
 ementa: "Cria e altera títulos, subtítulos e desdobramentos de subgrupo no COSIF e no CONEF para registro de instrumentos híbridos de capital e dívida, de dívidas subordinadas e de ações preferenciais resgatáveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2953"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.953
 

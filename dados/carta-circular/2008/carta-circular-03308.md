@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3308"
+id: "bcb:carta-circular:3308"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3308"
 titulo: "Carta Circular Nº 3.308"
-data_publicacao: "2008-04-08"
+data: "2008-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o documento \"Proagro - Comunicação de Perdas (COP)\", cria sistemática de acompanhamento de pedido de cobertura e define forma de pagamento da remuneração dos agentes do programa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3308"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-08"
 ementa: "Altera o documento \"Proagro - Comunicação de Perdas (COP)\", cria sistemática de acompanhamento de pedido de cobertura e define forma de pagamento da remuneração dos agentes do programa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3308"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.308
 

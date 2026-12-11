@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36803"
+id: "bcb:comunicado:36803"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36803"
 titulo: "Comunicado N° 36.803"
-data_publicacao: "2021-02-26"
+data: "2021-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a3\" vigentes em março de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36803"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-26"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a3\" vigentes em março de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36803"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.803
 

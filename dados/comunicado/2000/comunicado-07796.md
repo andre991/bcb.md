@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7796"
+id: "bcb:comunicado:7796"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7796"
 titulo: "COMUNICADO N. 007796"
-data_publicacao: "2000-08-23"
+data: "2000-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 24 de agosto de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7796"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-23"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 24 de agosto de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7796"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007796
 

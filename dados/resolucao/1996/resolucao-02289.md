@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2289"
+id: "bcb:resolucao:2289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2289"
 titulo: "Resolução Nº 2.289"
-data_publicacao: "1996-06-24"
+data: "1996-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a inclusão do item XI, no art. 4º da Resolução nº 2.008, de 28.07.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-24"
 ementa: "Dispõe sobre a inclusão do item XI, no art. 4º da Resolução nº 2.008, de 28.07.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.289
 

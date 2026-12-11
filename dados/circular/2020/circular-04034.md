@@ -1,15 +1,20 @@
 ---
-id: "circular-4034"
+id: "bcb:circular:4034"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4034"
 titulo: "Circular N° 4.034"
-data_publicacao: "2020-06-29"
+data: "2020-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.809, de 25 de agosto de 2016, que estabelece os procedimentos para o reconhecimento de instrumentos mitigadores no cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWACPAD), de que trata a Resolução nº 4.193, de 1º de março de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4034"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-29"
 ementa: "Altera a Circular nº 3.809, de 25 de agosto de 2016, que estabelece os procedimentos para o reconhecimento de instrumentos mitigadores no cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWACPAD), de que trata a Resolução nº 4.193, de 1º de março de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4034"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.034
 

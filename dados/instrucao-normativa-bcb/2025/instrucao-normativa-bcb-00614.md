@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-614"
+id: "bcb:instrucao-normativa-bcb:614"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "614"
 titulo: "Instrução Normativa BCB N° 614"
-data_publicacao: "2025-05-05"
+data: "2025-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 513, de 30 de agosto de 2024, que estabelece os procedimentos operacionais relativos ao Pix Automático, ao Pix Agendado e ao Pix Cobrança, para incluir dispositivos relacionados às instruções e às ordens de pagamento no âmbito do Pix Automático."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=614"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-05"
 ementa: "Altera a Instrução Normativa BCB nº 513, de 30 de agosto de 2024, que estabelece os procedimentos operacionais relativos ao Pix Automático, ao Pix Agendado e ao Pix Cobrança, para incluir dispositivos relacionados às instruções e às ordens de pagamento no âmbito do Pix Automático."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=614"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 614
 

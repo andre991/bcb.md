@@ -1,15 +1,20 @@
 ---
-id: "circular-2387"
+id: "bcb:circular:2387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2387"
 titulo: "Circular Nº 2.387"
-data_publicacao: "1993-12-14"
+data: "1993-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as modificações no capital social, a constituição do Fundo de Reserva, a destinação das sobras e a compensação das perdas das cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-14"
 ementa: "Dispõe sobre as modificações no capital social, a constituição do Fundo de Reserva, a destinação das sobras e a compensação das perdas das cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.387
 

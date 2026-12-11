@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1760"
+id: "bcb:resolucao:1760"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1760"
 titulo: "Resolução Nº 1.760"
-data_publicacao: "1990-10-31"
+data: "1990-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "INTRODUZ MODIFICAÇÕES NA REDAÇÃO DOS ARTS. 12 E 13 DO REGULAMENTO ANEXO À RESOLUÇÃO Nº 1.656, DE 26.10.89, QUE DISCIPLINA A CONSTITUIÇÃO, A ORGANIZAÇÃO E O FUNCIONAMENTO DAS BOLSAS DE VALORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1760"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-31"
 ementa: "INTRODUZ MODIFICAÇÕES NA REDAÇÃO DOS ARTS. 12 E 13 DO REGULAMENTO ANEXO À RESOLUÇÃO Nº 1.656, DE 26.10.89, QUE DISCIPLINA A CONSTITUIÇÃO, A ORGANIZAÇÃO E O FUNCIONAMENTO DAS BOLSAS DE VALORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1760"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.760
 

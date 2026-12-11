@@ -1,15 +1,20 @@
 ---
-id: "circular-1717"
+id: "bcb:circular:1717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1717"
 titulo: "Circular Nº 1.717"
-data_publicacao: "1990-05-07"
+data: "1990-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - INFORMACAO DISCRIMINADA DAS CONVERSOES DE CRUZADOS NOVOS PARA CRUZEIROS - SOCIEDADES BENEFICENTES E ENTIDADES DE SERVICO SOCIAL, SEM FINS LUCRATIVOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-07"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - INFORMACAO DISCRIMINADA DAS CONVERSOES DE CRUZADOS NOVOS PARA CRUZEIROS - SOCIEDADES BENEFICENTES E ENTIDADES DE SERVICO SOCIAL, SEM FINS LUCRATIVOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.717
 

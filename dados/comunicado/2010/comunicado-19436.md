@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19436"
+id: "bcb:comunicado:19436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19436"
 titulo: "COMUNICADO N. 019436"
-data_publicacao: "2010-03-12"
+data: "2010-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial do Consórcio Fiorelli Administração de Bens Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-12"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial do Consórcio Fiorelli Administração de Bens Ltda., a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019436
 

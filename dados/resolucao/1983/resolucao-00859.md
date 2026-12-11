@@ -1,15 +1,20 @@
 ---
-id: "resolucao-859"
+id: "bcb:resolucao:859"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "859"
 titulo: "Resolução Nº 859"
-data_publicacao: "1983-09-19"
+data: "1983-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "AVICULTURA - IMPORTACAO DE PINTOS CHAMADOS \"DE UM DIA\", EXCLUSIVAMENTE PARA REPRODUCAO - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS INCIDENTE NA LIQUIDACAO DAS OPERACOES DE CAMBIO DESTAS IMPORTACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=859"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-09-19"
 ementa: "AVICULTURA - IMPORTACAO DE PINTOS CHAMADOS \"DE UM DIA\", EXCLUSIVAMENTE PARA REPRODUCAO - REDUCAO PARA ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS INCIDENTE NA LIQUIDACAO DAS OPERACOES DE CAMBIO DESTAS IMPORTACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=859"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 859
 

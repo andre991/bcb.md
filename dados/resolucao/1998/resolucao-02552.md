@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2552"
+id: "bcb:resolucao:2552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2552"
 titulo: "Resolução Nº 2.552"
-data_publicacao: "1998-09-24"
+data: "1998-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Cria os Bônus do Banco Central do Brasil - Série A (BBCA), para fins de execução de política monetária."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-24"
 ementa: "Cria os Bônus do Banco Central do Brasil - Série A (BBCA), para fins de execução de política monetária."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.552
 

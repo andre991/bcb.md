@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2194"
+id: "bcb:carta-circular:2194"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2194"
 titulo: "Carta Circular Nº 2.194"
-data_publicacao: "1991-08-07"
+data: "1991-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS ENCARGOS FINANCEIROS APLICAVEIS AOS FINANCIAMENTOS DO PRONAGRI NO PERIODO DE 01.07.91 A 31.12.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2194"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-07"
 ementa: "DIVULGA OS ENCARGOS FINANCEIROS APLICAVEIS AOS FINANCIAMENTOS DO PRONAGRI NO PERIODO DE 01.07.91 A 31.12.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2194"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.194
 

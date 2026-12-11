@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35659"
+id: "bcb:comunicado:35659"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35659"
 titulo: "Comunicado N° 35.659"
-data_publicacao: "2020-05-12"
+data: "2020-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 9, 10 e 11 de maio de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35659"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-12"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 9, 10 e 11 de maio de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35659"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.659
 

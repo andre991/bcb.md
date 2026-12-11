@@ -1,15 +1,20 @@
 ---
-id: "circular-85"
+id: "bcb:circular:85"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "85"
 titulo: "Circular Nº 85"
-data_publicacao: "1967-03-31"
+data: "1967-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "OBRIGACOES DO TESOURO NACIONAL - COLOCACAO NO MERCADO PARA CONTROLE DA EXPANSAO DOS MEIOS DE PAGAMENTO EM PODER DO PUBLICO, FACE A LIQUIDEZ ELEVADA APRESENTADA NO SISTEMA BANCARIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=85"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-03-31"
 ementa: "OBRIGACOES DO TESOURO NACIONAL - COLOCACAO NO MERCADO PARA CONTROLE DA EXPANSAO DOS MEIOS DE PAGAMENTO EM PODER DO PUBLICO, FACE A LIQUIDEZ ELEVADA APRESENTADA NO SISTEMA BANCARIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=85"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 85
 

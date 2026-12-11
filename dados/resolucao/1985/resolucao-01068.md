@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1068"
+id: "bcb:resolucao:1068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1068"
 titulo: "Resolução Nº 1.068"
-data_publicacao: "1985-12-19"
+data: "1985-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "REDUCAO A ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO (IOC) INCIDENTE SOBRE OPERACOES DE REESCALONAMENTO DA DIVIDA ORIGINADA DE EMPRESTIMOS EM MOEDA NACIONAL CONCEDIDOS A EMPRESAS DO GRUPO SIDERBRAS, JUNTO A REDE BANCARIA NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-19"
 ementa: "REDUCAO A ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO (IOC) INCIDENTE SOBRE OPERACOES DE REESCALONAMENTO DA DIVIDA ORIGINADA DE EMPRESTIMOS EM MOEDA NACIONAL CONCEDIDOS A EMPRESAS DO GRUPO SIDERBRAS, JUNTO A REDE BANCARIA NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.068
 

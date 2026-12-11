@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13716"
+id: "bcb:comunicado:13716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13716"
 titulo: "COMUNICADO N. 013716"
-data_publicacao: "2005-09-14"
+data: "2005-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 15 de setembro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-14"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 15 de setembro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013716
 

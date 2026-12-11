@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14536"
+id: "bcb:comunicado:14536"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14536"
 titulo: "COMUNICADO N. 014536"
-data_publicacao: "2006-05-25"
+data: "2006-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14536"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-25"
 ementa: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14536"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014536
 

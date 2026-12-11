@@ -1,15 +1,20 @@
 ---
-id: "circular-2228"
+id: "bcb:circular:2228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2228"
 titulo: "Circular Nº 2.228"
-data_publicacao: "1992-09-09"
+data: "1992-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RELAÇÃO DAS INSTITUIÇÕES FINANCEIRAS INTEGRANTES DA NOVA AMOSTRA CONSTITUÍDA PARA FINS DE CÁLCULO DA TR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-09"
 ementa: "DIVULGA RELAÇÃO DAS INSTITUIÇÕES FINANCEIRAS INTEGRANTES DA NOVA AMOSTRA CONSTITUÍDA PARA FINS DE CÁLCULO DA TR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.228
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-77"
+id: "bcb:ato-do-presidente:77"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "77"
 titulo: "ATO-PRESI N. 000077"
-data_publicacao: "1994-08-17"
+data: "1994-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar a Sra. LIDUINA MARIA SILVA FARIA das funcoes de liquidante da GUAJARA - ADMINISTRADORA DE CONSORCIO S/C LTDA. - Em Liquidacao Extrajudicial, com sede em Fortaleza (CE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=77"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-17"
 ementa: "I - dispensar a Sra. LIDUINA MARIA SILVA FARIA das funcoes de liquidante da GUAJARA - ADMINISTRADORA DE CONSORCIO S/C LTDA. - Em Liquidacao Extrajudicial, com sede em Fortaleza (CE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=77"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000077
 

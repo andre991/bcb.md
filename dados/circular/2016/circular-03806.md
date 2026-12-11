@@ -1,15 +1,20 @@
 ---
-id: "circular-3806"
+id: "bcb:circular:3806"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3806"
 titulo: "Circular N° 3.806"
-data_publicacao: "2016-08-03"
+data: "2016-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Anexo ao Regulamento do Sistema de Informações Banco Central (Sisbacen), divulgado pela Circular nº 3.232, de 6 de abril de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3806"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-03"
 ementa: "Altera o Anexo ao Regulamento do Sistema de Informações Banco Central (Sisbacen), divulgado pela Circular nº 3.232, de 6 de abril de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3806"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.806
 

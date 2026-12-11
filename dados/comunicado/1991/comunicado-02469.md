@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2469"
+id: "bcb:comunicado:2469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2469"
 titulo: "COMUNICADO N. 002469"
-data_publicacao: "1991-07-18"
+data: "1991-07-18"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-18"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002469
 

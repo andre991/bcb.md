@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3085"
+id: "bcb:resolucao:3085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3085"
 titulo: "Resolução Nº 3.085"
-data_publicacao: "2003-06-25"
+data: "2003-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazos e vencimentos dos Empréstimos do Governo Federal (EGF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-25"
 ementa: "Dispõe sobre prazos e vencimentos dos Empréstimos do Governo Federal (EGF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.085
 

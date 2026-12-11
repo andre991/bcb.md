@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-357"
+id: "bcb:ato-do-presidente:357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "357"
 titulo: "ATO-PRESI N. 000357"
-data_publicacao: "1995-08-11"
+data: "1995-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a intervencao na MERCANTIL CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 10.995.587/0001-70), com sede em Recife (PE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-11"
 ementa: "I - decretar a intervencao na MERCANTIL CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 10.995.587/0001-70), com sede em Recife (PE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000357
 

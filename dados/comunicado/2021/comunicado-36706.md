@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36706"
+id: "bcb:comunicado:36706"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36706"
 titulo: "Comunicado N° 36.706"
-data_publicacao: "2021-01-29"
+data: "2021-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/03/2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36706"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-29"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/03/2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36706"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.706
 

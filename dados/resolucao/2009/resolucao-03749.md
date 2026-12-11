@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3749"
+id: "bcb:resolucao:3749"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3749"
 titulo: "Resolução Nº 3.749"
-data_publicacao: "2009-06-30"
+data: "2009-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para a classificação de operações de crédito rural objeto de renegociação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3749"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-30"
 ementa: "Estabelece critérios para a classificação de operações de crédito rural objeto de renegociação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3749"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.749
 

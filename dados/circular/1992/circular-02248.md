@@ -1,15 +1,20 @@
 ---
-id: "circular-2248"
+id: "bcb:circular:2248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2248"
 titulo: "Circular Nº 2.248"
-data_publicacao: "1992-11-05"
+data: "1992-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGA VENCIMENTO DE OPERAÇÕES DE ESTOCAGEM DE PRODUTOS LÁCTEOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-05"
 ementa: "PRORROGA VENCIMENTO DE OPERAÇÕES DE ESTOCAGEM DE PRODUTOS LÁCTEOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.248
 

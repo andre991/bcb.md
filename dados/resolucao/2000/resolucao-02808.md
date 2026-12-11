@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2808"
+id: "bcb:resolucao:2808"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2808"
 titulo: "Resolução Nº 2.808"
-data_publicacao: "2000-12-21"
+data: "2000-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o fornecimento de informações cadastrais de clientes e a divulgação de encargos financeiros cobrados sobre cheque especial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2808"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-21"
 ementa: "Dispõe sobre o fornecimento de informações cadastrais de clientes e a divulgação de encargos financeiros cobrados sobre cheque especial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2808"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.808
 

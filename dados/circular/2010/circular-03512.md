@@ -1,15 +1,20 @@
 ---
-id: "circular-3512"
+id: "bcb:circular:3512"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3512"
 titulo: "Circular Nº 3.512"
-data_publicacao: "2010-11-25"
+data: "2010-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o pagamento do valor mínimo da fatura de cartão de crédito e dá outras providências."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3512"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-25"
 ementa: "Dispõe sobre o pagamento do valor mínimo da fatura de cartão de crédito e dá outras providências."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3512"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.512
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-351"
+id: "bcb:resolucao-bcb:351"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "351"
 titulo: "Resolução BCB N° 351"
-data_publicacao: "2023-11-08"
+data: "2023-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina o procedimento e os critérios de seleção de projetos de pesquisa conjunta entre o Banco Central do Brasil e pessoas, naturais e jurídicas, externas à autarquia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=351"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-08"
 ementa: "Disciplina o procedimento e os critérios de seleção de projetos de pesquisa conjunta entre o Banco Central do Brasil e pessoas, naturais e jurídicas, externas à autarquia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=351"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 351
 

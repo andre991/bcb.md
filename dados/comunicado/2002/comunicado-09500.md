@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9500"
+id: "bcb:comunicado:9500"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9500"
 titulo: "COMUNICADO N. 009500"
-data_publicacao: "2002-05-10"
+data: "2002-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novos procedimentos para requisicao dos valores transferidos ao Tesouro Nacional relativos a contas nao-recadastradas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9500"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-10"
 ementa: "Divulga novos procedimentos para requisicao dos valores transferidos ao Tesouro Nacional relativos a contas nao-recadastradas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9500"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009500
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-51"
+id: "bcb:circular:51"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "51"
 titulo: "Circular Nº 51"
-data_publicacao: "1966-09-16"
+data: "1966-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "ADMINISTRACAO DO MECIR - ESTOQUES DE PAPEL-MOEDA. PARA NAO AGRAVAR A FALTA DE CEDULAS DE CR$50,00 (CINQUENTA CRUZEIROS), CR$100,00 (CEM CRUZEIROS) E CR$200,00 (DUZENTOS CRUZEIROS). A REDUCAO PROVISORIA DO RITMO DE SANEAMENTO DAS CEDULAS DE VALOR MEDIO, QUE SOMENTE DEVERAO SER RECOLHIDAS QUANDO ESTIVEREM IMPRESTAVEIS A CIRCULACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=51"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-09-16"
 ementa: "ADMINISTRACAO DO MECIR - ESTOQUES DE PAPEL-MOEDA. PARA NAO AGRAVAR A FALTA DE CEDULAS DE CR$50,00 (CINQUENTA CRUZEIROS), CR$100,00 (CEM CRUZEIROS) E CR$200,00 (DUZENTOS CRUZEIROS). A REDUCAO PROVISORIA DO RITMO DE SANEAMENTO DAS CEDULAS DE VALOR MEDIO, QUE SOMENTE DEVERAO SER RECOLHIDAS QUANDO ESTIVEREM IMPRESTAVEIS A CIRCULACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=51"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 51
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2169"
+id: "bcb:circular:2169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2169"
 titulo: "Circular Nº 2.169"
-data_publicacao: "1992-04-29"
+data: "1992-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "ISENTA DA OBRIGATORIEDADE DE DEPÓSITO NO BANCO CENTRAL DEFINIDA PELA CIRCULAR Nº 1.644, DE 30.03.90, AS OPERAÇÕES QUE INDICA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-29"
 ementa: "ISENTA DA OBRIGATORIEDADE DE DEPÓSITO NO BANCO CENTRAL DEFINIDA PELA CIRCULAR Nº 1.644, DE 30.03.90, AS OPERAÇÕES QUE INDICA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.169
 

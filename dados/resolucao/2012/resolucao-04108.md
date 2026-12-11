@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4108"
+id: "bcb:resolucao:4108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4108"
 titulo: "Resolução Nº 4.108"
-data_publicacao: "2012-07-05"
+data: "2012-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para linha de crédito com subvenção econômica pela União, para financiamentos a empresas dos setores de que trata o art. 2º, inciso I, da Lei nº 11.529, de 22 de outubro de 2007, e revoga as Resoluções ns. 4.010, de 14 de setembro de 2011, e 4.065, de 12 de abril de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-05"
 ementa: "Estabelece condições para linha de crédito com subvenção econômica pela União, para financiamentos a empresas dos setores de que trata o art. 2º, inciso I, da Lei nº 11.529, de 22 de outubro de 2007, e revoga as Resoluções ns. 4.010, de 14 de setembro de 2011, e 4.065, de 12 de abril de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.108
 

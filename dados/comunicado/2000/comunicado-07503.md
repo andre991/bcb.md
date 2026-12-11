@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7503"
+id: "bcb:comunicado:7503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7503"
 titulo: "COMUNICADO N. 007503"
-data_publicacao: "2000-05-08"
+data: "2000-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a liberacao da indisponibilidade dos bens de ex-administrador da empresa RONDONIA CREDITO IMOBILIARIO S.A. - Em Liquidacao Ordinaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-05-08"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a liberacao da indisponibilidade dos bens de ex-administrador da empresa RONDONIA CREDITO IMOBILIARIO S.A. - Em Liquidacao Ordinaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007503
 

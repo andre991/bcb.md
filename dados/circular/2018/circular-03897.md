@@ -1,15 +1,20 @@
 ---
-id: "circular-3897"
+id: "bcb:circular:3897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3897"
 titulo: "Circular N° 3.897"
-data_publicacao: "2018-05-09"
+data: "2018-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o horário de atendimento ao público nas dependências das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil nos dias de jogos da seleção brasileira de futebol durante a Copa do Mundo da Fifa Rússia 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-09"
 ementa: "Dispõe sobre o horário de atendimento ao público nas dependências das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil nos dias de jogos da seleção brasileira de futebol durante a Copa do Mundo da Fifa Rússia 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.897
 

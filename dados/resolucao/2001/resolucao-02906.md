@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2906"
+id: "bcb:resolucao:2906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2906"
 titulo: "Resolução Nº 2.906"
-data_publicacao: "2001-11-21"
+data: "2001-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida disposições sobre alongamento de dívidas, ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé), e sobre prorrogação dos prazos de vencimento dos financiamentos de lavouras de café, amparados em recursos do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-21"
 ementa: "Altera e consolida disposições sobre alongamento de dívidas, ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé), e sobre prorrogação dos prazos de vencimento dos financiamentos de lavouras de café, amparados em recursos do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.906
 

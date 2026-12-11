@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9909"
+id: "bcb:comunicado:9909"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9909"
 titulo: "COMUNICADO N. 009909"
-data_publicacao: "2002-08-15"
+data: "2002-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9909"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-15"
 ementa: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9909"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009909
 

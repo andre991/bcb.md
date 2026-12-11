@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2668"
+id: "bcb:carta-circular:2668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2668"
 titulo: "Carta Circular Nº 2.668"
-data_publicacao: "1996-07-11"
+data: "1996-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece novo prazo para formalizacao de operacoes ao amparo das Resolucoes nos 2.255, d e 11.03.96, e 2.269, de 12.04.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-11"
 ementa: "Estabelece novo prazo para formalizacao de operacoes ao amparo das Resolucoes nos 2.255, d e 11.03.96, e 2.269, de 12.04.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.668
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3097"
+id: "bcb:carta-circular:3097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3097"
 titulo: "Carta Circular Nº 3.097"
-data_publicacao: "2003-06-02"
+data: "2003-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulos no Cosif para administradoras de consórcios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-02"
 ementa: "Cria títulos e subtítulos no Cosif para administradoras de consórcios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.097
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18186"
+id: "bcb:comunicado:18186"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18186"
 titulo: "COMUNICADO N. 018186"
-data_publicacao: "2009-03-17"
+data: "2009-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Crédito de Livre Admissão de Associados Ouro Verde de Mato Grosso - SICREDI Ouro Verde MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18186"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-17"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Crédito de Livre Admissão de Associados Ouro Verde de Mato Grosso - SICREDI Ouro Verde MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18186"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018186
 

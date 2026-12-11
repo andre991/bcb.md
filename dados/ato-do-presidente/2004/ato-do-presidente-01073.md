@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1073"
+id: "bcb:ato-do-presidente:1073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1073"
 titulo: "ATO-PRESI N. 001073"
-data_publicacao: "2004-08-09"
+data: "2004-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar JOSÉ MANOEL DE ARAÚJO FILHO das funções de liquidante da empresa CORRETORA DE CÂMBIO E VALORES MOBILIÁRIOS CESAR SANTOS NEVES S.A. - Em liquidação extrajudicial - (CNPJ 36.348.324/0001-62), com sede em Vitória (ES);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-09"
 ementa: "I - dispensar JOSÉ MANOEL DE ARAÚJO FILHO das funções de liquidante da empresa CORRETORA DE CÂMBIO E VALORES MOBILIÁRIOS CESAR SANTOS NEVES S.A. - Em liquidação extrajudicial - (CNPJ 36.348.324/0001-62), com sede em Vitória (ES);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001073
 

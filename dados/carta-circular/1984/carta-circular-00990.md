@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-990"
+id: "bcb:carta-circular:990"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "990"
 titulo: "Carta Circular Nº 990"
-data_publicacao: "1984-02-07"
+data: "1984-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "RELACIONA PESSOAS FISICAS E JURIDICAS IMPEDIDAS DE PARTICIPAR DE OPERACOES DE CREDITO DE QUALQUER MODALIDADE, COMO TOMADORAS OU INTERVENIENTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=990"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-02-07"
 ementa: "RELACIONA PESSOAS FISICAS E JURIDICAS IMPEDIDAS DE PARTICIPAR DE OPERACOES DE CREDITO DE QUALQUER MODALIDADE, COMO TOMADORAS OU INTERVENIENTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=990"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 990
 

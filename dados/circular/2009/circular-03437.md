@@ -1,15 +1,20 @@
 ---
-id: "circular-3437"
+id: "bcb:circular:3437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3437"
 titulo: "Circular Nº 3.437"
-data_publicacao: "2009-02-13"
+data: "2009-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 8º do regulamento anexo à Circular nº 3.057, de 31 de agosto de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-13"
 ementa: "Altera o art. 8º do regulamento anexo à Circular nº 3.057, de 31 de agosto de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.437
 

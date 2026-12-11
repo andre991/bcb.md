@@ -1,15 +1,20 @@
 ---
-id: "circular-556"
+id: "bcb:circular:556"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "556"
 titulo: "Circular Nº 556"
-data_publicacao: "1980-07-23"
+data: "1980-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova novos roteiros para instrução de processos de interesse das sociedades que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=556"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-07-23"
 ementa: "Aprova novos roteiros para instrução de processos de interesse das sociedades que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=556"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 556
 

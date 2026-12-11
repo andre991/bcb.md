@@ -1,15 +1,20 @@
 ---
-id: "circular-3084"
+id: "bcb:circular:3084"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3084"
 titulo: "Circular Nº 3.084"
-data_publicacao: "2002-01-31"
+data: "2002-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre obrigação financeira, recursos não procurados, adiantamento a fornecedores, agregação de despesas e encerramento de grupo nas operações de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3084"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-31"
 ementa: "Dispõe sobre obrigação financeira, recursos não procurados, adiantamento a fornecedores, agregação de despesas e encerramento de grupo nas operações de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3084"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.084
 

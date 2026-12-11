@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-267"
+id: "bcb:instrucao-normativa-bcb:267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "267"
 titulo: "Instrução Normativa BCB N° 267"
-data_publicacao: "2022-03-31"
+data: "2022-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga expressamente atos normativos relacionados ao Convênio de Pagamentos e Créditos Recíprocos (CCR), tendo em vista a perda de objeto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-31"
 ementa: "Revoga expressamente atos normativos relacionados ao Convênio de Pagamentos e Créditos Recíprocos (CCR), tendo em vista a perda de objeto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 267
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3768"
+id: "bcb:carta-circular:3768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3768"
 titulo: "Carta Circular N° 3.768"
-data_publicacao: "2016-05-27"
+data: "2016-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de Preenchimento, o Leiaute e a Data-limite para Remessa do Documento de código 2160 - Demonstrativo de Risco de Liquidez (DRL), de que trata a Carta Circular nº 3.724, de 15 de setembro de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-27"
 ementa: "Altera as Instruções de Preenchimento, o Leiaute e a Data-limite para Remessa do Documento de código 2160 - Demonstrativo de Risco de Liquidez (DRL), de que trata a Carta Circular nº 3.724, de 15 de setembro de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.768
 

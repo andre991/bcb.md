@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38278"
+id: "bcb:comunicado:38278"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38278"
 titulo: "Comunicado N° 38.278"
-data_publicacao: "2022-02-02"
+data: "2022-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/04/2022."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38278"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-02"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/04/2022."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38278"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.278
 

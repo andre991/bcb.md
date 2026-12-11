@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7616"
+id: "bcb:comunicado:7616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7616"
 titulo: "COMUNICADO N. 007616"
-data_publicacao: "2000-06-12"
+data: "2000-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a instrucao dos pleitos de operacoes de credito de Estados, do Distrito Federal, dos Municipios, suas respectivas Autarquias e Fundacoes, ao amparo da Resolucao n. 78/98, do Senado Federal e do art. 32, da Lei Complementar n. 101, de 04.05. 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-12"
 ementa: "Dispoe sobre a instrucao dos pleitos de operacoes de credito de Estados, do Distrito Federal, dos Municipios, suas respectivas Autarquias e Fundacoes, ao amparo da Resolucao n. 78/98, do Senado Federal e do art. 32, da Lei Complementar n. 101, de 04.05. 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007616
 

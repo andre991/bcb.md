@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23071"
+id: "bcb:comunicado:23071"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23071"
 titulo: "Comunicado Nº 23.071"
-data_publicacao: "2012-10-25"
+data: "2012-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da Yes Administradora de Consórcios Ltda. e de pretendente a cargo na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23071"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-25"
 ementa: "Divulga Declaração de Propósito relativa à constituição da Yes Administradora de Consórcios Ltda. e de pretendente a cargo na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23071"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.071
 

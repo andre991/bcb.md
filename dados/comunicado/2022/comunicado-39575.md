@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39575"
+id: "bcb:comunicado:39575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39575"
 titulo: "Comunicado N° 39.575"
-data_publicacao: "2022-12-21"
+data: "2022-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a liberação do ambiente de homologação para testes de remessa do documento de código 4060 - Balancete Patrimonial Analítico - Conglomerado Prudencial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-21"
 ementa: "Comunica a liberação do ambiente de homologação para testes de remessa do documento de código 4060 - Balancete Patrimonial Analítico - Conglomerado Prudencial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.575
 

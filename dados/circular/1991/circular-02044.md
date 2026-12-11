@@ -1,15 +1,20 @@
 ---
-id: "circular-2044"
+id: "bcb:circular:2044"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2044"
 titulo: "Circular Nº 2.044"
-data_publicacao: "1991-09-25"
+data: "1991-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DE CRÉDITO - CIRCULAR Nº 2.017, DE 15.08.91 NORMAS COMPLEMENTARES"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2044"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-25"
 ementa: "CONTINGENCIAMENTO DE CRÉDITO - CIRCULAR Nº 2.017, DE 15.08.91 NORMAS COMPLEMENTARES"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2044"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.044
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1636"
+id: "bcb:resolucao:1636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1636"
 titulo: "Resolução Nº 1.636"
-data_publicacao: "1989-08-30"
+data: "1989-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE A ATUALIZACAO MONETARIA DOS VALORES BASICOS DE CUSTEIO PARA A AVEIA, CENTEIO, CEVADA, TRIGO E TRITICALE. SAFRA 1989."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-30"
 ementa: "CREDITO RURAL - ESTABELECE A ATUALIZACAO MONETARIA DOS VALORES BASICOS DE CUSTEIO PARA A AVEIA, CENTEIO, CEVADA, TRIGO E TRITICALE. SAFRA 1989."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.636
 

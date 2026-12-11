@@ -1,15 +1,20 @@
 ---
-id: "circular-2072"
+id: "bcb:circular:2072"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2072"
 titulo: "Circular Nº 2.072"
-data_publicacao: "1991-10-31"
+data: "1991-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS COMPLEMENTARES AO CONTINGENCIAMENTO DE CRÉDITO DETERMINADO PELAS RESOLUÇÕES NºS 1.715 E 1.718, AMBAS DE 29.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2072"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-31"
 ementa: "ESTABELECE NORMAS COMPLEMENTARES AO CONTINGENCIAMENTO DE CRÉDITO DETERMINADO PELAS RESOLUÇÕES NºS 1.715 E 1.718, AMBAS DE 29.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2072"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.072
 

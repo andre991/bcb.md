@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10366"
+id: "bcb:comunicado:10366"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10366"
 titulo: "COMUNICADO N. 010366"
-data_publicacao: "2002-11-05"
+data: "2002-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de administracao em administradoras de consorcio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10366"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-05"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de administracao em administradoras de consorcio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10366"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010366
 

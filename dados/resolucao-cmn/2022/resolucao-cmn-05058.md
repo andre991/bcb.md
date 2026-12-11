@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5058"
+id: "bcb:resolucao-cmn:5058"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5058"
 titulo: "Resolução CMN N° 5.058"
-data_publicacao: "2022-12-15"
+data: "2022-12-15"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a prestação de serviços de pagamento de salários, proventos, soldos, vencimentos, aposentadorias e similares pelas instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5058"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-15"
 ementa: "Dispõe sobre a prestação de serviços de pagamento de salários, proventos, soldos, vencimentos, aposentadorias e similares pelas instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5058"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.058
 

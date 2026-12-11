@@ -1,15 +1,20 @@
 ---
-id: "circular-156"
+id: "bcb:circular:156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "156"
 titulo: "Circular Nº 156"
-data_publicacao: "1971-03-09"
+data: "1971-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "PACEB - SISTEMATICA CONTABIL DA NEGOCIACAO DE TITULOS PUBLICOS FEDERAIS POR CONTA PROPRIA E DE TERCEIROS, PELOS BANCOS COMERCIAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-03-09"
 ementa: "PACEB - SISTEMATICA CONTABIL DA NEGOCIACAO DE TITULOS PUBLICOS FEDERAIS POR CONTA PROPRIA E DE TERCEIROS, PELOS BANCOS COMERCIAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 156
 

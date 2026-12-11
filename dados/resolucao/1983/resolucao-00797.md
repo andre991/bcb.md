@@ -1,15 +1,20 @@
 ---
-id: "resolucao-797"
+id: "bcb:resolucao:797"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "797"
 titulo: "Resolução Nº 797"
-data_publicacao: "1983-01-11"
+data: "1983-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "CDB'S E RDB'S - RENOVACAO DOS TITULOS EMITIDOS PELOS BANCOS ESTADUAIS A PARTIR DE AGOSTO DE 1982 - SUA AQUISICAO PELOS BANCOS COMERCIAIS, MEDIANTE LIBERACAO PARCIAL DOS RECOLHIMENTOS COMPULSORIOS. VER VOTO CMN 023/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=797"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-11"
 ementa: "CDB'S E RDB'S - RENOVACAO DOS TITULOS EMITIDOS PELOS BANCOS ESTADUAIS A PARTIR DE AGOSTO DE 1982 - SUA AQUISICAO PELOS BANCOS COMERCIAIS, MEDIANTE LIBERACAO PARCIAL DOS RECOLHIMENTOS COMPULSORIOS. VER VOTO CMN 023/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=797"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 797
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14654"
+id: "bcb:comunicado:14654"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14654"
 titulo: "COMUNICADO N. 014654"
-data_publicacao: "2006-07-05"
+data: "2006-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco Regional de Desenvolvimento do Extremo Sul - BRDE"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14654"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-07-05"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco Regional de Desenvolvimento do Extremo Sul - BRDE"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14654"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014654
 

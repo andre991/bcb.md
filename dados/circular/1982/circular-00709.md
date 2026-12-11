@@ -1,15 +1,20 @@
 ---
-id: "circular-709"
+id: "bcb:circular:709"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "709"
 titulo: "Circular Nº 709"
-data_publicacao: "1982-06-30"
+data: "1982-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que os benefícios a que se refere a Circular nº 693/1982 se estendem a toda a área da SUDENE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=709"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-30"
 ementa: "Comunica que os benefícios a que se refere a Circular nº 693/1982 se estendem a toda a área da SUDENE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=709"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 709
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13587"
+id: "bcb:comunicado:13587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13587"
 titulo: "COMUNICADO N. 013587"
-data_publicacao: "2005-08-02"
+data: "2005-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 e 31 de julho e 01 de agosto de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-02"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 30 e 31 de julho e 01 de agosto de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013587
 

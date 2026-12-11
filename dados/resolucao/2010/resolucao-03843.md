@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3843"
+id: "bcb:resolucao:3843"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3843"
 titulo: "Resolução Nº 3.843"
-data_publicacao: "2010-03-10"
+data: "2010-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o cumprimento da exigibilidade de encaixe obrigatório adicional sobre recursos de depósitos de poupança rural e no âmbito do SBPE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3843"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-10"
 ementa: "Dispõe sobre o cumprimento da exigibilidade de encaixe obrigatório adicional sobre recursos de depósitos de poupança rural e no âmbito do SBPE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3843"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.843
 

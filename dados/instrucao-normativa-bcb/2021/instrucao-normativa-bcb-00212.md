@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-212"
+id: "bcb:instrucao-normativa-bcb:212"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "212"
 titulo: "Instrução Normativa BCB N° 212"
-data_publicacao: "2021-12-23"
+data: "2021-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 1.3 do Manual de Uso da Marca, que compõe o Regulamento do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=212"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-23"
 ementa: "Divulga a versão 1.3 do Manual de Uso da Marca, que compõe o Regulamento do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=212"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 212
 

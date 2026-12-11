@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8071"
+id: "bcb:comunicado:8071"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8071"
 titulo: "COMUNICADO N. 008071"
-data_publicacao: "2000-12-12"
+data: "2000-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Sudameris Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8071"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-12"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Sudameris Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8071"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008071
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1293"
+id: "bcb:resolucao:1293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1293"
 titulo: "Resolução Nº 1.293"
-data_publicacao: "1987-03-24"
+data: "1987-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO DE SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), REDUCAO PARA ZERO DA ALIQUOTA APLICADA NAS IMPORTACOES DAS PELES DE CAPRINOS E OVINOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-24"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO DE SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), REDUCAO PARA ZERO DA ALIQUOTA APLICADA NAS IMPORTACOES DAS PELES DE CAPRINOS E OVINOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.293
 

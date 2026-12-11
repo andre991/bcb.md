@@ -1,15 +1,20 @@
 ---
-id: "resolucao-823"
+id: "bcb:resolucao:823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "823"
 titulo: "Resolução Nº 823"
-data_publicacao: "1983-05-25"
+data: "1983-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - NAO INCIDENCIA EM IMPORTACAO DE SERVICOS VINCULADOS A EXPORTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-05-25"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - NAO INCIDENCIA EM IMPORTACAO DE SERVICOS VINCULADOS A EXPORTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 823
 

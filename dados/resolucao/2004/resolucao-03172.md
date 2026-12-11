@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3172"
+id: "bcb:resolucao:3172"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3172"
 titulo: "Resolução Nº 3.172"
-data_publicacao: "2004-02-19"
+data: "2004-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a comercialização de milho e sorgo ao amparo da Linha Especial de Crédito (LEC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3172"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-19"
 ementa: "Dispõe sobre a comercialização de milho e sorgo ao amparo da Linha Especial de Crédito (LEC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3172"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.172
 

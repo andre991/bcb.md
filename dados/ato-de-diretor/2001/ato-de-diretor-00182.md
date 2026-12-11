@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-182"
+id: "bcb:ato-de-diretor:182"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "182"
 titulo: "ATO-DE-DIRETOR N. 000182"
-data_publicacao: "2001-11-27"
+data: "2001-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa UNIÃO EMPREENDIMENTOS E ADMINISTRAÇÃO S/C LTDA. - Em liquidação extrajudicial - (CNPJ 57.557.233/0001-07), com sede em Santo André - SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=182"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-27"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa UNIÃO EMPREENDIMENTOS E ADMINISTRAÇÃO S/C LTDA. - Em liquidação extrajudicial - (CNPJ 57.557.233/0001-07), com sede em Santo André - SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=182"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000182
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18539"
+id: "bcb:comunicado:18539"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18539"
 titulo: "COMUNICADO N. 018539"
-data_publicacao: "2009-06-03"
+data: "2009-06-03"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18539"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-03"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18539"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018539
 

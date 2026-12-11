@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3198"
+id: "bcb:carta-circular:3198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3198"
 titulo: "Carta Circular Nº 3.198"
-data_publicacao: "2005-07-22"
+data: "2005-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o termo de responsabilidade de que trata o parágrafo único do art. 7º da Circular 3.287, de 21 de julho de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-22"
 ementa: "Divulga o termo de responsabilidade de que trata o parágrafo único do art. 7º da Circular 3.287, de 21 de julho de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.198
 

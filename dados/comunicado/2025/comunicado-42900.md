@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42900"
+id: "bcb:comunicado:42900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42900"
 titulo: "Comunicado N° 42.900"
-data_publicacao: "2025-03-05"
+data: "2025-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a março de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-05"
 ementa: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a março de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.900
 

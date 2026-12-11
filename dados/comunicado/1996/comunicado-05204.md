@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5204"
+id: "bcb:comunicado:5204"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5204"
 titulo: "COMUNICADO N. 005204"
-data_publicacao: "1996-07-09"
+data: "1996-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Cria conta no Sistema Especial de Liqui- dacao e de Custodia - SELIC, para regis- trar a movimentacao de titulos relativa ao direcionamento de parcela dos deposi- tos de poupanca vinculada, nos termos do art.3. da Circular n.2.613, de 05.09.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5204"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-09"
 ementa: "Cria conta no Sistema Especial de Liqui- dacao e de Custodia - SELIC, para regis- trar a movimentacao de titulos relativa ao direcionamento de parcela dos deposi- tos de poupanca vinculada, nos termos do art.3. da Circular n.2.613, de 05.09.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5204"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005204
 

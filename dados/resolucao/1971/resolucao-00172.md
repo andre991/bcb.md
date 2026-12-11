@@ -1,15 +1,20 @@
 ---
-id: "resolucao-172"
+id: "bcb:resolucao:172"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "172"
 titulo: "Resolução Nº 172"
-data_publicacao: "1971-02-02"
+data: "1971-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTO A EMPRESAS INDUSTRIAIS DE PEQUENO E MEDIO PORTE - ELEVACAO DO MONTANTE PREVISTO NA RESOLUCAO 130, EM QUE AS AUTORIDADES MONETARIAS ADMITIRAM A LIBERACAO DE PARCELA DOS DEPOSITOS BANCARIOS COMPULSORIOS PARA REFORCO DE CAPITAL DE GIRO DE EMPRESAS INDUSTRIAIS DE PEQUENO E MEDIO PORTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=172"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-02-02"
 ementa: "FINANCIAMENTO A EMPRESAS INDUSTRIAIS DE PEQUENO E MEDIO PORTE - ELEVACAO DO MONTANTE PREVISTO NA RESOLUCAO 130, EM QUE AS AUTORIDADES MONETARIAS ADMITIRAM A LIBERACAO DE PARCELA DOS DEPOSITOS BANCARIOS COMPULSORIOS PARA REFORCO DE CAPITAL DE GIRO DE EMPRESAS INDUSTRIAIS DE PEQUENO E MEDIO PORTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=172"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 172
 

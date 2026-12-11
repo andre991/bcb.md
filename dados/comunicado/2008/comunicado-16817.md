@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16817"
+id: "bcb:comunicado:16817"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16817"
 titulo: "COMUNICADO N. 016817"
-data_publicacao: "2008-04-24"
+data: "2008-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Goiáscarne Ltda., em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16817"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-24"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural Goiáscarne Ltda., em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16817"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016817
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5061"
+id: "bcb:resolucao-cmn:5061"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5061"
 titulo: "Resolução CMN N° 5.061"
-data_publicacao: "2023-02-16"
+data: "2023-02-16"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a organização e o funcionamento de confederações de serviço."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5061"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-16"
 ementa: "Dispõe sobre a organização e o funcionamento de confederações de serviço."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5061"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.061
 

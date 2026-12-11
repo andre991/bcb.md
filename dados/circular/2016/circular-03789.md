@@ -1,15 +1,20 @@
 ---
-id: "circular-3789"
+id: "bcb:circular:3789"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3789"
 titulo: "Circular N° 3.789"
-data_publicacao: "2016-05-05"
+data: "2016-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece parâmetros técnicos a serem observados no processo de digitalização de documentos de que trata a Resolução nº 4.474, de 31 de março de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3789"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-05"
 ementa: "Estabelece parâmetros técnicos a serem observados no processo de digitalização de documentos de que trata a Resolução nº 4.474, de 31 de março de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3789"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.789
 

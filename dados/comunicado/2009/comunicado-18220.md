@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18220"
+id: "bcb:comunicado:18220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18220"
 titulo: "COMUNICADO N. 018220"
-data_publicacao: "2009-03-25"
+data: "2009-03-25"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-25"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018220
 

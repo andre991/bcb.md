@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19752"
+id: "bcb:comunicado:19752"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19752"
 titulo: "COMUNICADO N. 019752"
-data_publicacao: "2010-05-25"
+data: "2010-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco GMAC S.A. e na GMAC Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19752"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-25"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco GMAC S.A. e na GMAC Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19752"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019752
 

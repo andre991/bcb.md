@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25125"
+id: "bcb:comunicado:25125"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25125"
 titulo: "Comunicado Nº 25.125"
-data_publicacao: "2014-01-16"
+data: "2014-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Bradesco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25125"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Bradesco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25125"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.125
 

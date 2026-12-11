@@ -1,15 +1,20 @@
 ---
-id: "circular-2097"
+id: "bcb:circular:2097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2097"
 titulo: "Circular Nº 2.097"
-data_publicacao: "1991-12-06"
+data: "1991-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui o financiamento da estocagem (\"warrantagem\") de álcool carburante entre as operações de crédito rural admitidas para efeito de aplicação de recursos dos depósitos especiais remunerados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-06"
 ementa: "Inclui o financiamento da estocagem (\"warrantagem\") de álcool carburante entre as operações de crédito rural admitidas para efeito de aplicação de recursos dos depósitos especiais remunerados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.097
 

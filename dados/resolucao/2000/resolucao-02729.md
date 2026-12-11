@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2729"
+id: "bcb:resolucao:2729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2729"
 titulo: "Resolução Nº 2.729"
-data_publicacao: "2000-06-14"
+data: "2000-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações no regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-14"
 ementa: "Dispõe sobre alterações no regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.729
 

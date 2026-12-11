@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13013"
+id: "bcb:comunicado:13013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13013"
 titulo: "COMUNICADO N. 013013"
-data_publicacao: "2005-02-21"
+data: "2005-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Profissionais da Área de Informática de Cascavel - Sicoob Acicred em transfor-mação para cooperativa de crédito de empresários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-21"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Mútuo dos Profissionais da Área de Informática de Cascavel - Sicoob Acicred em transfor-mação para cooperativa de crédito de empresários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013013
 

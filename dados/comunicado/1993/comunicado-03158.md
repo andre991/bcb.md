@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3158"
+id: "bcb:comunicado:3158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3158"
 titulo: "COMUNICADO N. 003158"
-data_publicacao: "1993-01-20"
+data: "1993-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "LANCAMENTO EM CIRCULACAO DA CEDULA DE QUINHENTOS MIL CRUZEIROS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-01-20"
 ementa: "LANCAMENTO EM CIRCULACAO DA CEDULA DE QUINHENTOS MIL CRUZEIROS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003158
 

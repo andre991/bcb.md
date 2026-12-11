@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2"
+id: "bcb:resolucao:2"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2"
 titulo: "Resolução Nº 2"
-data_publicacao: "1965-06-16"
+data: "1965-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZACAO A CARTEIRA DE CREDITO AGRICOLA INDUSTRIAL DO BANCO DO BRASIL S/A PARA CONCESSAO DE EMPRESTIMOS ESPECIAIS DESTINADOS A AQUISICAO POR MUTUARIO DE UM OU MAIS TRATORES AGRICOLAS, MAQUINAS AGRICOLAS E SEUS IMPLEMENTOS, QUANDO DE FABRICACAO NACIONAL E PARA PAGAMENTO EM 4 ANOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-06-16"
 ementa: "AUTORIZACAO A CARTEIRA DE CREDITO AGRICOLA INDUSTRIAL DO BANCO DO BRASIL S/A PARA CONCESSAO DE EMPRESTIMOS ESPECIAIS DESTINADOS A AQUISICAO POR MUTUARIO DE UM OU MAIS TRATORES AGRICOLAS, MAQUINAS AGRICOLAS E SEUS IMPLEMENTOS, QUANDO DE FABRICACAO NACIONAL E PARA PAGAMENTO EM 4 ANOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2
 

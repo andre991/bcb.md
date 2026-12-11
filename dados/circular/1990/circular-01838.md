@@ -1,15 +1,20 @@
 ---
-id: "circular-1838"
+id: "bcb:circular:1838"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1838"
 titulo: "Circular Nº 1.838"
-data_publicacao: "1990-11-01"
+data: "1990-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DO CÔMPUTO DAS APLICAÇÕES DOS FUNDOS MÚTUOS DE RENDA FIXA E DOS FUNDOS DE APLICAÇÕES DE CURTO PRAZO EM LFT REFERENCIADAS EM CRUZADOS NOVOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1838"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-01"
 ementa: "ESCLARECE ACERCA DO CÔMPUTO DAS APLICAÇÕES DOS FUNDOS MÚTUOS DE RENDA FIXA E DOS FUNDOS DE APLICAÇÕES DE CURTO PRAZO EM LFT REFERENCIADAS EM CRUZADOS NOVOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1838"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.838
 

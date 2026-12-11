@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1176"
+id: "bcb:ato-do-presidente:1176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1176"
 titulo: "ATO-PRESI N. 001176"
-data_publicacao: "2010-09-06"
+data: "2010-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da Libra Administradora de Consórcios Ltda., CNPJ 27.148.394/0001-86, com sede na cidade do Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-06"
 ementa: "I - decretar a liquidação extrajudicial da Libra Administradora de Consórcios Ltda., CNPJ 27.148.394/0001-86, com sede na cidade do Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001176
 

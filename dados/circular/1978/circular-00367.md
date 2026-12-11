@@ -1,15 +1,20 @@
 ---
-id: "circular-367"
+id: "bcb:circular:367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "367"
 titulo: "Circular Nº 367"
-data_publicacao: "1978-03-02"
+data: "1978-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA A EXPORTACAO, DE QUE TRATA A RESOLUCAO 398, DE 22/12/76 - PRORROGACAO DO VENCIMENTO DAS OPERACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-03-02"
 ementa: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA A EXPORTACAO, DE QUE TRATA A RESOLUCAO 398, DE 22/12/76 - PRORROGACAO DO VENCIMENTO DAS OPERACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 367
 

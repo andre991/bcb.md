@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2055"
+id: "bcb:carta-circular:2055"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2055"
 titulo: "Carta Circular Nº 2.055"
-data_publicacao: "1990-03-18"
+data: "1990-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera prazos para celebração de contratos de câmbio de exportação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2055"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-18"
 ementa: "Altera prazos para celebração de contratos de câmbio de exportação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2055"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.055
 

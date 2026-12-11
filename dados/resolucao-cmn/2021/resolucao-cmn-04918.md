@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4918"
+id: "bcb:resolucao-cmn:4918"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4918"
 titulo: "Resolução CMN N° 4.918"
-data_publicacao: "2021-06-24"
+data: "2021-06-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Fixa a meta para a inflação e seu intervalo de tolerância para o ano de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4918"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-24"
 ementa: "Fixa a meta para a inflação e seu intervalo de tolerância para o ano de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4918"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.918
 

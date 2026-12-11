@@ -1,15 +1,20 @@
 ---
-id: "circular-169"
+id: "bcb:circular:169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "169"
 titulo: "Circular Nº 169"
-data_publicacao: "1971-12-17"
+data: "1971-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES CASADAS DE EMPRESTIMOS / DEPOSITOS - ELEVACAO ARTIFICIOSA DE DEPOSITOS - PENALIDADES PREVISTAS NO ARTIGO QUARENTA E QUATRO DA LEI 4595, DE 31/12/64, AOS ESTABELECIMENTOS BANCARIOS E RESPECTIVOS ADMINISTRADORES QUE ADMITIREM IRREGULARIDADES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-12-17"
 ementa: "OPERACOES CASADAS DE EMPRESTIMOS / DEPOSITOS - ELEVACAO ARTIFICIOSA DE DEPOSITOS - PENALIDADES PREVISTAS NO ARTIGO QUARENTA E QUATRO DA LEI 4595, DE 31/12/64, AOS ESTABELECIMENTOS BANCARIOS E RESPECTIVOS ADMINISTRADORES QUE ADMITIREM IRREGULARIDADES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 169
 

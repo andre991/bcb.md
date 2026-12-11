@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37091"
+id: "bcb:comunicado:37091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37091"
 titulo: "Comunicado N° 37.091"
-data_publicacao: "2021-05-04"
+data: "2021-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1, 2 e 3 de maio de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-04"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 1, 2 e 3 de maio de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.091
 

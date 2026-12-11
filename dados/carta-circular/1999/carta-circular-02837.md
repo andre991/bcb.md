@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2837"
+id: "bcb:carta-circular:2837"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2837"
 titulo: "Carta Circular Nº 2.837"
-data_publicacao: "1999-02-22"
+data: "1999-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa, ao Banco Central do Brasil, de dados relativos as operacoes de consorcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2837"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-02-22"
 ementa: "Esclarece sobre a remessa, ao Banco Central do Brasil, de dados relativos as operacoes de consorcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2837"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.837
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-861"
+id: "bcb:ato-do-presidente:861"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "861"
 titulo: "ATO-PRESI N. 000861"
-data_publicacao: "1999-06-02"
+data: "1999-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetido, pelo Ato PRESI N. 780, de 28.01.98, publicado no Diario Oficial da Uniao de 30.01.98, o BANCO DO ESTADO DE MATO GROSSO S.A. (CGC n. 03.468.907/0001-70), com sede em Cuiaba (MT);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=861"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-02"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetido, pelo Ato PRESI N. 780, de 28.01.98, publicado no Diario Oficial da Uniao de 30.01.98, o BANCO DO ESTADO DE MATO GROSSO S.A. (CGC n. 03.468.907/0001-70), com sede em Cuiaba (MT);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=861"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000861
 

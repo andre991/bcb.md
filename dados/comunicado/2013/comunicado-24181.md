@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24181"
+id: "bcb:comunicado:24181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24181"
 titulo: "Comunicado Nº 24.181"
-data_publicacao: "2013-07-10"
+data: "2013-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 11 de julho de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-10"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 11 de julho de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.181
 

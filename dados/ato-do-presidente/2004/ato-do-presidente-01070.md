@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1070"
+id: "bcb:ato-do-presidente:1070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1070"
 titulo: "ATO-PRESI N. 001070"
-data_publicacao: "2004-06-08"
+data: "2004-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 971, de 16.05.2002, publicado no Diário Oficial da União de 17.05.2002, a XIMENES ORGANIZAÇÃO E EMPREENDIMENTOS S/C LTDA (CNPJ 78.213.709/0001-62), com sede em Botucatu (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-08"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 971, de 16.05.2002, publicado no Diário Oficial da União de 17.05.2002, a XIMENES ORGANIZAÇÃO E EMPREENDIMENTOS S/C LTDA (CNPJ 78.213.709/0001-62), com sede em Botucatu (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001070
 

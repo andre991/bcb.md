@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4046"
+id: "bcb:resolucao:4046"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4046"
 titulo: "Resolução Nº 4.046"
-data_publicacao: "2012-01-26"
+data: "2012-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o inciso XI do caput e o inciso III do parágrafo único do art. 9º-N da Resolução nº 2.827, de 30 de março de 2001, estabelecendo novos prazos para concessão de empréstimos em moeda por instituições financeiras federais para os Estados e Distrito Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4046"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-26"
 ementa: "Altera o inciso XI do caput e o inciso III do parágrafo único do art. 9º-N da Resolução nº 2.827, de 30 de março de 2001, estabelecendo novos prazos para concessão de empréstimos em moeda por instituições financeiras federais para os Estados e Distrito Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4046"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.046
 

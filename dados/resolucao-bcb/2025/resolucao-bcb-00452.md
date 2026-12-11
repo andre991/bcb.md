@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-452"
+id: "bcb:resolucao-bcb:452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "452"
 titulo: "Resolução BCB N° 452"
-data_publicacao: "2025-01-21"
+data: "2025-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções BCB ns. 229, de 12 de maio de 2022, e 437, de 28 de novembro de 2024, e a Circular nº 3.748, de 27 de fevereiro de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-21"
 ementa: "Altera as Resoluções BCB ns. 229, de 12 de maio de 2022, e 437, de 28 de novembro de 2024, e a Circular nº 3.748, de 27 de fevereiro de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 452
 

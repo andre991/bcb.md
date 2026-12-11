@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26155"
+id: "bcb:comunicado:26155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26155"
 titulo: "Comunicado Nº 26.155"
-data_publicacao: "2014-07-17"
+data: "2014-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Cândido Mota, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-17"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Cândido Mota, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.155
 

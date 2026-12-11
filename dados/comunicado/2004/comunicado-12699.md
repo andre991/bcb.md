@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12699"
+id: "bcb:comunicado:12699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12699"
 titulo: "COMUNICADO N. 012699"
-data_publicacao: "2004-11-24"
+data: "2004-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Agência de Fomento do Paraná S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-24"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Agência de Fomento do Paraná S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012699
 

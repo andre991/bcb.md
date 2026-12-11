@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-406"
+id: "bcb:instrucao-normativa-bcb:406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "406"
 titulo: "Instrução Normativa BCB N° 406"
-data_publicacao: "2023-07-31"
+data: "2023-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Orienta as instituições autorizadas a funcionar pelo Banco Central do Brasil quanto aos procedimentos a serem adotados quando da compra de ouro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-31"
 ementa: "Orienta as instituições autorizadas a funcionar pelo Banco Central do Brasil quanto aos procedimentos a serem adotados quando da compra de ouro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 406
 

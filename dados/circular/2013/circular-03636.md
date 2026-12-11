@@ -1,15 +1,20 @@
 ---
-id: "circular-3636"
+id: "bcb:circular:3636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3636"
 titulo: "Circular Nº 3.636"
-data_publicacao: "2013-03-04"
+data: "2013-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições sujeitas à variação da taxa dos cupons de índices de preços cujo requerimento de capital é calculado mediante abordagem padronizada (RWAjur3), de que trata a Resolução nº 4.193, de 1º de março 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-04"
 ementa: "Estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições sujeitas à variação da taxa dos cupons de índices de preços cujo requerimento de capital é calculado mediante abordagem padronizada (RWAjur3), de que trata a Resolução nº 4.193, de 1º de março 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.636
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32574"
+id: "bcb:comunicado:32574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32574"
 titulo: "Comunicado N° 32.574"
-data_publicacao: "2018-09-20"
+data: "2018-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Biorc Financeira - Crédito, Financiamento e Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Biorc Financeira - Crédito, Financiamento e Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.574
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37576"
+id: "bcb:comunicado:37576"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37576"
 titulo: "Comunicado N° 37.576"
-data_publicacao: "2021-08-26"
+data: "2021-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a cessação da liquidação extrajudicial da Acerte Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37576"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-26"
 ementa: "Comunica a cessação da liquidação extrajudicial da Acerte Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37576"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.576
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3714"
+id: "bcb:carta-circular:3714"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3714"
 titulo: "Carta Circular Nº 3.714"
-data_publicacao: "2015-07-08"
+data: "2015-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga período de homologação das mensagens e procedimentos necessários à migração do cadastro de contas do Sistema de Transferências Internacionais em Reais (TIR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3714"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-08"
 ementa: "Divulga período de homologação das mensagens e procedimentos necessários à migração do cadastro de contas do Sistema de Transferências Internacionais em Reais (TIR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3714"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.714
 

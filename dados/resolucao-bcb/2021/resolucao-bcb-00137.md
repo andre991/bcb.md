@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-137"
+id: "bcb:resolucao-bcb:137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "137"
 titulo: "Resolução BCB N° 137"
-data_publicacao: "2021-09-09"
+data: "2021-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que regulamenta a Resolução nº 3.568, de 29 de maio de 2008, que dispõe sobre o mercado de câmbio e dá outras providências, a Circular nº 3.689, de 16 de dezembro de 2013, que regulamenta, no âmbito do Banco Central do Brasil, as disposições sobre o capital estrangeiro no País e sobre o capital brasileiro no exterior, e a Circular nº 3.690, de 16 de dezembro de 2013, que dispõe sobre a classificação das operações no mercado de câmbio, para aprimorar dispositivos considerando as inovações tecnológicas e os novos modelos de negócio relacionados a pagamentos e transferências internacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-09"
 ementa: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que regulamenta a Resolução nº 3.568, de 29 de maio de 2008, que dispõe sobre o mercado de câmbio e dá outras providências, a Circular nº 3.689, de 16 de dezembro de 2013, que regulamenta, no âmbito do Banco Central do Brasil, as disposições sobre o capital estrangeiro no País e sobre o capital brasileiro no exterior, e a Circular nº 3.690, de 16 de dezembro de 2013, que dispõe sobre a classificação das operações no mercado de câmbio, para aprimorar dispositivos considerando as inovações tecnológicas e os novos modelos de negócio relacionados a pagamentos e transferências internacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 137
 

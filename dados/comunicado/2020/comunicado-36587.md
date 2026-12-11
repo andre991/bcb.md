@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36587"
+id: "bcb:comunicado:36587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36587"
 titulo: "Comunicado N° 36.587"
-data_publicacao: "2020-12-31"
+data: "2020-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-31"
 ementa: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.587
 

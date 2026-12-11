@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2014"
+id: "bcb:resolucao:2014"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2014"
 titulo: "Resolução Nº 2.014"
-data_publicacao: "1993-08-31"
+data: "1993-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a liberação de valores depositados no Banco Central do Brasil por entidades do Setor Privado, para remessa ao exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2014"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-31"
 ementa: "Dispõe sobre a liberação de valores depositados no Banco Central do Brasil por entidades do Setor Privado, para remessa ao exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2014"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.014
 

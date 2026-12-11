@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37518"
+id: "bcb:comunicado:37518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37518"
 titulo: "Comunicado N° 37.518"
-data_publicacao: "2021-08-12"
+data: "2021-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o Resumo de Instruções para o beneficiário do Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-12"
 ementa: "Atualiza o Resumo de Instruções para o beneficiário do Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.518
 

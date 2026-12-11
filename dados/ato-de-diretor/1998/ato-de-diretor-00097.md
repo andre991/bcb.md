@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-97"
+id: "bcb:ato-de-diretor:97"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "97"
 titulo: "ATO-DE-DIRETOR N. 000097"
-data_publicacao: "1998-05-26"
+data: "1998-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO nas empresas BANCO BMD S.A. (CGC n. 60.892.304/0001-32), BMD S.A. CORRETORA DE CAMBIO E VALORES MOBI- LIARIOS (CGC n. 61.829.644/0001-81), BMD S.A. CREDITO, FINANCIAMENTO E INVESTIMENTOS (CGC n. 60.863.230/0001-06), BMD S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 62.225.826/0001-06), BMD S.A. SERVICOS TECNICOS E ADMINISTRATIVOS (CGC n. 48.251.722), com sede em Sao Paulo (SP), e BMD LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 46.521.357/0001-16), com sede em Sao Caetano do Sul (SP), todas em liquidacao extrajudicial, COMISSAO composta por CARLOS AU- GUSTO DOS SANTOS FAIAS (matricula n. 1.777.444-6), na funcao de Pre- sidente, VANDERLEI ZANGROSSI (matricula n. 9.456.316-0), ARTHUR COX VILLELA (matricula n. 1.362.840-2), MARCIA DE ANDRADE CORREA (matri- cula n. 6.771.925-2 e MAURICIO JOSE ANCESCHI (matricula n. 7.043.968- 0), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=97"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-26"
 ementa: "nomear, para proceder a INQUERITO nas empresas BANCO BMD S.A. (CGC n. 60.892.304/0001-32), BMD S.A. CORRETORA DE CAMBIO E VALORES MOBI- LIARIOS (CGC n. 61.829.644/0001-81), BMD S.A. CREDITO, FINANCIAMENTO E INVESTIMENTOS (CGC n. 60.863.230/0001-06), BMD S.A. DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 62.225.826/0001-06), BMD S.A. SERVICOS TECNICOS E ADMINISTRATIVOS (CGC n. 48.251.722), com sede em Sao Paulo (SP), e BMD LEASING S.A. ARRENDAMENTO MERCANTIL (CGC n. 46.521.357/0001-16), com sede em Sao Caetano do Sul (SP), todas em liquidacao extrajudicial, COMISSAO composta por CARLOS AU- GUSTO DOS SANTOS FAIAS (matricula n. 1.777.444-6), na funcao de Pre- sidente, VANDERLEI ZANGROSSI (matricula n. 9.456.316-0), ARTHUR COX VILLELA (matricula n. 1.362.840-2), MARCIA DE ANDRADE CORREA (matri- cula n. 6.771.925-2 e MAURICIO JOSE ANCESCHI (matricula n. 7.043.968- 0), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=97"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000097
 

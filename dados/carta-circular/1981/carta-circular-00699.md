@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-699"
+id: "bcb:carta-circular:699"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "699"
 titulo: "Carta Circular Nº 699"
-data_publicacao: "1981-12-29"
+data: "1981-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O MCR, EM DECORRENCIA DE ALTERACAO DA DENOMINACAO DO PDRI DO DELTA DO PARNAIBA PARA PDRI VALE DO PARNAIBA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=699"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-29"
 ementa: "ALTERA O MCR, EM DECORRENCIA DE ALTERACAO DA DENOMINACAO DO PDRI DO DELTA DO PARNAIBA PARA PDRI VALE DO PARNAIBA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=699"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 699
 

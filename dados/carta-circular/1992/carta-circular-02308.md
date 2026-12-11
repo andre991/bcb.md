@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2308"
+id: "bcb:carta-circular:2308"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2308"
 titulo: "Carta Circular Nº 2.308"
-data_publicacao: "1992-08-28"
+data: "1992-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O DEMONSTRATIVO DE CONTROLE DO CUMPRIMENTO DA EXIGIBILIDADE DE APLICACOES EM CREDITO RURAL COM RECURSOS DA CADERNETA DE POUPANCA RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2308"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-28"
 ementa: "ALTERA O DEMONSTRATIVO DE CONTROLE DO CUMPRIMENTO DA EXIGIBILIDADE DE APLICACOES EM CREDITO RURAL COM RECURSOS DA CADERNETA DE POUPANCA RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2308"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.308
 

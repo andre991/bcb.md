@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17406"
+id: "bcb:comunicado:17406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17406"
 titulo: "COMUNICADO N. 017406"
-data_publicacao: "2008-09-19"
+data: "2008-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga resultado de leilão de venda conjugado com leilão de com- pra de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-19"
 ementa: "Divulga resultado de leilão de venda conjugado com leilão de com- pra de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017406
 

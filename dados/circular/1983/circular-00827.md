@@ -1,15 +1,20 @@
 ---
-id: "circular-827"
+id: "bcb:circular:827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "827"
 titulo: "Circular Nº 827"
-data_publicacao: "1983-11-30"
+data: "1983-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO CONTABIL DOS BANCOS COMERCIAIS (COBAN) - PRORROGACAO DO PRAZO PARA ADOCAO OBRIGATORIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-11-30"
 ementa: "PLANO CONTABIL DOS BANCOS COMERCIAIS (COBAN) - PRORROGACAO DO PRAZO PARA ADOCAO OBRIGATORIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 827
 

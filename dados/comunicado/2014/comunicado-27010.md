@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27010"
+id: "bcb:comunicado:27010"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27010"
 titulo: "Comunicado Nº 27.010"
-data_publicacao: "2014-12-24"
+data: "2014-12-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Desenvolve SP - Agência de Fomento do Estado de São Paulo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27010"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-24"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Desenvolve SP - Agência de Fomento do Estado de São Paulo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27010"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.010
 

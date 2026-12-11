@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1016"
+id: "bcb:ato-do-presidente:1016"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1016"
 titulo: "ATO-PRESI N. 001016"
-data_publicacao: "2003-03-05"
+data: "2003-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 856, de 10.05.99, publicado no Diário Oficial da União de 11.05.99, a GIROBANK ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 66.650.425/0001-54), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1016"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-05"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 856, de 10.05.99, publicado no Diário Oficial da União de 11.05.99, a GIROBANK ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 66.650.425/0001-54), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1016"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001016
 

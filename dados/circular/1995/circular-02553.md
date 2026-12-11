@@ -1,15 +1,20 @@
 ---
-id: "circular-2553"
+id: "bcb:circular:2553"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2553"
 titulo: "Circular Nº 2.553"
-data_publicacao: "1995-03-30"
+data: "1995-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Promove alterações no Regulamento de Câmbio de Exportação instituído pela Circular nº 2.231, de 25.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2553"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-30"
 ementa: "Promove alterações no Regulamento de Câmbio de Exportação instituído pela Circular nº 2.231, de 25.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2553"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.553
 

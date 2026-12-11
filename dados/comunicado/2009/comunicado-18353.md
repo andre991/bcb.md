@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18353"
+id: "bcb:comunicado:18353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18353"
 titulo: "COMUNICADO N. 018353"
-data_publicacao: "2009-04-16"
+data: "2009-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação compromissada com as instituições credenciadas a operar com o Demab."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-16"
 ementa: "Divulga condições para a realização de operação compromissada com as instituições credenciadas a operar com o Demab."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018353
 

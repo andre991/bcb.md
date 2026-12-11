@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-457"
+id: "bcb:ato-do-presidente:457"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "457"
 titulo: "ATO-PRESI N. 000457"
-data_publicacao: "1996-01-05"
+data: "1996-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. FELISARDO ALVES COSTA das funcoes de liquidante da CONVEN CONSORCIO DE VEICULOS NACIONAIS S/C LTDA. (CGC n. 47.784.913/0001-00), em liquidacao extrajudicial e com sede em Goiania (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=457"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-05"
 ementa: "I - dispensar o Sr. FELISARDO ALVES COSTA das funcoes de liquidante da CONVEN CONSORCIO DE VEICULOS NACIONAIS S/C LTDA. (CGC n. 47.784.913/0001-00), em liquidacao extrajudicial e com sede em Goiania (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=457"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000457
 

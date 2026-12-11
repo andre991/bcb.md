@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43498"
+id: "bcb:comunicado:43498"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43498"
 titulo: "Comunicado N° 43.498"
-data_publicacao: "2025-07-14"
+data: "2025-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em exercer o controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43498"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-14"
 ementa: "Divulga nome de pessoas com interesse em exercer o controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43498"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.498
 

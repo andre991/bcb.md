@@ -1,15 +1,20 @@
 ---
-id: "circular-1131"
+id: "bcb:circular:1131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1131"
 titulo: "Circular Nº 1.131"
-data_publicacao: "1987-02-12"
+data: "1987-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "REMESSA DE DOCUMENTOS AO BANCO CENTRAL - PROPOSTA DE DILACAO DE PRAZOS, EM CARATER EXCEPCIONAL, PARA QUE AS INSTITUICOES FINANCEIRAS REMETAM SEUS DOCUMENTOS: A) OS PREVISTOS NA CIRCULAR 1101, DE 30/12/86, 27/02/87; E B) O BALANCETE DE JANEIRO DE 1987, 10/03/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-02-12"
 ementa: "REMESSA DE DOCUMENTOS AO BANCO CENTRAL - PROPOSTA DE DILACAO DE PRAZOS, EM CARATER EXCEPCIONAL, PARA QUE AS INSTITUICOES FINANCEIRAS REMETAM SEUS DOCUMENTOS: A) OS PREVISTOS NA CIRCULAR 1101, DE 30/12/86, 27/02/87; E B) O BALANCETE DE JANEIRO DE 1987, 10/03/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.131
 

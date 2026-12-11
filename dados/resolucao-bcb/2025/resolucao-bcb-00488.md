@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-488"
+id: "bcb:resolucao-bcb:488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "488"
 titulo: "Resolução BCB N° 488"
-data_publicacao: "2025-07-16"
+data: "2025-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece regras e critérios para a mobilidade interna dos servidores ocupantes do cargo de Auditor do Banco Central do Brasil da Carreira de Especialista do Banco Central do Brasil originários do concurso realizado em 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-16"
 ementa: "Estabelece regras e critérios para a mobilidade interna dos servidores ocupantes do cargo de Auditor do Banco Central do Brasil da Carreira de Especialista do Banco Central do Brasil originários do concurso realizado em 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 488
 

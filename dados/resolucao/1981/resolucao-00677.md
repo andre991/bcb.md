@@ -1,15 +1,20 @@
 ---
-id: "resolucao-677"
+id: "bcb:resolucao:677"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "677"
 titulo: "Resolução Nº 677"
-data_publicacao: "1981-01-22"
+data: "1981-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "RESOLUCAO 619, DE 29/05/80 - ISENCAO DO IMPOSTO SOBRE AS OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE AERONAVES, SUAS PARTES, PECAS E DEMAIS EQUIPAMENTOS E MATERIAIS AERONAUTICOS, INCLUSIVE DE MANUTENCAO E REPARO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=677"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-01-22"
 ementa: "RESOLUCAO 619, DE 29/05/80 - ISENCAO DO IMPOSTO SOBRE AS OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE AERONAVES, SUAS PARTES, PECAS E DEMAIS EQUIPAMENTOS E MATERIAIS AERONAUTICOS, INCLUSIVE DE MANUTENCAO E REPARO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=677"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 677
 

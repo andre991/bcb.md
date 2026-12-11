@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1995"
+id: "bcb:resolucao:1995"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1995"
 titulo: "Resolução Nº 1.995"
-data_publicacao: "1993-06-30"
+data: "1993-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "EXTINGUE O PROGRAMA DE RECUPERAÇÃO DE INSTITUIÇÕES FINANCEIRAS DE QUE TRATA A RESOLUÇÃO Nº 1.735, DE 31.07.90, E O EMPRÉSTIMO ESPECIAL INSTITUÍDO PELA RESOLUÇÃO Nº 1.786, DE 01.02.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1995"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-30"
 ementa: "EXTINGUE O PROGRAMA DE RECUPERAÇÃO DE INSTITUIÇÕES FINANCEIRAS DE QUE TRATA A RESOLUÇÃO Nº 1.735, DE 31.07.90, E O EMPRÉSTIMO ESPECIAL INSTITUÍDO PELA RESOLUÇÃO Nº 1.786, DE 01.02.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1995"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.995
 

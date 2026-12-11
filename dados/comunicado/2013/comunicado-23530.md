@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23530"
+id: "bcb:comunicado:23530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23530"
 titulo: "Comunicado Nº 23.530"
-data_publicacao: "2013-02-27"
+data: "2013-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na XP Investimentos Corretora de Câmbio, Títulos e Valores Mobiliários S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-27"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na XP Investimentos Corretora de Câmbio, Títulos e Valores Mobiliários S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.530
 

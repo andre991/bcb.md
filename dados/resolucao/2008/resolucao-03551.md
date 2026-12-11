@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3551"
+id: "bcb:resolucao:3551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3551"
 titulo: "Resolução Nº 3.551"
-data_publicacao: "2008-03-27"
+data: "2008-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o inciso VII do parágrafo 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-27"
 ementa: "Altera o inciso VII do parágrafo 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.551
 

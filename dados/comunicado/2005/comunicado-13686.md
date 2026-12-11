@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13686"
+id: "bcb:comunicado:13686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13686"
 titulo: "COMUNICADO N. 013686"
-data_publicacao: "2005-09-02"
+data: "2005-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Empresários do Comércio da Região Metropolitana, Zona da Mata e Agreste do Estado de Pernambuco Ltda - Cooplojas"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-02"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Empresários do Comércio da Região Metropolitana, Zona da Mata e Agreste do Estado de Pernambuco Ltda - Cooplojas"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013686
 

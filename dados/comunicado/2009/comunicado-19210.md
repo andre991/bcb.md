@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19210"
+id: "bcb:comunicado:19210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19210"
 titulo: "COMUNICADO N. 019210"
-data_publicacao: "2009-12-22"
+data: "2009-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a disponibilidade de novo Manual de Estatísticas Agregadas de Crédito e de Arrendamento Mercantil e leiaute do documento 3050, de que trata a Carta- Circular nº 3.418, de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-22"
 ementa: "Comunica a disponibilidade de novo Manual de Estatísticas Agregadas de Crédito e de Arrendamento Mercantil e leiaute do documento 3050, de que trata a Carta- Circular nº 3.418, de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019210
 

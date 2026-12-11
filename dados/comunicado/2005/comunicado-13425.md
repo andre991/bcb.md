@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13425"
+id: "bcb:comunicado:13425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13425"
 titulo: "COMUNICADO N. 013425"
-data_publicacao: "2005-06-07"
+data: "2005-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-06-07"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013425
 

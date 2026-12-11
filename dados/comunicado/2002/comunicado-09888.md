@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9888"
+id: "bcb:comunicado:9888"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9888"
 titulo: "COMUNICADO N. 009888"
-data_publicacao: "2002-08-09"
+data: "2002-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a co- brança dos valores devidos pelos participantes do Sistema Especial de Liquidação e de Custódia (Selic) relativos à custódia de títulos a partir de 1º de julho de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9888"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-09"
 ementa: "Divulga procedimentos para a co- brança dos valores devidos pelos participantes do Sistema Especial de Liquidação e de Custódia (Selic) relativos à custódia de títulos a partir de 1º de julho de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9888"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009888
 

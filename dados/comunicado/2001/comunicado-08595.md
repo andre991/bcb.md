@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8595"
+id: "bcb:comunicado:8595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8595"
 titulo: "COMUNICADO N. 008595"
-data_publicacao: "2001-07-03"
+data: "2001-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga notificacao do Banco Central da Venezuela sobre circulacao de instrumentos fraudulentos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-03"
 ementa: "Divulga notificacao do Banco Central da Venezuela sobre circulacao de instrumentos fraudulentos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008595
 

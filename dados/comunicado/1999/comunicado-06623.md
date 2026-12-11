@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6623"
+id: "bcb:comunicado:6623"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6623"
 titulo: "COMUNICADO N. 006623"
-data_publicacao: "1999-03-02"
+data: "1999-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais - TR e as Taxas Basicas Financeiras - TBF referentes aos 27 e 28 de fevereiro e 01 de marco de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6623"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-02"
 ementa: "Divulga as Taxas Referenciais - TR e as Taxas Basicas Financeiras - TBF referentes aos 27 e 28 de fevereiro e 01 de marco de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6623"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006623
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-4031"
+id: "bcb:circular:4031"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4031"
 titulo: "Circular N° 4.031"
-data_publicacao: "2020-06-23"
+data: "2020-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.682, de 4 de novembro de 2013, para dispor sobre condições para que arranjos de pagamento passem a integrar o Sistema de Pagamentos Brasileiro (SPB) em razão do risco ao normal funcionamento das transações de pagamentos de varejo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4031"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-23"
 ementa: "Altera a Circular nº 3.682, de 4 de novembro de 2013, para dispor sobre condições para que arranjos de pagamento passem a integrar o Sistema de Pagamentos Brasileiro (SPB) em razão do risco ao normal funcionamento das transações de pagamentos de varejo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4031"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.031
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2463"
+id: "bcb:carta-circular:2463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2463"
 titulo: "Carta Circular Nº 2.463"
-data_publicacao: "1994-06-01"
+data: "1994-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da atualizacao e/ou remuneracao dos recolhimentos compulsorios/encaixes obrigatorios com base na Taxa Referencial - TR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-01"
 ementa: "Esclarece acerca da atualizacao e/ou remuneracao dos recolhimentos compulsorios/encaixes obrigatorios com base na Taxa Referencial - TR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.463
 

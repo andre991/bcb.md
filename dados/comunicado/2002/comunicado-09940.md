@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9940"
+id: "bcb:comunicado:9940"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9940"
 titulo: "COMUNICADO N. 009940"
-data_publicacao: "2002-08-22"
+data: "2002-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administracao em administradora de consorcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9940"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-22"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administracao em administradora de consorcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9940"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009940
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3152"
+id: "bcb:circular:3152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3152"
 titulo: "Circular Nº 3.152"
-data_publicacao: "2002-09-20"
+data: "2002-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para a emissão de Letra de Crédito Imobiliário (LCI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-20"
 ementa: "Estabelece condições para a emissão de Letra de Crédito Imobiliário (LCI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.152
 

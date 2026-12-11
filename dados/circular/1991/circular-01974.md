@@ -1,15 +1,20 @@
 ---
-id: "circular-1974"
+id: "bcb:circular:1974"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1974"
 titulo: "Circular Nº 1.974"
-data_publicacao: "1991-06-14"
+data: "1991-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS SOB CONTROLE ESTRANGEIRO E SOCIEDADES ORRETORAS DE TITULOS E VALORES MOBILIARIOS - TRANSFORMACAO EM BANCOS MULTIPLOS. ESTABELECIMENTO E SUPRESSAO DE CONDICOES - REVOGACAO DAS CIRCULARES 1459, DE 15/03/89 E 1839, DE 31/10/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1974"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-14"
 ementa: "INSTITUICOES FINANCEIRAS SOB CONTROLE ESTRANGEIRO E SOCIEDADES ORRETORAS DE TITULOS E VALORES MOBILIARIOS - TRANSFORMACAO EM BANCOS MULTIPLOS. ESTABELECIMENTO E SUPRESSAO DE CONDICOES - REVOGACAO DAS CIRCULARES 1459, DE 15/03/89 E 1839, DE 31/10/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1974"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.974
 

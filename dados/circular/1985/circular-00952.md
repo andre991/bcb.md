@@ -1,15 +1,20 @@
 ---
-id: "circular-952"
+id: "bcb:circular:952"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "952"
 titulo: "Circular Nº 952"
-data_publicacao: "1985-08-08"
+data: "1985-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A INSTITUICAO DA SEGUNDA FASE DO \"PROGRAMA DE COOPERACAO NIPO-BRASILEIRA PARA DESENVOLVIMENTO DOS CERRADOS (PRODECER II)\", E INSTITUI O REGULAMENTO QUE O REGERA NO SEGMENTO AGROINDUSTRIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=952"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-08-08"
 ementa: "COMUNICA A INSTITUICAO DA SEGUNDA FASE DO \"PROGRAMA DE COOPERACAO NIPO-BRASILEIRA PARA DESENVOLVIMENTO DOS CERRADOS (PRODECER II)\", E INSTITUI O REGULAMENTO QUE O REGERA NO SEGMENTO AGROINDUSTRIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=952"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 952
 

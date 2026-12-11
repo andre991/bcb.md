@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-511"
+id: "bcb:instrucao-normativa-bcb:511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "511"
 titulo: "Instrução Normativa BCB N° 511"
-data_publicacao: "2024-08-30"
+data: "2024-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "No âmbito do Pix, estabelece os procedimentos necessários para pleitear: a adesão ao Pix; a alteração na modalidade de participação no Pix; a alteração na forma de acesso ao Diretório de Identificadores de Contas Transacionais (DICT) e de participação no Sistema de Pagamentos Instantâneos (SPI); a alteração de participante responsável, liquidante ou prestador de serviços no DICT; a oferta de produtos e serviços adicionais ou facultativos; e a atualização cadastral das demais informações pertinentes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-30"
 ementa: "No âmbito do Pix, estabelece os procedimentos necessários para pleitear: a adesão ao Pix; a alteração na modalidade de participação no Pix; a alteração na forma de acesso ao Diretório de Identificadores de Contas Transacionais (DICT) e de participação no Sistema de Pagamentos Instantâneos (SPI); a alteração de participante responsável, liquidante ou prestador de serviços no DICT; a oferta de produtos e serviços adicionais ou facultativos; e a atualização cadastral das demais informações pertinentes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 511
 

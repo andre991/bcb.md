@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31886"
+id: "bcb:comunicado:31886"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31886"
 titulo: "Comunicado N° 31.886"
-data_publicacao: "2018-04-12"
+data: "2018-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31886"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-12"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31886"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.886
 

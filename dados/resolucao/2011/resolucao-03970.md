@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3970"
+id: "bcb:resolucao:3970"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3970"
 titulo: "Resolução Nº 3.970"
-data_publicacao: "2011-04-28"
+data: "2011-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui a exigência de pagamento mínimo de 20% do saldo devedor do financiamento para a prorrogação do vencimento das operações de Empréstimo do Governo Federal (EGF) de arroz, da safra 2009/2010, contratadas nos estados do Rio Grande do Sul e de Santa Catarina."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3970"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-28"
 ementa: "Exclui a exigência de pagamento mínimo de 20% do saldo devedor do financiamento para a prorrogação do vencimento das operações de Empréstimo do Governo Federal (EGF) de arroz, da safra 2009/2010, contratadas nos estados do Rio Grande do Sul e de Santa Catarina."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3970"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.970
 

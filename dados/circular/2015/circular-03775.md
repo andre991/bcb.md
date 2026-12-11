@@ -1,15 +1,20 @@
 ---
-id: "circular-3775"
+id: "bcb:circular:3775"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3775"
 titulo: "Circular N° 3.775"
-data_publicacao: "2015-12-16"
+data: "2015-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares ns. 3.093, de 1º de março de 2002, que trata do encaixe obrigatório sobre recursos de depósitos de poupança, 3.632, de 21 de fevereiro de 2013, 3.745, de 23 de janeiro de 2015, que dispõem sobre o cumprimento da exigibilidade de recolhimento compulsório sobre recursos à vista, e 3.569, de 22 de dezembro de 2011, que define as regras do recolhimento compulsório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3775"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-16"
 ementa: "Altera as Circulares ns. 3.093, de 1º de março de 2002, que trata do encaixe obrigatório sobre recursos de depósitos de poupança, 3.632, de 21 de fevereiro de 2013, 3.745, de 23 de janeiro de 2015, que dispõem sobre o cumprimento da exigibilidade de recolhimento compulsório sobre recursos à vista, e 3.569, de 22 de dezembro de 2011, que define as regras do recolhimento compulsório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3775"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.775
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7431"
+id: "bcb:comunicado:7431"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7431"
 titulo: "COMUNICADO N. 007431"
-data_publicacao: "2000-04-07"
+data: "2000-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "RDE _ Registro Declaratorio Eletronico _ Modulo ROF _ Registro de Operacoes Financeiras - Informa os procedimentos para regularizacao das operacoes de refinanciamento registradas provisoriamente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7431"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-07"
 ementa: "RDE _ Registro Declaratorio Eletronico _ Modulo ROF _ Registro de Operacoes Financeiras - Informa os procedimentos para regularizacao das operacoes de refinanciamento registradas provisoriamente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7431"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007431
 

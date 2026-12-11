@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1557"
+id: "bcb:resolucao:1557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1557"
 titulo: "Resolução Nº 1.557"
-data_publicacao: "1988-12-22"
+data: "1988-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Autorizar as sociedades de crédito, financiamento e investimento a contratar operações de refinanciamento de contratos de arrendamento mercantil realizadas por sociedades arrendadoras autorizadas a funcionar pelo Banco Central, mediante utilização de recursos de aceites cambiais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-22"
 ementa: "Autorizar as sociedades de crédito, financiamento e investimento a contratar operações de refinanciamento de contratos de arrendamento mercantil realizadas por sociedades arrendadoras autorizadas a funcionar pelo Banco Central, mediante utilização de recursos de aceites cambiais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.557
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21840"
+id: "bcb:comunicado:21840"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21840"
 titulo: "COMUNICADO N. 021840"
-data_publicacao: "2011-12-28"
+data: "2011-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Solução Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21840"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Solução Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21840"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021840
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2278"
+id: "bcb:circular:2278"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2278"
 titulo: "Circular Nº 2.278"
-data_publicacao: "1993-02-12"
+data: "1993-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE ACERCA DA CONTABILIZAÇÃO DAS OPERAÇÕES DE \"HEDGE\" REALIZADAS PELAS INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2278"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-02-12"
 ementa: "DISPÕE ACERCA DA CONTABILIZAÇÃO DAS OPERAÇÕES DE \"HEDGE\" REALIZADAS PELAS INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2278"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.278
 

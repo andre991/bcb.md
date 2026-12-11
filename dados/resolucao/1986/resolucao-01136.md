@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1136"
+id: "bcb:resolucao:1136"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1136"
 titulo: "Resolução Nº 1.136"
-data_publicacao: "1986-05-29"
+data: "1986-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE ESTABILIZACAO ECONOMICA - SISTEMA FINANCEIRO DA HABITACAO - CORRECAO MONETARIA \"PRO RATA\" NAS LETRAS IMOBILIARIAS EMITIDAS POR SOCIEDADES DE CREDITO IMOBILIARIO ANTERIORMENTE A 28/02/86 - COMPLEMENTACAO E SISTEMATIZACAO DAS DISPOSICOES CONSTANTES DA RESOLUCAO 1115, DE 19/03/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1136"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-05-29"
 ementa: "PROGRAMA DE ESTABILIZACAO ECONOMICA - SISTEMA FINANCEIRO DA HABITACAO - CORRECAO MONETARIA \"PRO RATA\" NAS LETRAS IMOBILIARIAS EMITIDAS POR SOCIEDADES DE CREDITO IMOBILIARIO ANTERIORMENTE A 28/02/86 - COMPLEMENTACAO E SISTEMATIZACAO DAS DISPOSICOES CONSTANTES DA RESOLUCAO 1115, DE 19/03/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1136"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.136
 

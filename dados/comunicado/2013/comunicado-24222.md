@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24222"
+id: "bcb:comunicado:24222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24222"
 titulo: "Comunicado Nº 24.222"
-data_publicacao: "2013-07-22"
+data: "2013-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga critério para apuração da base de cálculo para aplicação da penalidade de que trata o inciso IV do art. 1º da Circular nº 3582, de 9 de março de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-22"
 ementa: "Divulga critério para apuração da base de cálculo para aplicação da penalidade de que trata o inciso IV do art. 1º da Circular nº 3582, de 9 de março de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.222
 

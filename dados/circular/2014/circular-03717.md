@@ -1,15 +1,20 @@
 ---
-id: "circular-3717"
+id: "bcb:circular:3717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3717"
 titulo: "Circular Nº 3.717"
-data_publicacao: "2014-09-11"
+data: "2014-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil da elaboração e da remessa do documento Estatística Econômico-Financeira (Estfin), código no Catálogo de Documentos (Cadoc) 4150."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-11"
 ementa: "Dispensa as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil da elaboração e da remessa do documento Estatística Econômico-Financeira (Estfin), código no Catálogo de Documentos (Cadoc) 4150."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.717
 

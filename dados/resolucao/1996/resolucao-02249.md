@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2249"
+id: "bcb:resolucao:2249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2249"
 titulo: "Resolução Nº 2.249"
-data_publicacao: "1996-02-08"
+data: "1996-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Extingue a possibilidade de adiantamento de recursos da Reserva Monetária para cobertura de garantia de créditos contra instituições financeiras participantes do Fundo Garantidor de Créditos - FGC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-08"
 ementa: "Extingue a possibilidade de adiantamento de recursos da Reserva Monetária para cobertura de garantia de créditos contra instituições financeiras participantes do Fundo Garantidor de Créditos - FGC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.249
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-925"
+id: "bcb:resolucao:925"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "925"
 titulo: "Resolução Nº 925"
-data_publicacao: "1984-05-31"
+data: "1984-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "REDUCAO PARA ZERO DA ALIQUOTA DO IOF - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS, INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE MINERIOS DE COBRE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=925"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-05-31"
 ementa: "REDUCAO PARA ZERO DA ALIQUOTA DO IOF - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS, INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE MINERIOS DE COBRE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=925"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 925
 

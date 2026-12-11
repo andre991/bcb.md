@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38489"
+id: "bcb:comunicado:38489"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38489"
 titulo: "Comunicado N° 38.489"
-data_publicacao: "2022-03-28"
+data: "2022-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38489"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-28"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38489"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.489
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2424"
+id: "bcb:resolucao:2424"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2424"
 titulo: "Resolução Nº 2.424"
-data_publicacao: "1997-10-01"
+data: "1997-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o Regulamento que disciplina a constituição e o funcionamento de Fundos de Aposentadoria Programada Individual - FAPI e dispõe sobre a instituição de Planos de Incentivo à Aposentadoria Programada Individual."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2424"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-01"
 ementa: "Aprova o Regulamento que disciplina a constituição e o funcionamento de Fundos de Aposentadoria Programada Individual - FAPI e dispõe sobre a instituição de Planos de Incentivo à Aposentadoria Programada Individual."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2424"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.424
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40366"
+id: "bcb:comunicado:40366"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40366"
 titulo: "Comunicado N° 40.366"
-data_publicacao: "2023-07-04"
+data: "2023-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40366"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-04"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40366"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.366
 

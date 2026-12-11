@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3721"
+id: "bcb:comunicado:3721"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3721"
 titulo: "COMUNICADO N. 003721"
-data_publicacao: "1994-02-08"
+data: "1994-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 04 DE FEVEREIRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3721"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-08"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 04 DE FEVEREIRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3721"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003721
 

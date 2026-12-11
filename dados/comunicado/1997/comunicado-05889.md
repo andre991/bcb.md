@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5889"
+id: "bcb:comunicado:5889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5889"
 titulo: "COMUNICADO N. 005889"
-data_publicacao: "1997-11-06"
+data: "1997-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores comu- nicacao de autoridade judiciaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-06"
 ementa: "Transmite as Instituicoes Finan- ceiras e Bolsas de Valores comu- nicacao de autoridade judiciaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005889
 

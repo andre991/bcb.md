@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2864"
+id: "bcb:carta-circular:2864"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2864"
 titulo: "Carta Circular Nº 2.864"
-data_publicacao: "1999-07-22"
+data: "1999-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera denominacao de titulos no COSIF e esclarece acerca do procedimento para o registro contabil do credito tributario."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2864"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-22"
 ementa: "Altera denominacao de titulos no COSIF e esclarece acerca do procedimento para o registro contabil do credito tributario."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2864"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.864
 

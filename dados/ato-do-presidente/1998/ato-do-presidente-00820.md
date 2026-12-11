@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-820"
+id: "bcb:ato-do-presidente:820"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "820"
 titulo: "ATO-PRESI N. 000820"
-data_publicacao: "1998-07-30"
+data: "1998-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 26.06.91, publicado no Diario Oficial da Uniao de 27.06.91, a DIVALORES DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 92.869.700/0001-35), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=820"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-30"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 26.06.91, publicado no Diario Oficial da Uniao de 27.06.91, a DIVALORES DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 92.869.700/0001-35), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=820"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000820
 

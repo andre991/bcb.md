@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4100"
+id: "bcb:comunicado:4100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4100"
 titulo: "COMUNICADO N. 004100"
-data_publicacao: "1994-08-11"
+data: "1994-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o prazo para remessa ao Banco Central do Demonstrativo do Saldo Exigivel - Depositos Judiciais, divul- gado pela Carta-Circular n. 2.485, de 10.08.94, relativo a posicao de julho de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-11"
 ementa: "Esclarece sobre o prazo para remessa ao Banco Central do Demonstrativo do Saldo Exigivel - Depositos Judiciais, divul- gado pela Carta-Circular n. 2.485, de 10.08.94, relativo a posicao de julho de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004100
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11991"
+id: "bcb:comunicado:11991"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11991"
 titulo: "COMUNICADO N. 011991"
-data_publicacao: "2004-03-23"
+data: "2004-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda ao Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11991"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-23"
 ementa: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda ao Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11991"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011991
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5823"
+id: "bcb:comunicado:5823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5823"
 titulo: "COMUNICADO N. 005823"
-data_publicacao: "1997-09-26"
+data: "1997-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-26"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Bonus do Banco Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005823
 

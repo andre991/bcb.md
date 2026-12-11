@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36580"
+id: "bcb:comunicado:36580"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36580"
 titulo: "Comunicado N° 36.580"
-data_publicacao: "2020-12-30"
+data: "2020-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de novas especificações dos Dados Abertos do Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36580"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-30"
 ementa: "Comunica a publicação de novas especificações dos Dados Abertos do Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36580"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.580
 

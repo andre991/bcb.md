@@ -1,15 +1,20 @@
 ---
-id: "circular-1800"
+id: "bcb:circular:1800"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1800"
 titulo: "Circular Nº 1.800"
-data_publicacao: "1990-08-15"
+data: "1990-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA PRAZOS PARA CELEBRAÇÃO DE CONTRATOS DE CÂMBIO DE EXPORTAÇÃO POSTERIORMENTE AO EMBARQUE DA MERCADORIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1800"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-15"
 ementa: "ALTERA PRAZOS PARA CELEBRAÇÃO DE CONTRATOS DE CÂMBIO DE EXPORTAÇÃO POSTERIORMENTE AO EMBARQUE DA MERCADORIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1800"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.800
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20481"
+id: "bcb:comunicado:20481"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20481"
 titulo: "COMUNICADO N. 020481"
-data_publicacao: "2011-01-10"
+data: "2011-01-10"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20481"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-10"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20481"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020481
 

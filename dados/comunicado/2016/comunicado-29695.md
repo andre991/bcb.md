@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29695"
+id: "bcb:comunicado:29695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29695"
 titulo: "Comunicado N° 29.695"
-data_publicacao: "2016-07-11"
+data: "2016-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Petra Personal Trader Corretora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Petra Personal Trader Corretora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.695
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45134"
+id: "bcb:comunicado:45134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45134"
 titulo: "Comunicado N° 45.134"
-data_publicacao: "2026-04-24"
+data: "2026-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições para a realização de operações compromissadas conjugadas com instituições credenciadas a operar como dealers com o Demab."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-24"
 ementa: "Divulga as condições para a realização de operações compromissadas conjugadas com instituições credenciadas a operar como dealers com o Demab."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.134
 

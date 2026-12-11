@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-245"
+id: "bcb:instrucao-normativa-bcb:245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "245"
 titulo: "Instrução Normativa BCB N° 245"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos a serem observados para o cadastramento e a atualização do cadastro, no Sistema de Controle de Atividades Financeiras (Siscoaf), a teor do art. 10, IV, da Lei nº 9.613, de 3 de março de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Divulga os procedimentos a serem observados para o cadastramento e a atualização do cadastro, no Sistema de Controle de Atividades Financeiras (Siscoaf), a teor do art. 10, IV, da Lei nº 9.613, de 3 de março de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 245
 

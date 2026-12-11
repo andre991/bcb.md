@@ -1,15 +1,20 @@
 ---
-id: "circular-3357"
+id: "bcb:circular:3357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3357"
 titulo: "Circular Nº 3.357"
-data_publicacao: "2007-07-23"
+data: "2007-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece remuneração pela execução do Programa de Crédito Educativo de que trata a Lei nº 8.436, de 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-23"
 ementa: "Estabelece remuneração pela execução do Programa de Crédito Educativo de que trata a Lei nº 8.436, de 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.357
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-22"
+id: "bcb:ato-do-presidente:22"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "22"
 titulo: "ATO-PRESI N. 000022"
-data_publicacao: "1994-05-13"
+data: "1994-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ANTONIO PINTO DA SILVA E SA das funcoes de interventor na PADRAO S.A. DISTRIBUIDORA DE TITULOS E VA- LORES MOBILIARIOS - Sob Intervencao, com sede na cidade do Rio de Ja- neiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=22"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-13"
 ementa: "I - dispensar o Sr. ANTONIO PINTO DA SILVA E SA das funcoes de interventor na PADRAO S.A. DISTRIBUIDORA DE TITULOS E VA- LORES MOBILIARIOS - Sob Intervencao, com sede na cidade do Rio de Ja- neiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=22"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000022
 

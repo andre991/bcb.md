@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22287"
+id: "bcb:comunicado:22287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22287"
 titulo: "Comunicado Nº 22.287"
-data_publicacao: "2012-04-11"
+data: "2012-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco J. P. Morgan SA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco J. P. Morgan SA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.287
 

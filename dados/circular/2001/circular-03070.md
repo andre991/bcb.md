@@ -1,15 +1,20 @@
 ---
-id: "circular-3070"
+id: "bcb:circular:3070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3070"
 titulo: "Circular Nº 3.070"
-data_publicacao: "2001-12-07"
+data: "2001-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de autorização para administrar grupo de consórcio, transferência ou participação de controle societário, cisão, fusão, incorporação, cancelamento de autorização para administrar grupo de consórcio e outros atos societários e define as condições para o exercício de cargo de administração em administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-07"
 ementa: "Dispõe sobre concessão de autorização para administrar grupo de consórcio, transferência ou participação de controle societário, cisão, fusão, incorporação, cancelamento de autorização para administrar grupo de consórcio e outros atos societários e define as condições para o exercício de cargo de administração em administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.070
 

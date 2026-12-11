@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1761"
+id: "bcb:resolucao:1761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1761"
 titulo: "Resolução Nº 1.761"
-data_publicacao: "1990-10-31"
+data: "1990-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSA AS INSTITUIÇÕES FINANCEIRAS DA OBRIGATORIEDADE DE APLICAÇÃO PREVISTA NA RESOLUÇÃO Nº 695, DE 17.06.81."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-31"
 ementa: "DISPENSA AS INSTITUIÇÕES FINANCEIRAS DA OBRIGATORIEDADE DE APLICAÇÃO PREVISTA NA RESOLUÇÃO Nº 695, DE 17.06.81."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.761
 

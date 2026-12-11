@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36396"
+id: "bcb:comunicado:36396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36396"
 titulo: "Comunicado N° 36.396"
-data_publicacao: "2020-11-16"
+data: "2020-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-16"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.396
 

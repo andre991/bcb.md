@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1982"
+id: "bcb:resolucao:1982"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1982"
 titulo: "Resolução Nº 1.982"
-data_publicacao: "1993-05-14"
+data: "1993-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE PRORROGACÃO DO VENCIMENTO DAS OPERAÇÕES DE EMPRÉSTIMOS DO GOVERNO FEDERAL (EGF) DE ARROZ E MILHO SAFRA 91/92 E AJUSTE DOS FINANCIAMENTOS DE CUSTEIO/COMERCIALIZAÇÃO DA SAFRA 92/93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1982"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-14"
 ementa: "DISPÕE SOBRE PRORROGACÃO DO VENCIMENTO DAS OPERAÇÕES DE EMPRÉSTIMOS DO GOVERNO FEDERAL (EGF) DE ARROZ E MILHO SAFRA 91/92 E AJUSTE DOS FINANCIAMENTOS DE CUSTEIO/COMERCIALIZAÇÃO DA SAFRA 92/93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1982"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.982
 

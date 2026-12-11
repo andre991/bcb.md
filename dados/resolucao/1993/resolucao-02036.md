@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2036"
+id: "bcb:resolucao:2036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2036"
 titulo: "Resolução Nº 2.036"
-data_publicacao: "1993-12-22"
+data: "1993-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Suprime limitação de itens financiáveis para concessão de crédito destinado a melhoramento integrado em propriedade rural de miniprodutor e de pequeno produtor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-22"
 ementa: "Suprime limitação de itens financiáveis para concessão de crédito destinado a melhoramento integrado em propriedade rural de miniprodutor e de pequeno produtor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.036
 

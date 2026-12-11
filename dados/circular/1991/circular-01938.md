@@ -1,15 +1,20 @@
 ---
-id: "circular-1938"
+id: "bcb:circular:1938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1938"
 titulo: "Circular Nº 1.938"
-data_publicacao: "1991-04-16"
+data: "1991-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS DE APLICACAO FINANCEIRA CONSTITUIDOS EM MARCO DE 1991 (FUNDAO) - PRIMEIRA AQUISICAO DE QUOTAS DO FUNDO DE DESENVOLVIMENTO SOCIAL - MES DE OCORRENCIA - ALTERACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-16"
 ementa: "FUNDOS DE APLICACAO FINANCEIRA CONSTITUIDOS EM MARCO DE 1991 (FUNDAO) - PRIMEIRA AQUISICAO DE QUOTAS DO FUNDO DE DESENVOLVIMENTO SOCIAL - MES DE OCORRENCIA - ALTERACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.938
 

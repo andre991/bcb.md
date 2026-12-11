@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2085"
+id: "bcb:carta-circular:2085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2085"
 titulo: "Carta Circular Nº 2.085"
-data_publicacao: "1990-05-09"
+data: "1990-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga modelo para demonstrativo de controle do cumprimento da exigibilidade de aplicações em crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-09"
 ementa: "Divulga modelo para demonstrativo de controle do cumprimento da exigibilidade de aplicações em crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.085
 

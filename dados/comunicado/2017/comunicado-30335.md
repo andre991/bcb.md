@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30335"
+id: "bcb:comunicado:30335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30335"
 titulo: "Comunicado N° 30.335"
-data_publicacao: "2017-01-19"
+data: "2017-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Estrela Mineira Crédito Financiamento e Investimento S/A e Zema Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Estrela Mineira Crédito Financiamento e Investimento S/A e Zema Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.335
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4768"
+id: "bcb:resolucao:4768"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4768"
 titulo: "Resolução N° 4.768"
-data_publicacao: "2019-12-19"
+data: "2019-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.622, de 2 de janeiro de 2018, que dispõe sobre metodologia de cálculo dos encargos financeiros incidentes sobre os financiamentos de operações de crédito não rural com recursos dos Fundos Constitucionais de Financiamento do Norte, do Nordeste e do Centro-Oeste, de que trata o art. 1º-A da Lei nº 10.177, de 12 de janeiro de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4768"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-19"
 ementa: "Altera a Resolução nº 4.622, de 2 de janeiro de 2018, que dispõe sobre metodologia de cálculo dos encargos financeiros incidentes sobre os financiamentos de operações de crédito não rural com recursos dos Fundos Constitucionais de Financiamento do Norte, do Nordeste e do Centro-Oeste, de que trata o art. 1º-A da Lei nº 10.177, de 12 de janeiro de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4768"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.768
 

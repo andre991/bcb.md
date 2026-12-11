@@ -1,15 +1,20 @@
 ---
-id: "circular-3643"
+id: "bcb:circular:3643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3643"
 titulo: "Circular Nº 3.643"
-data_publicacao: "2013-03-04"
+data: "2013-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para o cálculo do montante dos ativos ponderados pelo risco na forma simplificada (RWArps), de que trata a Resolução nº 4.194, de 1º de março de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-04"
 ementa: "Estabelece os procedimentos para o cálculo do montante dos ativos ponderados pelo risco na forma simplificada (RWArps), de que trata a Resolução nº 4.194, de 1º de março de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.643
 

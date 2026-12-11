@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-607"
+id: "bcb:ato-de-diretor:607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "607"
 titulo: "Ato de Diretor N° 607"
-data_publicacao: "2016-09-15"
+data: "2016-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão dos trabalhos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-15"
 ementa: "Prorroga o prazo para conclusão dos trabalhos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 607
 

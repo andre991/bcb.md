@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4079"
+id: "bcb:resolucao:4079"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4079"
 titulo: "Resolução Nº 4.079"
-data_publicacao: "2012-05-22"
+data: "2012-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha especial de crédito para produtores rurais afetados pelas enchentes ou enxurradas na região Norte."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4079"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-22"
 ementa: "Institui linha especial de crédito para produtores rurais afetados pelas enchentes ou enxurradas na região Norte."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4079"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.079
 

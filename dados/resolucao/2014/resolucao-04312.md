@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4312"
+id: "bcb:resolucao:4312"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4312"
 titulo: "Resolução Nº 4.312"
-data_publicacao: "2014-02-20"
+data: "2014-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções ns. 4.222, de 23 de maio de 2013, e 4.284, de 5 de novembro de 2013, que dispõem sobre fundos garantidores de créditos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4312"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-20"
 ementa: "Altera as Resoluções ns. 4.222, de 23 de maio de 2013, e 4.284, de 5 de novembro de 2013, que dispõem sobre fundos garantidores de créditos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4312"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.312
 

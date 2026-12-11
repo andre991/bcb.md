@@ -1,15 +1,20 @@
 ---
-id: "circular-1525"
+id: "bcb:circular:1525"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1525"
 titulo: "Circular Nº 1.525"
-data_publicacao: "1989-08-14"
+data: "1989-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para manutenção das linhas de créditos especiais em moedas estrangeiras em favor de instituições financeiras autorizadas a operar no mercado de câmbio de exportação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1525"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-14"
 ementa: "Estabelece critérios para manutenção das linhas de créditos especiais em moedas estrangeiras em favor de instituições financeiras autorizadas a operar no mercado de câmbio de exportação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1525"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.525
 

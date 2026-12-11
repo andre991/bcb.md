@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13512"
+id: "bcb:comunicado:13512"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13512"
 titulo: "COMUNICADO N. 013512"
-data_publicacao: "2005-07-12"
+data: "2005-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a estrutura do Departamento de Supervisão Indireta e Gestão da Informação - Desig"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13512"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-12"
 ementa: "Divulga a estrutura do Departamento de Supervisão Indireta e Gestão da Informação - Desig"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13512"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013512
 

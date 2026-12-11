@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-485"
+id: "bcb:ato-do-presidente:485"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "485"
 titulo: "ATO-PRESI N. 000485"
-data_publicacao: "1996-02-13"
+data: "1996-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. ODACIR PEREIRA DA SILVA das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=485"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-13"
 ementa: "dispensar o Sr. ODACIR PEREIRA DA SILVA das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=485"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000485
 

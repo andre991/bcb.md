@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36120"
+id: "bcb:comunicado:36120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36120"
 titulo: "Comunicado N° 36.120"
-data_publicacao: "2020-08-31"
+data: "2020-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-31"
 ementa: "Divulga os componentes prefixados da Taxa de Juros dos Fundos Constitucionais (TFC)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.120
 

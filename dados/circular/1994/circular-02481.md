@@ -1,15 +1,20 @@
 ---
-id: "circular-2481"
+id: "bcb:circular:2481"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2481"
 titulo: "Circular Nº 2.481"
-data_publicacao: "1994-09-14"
+data: "1994-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Elimina a restrição a que entidades de classe representem, nas câmaras de compensação, participantes não associados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2481"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-14"
 ementa: "Elimina a restrição a que entidades de classe representem, nas câmaras de compensação, participantes não associados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2481"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.481
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42077"
+id: "bcb:comunicado:42077"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42077"
 titulo: "Comunicado N° 42.077"
-data_publicacao: "2024-09-03"
+data: "2024-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 31 de agosto e 1 e 2 de setembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42077"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-03"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 31 de agosto e 1 e 2 de setembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42077"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.077
 

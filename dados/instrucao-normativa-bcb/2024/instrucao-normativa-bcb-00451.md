@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-451"
+id: "bcb:instrucao-normativa-bcb:451"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "451"
 titulo: "Instrução Normativa BCB N° 451"
-data_publicacao: "2024-01-29"
+data: "2024-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a seleção das instituições credenciadas a operar como dealers com o Departamento de Operações do Mercado Aberto (Demab)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=451"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-29"
 ementa: "Estabelece os procedimentos para a seleção das instituições credenciadas a operar como dealers com o Departamento de Operações do Mercado Aberto (Demab)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=451"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 451
 

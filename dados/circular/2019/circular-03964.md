@@ -1,15 +1,20 @@
 ---
-id: "circular-3964"
+id: "bcb:circular:3964"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3964"
 titulo: "Circular N° 3.964"
-data_publicacao: "2019-09-25"
+data: "2019-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa eletrônica de demonstrações financeiras de publicação obrigatória para fins de constituição da Central de Demonstrações Financeiras do Sistema Financeiro Nacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3964"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-25"
 ementa: "Dispõe sobre a remessa eletrônica de demonstrações financeiras de publicação obrigatória para fins de constituição da Central de Demonstrações Financeiras do Sistema Financeiro Nacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3964"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.964
 

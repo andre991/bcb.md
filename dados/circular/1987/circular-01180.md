@@ -1,15 +1,20 @@
 ---
-id: "circular-1180"
+id: "bcb:circular:1180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1180"
 titulo: "Circular Nº 1.180"
-data_publicacao: "1987-06-10"
+data: "1987-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES DE CURSO ANORMAL - PRAZOS DE INSCRICAO EM CREDITOS EM LIQUIDACAO - PROPOE REVISAO DAS NORMAS VIGENTES PARA OPERACOES DE CURSO ANORMAL, NO QUE SE REFERE AOS PRAZOS PARA INSCRICAO EM CREDITOS EM LIQUIDACAO - ALTERACAO DO ITEM 16-7-13-5 DO MANUAL DE NORMAS E INSTRUCOES, (MNI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-10"
 ementa: "OPERACOES DE CURSO ANORMAL - PRAZOS DE INSCRICAO EM CREDITOS EM LIQUIDACAO - PROPOE REVISAO DAS NORMAS VIGENTES PARA OPERACOES DE CURSO ANORMAL, NO QUE SE REFERE AOS PRAZOS PARA INSCRICAO EM CREDITOS EM LIQUIDACAO - ALTERACAO DO ITEM 16-7-13-5 DO MANUAL DE NORMAS E INSTRUCOES, (MNI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.180
 

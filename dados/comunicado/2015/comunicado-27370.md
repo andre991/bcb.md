@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27370"
+id: "bcb:comunicado:27370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27370"
 titulo: "Comunicado Nº 27.370"
-data_publicacao: "2015-03-05"
+data: "2015-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito dos Empregados das Instituições de Ensino e Pesquisa e de Servidores Públicos Federais de Minas Gerais Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito dos Empregados das Instituições de Ensino e Pesquisa e de Servidores Públicos Federais de Minas Gerais Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.370
 

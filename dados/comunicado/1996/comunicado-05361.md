@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5361"
+id: "bcb:comunicado:5361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5361"
 titulo: "COMUNICADO N. 005361"
-data_publicacao: "1996-11-07"
+data: "1996-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria, sobre levanta- mento de indisponibilidade de bens de ex-administradores da SOFINAL - SO- CIEDADE FINANCEIRA NACIONAL S.A. CRE- DITO FINANCIAMENTO E INVESTIMENTOS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-11-07"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria, sobre levanta- mento de indisponibilidade de bens de ex-administradores da SOFINAL - SO- CIEDADE FINANCEIRA NACIONAL S.A. CRE- DITO FINANCIAMENTO E INVESTIMENTOS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005361
 

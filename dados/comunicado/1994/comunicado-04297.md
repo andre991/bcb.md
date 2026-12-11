@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4297"
+id: "bcb:comunicado:4297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4297"
 titulo: "COMUNICADO N. 004297"
-data_publicacao: "1994-11-22"
+data: "1994-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 19, 20 e 21 de novembro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-22"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 19, 20 e 21 de novembro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004297
 

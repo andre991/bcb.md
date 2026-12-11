@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2983"
+id: "bcb:comunicado:2983"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2983"
 titulo: "COMUNICADO N. 002983"
-data_publicacao: "1992-08-28"
+data: "1992-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA ACERCA DA CONSTITUICAO E LIBE- RACAO DE DEPOSITOS DOS FUNDOS DE APLI- CACAO FINANCEIRA JUNTO AO BANCO CEN- TRAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2983"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-28"
 ementa: "COMUNICA ACERCA DA CONSTITUICAO E LIBE- RACAO DE DEPOSITOS DOS FUNDOS DE APLI- CACAO FINANCEIRA JUNTO AO BANCO CEN- TRAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2983"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002983
 

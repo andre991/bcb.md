@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-273"
+id: "bcb:ato-de-diretor:273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "273"
 titulo: "ATO-DE-DIRETOR N. 000273"
-data_publicacao: "2004-04-06"
+data: "2004-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 15 (quinze) dias, o prazo para conclusão do inquérito procedido na CONAB - CONSÓRCIO NACIONAL DE BENS LTDA.- Em liquidação extrajudicial - (CNPJ 35.004.522/0001-46), com sede em FORTALEZA(CE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-06"
 ementa: "prorrogar, por 15 (quinze) dias, o prazo para conclusão do inquérito procedido na CONAB - CONSÓRCIO NACIONAL DE BENS LTDA.- Em liquidação extrajudicial - (CNPJ 35.004.522/0001-46), com sede em FORTALEZA(CE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000273
 

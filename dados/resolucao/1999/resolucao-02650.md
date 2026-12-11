@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2650"
+id: "bcb:resolucao:2650"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2650"
 titulo: "Resolução Nº 2.650"
-data_publicacao: "1999-09-22"
+data: "1999-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o limite de financiamento para beneficiários enquadrados no Grupo \"A\" do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2650"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-22"
 ementa: "Altera o limite de financiamento para beneficiários enquadrados no Grupo \"A\" do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2650"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.650
 

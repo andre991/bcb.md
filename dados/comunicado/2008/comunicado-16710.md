@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16710"
+id: "bcb:comunicado:16710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16710"
 titulo: "COMUNICADO N. 016710"
-data_publicacao: "2008-03-28"
+data: "2008-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Link S/A Corretora de Câmbio, Títulos e Valores Mobiliários"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-28"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Link S/A Corretora de Câmbio, Títulos e Valores Mobiliários"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016710
 

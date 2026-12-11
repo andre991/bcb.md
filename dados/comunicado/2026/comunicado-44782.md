@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44782"
+id: "bcb:comunicado:44782"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44782"
 titulo: "Comunicado N° 44.782"
-data_publicacao: "2026-02-27"
+data: "2026-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em março de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44782"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-27"
 ementa: "Divulga a taxa de juros \"Jm\" e o fator de ajuste \"a5\" vigentes em março de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44782"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.782
 

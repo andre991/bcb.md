@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4391"
+id: "bcb:resolucao:4391"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4391"
 titulo: "Resolução Nº 4.391"
-data_publicacao: "2014-12-19"
+data: "2014-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as condições para contratação dos financiamentos passíveis de subvenção econômica de que trata a Lei nº 12.096, de 24 de novembro de 2009, para o período de 1º de janeiro de 2015 a 31 de dezembro de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4391"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-19"
 ementa: "Estabelece as condições para contratação dos financiamentos passíveis de subvenção econômica de que trata a Lei nº 12.096, de 24 de novembro de 2009, para o período de 1º de janeiro de 2015 a 31 de dezembro de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4391"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.391
 

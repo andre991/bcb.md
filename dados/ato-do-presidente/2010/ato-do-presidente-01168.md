@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1168"
+id: "bcb:ato-do-presidente:1168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1168"
 titulo: "ATO-PRESI N. 001168"
-data_publicacao: "2010-07-15"
+data: "2010-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que a CBN ADMINISTRADORA DE CONSÓRCIOS LTDA.(CNPJ 02.661.197/0001-35), com sede em Brasília(DF),foi submetida pelo Ato Presi nº 1.147, de 7 de agosto de 2008, publicado no Diário Oficial da União de 8 de agosto de 2008;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-15"
 ementa: "I - declarar cessada a liquidação extrajudicial a que a CBN ADMINISTRADORA DE CONSÓRCIOS LTDA.(CNPJ 02.661.197/0001-35), com sede em Brasília(DF),foi submetida pelo Ato Presi nº 1.147, de 7 de agosto de 2008, publicado no Diário Oficial da União de 8 de agosto de 2008;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001168
 

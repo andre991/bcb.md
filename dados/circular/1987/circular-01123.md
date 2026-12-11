@@ -1,15 +1,20 @@
 ---
-id: "circular-1123"
+id: "bcb:circular:1123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1123"
 titulo: "Circular Nº 1.123"
-data_publicacao: "1987-02-03"
+data: "1987-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - OPERACOES DE INVESTIMENTO - PROPOE QUE EXCEPCIONALMENTE E SOMENTE DURANTE O PRIMEIRO SEMESTRE DE 1987, SEJA PERMITIDO QUE A FISCALIZACAO DOS CREDITOS DE INVESTIMENTO SEJA EFETUADA NO PRAZO DE ATE 90 DIAS APOS CADA LIBERACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-02-03"
 ementa: "CREDITO RURAL - OPERACOES DE INVESTIMENTO - PROPOE QUE EXCEPCIONALMENTE E SOMENTE DURANTE O PRIMEIRO SEMESTRE DE 1987, SEJA PERMITIDO QUE A FISCALIZACAO DOS CREDITOS DE INVESTIMENTO SEJA EFETUADA NO PRAZO DE ATE 90 DIAS APOS CADA LIBERACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.123
 

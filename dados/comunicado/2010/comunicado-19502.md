@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19502"
+id: "bcb:comunicado:19502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19502"
 titulo: "COMUNICADO N. 019502"
-data_publicacao: "2010-03-29"
+data: "2010-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco do Estado do Rio Grande do Sul S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-29"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco do Estado do Rio Grande do Sul S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019502
 

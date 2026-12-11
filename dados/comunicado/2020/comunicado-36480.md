@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36480"
+id: "bcb:comunicado:36480"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36480"
 titulo: "Comunicado N° 36.480"
-data_publicacao: "2020-12-04"
+data: "2020-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o rol de instituições participantes obrigatórias do Open Banking, bem como valores relativos ao patrimônio líquido e de seu conglomerado prudencial, conforme o caso, para fins do custeio das atividades de manutenção da estrutura inicial responsável pela governança do processo de implementação no País do Open Banking."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36480"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-04"
 ementa: "Divulga o rol de instituições participantes obrigatórias do Open Banking, bem como valores relativos ao patrimônio líquido e de seu conglomerado prudencial, conforme o caso, para fins do custeio das atividades de manutenção da estrutura inicial responsável pela governança do processo de implementação no País do Open Banking."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36480"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.480
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10997"
+id: "bcb:comunicado:10997"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10997"
 titulo: "COMUNICADO N. 010997"
-data_publicacao: "2003-05-07"
+data: "2003-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco de Desenvolvimento do Espírito Santo S.A. - Bandes"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10997"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-05-07"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco de Desenvolvimento do Espírito Santo S.A. - Bandes"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10997"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010997
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41142"
+id: "bcb:comunicado:41142"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41142"
 titulo: "Comunicado N° 41.142"
-data_publicacao: "2024-01-17"
+data: "2024-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 16 de janeiro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41142"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-17"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 16 de janeiro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41142"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.142
 

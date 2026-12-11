@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10402"
+id: "bcb:comunicado:10402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10402"
 titulo: "COMUNICADO N. 010402"
-data_publicacao: "2002-11-13"
+data: "2002-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Disponibiliza no âmbito do SISBACEN - Sis- tema de Informações Banco Central, a tran- sação PCFJ640, para a consulta de dados cadastrais de pessoas físicas e jurídicas pelas instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-13"
 ementa: "Disponibiliza no âmbito do SISBACEN - Sis- tema de Informações Banco Central, a tran- sação PCFJ640, para a consulta de dados cadastrais de pessoas físicas e jurídicas pelas instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010402
 

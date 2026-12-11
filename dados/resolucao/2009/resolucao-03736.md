@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3736"
+id: "bcb:resolucao:3736"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3736"
 titulo: "Resolução Nº 3.736"
-data_publicacao: "2009-06-17"
+data: "2009-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de prazo adicional para pagamento de prestações de operações de custeio e investimento contratadas em regiões atingidas por enchentes ou por seca e institui Linha Emergencial de Crédito para financiamento de atividades rurais atingidas por enchentes ou por seca."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3736"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-17"
 ementa: "Dispõe sobre a concessão de prazo adicional para pagamento de prestações de operações de custeio e investimento contratadas em regiões atingidas por enchentes ou por seca e institui Linha Emergencial de Crédito para financiamento de atividades rurais atingidas por enchentes ou por seca."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3736"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.736
 

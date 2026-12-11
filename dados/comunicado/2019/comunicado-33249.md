@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33249"
+id: "bcb:comunicado:33249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33249"
 titulo: "Comunicado N° 33.249"
-data_publicacao: "2019-03-11"
+data: "2019-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento da Região da Produção Sicredi."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-03-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento da Região da Produção Sicredi."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.249
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30363"
+id: "bcb:comunicado:30363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30363"
 titulo: "Comunicado N° 30.363"
-data_publicacao: "2017-01-26"
+data: "2017-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 25 de janeiro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-26"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 25 de janeiro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.363
 

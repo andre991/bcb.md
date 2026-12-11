@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5076"
+id: "bcb:resolucao-cmn:5076"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5076"
 titulo: "Resolução CMN N° 5.076"
-data_publicacao: "2023-05-18"
+data: "2023-05-18"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.557, de 23 de fevereiro de 2017, e a Resolução nº 4.606, de 19 de outubro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5076"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-18"
 ementa: "Altera a Resolução nº 4.557, de 23 de fevereiro de 2017, e a Resolução nº 4.606, de 19 de outubro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5076"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.076
 

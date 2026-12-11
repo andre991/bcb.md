@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16239"
+id: "bcb:comunicado:16239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16239"
 titulo: "COMUNICADO N. 016239"
-data_publicacao: "2007-11-06"
+data: "2007-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região do Alto Sertão Paraibano Ltda.- Unicred Alto Sertão Paraibano"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região do Alto Sertão Paraibano Ltda.- Unicred Alto Sertão Paraibano"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016239
 

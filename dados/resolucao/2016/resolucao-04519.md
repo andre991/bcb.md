@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4519"
+id: "bcb:resolucao:4519"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4519"
 titulo: "Resolução N° 4.519"
-data_publicacao: "2016-09-14"
+data: "2016-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de operações de crédito rural de custeio e investimento contratadas por produtores rurais que tiveram prejuízos em decorrência da estiagem e seca em municípios dos estados do Espírito Santo, Bahia, Piauí, Maranhão e Tocantins, e da região Centro-Oeste."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4519"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-14"
 ementa: "Autoriza a renegociação de operações de crédito rural de custeio e investimento contratadas por produtores rurais que tiveram prejuízos em decorrência da estiagem e seca em municípios dos estados do Espírito Santo, Bahia, Piauí, Maranhão e Tocantins, e da região Centro-Oeste."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4519"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.519
 

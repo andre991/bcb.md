@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2372"
+id: "bcb:carta-circular:2372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2372"
 titulo: "Carta Circular Nº 2.372"
-data_publicacao: "1993-06-16"
+data: "1993-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PRAZOS MINIMOS PARA A CONTRATACAO DE OPERACOES DE CREDITOS EXTERNOS MEDIANTE LANCAMENTO DE TITULOS NO EXTERIOR E PARA EFEITO DE REDUCAO DO IMPOSTO DE RENDA INCIDENTE SOBRE AS REMESSAS DE JUROS, COMISSOES E DESPESAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-16"
 ementa: "ESTABELECE PRAZOS MINIMOS PARA A CONTRATACAO DE OPERACOES DE CREDITOS EXTERNOS MEDIANTE LANCAMENTO DE TITULOS NO EXTERIOR E PARA EFEITO DE REDUCAO DO IMPOSTO DE RENDA INCIDENTE SOBRE AS REMESSAS DE JUROS, COMISSOES E DESPESAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.372
 

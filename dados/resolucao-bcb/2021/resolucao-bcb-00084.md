@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-84"
+id: "bcb:resolucao-bcb:84"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "84"
 titulo: "Resolução BCB N° 84"
-data_publicacao: "2021-03-31"
+data: "2021-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida os procedimentos para a remessa de informações relativas às exposições ao risco de mercado, ao risco de variação das taxas de juros em instrumentos classificados na carteira bancária (IRRBB) e às exposições referentes à apuração dos Ativos Ponderados pelo Risco (RWA) para risco de mercado, utilizados para fins de cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I, de Capital Principal e do Adicional de Capital Principal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=84"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-31"
 ementa: "Consolida os procedimentos para a remessa de informações relativas às exposições ao risco de mercado, ao risco de variação das taxas de juros em instrumentos classificados na carteira bancária (IRRBB) e às exposições referentes à apuração dos Ativos Ponderados pelo Risco (RWA) para risco de mercado, utilizados para fins de cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I, de Capital Principal e do Adicional de Capital Principal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=84"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 84
 

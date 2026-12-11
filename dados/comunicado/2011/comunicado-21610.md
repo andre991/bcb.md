@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21610"
+id: "bcb:comunicado:21610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21610"
 titulo: "COMUNICADO N. 021610"
-data_publicacao: "2011-10-24"
+data: "2011-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituição financeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-24"
 ementa: "Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituição financeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021610
 

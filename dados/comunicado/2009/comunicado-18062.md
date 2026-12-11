@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18062"
+id: "bcb:comunicado:18062"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18062"
 titulo: "COMUNICADO N. 018062"
-data_publicacao: "2009-02-12"
+data: "2009-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Nossa Caixa S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18062"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Nossa Caixa S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18062"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018062
 

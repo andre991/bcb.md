@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44390"
+id: "bcb:comunicado:44390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44390"
 titulo: "Comunicado N° 44.390"
-data_publicacao: "2025-12-16"
+data: "2025-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 13, 14 e 15 de dezembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-16"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 13, 14 e 15 de dezembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.390
 

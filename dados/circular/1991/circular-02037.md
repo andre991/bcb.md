@@ -1,15 +1,20 @@
 ---
-id: "circular-2037"
+id: "bcb:circular:2037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2037"
 titulo: "Circular Nº 2.037"
-data_publicacao: "1991-09-12"
+data: "1991-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PRAZO E CONDIÇÕES PARA A CELEBRAÇÃO E LIQUIDAÇÃO DE OPERAÇÕES DE CÂMBIO RELATIVAS A EXPORTAÇÕES FINANCIADAS COM RECURSOS PRÓPRIOS DO EXPORTADOR OU DE TERCEIROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-12"
 ementa: "ESTABELECE PRAZO E CONDIÇÕES PARA A CELEBRAÇÃO E LIQUIDAÇÃO DE OPERAÇÕES DE CÂMBIO RELATIVAS A EXPORTAÇÕES FINANCIADAS COM RECURSOS PRÓPRIOS DO EXPORTADOR OU DE TERCEIROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.037
 

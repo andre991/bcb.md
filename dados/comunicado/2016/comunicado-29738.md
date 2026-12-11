@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29738"
+id: "bcb:comunicado:29738"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29738"
 titulo: "Comunicado N° 29.738"
-data_publicacao: "2016-07-21"
+data: "2016-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Vórtx Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29738"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-21"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Vórtx Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29738"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.738
 

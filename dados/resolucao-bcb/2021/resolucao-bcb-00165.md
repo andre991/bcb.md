@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-165"
+id: "bcb:resolucao-bcb:165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "165"
 titulo: "Resolução BCB N° 165"
-data_publicacao: "2021-11-23"
+data: "2021-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Regimento Interno da Comissão de Ética do Banco Central do Brasil (CEBCB)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-23"
 ementa: "Dispõe sobre o Regimento Interno da Comissão de Ética do Banco Central do Brasil (CEBCB)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 165
 

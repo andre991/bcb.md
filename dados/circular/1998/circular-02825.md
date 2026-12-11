@@ -1,15 +1,20 @@
 ---
-id: "circular-2825"
+id: "bcb:circular:2825"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2825"
 titulo: "Circular Nº 2.825"
-data_publicacao: "1998-06-24"
+data: "1998-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece, altera e sistematiza os procedimentos cambiais relativos às exportações financiadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2825"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-24"
 ementa: "Estabelece, altera e sistematiza os procedimentos cambiais relativos às exportações financiadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2825"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.825
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1362"
+id: "bcb:circular:1362"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1362"
 titulo: "Circular Nº 1.362"
-data_publicacao: "1988-09-30"
+data: "1988-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - DEFINICAO DE CRITERIO PARA CALCULO DO LIMITE DE DIRECIONAMENTO PRECONIZADO PELA RESOLUCAO 1446, DE 05/01/88. DEVE-SE ADOTAR EXCLUSIVAMENTE O SALDO DEVEDOR DE FINANCIAMENTOS HABITACIONAIS BRUTO SEM A DEDUCAO DA CONTA RENDAS A APROPRIAR DE FINANCIAMENTOS IMOBILIARIOS OU PROVISOES DE NATUREZA RETIFICADORA DESSES FINANCIAMENTOS HABITACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1362"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-09-30"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - DEFINICAO DE CRITERIO PARA CALCULO DO LIMITE DE DIRECIONAMENTO PRECONIZADO PELA RESOLUCAO 1446, DE 05/01/88. DEVE-SE ADOTAR EXCLUSIVAMENTE O SALDO DEVEDOR DE FINANCIAMENTOS HABITACIONAIS BRUTO SEM A DEDUCAO DA CONTA RENDAS A APROPRIAR DE FINANCIAMENTOS IMOBILIARIOS OU PROVISOES DE NATUREZA RETIFICADORA DESSES FINANCIAMENTOS HABITACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1362"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.362
 

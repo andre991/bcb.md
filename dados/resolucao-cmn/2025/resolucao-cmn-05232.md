@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5232"
+id: "bcb:resolucao-cmn:5232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5232"
 titulo: "Resolução CMN N° 5.232"
-data_publicacao: "2025-07-01"
+data: "2025-07-01"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera o art. 3º da Resolução CMN nº 5.097, de 24 de agosto de 2023, que define os critérios de elegibilidade para as operações de financiamento à inovação e à digitalização com recursos do Fundo de Amparo ao Trabalhador – FAT repassados ao Banco Nacional de Desenvolvimento Econômico e Social – BNDES, mediante remuneração pela Taxa Referencial – TR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-01"
 ementa: "Altera o art. 3º da Resolução CMN nº 5.097, de 24 de agosto de 2023, que define os critérios de elegibilidade para as operações de financiamento à inovação e à digitalização com recursos do Fundo de Amparo ao Trabalhador – FAT repassados ao Banco Nacional de Desenvolvimento Econômico e Social – BNDES, mediante remuneração pela Taxa Referencial – TR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.232
 

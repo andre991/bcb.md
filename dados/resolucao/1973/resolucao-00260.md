@@ -1,15 +1,20 @@
 ---
-id: "resolucao-260"
+id: "bcb:resolucao:260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "260"
 titulo: "Resolução Nº 260"
-data_publicacao: "1973-07-19"
+data: "1973-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "ELEVA DE 10% PARA 15% O PERCENTUAL A QUE SE REFERE O ITEM I DA RESOLUCAO 69."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-07-19"
 ementa: "ELEVA DE 10% PARA 15% O PERCENTUAL A QUE SE REFERE O ITEM I DA RESOLUCAO 69."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 260
 

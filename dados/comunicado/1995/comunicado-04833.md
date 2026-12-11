@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4833"
+id: "bcb:comunicado:4833"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4833"
 titulo: "COMUNICADO N. 004833"
-data_publicacao: "1995-10-17"
+data: "1995-10-17"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4833"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-17"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4833"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004833
 

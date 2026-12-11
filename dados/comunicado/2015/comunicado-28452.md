@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28452"
+id: "bcb:comunicado:28452"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28452"
 titulo: "Comunicado N° 28.452"
-data_publicacao: "2015-09-15"
+data: "2015-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Afastamentos e Licenças sem Remuneração: Alteração Importante!"
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28452"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-15"
 ementa: "Afastamentos e Licenças sem Remuneração: Alteração Importante!"
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28452"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.452
 

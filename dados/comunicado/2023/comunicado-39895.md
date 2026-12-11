@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39895"
+id: "bcb:comunicado:39895"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39895"
 titulo: "Comunicado N° 39.895"
-data_publicacao: "2023-03-09"
+data: "2023-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de sociedade de crédito direto, conforme consta do pedido de autorização para funcionamento de 27 de setembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39895"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-09"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de sociedade de crédito direto, conforme consta do pedido de autorização para funcionamento de 27 de setembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39895"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.895
 

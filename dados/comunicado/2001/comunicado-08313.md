@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8313"
+id: "bcb:comunicado:8313"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8313"
 titulo: "COMUNICADO N. 008313"
-data_publicacao: "2001-03-28"
+data: "2001-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liqui- dacao extrajudicial da empresa Banco In- terpart S.A., a nomeacao do respectivo liquidante e a incidencia de indisponi- bilidade sobre os bens do controlador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8313"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-28"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liqui- dacao extrajudicial da empresa Banco In- terpart S.A., a nomeacao do respectivo liquidante e a incidencia de indisponi- bilidade sobre os bens do controlador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8313"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008313
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2314"
+id: "bcb:circular:2314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2314"
 titulo: "Circular Nº 2.314"
-data_publicacao: "1993-05-26"
+data: "1993-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGA O PRAZO PARA A ELIMINAÇÃO DE EXCESSOS RELATIVAMENTE AOS LIMITES DE ENDIVIDAMENTO E DE DIVERSIFICAÇÃO DE RISCO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-26"
 ementa: "PRORROGA O PRAZO PARA A ELIMINAÇÃO DE EXCESSOS RELATIVAMENTE AOS LIMITES DE ENDIVIDAMENTO E DE DIVERSIFICAÇÃO DE RISCO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.314
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3920"
+id: "bcb:comunicado:3920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3920"
 titulo: "COMUNICADO N. 003920"
-data_publicacao: "1994-05-26"
+data: "1994-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Presta esclarecimentos adicionais a Carta-Circular n. 2.459."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-26"
 ementa: "Presta esclarecimentos adicionais a Carta-Circular n. 2.459."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003920
 

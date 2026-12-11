@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6075"
+id: "bcb:comunicado:6075"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6075"
 titulo: "COMUNICADO N. 006075"
-data_publicacao: "1998-03-12"
+data: "1998-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito da CONVICTA DISTRIBUI- DORA DE TITULOS E VALORES MOBILIA- RIOS LTDA. e o levantamento da in- disponibilidade de bens dos contro- ladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6075"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-12"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito da CONVICTA DISTRIBUI- DORA DE TITULOS E VALORES MOBILIA- RIOS LTDA. e o levantamento da in- disponibilidade de bens dos contro- ladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6075"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006075
 

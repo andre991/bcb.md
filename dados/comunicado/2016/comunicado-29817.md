@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29817"
+id: "bcb:comunicado:29817"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29817"
 titulo: "Comunicado N° 29.817"
-data_publicacao: "2016-08-15"
+data: "2016-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Hyundai Capital Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29817"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Hyundai Capital Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29817"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.817
 

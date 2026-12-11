@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19744"
+id: "bcb:comunicado:19744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19744"
 titulo: "COMUNICADO N. 019744"
-data_publicacao: "2010-05-24"
+data: "2010-05-24"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-24"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019744
 

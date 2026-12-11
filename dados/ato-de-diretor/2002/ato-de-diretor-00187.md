@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-187"
+id: "bcb:ato-de-diretor:187"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "187"
 titulo: "ATO-DE-DIRETOR N. 000187"
-data_publicacao: "2002-02-07"
+data: "2002-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS EM EMPRESAS PRIVADAS DE TELECOMUNICAÇÕES - CREDITEL - Em liquidação extrajudicial - (CNPJ 27.059.344/0001-22), com sede em Vitória (ES)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=187"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-07"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusão do inquérito procedido na empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS EM EMPRESAS PRIVADAS DE TELECOMUNICAÇÕES - CREDITEL - Em liquidação extrajudicial - (CNPJ 27.059.344/0001-22), com sede em Vitória (ES)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=187"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000187
 

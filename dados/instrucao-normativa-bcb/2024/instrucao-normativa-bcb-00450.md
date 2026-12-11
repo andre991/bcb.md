@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-450"
+id: "bcb:instrucao-normativa-bcb:450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "450"
 titulo: "Instrução Normativa BCB N° 450"
-data_publicacao: "2024-01-18"
+data: "2024-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os percentuais incidentes sobre saques, depósitos e troca de numerário para remuneração da instituição Custodiante Banco do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-18"
 ementa: "Estabelece os percentuais incidentes sobre saques, depósitos e troca de numerário para remuneração da instituição Custodiante Banco do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 450
 

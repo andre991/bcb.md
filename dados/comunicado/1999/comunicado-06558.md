@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6558"
+id: "bcb:comunicado:6558"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6558"
 titulo: "COMUNICADO N. 006558"
-data_publicacao: "1999-01-11"
+data: "1999-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga edital de venda com liqui- dacao em data futura de Notas do Banco Central do Brasil - Serie Es- pecial (NBCE) da carteira desta Au- tarquia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6558"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-11"
 ementa: "Divulga edital de venda com liqui- dacao em data futura de Notas do Banco Central do Brasil - Serie Es- pecial (NBCE) da carteira desta Au- tarquia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6558"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006558
 

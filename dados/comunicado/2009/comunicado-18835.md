@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18835"
+id: "bcb:comunicado:18835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18835"
 titulo: "COMUNICADO N. 018835"
-data_publicacao: "2009-08-25"
+data: "2009-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-25"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018835
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1972"
+id: "bcb:circular:1972"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1972"
 titulo: "Circular Nº 1.972"
-data_publicacao: "1991-06-13"
+data: "1991-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA - ALTERACAO DO REGULAMENTO ANEXO A RESOLUCAO 1786, DE 01/02/91, EM FUNCAO DA REDEFINICAO DO SALDO MINIMO DIARIO DA CONTA \"RESERVAS BANCARIAS\", DETERMINADO PELA CIRCULAR 1972, DE 13/06/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1972"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-13"
 ementa: "ASSISTENCIA FINANCEIRA - ALTERACAO DO REGULAMENTO ANEXO A RESOLUCAO 1786, DE 01/02/91, EM FUNCAO DA REDEFINICAO DO SALDO MINIMO DIARIO DA CONTA \"RESERVAS BANCARIAS\", DETERMINADO PELA CIRCULAR 1972, DE 13/06/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1972"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.972
 

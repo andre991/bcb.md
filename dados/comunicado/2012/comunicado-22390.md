@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22390"
+id: "bcb:comunicado:22390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22390"
 titulo: "Comunicado Nº 22.390"
-data_publicacao: "2012-05-02"
+data: "2012-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão da Região de Guaranésia Ltda. - SICOOB RURALCREDI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão da Região de Guaranésia Ltda. - SICOOB RURALCREDI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.390
 

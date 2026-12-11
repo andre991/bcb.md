@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27105"
+id: "bcb:comunicado:27105"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27105"
 titulo: "Comunicado Nº 27.105"
-data_publicacao: "2015-01-16"
+data: "2015-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Safra S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27105"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Safra S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27105"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.105
 

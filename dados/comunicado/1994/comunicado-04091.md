@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4091"
+id: "bcb:comunicado:4091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4091"
 titulo: "COMUNICADO N. 004091"
-data_publicacao: "1994-08-08"
+data: "1994-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a constituicao/libera- cao, junto ao Banco Central, do encaixe obrigatorio sobre os recursos de depo- sitos de poupanca."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-08"
 ementa: "Esclarece sobre a constituicao/libera- cao, junto ao Banco Central, do encaixe obrigatorio sobre os recursos de depo- sitos de poupanca."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004091
 

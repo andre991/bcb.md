@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2198"
+id: "bcb:comunicado:2198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2198"
 titulo: "COMUNICADO N. 002198"
-data_publicacao: "1990-09-24"
+data: "1990-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A SUSPENSAO DO IMPEDIMENTO PA- RA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL, NA FORMA DO MCR 1-7-1-10 E MCA 1-4-12."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-24"
 ementa: "COMUNICA A SUSPENSAO DO IMPEDIMENTO PA- RA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROINDUSTRIAL, NA FORMA DO MCR 1-7-1-10 E MCA 1-4-12."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002198
 

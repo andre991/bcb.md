@@ -1,15 +1,20 @@
 ---
-id: "circular-1439"
+id: "bcb:circular:1439"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1439"
 titulo: "Circular Nº 1.439"
-data_publicacao: "1989-02-03"
+data: "1989-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Institui mapa de controle das operações de crédito e de arrendamento mercantil realizadas pelas instituições financeiras com pessoas físicas e com pessoas jurídicas de natureza privada."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1439"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-03"
 ementa: "Institui mapa de controle das operações de crédito e de arrendamento mercantil realizadas pelas instituições financeiras com pessoas físicas e com pessoas jurídicas de natureza privada."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1439"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.439
 

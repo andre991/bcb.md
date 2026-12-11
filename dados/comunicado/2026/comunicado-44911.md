@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44911"
+id: "bcb:comunicado:44911"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44911"
 titulo: "Comunicado N° 44.911"
-data_publicacao: "2026-03-18"
+data: "2026-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controlador(es) de sociedade corretora de títulos e valores mobiliários, conforme consta do pedido de autorização para funcionamento de 22 de setembro de 2025"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44911"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-18"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controlador(es) de sociedade corretora de títulos e valores mobiliários, conforme consta do pedido de autorização para funcionamento de 22 de setembro de 2025"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44911"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.911
 

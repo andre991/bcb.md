@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22050"
+id: "bcb:comunicado:22050"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22050"
 titulo: "Comunicado Nº 22.050"
-data_publicacao: "2012-02-24"
+data: "2012-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da Horizonte Administração de Consórcios S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22050"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-24"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para administrar grupos de consórcios da Horizonte Administração de Consórcios S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22050"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.050
 

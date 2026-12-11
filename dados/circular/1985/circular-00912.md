@@ -1,15 +1,20 @@
 ---
-id: "circular-912"
+id: "bcb:circular:912"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "912"
 titulo: "Circular Nº 912"
-data_publicacao: "1985-01-31"
+data: "1985-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "MEDIDAS DE APOIO AOS PRODUTORES RURAIS PREJUDICADOS PELAS ENCHENTES NO ESTADO DO ESPIRITOSANTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=912"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-01-31"
 ementa: "MEDIDAS DE APOIO AOS PRODUTORES RURAIS PREJUDICADOS PELAS ENCHENTES NO ESTADO DO ESPIRITOSANTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=912"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 912
 

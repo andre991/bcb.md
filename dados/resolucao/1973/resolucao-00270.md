@@ -1,15 +1,20 @@
 ---
-id: "resolucao-270"
+id: "bcb:resolucao:270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "270"
 titulo: "Resolução Nº 270"
-data_publicacao: "1973-10-30"
+data: "1973-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACOES A SEREM INTRODUZIDAS NOS CRITERIOS DE APLICACOES DE RESERVAS TECNICAS DAS COMPANHIAS SEGURADORAS ESTABELECIDOS PELO CONSELHO MONETARIO NACIONAL, DE MODO A LHES PRESERVAR SEGURANCA, RENTABILIDADE E LIQUIDEZ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-10-30"
 ementa: "ALTERACOES A SEREM INTRODUZIDAS NOS CRITERIOS DE APLICACOES DE RESERVAS TECNICAS DAS COMPANHIAS SEGURADORAS ESTABELECIDOS PELO CONSELHO MONETARIO NACIONAL, DE MODO A LHES PRESERVAR SEGURANCA, RENTABILIDADE E LIQUIDEZ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 270
 

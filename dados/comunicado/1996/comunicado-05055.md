@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5055"
+id: "bcb:comunicado:5055"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5055"
 titulo: "COMUNICADO N. 005055"
-data_publicacao: "1996-03-21"
+data: "1996-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica, as Instituicoes Financei- ras e Bolsas de Valores, a decreta- cao da liquidacao extrajudicial do BANCO DRACMA S.A., nomeacao do res- pectivo liquidante e incidencia de indisponibilidade sobre os bens dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5055"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-21"
 ementa: "Comunica, as Instituicoes Financei- ras e Bolsas de Valores, a decreta- cao da liquidacao extrajudicial do BANCO DRACMA S.A., nomeacao do res- pectivo liquidante e incidencia de indisponibilidade sobre os bens dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5055"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005055
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-385"
+id: "bcb:circular:385"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "385"
 titulo: "Circular Nº 385"
-data_publicacao: "1978-07-14"
+data: "1978-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESTIMOS EXTERNOS - RETENCAO DO CONTRAVALOR EM CRUZEIROS - RESOLUCAO 479, DE 20/06/78 - ALTERACAO DO PRAZO PARA LIBERACAO DOS DEPOSITOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=385"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-07-14"
 ementa: "EMPRESTIMOS EXTERNOS - RETENCAO DO CONTRAVALOR EM CRUZEIROS - RESOLUCAO 479, DE 20/06/78 - ALTERACAO DO PRAZO PARA LIBERACAO DOS DEPOSITOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=385"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 385
 

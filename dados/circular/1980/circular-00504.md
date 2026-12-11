@@ -1,15 +1,20 @@
 ---
-id: "circular-504"
+id: "bcb:circular:504"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "504"
 titulo: "Circular Nº 504"
-data_publicacao: "1980-02-15"
+data: "1980-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa a obrigatoriedade de apresentação do atestado de inexistência de fitonoses de que trata o MCR-9-2-12, para os financiamentos de custeio de entressafra de pimenta-do-reino."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=504"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-02-15"
 ementa: "Dispensa a obrigatoriedade de apresentação do atestado de inexistência de fitonoses de que trata o MCR-9-2-12, para os financiamentos de custeio de entressafra de pimenta-do-reino."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=504"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 504
 

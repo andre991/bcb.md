@@ -1,15 +1,20 @@
 ---
-id: "circular-3497"
+id: "bcb:circular:3497"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3497"
 titulo: "Circular Nº 3.497"
-data_publicacao: "2010-06-24"
+data: "2010-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a alíquota do recolhimento compulsório e do encaixe obrigatório sobre recursos a vista de que trata a Circular nº 3.274, de 10 de fevereiro de 2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3497"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-24"
 ementa: "Altera a alíquota do recolhimento compulsório e do encaixe obrigatório sobre recursos a vista de que trata a Circular nº 3.274, de 10 de fevereiro de 2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3497"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.497
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2046"
+id: "bcb:circular:2046"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2046"
 titulo: "Circular Nº 2.046"
-data_publicacao: "1991-09-25"
+data: "1991-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA AS NORMAS DO MANUAL DE CRÉDITO RURAL - MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2046"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-25"
 ementa: "ATUALIZA AS NORMAS DO MANUAL DE CRÉDITO RURAL - MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2046"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.046
 

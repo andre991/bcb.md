@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22743"
+id: "bcb:comunicado:22743"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22743"
 titulo: "Comunicado Nº 22.743"
-data_publicacao: "2012-07-19"
+data: "2012-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Central das Cooperativas de Crédito do Nordeste - Sicoob Central NE"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22743"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Central das Cooperativas de Crédito do Nordeste - Sicoob Central NE"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22743"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.743
 

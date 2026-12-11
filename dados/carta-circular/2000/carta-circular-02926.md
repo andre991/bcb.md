@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2926"
+id: "bcb:carta-circular:2926"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2926"
 titulo: "Carta Circular Nº 2.926"
-data_publicacao: "2000-07-24"
+data: "2000-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui \"fator de vencimento\" no código de barras do Bloqueto de Cobrança modelo CADOC 24044-4."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2926"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-24"
 ementa: "Inclui \"fator de vencimento\" no código de barras do Bloqueto de Cobrança modelo CADOC 24044-4."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2926"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.926
 

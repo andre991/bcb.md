@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31405"
+id: "bcb:comunicado:31405"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31405"
 titulo: "Comunicado N° 31.405"
-data_publicacao: "2017-11-28"
+data: "2017-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 4.10 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31405"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-28"
 ementa: "Comunica atualização na versão 4.10 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31405"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.405
 

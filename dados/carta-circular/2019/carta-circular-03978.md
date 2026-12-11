@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3978"
+id: "bcb:carta-circular:3978"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3978"
 titulo: "Carta Circular N° 3.978"
-data_publicacao: "2019-10-07"
+data: "2019-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Carta Circular nº 3.350 de 12 de novembro de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3978"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-07"
 ementa: "Revoga a Carta Circular nº 3.350 de 12 de novembro de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3978"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.978
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3751"
+id: "bcb:resolucao:3751"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3751"
 titulo: "Resolução Nº 3.751"
-data_publicacao: "2009-06-30"
+data: "2009-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Define procedimentos de salvaguarda às instituições financeiras à vista do disposto no art. 33 da Lei Complementar nº 101, de 4 de maio de 2000, bem como procedimentos para exigir comprovação de cumprimento dos limites e condições para a contratação de operações de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3751"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-30"
 ementa: "Define procedimentos de salvaguarda às instituições financeiras à vista do disposto no art. 33 da Lei Complementar nº 101, de 4 de maio de 2000, bem como procedimentos para exigir comprovação de cumprimento dos limites e condições para a contratação de operações de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3751"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.751
 

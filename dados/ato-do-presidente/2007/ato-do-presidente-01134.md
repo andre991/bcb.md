@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1134"
+id: "bcb:ato-do-presidente:1134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1134"
 titulo: "ATO-PRESI N. 001134"
-data_publicacao: "2007-10-11"
+data: "2007-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "I) declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 1.049, de 27.11.2003, publicado no Diário Oficial da União de 28.11.2003, a AUTO AMÉRICA ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 32.087.553/0001-10), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-11"
 ementa: "I) declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 1.049, de 27.11.2003, publicado no Diário Oficial da União de 28.11.2003, a AUTO AMÉRICA ADMINISTRADORA DE CONSÓRCIOS LTDA. (CNPJ 32.087.553/0001-10), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001134
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-889"
+id: "bcb:ato-do-presidente:889"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "889"
 titulo: "ATO-PRESI N. 000889"
-data_publicacao: "2000-03-24"
+data: "2000-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, por Ato de 24.08.89, publicado no Diario Oficial da Uniao de 28.08.89, a TEC-INVEST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. _ Em Liquidacao Extrajudicial (CNPJ n. 62.213.632/0001-90), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=889"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-24"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetida, por Ato de 24.08.89, publicado no Diario Oficial da Uniao de 28.08.89, a TEC-INVEST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. _ Em Liquidacao Extrajudicial (CNPJ n. 62.213.632/0001-90), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=889"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000889
 

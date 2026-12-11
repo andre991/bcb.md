@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3187"
+id: "bcb:resolucao:3187"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3187"
 titulo: "Resolução Nº 3.187"
-data_publicacao: "2004-03-29"
+data: "2004-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações no Regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3187"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-29"
 ementa: "Dispõe sobre alterações no Regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3187"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.187
 

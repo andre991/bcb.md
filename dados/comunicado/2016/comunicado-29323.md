@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29323"
+id: "bcb:comunicado:29323"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29323"
 titulo: "Comunicado N° 29.323"
-data_publicacao: "2016-04-06"
+data: "2016-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29323"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-06"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29323"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.323
 

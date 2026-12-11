@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-109"
+id: "bcb:ato-do-presidente:109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "109"
 titulo: "ATO-PRESI N. 000109"
-data_publicacao: "1994-11-01"
+data: "1994-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. VANDERLEI LOPES CORREA das funcoes de liquidante do BANCO HERCULES S.A. - Em Liquidacao Extrajudicial, com sede na cidade de Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-01"
 ementa: "I - dispensar o Sr. VANDERLEI LOPES CORREA das funcoes de liquidante do BANCO HERCULES S.A. - Em Liquidacao Extrajudicial, com sede na cidade de Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000109
 

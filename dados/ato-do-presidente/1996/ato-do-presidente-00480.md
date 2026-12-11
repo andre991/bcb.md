@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-480"
+id: "bcb:ato-do-presidente:480"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "480"
 titulo: "ATO-PRESI N. 000480"
-data_publicacao: "1996-02-07"
+data: "1996-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado por Ato PRESI n. 357, de 11.08.95, publicado no Diario Ofi- cial da Uniao de 15.08.95, na MERCANTIL CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 10.995.587/0001-70), com sede em Recife (PE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=480"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-07"
 ementa: "prorrogar, pelo prazo de 06 (seis) meses, o regime de intervencao, decretado por Ato PRESI n. 357, de 11.08.95, publicado no Diario Ofi- cial da Uniao de 15.08.95, na MERCANTIL CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 10.995.587/0001-70), com sede em Recife (PE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=480"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000480
 

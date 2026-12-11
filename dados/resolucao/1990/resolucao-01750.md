@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1750"
+id: "bcb:resolucao:1750"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1750"
 titulo: "Resolução Nº 1.750"
-data_publicacao: "1990-09-20"
+data: "1990-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições para o registro das letras do Banco Central do Brasil (LBC) em sistemas de custódia centralizada."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1750"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-20"
 ementa: "Altera condições para o registro das letras do Banco Central do Brasil (LBC) em sistemas de custódia centralizada."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1750"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.750
 

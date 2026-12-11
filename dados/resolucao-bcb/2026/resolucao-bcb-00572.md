@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-572"
+id: "bcb:resolucao-bcb:572"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "572"
 titulo: "Resolução BCB N° 572"
-data_publicacao: "2026-05-29"
+data: "2026-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 102, de 7 de junho de 2021, para atualizar os procedimentos relativos à apuração do montante a ser alocado em títulos públicos federais – MATPF, para incluir os instrumentos financeiros elegíveis a Capital Complementar e Nível II na definição de Patrimônio Líquido Ajustado – PLA e para disciplinar a elaboração e a remessa de informações relativas a créditos não cobertos pela garantia ordinária do Fundo Garantidor de Créditos – FGC pelos depositários centrais de ativos financeiros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=572"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-29"
 ementa: "Altera a Resolução BCB nº 102, de 7 de junho de 2021, para atualizar os procedimentos relativos à apuração do montante a ser alocado em títulos públicos federais – MATPF, para incluir os instrumentos financeiros elegíveis a Capital Complementar e Nível II na definição de Patrimônio Líquido Ajustado – PLA e para disciplinar a elaboração e a remessa de informações relativas a créditos não cobertos pela garantia ordinária do Fundo Garantidor de Créditos – FGC pelos depositários centrais de ativos financeiros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=572"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 572
 

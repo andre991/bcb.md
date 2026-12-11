@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4119"
+id: "bcb:resolucao:4119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4119"
 titulo: "Resolução Nº 4.119"
-data_publicacao: "2012-08-02"
+data: "2012-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de operações de crédito rural de custeio e investimento contratadas por suinocultores não integrados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-02"
 ementa: "Autoriza a renegociação de operações de crédito rural de custeio e investimento contratadas por suinocultores não integrados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.119
 

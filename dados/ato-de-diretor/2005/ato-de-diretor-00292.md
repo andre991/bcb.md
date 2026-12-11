@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-292"
+id: "bcb:ato-de-diretor:292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "292"
 titulo: "ATO-DE-DIRETOR N. 000292"
-data_publicacao: "2005-03-10"
+data: "2005-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na TEDESCO ADMINISTRADORA DE BENS S/C LTDA., em liquidação extrajudicial (CNPJ 54.708.375/0001-30), com sede em São Manuel (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-10"
 ementa: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na TEDESCO ADMINISTRADORA DE BENS S/C LTDA., em liquidação extrajudicial (CNPJ 54.708.375/0001-30), com sede em São Manuel (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000292
 

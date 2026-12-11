@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3181"
+id: "bcb:resolucao:3181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3181"
 titulo: "Resolução Nº 3.181"
-data_publicacao: "2004-03-29"
+data: "2004-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a alienação de títulos públicos federais classificados na categoria títulos mantidos até o vencimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-29"
 ementa: "Estabelece procedimentos para a alienação de títulos públicos federais classificados na categoria títulos mantidos até o vencimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.181
 

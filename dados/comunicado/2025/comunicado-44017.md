@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44017"
+id: "bcb:comunicado:44017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44017"
 titulo: "Comunicado N° 44.017"
-data_publicacao: "2025-10-13"
+data: "2025-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-13"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.017
 

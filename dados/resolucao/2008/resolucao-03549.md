@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3549"
+id: "bcb:resolucao:3549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3549"
 titulo: "Resolução Nº 3.549"
-data_publicacao: "2008-03-27"
+data: "2008-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a captação de depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-27"
 ementa: "Dispõe sobre a captação de depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.549
 

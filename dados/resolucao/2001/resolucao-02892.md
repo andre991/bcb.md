@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2892"
+id: "bcb:resolucao:2892"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2892"
 titulo: "Resolução Nº 2.892"
-data_publicacao: "2001-09-27"
+data: "2001-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução 2.878, de 2001, que dispõe sobre procedimentos a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil na contratação de operações e na prestação de serviços aos clientes e ao público em geral."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2892"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-27"
 ementa: "Altera a Resolução 2.878, de 2001, que dispõe sobre procedimentos a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil na contratação de operações e na prestação de serviços aos clientes e ao público em geral."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2892"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.892
 

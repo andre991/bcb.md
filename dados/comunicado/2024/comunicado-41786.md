@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41786"
+id: "bcb:comunicado:41786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41786"
 titulo: "Comunicado N° 41.786"
-data_publicacao: "2024-06-25"
+data: "2024-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a disponibilização da conta “Alocação VR Excedente - FGC” (código 36), no Sistema Especial de Liquidação e de Custódia (Selic), para fins de apuração e de registro do montante a ser alocado em títulos públicos federais (MATPF), de que trata a Resolução BCB nº 102, de 7 de junho de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-25"
 ementa: "Comunica a disponibilização da conta “Alocação VR Excedente - FGC” (código 36), no Sistema Especial de Liquidação e de Custódia (Selic), para fins de apuração e de registro do montante a ser alocado em títulos públicos federais (MATPF), de que trata a Resolução BCB nº 102, de 7 de junho de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.786
 

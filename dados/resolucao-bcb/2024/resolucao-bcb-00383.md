@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-383"
+id: "bcb:resolucao-bcb:383"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "383"
 titulo: "Resolução BCB N° 383"
-data_publicacao: "2024-05-27"
+data: "2024-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende, por noventa dias, os prazos de encaminhamento de cédulas e de moedas metálicas retidas no estado do Rio Grande do Sul para exame de legitimidade e para exame de danos produzidos por dispositivo antifurto, de que tratam a Resolução BCB nº 223, de 30 de março de 2022, e a Circular nº 3.538, de 1º de junho de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=383"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-27"
 ementa: "Suspende, por noventa dias, os prazos de encaminhamento de cédulas e de moedas metálicas retidas no estado do Rio Grande do Sul para exame de legitimidade e para exame de danos produzidos por dispositivo antifurto, de que tratam a Resolução BCB nº 223, de 30 de março de 2022, e a Circular nº 3.538, de 1º de junho de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=383"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 383
 

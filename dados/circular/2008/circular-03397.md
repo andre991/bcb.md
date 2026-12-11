@@ -1,15 +1,20 @@
 ---
-id: "circular-3397"
+id: "bcb:circular:3397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3397"
 titulo: "Circular Nº 3.397"
-data_publicacao: "2008-07-23"
+data: "2008-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre certificação de profissionais para realizar comprovação de perdas no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro) - MCR 16-4."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-23"
 ementa: "Dispõe sobre certificação de profissionais para realizar comprovação de perdas no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro) - MCR 16-4."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.397
 

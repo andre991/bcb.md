@@ -1,15 +1,20 @@
 ---
-id: "circular-1097"
+id: "bcb:circular:1097"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1097"
 titulo: "Circular Nº 1.097"
-data_publicacao: "1986-12-16"
+data: "1986-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS REGULAMENTARES SOBRE A REMUNERACAO DOS VALORES RECEBIDOS EM MOEDA AO BCB, NA FORMA DA RES CMN 1090/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1097"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-16"
 ementa: "BAIXA NORMAS REGULAMENTARES SOBRE A REMUNERACAO DOS VALORES RECEBIDOS EM MOEDA AO BCB, NA FORMA DA RES CMN 1090/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1097"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.097
 

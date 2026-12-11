@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3510"
+id: "bcb:carta-circular:3510"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3510"
 titulo: "Carta Circular Nº 3.510"
-data_publicacao: "2011-06-02"
+data: "2011-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos alternativos para comprovação de perdas, no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro), em empreendimentos agropecuários implantados em municípios de Santa Catarina, em face do evento generalizado chuva excessiva."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3510"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-02"
 ementa: "Estabelece procedimentos alternativos para comprovação de perdas, no âmbito do Programa de Garantia da Atividade Agropecuária (Proagro), em empreendimentos agropecuários implantados em municípios de Santa Catarina, em face do evento generalizado chuva excessiva."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3510"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.510
 

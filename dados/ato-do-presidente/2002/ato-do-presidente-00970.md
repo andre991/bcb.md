@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-970"
+id: "bcb:ato-do-presidente:970"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "970"
 titulo: "ATO-PRESI N. 000970"
-data_publicacao: "2002-05-16"
+data: "2002-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da BOMSENSO PROMOÇÕES PATRIMONIAIS LTDA. (CNPJ 46.012.332/0001-97), com sede em Campinas (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=970"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-16"
 ementa: "I - decretar a liquidação extrajudicial da BOMSENSO PROMOÇÕES PATRIMONIAIS LTDA. (CNPJ 46.012.332/0001-97), com sede em Campinas (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=970"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000970
 

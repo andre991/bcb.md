@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2104"
+id: "bcb:comunicado:2104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2104"
 titulo: "COMUNICADO N. 002104"
-data_publicacao: "1990-05-17"
+data: "1990-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O LANCAMENTO EM CIRCULACAO DE NOVAS CEDULAS E MOEDAS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-17"
 ementa: "COMUNICA O LANCAMENTO EM CIRCULACAO DE NOVAS CEDULAS E MOEDAS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002104
 

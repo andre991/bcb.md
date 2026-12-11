@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13307"
+id: "bcb:comunicado:13307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13307"
 titulo: "COMUNICADO N. 013307"
-data_publicacao: "2005-05-05"
+data: "2005-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na ABN AMRO Real Administradora de Consórcio de Veículos Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na ABN AMRO Real Administradora de Consórcio de Veículos Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013307
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10411"
+id: "bcb:comunicado:10411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10411"
 titulo: "COMUNICADO N. 010411"
-data_publicacao: "2002-11-14"
+data: "2002-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-14"
 ementa: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010411
 

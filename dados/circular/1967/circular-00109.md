@@ -1,15 +1,20 @@
 ---
-id: "circular-109"
+id: "bcb:circular:109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "109"
 titulo: "Circular Nº 109"
-data_publicacao: "1967-12-28"
+data: "1967-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "ARRECADACAO DE PREMIOS DE SEGURO - AJUSTES NA REGULAMENTACAO - PRESTACAO DO SERVICO DE ARRECADACAO DE PREMIOS DE SEGURO, NA FORMA DO DISPOSTO NOS DECRETOS 59195, DE 08/09/66 E 61589, DE 25/10/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-12-28"
 ementa: "ARRECADACAO DE PREMIOS DE SEGURO - AJUSTES NA REGULAMENTACAO - PRESTACAO DO SERVICO DE ARRECADACAO DE PREMIOS DE SEGURO, NA FORMA DO DISPOSTO NOS DECRETOS 59195, DE 08/09/66 E 61589, DE 25/10/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 109
 

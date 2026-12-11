@@ -1,15 +1,20 @@
 ---
-id: "circular-1440"
+id: "bcb:circular:1440"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1440"
 titulo: "Circular Nº 1.440"
-data_publicacao: "1989-02-09"
+data: "1989-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Ref.: Mercado de Câmbio de Taxas Flutuantes - Atualização n. 1"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1440"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-09"
 ementa: "Ref.: Mercado de Câmbio de Taxas Flutuantes - Atualização n. 1"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1440"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.440
 

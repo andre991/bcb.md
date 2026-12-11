@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11513"
+id: "bcb:comunicado:11513"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11513"
 titulo: "COMUNICADO N. 011513"
-data_publicacao: "2003-10-14"
+data: "2003-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Negresco S.A. - Crédito, Financiamento e Investimentos"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11513"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-10-14"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Negresco S.A. - Crédito, Financiamento e Investimentos"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11513"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011513
 

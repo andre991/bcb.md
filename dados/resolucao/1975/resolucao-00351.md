@@ -1,15 +1,20 @@
 ---
-id: "resolucao-351"
+id: "bcb:resolucao:351"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "351"
 titulo: "Resolução Nº 351"
-data_publicacao: "1975-11-17"
+data: "1975-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa o regulamento que disciplina as operações de arrendamento mercantil, define a competência e regula a atuação das sociedades autorizadas à pratica dessas operações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=351"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-11-17"
 ementa: "Baixa o regulamento que disciplina as operações de arrendamento mercantil, define a competência e regula a atuação das sociedades autorizadas à pratica dessas operações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=351"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 351
 

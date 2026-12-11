@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-672"
+id: "bcb:ato-do-presidente:672"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "672"
 titulo: "ATO-PRESI N. 000672"
-data_publicacao: "1997-05-15"
+data: "1997-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO VEGA S.A. (CGC n. 33.822.149/0001-05), com sede no Rio de Ja- neiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=672"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-15"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO VEGA S.A. (CGC n. 33.822.149/0001-05), com sede no Rio de Ja- neiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=672"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000672
 

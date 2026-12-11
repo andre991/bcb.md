@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14328"
+id: "bcb:comunicado:14328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14328"
 titulo: "COMUNICADO N. 014328"
-data_publicacao: "2006-03-28"
+data: "2006-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural dos Cafeicultores da Região de Lajinha Ltda, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-28"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural dos Cafeicultores da Região de Lajinha Ltda, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014328
 

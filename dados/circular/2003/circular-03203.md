@@ -1,15 +1,20 @@
 ---
-id: "circular-3203"
+id: "bcb:circular:3203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3203"
 titulo: "Circular Nº 3.203"
-data_publicacao: "2003-09-04"
+data: "2003-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera fatores de ponderação de risco de que trata a Tabela de Classificação dos Ativos do Regulamento Anexo IV da Resolução 2.099, de 1994, e alterações posteriores, para operações ativas vinculadas, créditos tributários e operações de crédito com o Fundo Garantidor de Créditos (FGC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-04"
 ementa: "Altera fatores de ponderação de risco de que trata a Tabela de Classificação dos Ativos do Regulamento Anexo IV da Resolução 2.099, de 1994, e alterações posteriores, para operações ativas vinculadas, créditos tributários e operações de crédito com o Fundo Garantidor de Créditos (FGC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.203
 

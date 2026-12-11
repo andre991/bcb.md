@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2705"
+id: "bcb:carta-circular:2705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2705"
 titulo: "Carta Circular Nº 2.705"
-data_publicacao: "1996-12-05"
+data: "1996-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtitulos no COSIF e estabelece os procedimentos relativos a posicao especial de cambio FINAMEX."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-05"
 ementa: "Cria subtitulos no COSIF e estabelece os procedimentos relativos a posicao especial de cambio FINAMEX."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.705
 

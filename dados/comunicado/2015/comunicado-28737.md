@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28737"
+id: "bcb:comunicado:28737"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28737"
 titulo: "Comunicado N° 28.737"
-data_publicacao: "2015-11-16"
+data: "2015-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/12/2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28737"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-16"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/12/2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28737"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.737
 

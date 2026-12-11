@@ -1,15 +1,20 @@
 ---
-id: "circular-2024"
+id: "bcb:circular:2024"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2024"
 titulo: "Circular Nº 2.024"
-data_publicacao: "1991-08-22"
+data: "1991-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações ao Banco Central do Brasil - fundos de investimento - informativo diário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2024"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-22"
 ementa: "Dispõe sobre a remessa de informações ao Banco Central do Brasil - fundos de investimento - informativo diário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2024"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.024
 

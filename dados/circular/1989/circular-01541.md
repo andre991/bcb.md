@@ -1,15 +1,20 @@
 ---
-id: "circular-1541"
+id: "bcb:circular:1541"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1541"
 titulo: "Circular Nº 1.541"
-data_publicacao: "1989-10-06"
+data: "1989-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a Resolução nº 1.646/1989, dispondo sobre depósitos em moeda estrangeira, junto a bancos autorizados a operar em câmbio, objeto de financiamento a importação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1541"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-06"
 ementa: "Regulamenta a Resolução nº 1.646/1989, dispondo sobre depósitos em moeda estrangeira, junto a bancos autorizados a operar em câmbio, objeto de financiamento a importação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1541"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.541
 

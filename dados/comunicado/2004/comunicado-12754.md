@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12754"
+id: "bcb:comunicado:12754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12754"
 titulo: "COMUNICADO N. 012754"
-data_publicacao: "2004-12-14"
+data: "2004-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 11, 12 e 13 de dezembro de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-14"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 11, 12 e 13 de dezembro de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012754
 

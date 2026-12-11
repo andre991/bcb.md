@@ -1,15 +1,20 @@
 ---
-id: "circular-3387"
+id: "bcb:circular:3387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3387"
 titulo: "Circular Nº 3.387"
-data_publicacao: "2008-06-03"
+data: "2008-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos aplicáveis às administradoras de consórcio no reconhecimento, mensuração e divulgação de perdas em relação ao valor recuperável de ativos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-03"
 ementa: "Dispõe sobre procedimentos aplicáveis às administradoras de consórcio no reconhecimento, mensuração e divulgação de perdas em relação ao valor recuperável de ativos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.387
 

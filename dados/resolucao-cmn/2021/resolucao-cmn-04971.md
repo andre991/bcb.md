@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4971"
+id: "bcb:resolucao-cmn:4971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4971"
 titulo: "Resolução CMN N° 4.971"
-data_publicacao: "2021-12-16"
+data: "2021-12-16"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece as condições para realização dos leilões e os mecanismos de controle e de aferição de resultados de que tratam a Lei nº 14.042, de 19 de agosto de 2020, e a Lei nº 14.043, de 19 de agosto de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-16"
 ementa: "Estabelece as condições para realização dos leilões e os mecanismos de controle e de aferição de resultados de que tratam a Lei nº 14.042, de 19 de agosto de 2020, e a Lei nº 14.043, de 19 de agosto de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.971
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5570"
+id: "bcb:comunicado:5570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5570"
 titulo: "COMUNICADO N. 005570"
-data_publicacao: "1997-03-21"
+data: "1997-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 20 de marco de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-21"
 ementa: "Divulga a Taxa Referencial-TR e a Taxa Basica Financeira-TBF relativas ao dia 20 de marco de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005570
 

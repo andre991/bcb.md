@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3352"
+id: "bcb:resolucao:3352"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3352"
 titulo: "Resolução Nº 3.352"
-data_publicacao: "2006-02-24"
+data: "2006-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Programa de Integração Lavoura/Pecuária (Prolapec)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3352"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-24"
 ementa: "Institui o Programa de Integração Lavoura/Pecuária (Prolapec)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3352"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.352
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22835"
+id: "bcb:comunicado:22835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22835"
 titulo: "Comunicado Nº 22.835"
-data_publicacao: "2012-08-14"
+data: "2012-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo(GAFI/FATF) e presta esclarecimentos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-14"
 ementa: "Divulga comunicado do Grupo de Ação Financeira contra a Lavagem de Dinheiro e o Financiamento do Terrorismo(GAFI/FATF) e presta esclarecimentos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.835
 

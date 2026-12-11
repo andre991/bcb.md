@@ -1,15 +1,20 @@
 ---
-id: "circular-1755"
+id: "bcb:circular:1755"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1755"
 titulo: "Circular Nº 1.755"
-data_publicacao: "1990-06-08"
+data: "1990-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE O RECOLHIMENTO DE PARTE DO ACRÉSCIMO DA EXIGIBILIDADE DO CRÉDITO RURAL E DOS RETORNOS DAS APLICAÇÕES EFETUADAS PELAS INSTITUIÇÕES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1755"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-08"
 ementa: "DISPÕE SOBRE O RECOLHIMENTO DE PARTE DO ACRÉSCIMO DA EXIGIBILIDADE DO CRÉDITO RURAL E DOS RETORNOS DAS APLICAÇÕES EFETUADAS PELAS INSTITUIÇÕES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1755"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.755
 

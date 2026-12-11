@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4436"
+id: "bcb:resolucao:4436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4436"
 titulo: "Resolução N° 4.436"
-data_publicacao: "2015-09-24"
+data: "2015-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.298, de 30 de dezembro de 2013, que autoriza a concessão de rebate para a liquidação e a renegociação das operações contratadas ao amparo das linhas de crédito para os Grupos \"A\" e \"A/C\" do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-24"
 ementa: "Altera a Resolução nº 4.298, de 30 de dezembro de 2013, que autoriza a concessão de rebate para a liquidação e a renegociação das operações contratadas ao amparo das linhas de crédito para os Grupos \"A\" e \"A/C\" do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.436
 

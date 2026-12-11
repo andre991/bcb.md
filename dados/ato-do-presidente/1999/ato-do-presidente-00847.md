@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-847"
+id: "bcb:ato-do-presidente:847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "847"
 titulo: "ATO-PRESI N. 000847"
-data_publicacao: "1999-03-23"
+data: "1999-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "I _ decretar a liquidacao extrajudicial do CONSORCIO \"M\" LTDA. (CGC n. 42.513.101/0001-06), com sede em Barueri (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-23"
 ementa: "I _ decretar a liquidacao extrajudicial do CONSORCIO \"M\" LTDA. (CGC n. 42.513.101/0001-06), com sede em Barueri (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000847
 

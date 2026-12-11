@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-461"
+id: "bcb:ato-de-diretor:461"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "461"
 titulo: "Ato-de-Diretor Nº 461"
-data_publicacao: "2012-08-16"
+data: "2012-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=461"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-16"
 ementa: "Dispensa e nomeia liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=461"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato-de-Diretor Nº 461
 

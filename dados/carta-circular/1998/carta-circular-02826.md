@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2826"
+id: "bcb:carta-circular:2826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2826"
 titulo: "Carta Circular Nº 2.826"
-data_publicacao: "1998-12-04"
+data: "1998-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de operacoes e situacoes que podem configurar indicio de ocorrencia dos crimes previstos na Lei n. 9.613, de 03.03.98, e estabelece procedimentos para sua comunicacao ao Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-04"
 ementa: "Divulga relacao de operacoes e situacoes que podem configurar indicio de ocorrencia dos crimes previstos na Lei n. 9.613, de 03.03.98, e estabelece procedimentos para sua comunicacao ao Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.826
 

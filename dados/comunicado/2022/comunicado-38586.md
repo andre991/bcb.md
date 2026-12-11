@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38586"
+id: "bcb:comunicado:38586"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38586"
 titulo: "Comunicado N° 38.586"
-data_publicacao: "2022-04-28"
+data: "2022-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de prévia da versão 2.0.0 RC da especificação dos Canais de Atendimento dos Dados Abertos do Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38586"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-28"
 ementa: "Comunica a publicação de prévia da versão 2.0.0 RC da especificação dos Canais de Atendimento dos Dados Abertos do Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38586"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.586
 

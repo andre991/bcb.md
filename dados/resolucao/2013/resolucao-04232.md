@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4232"
+id: "bcb:resolucao:4232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4232"
 titulo: "Resolução Nº 4.232"
-data_publicacao: "2013-06-18"
+data: "2013-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Institui, no âmbito do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), o Programa de Apoio à Renovação e Implantação de Novos Canaviais (ProRenova-Industrial) destinado aos produtores de açúcar e etanol."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-18"
 ementa: "Institui, no âmbito do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), o Programa de Apoio à Renovação e Implantação de Novos Canaviais (ProRenova-Industrial) destinado aos produtores de açúcar e etanol."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.232
 

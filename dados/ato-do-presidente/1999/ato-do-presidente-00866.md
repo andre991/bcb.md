@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-866"
+id: "bcb:ato-do-presidente:866"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "866"
 titulo: "ATO-PRESI N. 000866"
-data_publicacao: "1999-07-06"
+data: "1999-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "I _ declarar retomada a liquidacao extrajudicial da GAVE CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 55.547.061/0001-65), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=866"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-06"
 ementa: "I _ declarar retomada a liquidacao extrajudicial da GAVE CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 55.547.061/0001-65), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=866"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000866
 

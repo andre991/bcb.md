@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14101"
+id: "bcb:comunicado:14101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14101"
 titulo: "COMUNICADO N. 014101"
-data_publicacao: "2006-01-24"
+data: "2006-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção no HSBC Bank Brasil S.A. - Banco Múltiplo"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-01-24"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção no HSBC Bank Brasil S.A. - Banco Múltiplo"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014101
 

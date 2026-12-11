@@ -1,15 +1,20 @@
 ---
-id: "circular-418"
+id: "bcb:circular:418"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "418"
 titulo: "Circular Nº 418"
-data_publicacao: "1979-01-25"
+data: "1979-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições do MNI, que tratam de fundos fiscais de investimento - investidores institucionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=418"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-01-25"
 ementa: "Altera disposições do MNI, que tratam de fundos fiscais de investimento - investidores institucionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=418"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 418
 

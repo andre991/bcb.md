@@ -1,15 +1,20 @@
 ---
-id: "circular-1454"
+id: "bcb:circular:1454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1454"
 titulo: "Circular Nº 1.454"
-data_publicacao: "1989-03-02"
+data: "1989-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que, em decorrêcia da extinção da OTN, as aplicações financeiras, objeto de direcionamento dos financiamentos habitacionais, devem ser efetuadas em LFT."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-03-02"
 ementa: "Dispõe que, em decorrêcia da extinção da OTN, as aplicações financeiras, objeto de direcionamento dos financiamentos habitacionais, devem ser efetuadas em LFT."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.454
 

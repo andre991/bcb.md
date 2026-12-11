@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19610"
+id: "bcb:comunicado:19610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19610"
 titulo: "COMUNICADO N. 019610"
-data_publicacao: "2010-04-20"
+data: "2010-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão União do Centro Oeste de Minas Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão União do Centro Oeste de Minas Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019610
 

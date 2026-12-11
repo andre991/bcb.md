@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15323"
+id: "bcb:comunicado:15323"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15323"
 titulo: "COMUNICADO N. 015323"
-data_publicacao: "2007-02-09"
+data: "2007-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial das empresas Caravello S.A. - Distribuidora de Títulos e Valores Mobiliários e Caravello S.A. - Corretora de Câmbio, a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e/ou ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15323"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-09"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da liquidação extrajudicial das empresas Caravello S.A. - Distribuidora de Títulos e Valores Mobiliários e Caravello S.A. - Corretora de Câmbio, a nomeação do respectivo liquidante e a incidência de indisponibilidade sobre os bens dos controladores e/ou ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15323"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015323
 

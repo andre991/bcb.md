@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2528"
+id: "bcb:carta-circular:2528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2528"
 titulo: "Carta Circular Nº 2.528"
-data_publicacao: "1995-01-12"
+data: "1995-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o demonstrativo de acompanhamento das operacoes de credito rural formalizadas com recursos proprios das cooperativas de credito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-12"
 ementa: "Altera o demonstrativo de acompanhamento das operacoes de credito rural formalizadas com recursos proprios das cooperativas de credito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.528
 

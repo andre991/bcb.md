@@ -1,15 +1,20 @@
 ---
-id: "circular-2815"
+id: "bcb:circular:2815"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2815"
 titulo: "Circular Nº 2.815"
-data_publicacao: "1998-04-01"
+data: "1998-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para a utilização da faculdade de aplicação de recursos resgatados de fundos de investimento financeiro em fundos de renda fixa capital estrangeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2815"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-01"
 ementa: "Prorroga o prazo para a utilização da faculdade de aplicação de recursos resgatados de fundos de investimento financeiro em fundos de renda fixa capital estrangeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2815"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.815
 

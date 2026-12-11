@@ -1,15 +1,20 @@
 ---
-id: "circular-2287"
+id: "bcb:circular:2287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2287"
 titulo: "Circular Nº 2.287"
-data_publicacao: "1993-03-10"
+data: "1993-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A REMESSA DE INFORMAÇÕES AO BANCO CENTRAL DO BRASIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-10"
 ementa: "DISPÕE SOBRE A REMESSA DE INFORMAÇÕES AO BANCO CENTRAL DO BRASIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.287
 

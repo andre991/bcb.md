@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19554"
+id: "bcb:comunicado:19554"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19554"
 titulo: "COMUNICADO N. 019554"
-data_publicacao: "2010-04-08"
+data: "2010-04-08"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19554"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-08"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19554"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019554
 

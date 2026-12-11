@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10379"
+id: "bcb:comunicado:10379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10379"
 titulo: "COMUNICADO N. 010379"
-data_publicacao: "2002-11-06"
+data: "2002-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga os prazos previstos no Comunicado 10.325, de 25 de outubro de 2002, que trata dos procedimentos para informação de créditos passíveis de renegociação referentes a exportações brasileiras para a República Argentina."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-06"
 ementa: "Prorroga os prazos previstos no Comunicado 10.325, de 25 de outubro de 2002, que trata dos procedimentos para informação de créditos passíveis de renegociação referentes a exportações brasileiras para a República Argentina."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010379
 

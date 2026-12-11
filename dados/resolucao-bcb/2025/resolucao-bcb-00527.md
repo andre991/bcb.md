@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-527"
+id: "bcb:resolucao-bcb:527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "527"
 titulo: "Resolução BCB N° 527"
-data_publicacao: "2025-12-03"
+data: "2025-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa, ao Banco Central do Brasil, de informações quantitativas referentes ao Processo Interno de Avaliação da Adequação de Capital – Icaap, ao Processo Interno Simplificado de Avaliação da Adequação de Capital – IcaapSimp e aos testes de estresse com cenários fornecidos pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-03"
 ementa: "Dispõe sobre a remessa, ao Banco Central do Brasil, de informações quantitativas referentes ao Processo Interno de Avaliação da Adequação de Capital – Icaap, ao Processo Interno Simplificado de Avaliação da Adequação de Capital – IcaapSimp e aos testes de estresse com cenários fornecidos pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 527
 

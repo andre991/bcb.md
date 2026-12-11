@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11136"
+id: "bcb:comunicado:11136"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11136"
 titulo: "COMUNICADO N. 011136"
-data_publicacao: "2003-06-13"
+data: "2003-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração da relação de mensagens associadas às grades de horários do Sistema de Pagamentos Brasileiro - SPB."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11136"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-13"
 ementa: "Comunica alteração da relação de mensagens associadas às grades de horários do Sistema de Pagamentos Brasileiro - SPB."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11136"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011136
 

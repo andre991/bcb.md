@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42674"
+id: "bcb:comunicado:42674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42674"
 titulo: "Comunicado N° 42.674"
-data_publicacao: "2025-01-08"
+data: "2025-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Corretora de Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-08"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Corretora de Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.674
 

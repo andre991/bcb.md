@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45710"
+id: "bcb:comunicado:45710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45710"
 titulo: "Comunicado N° 45.710"
-data_publicacao: "2026-08-07"
+data: "2026-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-07"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.710
 

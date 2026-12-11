@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-871"
+id: "bcb:ato-do-presidente:871"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "871"
 titulo: "ATO-PRESI N. 000871"
-data_publicacao: "1999-10-15"
+data: "1999-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da ASSAHI SERVICOS S/C LTDA. (CNPJ n. 24.132.722/0001-68), com sede em Recife (PE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=871"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-15"
 ementa: "I - decretar a liquidacao extrajudicial da ASSAHI SERVICOS S/C LTDA. (CNPJ n. 24.132.722/0001-68), com sede em Recife (PE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=871"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000871
 

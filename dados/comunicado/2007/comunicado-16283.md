@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16283"
+id: "bcb:comunicado:16283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16283"
 titulo: "COMUNICADO N. 016283"
-data_publicacao: "2007-11-20"
+data: "2007-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Crefisa S/A Crédito, Financiamento e Investimentos"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Crefisa S/A Crédito, Financiamento e Investimentos"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016283
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-636"
+id: "bcb:circular:636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "636"
 titulo: "Circular Nº 636"
-data_publicacao: "1981-05-28"
+data: "1981-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "ASSISTENCIA FINANCEIRA ESPECIAL AOS AGROPECUARISTAS PREJUDICADOS POR ESTIAGENS NA REGIAO NORDESTE -EXTENSAO DA MEDIDA A MUNICIPIOS DOS ESTADOS - PRORROGACAO DO PRAZO PARA 30/06/81 DA QUITACAO DOS JUROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-05-28"
 ementa: "ASSISTENCIA FINANCEIRA ESPECIAL AOS AGROPECUARISTAS PREJUDICADOS POR ESTIAGENS NA REGIAO NORDESTE -EXTENSAO DA MEDIDA A MUNICIPIOS DOS ESTADOS - PRORROGACAO DO PRAZO PARA 30/06/81 DA QUITACAO DOS JUROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 636
 

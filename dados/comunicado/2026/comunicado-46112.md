@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46112"
+id: "bcb:comunicado:46112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46112"
 titulo: "Comunicado N° 46.112"
-data_publicacao: "2026-10-13"
+data: "2026-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cancelamento de Leilão de Swap Cambial Tradicional"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-13"
 ementa: "Cancelamento de Leilão de Swap Cambial Tradicional"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.112
 

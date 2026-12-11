@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1118"
+id: "bcb:resolucao:1118"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1118"
 titulo: "Resolução Nº 1.118"
-data_publicacao: "1986-04-04"
+data: "1986-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DA RESOLUCAO 1022, DE 05/06/85 - FLEXIBILIDADE NA ADMINISTRACAO DE FUNDO DE ACOES E DE FUNDO MUTUO DE INVESTIMENTO, SOB A FORMA DE CONDOMINIO ABERTO - REDUCAO DO LIMITE TOTAL DE APLICACAO COMPULSORIA EM ACOES DE 70% PARA 50% E DO LIMITE DE POSICOES DIARIAS EM ACOES DE 35% PARA 20%."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1118"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-04-04"
 ementa: "ALTERACAO DA RESOLUCAO 1022, DE 05/06/85 - FLEXIBILIDADE NA ADMINISTRACAO DE FUNDO DE ACOES E DE FUNDO MUTUO DE INVESTIMENTO, SOB A FORMA DE CONDOMINIO ABERTO - REDUCAO DO LIMITE TOTAL DE APLICACAO COMPULSORIA EM ACOES DE 70% PARA 50% E DO LIMITE DE POSICOES DIARIAS EM ACOES DE 35% PARA 20%."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1118"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.118
 

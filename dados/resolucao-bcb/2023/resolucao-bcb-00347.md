@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-347"
+id: "bcb:resolucao-bcb:347"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "347"
 titulo: "Resolução BCB N° 347"
-data_publicacao: "2023-10-17"
+data: "2023-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Política de Auditoria Interna do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=347"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-17"
 ementa: "Divulga a Política de Auditoria Interna do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=347"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 347
 

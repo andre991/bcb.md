@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37051"
+id: "bcb:comunicado:37051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37051"
 titulo: "Comunicado N° 37.051"
-data_publicacao: "2021-04-23"
+data: "2021-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 21 e 22 de abril de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-23"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 21 e 22 de abril de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.051
 

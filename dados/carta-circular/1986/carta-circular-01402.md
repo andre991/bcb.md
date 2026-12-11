@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1402"
+id: "bcb:carta-circular:1402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1402"
 titulo: "Carta Circular Nº 1.402"
-data_publicacao: "1986-04-30"
+data: "1986-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA O MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-04-30"
 ementa: "ATUALIZA O MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.402
 

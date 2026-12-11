@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5523"
+id: "bcb:comunicado:5523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5523"
 titulo: "COMUNICADO N. 005523"
-data_publicacao: "1997-02-21"
+data: "1997-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da VITORIA DTVM S.A., a nomeacao do respectivo liquidante e a incidencia de indis- ponibilidade sobre os bens dos con- troladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-21"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial da VITORIA DTVM S.A., a nomeacao do respectivo liquidante e a incidencia de indis- ponibilidade sobre os bens dos con- troladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005523
 

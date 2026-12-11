@@ -1,15 +1,20 @@
 ---
-id: "circular-2156"
+id: "bcb:circular:2156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2156"
 titulo: "Circular Nº 2.156"
-data_publicacao: "1992-04-08"
+data: "1992-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA PARÂMETROS DE CLASSIFICAÇÃO DE PRODUTORES PARA EFEITOS DO CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-08"
 ementa: "ATUALIZA PARÂMETROS DE CLASSIFICAÇÃO DE PRODUTORES PARA EFEITOS DO CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.156
 

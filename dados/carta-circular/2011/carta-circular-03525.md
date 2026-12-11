@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3525"
+id: "bcb:carta-circular:3525"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3525"
 titulo: "Carta Circular Nº 3.525"
-data_publicacao: "2011-12-09"
+data: "2011-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre procedimentos para execução da rotina de otimização de liquidação no Sistema de Transferência de Reservas (STR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3525"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-09"
 ementa: "Esclarece sobre procedimentos para execução da rotina de otimização de liquidação no Sistema de Transferência de Reservas (STR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3525"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.525
 

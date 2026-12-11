@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-596"
+id: "bcb:resolucao-bcb:596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "596"
 titulo: "Resolução BCB N° 596"
-data_publicacao: "2026-09-30"
+data: "2026-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 443, de 12 de dezembro de 2024, que disciplina o arranjo de pagamento do boleto, para dispor sobre a vedação de processar, liquidar ou viabilizar transações destinadas a loterias de aposta de quota fixa estabelecida pelo art. 14 da Medida Provisória nº 1.394, de 25 de setembro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-30"
 ementa: "Altera a Resolução BCB nº 443, de 12 de dezembro de 2024, que disciplina o arranjo de pagamento do boleto, para dispor sobre a vedação de processar, liquidar ou viabilizar transações destinadas a loterias de aposta de quota fixa estabelecida pelo art. 14 da Medida Provisória nº 1.394, de 25 de setembro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 596
 

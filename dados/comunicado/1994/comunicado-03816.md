@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3816"
+id: "bcb:comunicado:3816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3816"
 titulo: "COMUNICADO N. 003816"
-data_publicacao: "1994-04-06"
+data: "1994-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 31 DE MARCO, 1., 02, 03 E 04 DE ABRIL DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-06"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELA- TIVAS AOS DIAS 31 DE MARCO, 1., 02, 03 E 04 DE ABRIL DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003816
 

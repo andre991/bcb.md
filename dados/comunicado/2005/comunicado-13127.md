@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13127"
+id: "bcb:comunicado:13127"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13127"
 titulo: "COMUNICADO N. 013127"
-data_publicacao: "2005-03-17"
+data: "2005-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Rabobank Internacional Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13127"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-17"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Rabobank Internacional Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13127"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013127
 

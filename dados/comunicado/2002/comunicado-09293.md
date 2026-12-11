@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9293"
+id: "bcb:comunicado:9293"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9293"
 titulo: "COMUNICADO N. 009293"
-data_publicacao: "2002-03-01"
+data: "2002-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica redefinição nas áreas de jurisdição do Banco Central do Brasil - Processos e Cadastro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9293"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-01"
 ementa: "Comunica redefinição nas áreas de jurisdição do Banco Central do Brasil - Processos e Cadastro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9293"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009293
 

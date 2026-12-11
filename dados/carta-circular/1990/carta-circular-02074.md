@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2074"
+id: "bcb:carta-circular:2074"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2074"
 titulo: "Carta Circular Nº 2.074"
-data_publicacao: "1990-04-25"
+data: "1990-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Credenciamento de instituição financeira para operar com a Mesa de Câmbio do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2074"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-25"
 ementa: "Credenciamento de instituição financeira para operar com a Mesa de Câmbio do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2074"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.074
 

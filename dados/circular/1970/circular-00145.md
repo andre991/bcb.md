@@ -1,15 +1,20 @@
 ---
-id: "circular-145"
+id: "bcb:circular:145"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "145"
 titulo: "Circular Nº 145"
-data_publicacao: "1970-09-25"
+data: "1970-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMATICA PARA ENCAMINHAMENTO DE LETRAS DO TESOURO NACIONAL (LTN) PELOS ESTABELECIMENTOS BANCARIOS, AOS SERVICOS DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS, BEM COMO PARA OPERACOES DE COMPRA E VENDA DAS LTNS - RESOLUCAO 150, DE 22/07/70."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=145"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-09-25"
 ementa: "SISTEMATICA PARA ENCAMINHAMENTO DE LETRAS DO TESOURO NACIONAL (LTN) PELOS ESTABELECIMENTOS BANCARIOS, AOS SERVICOS DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS, BEM COMO PARA OPERACOES DE COMPRA E VENDA DAS LTNS - RESOLUCAO 150, DE 22/07/70."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=145"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 145
 

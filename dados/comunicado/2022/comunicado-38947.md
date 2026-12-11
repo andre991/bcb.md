@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38947"
+id: "bcb:comunicado:38947"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38947"
 titulo: "Comunicado N° 38.947"
-data_publicacao: "2022-08-01"
+data: "2022-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38947"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-08-01"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38947"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.947
 

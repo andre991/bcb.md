@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-115"
+id: "bcb:ato-do-presidente:115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "115"
 titulo: "ATO-PRESI N. 000115"
-data_publicacao: "1994-11-08"
+data: "1994-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da CONABEN ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CGC 57.812.760/0001-10), com sede em Itu (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-08"
 ementa: "I - decretar a liquidacao extrajudicial da CONABEN ADMINISTRADORA DE CONSORCIOS S/C LTDA. (CGC 57.812.760/0001-10), com sede em Itu (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000115
 

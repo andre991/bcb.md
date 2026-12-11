@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36412"
+id: "bcb:comunicado:36412"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36412"
 titulo: "Comunicado N° 36.412"
-data_publicacao: "2020-11-19"
+data: "2020-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36412"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-19"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36412"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.412
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3610"
+id: "bcb:circular:3610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3610"
 titulo: "Circular Nº 3.610"
-data_publicacao: "2012-09-26"
+data: "2012-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic), aprovado pela Circular nº 3.587, de 26 de março de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-26"
 ementa: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic), aprovado pela Circular nº 3.587, de 26 de março de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.610
 

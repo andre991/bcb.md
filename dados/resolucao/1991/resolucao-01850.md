@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1850"
+id: "bcb:resolucao:1850"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1850"
 titulo: "Resolução Nº 1.850"
-data_publicacao: "1991-07-31"
+data: "1991-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA DISPOSIÇÕES DA RESOLUÇÃO Nº 1.810, DE 27.03.91, PERMITE ÀS SOCIEDADES DE PARTICIPAÇÃO TOMAR PARTE NO PROCESSO DE DESESTATIZAÇÃO E ESTABELECE AS CONDIÇÕES PARA REGISTRO DOS INVESTIMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1850"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-31"
 ementa: "ALTERA DISPOSIÇÕES DA RESOLUÇÃO Nº 1.810, DE 27.03.91, PERMITE ÀS SOCIEDADES DE PARTICIPAÇÃO TOMAR PARTE NO PROCESSO DE DESESTATIZAÇÃO E ESTABELECE AS CONDIÇÕES PARA REGISTRO DOS INVESTIMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1850"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.850
 

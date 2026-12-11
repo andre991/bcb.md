@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25962"
+id: "bcb:comunicado:25962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25962"
 titulo: "Comunicado Nº 25.962"
-data_publicacao: "2014-06-05"
+data: "2014-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários a decretação da liquidação extrajudicial da Vila Velha Administradora de Consórcios Ltda., a nomeação do respectivo liquidante e a indisponibilidade dos bens do controlador e ex-administrador"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-05"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários a decretação da liquidação extrajudicial da Vila Velha Administradora de Consórcios Ltda., a nomeação do respectivo liquidante e a indisponibilidade dos bens do controlador e ex-administrador"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.962
 

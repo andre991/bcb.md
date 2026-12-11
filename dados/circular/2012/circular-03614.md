@@ -1,15 +1,20 @@
 ---
-id: "circular-3614"
+id: "bcb:circular:3614"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3614"
 titulo: "Circular Nº 3.614"
-data_publicacao: "2012-11-14"
+data: "2012-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as condições de emissão de Letra de Crédito Imobiliário (LCI) e autoriza sua emissão por banco de investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3614"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-14"
 ementa: "Dispõe sobre as condições de emissão de Letra de Crédito Imobiliário (LCI) e autoriza sua emissão por banco de investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3614"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.614
 

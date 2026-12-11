@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3928"
+id: "bcb:resolucao:3928"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3928"
 titulo: "Resolução Nº 3.928"
-data_publicacao: "2010-11-25"
+data: "2010-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições do Manual de Crédito Rural (MCR) afetas ao Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3928"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-25"
 ementa: "Altera disposições do Manual de Crédito Rural (MCR) afetas ao Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3928"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.928
 

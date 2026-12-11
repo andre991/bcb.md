@@ -1,15 +1,20 @@
 ---
-id: "resolucao-649"
+id: "bcb:resolucao:649"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "649"
 titulo: "Resolução Nº 649"
-data_publicacao: "1980-10-22"
+data: "1980-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES A PRECOS FIXOS - ALTERACAO NA REGULAMENTACAO VIGENTE ALTERACAO DO ITEM V, DA RESOLUCAO 565, DE 20/09/79 - FIXACAO DO LIMITE OPERACIONAL PARA AMPARO DE OPERACOES A PRECOS FIXOS PACTUADAS COM ENTIDADES NAO FINANCEIRAS OU COM PESSOAS JURIDICAS, COM BASE EM ORTN E TITULOS DE RESPONSABILIDADE DOS ESTADOS E MUNICIPIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=649"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-10-22"
 ementa: "OPERACOES A PRECOS FIXOS - ALTERACAO NA REGULAMENTACAO VIGENTE ALTERACAO DO ITEM V, DA RESOLUCAO 565, DE 20/09/79 - FIXACAO DO LIMITE OPERACIONAL PARA AMPARO DE OPERACOES A PRECOS FIXOS PACTUADAS COM ENTIDADES NAO FINANCEIRAS OU COM PESSOAS JURIDICAS, COM BASE EM ORTN E TITULOS DE RESPONSABILIDADE DOS ESTADOS E MUNICIPIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=649"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 649
 

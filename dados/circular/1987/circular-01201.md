@@ -1,15 +1,20 @@
 ---
-id: "circular-1201"
+id: "bcb:circular:1201"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1201"
 titulo: "Circular Nº 1.201"
-data_publicacao: "1987-07-03"
+data: "1987-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "UNIDADE PADRAO DE CAPITAL (UPC) - DIVULGACAO DO VALOR, A VIGORAR NO PERIODO DE 01/0787, CZ$ 366,49."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1201"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-03"
 ementa: "UNIDADE PADRAO DE CAPITAL (UPC) - DIVULGACAO DO VALOR, A VIGORAR NO PERIODO DE 01/0787, CZ$ 366,49."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1201"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.201
 

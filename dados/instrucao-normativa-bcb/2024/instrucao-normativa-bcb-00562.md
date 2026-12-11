@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-562"
+id: "bcb:instrucao-normativa-bcb:562"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "562"
 titulo: "Instrução Normativa BCB N° 562"
-data_publicacao: "2024-12-12"
+data: "2024-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 512, de 30 de agosto de 2024, que dispõe sobre os limites de valor para as transações no âmbito do Pix, para incluir dispositivo relacionado ao limite de valor que deve ser observado para iniciação de transações por meio do compartilhamento do serviço de iniciação de transação de pagamento sem redirecionamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=562"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-12"
 ementa: "Altera a Instrução Normativa BCB nº 512, de 30 de agosto de 2024, que dispõe sobre os limites de valor para as transações no âmbito do Pix, para incluir dispositivo relacionado ao limite de valor que deve ser observado para iniciação de transações por meio do compartilhamento do serviço de iniciação de transação de pagamento sem redirecionamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=562"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 562
 

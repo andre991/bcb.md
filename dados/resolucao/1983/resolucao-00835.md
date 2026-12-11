@@ -1,15 +1,20 @@
 ---
-id: "resolucao-835"
+id: "bcb:resolucao:835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "835"
 titulo: "Resolução Nº 835"
-data_publicacao: "1983-06-09"
+data: "1983-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS E BANCOS DE INVESTIMENTO - EXTINCAO DO CONTROLE QUANTITATIVO DO CREDITO. REVOGACAO DOS NORMATIVOS: RESOLUCOES NORMATIVOS: RESOLUCOES. 779, DE 16/12/82; 780, DE 16/12/82; 786, DE 11/01/83; 795, DE 11/01/83; 805, DE 10/03/83; 786, DE 10/03/83. CIRCULARES. 754, DE 05/01/83; 768, DE 24/03/83. CARTAS-CIRCULARES. 861, DE 14/03/83; 863, DE 25/03/83; 876, DE 03/05/83. BEM COMO AS TAXAS E OS LIMITES ESTABELECIDOS PARA OS BANCOS COMERCIAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-09"
 ementa: "BANCOS COMERCIAIS E BANCOS DE INVESTIMENTO - EXTINCAO DO CONTROLE QUANTITATIVO DO CREDITO. REVOGACAO DOS NORMATIVOS: RESOLUCOES NORMATIVOS: RESOLUCOES. 779, DE 16/12/82; 780, DE 16/12/82; 786, DE 11/01/83; 795, DE 11/01/83; 805, DE 10/03/83; 786, DE 10/03/83. CIRCULARES. 754, DE 05/01/83; 768, DE 24/03/83. CARTAS-CIRCULARES. 861, DE 14/03/83; 863, DE 25/03/83; 876, DE 03/05/83. BEM COMO AS TAXAS E OS LIMITES ESTABELECIDOS PARA OS BANCOS COMERCIAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 835
 

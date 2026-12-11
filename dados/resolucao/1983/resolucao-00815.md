@@ -1,15 +1,20 @@
 ---
-id: "resolucao-815"
+id: "bcb:resolucao:815"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "815"
 titulo: "Resolução Nº 815"
-data_publicacao: "1983-04-06"
+data: "1983-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "PROSPOSTA DE REVOGACAO DAS RESOLUCOES: - 12, 13, 56, 60, 85, 88, 109, 149, 162, 214, 220, 281, 291, 306, 339, 360, 378, 384, 400, 525, 563, 593, 715, 729, 735 - ALTERACOES NAS RESOLUCOES 18, 45, 460, 535, 687 - ATUALIZACAO DO MANUAL DE NORMAS E INSTRUCOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=815"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-04-06"
 ementa: "PROSPOSTA DE REVOGACAO DAS RESOLUCOES: - 12, 13, 56, 60, 85, 88, 109, 149, 162, 214, 220, 281, 291, 306, 339, 360, 378, 384, 400, 525, 563, 593, 715, 729, 735 - ALTERACOES NAS RESOLUCOES 18, 45, 460, 535, 687 - ATUALIZACAO DO MANUAL DE NORMAS E INSTRUCOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=815"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 815
 

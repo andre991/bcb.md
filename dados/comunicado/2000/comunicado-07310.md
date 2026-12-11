@@ -1,14 +1,18 @@
 ---
-id: "comunicado-7310"
+id: "bcb:comunicado:7310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7310"
 titulo: "COMUNICADO N. 007310"
-data_publicacao: "2000-02-23"
+data: "2000-02-23"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-23"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007310
 

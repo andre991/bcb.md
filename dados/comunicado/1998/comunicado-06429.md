@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6429"
+id: "bcb:comunicado:6429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6429"
 titulo: "COMUNICADO N. 006429"
-data_publicacao: "1998-10-21"
+data: "1998-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento tempora- rio do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-21"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento tempora- rio do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006429
 

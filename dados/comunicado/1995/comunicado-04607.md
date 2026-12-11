@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4607"
+id: "bcb:comunicado:4607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4607"
 titulo: "COMUNICADO N. 004607"
-data_publicacao: "1995-05-29"
+data: "1995-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 26 de maio de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-29"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 26 de maio de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004607
 

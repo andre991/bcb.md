@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23747"
+id: "bcb:comunicado:23747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23747"
 titulo: "Comunicado Nº 23.747"
-data_publicacao: "2013-04-10"
+data: "2013-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Banrisul S.A. Administradora de Consórcios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-10"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Banrisul S.A. Administradora de Consórcios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.747
 

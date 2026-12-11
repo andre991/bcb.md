@@ -1,15 +1,20 @@
 ---
-id: "circular-1330"
+id: "bcb:circular:1330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1330"
 titulo: "Circular Nº 1.330"
-data_publicacao: "1988-07-11"
+data: "1988-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES COMPROMISSADAS - ALTERACAO DO QUADRO DEMONSTRATIVO DO SALDO DIARIO DE OPERACOES COMPROMISSADAS, DE QUE TRATA O ANEXO 1 DO REGULAMENTO ANEXO A RESOLUCAO 1088, DE 30/01/86A, QUE A PARTIR DE MARCO DEVERA SER ELABORADO NA FORMA DO MODELO ANEXO A ESTE VOTO - REVOGACAO DA CIRCULAR 1227, DE 09/09/87 - REVOGACAO DA CIRCULAR 1227, DE 09/09/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-07-11"
 ementa: "OPERACOES COMPROMISSADAS - ALTERACAO DO QUADRO DEMONSTRATIVO DO SALDO DIARIO DE OPERACOES COMPROMISSADAS, DE QUE TRATA O ANEXO 1 DO REGULAMENTO ANEXO A RESOLUCAO 1088, DE 30/01/86A, QUE A PARTIR DE MARCO DEVERA SER ELABORADO NA FORMA DO MODELO ANEXO A ESTE VOTO - REVOGACAO DA CIRCULAR 1227, DE 09/09/87 - REVOGACAO DA CIRCULAR 1227, DE 09/09/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.330
 

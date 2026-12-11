@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2952"
+id: "bcb:resolucao:2952"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2952"
 titulo: "Resolução Nº 2.952"
-data_publicacao: "2002-04-25"
+data: "2002-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as condições gerais de alienação das ações de propriedade da UNIÃO, de emissão do Banco do Estado do Maranhão S.A. - BEM."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2952"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-25"
 ementa: "Estabelece as condições gerais de alienação das ações de propriedade da UNIÃO, de emissão do Banco do Estado do Maranhão S.A. - BEM."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2952"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.952
 

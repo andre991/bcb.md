@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2007"
+id: "bcb:resolucao:2007"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2007"
 titulo: "Resolução Nº 2.007"
-data_publicacao: "1993-07-27"
+data: "1993-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA VALORES BÁSICOS DE CUSTEIO (VBC) PARA PRODUTOS DA SAFRA DE VERÃO 1993/1994."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2007"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-27"
 ementa: "DIVULGA VALORES BÁSICOS DE CUSTEIO (VBC) PARA PRODUTOS DA SAFRA DE VERÃO 1993/1994."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2007"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.007
 

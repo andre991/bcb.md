@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1795"
+id: "bcb:resolucao:1795"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1795"
 titulo: "Resolução Nº 1.795"
-data_publicacao: "1991-02-27"
+data: "1991-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA A AQUISIÇÃO DE NOTAS PROMISSÓRIAS EMITIDAS POR SOCIEDADES POR AÇÕES, NOS TERMOS DA RESOLUÇÃO Nº 1.723, DE 27.06.90, PELAS SOCIEDADES SEGURADORAS, SOCIEDADES DE CAPITALIZAÇÃO E ENTIDADES ABERTAS DE PREVIDÊNCIA PRIVADA E ALTERA A RESOLUÇÃO Nº 1.363, DE 30.07.87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1795"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-27"
 ementa: "AUTORIZA A AQUISIÇÃO DE NOTAS PROMISSÓRIAS EMITIDAS POR SOCIEDADES POR AÇÕES, NOS TERMOS DA RESOLUÇÃO Nº 1.723, DE 27.06.90, PELAS SOCIEDADES SEGURADORAS, SOCIEDADES DE CAPITALIZAÇÃO E ENTIDADES ABERTAS DE PREVIDÊNCIA PRIVADA E ALTERA A RESOLUÇÃO Nº 1.363, DE 30.07.87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1795"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.795
 

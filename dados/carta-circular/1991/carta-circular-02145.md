@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2145"
+id: "bcb:carta-circular:2145"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2145"
 titulo: "Carta Circular Nº 2.145"
-data_publicacao: "1991-02-15"
+data: "1991-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulos no COSIF em função do disposto na Resolução nº 1.762, de 31.10.90, e na Circular nº 1.846, de 20.11.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2145"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-15"
 ementa: "Cria títulos e subtítulos no COSIF em função do disposto na Resolução nº 1.762, de 31.10.90, e na Circular nº 1.846, de 20.11.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2145"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.145
 

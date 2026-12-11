@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18176"
+id: "bcb:comunicado:18176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18176"
 titulo: "COMUNICADO N. 018176"
-data_publicacao: "2009-03-13"
+data: "2009-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o exame de pleitos de interesse das instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcio e revoga o Comunicado 15.358, de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-13"
 ementa: "Esclarece sobre o exame de pleitos de interesse das instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcio e revoga o Comunicado 15.358, de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018176
 

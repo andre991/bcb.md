@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11260"
+id: "bcb:comunicado:11260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11260"
 titulo: "COMUNICADO N. 011260"
-data_publicacao: "2003-07-25"
+data: "2003-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banestes S.A. - Banco do Estado do Espírito Santo, Banestes Leasing S.A. - Arrendamento Mercantil e Banestes Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banestes S.A. - Banco do Estado do Espírito Santo, Banestes Leasing S.A. - Arrendamento Mercantil e Banestes Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011260
 

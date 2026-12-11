@@ -1,15 +1,20 @@
 ---
-id: "circular-358"
+id: "bcb:circular:358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "358"
 titulo: "Circular Nº 358"
-data_publicacao: "1977-10-19"
+data: "1977-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os custos da assistência financeira de que trata a Resolução nº 168/1971."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-10-19"
 ementa: "Altera os custos da assistência financeira de que trata a Resolução nº 168/1971."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 358
 

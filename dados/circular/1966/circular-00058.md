@@ -1,15 +1,20 @@
 ---
-id: "circular-58"
+id: "bcb:circular:58"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "58"
 titulo: "Circular Nº 58"
-data_publicacao: "1966-11-14"
+data: "1966-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "CHEQUES SEM A DEVIDA PROVISAO DE FUNDOS - MEDIDAS VISANDO COIBIR A EMISSAO E CIRCULACAO. NORMAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=58"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-11-14"
 ementa: "CHEQUES SEM A DEVIDA PROVISAO DE FUNDOS - MEDIDAS VISANDO COIBIR A EMISSAO E CIRCULACAO. NORMAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=58"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 58
 

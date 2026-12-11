@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-45"
+id: "bcb:instrucao-normativa-bcb:45"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "45"
 titulo: "Instrução Normativa BCB N° 45"
-data_publicacao: "2020-11-16"
+data: "2020-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga orientações a respeito da concessão de empréstimo por meio da Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG), de que trata a Resolução nº 4.795, de 2 de abril de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=45"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-16"
 ementa: "Divulga orientações a respeito da concessão de empréstimo por meio da Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG), de que trata a Resolução nº 4.795, de 2 de abril de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=45"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 45
 

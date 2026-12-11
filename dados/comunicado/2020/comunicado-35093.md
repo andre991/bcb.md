@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35093"
+id: "bcb:comunicado:35093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35093"
 titulo: "Comunicado N° 35.093"
-data_publicacao: "2020-01-29"
+data: "2020-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Guide Investimentos S.A. Corretora de Valore."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-29"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Guide Investimentos S.A. Corretora de Valore."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.093
 

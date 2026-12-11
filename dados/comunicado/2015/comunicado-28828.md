@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28828"
+id: "bcb:comunicado:28828"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28828"
 titulo: "Comunicado N° 28.828"
-data_publicacao: "2015-12-03"
+data: "2015-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados Alto Uruguai Sicredi Alto Uruguai RS/SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28828"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-03"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Associados Alto Uruguai Sicredi Alto Uruguai RS/SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28828"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.828
 

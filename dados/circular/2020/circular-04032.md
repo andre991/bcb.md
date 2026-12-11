@@ -1,15 +1,20 @@
 ---
-id: "circular-4032"
+id: "bcb:circular:4032"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4032"
 titulo: "Circular N° 4.032"
-data_publicacao: "2020-06-23"
+data: "2020-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a estrutura inicial responsável pela governança do processo de implementação no País do Sistema Financeiro Aberto (Open Banking)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4032"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-23"
 ementa: "Dispõe sobre a estrutura inicial responsável pela governança do processo de implementação no País do Sistema Financeiro Aberto (Open Banking)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4032"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.032
 

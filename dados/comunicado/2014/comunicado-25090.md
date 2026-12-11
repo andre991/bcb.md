@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25090"
+id: "bcb:comunicado:25090"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25090"
 titulo: "Comunicado Nº 25.090"
-data_publicacao: "2014-01-09"
+data: "2014-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento e Desenvolvimento do Estado do Piauí S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25090"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento e Desenvolvimento do Estado do Piauí S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25090"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.090
 

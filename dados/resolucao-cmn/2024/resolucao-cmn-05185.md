@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5185"
+id: "bcb:resolucao-cmn:5185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5185"
 titulo: "Resolução CMN N° 5.185"
-data_publicacao: "2024-11-21"
+data: "2024-11-21"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.818, de 29 de maio de 2020, que consolida os critérios gerais para elaboração e divulgação de demonstrações financeiras individuais e consolidadas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-21"
 ementa: "Altera a Resolução nº 4.818, de 29 de maio de 2020, que consolida os critérios gerais para elaboração e divulgação de demonstrações financeiras individuais e consolidadas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.185
 

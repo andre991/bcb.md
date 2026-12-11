@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2482"
+id: "bcb:carta-circular:2482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2482"
 titulo: "Carta Circular Nº 2.482"
-data_publicacao: "1994-07-29"
+data: "1994-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Mantem o valor-limite dos cheques trocados nas sessoes especificas e admite o transito no Servico de Compensacao de Cheques e Outros Papeis (SCCOP), apos 29.07.94, dos documentos emitidos em cruzeiros reais, exceto cheques."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-29"
 ementa: "Mantem o valor-limite dos cheques trocados nas sessoes especificas e admite o transito no Servico de Compensacao de Cheques e Outros Papeis (SCCOP), apos 29.07.94, dos documentos emitidos em cruzeiros reais, exceto cheques."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.482
 

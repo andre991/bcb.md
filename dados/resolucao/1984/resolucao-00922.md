@@ -1,15 +1,20 @@
 ---
-id: "resolucao-922"
+id: "bcb:resolucao:922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "922"
 titulo: "Resolução Nº 922"
-data_publicacao: "1984-05-15"
+data: "1984-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "PROPOSTAS DE ALTERACOES APRESENTADAS PELA COMISSAO DE VALORES MOBILIARIOS (CVM) PARA REGULAMENTAR O FUNCIONAMENTO DAS BOLSAS DE VALORES E DAS SOCIEDADES CORRETORAS DE TITULOS E VALORES MOBILIARIOS - NOTA DENOC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-05-15"
 ementa: "PROPOSTAS DE ALTERACOES APRESENTADAS PELA COMISSAO DE VALORES MOBILIARIOS (CVM) PARA REGULAMENTAR O FUNCIONAMENTO DAS BOLSAS DE VALORES E DAS SOCIEDADES CORRETORAS DE TITULOS E VALORES MOBILIARIOS - NOTA DENOC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 922
 

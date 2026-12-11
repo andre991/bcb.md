@@ -1,15 +1,20 @@
 ---
-id: "circular-1413"
+id: "bcb:circular:1413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1413"
 titulo: "Circular Nº 1.413"
-data_publicacao: "1988-12-30"
+data: "1988-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "LIMITES DE RISCO - ADIANTAMENTOS A DEPOSITANTES - RESOLUCAO 1559, DE 22/12/88 E CIRCULAR 237, DE 19/11/74 - EXCLARECE QUE A VEDACAO PREVISTA NO ITEM IX ALINEA \"C\" DA RESOLUCAO 1529, NAO ABRANGE AS OPERACOES DE \"ADIANTAMENTOS A DEPOSITANTES\" DE QUE TRATA A CIRCULAR 237 COM SUAS ALTERACOES POSTERIORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-30"
 ementa: "LIMITES DE RISCO - ADIANTAMENTOS A DEPOSITANTES - RESOLUCAO 1559, DE 22/12/88 E CIRCULAR 237, DE 19/11/74 - EXCLARECE QUE A VEDACAO PREVISTA NO ITEM IX ALINEA \"C\" DA RESOLUCAO 1529, NAO ABRANGE AS OPERACOES DE \"ADIANTAMENTOS A DEPOSITANTES\" DE QUE TRATA A CIRCULAR 237 COM SUAS ALTERACOES POSTERIORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.413
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46174"
+id: "bcb:comunicado:46174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46174"
 titulo: "Comunicado N° 46.174"
-data_publicacao: "2026-10-23"
+data: "2026-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-23"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.174
 

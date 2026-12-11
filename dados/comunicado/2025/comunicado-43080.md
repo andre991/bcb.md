@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43080"
+id: "bcb:comunicado:43080"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43080"
 titulo: "Comunicado N° 43.080"
-data_publicacao: "2025-04-17"
+data: "2025-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização na versão 5.10 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43080"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-17"
 ementa: "Comunica atualização na versão 5.10 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43080"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.080
 

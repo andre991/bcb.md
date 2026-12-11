@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1176"
+id: "bcb:resolucao:1176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1176"
 titulo: "Resolução Nº 1.176"
-data_publicacao: "1986-09-04"
+data: "1986-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE MAQUINAS DE ESCREVER CARACTERES \"BRAILLE\", COMPRRENDIDAS NO ITEM (TAB 84-99-00 \"EX\")."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-04"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE MAQUINAS DE ESCREVER CARACTERES \"BRAILLE\", COMPRRENDIDAS NO ITEM (TAB 84-99-00 \"EX\")."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.176
 

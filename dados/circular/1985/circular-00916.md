@@ -1,15 +1,20 @@
 ---
-id: "circular-916"
+id: "bcb:circular:916"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "916"
 titulo: "Circular Nº 916"
-data_publicacao: "1985-02-22"
+data: "1985-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas de apoio aos produtores rurais prejudicados por inundações ocorridas nos estados de Minas Gerais e Rio de Janeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=916"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-02-22"
 ementa: "Baixa normas de apoio aos produtores rurais prejudicados por inundações ocorridas nos estados de Minas Gerais e Rio de Janeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=916"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 916
 

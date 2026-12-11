@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16188"
+id: "bcb:comunicado:16188"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16188"
 titulo: "COMUNICADO N. 016188"
-data_publicacao: "2007-10-15"
+data: "2007-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administradores da Caravello S.A. - Distribuidora de Títulos e Valores Mobiliários e Caravello S.A. Corretora de Câmbio - ambas em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16188"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-15"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administradores da Caravello S.A. - Distribuidora de Títulos e Valores Mobiliários e Caravello S.A. Corretora de Câmbio - ambas em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16188"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016188
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-571"
+id: "bcb:circular:571"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "571"
 titulo: "Circular Nº 571"
-data_publicacao: "1980-10-01"
+data: "1980-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS DO PLANO CONTABIL DOS FUNDOS FISCAIS DE INVESTIMENTO (CODIF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=571"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-10-01"
 ementa: "NORMAS DO PLANO CONTABIL DOS FUNDOS FISCAIS DE INVESTIMENTO (CODIF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=571"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 571
 

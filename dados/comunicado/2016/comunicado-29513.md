@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29513"
+id: "bcb:comunicado:29513"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29513"
 titulo: "Comunicado N° 29.513"
-data_publicacao: "2016-05-20"
+data: "2016-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito de que trata o Requerimento de Instituição de CPI nº 17, de 2015, da Câmara dos Deputados - CPI/ CARF."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29513"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-20"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito de que trata o Requerimento de Instituição de CPI nº 17, de 2015, da Câmara dos Deputados - CPI/ CARF."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29513"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.513
 

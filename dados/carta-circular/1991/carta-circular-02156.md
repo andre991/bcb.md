@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2156"
+id: "bcb:carta-circular:2156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2156"
 titulo: "Carta Circular Nº 2.156"
-data_publicacao: "1991-03-14"
+data: "1991-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS PARA A REALIZACAO DAS OPERACOES DE CAMBIO DECORRENTES DE EXPORTACOES DE JOIAS, GEMAS E ARTEFATOS DE OURO E DE PEDRAS PRECIOSAS, PREVISTAS NA CIRCULAR N. 1.570, DE 30.01.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-14"
 ementa: "ESTABELECE PROCEDIMENTOS PARA A REALIZACAO DAS OPERACOES DE CAMBIO DECORRENTES DE EXPORTACOES DE JOIAS, GEMAS E ARTEFATOS DE OURO E DE PEDRAS PRECIOSAS, PREVISTAS NA CIRCULAR N. 1.570, DE 30.01.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.156
 

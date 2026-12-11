@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2355"
+id: "bcb:carta-circular:2355"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2355"
 titulo: "Carta Circular Nº 2.355"
-data_publicacao: "1993-03-25"
+data: "1993-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Introduz alterações na sistemática de alimentação do Registro Comum de Operações Rurais (RECOR), mediante o fornecimento de dados por meio magnético."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2355"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-25"
 ementa: "Introduz alterações na sistemática de alimentação do Registro Comum de Operações Rurais (RECOR), mediante o fornecimento de dados por meio magnético."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2355"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.355
 

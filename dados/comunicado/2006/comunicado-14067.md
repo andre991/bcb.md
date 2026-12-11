@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14067"
+id: "bcb:comunicado:14067"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14067"
 titulo: "COMUNICADO N. 014067"
-data_publicacao: "2006-01-12"
+data: "2006-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituições financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14067"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-01-12"
 ementa: "Divulga nome de representante de instituições financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14067"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014067
 

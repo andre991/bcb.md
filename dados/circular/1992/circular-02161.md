@@ -1,15 +1,20 @@
 ---
-id: "circular-2161"
+id: "bcb:circular:2161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2161"
 titulo: "Circular Nº 2.161"
-data_publicacao: "1992-04-15"
+data: "1992-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida normas sobre aplicações com recursos dos depósitos especiais remunerados e sobre remuneração do depósito junto ao banco central efetuado por insuficiência em aplicações da espécie."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-15"
 ementa: "Altera e consolida normas sobre aplicações com recursos dos depósitos especiais remunerados e sobre remuneração do depósito junto ao banco central efetuado por insuficiência em aplicações da espécie."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.161
 

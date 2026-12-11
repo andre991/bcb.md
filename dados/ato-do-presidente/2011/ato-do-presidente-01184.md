@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1184"
+id: "bcb:ato-do-presidente:1184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1184"
 titulo: "ATO-PRESI N. 001184"
-data_publicacao: "2011-04-25"
+data: "2011-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que BOMSENSO PROMOÇÕES PATRIMONIAIS LTDA. (CNPJ 46.012.332/0001-97), com sede na cidade de Campinas (SP), foi submetida pelo Ato-Presi nº 970, de 16 de maio de 2002, publicado no Diário Oficial da União de 17 de maio de 2002;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-25"
 ementa: "I - declarar cessada a liquidação extrajudicial a que BOMSENSO PROMOÇÕES PATRIMONIAIS LTDA. (CNPJ 46.012.332/0001-97), com sede na cidade de Campinas (SP), foi submetida pelo Ato-Presi nº 970, de 16 de maio de 2002, publicado no Diário Oficial da União de 17 de maio de 2002;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001184
 

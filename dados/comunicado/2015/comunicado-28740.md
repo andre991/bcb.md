@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28740"
+id: "bcb:comunicado:28740"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28740"
 titulo: "Comunicado N° 28.740"
-data_publicacao: "2015-11-17"
+data: "2015-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 14, 15 e 16 de novembro de 2015"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28740"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-17"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 14, 15 e 16 de novembro de 2015"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28740"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.740
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-526"
+id: "bcb:ato-do-presidente:526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "526"
 titulo: "ATO-PRESI N. 000526"
-data_publicacao: "1996-05-16"
+data: "1996-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. MAURICIO NEVES SPINOLA da comissao que procede a in- querito no BANCO NACIONAL S.A. (CGC n. 17.157.777/0001-67), em regime de administracao especial temporaria."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-16"
 ementa: "dispensar o Sr. MAURICIO NEVES SPINOLA da comissao que procede a in- querito no BANCO NACIONAL S.A. (CGC n. 17.157.777/0001-67), em regime de administracao especial temporaria."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000526
 

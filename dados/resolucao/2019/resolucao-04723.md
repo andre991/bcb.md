@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4723"
+id: "bcb:resolucao:4723"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4723"
 titulo: "Resolução N° 4.723"
-data_publicacao: "2019-05-30"
+data: "2019-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.284, de 5 de novembro de 2013, e seus Anexos I e II, Estatuto e Regulamento do Fundo Garantidor do Cooperativismo de Crédito (FGCoop), para promover ajustes nos mecanismos de governança do Fundo e na contribuição das instituições a ele associadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4723"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-30"
 ementa: "Altera a Resolução nº 4.284, de 5 de novembro de 2013, e seus Anexos I e II, Estatuto e Regulamento do Fundo Garantidor do Cooperativismo de Crédito (FGCoop), para promover ajustes nos mecanismos de governança do Fundo e na contribuição das instituições a ele associadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4723"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.723
 

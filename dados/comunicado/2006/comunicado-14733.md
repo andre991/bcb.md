@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14733"
+id: "bcb:comunicado:14733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14733"
 titulo: "COMUNICADO N. 014733"
-data_publicacao: "2006-08-01"
+data: "2006-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29, 30 e 31 de julho de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-01"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29, 30 e 31 de julho de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014733
 

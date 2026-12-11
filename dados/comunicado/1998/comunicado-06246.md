@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6246"
+id: "bcb:comunicado:6246"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6246"
 titulo: "COMUNICADO N. 006246"
-data_publicacao: "1998-07-01"
+data: "1998-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica prorrogacao do horario limite para constituicao do deposito volunta- rio com recursos dos Fundos de Investi- mento Financeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6246"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-01"
 ementa: "Comunica prorrogacao do horario limite para constituicao do deposito volunta- rio com recursos dos Fundos de Investi- mento Financeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6246"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006246
 

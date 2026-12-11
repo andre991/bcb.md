@@ -1,15 +1,20 @@
 ---
-id: "circular-2862"
+id: "bcb:circular:2862"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2862"
 titulo: "Circular Nº 2.862"
-data_publicacao: "1999-02-10"
+data: "1999-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta o financiamento de compras efetuadas no exterior por usuários de cartão de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2862"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-02-10"
 ementa: "Faculta o financiamento de compras efetuadas no exterior por usuários de cartão de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2862"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.862
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1261"
+id: "bcb:resolucao:1261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1261"
 titulo: "Resolução Nº 1.261"
-data_publicacao: "1987-01-28"
+data: "1987-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre o uso de chancela mecânica para autenticação de certificados de ações, debêntures e partes beneficiárias de companhias abertas, bem como das respectivas cautelas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-28"
 ementa: "Baixa normas sobre o uso de chancela mecânica para autenticação de certificados de ações, debêntures e partes beneficiárias de companhias abertas, bem como das respectivas cautelas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.261
 

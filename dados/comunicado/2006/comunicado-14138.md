@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14138"
+id: "bcb:comunicado:14138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14138"
 titulo: "COMUNICADO N. 014138"
-data_publicacao: "2006-02-03"
+data: "2006-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga o Comunicado 13.424, de 2005, que esclarece acerca da vedação à realização de operações compromissadas de que trata o Regulamento anexo à Resolução 2.950, de 2002, com cláusula de reajuste de valor com base em variação cambial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-03"
 ementa: "Revoga o Comunicado 13.424, de 2005, que esclarece acerca da vedação à realização de operações compromissadas de que trata o Regulamento anexo à Resolução 2.950, de 2002, com cláusula de reajuste de valor com base em variação cambial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014138
 

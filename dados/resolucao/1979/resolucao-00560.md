@@ -1,15 +1,20 @@
 ---
-id: "resolucao-560"
+id: "bcb:resolucao:560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "560"
 titulo: "Resolução Nº 560"
-data_publicacao: "1979-08-30"
+data: "1979-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - REDUCAO DOS CUSTOS DE SUAS OPERACOES ATIVAS DE CREDITO AO SETOR PRIVADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-08-30"
 ementa: "BANCOS COMERCIAIS - REDUCAO DOS CUSTOS DE SUAS OPERACOES ATIVAS DE CREDITO AO SETOR PRIVADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 560
 

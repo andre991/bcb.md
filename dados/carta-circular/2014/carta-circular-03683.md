@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3683"
+id: "bcb:carta-circular:3683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3683"
 titulo: "Carta Circular Nº 3.683"
-data_publicacao: "2014-12-11"
+data: "2014-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Instruções de Preenchimento do documento de código 2041 - Demonstrativo de Limites Operacionais (DLO), de que tratam a Circular nº 3.398, de 23 de julho de 2008, e Carta Circular nº 3.616, de 12 de novembro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-11"
 ementa: "Altera as Instruções de Preenchimento do documento de código 2041 - Demonstrativo de Limites Operacionais (DLO), de que tratam a Circular nº 3.398, de 23 de julho de 2008, e Carta Circular nº 3.616, de 12 de novembro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.683
 

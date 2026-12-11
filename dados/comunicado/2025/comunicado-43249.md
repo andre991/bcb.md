@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43249"
+id: "bcb:comunicado:43249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43249"
 titulo: "Comunicado N° 43.249"
-data_publicacao: "2025-06-02"
+data: "2025-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos e prazos para a versão 5.11, ordinária, do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-02"
 ementa: "Comunica procedimentos e prazos para a versão 5.11, ordinária, do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.249
 

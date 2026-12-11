@@ -1,15 +1,20 @@
 ---
-id: "resolucao-33"
+id: "bcb:resolucao:33"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "33"
 titulo: "Resolução Nº 33"
-data_publicacao: "1966-09-03"
+data: "1966-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "AMPLIA O LIMITE OPERACIONAL ESTABELECIDO PELA RESOLUCAO 05, DE 05, 26/08/65 - INCLUI O TERMO EMBALAGENS NO ITEM 3 DA CITADA RESOLUCAO - LIBERACAO DE VERBAS PARA APLICACOES RURAIS POR CONTA DE DEPOSITOS COMPULSORIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=33"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-09-03"
 ementa: "AMPLIA O LIMITE OPERACIONAL ESTABELECIDO PELA RESOLUCAO 05, DE 05, 26/08/65 - INCLUI O TERMO EMBALAGENS NO ITEM 3 DA CITADA RESOLUCAO - LIBERACAO DE VERBAS PARA APLICACOES RURAIS POR CONTA DE DEPOSITOS COMPULSORIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=33"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 33
 

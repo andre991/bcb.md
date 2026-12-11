@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2676"
+id: "bcb:resolucao:2676"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2676"
 titulo: "Resolução Nº 2.676"
-data_publicacao: "1999-12-21"
+data: "1999-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a utilização de serviços prestados por entidades que se dediquem à divulgação e negociação no País de ofertas firmes de preços e de negócios praticados nos mercados financeiro e de capitais, bem como de cotações de operações praticadas nesses mercados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2676"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-21"
 ementa: "Dispõe sobre a utilização de serviços prestados por entidades que se dediquem à divulgação e negociação no País de ofertas firmes de preços e de negócios praticados nos mercados financeiro e de capitais, bem como de cotações de operações praticadas nesses mercados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2676"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.676
 

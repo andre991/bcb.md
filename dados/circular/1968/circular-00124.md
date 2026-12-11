@@ -1,15 +1,20 @@
 ---
-id: "circular-124"
+id: "bcb:circular:124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "124"
 titulo: "Circular Nº 124"
-data_publicacao: "1968-12-04"
+data: "1968-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 107/67, que estabelece normas para os processos de interesse das cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-12-04"
 ementa: "Altera a Circular nº 107/67, que estabelece normas para os processos de interesse das cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 124
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3728"
+id: "bcb:resolucao:3728"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3728"
 titulo: "Resolução Nº 3.728"
-data_publicacao: "2009-05-28"
+data: "2009-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre limites de direcionamento para a contratação de operações com recursos da exigibilidade da poupança rural (MCR 6-4) e define fator de ponderação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3728"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-28"
 ementa: "Dispõe sobre limites de direcionamento para a contratação de operações com recursos da exigibilidade da poupança rural (MCR 6-4) e define fator de ponderação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3728"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.728
 

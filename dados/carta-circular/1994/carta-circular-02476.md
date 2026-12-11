@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2476"
+id: "bcb:carta-circular:2476"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2476"
 titulo: "Carta Circular Nº 2.476"
-data_publicacao: "1994-07-12"
+data: "1994-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece procedimento para apuracao do valor contabil de investimentos no exterior e para atualizacao das operacoes ativas e passivas com clausula de reajuste pela variacao cambial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2476"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-12"
 ementa: "Esclarece procedimento para apuracao do valor contabil de investimentos no exterior e para atualizacao das operacoes ativas e passivas com clausula de reajuste pela variacao cambial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2476"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.476
 

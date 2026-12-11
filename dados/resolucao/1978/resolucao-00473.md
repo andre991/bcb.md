@@ -1,15 +1,20 @@
 ---
-id: "resolucao-473"
+id: "bcb:resolucao:473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "473"
 titulo: "Resolução Nº 473"
-data_publicacao: "1978-04-25"
+data: "1978-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "ISENCAO DO RECOLHIMENTO RESTITUIVEL PARA IMPORTACAO DE COQUE DE HULHA - ALTERACAO DA RESOLUCAO 443, DE 14/09/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-04-25"
 ementa: "ISENCAO DO RECOLHIMENTO RESTITUIVEL PARA IMPORTACAO DE COQUE DE HULHA - ALTERACAO DA RESOLUCAO 443, DE 14/09/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 473
 

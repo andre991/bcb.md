@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6938"
+id: "bcb:comunicado:6938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6938"
 titulo: "COMUNICADO N. 006938"
-data_publicacao: "1999-09-03"
+data: "1999-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas para compra de Notas do Banco Central do Brasil - Serie Espe- cial (NBCE)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-03"
 ementa: "Divulga condicoes para acolhimento de propostas para compra de Notas do Banco Central do Brasil - Serie Espe- cial (NBCE)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006938
 

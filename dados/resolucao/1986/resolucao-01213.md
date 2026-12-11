@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1213"
+id: "bcb:resolucao:1213"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1213"
 titulo: "Resolução Nº 1.213"
-data_publicacao: "1986-11-24"
+data: "1986-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUZ PARA ZERO A ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE MAQUINAS, EQUIPAMENTOS, PECAS E COMPONENTES SEM SIMILAR NACIONAL E DESTINADOS A PRODUCAO DE CAPSULAS GELATINOSAS PARA USO FARMACEUTICO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1213"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-24"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUZ PARA ZERO A ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE MAQUINAS, EQUIPAMENTOS, PECAS E COMPONENTES SEM SIMILAR NACIONAL E DESTINADOS A PRODUCAO DE CAPSULAS GELATINOSAS PARA USO FARMACEUTICO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1213"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.213
 

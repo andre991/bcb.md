@@ -1,15 +1,20 @@
 ---
-id: "circular-1260"
+id: "bcb:circular:1260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1260"
 titulo: "Circular Nº 1.260"
-data_publicacao: "1987-11-27"
+data: "1987-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "AGENTES FINANCEIROS DO SISTEMA FINANCEIRO DA HABITACAO (SFH) - COBERTURA PELO FUNDO DE COMPENSACAO DE VARIACOES SALARIAIS (FCVS). CONTRATOS DE FINANCIAMENTO A PRODUCAO FIRMADOS ANTES DA PUBLICACAO DA RESOLUCAO 1361, DE 30/07/87. ALTERACAO DO ITEM 17 DA CIRCULAR 1214, DE 04/08/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-11-27"
 ementa: "AGENTES FINANCEIROS DO SISTEMA FINANCEIRO DA HABITACAO (SFH) - COBERTURA PELO FUNDO DE COMPENSACAO DE VARIACOES SALARIAIS (FCVS). CONTRATOS DE FINANCIAMENTO A PRODUCAO FIRMADOS ANTES DA PUBLICACAO DA RESOLUCAO 1361, DE 30/07/87. ALTERACAO DO ITEM 17 DA CIRCULAR 1214, DE 04/08/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.260
 

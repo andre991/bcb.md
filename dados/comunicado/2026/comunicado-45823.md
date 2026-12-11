@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45823"
+id: "bcb:comunicado:45823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45823"
 titulo: "Comunicado N° 45.823"
-data_publicacao: "2026-08-26"
+data: "2026-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-26"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.823
 

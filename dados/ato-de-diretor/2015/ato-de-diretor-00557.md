@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-557"
+id: "bcb:ato-de-diretor:557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "557"
 titulo: "Ato de Diretor Nº 557"
-data_publicacao: "2015-07-21"
+data: "2015-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-21"
 ementa: "Dispensa e nomeia liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 557
 

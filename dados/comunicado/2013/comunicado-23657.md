@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23657"
+id: "bcb:comunicado:23657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23657"
 titulo: "Comunicado Nº 23.657"
-data_publicacao: "2013-03-26"
+data: "2013-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Médio Oeste - Sicoob Médio Oeste"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Médio Oeste - Sicoob Médio Oeste"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.657
 

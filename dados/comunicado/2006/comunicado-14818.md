@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14818"
+id: "bcb:comunicado:14818"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14818"
 titulo: "COMUNICADO N. 014818"
-data_publicacao: "2006-08-29"
+data: "2006-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Deutsche Bank S.A. - Banco Alemão"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14818"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-29"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Deutsche Bank S.A. - Banco Alemão"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14818"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014818
 

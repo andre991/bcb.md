@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33419"
+id: "bcb:comunicado:33419"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33419"
 titulo: "Comunicado N° 33.419"
-data_publicacao: "2019-04-16"
+data: "2019-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Votorantim S.A., BV Financeira S.A. Crédito, Financiamento e Investimento, BV Leasing Arrendamento Mercantil S.A. e Votorantim Asset Management Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33419"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-16"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Votorantim S.A., BV Financeira S.A. Crédito, Financiamento e Investimento, BV Leasing Arrendamento Mercantil S.A. e Votorantim Asset Management Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33419"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.419
 

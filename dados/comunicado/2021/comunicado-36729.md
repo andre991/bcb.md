@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36729"
+id: "bcb:comunicado:36729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36729"
 titulo: "Comunicado N° 36.729"
-data_publicacao: "2021-02-05"
+data: "2021-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação do documento \"Equivalência entre modalidades de crédito dos documentos 3040 e 3050\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-05"
 ementa: "Comunica a publicação do documento \"Equivalência entre modalidades de crédito dos documentos 3040 e 3050\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.729
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-942"
+id: "bcb:circular:942"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "942"
 titulo: "Circular Nº 942"
-data_publicacao: "1985-07-03"
+data: "1985-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE RENDA NA FONTE SOBRE RENDIMENTOS PRODUZIDOS POR OPERACOES DE MERCADO ABERTO AS NOVAS ALIQUOTAS PASSARAO A INCIDIR SOBRE OS RENDIMENTOS PAGOS OU CREDITADOS A PARTIR DE 08/07/85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=942"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-07-03"
 ementa: "IMPOSTO DE RENDA NA FONTE SOBRE RENDIMENTOS PRODUZIDOS POR OPERACOES DE MERCADO ABERTO AS NOVAS ALIQUOTAS PASSARAO A INCIDIR SOBRE OS RENDIMENTOS PAGOS OU CREDITADOS A PARTIR DE 08/07/85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=942"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 942
 

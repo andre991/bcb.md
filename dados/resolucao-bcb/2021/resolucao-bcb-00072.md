@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-72"
+id: "bcb:resolucao-bcb:72"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "72"
 titulo: "Resolução BCB N° 72"
-data_publicacao: "2021-02-12"
+data: "2021-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.952, de 27 de junho de 2019, dispondo sobre a realização de novas etapas de testes homologatórios pelas instituições credenciadoras e entidades registradoras e prorrogando a data para entrada em vigor da referida Circular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=72"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-12"
 ementa: "Altera a Circular nº 3.952, de 27 de junho de 2019, dispondo sobre a realização de novas etapas de testes homologatórios pelas instituições credenciadoras e entidades registradoras e prorrogando a data para entrada em vigor da referida Circular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=72"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 72
 

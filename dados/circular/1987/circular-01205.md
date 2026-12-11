@@ -1,15 +1,20 @@
 ---
-id: "circular-1205"
+id: "bcb:circular:1205"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1205"
 titulo: "Circular Nº 1.205"
-data_publicacao: "1987-07-09"
+data: "1987-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "DEMONSTRACOES FINANCEIRAS - BALANCO DE JUNHO DE 1987. ELABORACAO. ESTABELECE LISTA DE DOCUMENTOS QUE DEVERAO SER ELEBORADOS E REMETIDOS PARA ESTE ORGAO, PARA AS AREAS BANCARIAS E DE MERCADO DE CAPITAIS E PARA PUBLICACAO. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1205"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-09"
 ementa: "DEMONSTRACOES FINANCEIRAS - BALANCO DE JUNHO DE 1987. ELABORACAO. ESTABELECE LISTA DE DOCUMENTOS QUE DEVERAO SER ELEBORADOS E REMETIDOS PARA ESTE ORGAO, PARA AS AREAS BANCARIAS E DE MERCADO DE CAPITAIS E PARA PUBLICACAO. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1205"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.205
 

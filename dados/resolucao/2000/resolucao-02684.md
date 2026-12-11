@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2684"
+id: "bcb:resolucao:2684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2684"
 titulo: "Resolução Nº 2.684"
-data_publicacao: "2000-01-12"
+data: "2000-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Central do Brasil a utilizar, até julho de 2000, a amostra de instituições divulgada pela Circular nº 2.911, de 1999, para fins de cálculo da Taxa Referencial (TR) e da Taxa Básica Financeira (TBF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-12"
 ementa: "Autoriza o Banco Central do Brasil a utilizar, até julho de 2000, a amostra de instituições divulgada pela Circular nº 2.911, de 1999, para fins de cálculo da Taxa Referencial (TR) e da Taxa Básica Financeira (TBF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.684
 

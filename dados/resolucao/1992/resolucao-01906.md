@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1906"
+id: "bcb:resolucao:1906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1906"
 titulo: "Resolução Nº 1.906"
-data_publicacao: "1992-02-18"
+data: "1992-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA VALORES BÁSICOS DE CUSTEIO (VBC) PARA PRODUTOS DA SAFRA 1992."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-18"
 ementa: "DIVULGA VALORES BÁSICOS DE CUSTEIO (VBC) PARA PRODUTOS DA SAFRA 1992."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.906
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42970"
+id: "bcb:comunicado:42970"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42970"
 titulo: "Comunicado N° 42.970"
-data_publicacao: "2025-03-19"
+data: "2025-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 3 de setembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42970"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-19"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 3 de setembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42970"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.970
 

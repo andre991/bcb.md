@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36371"
+id: "bcb:comunicado:36371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36371"
 titulo: "Comunicado N° 36.371"
-data_publicacao: "2020-11-10"
+data: "2020-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para a obtenção de certidão contendo informações relativas à área de atuação do Departamento de Organização do Sistema Financeiro (Deorf)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-10"
 ementa: "Divulga procedimentos para a obtenção de certidão contendo informações relativas à área de atuação do Departamento de Organização do Sistema Financeiro (Deorf)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.371
 

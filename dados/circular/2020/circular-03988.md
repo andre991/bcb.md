@@ -1,15 +1,20 @@
 ---
-id: "circular-3988"
+id: "bcb:circular:3988"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3988"
 titulo: "Circular N° 3.988"
-data_publicacao: "2020-03-04"
+data: "2020-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos e condições complementares para a abertura, a manutenção e o encerramento de contas de depósitos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3988"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-04"
 ementa: "Estabelece procedimentos e condições complementares para a abertura, a manutenção e o encerramento de contas de depósitos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3988"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.988
 

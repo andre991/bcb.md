@@ -1,15 +1,20 @@
 ---
-id: "circular-2110"
+id: "bcb:circular:2110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2110"
 titulo: "Circular Nº 2.110"
-data_publicacao: "1991-12-30"
+data: "1991-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui as operações de EGF em geral entre as passíveis de realização com recursos dos depósitos especiais remunerados e elimina a obrigatoriedade de direcionamento desses recursos para as finalidades prioritárias definidas no art. 3º da Circular nº 2.057/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-30"
 ementa: "Inclui as operações de EGF em geral entre as passíveis de realização com recursos dos depósitos especiais remunerados e elimina a obrigatoriedade de direcionamento desses recursos para as finalidades prioritárias definidas no art. 3º da Circular nº 2.057/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.110
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1057"
+id: "bcb:resolucao:1057"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1057"
 titulo: "Resolução Nº 1.057"
-data_publicacao: "1985-10-30"
+data: "1985-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA 5% DA ALIQUOTA INCIDENTE NA IMPORTACAO DE 22500 TONELADAS DE FIBRAS DE JUTA (KNAF), DE QUE TRATAM O DECRETO-LEI 1783, DE 18/04/80 E A RESOLUCAO 816, DE 06/04/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1057"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-10-30"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO PARA 5% DA ALIQUOTA INCIDENTE NA IMPORTACAO DE 22500 TONELADAS DE FIBRAS DE JUTA (KNAF), DE QUE TRATAM O DECRETO-LEI 1783, DE 18/04/80 E A RESOLUCAO 816, DE 06/04/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1057"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.057
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2212"
+id: "bcb:resolucao:2212"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2212"
 titulo: "Resolução Nº 2.212"
-data_publicacao: "1995-11-16"
+data: "1995-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos das Resoluções nºs 2.099, de 17/8/1994, e 2.122, de 30/11/1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2212"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-16"
 ementa: "Altera dispositivos das Resoluções nºs 2.099, de 17/8/1994, e 2.122, de 30/11/1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2212"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.212
 

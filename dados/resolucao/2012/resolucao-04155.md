@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4155"
+id: "bcb:resolucao:4155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4155"
 titulo: "Resolução Nº 4.155"
-data_publicacao: "2012-11-01"
+data: "2012-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 9º-N da Resolução nº 2.827, de 30 de março de 2001, que passa a vigorar acrescido do § 3º, de forma a facultar o repasse de recursos pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) aos bancos públicos federais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-01"
 ementa: "Altera o art. 9º-N da Resolução nº 2.827, de 30 de março de 2001, que passa a vigorar acrescido do § 3º, de forma a facultar o repasse de recursos pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES) aos bancos públicos federais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.155
 

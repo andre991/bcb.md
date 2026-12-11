@@ -1,15 +1,20 @@
 ---
-id: "circular-3935"
+id: "bcb:circular:3935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3935"
 titulo: "Circular N° 3.935"
-data_publicacao: "2019-04-04"
+data: "2019-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para remessa de informações relativas às operações de microcrédito e define critérios para aferição do cumprimento do direcionamento nessas operações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-04"
 ementa: "Estabelece procedimentos para remessa de informações relativas às operações de microcrédito e define critérios para aferição do cumprimento do direcionamento nessas operações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.935
 

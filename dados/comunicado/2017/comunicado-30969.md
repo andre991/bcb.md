@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30969"
+id: "bcb:comunicado:30969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30969"
 titulo: "Comunicado N° 30.969"
-data_publicacao: "2017-07-11"
+data: "2017-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Mercantil de Investimentos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-07-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Mercantil de Investimentos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.969
 

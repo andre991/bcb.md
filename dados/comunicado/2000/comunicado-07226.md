@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7226"
+id: "bcb:comunicado:7226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7226"
 titulo: "COMUNICADO N. 007226"
-data_publicacao: "2000-01-19"
+data: "2000-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a incidencia da indisponibilidade sobre os bens de ex- administrador da ASSAHI SERVICOS S/C LTDA. - Em Liquidacao Extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-19"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a incidencia da indisponibilidade sobre os bens de ex- administrador da ASSAHI SERVICOS S/C LTDA. - Em Liquidacao Extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007226
 

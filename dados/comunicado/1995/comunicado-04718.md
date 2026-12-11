@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4718"
+id: "bcb:comunicado:4718"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4718"
 titulo: "COMUNICADO N. 004718"
-data_publicacao: "1995-08-11"
+data: "1995-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Levantamento parcial de restricoes cam- biais - Republica Federal da Iugoslavia - prorrogacao de prazo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4718"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-11"
 ementa: "Levantamento parcial de restricoes cam- biais - Republica Federal da Iugoslavia - prorrogacao de prazo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4718"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004718
 

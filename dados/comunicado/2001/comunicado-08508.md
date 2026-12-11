@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8508"
+id: "bcb:comunicado:8508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8508"
 titulo: "COMUNICADO N. 008508"
-data_publicacao: "2001-06-04"
+data: "2001-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Informa a divulgacao de boletins intermediarios com as taxas prati- cadas no mercado de cambio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-04"
 ementa: "Informa a divulgacao de boletins intermediarios com as taxas prati- cadas no mercado de cambio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008508
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14890"
+id: "bcb:comunicado:14890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14890"
 titulo: "COMUNICADO N. 014890"
-data_publicacao: "2006-09-20"
+data: "2006-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publica- ção do Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasilei- ro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-20"
 ementa: "Comunica a alteração e a publica- ção do Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasilei- ro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014890
 

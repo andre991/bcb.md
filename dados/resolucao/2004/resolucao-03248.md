@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3248"
+id: "bcb:resolucao:3248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3248"
 titulo: "Resolução Nº 3.248"
-data_publicacao: "2004-11-25"
+data: "2004-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de Empréstimos do Governo Federal Sem Opção de Venda (EGF/SOV) para uva industrial safra 2004/2005 e sobre ajustes complementares na regulamentação de EGF dos derivados de leite, para atender a financiamentos da safra 2004/2005."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-25"
 ementa: "Dispõe sobre concessão de Empréstimos do Governo Federal Sem Opção de Venda (EGF/SOV) para uva industrial safra 2004/2005 e sobre ajustes complementares na regulamentação de EGF dos derivados de leite, para atender a financiamentos da safra 2004/2005."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.248
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35941"
+id: "bcb:comunicado:35941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35941"
 titulo: "Comunicado N° 35.941"
-data_publicacao: "2020-07-17"
+data: "2020-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a inclusão de novos tipos de normativos disponíveis para consulta no sitio eletrônico do Banco Central do Brasil, no sistema BC Correio ou via Web Service."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-17"
 ementa: "Comunica a inclusão de novos tipos de normativos disponíveis para consulta no sitio eletrônico do Banco Central do Brasil, no sistema BC Correio ou via Web Service."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.941
 

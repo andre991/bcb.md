@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3395"
+id: "bcb:carta-circular:3395"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3395"
 titulo: "Carta Circular Nº 3.395"
-data_publicacao: "2009-04-23"
+data: "2009-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga critérios para credenciamento e descredenciamento de instituições 'dealers' que operarão com o Departamento de Operações das Reservas Internacionais (Depin) - Circular nº 3.083, de 30 de janeiro de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3395"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-23"
 ementa: "Divulga critérios para credenciamento e descredenciamento de instituições 'dealers' que operarão com o Departamento de Operações das Reservas Internacionais (Depin) - Circular nº 3.083, de 30 de janeiro de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3395"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.395
 

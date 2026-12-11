@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4725"
+id: "bcb:resolucao:4725"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4725"
 titulo: "Resolução N° 4.725"
-data_publicacao: "2019-06-27"
+data: "2019-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Simplifica regras relativas ao enquadramento e ao processo de análise de cobertura do Programa de Garantia da Atividade Agropecuária (Proagro), de que trata o Capítulo 16 do Manual de Crédito Rural (MCR), ajusta a remuneração ao agente e ao técnico responsável pela comprovação de perdas e altera as disposições referentes à regulação dos responsáveis por comprovação de perdas desse Programa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4725"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-27"
 ementa: "Simplifica regras relativas ao enquadramento e ao processo de análise de cobertura do Programa de Garantia da Atividade Agropecuária (Proagro), de que trata o Capítulo 16 do Manual de Crédito Rural (MCR), ajusta a remuneração ao agente e ao técnico responsável pela comprovação de perdas e altera as disposições referentes à regulação dos responsáveis por comprovação de perdas desse Programa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4725"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.725
 

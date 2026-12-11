@@ -1,15 +1,20 @@
 ---
-id: "circular-2896"
+id: "bcb:circular:2896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2896"
 titulo: "Circular Nº 2.896"
-data_publicacao: "1999-06-09"
+data: "1999-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento sobre Contrato de Câmbio e Classificação de Operações do Mercado de Câmbio de Taxas Livres e o Regulamento do Mercado de Câmbio de Taxas Flutuantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-09"
 ementa: "Altera o Regulamento sobre Contrato de Câmbio e Classificação de Operações do Mercado de Câmbio de Taxas Livres e o Regulamento do Mercado de Câmbio de Taxas Flutuantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.896
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2110"
+id: "bcb:carta-circular:2110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2110"
 titulo: "Carta Circular Nº 2.110"
-data_publicacao: "1990-08-31"
+data: "1990-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre debêntures emitidas até 13.07.90, para fins de realização de operações compromissadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-31"
 ementa: "Esclarece sobre debêntures emitidas até 13.07.90, para fins de realização de operações compromissadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.110
 

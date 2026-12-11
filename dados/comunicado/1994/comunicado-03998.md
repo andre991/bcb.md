@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3998"
+id: "bcb:comunicado:3998"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3998"
 titulo: "COMUNICADO N. 003998"
-data_publicacao: "1994-06-28"
+data: "1994-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a paridade entre o Cruzeiro Real e a Unidade Real de Valor (URV) relativa ao dia 29 de junho de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3998"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-28"
 ementa: "Divulga a paridade entre o Cruzeiro Real e a Unidade Real de Valor (URV) relativa ao dia 29 de junho de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3998"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003998
 

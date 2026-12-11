@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16742"
+id: "bcb:comunicado:16742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16742"
 titulo: "COMUNICADO N. 016742"
-data_publicacao: "2008-04-04"
+data: "2008-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores De Marechal Cândido Rondon - Sicoob Marechal"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores De Marechal Cândido Rondon - Sicoob Marechal"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016742
 

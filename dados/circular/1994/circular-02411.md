@@ -1,15 +1,20 @@
 ---
-id: "circular-2411"
+id: "bcb:circular:2411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2411"
 titulo: "Circular Nº 2.411"
-data_publicacao: "1994-03-02"
+data: "1994-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Admite que o depósito em moeda estrangeira por excesso de posição de câmbio comprada seja efetuado em espécie."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-02"
 ementa: "Admite que o depósito em moeda estrangeira por excesso de posição de câmbio comprada seja efetuado em espécie."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.411
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6836"
+id: "bcb:comunicado:6836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6836"
 titulo: "COMUNICADO N. 006836"
-data_publicacao: "1999-07-12"
+data: "1999-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administrador da Melhoramentos Gopouva S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-12"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao de autoridade judiciaria referente a ex- administrador da Melhoramentos Gopouva S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006836
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9710"
+id: "bcb:comunicado:9710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9710"
 titulo: "COMUNICADO N. 009710"
-data_publicacao: "2002-07-05"
+data: "2002-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Administradora de Consórcios Potenza Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Administradora de Consórcios Potenza Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009710
 

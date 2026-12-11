@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15444"
+id: "bcb:comunicado:15444"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15444"
 titulo: "COMUNICADO N. 015444"
-data_publicacao: "2007-03-14"
+data: "2007-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Informa sobre alteração nos cronogramas de liberação e pagamento, repactuação, renovação e renegociação de operações de crédito, no Sistema de Registro de Operações de Crédito com o Setor Público - Cadip."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15444"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-14"
 ementa: "Informa sobre alteração nos cronogramas de liberação e pagamento, repactuação, renovação e renegociação de operações de crédito, no Sistema de Registro de Operações de Crédito com o Setor Público - Cadip."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15444"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015444
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25417"
+id: "bcb:comunicado:25417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25417"
 titulo: "Comunicado Nº 25.417"
-data_publicacao: "2014-03-12"
+data: "2014-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado do Pará S/A - Banpará."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco do Estado do Pará S/A - Banpará."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.417
 

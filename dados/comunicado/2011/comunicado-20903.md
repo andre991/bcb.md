@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20903"
+id: "bcb:comunicado:20903"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20903"
 titulo: "COMUNICADO N. 020903"
-data_publicacao: "2011-04-13"
+data: "2011-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados da Quarta Colônia do RGS - Sicredi Quarta Colônia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20903"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados da Quarta Colônia do RGS - Sicredi Quarta Colônia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20903"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020903
 

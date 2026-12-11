@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3995"
+id: "bcb:carta-circular:3995"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3995"
 titulo: "Carta Circular N° 3.995"
-data_publicacao: "2019-12-26"
+data: "2019-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções de preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que tratam a Circular nº 3.398, de 23 de julho de 2008, e a Carta Circular nº 3.663, de 27 de junho de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3995"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-26"
 ementa: "Altera o Leiaute e as Instruções de preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que tratam a Circular nº 3.398, de 23 de julho de 2008, e a Carta Circular nº 3.663, de 27 de junho de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3995"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.995
 

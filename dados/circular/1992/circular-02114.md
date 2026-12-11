@@ -1,15 +1,20 @@
 ---
-id: "circular-2114"
+id: "bcb:circular:2114"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2114"
 titulo: "Circular Nº 2.114"
-data_publicacao: "1992-01-08"
+data: "1992-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO - MERCADO DE CAMBIO - MONITORAMENTO DAS OPERACOES DE CAMBIO - ESTABELECE PROCEDIMENTOS RELATIVOS AO ACOMPANHAMENTO E CONTROLE DAS OPERACOES DE CAMBIO PELO BANCO CENTRAL - ELIMINA A POSICAO DE VISTO PREVIO DO BANCO CENTRAL NOS CONTRATOS DE CAMBIO REALIZADOS NO PAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2114"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-08"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO - MERCADO DE CAMBIO - MONITORAMENTO DAS OPERACOES DE CAMBIO - ESTABELECE PROCEDIMENTOS RELATIVOS AO ACOMPANHAMENTO E CONTROLE DAS OPERACOES DE CAMBIO PELO BANCO CENTRAL - ELIMINA A POSICAO DE VISTO PREVIO DO BANCO CENTRAL NOS CONTRATOS DE CAMBIO REALIZADOS NO PAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2114"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.114
 

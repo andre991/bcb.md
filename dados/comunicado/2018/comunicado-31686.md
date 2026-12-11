@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31686"
+id: "bcb:comunicado:31686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31686"
 titulo: "Comunicado N° 31.686"
-data_publicacao: "2018-02-21"
+data: "2018-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a cessação da liquidação extrajudicial da Estratégia Investimentos S.A. Corretora de Valores e Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-21"
 ementa: "Comunica a cessação da liquidação extrajudicial da Estratégia Investimentos S.A. Corretora de Valores e Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.686
 

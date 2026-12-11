@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25334"
+id: "bcb:comunicado:25334"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25334"
 titulo: "Comunicado Nº 25.334"
-data_publicacao: "2014-02-25"
+data: "2014-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito de Livre Admissão de Associados Itaipu - Sicoob Pinhalzinho SC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25334"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito de Livre Admissão de Associados Itaipu - Sicoob Pinhalzinho SC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25334"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.334
 

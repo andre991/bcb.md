@@ -1,15 +1,20 @@
 ---
-id: "circular-857"
+id: "bcb:circular:857"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "857"
 titulo: "Circular Nº 857"
-data_publicacao: "1984-04-30"
+data: "1984-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL E AGROINDUSTRIAL - EXIGIBILIDADES. NORMAS COMPLEMENTARES A RESOLUCAO 904, DE 05/04/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=857"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-04-30"
 ementa: "CREDITO RURAL E AGROINDUSTRIAL - EXIGIBILIDADES. NORMAS COMPLEMENTARES A RESOLUCAO 904, DE 05/04/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=857"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 857
 

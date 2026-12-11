@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3759"
+id: "bcb:carta-circular:3759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3759"
 titulo: "Carta Circular N° 3.759"
-data_publicacao: "2016-03-02"
+data: "2016-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MCR - Documento 5-A, que trata do Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-02"
 ementa: "Altera o MCR - Documento 5-A, que trata do Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.759
 

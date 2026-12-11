@@ -1,15 +1,20 @@
 ---
-id: "circular-2490"
+id: "bcb:circular:2490"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2490"
 titulo: "Circular Nº 2.490"
-data_publicacao: "1994-10-19"
+data: "1994-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende o ingresso de recursos por intermédio de operações de pagamento antecipado de exportação, de que trata o art. 7º da Circular nº 1.979, de 27.06.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2490"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-19"
 ementa: "Suspende o ingresso de recursos por intermédio de operações de pagamento antecipado de exportação, de que trata o art. 7º da Circular nº 1.979, de 27.06.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2490"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.490
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2333"
+id: "bcb:comunicado:2333"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2333"
 titulo: "COMUNICADO N. 002333"
-data_publicacao: "1991-03-15"
+data: "1991-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "DA NOVA REDACAO AO ITEM II DO COMUNICA- DO N. 2.309, DE 07.02.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2333"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-15"
 ementa: "DA NOVA REDACAO AO ITEM II DO COMUNICA- DO N. 2.309, DE 07.02.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2333"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002333
 

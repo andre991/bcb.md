@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5316"
+id: "bcb:resolucao-cmn:5316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5316"
 titulo: "Resolução CMN N° 5.316"
-data_publicacao: "2026-06-25"
+data: "2026-06-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.259, de 23 de outubro de 2025, que consolida os critérios gerais para a elaboração do Balancete Combinado do Sistema Cooperativo e das Demonstrações Combinadas do Sistema Cooperativo, a remessa do Balancete Combinado do Sistema Cooperativo e a divulgação das Demonstrações Combinadas do Sistema Cooperativo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-25"
 ementa: "Altera a Resolução CMN nº 5.259, de 23 de outubro de 2025, que consolida os critérios gerais para a elaboração do Balancete Combinado do Sistema Cooperativo e das Demonstrações Combinadas do Sistema Cooperativo, a remessa do Balancete Combinado do Sistema Cooperativo e a divulgação das Demonstrações Combinadas do Sistema Cooperativo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.316
 

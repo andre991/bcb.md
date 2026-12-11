@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27305"
+id: "bcb:comunicado:27305"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27305"
 titulo: "Comunicado Nº 27.305"
-data_publicacao: "2015-02-25"
+data: "2015-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no BES Investimento do Brasil S.A. Banco de Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27305"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-25"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no BES Investimento do Brasil S.A. Banco de Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27305"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.305
 

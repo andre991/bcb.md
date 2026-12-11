@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3015"
+id: "bcb:comunicado:3015"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3015"
 titulo: "COMUNICADO N. 003015"
-data_publicacao: "1992-09-14"
+data: "1992-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "LANCAMENTO DE MOEDA EM CIRCULACAO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3015"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-14"
 ementa: "LANCAMENTO DE MOEDA EM CIRCULACAO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3015"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003015
 

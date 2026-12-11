@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21504"
+id: "bcb:comunicado:21504"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21504"
 titulo: "COMUNICADO N. 021504"
-data_publicacao: "2011-09-20"
+data: "2011-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Carmo do Rio Claro Ltda - SICOOB CREDICARMO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21504"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Carmo do Rio Claro Ltda - SICOOB CREDICARMO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21504"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021504
 

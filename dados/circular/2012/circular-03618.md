@@ -1,15 +1,20 @@
 ---
-id: "circular-3618"
+id: "bcb:circular:3618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3618"
 titulo: "Circular Nº 3.618"
-data_publicacao: "2012-12-13"
+data: "2012-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.432, de 3 de fevereiro de 2009, que dispõe sobre a constituição e o funcionamento de grupos de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-13"
 ementa: "Altera a Circular nº 3.432, de 3 de fevereiro de 2009, que dispõe sobre a constituição e o funcionamento de grupos de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.618
 

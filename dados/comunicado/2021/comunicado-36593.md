@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36593"
+id: "bcb:comunicado:36593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36593"
 titulo: "Comunicado N° 36.593"
-data_publicacao: "2021-01-04"
+data: "2021-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Ademilar Administradora de Consórcios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-04"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Ademilar Administradora de Consórcios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.593
 

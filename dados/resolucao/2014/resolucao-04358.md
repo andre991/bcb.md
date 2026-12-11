@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4358"
+id: "bcb:resolucao:4358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4358"
 titulo: "Resolução Nº 4.358"
-data_publicacao: "2014-07-31"
+data: "2014-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as faculdades de aplicação em crédito rural, amparadas na exigibilidade dos recursos obrigatórios, de que trata a Seção 2 do Capítulo 6 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-31"
 ementa: "Altera as faculdades de aplicação em crédito rural, amparadas na exigibilidade dos recursos obrigatórios, de que trata a Seção 2 do Capítulo 6 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.358
 

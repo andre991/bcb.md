@@ -1,15 +1,20 @@
 ---
-id: "circular-2829"
+id: "bcb:circular:2829"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2829"
 titulo: "Circular Nº 2.829"
-data_publicacao: "1998-08-12"
+data: "1998-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Atribui fator de ponderação de risco às operações de arrendamento operacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2829"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-12"
 ementa: "Atribui fator de ponderação de risco às operações de arrendamento operacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2829"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.829
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4432"
+id: "bcb:comunicado:4432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4432"
 titulo: "COMUNICADO N. 004432"
-data_publicacao: "1995-02-01"
+data: "1995-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 31 de janeiro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-01"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 31 de janeiro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004432
 

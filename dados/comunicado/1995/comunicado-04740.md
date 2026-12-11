@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4740"
+id: "bcb:comunicado:4740"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4740"
 titulo: "COMUNICADO N. 004740"
-data_publicacao: "1995-08-23"
+data: "1995-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 22 de agosto de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4740"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-23"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 22 de agosto de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4740"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004740
 

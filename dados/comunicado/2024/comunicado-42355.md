@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42355"
+id: "bcb:comunicado:42355"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42355"
 titulo: "Comunicado N° 42.355"
-data_publicacao: "2024-11-01"
+data: "2024-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a novembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42355"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-01"
 ementa: "Divulga a Taxa Legal (TLm), o Fator Selicm e o Fator IPCAm referentes a novembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42355"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.355
 

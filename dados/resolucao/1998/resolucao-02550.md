@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2550"
+id: "bcb:resolucao:2550"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2550"
 titulo: "Resolução Nº 2.550"
-data_publicacao: "1998-09-24"
+data: "1998-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a utilização de serviços prestados por entidades que se dediquem à divulgação de negócios no mercado de renda fixa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2550"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-24"
 ementa: "Dispõe sobre a utilização de serviços prestados por entidades que se dediquem à divulgação de negócios no mercado de renda fixa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2550"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.550
 

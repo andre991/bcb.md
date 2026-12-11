@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1476"
+id: "bcb:resolucao:1476"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1476"
 titulo: "Resolução Nº 1.476"
-data_publicacao: "1988-04-28"
+data: "1988-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Reduz para 10% (dez por cento) o percentual mínimo dos recursos poupados mediante Plano de Poupança e Investimento (PAIT), individual ou empresarial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1476"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-04-28"
 ementa: "Reduz para 10% (dez por cento) o percentual mínimo dos recursos poupados mediante Plano de Poupança e Investimento (PAIT), individual ou empresarial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1476"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.476
 

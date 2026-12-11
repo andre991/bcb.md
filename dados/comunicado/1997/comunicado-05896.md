@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5896"
+id: "bcb:comunicado:5896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5896"
 titulo: "COMUNICADO N. 005896"
-data_publicacao: "1997-11-11"
+data: "1997-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 08, 09 e 10 de novembro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-11"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 08, 09 e 10 de novembro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005896
 

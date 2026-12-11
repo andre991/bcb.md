@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12004"
+id: "bcb:comunicado:12004"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12004"
 titulo: "COMUNICADO N. 012004"
-data_publicacao: "2004-03-29"
+data: "2004-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Sumitomo Mitsui Brasileiro S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12004"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-29"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Sumitomo Mitsui Brasileiro S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12004"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012004
 

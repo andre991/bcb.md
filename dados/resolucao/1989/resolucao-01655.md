@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1655"
+id: "bcb:resolucao:1655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1655"
 titulo: "Resolução Nº 1.655"
-data_publicacao: "1989-10-26"
+data: "1989-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina a constituição, a organização e o funcionamento das sociedades corretoras de valores mobiliários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-26"
 ementa: "Disciplina a constituição, a organização e o funcionamento das sociedades corretoras de valores mobiliários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.655
 

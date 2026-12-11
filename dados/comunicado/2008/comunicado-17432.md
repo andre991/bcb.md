@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17432"
+id: "bcb:comunicado:17432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17432"
 titulo: "COMUNICADO N. 017432"
-data_publicacao: "2008-09-25"
+data: "2008-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasileiro"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-09-25"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasileiro"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017432
 

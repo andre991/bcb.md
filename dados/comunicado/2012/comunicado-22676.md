@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22676"
+id: "bcb:comunicado:22676"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22676"
 titulo: "Comunicado Nº 22.676"
-data_publicacao: "2012-06-29"
+data: "2012-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Informa o início da vigência do novo sistema Registro Comum de Operações Rurais (Recor)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22676"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-29"
 ementa: "Informa o início da vigência do novo sistema Registro Comum de Operações Rurais (Recor)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22676"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.676
 

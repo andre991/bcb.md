@@ -1,15 +1,20 @@
 ---
-id: "circular-1224"
+id: "bcb:circular:1224"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1224"
 titulo: "Circular Nº 1.224"
-data_publicacao: "1987-09-09"
+data: "1987-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ATUALIZACAO MONETARIA - UNIFORMIDADE DE PROCEDIMENTOS - EXTENSAO DAS REGRAS DA RESOLUCAO 1350, DE 01/07/87, AS OPERACOES ENQUADRADAS NA RESOLUCAO 1306, DE 10/04/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1224"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-09"
 ementa: "CREDITO RURAL - ATUALIZACAO MONETARIA - UNIFORMIDADE DE PROCEDIMENTOS - EXTENSAO DAS REGRAS DA RESOLUCAO 1350, DE 01/07/87, AS OPERACOES ENQUADRADAS NA RESOLUCAO 1306, DE 10/04/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1224"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.224
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18614"
+id: "bcb:comunicado:18614"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18614"
 titulo: "COMUNICADO N. 018614"
-data_publicacao: "2009-06-22"
+data: "2009-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nova versão do Regulamento do Grupo Técnico de Mensagens."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18614"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-22"
 ementa: "Divulga nova versão do Regulamento do Grupo Técnico de Mensagens."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18614"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018614
 

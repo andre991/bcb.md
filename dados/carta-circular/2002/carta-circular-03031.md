@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3031"
+id: "bcb:carta-circular:3031"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3031"
 titulo: "Carta Circular Nº 3.031"
-data_publicacao: "2002-07-30"
+data: "2002-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos quanto à prestação de informações e ao cálculo da exigibilidade de recolhimentocompulsório e encaixe obrigatório sobre recursos à vista, de que trata aCircular 3.134, de 10 de julho de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3031"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-30"
 ementa: "Divulga procedimentos quanto à prestação de informações e ao cálculo da exigibilidade de recolhimentocompulsório e encaixe obrigatório sobre recursos à vista, de que trata aCircular 3.134, de 10 de julho de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3031"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.031
 

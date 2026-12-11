@@ -1,15 +1,20 @@
 ---
-id: "circular-1502"
+id: "bcb:circular:1502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1502"
 titulo: "Circular Nº 1.502"
-data_publicacao: "1989-06-28"
+data: "1989-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o formulário de registro das linhas de crédito em moedas estrangeiras, para comprovar a aplicação de recursos oriundos do exterior para financiamento de exportações brasileiras, objeto de isenção, prevista no Decreto-lei nº 815/1969, art 1º, de Imposto de Renda."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-06-28"
 ementa: "Institui o formulário de registro das linhas de crédito em moedas estrangeiras, para comprovar a aplicação de recursos oriundos do exterior para financiamento de exportações brasileiras, objeto de isenção, prevista no Decreto-lei nº 815/1969, art 1º, de Imposto de Renda."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.502
 

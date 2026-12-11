@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26429"
+id: "bcb:comunicado:26429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26429"
 titulo: "Comunicado Nº 26.429"
-data_publicacao: "2014-09-11"
+data: "2014-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da Corval Corretora de Valores Mobiliários S.A., a nomeação do respectivo liquidante e a indisponibilidade dos bens do controlador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-11"
 ementa: "Comunica a decretação da liquidação extrajudicial da Corval Corretora de Valores Mobiliários S.A., a nomeação do respectivo liquidante e a indisponibilidade dos bens do controlador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.429
 

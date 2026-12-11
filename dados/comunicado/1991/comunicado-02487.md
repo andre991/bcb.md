@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2487"
+id: "bcb:comunicado:2487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2487"
 titulo: "COMUNICADO N. 002487"
-data_publicacao: "1991-08-02"
+data: "1991-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS SOBRE COMUNICA- CAO RELATIVA A CONCESSAO DE VANTAGENS NA CAPTACAO DE RECURSOS JUNTO AO PUBLI- CO - RESOLUCAO N. 1.854, DE 31.07.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-02"
 ementa: "PRESTA ESCLARECIMENTOS SOBRE COMUNICA- CAO RELATIVA A CONCESSAO DE VANTAGENS NA CAPTACAO DE RECURSOS JUNTO AO PUBLI- CO - RESOLUCAO N. 1.854, DE 31.07.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002487
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8744"
+id: "bcb:comunicado:8744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8744"
 titulo: "COMUNICADO N. 008744"
-data_publicacao: "2001-08-13"
+data: "2001-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na BBV Corretora de Cambio e Valores Mobiliarios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-13"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na BBV Corretora de Cambio e Valores Mobiliarios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008744
 

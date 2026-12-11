@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3224"
+id: "bcb:resolucao:3224"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3224"
 titulo: "Resolução Nº 3.224"
-data_publicacao: "2004-07-29"
+data: "2004-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as exigibilidades de aplicação em crédito rural ao amparo dos recursos obrigatórios (MCR 6-2) e da poupança rural (MCR 6-4), sobre Depósito Interfinanceiro Vinculado ao Crédito Rural (DIR), sobre a Declaração de Aptidão ao Pronaf (DAP) do Pronaf e prazos do Proagro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3224"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-29"
 ementa: "Dispõe sobre as exigibilidades de aplicação em crédito rural ao amparo dos recursos obrigatórios (MCR 6-2) e da poupança rural (MCR 6-4), sobre Depósito Interfinanceiro Vinculado ao Crédito Rural (DIR), sobre a Declaração de Aptidão ao Pronaf (DAP) do Pronaf e prazos do Proagro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3224"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.224
 

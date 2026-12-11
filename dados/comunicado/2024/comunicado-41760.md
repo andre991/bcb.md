@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41760"
+id: "bcb:comunicado:41760"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41760"
 titulo: "Comunicado N° 41.760"
-data_publicacao: "2024-06-19"
+data: "2024-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/08/2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41760"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-19"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/08/2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41760"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.760
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-102"
+id: "bcb:ato-do-presidente:102"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "102"
 titulo: "ATO-PRESI N. 000102"
-data_publicacao: "1994-10-19"
+data: "1994-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. SERGIO CIPOLATTI RODRIGUES DE LIMA das funcoes de liquidante da APESP - Associacao de Poupanca e Em- prestimo de Sao Paulo - Em Liquidacao Extrajudicial, com sede na ci- dade de Sao Paulo;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=102"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-19"
 ementa: "I - dispensar o Sr. SERGIO CIPOLATTI RODRIGUES DE LIMA das funcoes de liquidante da APESP - Associacao de Poupanca e Em- prestimo de Sao Paulo - Em Liquidacao Extrajudicial, com sede na ci- dade de Sao Paulo;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=102"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000102
 

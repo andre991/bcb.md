@@ -1,15 +1,20 @@
 ---
-id: "resolucao-13"
+id: "bcb:resolucao:13"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "13"
 titulo: "Resolução Nº 13"
-data_publicacao: "1965-12-28"
+data: "1965-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA A SUBSCRICAO DE ACOES DAS SOCIEDADES ANONIMAS DE CAPITAL AUTORIZADO, CUJAS ACOES SEJAM NOMINATIVAS, OU ENDOSSAVEIS, CONSTITUIDAS COM CAPITAL SUBSCRITO INFERIOR AO AUTORIZADO PELO ESTATUTO SOCIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=13"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-12-28"
 ementa: "REGULAMENTA A SUBSCRICAO DE ACOES DAS SOCIEDADES ANONIMAS DE CAPITAL AUTORIZADO, CUJAS ACOES SEJAM NOMINATIVAS, OU ENDOSSAVEIS, CONSTITUIDAS COM CAPITAL SUBSCRITO INFERIOR AO AUTORIZADO PELO ESTATUTO SOCIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=13"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 13
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3925"
+id: "bcb:resolucao:3925"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3925"
 titulo: "Resolução Nº 3.925"
-data_publicacao: "2010-11-25"
+data: "2010-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o inciso X do § 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001, e revoga a Resolução nº 3.891, de 29 de julho de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3925"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-25"
 ementa: "Altera o inciso X do § 1º do art. 9º da Resolução nº 2.827, de 30 de março de 2001, e revoga a Resolução nº 3.891, de 29 de julho de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3925"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.925
 

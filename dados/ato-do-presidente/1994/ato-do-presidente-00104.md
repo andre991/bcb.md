@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-104"
+id: "bcb:ato-do-presidente:104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "104"
 titulo: "ATO-PRESI N. 000104"
-data_publicacao: "1994-10-25"
+data: "1994-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. FELIPE DA COSTA CAMELO das funcoes de liquidante do CONSORCIO BH MINAS S/C LTDA. - Em Liquidacao Extra- judicial, com sede na cidade de Belo Horionte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-25"
 ementa: "I - dispensar o Sr. FELIPE DA COSTA CAMELO das funcoes de liquidante do CONSORCIO BH MINAS S/C LTDA. - Em Liquidacao Extra- judicial, com sede na cidade de Belo Horionte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000104
 

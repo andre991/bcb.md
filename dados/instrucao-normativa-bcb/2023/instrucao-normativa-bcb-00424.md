@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-424"
+id: "bcb:instrucao-normativa-bcb:424"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "424"
 titulo: "Instrução Normativa BCB N° 424"
-data_publicacao: "2023-11-29"
+data: "2023-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o leiaute do documento Relatório de Pilar 3, de que tratam a Resolução BCB nº 54, de 16 de dezembro de 2020, e a Instrução Normativa nº 385, de 30 de maio de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=424"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-29"
 ementa: "Altera o leiaute do documento Relatório de Pilar 3, de que tratam a Resolução BCB nº 54, de 16 de dezembro de 2020, e a Instrução Normativa nº 385, de 30 de maio de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=424"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 424
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43463"
+id: "bcb:comunicado:43463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43463"
 titulo: "Comunicado N° 43.463"
-data_publicacao: "2025-07-08"
+data: "2025-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os percentuais máximos aceitáveis, objeto do artigo 16 e seu parágrafo único, do Regulamento de Custódia de Numerário."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-08"
 ementa: "Divulga os percentuais máximos aceitáveis, objeto do artigo 16 e seu parágrafo único, do Regulamento de Custódia de Numerário."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.463
 

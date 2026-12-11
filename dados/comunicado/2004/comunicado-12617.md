@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12617"
+id: "bcb:comunicado:12617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12617"
 titulo: "COMUNICADO N. 012617"
-data_publicacao: "2004-10-26"
+data: "2004-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de conselheiro nas Companhia de Arrendamento Mercantil Renault do Brasil e Companhia de Crédito, Financiamento e Investimento Renault do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de conselheiro nas Companhia de Arrendamento Mercantil Renault do Brasil e Companhia de Crédito, Financiamento e Investimento Renault do Brasil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012617
 

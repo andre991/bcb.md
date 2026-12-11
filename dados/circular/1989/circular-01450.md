@@ -1,15 +1,20 @@
 ---
-id: "circular-1450"
+id: "bcb:circular:1450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1450"
 titulo: "Circular Nº 1.450"
-data_publicacao: "1989-02-27"
+data: "1989-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre conversão em Cruzados Novos dos limites operacionais existentes no âmbito do SFH e expressos em OTN."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-27"
 ementa: "Baixa normas sobre conversão em Cruzados Novos dos limites operacionais existentes no âmbito do SFH e expressos em OTN."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.450
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24948"
+id: "bcb:comunicado:24948"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24948"
 titulo: "Comunicado Nº 24.948"
-data_publicacao: "2013-12-09"
+data: "2013-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão do Vale do Rio Grande Ltda. - SICOOB Uberaba."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24948"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão do Vale do Rio Grande Ltda. - SICOOB Uberaba."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24948"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.948
 

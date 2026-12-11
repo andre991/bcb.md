@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18111"
+id: "bcb:comunicado:18111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18111"
 titulo: "COMUNICADO N. 018111"
-data_publicacao: "2009-02-26"
+data: "2009-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Mercabenco Mercantil e Administradora de Bens e Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Mercabenco Mercantil e Administradora de Bens e Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018111
 

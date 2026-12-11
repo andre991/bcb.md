@@ -1,15 +1,20 @@
 ---
-id: "circular-117"
+id: "bcb:circular:117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "117"
 titulo: "Circular Nº 117"
-data_publicacao: "1968-05-13"
+data: "1968-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "ADIAMENTO DA IMPLEMENTACAO DO SISTEMA DE CARACTERES MAGNETICOS (CMC-7) E PADRONIZACAO DO CHEQUE AOS ESTABELECIMENTOS BANCARIOS, TENDO EM VISTA AS MEDIDAS APROVADAS PELA DIRETORIA EM SESSAO DE 02/05/68."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-05-13"
 ementa: "ADIAMENTO DA IMPLEMENTACAO DO SISTEMA DE CARACTERES MAGNETICOS (CMC-7) E PADRONIZACAO DO CHEQUE AOS ESTABELECIMENTOS BANCARIOS, TENDO EM VISTA AS MEDIDAS APROVADAS PELA DIRETORIA EM SESSAO DE 02/05/68."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 117
 

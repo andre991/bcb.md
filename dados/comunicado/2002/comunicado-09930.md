@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9930"
+id: "bcb:comunicado:9930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9930"
 titulo: "COMUNICADO N. 009930"
-data_publicacao: "2002-08-21"
+data: "2002-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações de venda de Notas do do Banco Central do Brasil - Série Especial (NBCE) vinculadas à reali- zação de operações de swap a cota- ções preestabelecidas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-21"
 ementa: "Divulga condições para a realização de operações de venda de Notas do do Banco Central do Brasil - Série Especial (NBCE) vinculadas à reali- zação de operações de swap a cota- ções preestabelecidas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009930
 

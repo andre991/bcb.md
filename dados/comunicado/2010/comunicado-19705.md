@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19705"
+id: "bcb:comunicado:19705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19705"
 titulo: "COMUNICADO N. 019705"
-data_publicacao: "2010-05-12"
+data: "2010-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Banif Corretora de Valores e Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Banif Corretora de Valores e Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019705
 

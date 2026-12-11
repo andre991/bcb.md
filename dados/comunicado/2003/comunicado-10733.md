@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10733"
+id: "bcb:comunicado:10733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10733"
 titulo: "COMUNICADO N. 010733"
-data_publicacao: "2003-02-14"
+data: "2003-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Sofisa S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Sofisa S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010733
 

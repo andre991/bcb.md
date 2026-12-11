@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16394"
+id: "bcb:comunicado:16394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16394"
 titulo: "COMUNICADO N. 016394"
-data_publicacao: "2007-12-28"
+data: "2007-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores de Lages - CREDICOMIN"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores de Lages - CREDICOMIN"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016394
 

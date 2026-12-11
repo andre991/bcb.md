@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46210"
+id: "bcb:comunicado:46210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46210"
 titulo: "Comunicado N° 46.210"
-data_publicacao: "2026-10-30"
+data: "2026-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito não rural realizadas com recursos dos Fundos Constitucionais de Financiamento do Norte (FNO), do Nordeste (FNE) e do Centro-Oeste (FCO) para o período de 1º de janeiro de 2027 a 30 de junho de 2027."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-30"
 ementa: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito não rural realizadas com recursos dos Fundos Constitucionais de Financiamento do Norte (FNO), do Nordeste (FNE) e do Centro-Oeste (FCO) para o período de 1º de janeiro de 2027 a 30 de junho de 2027."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.210
 

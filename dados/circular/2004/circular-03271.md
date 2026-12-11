@@ -1,15 +1,20 @@
 ---
-id: "circular-3271"
+id: "bcb:circular:3271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3271"
 titulo: "Circular Nº 3.271"
-data_publicacao: "2004-12-21"
+data: "2004-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento sobre o Módulo Registro de Operações Financeiras (Rof) do Registro Declaratório Eletrônico (RDE) referente a empréstimos entre residentes ou domiciliados no País e residentes ou domiciliados no exterior, instituído pela Circular 3.027, de 22 de fevereiro de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-21"
 ementa: "Altera o regulamento sobre o Módulo Registro de Operações Financeiras (Rof) do Registro Declaratório Eletrônico (RDE) referente a empréstimos entre residentes ou domiciliados no País e residentes ou domiciliados no exterior, instituído pela Circular 3.027, de 22 de fevereiro de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.271
 

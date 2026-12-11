@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4494"
+id: "bcb:resolucao:4494"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4494"
 titulo: "Resolução N° 4.494"
-data_publicacao: "2016-05-31"
+data: "2016-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições do Capítulo 5 do Manual de Crédito Rural (MCR), que trata sobre concessão de créditos a cooperativas de produção agropecuária."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4494"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-31"
 ementa: "Altera disposições do Capítulo 5 do Manual de Crédito Rural (MCR), que trata sobre concessão de créditos a cooperativas de produção agropecuária."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4494"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.494
 

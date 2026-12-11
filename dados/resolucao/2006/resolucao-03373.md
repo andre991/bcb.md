@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3373"
+id: "bcb:resolucao:3373"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3373"
 titulo: "Resolução Nº 3.373"
-data_publicacao: "2006-06-19"
+data: "2006-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a reprogramação de parcelas vencidas e a concessão de prazo para pagamento de parcelas vincendas, em 2006, de operações de investimento agropecuário."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3373"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-19"
 ementa: "Dispõe sobre a reprogramação de parcelas vencidas e a concessão de prazo para pagamento de parcelas vincendas, em 2006, de operações de investimento agropecuário."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3373"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.373
 

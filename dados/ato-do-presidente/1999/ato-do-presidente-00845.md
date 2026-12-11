@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-845"
+id: "bcb:ato-do-presidente:845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "845"
 titulo: "ATO-PRESI N. 000845"
-data_publicacao: "1999-03-23"
+data: "1999-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao extrajudicial da DISTRIBUIDORA UNITED DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 00.394.116/0001-52), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-23"
 ementa: "I - decretar, por extensao, a liquidacao extrajudicial da DISTRIBUIDORA UNITED DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 00.394.116/0001-52), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000845
 

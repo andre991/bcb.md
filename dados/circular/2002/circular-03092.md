@@ -1,15 +1,20 @@
 ---
-id: "circular-3092"
+id: "bcb:circular:3092"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3092"
 titulo: "Circular Nº 3.092"
-data_publicacao: "2002-03-01"
+data: "2002-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine as regras do recolhimento compulsório e do encaixe obrigatório sobre garantia por fiança bancária."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3092"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-01"
 ementa: "Redefine as regras do recolhimento compulsório e do encaixe obrigatório sobre garantia por fiança bancária."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3092"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.092
 

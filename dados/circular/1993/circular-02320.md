@@ -1,15 +1,20 @@
 ---
-id: "circular-2320"
+id: "bcb:circular:2320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2320"
 titulo: "Circular Nº 2.320"
-data_publicacao: "1993-06-09"
+data: "1993-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA E CONSOLIDA NORMAS SOBRE CLASSIFICAÇÃO DE PRODUTORES E EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-09"
 ementa: "ALTERA E CONSOLIDA NORMAS SOBRE CLASSIFICAÇÃO DE PRODUTORES E EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.320
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1451"
+id: "bcb:resolucao:1451"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1451"
 titulo: "Resolução Nº 1.451"
-data_publicacao: "1988-01-15"
+data: "1988-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "REVISAO DOS PRECOS MINIMOS DOS ALHOS NOBRE E COMUM, SAFRA 1987 1988, PARA TODO O TERRITORIO NACIONAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1451"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-01-15"
 ementa: "REVISAO DOS PRECOS MINIMOS DOS ALHOS NOBRE E COMUM, SAFRA 1987 1988, PARA TODO O TERRITORIO NACIONAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1451"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.451
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-557"
+id: "bcb:resolucao-bcb:557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "557"
 titulo: "Resolução BCB N° 557"
-data_publicacao: "2026-04-23"
+data: "2026-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Define o quadro demonstrativo de Cargos Comissionados Executivos – CCE e de Funções Comissionadas Executivas – FCE e a estrutura regimental do Conselho de Controle de Atividades Financeiras – Coaf."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-23"
 ementa: "Define o quadro demonstrativo de Cargos Comissionados Executivos – CCE e de Funções Comissionadas Executivas – FCE e a estrutura regimental do Conselho de Controle de Atividades Financeiras – Coaf."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 557
 

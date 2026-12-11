@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3261"
+id: "bcb:resolucao:3261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3261"
 titulo: "Resolução Nº 3.261"
-data_publicacao: "2005-01-28"
+data: "2005-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca do exercício das atividades de administração e de gestão de fundos de investimento, bem como de distribuição de quotas desses condomínios e de captação de ordens pulverizadas de venda de ações."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-28"
 ementa: "Dispõe acerca do exercício das atividades de administração e de gestão de fundos de investimento, bem como de distribuição de quotas desses condomínios e de captação de ordens pulverizadas de venda de ações."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.261
 

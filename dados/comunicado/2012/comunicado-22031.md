@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22031"
+id: "bcb:comunicado:22031"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22031"
 titulo: "Comunicado Nº 22.031"
-data_publicacao: "2012-02-17"
+data: "2012-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Banif Corretora de Valores e Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22031"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-17"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Banif Corretora de Valores e Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22031"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.031
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22782"
+id: "bcb:comunicado:22782"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22782"
 titulo: "Comunicado Nº 22.782"
-data_publicacao: "2012-07-31"
+data: "2012-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da DEUTSCHE SPARKSSEN LEASING DO BRASIL S.A. - SOCIEDADE DE ARRENDAMENTO MERCANTIL e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22782"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-31"
 ementa: "Divulga Declaração de Propósito relativa à constituição da DEUTSCHE SPARKSSEN LEASING DO BRASIL S.A. - SOCIEDADE DE ARRENDAMENTO MERCANTIL e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22782"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.782
 

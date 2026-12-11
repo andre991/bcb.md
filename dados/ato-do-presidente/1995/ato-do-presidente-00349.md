@@ -1,14 +1,18 @@
 ---
-id: "ato-do-presidente-349"
+id: "bcb:ato-do-presidente:349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "349"
 titulo: "ATO-PRESI N. 000349"
-data_publicacao: "1995-08-09"
+data: "1995-08-09"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-09"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000349
 

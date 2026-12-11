@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29704"
+id: "bcb:comunicado:29704"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29704"
 titulo: "Comunicado N° 29.704"
-data_publicacao: "2016-07-13"
+data: "2016-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Mercantil de Investimentos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29704"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-13"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Mercantil de Investimentos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29704"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.704
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-607"
+id: "bcb:resolucao:607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "607"
 titulo: "Resolução Nº 607"
-data_publicacao: "1980-04-02"
+data: "1980-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL - OBRIGATORIEDADE DE AUDITORIA SEMESTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-04-02"
 ementa: "INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL - OBRIGATORIEDADE DE AUDITORIA SEMESTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 607
 

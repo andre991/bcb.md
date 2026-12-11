@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40059"
+id: "bcb:comunicado:40059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40059"
 titulo: "Comunicado N° 40.059"
-data_publicacao: "2023-04-17"
+data: "2023-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-17"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.059
 

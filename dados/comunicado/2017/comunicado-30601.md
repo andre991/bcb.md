@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30601"
+id: "bcb:comunicado:30601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30601"
 titulo: "Comunicado N° 30.601"
-data_publicacao: "2017-04-07"
+data: "2017-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Standard Chartered Bank (Brasil) S.A. Banco de Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Standard Chartered Bank (Brasil) S.A. Banco de Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.601
 

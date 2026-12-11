@@ -1,15 +1,20 @@
 ---
-id: "circular-2533"
+id: "bcb:circular:2533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2533"
 titulo: "Circular Nº 2.533"
-data_publicacao: "1995-01-04"
+data: "1995-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a publicação das demonstrações financeiras da data-base de 31.12.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-04"
 ementa: "Dispõe sobre a publicação das demonstrações financeiras da data-base de 31.12.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.533
 

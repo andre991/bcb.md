@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27043"
+id: "bcb:comunicado:27043"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27043"
 titulo: "Comunicado Nº 27.043"
-data_publicacao: "2015-01-06"
+data: "2015-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o arquivamento dos inquéritos e o levantamento do gravame de indisponibilidade sobre os bens dos ex-administradores da Adolpho Oliveira e Associados Distribuidora de Títulos e Valores Mobiliários S.A. e da Adolpho Oliveira e Associados Corretora de Valores e Câmbio S.A., bem como a permanência da indisponibilidade de seus bens em relação ao Banco Adolpho Oliveira e Associados S.A., conforme consta do Comunicado nº 4.283, de 14 de novembro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27043"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-06"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o arquivamento dos inquéritos e o levantamento do gravame de indisponibilidade sobre os bens dos ex-administradores da Adolpho Oliveira e Associados Distribuidora de Títulos e Valores Mobiliários S.A. e da Adolpho Oliveira e Associados Corretora de Valores e Câmbio S.A., bem como a permanência da indisponibilidade de seus bens em relação ao Banco Adolpho Oliveira e Associados S.A., conforme consta do Comunicado nº 4.283, de 14 de novembro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27043"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.043
 

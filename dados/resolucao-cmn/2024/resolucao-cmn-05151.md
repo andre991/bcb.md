@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5151"
+id: "bcb:resolucao-cmn:5151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5151"
 titulo: "Resolução CMN N° 5.151"
-data_publicacao: "2024-07-03"
+data: "2024-07-03"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas a serem aplicadas às operações de crédito rural contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-03"
 ementa: "Ajusta normas a serem aplicadas às operações de crédito rural contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.151
 

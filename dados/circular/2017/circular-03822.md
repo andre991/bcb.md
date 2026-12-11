@@ -1,15 +1,20 @@
 ---
-id: "circular-3822"
+id: "bcb:circular:3822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3822"
 titulo: "Circular N° 3.822"
-data_publicacao: "2017-01-20"
+data: "2017-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições inseridas pela Circular nº 3.814, de 7 de dezembro de 2016, na Circular nº 3.689, de 16 de dezembro de 2013, que regulamenta, no âmbito do Banco Central do Brasil, as disposições sobre o capital estrangeiro no País e sobre o capital brasileiro no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-20"
 ementa: "Altera disposições inseridas pela Circular nº 3.814, de 7 de dezembro de 2016, na Circular nº 3.689, de 16 de dezembro de 2013, que regulamenta, no âmbito do Banco Central do Brasil, as disposições sobre o capital estrangeiro no País e sobre o capital brasileiro no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.822
 

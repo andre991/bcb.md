@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40568"
+id: "bcb:comunicado:40568"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40568"
 titulo: "Comunicado N° 40.568"
-data_publicacao: "2023-08-22"
+data: "2023-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 19, 20 e 21 de agosto de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40568"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-22"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 19, 20 e 21 de agosto de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40568"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.568
 

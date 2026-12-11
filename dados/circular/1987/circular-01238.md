@@ -1,15 +1,20 @@
 ---
-id: "circular-1238"
+id: "bcb:circular:1238"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1238"
 titulo: "Circular Nº 1.238"
-data_publicacao: "1987-10-07"
+data: "1987-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - FIXACAO DE ENCARGOS FINANCEIROS NO PERIODO DE 01/09/87 A 29/01/88 PARA AS OPERACOES DE CREDITO RURAL DE INVESTIMENTO AINDA REGIDAS PELA RESOLUCAO 1131, DE 15/05/86: EXPLORACAO DE CAFE, CACAU, CANA-DE-ACUCAR E SERINGA, NA REGIAO SUDAM / SUDENE, VALE DO JEQUITINHONHA E ESPIRITO SANTO E OPERACOES DO PROGRAMA DE IRRGACAO DO NORDESTE (PROINE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1238"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-10-07"
 ementa: "CREDITO RURAL - FIXACAO DE ENCARGOS FINANCEIROS NO PERIODO DE 01/09/87 A 29/01/88 PARA AS OPERACOES DE CREDITO RURAL DE INVESTIMENTO AINDA REGIDAS PELA RESOLUCAO 1131, DE 15/05/86: EXPLORACAO DE CAFE, CACAU, CANA-DE-ACUCAR E SERINGA, NA REGIAO SUDAM / SUDENE, VALE DO JEQUITINHONHA E ESPIRITO SANTO E OPERACOES DO PROGRAMA DE IRRGACAO DO NORDESTE (PROINE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1238"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.238
 

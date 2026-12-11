@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2755"
+id: "bcb:resolucao:2755"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2755"
 titulo: "Resolução Nº 2.755"
-data_publicacao: "2000-06-29"
+data: "2000-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Programa de Desenvolvimento da Ovinocaprinocultura, ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2755"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-29"
 ementa: "Institui o Programa de Desenvolvimento da Ovinocaprinocultura, ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2755"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.755
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2693"
+id: "bcb:carta-circular:2693"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2693"
 titulo: "Carta Circular Nº 2.693"
-data_publicacao: "1996-10-21"
+data: "1996-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Determina a prestacao de informacoes sobre taxa de administracao e numero de quotistas de Fundos de Investimento Financeiro (FIF) e de Fundos de Aplicacao em Quotas de Fundos de Investimento Financeiro (FAQFIF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2693"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-21"
 ementa: "Determina a prestacao de informacoes sobre taxa de administracao e numero de quotistas de Fundos de Investimento Financeiro (FIF) e de Fundos de Aplicacao em Quotas de Fundos de Investimento Financeiro (FAQFIF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2693"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.693
 

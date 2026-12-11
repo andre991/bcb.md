@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2587"
+id: "bcb:comunicado:2587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2587"
 titulo: "COMUNICADO N. 002587"
-data_publicacao: "1991-11-07"
+data: "1991-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 08, 11 E 12 DE NOVEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-07"
 ementa: "FIXA A TRD PARA OS DIAS 08, 11 E 12 DE NOVEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002587
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18897"
+id: "bcb:comunicado:18897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18897"
 titulo: "COMUNICADO N. 018897"
-data_publicacao: "2009-09-17"
+data: "2009-09-17"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-17"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018897
 

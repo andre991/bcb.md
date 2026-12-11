@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-230"
+id: "bcb:instrucao-normativa-bcb:230"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "230"
 titulo: "Instrução Normativa BCB N° 230"
-data_publicacao: "2022-01-17"
+data: "2022-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, altera e exclui rubricas contábeis no Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=230"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-17"
 ementa: "Cria, altera e exclui rubricas contábeis no Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=230"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 230
 

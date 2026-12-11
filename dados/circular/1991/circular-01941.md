@@ -1,15 +1,20 @@
 ---
-id: "circular-1941"
+id: "bcb:circular:1941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1941"
 titulo: "Circular Nº 1.941"
-data_publicacao: "1991-04-17"
+data: "1991-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "TITULOS DA DIVIDA PUBLICA DE EMISSAO DE ESTADO OU MUNICIPIO MUNICIPIO INTEGRANTES DE CARTEIRA DE FUNDOS DE APLICACAO FINANCEIRA (FUNDAO) - DISPENSA O TRATAMENTO PREVISTO NA CIRCULAR 1912, DE 06/03/91, AOS BANCOS ADMINISTRADORES DE FUNDOS DE LIQUIDEZ DE TITULOS ESTADUAISOU MUNICIPAIS, CUJOS ENTES EMISSORES TENHAM SIDO CONTEMPLADOS COM OCREDENCIAMENTO DE SEUS TITULOS PELO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-17"
 ementa: "TITULOS DA DIVIDA PUBLICA DE EMISSAO DE ESTADO OU MUNICIPIO MUNICIPIO INTEGRANTES DE CARTEIRA DE FUNDOS DE APLICACAO FINANCEIRA (FUNDAO) - DISPENSA O TRATAMENTO PREVISTO NA CIRCULAR 1912, DE 06/03/91, AOS BANCOS ADMINISTRADORES DE FUNDOS DE LIQUIDEZ DE TITULOS ESTADUAISOU MUNICIPAIS, CUJOS ENTES EMISSORES TENHAM SIDO CONTEMPLADOS COM OCREDENCIAMENTO DE SEUS TITULOS PELO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.941
 

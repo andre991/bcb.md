@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4378"
+id: "bcb:resolucao:4378"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4378"
 titulo: "Resolução Nº 4.378"
-data_publicacao: "2014-10-30"
+data: "2014-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Permite que o excesso de aplicação em investimento pecuário, de que trata a faculdade prevista no MCR 6-2-13-“c”, seja computado para cumprimento da Exigibilidade dos Recursos Obrigatórios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4378"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-30"
 ementa: "Permite que o excesso de aplicação em investimento pecuário, de que trata a faculdade prevista no MCR 6-2-13-“c”, seja computado para cumprimento da Exigibilidade dos Recursos Obrigatórios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4378"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.378
 

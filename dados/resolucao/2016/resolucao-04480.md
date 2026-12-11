@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4480"
+id: "bcb:resolucao:4480"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4480"
 titulo: "Resolução N° 4.480"
-data_publicacao: "2016-04-25"
+data: "2016-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a abertura e o encerramento de contas de depósitos por meio eletrônico e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4480"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-25"
 ementa: "Dispõe sobre a abertura e o encerramento de contas de depósitos por meio eletrônico e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4480"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.480
 

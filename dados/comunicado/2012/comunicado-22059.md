@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22059"
+id: "bcb:comunicado:22059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22059"
 titulo: "Comunicado Nº 22.059"
-data_publicacao: "2012-02-28"
+data: "2012-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Micro Regiões de Goiânia e Adjacentes Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Micro Regiões de Goiânia e Adjacentes Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.059
 

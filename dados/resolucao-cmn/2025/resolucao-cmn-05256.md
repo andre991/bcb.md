@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5256"
+id: "bcb:resolucao-cmn:5256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5256"
 titulo: "Resolução CMN N° 5.256"
-data_publicacao: "2025-10-10"
+data: "2025-10-10"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre os financiamentos ao amparo de recursos do Fundo Nacional de Investimento em Infraestrutura Social – FIIS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-10"
 ementa: "Dispõe sobre os financiamentos ao amparo de recursos do Fundo Nacional de Investimento em Infraestrutura Social – FIIS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.256
 

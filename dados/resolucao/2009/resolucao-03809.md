@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3809"
+id: "bcb:resolucao:3809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3809"
 titulo: "Resolução Nº 3.809"
-data_publicacao: "2009-10-28"
+data: "2009-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a adoção dos procedimentos de classificação, registro contábil e divulgação das operações de venda ou de transferência de ativos financeiros de que trata a Resolução nº 3.533, de 31 de janeiro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-28"
 ementa: "Dispõe sobre a adoção dos procedimentos de classificação, registro contábil e divulgação das operações de venda ou de transferência de ativos financeiros de que trata a Resolução nº 3.533, de 31 de janeiro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.809
 

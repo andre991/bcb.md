@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30698"
+id: "bcb:comunicado:30698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30698"
 titulo: "Comunicado N° 30.698"
-data_publicacao: "2017-05-05"
+data: "2017-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Sicoob Credicom Cooperativa de Economia e Crédito Mútuo dos Médicos e Profissionais da Área de Saúde de Minas Gerais Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Sicoob Credicom Cooperativa de Economia e Crédito Mútuo dos Médicos e Profissionais da Área de Saúde de Minas Gerais Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.698
 

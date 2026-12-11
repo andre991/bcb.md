@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4841"
+id: "bcb:resolucao-cmn:4841"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4841"
 titulo: "Resolução CMN N° 4.841"
-data_publicacao: "2020-07-30"
+data: "2020-07-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 3.854, de 27 de maio de 2010, que dispõe sobre a declaração de bens e valores possuídos no exterior por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4841"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-30"
 ementa: "Altera a Resolução nº 3.854, de 27 de maio de 2010, que dispõe sobre a declaração de bens e valores possuídos no exterior por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4841"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.841
 

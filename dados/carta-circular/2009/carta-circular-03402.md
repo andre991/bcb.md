@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3402"
+id: "bcb:carta-circular:3402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3402"
 titulo: "Carta Circular Nº 3.402"
-data_publicacao: "2009-06-23"
+data: "2009-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados para a operação de participante no serviço de inserção de mensagens em regime de contingência do Sistema de Transferência de Reservas - STR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-23"
 ementa: "Divulga procedimentos a serem observados para a operação de participante no serviço de inserção de mensagens em regime de contingência do Sistema de Transferência de Reservas - STR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.402
 

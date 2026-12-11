@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12664"
+id: "bcb:comunicado:12664"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12664"
 titulo: "COMUNICADO N. 012664"
-data_publicacao: "2004-11-13"
+data: "2004-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a decretação da intervenção nas empresas Banco Santos S.A. e Santos Corretora de Câmbio e Valores S.A., a nomeação do respectivo interventor e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12664"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-13"
 ementa: "Comunica às instituições financeiras e bolsas de valores a decretação da intervenção nas empresas Banco Santos S.A. e Santos Corretora de Câmbio e Valores S.A., a nomeação do respectivo interventor e a incidência de indisponibilidade sobre os bens dos controladores e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12664"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012664
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3245"
+id: "bcb:resolucao:3245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3245"
 titulo: "Resolução Nº 3.245"
-data_publicacao: "2004-11-25"
+data: "2004-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução 2.689, de 2000, que dispõe sobre aplicações de investidor não-residente nos mercados financeiro e de capitais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-25"
 ementa: "Altera a Resolução 2.689, de 2000, que dispõe sobre aplicações de investidor não-residente nos mercados financeiro e de capitais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.245
 

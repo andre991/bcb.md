@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41136"
+id: "bcb:comunicado:41136"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41136"
 titulo: "Comunicado N° 41.136"
-data_publicacao: "2024-01-16"
+data: "2024-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 13, 14 e 15 de janeiro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41136"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-16"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 13, 14 e 15 de janeiro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41136"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.136
 

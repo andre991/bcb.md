@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2713"
+id: "bcb:resolucao:2713"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2713"
 titulo: "Resolução Nº 2.713"
-data_publicacao: "2000-04-07"
+data: "2000-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre financiamentos rurais ao amparo de recursos da Linha de Crédito de Investimento para Agregação de Renda à Atividade Rural (AGREGAR), do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2713"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-04-07"
 ementa: "Dispõe sobre financiamentos rurais ao amparo de recursos da Linha de Crédito de Investimento para Agregação de Renda à Atividade Rural (AGREGAR), do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2713"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.713
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-146"
+id: "bcb:ato-de-diretor:146"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "146"
 titulo: "ATO-DE-DIRETOR N. 000146"
-data_publicacao: "2000-02-10"
+data: "2000-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa CONSORCIO NACIONAL APIS S/C LTDA. - Em Liquidacao Extrajudicial (CNPJ n. 49.134.018/0001-75), com sede em Londrina (PR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=146"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-10"
 ementa: "Prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa CONSORCIO NACIONAL APIS S/C LTDA. - Em Liquidacao Extrajudicial (CNPJ n. 49.134.018/0001-75), com sede em Londrina (PR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=146"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000146
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2265"
+id: "bcb:comunicado:2265"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2265"
 titulo: "COMUNICADO N. 002265"
-data_publicacao: "1990-12-21"
+data: "1990-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTO SOBRE A CONVERSAO EM CRUZEIROS DE RECURSOS EM CRUZADOS NOVOS DE TITULARIDADE DE PESSOAS COM MAIS DE 65 ANOS DE IDADE, DE QUE TRATA A CIRCULAR N. 1.858, 13.12.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2265"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-21"
 ementa: "PRESTA ESCLARECIMENTO SOBRE A CONVERSAO EM CRUZEIROS DE RECURSOS EM CRUZADOS NOVOS DE TITULARIDADE DE PESSOAS COM MAIS DE 65 ANOS DE IDADE, DE QUE TRATA A CIRCULAR N. 1.858, 13.12.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2265"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002265
 

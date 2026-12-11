@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4070"
+id: "bcb:carta-circular:4070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4070"
 titulo: "Carta Circular N° 4.070"
-data_publicacao: "2020-07-16"
+data: "2020-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta Circular nº 4.056, de 25 de maio de 2020, que estabelece os procedimentos necessários para a adesão ao arranjo de pagamentos instantâneos (PIX), desde o seu lançamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-16"
 ementa: "Altera a Carta Circular nº 4.056, de 25 de maio de 2020, que estabelece os procedimentos necessários para a adesão ao arranjo de pagamentos instantâneos (PIX), desde o seu lançamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.070
 

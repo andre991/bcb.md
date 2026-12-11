@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28093"
+id: "bcb:comunicado:28093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28093"
 titulo: "Comunicado Nº 28.093"
-data_publicacao: "2015-07-01"
+data: "2015-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito (CPI) do HSBC, do Senado Federal (CPIHSBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-01"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito (CPI) do HSBC, do Senado Federal (CPIHSBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.093
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29047"
+id: "bcb:comunicado:29047"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29047"
 titulo: "Comunicado N° 29.047"
-data_publicacao: "2016-01-28"
+data: "2016-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Manual de Redes do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29047"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-28"
 ementa: "Comunica publicação de nova versão do Manual de Redes do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29047"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.047
 

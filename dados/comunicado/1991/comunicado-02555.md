@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2555"
+id: "bcb:comunicado:2555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2555"
 titulo: "COMUNICADO N. 002555"
-data_publicacao: "1991-10-10"
+data: "1991-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "CANCELA COMUNICADO RELATIVO A PROIBICAO JUDICIAL DE REMESSA AO EXTERIOR PARA INSTITUICAO ESPECIFICADA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-10"
 ementa: "CANCELA COMUNICADO RELATIVO A PROIBICAO JUDICIAL DE REMESSA AO EXTERIOR PARA INSTITUICAO ESPECIFICADA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002555
 

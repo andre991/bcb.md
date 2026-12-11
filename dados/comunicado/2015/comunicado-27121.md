@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27121"
+id: "bcb:comunicado:27121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27121"
 titulo: "Comunicado Nº 27.121"
-data_publicacao: "2015-01-20"
+data: "2015-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o levantamento do gravame de indisponibilidade sobre os bens de Luciana Vertullo, ex-administradora da instituição Agente Assessoria e Planejamento em Câmbio, Comércio Exterior e Comunicações Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-01-20"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o levantamento do gravame de indisponibilidade sobre os bens de Luciana Vertullo, ex-administradora da instituição Agente Assessoria e Planejamento em Câmbio, Comércio Exterior e Comunicações Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.121
 

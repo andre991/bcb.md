@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-565"
+id: "bcb:ato-do-presidente:565"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "565"
 titulo: "ATO-PRESI N. 000565"
-data_publicacao: "1996-08-12"
+data: "1996-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. VALERIO DE OLIVEIRA SOUZA das funcoes de liquidante da REDE COMERCIO E PARTICIPACOES LTDA. (CGC n. 25.497.793/0001-27), TECHCON CONSORCIO NACIONAL LTDA.(CGC n. 25.461.393/0001-61), TECHCON EMPREENDIMENTOS LTDA. (CGC n. 66.424.763/0001-78), SRR EMPREENDIMENTOS LTDA. (CGC n. 25.701.426/0001-01), com sede em Belo Horizonte (MG), e SF CONSULTO- RIA E EMPREENDIMENTOS LTDA. (CGC n. 20.436.713/0001-00), com sede em Juiz de Fora (MG), todas em liquidacao extrajudicial;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=565"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-12"
 ementa: "I - dispensar o Sr. VALERIO DE OLIVEIRA SOUZA das funcoes de liquidante da REDE COMERCIO E PARTICIPACOES LTDA. (CGC n. 25.497.793/0001-27), TECHCON CONSORCIO NACIONAL LTDA.(CGC n. 25.461.393/0001-61), TECHCON EMPREENDIMENTOS LTDA. (CGC n. 66.424.763/0001-78), SRR EMPREENDIMENTOS LTDA. (CGC n. 25.701.426/0001-01), com sede em Belo Horizonte (MG), e SF CONSULTO- RIA E EMPREENDIMENTOS LTDA. (CGC n. 20.436.713/0001-00), com sede em Juiz de Fora (MG), todas em liquidacao extrajudicial;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=565"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000565
 

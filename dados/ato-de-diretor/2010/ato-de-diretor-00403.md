@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-403"
+id: "bcb:ato-de-diretor:403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "403"
 titulo: "ATO-DE-DIRETOR N. 000403"
-data_publicacao: "2010-01-12"
+data: "2010-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 90 (noventa) dias, a contar do dia 16.01.2010, o prazo para conclusão do inquérito instaurado na empresa IATTO EMPREENDIMENTOS LTDA. - Em liquidação extrajudicial (CNPJ 25.575.481/0001-94), com sede em Belo Horizonte (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-12"
 ementa: "prorrogar, por 90 (noventa) dias, a contar do dia 16.01.2010, o prazo para conclusão do inquérito instaurado na empresa IATTO EMPREENDIMENTOS LTDA. - Em liquidação extrajudicial (CNPJ 25.575.481/0001-94), com sede em Belo Horizonte (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000403
 

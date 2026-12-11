@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42090"
+id: "bcb:comunicado:42090"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42090"
 titulo: "Comunicado N° 42.090"
-data_publicacao: "2024-09-04"
+data: "2024-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 21 de agosto de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42090"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-04"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 21 de agosto de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42090"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.090
 

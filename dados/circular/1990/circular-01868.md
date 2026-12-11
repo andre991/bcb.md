@@ -1,15 +1,20 @@
 ---
-id: "circular-1868"
+id: "bcb:circular:1868"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1868"
 titulo: "Circular Nº 1.868"
-data_publicacao: "1990-12-19"
+data: "1990-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - ESTABELECE PROCEDIMENTOS A SEREM OBSERVADOS NOS CASOS DE CONVERSOES DE CRUZADOS NOVOS PARA CRUZEIROS POR DETERMINACAO JUDICIAL - CRIACAO DE GRUPO ESPECIAL SOB A COORDENACAO DA DIFIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1868"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-19"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - ESTABELECE PROCEDIMENTOS A SEREM OBSERVADOS NOS CASOS DE CONVERSOES DE CRUZADOS NOVOS PARA CRUZEIROS POR DETERMINACAO JUDICIAL - CRIACAO DE GRUPO ESPECIAL SOB A COORDENACAO DA DIFIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1868"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.868
 

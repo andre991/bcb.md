@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3439"
+id: "bcb:carta-circular:3439"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3439"
 titulo: "Carta Circular Nº 3.439"
-data_publicacao: "2010-04-06"
+data: "2010-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece os requisitos para prestação de serviços de tecnologia da informação no âmbito do Sistema de Pagamentos Brasileiro - SPB."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3439"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-06"
 ementa: "Esclarece os requisitos para prestação de serviços de tecnologia da informação no âmbito do Sistema de Pagamentos Brasileiro - SPB."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3439"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.439
 

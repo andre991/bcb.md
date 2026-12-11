@@ -1,15 +1,20 @@
 ---
-id: "circular-1093"
+id: "bcb:circular:1093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1093"
 titulo: "Circular Nº 1.093"
-data_publicacao: "1986-11-21"
+data: "1986-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - CONTRATOS DE BOI GORDO E GARROTE NEGOCIADOS EM BOLSAS DE MERCADORIAS E DE FUTUROS - ALTERACAO DO PRAZO PARA EFETIVACAO DOS AJUSTES ESTABELECIDOS NA CIRCULAR 1076, DE DE 09/10/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-11-21"
 ementa: "CREDITO RURAL - CONTRATOS DE BOI GORDO E GARROTE NEGOCIADOS EM BOLSAS DE MERCADORIAS E DE FUTUROS - ALTERACAO DO PRAZO PARA EFETIVACAO DOS AJUSTES ESTABELECIDOS NA CIRCULAR 1076, DE DE 09/10/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.093
 

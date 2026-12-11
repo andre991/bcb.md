@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36907"
+id: "bcb:comunicado:36907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36907"
 titulo: "Comunicado N° 36.907"
-data_publicacao: "2021-03-18"
+data: "2021-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em exercer o controle de Sociedade de Crédito Direto"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-18"
 ementa: "Divulga nome de pessoa com interesse em exercer o controle de Sociedade de Crédito Direto"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.907
 

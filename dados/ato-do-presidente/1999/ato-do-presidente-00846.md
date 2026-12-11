@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-846"
+id: "bcb:ato-do-presidente:846"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "846"
 titulo: "ATO-PRESI N. 000846"
-data_publicacao: "1999-03-23"
+data: "1999-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao extrajudicial da BANQUEIROZ DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.350.855/0001-08), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=846"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-23"
 ementa: "I - decretar, por extensao, a liquidacao extrajudicial da BANQUEIROZ DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.350.855/0001-08), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=846"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000846
 

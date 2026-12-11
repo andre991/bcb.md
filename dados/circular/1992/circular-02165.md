@@ -1,15 +1,20 @@
 ---
-id: "circular-2165"
+id: "bcb:circular:2165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2165"
 titulo: "Circular Nº 2.165"
-data_publicacao: "1992-04-23"
+data: "1992-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE REMUNERAÇÃO DE DESPESAS COM MEDIÇÃO DE LAVOURAS OU PASTAGENS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-23"
 ementa: "DISPÕE SOBRE REMUNERAÇÃO DE DESPESAS COM MEDIÇÃO DE LAVOURAS OU PASTAGENS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.165
 

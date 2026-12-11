@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3817"
+id: "bcb:resolucao:3817"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3817"
 titulo: "Resolução Nº 3.817"
-data_publicacao: "2009-11-26"
+data: "2009-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.549, de 27 de março de 2008, que dispõe sobre a captação de depósitos de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3817"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-26"
 ementa: "Altera a Resolução nº 3.549, de 27 de março de 2008, que dispõe sobre a captação de depósitos de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3817"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.817
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40960"
+id: "bcb:comunicado:40960"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40960"
 titulo: "Comunicado N° 40.960"
-data_publicacao: "2023-11-28"
+data: "2023-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o levantamento de indisponibilidade de bens de ex-administradores da Portocred S.A. Crédito, Financiamento e Investimento - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40960"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-28"
 ementa: "Comunica o levantamento de indisponibilidade de bens de ex-administradores da Portocred S.A. Crédito, Financiamento e Investimento - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40960"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.960
 

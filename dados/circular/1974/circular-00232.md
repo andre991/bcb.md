@@ -1,15 +1,20 @@
 ---
-id: "circular-232"
+id: "bcb:circular:232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "232"
 titulo: "Circular Nº 232"
-data_publicacao: "1974-08-30"
+data: "1974-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a padronização da contabilidade dos estabelecimentos bancários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-08-30"
 ementa: "Altera a padronização da contabilidade dos estabelecimentos bancários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 232
 

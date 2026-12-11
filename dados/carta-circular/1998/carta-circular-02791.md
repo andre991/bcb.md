@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2791"
+id: "bcb:carta-circular:2791"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2791"
 titulo: "Carta Circular Nº 2.791"
-data_publicacao: "1998-03-10"
+data: "1998-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito do servico de auditoria independente em operacoes de consorcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2791"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-10"
 ementa: "Esclarece a respeito do servico de auditoria independente em operacoes de consorcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2791"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.791
 

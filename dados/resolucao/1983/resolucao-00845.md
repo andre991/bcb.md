@@ -1,15 +1,20 @@
 ---
-id: "resolucao-845"
+id: "bcb:resolucao:845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "845"
 titulo: "Resolução Nº 845"
-data_publicacao: "1983-07-20"
+data: "1983-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - FIXACAO DA ALIQUOTA EM 11%, INCIDENTE SOBRE FIOS DE ALGODAO NAO CONDICIONADOS PARA VENDA A VAREJO NAS EXPORTACOES PARA OS PAISES MEMBROS DA COMUNIDADE ECONOMICA EUROPEIA (CEE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-20"
 ementa: "IMPOSTO DE EXPORTACAO - FIXACAO DA ALIQUOTA EM 11%, INCIDENTE SOBRE FIOS DE ALGODAO NAO CONDICIONADOS PARA VENDA A VAREJO NAS EXPORTACOES PARA OS PAISES MEMBROS DA COMUNIDADE ECONOMICA EUROPEIA (CEE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 845
 

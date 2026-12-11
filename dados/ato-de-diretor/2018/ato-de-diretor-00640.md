@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-640"
+id: "bcb:ato-de-diretor:640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "640"
 titulo: "Ato de Diretor N° 640"
-data_publicacao: "2018-08-22"
+data: "2018-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa membro de Comissão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-22"
 ementa: "Dispensa membro de Comissão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 640
 

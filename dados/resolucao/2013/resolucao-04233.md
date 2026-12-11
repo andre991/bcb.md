@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4233"
+id: "bcb:resolucao:4233"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4233"
 titulo: "Resolução Nº 4.233"
-data_publicacao: "2013-06-18"
+data: "2013-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre assistência financeira a cooperativas de produção agropecuária e de crédito e altera o Capítulo 5 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4233"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-18"
 ementa: "Dispõe sobre assistência financeira a cooperativas de produção agropecuária e de crédito e altera o Capítulo 5 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4233"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.233
 

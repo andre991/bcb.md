@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1853"
+id: "bcb:resolucao:1853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1853"
 titulo: "Resolução Nº 1.853"
-data_publicacao: "1991-07-31"
+data: "1991-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "ESTENDE O BENEFÍCIO DE QUE TRATA A RESOLUÇÃO Nº 644, DE 22.10.80, ÀS COLOCAÇÕES NO EXTERIOR DE \"FLOATING RATE NOTES\", \"FIXED RATE NOTES\", \"FLOATING RATE CERTIFICATES OF DEPOSIT\", \"FIXED RATE CERTIFICATES OF DEPOSIT\" E BÔNUS DE COLOCAÇÃO PÚBLICA OU PRIVADA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-31"
 ementa: "ESTENDE O BENEFÍCIO DE QUE TRATA A RESOLUÇÃO Nº 644, DE 22.10.80, ÀS COLOCAÇÕES NO EXTERIOR DE \"FLOATING RATE NOTES\", \"FIXED RATE NOTES\", \"FLOATING RATE CERTIFICATES OF DEPOSIT\", \"FIXED RATE CERTIFICATES OF DEPOSIT\" E BÔNUS DE COLOCAÇÃO PÚBLICA OU PRIVADA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.853
 

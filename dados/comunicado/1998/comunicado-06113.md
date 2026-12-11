@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6113"
+id: "bcb:comunicado:6113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6113"
 titulo: "COMUNICADO N. 006113"
-data_publicacao: "1998-04-08"
+data: "1998-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracoes na relacao de agencias de turismo e meios de hospedagem de turismo cre- denciados a operar no Mercado de Cambio de Taxas Flutuantes."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-08"
 ementa: "Divulga alteracoes na relacao de agencias de turismo e meios de hospedagem de turismo cre- denciados a operar no Mercado de Cambio de Taxas Flutuantes."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006113
 

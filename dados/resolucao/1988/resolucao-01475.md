@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1475"
+id: "bcb:resolucao:1475"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1475"
 titulo: "Resolução Nº 1.475"
-data_publicacao: "1988-03-29"
+data: "1988-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "DETERMINA QUE OS CREDITOS RURAIS E AGROINDUSTRIAIS FORMALIZADOS SOB A CONDICAO DE REAJUSTE PERIODICO DE TAXAS, NOS TERMOS DOS ITENS I E II DA RESOLUCAO 782, DE 16/12/1982, FICARAO SUJEITOS, NO PRIMEIRO SEMESTRE DE 1988, A JUROS DE 398% AA E 454% AA RESPECTIVAMENTE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1475"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-03-29"
 ementa: "DETERMINA QUE OS CREDITOS RURAIS E AGROINDUSTRIAIS FORMALIZADOS SOB A CONDICAO DE REAJUSTE PERIODICO DE TAXAS, NOS TERMOS DOS ITENS I E II DA RESOLUCAO 782, DE 16/12/1982, FICARAO SUJEITOS, NO PRIMEIRO SEMESTRE DE 1988, A JUROS DE 398% AA E 454% AA RESPECTIVAMENTE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1475"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.475
 

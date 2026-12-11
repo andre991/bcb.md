@@ -1,15 +1,20 @@
 ---
-id: "circular-269"
+id: "bcb:circular:269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "269"
 titulo: "Circular Nº 269"
-data_publicacao: "1975-08-13"
+data: "1975-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - GEADAS OCORRIDAS EM 17, 18 E 19/07/75. ASSISTENCIA FINANCEIRA ESPECIAL AOS PRODUTORES RURAIS PREJUDICADOS NOS ESTADOS DO PARANA, SAO PAULO, SUL DE MATO GROSSO DO SUL E MINAS GERAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-08-13"
 ementa: "CREDITO RURAL - GEADAS OCORRIDAS EM 17, 18 E 19/07/75. ASSISTENCIA FINANCEIRA ESPECIAL AOS PRODUTORES RURAIS PREJUDICADOS NOS ESTADOS DO PARANA, SAO PAULO, SUL DE MATO GROSSO DO SUL E MINAS GERAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 269
 

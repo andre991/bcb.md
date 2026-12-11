@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5098"
+id: "bcb:resolucao-cmn:5098"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5098"
 titulo: "Resolução CMN N° 5.098"
-data_publicacao: "2023-08-24"
+data: "2023-08-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta os preços de referência de produtos agrícolas, da pesca e da aquicultura."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5098"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-24"
 ementa: "Ajusta os preços de referência de produtos agrícolas, da pesca e da aquicultura."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5098"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.098
 

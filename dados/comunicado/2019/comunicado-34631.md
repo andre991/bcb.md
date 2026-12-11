@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34631"
+id: "bcb:comunicado:34631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34631"
 titulo: "Comunicado N° 34.631"
-data_publicacao: "2019-11-06"
+data: "2019-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento do Sul do Estado de Santa Catarina - Sicredi Sul SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) Cooperativa de Crédito, Poupança e Investimento do Sul do Estado de Santa Catarina - Sicredi Sul SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.631
 

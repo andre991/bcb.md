@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35080"
+id: "bcb:comunicado:35080"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35080"
 titulo: "Comunicado N° 35.080"
-data_publicacao: "2020-01-27"
+data: "2020-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da FC Financeira S.A. - Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35080"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade da FC Financeira S.A. - Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35080"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.080
 

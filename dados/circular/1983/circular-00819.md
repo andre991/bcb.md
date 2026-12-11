@@ -1,15 +1,20 @@
 ---
-id: "circular-819"
+id: "bcb:circular:819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "819"
 titulo: "Circular Nº 819"
-data_publicacao: "1983-10-05"
+data: "1983-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que foram introduzidas alterações no MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-10-05"
 ementa: "Comunica que foram introduzidas alterações no MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 819
 

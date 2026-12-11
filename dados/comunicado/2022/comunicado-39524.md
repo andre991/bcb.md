@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39524"
+id: "bcb:comunicado:39524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39524"
 titulo: "Comunicado N° 39.524"
-data_publicacao: "2022-12-08"
+data: "2022-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações relativas ao pedido de cancelamento da autorização para funcionamento do Commerzbank Brasil S.A. – Banco Múltiplo – PE 215334"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-08"
 ementa: "Divulga informações relativas ao pedido de cancelamento da autorização para funcionamento do Commerzbank Brasil S.A. – Banco Múltiplo – PE 215334"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.524
 

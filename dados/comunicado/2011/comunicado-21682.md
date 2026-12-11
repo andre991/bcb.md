@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21682"
+id: "bcb:comunicado:21682"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21682"
 titulo: "COMUNICADO N. 021682"
-data_publicacao: "2011-11-10"
+data: "2011-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Nossa Caixa Desenvolvimento - Agência de Fomento do Estado de São Paulo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21682"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-10"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Nossa Caixa Desenvolvimento - Agência de Fomento do Estado de São Paulo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21682"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021682
 

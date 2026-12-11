@@ -1,15 +1,20 @@
 ---
-id: "circular-3124"
+id: "bcb:circular:3124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3124"
 titulo: "Circular Nº 3.124"
-data_publicacao: "2002-05-29"
+data: "2002-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera regras de transição previstas na Circular 3.108, de 10 de abril de 2002, que aprova o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-29"
 ementa: "Altera regras de transição previstas na Circular 3.108, de 10 de abril de 2002, que aprova o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.124
 

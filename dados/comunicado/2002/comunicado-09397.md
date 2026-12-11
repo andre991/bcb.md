@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9397"
+id: "bcb:comunicado:9397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9397"
 titulo: "COMUNICADO N. 009397"
-data_publicacao: "2002-04-12"
+data: "2002-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a indisponibilidade de bens de administrado- res da Climoj - Assistencia Medica de Ja- carepagua Ltda. - Em liquidacao extrajudi- cial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-12"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao da Agencia Nacional de Saude Suplementar, referente a indisponibilidade de bens de administrado- res da Climoj - Assistencia Medica de Ja- carepagua Ltda. - Em liquidacao extrajudi- cial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009397
 

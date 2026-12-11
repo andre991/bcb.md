@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28720"
+id: "bcb:comunicado:28720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28720"
 titulo: "Comunicado N° 28.720"
-data_publicacao: "2015-11-12"
+data: "2015-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização do MCR Documento 23."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-11-12"
 ementa: "Comunica atualização do MCR Documento 23."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.720
 

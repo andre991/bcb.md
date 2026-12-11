@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16427"
+id: "bcb:comunicado:16427"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16427"
 titulo: "COMUNICADO N. 016427"
-data_publicacao: "2008-01-11"
+data: "2008-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleita para cargo de órgão estatutário de instituição financeira e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16427"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-01-11"
 ementa: "Divulga nome aprovado de pessoas eleita para cargo de órgão estatutário de instituição financeira e demais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16427"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016427
 

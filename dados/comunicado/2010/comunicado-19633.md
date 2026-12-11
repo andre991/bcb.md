@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19633"
+id: "bcb:comunicado:19633"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19633"
 titulo: "COMUNICADO N. 019633"
-data_publicacao: "2010-04-26"
+data: "2010-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Tortuga S.A. Crédito, Financiamento e Investimento (em constituição)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19633"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-26"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Tortuga S.A. Crédito, Financiamento e Investimento (em constituição)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19633"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019633
 

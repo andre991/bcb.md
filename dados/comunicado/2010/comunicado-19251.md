@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19251"
+id: "bcb:comunicado:19251"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19251"
 titulo: "COMUNICADO N. 019251"
-data_publicacao: "2010-01-07"
+data: "2010-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Opportunity S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19251"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-07"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Opportunity S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19251"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019251
 

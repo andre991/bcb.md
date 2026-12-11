@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46256"
+id: "bcb:comunicado:46256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46256"
 titulo: "Comunicado N° 46.256"
-data_publicacao: "2026-11-09"
+data: "2026-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Manual de Segurança do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-09"
 ementa: "Comunica publicação de nova versão do Manual de Segurança do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.256
 

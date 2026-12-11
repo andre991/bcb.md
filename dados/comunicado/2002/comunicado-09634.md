@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9634"
+id: "bcb:comunicado:9634"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9634"
 titulo: "COMUNICADO N. 009634"
-data_publicacao: "2002-06-17"
+data: "2002-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na BBV Cartoes, Credito, Financiamento e Investimento S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9634"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-17"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na BBV Cartoes, Credito, Financiamento e Investimento S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9634"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009634
 

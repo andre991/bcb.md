@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20011"
+id: "bcb:comunicado:20011"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20011"
 titulo: "COMUNICADO N. 020011"
-data_publicacao: "2010-08-09"
+data: "2010-08-09"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20011"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-09"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20011"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020011
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3494"
+id: "bcb:resolucao:3494"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3494"
 titulo: "Resolução Nº 3.494"
-data_publicacao: "2007-08-30"
+data: "2007-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos das linhas de crédito ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3494"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-30"
 ementa: "Altera dispositivos das linhas de crédito ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3494"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.494
 

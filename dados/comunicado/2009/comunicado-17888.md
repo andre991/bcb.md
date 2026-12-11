@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17888"
+id: "bcb:comunicado:17888"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17888"
 titulo: "COMUNICADO N. 017888"
-data_publicacao: "2009-01-08"
+data: "2009-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado do Amazonas S.A.- AFEAM"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17888"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-08"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Estado do Amazonas S.A.- AFEAM"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17888"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017888
 

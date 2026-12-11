@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4591"
+id: "bcb:resolucao:4591"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4591"
 titulo: "Resolução N° 4.591"
-data_publicacao: "2017-07-25"
+data: "2017-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a renegociação de operações de crédito rural de custeio e de investimento contratadas por produtores rurais que tiveram prejuízos em decorrência de seca ou estiagem em municípios da área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4591"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-07-25"
 ementa: "Faculta a renegociação de operações de crédito rural de custeio e de investimento contratadas por produtores rurais que tiveram prejuízos em decorrência de seca ou estiagem em municípios da área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4591"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.591
 

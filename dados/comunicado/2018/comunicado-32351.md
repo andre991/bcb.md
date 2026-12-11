@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32351"
+id: "bcb:comunicado:32351"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32351"
 titulo: "Comunicado N° 32.351"
-data_publicacao: "2018-07-24"
+data: "2018-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento do Planalto Central - Sicredi Planalto Central."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32351"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-24"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento do Planalto Central - Sicredi Planalto Central."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32351"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.351
 

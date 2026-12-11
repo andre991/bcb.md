@@ -1,15 +1,20 @@
 ---
-id: "resolucao-702"
+id: "bcb:resolucao:702"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "702"
 titulo: "Resolução Nº 702"
-data_publicacao: "1981-08-26"
+data: "1981-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Define o que deve ser considerado situação anormal de mercado de valores mobiliários, para fins da Lei nº 6385/76, art. 9º, § 1º."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=702"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-08-26"
 ementa: "Define o que deve ser considerado situação anormal de mercado de valores mobiliários, para fins da Lei nº 6385/76, art. 9º, § 1º."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=702"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 702
 

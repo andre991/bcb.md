@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1974"
+id: "bcb:resolucao:1974"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1974"
 titulo: "Resolução Nº 1.974"
-data_publicacao: "1992-12-04"
+data: "1992-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS E PROCEDIMENTOS PARA INSTALAÇÃO E MANUTENÇÃO DE DEPENDÊNCIAS E PARA PARTICIPAÇÃO SOCIETÁRIA DE INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL, NO EXTERIOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1974"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-04"
 ementa: "ESTABELECE CRITÉRIOS E PROCEDIMENTOS PARA INSTALAÇÃO E MANUTENÇÃO DE DEPENDÊNCIAS E PARA PARTICIPAÇÃO SOCIETÁRIA DE INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL, NO EXTERIOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1974"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.974
 

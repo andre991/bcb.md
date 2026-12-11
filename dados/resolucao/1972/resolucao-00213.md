@@ -1,15 +1,20 @@
 ---
-id: "resolucao-213"
+id: "bcb:resolucao:213"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "213"
 titulo: "Resolução Nº 213"
-data_publicacao: "1972-02-02"
+data: "1972-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o Regulamento do Fundo de Desenvolvimento do Mercado de Capitais - FUMCAP."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=213"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-02-02"
 ementa: "Aprova o Regulamento do Fundo de Desenvolvimento do Mercado de Capitais - FUMCAP."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=213"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 213
 

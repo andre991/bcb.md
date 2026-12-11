@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-597"
+id: "bcb:instrucao-normativa-bcb:597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "597"
 titulo: "Instrução Normativa BCB N° 597"
-data_publicacao: "2025-03-26"
+data: "2025-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece o regramento dos ciclos de testes homologatórios a ser observado por instituições autorizadas, ou em processo de autorização, pelo Banco Central do Brasil, para o exercício das atividades de escrituração, registro e depósito centralizado de duplicata escritural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-26"
 ementa: "Estabelece o regramento dos ciclos de testes homologatórios a ser observado por instituições autorizadas, ou em processo de autorização, pelo Banco Central do Brasil, para o exercício das atividades de escrituração, registro e depósito centralizado de duplicata escritural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 597
 

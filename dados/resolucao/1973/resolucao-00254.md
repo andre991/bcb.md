@@ -1,15 +1,20 @@
 ---
-id: "resolucao-254"
+id: "bcb:resolucao:254"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "254"
 titulo: "Resolução Nº 254"
-data_publicacao: "1973-03-15"
+data: "1973-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas referentes aos recursos do Programa de Formação do Patrimônio do Servidor Público - PASEP."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=254"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-03-15"
 ementa: "Baixa normas referentes aos recursos do Programa de Formação do Patrimônio do Servidor Público - PASEP."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=254"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 254
 

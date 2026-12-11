@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16218"
+id: "bcb:comunicado:16218"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16218"
 titulo: "COMUNICADO N. 016218"
-data_publicacao: "2007-10-26"
+data: "2007-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleit para cargos de órgãos estatutários instituições financeiras e dema sociedades autorizadas a funcionar pe Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16218"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-10-26"
 ementa: "Divulga nomes aprovados de pessoas eleit para cargos de órgãos estatutários instituições financeiras e dema sociedades autorizadas a funcionar pe Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16218"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016218
 

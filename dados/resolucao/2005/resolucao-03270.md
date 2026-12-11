@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3270"
+id: "bcb:resolucao:3270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3270"
 titulo: "Resolução Nº 3.270"
-data_publicacao: "2005-03-17"
+data: "2005-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito destinada ao financiamento da colheita e da estocagem de café do período agrícola 2004/2005, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), e dispõe sobre comercialização dos cafés arábica e robusta da safra 2004/2005 ao amparo da Linha Especial de Crédito (LEC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-17"
 ementa: "Institui linha de crédito destinada ao financiamento da colheita e da estocagem de café do período agrícola 2004/2005, ao amparo de recursos do Fundo de Defesa da Economia Cafeeira (Funcafé), e dispõe sobre comercialização dos cafés arábica e robusta da safra 2004/2005 ao amparo da Linha Especial de Crédito (LEC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.270
 

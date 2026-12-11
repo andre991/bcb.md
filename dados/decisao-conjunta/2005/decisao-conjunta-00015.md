@@ -1,15 +1,20 @@
 ---
-id: "decisao-conjunta-15"
+id: "bcb:decisao-conjunta:15"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Decisão Conjunta"
 numero: "15"
 titulo: "DECISAO-CONJUNTA N. 000015"
-data_publicacao: "2005-09-16"
+data: "2005-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a intermediação de operações no mercado de câmbio por parte das sociedades distribuidoras de títulos e valores mobiliários, por meio de sistemas de negociação de ativos autorizados pelo Banco Central do Brasil ou pela Comissão de Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=15"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-16"
 ementa: "Autoriza a intermediação de operações no mercado de câmbio por parte das sociedades distribuidoras de títulos e valores mobiliários, por meio de sistemas de negociação de ativos autorizados pelo Banco Central do Brasil ou pela Comissão de Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=15"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # DECISAO-CONJUNTA N. 000015
 

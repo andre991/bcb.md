@@ -1,15 +1,20 @@
 ---
-id: "circular-2079"
+id: "bcb:circular:2079"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2079"
 titulo: "Circular Nº 2.079"
-data_publicacao: "1991-11-07"
+data: "1991-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA A CONSTITUIÇÃO E ADMINISTRAÇÃO DE FUNDOS DE APLICAÇÃO FINANCEIRA DÍVIDA PÚBLICA ESTADUAL E/OU MUNICIPAL POR PARTE DE INSTITUIÇÕES NÃO BANCÁRIAS QUE ADMINISTREM FUNDO DE LIQUIDEZ DA DÍVIDA PÚBLICA ESTADUAL E/OU MUNICIPAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2079"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-07"
 ementa: "FACULTA A CONSTITUIÇÃO E ADMINISTRAÇÃO DE FUNDOS DE APLICAÇÃO FINANCEIRA DÍVIDA PÚBLICA ESTADUAL E/OU MUNICIPAL POR PARTE DE INSTITUIÇÕES NÃO BANCÁRIAS QUE ADMINISTREM FUNDO DE LIQUIDEZ DA DÍVIDA PÚBLICA ESTADUAL E/OU MUNICIPAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2079"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.079
 

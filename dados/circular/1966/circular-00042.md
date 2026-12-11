@@ -1,15 +1,20 @@
 ---
-id: "circular-42"
+id: "bcb:circular:42"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "42"
 titulo: "Circular Nº 42"
-data_publicacao: "1966-06-16"
+data: "1966-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "COMISSAO CONSULTIVA BANCARIA - DISCIPLINA PRESTACAO DE FIANCAS, PELOS BANCOS, PARA GARANTIA DE INTERPOSICAO DE RECURSOS FISCAIS - PRONUNCIAMENTO DA COMISSAO CONSULTIVA BANCARIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=42"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-06-16"
 ementa: "COMISSAO CONSULTIVA BANCARIA - DISCIPLINA PRESTACAO DE FIANCAS, PELOS BANCOS, PARA GARANTIA DE INTERPOSICAO DE RECURSOS FISCAIS - PRONUNCIAMENTO DA COMISSAO CONSULTIVA BANCARIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=42"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 42
 

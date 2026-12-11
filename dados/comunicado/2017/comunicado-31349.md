@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31349"
+id: "bcb:comunicado:31349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31349"
 titulo: "Comunicado N° 31.349"
-data_publicacao: "2017-11-03"
+data: "2017-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Informa data limite para alterações em operações de crédito rural e do Programa de Garantia da Atividade Agropecuária (Proagro) registradas, respectivamente, no Registro Comum de Operações Rurais (Recor) e no Sistema Proagro (Pgro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-03"
 ementa: "Informa data limite para alterações em operações de crédito rural e do Programa de Garantia da Atividade Agropecuária (Proagro) registradas, respectivamente, no Registro Comum de Operações Rurais (Recor) e no Sistema Proagro (Pgro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.349
 

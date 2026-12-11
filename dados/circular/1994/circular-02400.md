@@ -1,15 +1,20 @@
 ---
-id: "circular-2400"
+id: "bcb:circular:2400"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2400"
 titulo: "Circular Nº 2.400"
-data_publicacao: "1994-01-12"
+data: "1994-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a periodicidade dos pagamentos de juros de que trata o art.3º da Circular nº 2.334, de 13.07.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2400"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-12"
 ementa: "Altera a periodicidade dos pagamentos de juros de que trata o art.3º da Circular nº 2.334, de 13.07.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2400"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.400
 

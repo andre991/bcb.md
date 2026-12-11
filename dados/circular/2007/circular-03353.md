@@ -1,15 +1,20 @@
 ---
-id: "circular-3353"
+id: "bcb:circular:3353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3353"
 titulo: "Circular Nº 3.353"
-data_publicacao: "2007-06-08"
+data: "2007-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o fator F\" aplicável às operações com ouro e com ativos e passivos referenciados em variação cambial, constante da fórmula do PLE de que tratam o Regulamento Anexo IV à Resolução nº 2.099, de 1994, e modificações posteriores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-08"
 ementa: "Altera o fator F\" aplicável às operações com ouro e com ativos e passivos referenciados em variação cambial, constante da fórmula do PLE de que tratam o Regulamento Anexo IV à Resolução nº 2.099, de 1994, e modificações posteriores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.353
 

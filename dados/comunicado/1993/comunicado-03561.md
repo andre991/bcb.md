@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3561"
+id: "bcb:comunicado:3561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3561"
 titulo: "COMUNICADO N. 003561"
-data_publicacao: "1993-10-22"
+data: "1993-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 20 DE OUTUBRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-22"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATI- VA AO DIA 20 DE OUTUBRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003561
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2883"
+id: "bcb:circular:2883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2883"
 titulo: "Circular Nº 2.883"
-data_publicacao: "1999-04-30"
+data: "1999-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas a serem observadas pelas instituições administradoras de recursos de terceiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-04-30"
 ementa: "Estabelece normas a serem observadas pelas instituições administradoras de recursos de terceiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.883
 

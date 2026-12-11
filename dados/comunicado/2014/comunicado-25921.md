@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25921"
+id: "bcb:comunicado:25921"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25921"
 titulo: "Comunicado Nº 25.921"
-data_publicacao: "2014-05-29"
+data: "2014-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição do Banco Komatsu do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25921"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-29"
 ementa: "Divulga Declaração de Propósito relativa à constituição do Banco Komatsu do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25921"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.921
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4095"
+id: "bcb:resolucao:4095"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4095"
 titulo: "Resolução Nº 4.095"
-data_publicacao: "2012-06-28"
+data: "2012-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa a meta para a inflação e seu intervalo de tolerância para o ano de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4095"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-28"
 ementa: "Fixa a meta para a inflação e seu intervalo de tolerância para o ano de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4095"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.095
 

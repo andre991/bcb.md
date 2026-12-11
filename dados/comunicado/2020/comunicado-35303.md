@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35303"
+id: "bcb:comunicado:35303"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35303"
 titulo: "Comunicado N° 35.303"
-data_publicacao: "2020-03-11"
+data: "2020-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a realização de leilão de venda à vista de dólares dos Estados Unidos referenciado à taxa Ptax."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35303"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-11"
 ementa: "Comunica a realização de leilão de venda à vista de dólares dos Estados Unidos referenciado à taxa Ptax."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35303"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.303
 

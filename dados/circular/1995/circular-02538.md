@@ -1,15 +1,20 @@
 ---
-id: "circular-2538"
+id: "bcb:circular:2538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2538"
 titulo: "Circular Nº 2.538"
-data_publicacao: "1995-01-24"
+data: "1995-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga as Circulares nºs 2.438 e 2.490, de 30.06.94 e 19.10.94, respectivamente, que tratam de ingresso de recursos por intermédio de operações de pagamento antecipado de exportação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-24"
 ementa: "Revoga as Circulares nºs 2.438 e 2.490, de 30.06.94 e 19.10.94, respectivamente, que tratam de ingresso de recursos por intermédio de operações de pagamento antecipado de exportação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.538
 

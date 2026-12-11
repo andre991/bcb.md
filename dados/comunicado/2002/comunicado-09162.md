@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9162"
+id: "bcb:comunicado:9162"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9162"
 titulo: "COMUNICADO N. 009162"
-data_publicacao: "2002-01-10"
+data: "2002-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Lopez Leon Brokers Brasil Distribuidora de Titulos e Valores Mobiliarios ltda"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9162"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-10"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Lopez Leon Brokers Brasil Distribuidora de Titulos e Valores Mobiliarios ltda"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9162"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009162
 

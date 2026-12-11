@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9329"
+id: "bcb:comunicado:9329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9329"
 titulo: "COMUNICADO N. 009329"
-data_publicacao: "2002-03-20"
+data: "2002-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a metodologia de cálculo do Multiplicador (Mt), necessário à apuração da parcela do Patrimônio Líquido Exigido (PLE) para cobertura do risco decorrente da exposição das operações denominadas em Real e remuneradas com base em taxas prefixadas de juros, de que trata a Circular 2.972, de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-20"
 ementa: "Altera a metodologia de cálculo do Multiplicador (Mt), necessário à apuração da parcela do Patrimônio Líquido Exigido (PLE) para cobertura do risco decorrente da exposição das operações denominadas em Real e remuneradas com base em taxas prefixadas de juros, de que trata a Circular 2.972, de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009329
 

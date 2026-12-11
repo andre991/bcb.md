@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3956"
+id: "bcb:comunicado:3956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3956"
 titulo: "COMUNICADO N. 003956"
-data_publicacao: "1994-06-10"
+data: "1994-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Solicita informacoes a respeito de cobertu- ras do PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA, pendentes de pagamento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-10"
 ementa: "Solicita informacoes a respeito de cobertu- ras do PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA, pendentes de pagamento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003956
 

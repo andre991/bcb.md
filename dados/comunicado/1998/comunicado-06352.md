@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6352"
+id: "bcb:comunicado:6352"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6352"
 titulo: "COMUNICADO N. 006352"
-data_publicacao: "1998-09-02"
+data: "1998-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de Assistencia do Banco Central (TBAN) a partir de 03.09.98."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6352"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-02"
 ementa: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de Assistencia do Banco Central (TBAN) a partir de 03.09.98."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6352"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006352
 

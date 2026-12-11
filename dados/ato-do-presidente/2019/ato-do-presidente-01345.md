@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1345"
+id: "bcb:ato-do-presidente:1345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1345"
 titulo: "Ato do Presidente N° 1.345"
-data_publicacao: "2019-10-10"
+data: "2019-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Torre Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-10"
 ementa: "Decreta a liquidação extrajudicial da Torre Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.345
 

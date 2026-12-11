@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3488"
+id: "bcb:resolucao:3488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3488"
 titulo: "Resolução Nº 3.488"
-data_publicacao: "2007-08-29"
+data: "2007-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece limite para o total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-29"
 ementa: "Estabelece limite para o total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.488
 

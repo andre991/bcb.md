@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2881"
+id: "bcb:carta-circular:2881"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2881"
 titulo: "Carta Circular Nº 2.881"
-data_publicacao: "1999-11-19"
+data: "1999-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece percentuais máximos aplicáveis à modalidade de equalização de taxas de juros no âmbito do Programa de Financiamento as Exportações - PROEX."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2881"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-19"
 ementa: "Estabelece percentuais máximos aplicáveis à modalidade de equalização de taxas de juros no âmbito do Programa de Financiamento as Exportações - PROEX."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2881"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.881
 

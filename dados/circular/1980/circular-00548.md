@@ -1,15 +1,20 @@
 ---
-id: "circular-548"
+id: "bcb:circular:548"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "548"
 titulo: "Circular Nº 548"
-data_publicacao: "1980-06-27"
+data: "1980-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESAS DE CONSERVACAO, BENEFICIAMENTO, TRANSFORMACAO OU INDUSTRIALIZACAO DE PESCADO - CREDITOS DESTINADOS A ATIVIDADE PESQUEIRA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=548"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-06-27"
 ementa: "EMPRESAS DE CONSERVACAO, BENEFICIAMENTO, TRANSFORMACAO OU INDUSTRIALIZACAO DE PESCADO - CREDITOS DESTINADOS A ATIVIDADE PESQUEIRA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=548"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 548
 

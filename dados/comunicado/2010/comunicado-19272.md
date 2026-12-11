@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19272"
+id: "bcb:comunicado:19272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19272"
 titulo: "COMUNICADO N. 019272"
-data_publicacao: "2010-01-15"
+data: "2010-01-15"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-15"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019272
 

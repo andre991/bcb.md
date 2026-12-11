@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2455"
+id: "bcb:comunicado:2455"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2455"
 titulo: "COMUNICADO N. 002455"
-data_publicacao: "1991-07-04"
+data: "1991-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA OS DIAS 06, 07, 08 E 09.07.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2455"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-04"
 ementa: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA OS DIAS 06, 07, 08 E 09.07.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2455"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002455
 

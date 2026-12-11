@@ -1,14 +1,18 @@
 ---
-id: "comunicado-8089"
+id: "bcb:comunicado:8089"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8089"
 titulo: "COMUNICADO N. 008089"
-data_publicacao: "2000-12-20"
+data: "2000-12-20"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8089"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-20"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8089"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008089
 

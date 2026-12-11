@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14453"
+id: "bcb:comunicado:14453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14453"
 titulo: "COMUNICADO N. 014453"
-data_publicacao: "2006-05-02"
+data: "2006-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Agência de Fomento do Estado de Santa Catarina S.A. - Badesc"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-02"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Agência de Fomento do Estado de Santa Catarina S.A. - Badesc"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014453
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1978"
+id: "bcb:circular:1978"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1978"
 titulo: "Circular Nº 1.978"
-data_publicacao: "1991-06-26"
+data: "1991-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE AS OPERAÇÕES ATIVAS E PASSIVAS SUJEITAS A PRAZOS MÍNIMOS REALIZADAS NO MERCADO FINANCEIRO, SUAS RESPECTIVAS REMUNERAÇÕES E CONSOLIDA AS NORMAS A RESPEITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1978"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-26"
 ementa: "DISPÕE SOBRE AS OPERAÇÕES ATIVAS E PASSIVAS SUJEITAS A PRAZOS MÍNIMOS REALIZADAS NO MERCADO FINANCEIRO, SUAS RESPECTIVAS REMUNERAÇÕES E CONSOLIDA AS NORMAS A RESPEITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1978"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.978
 

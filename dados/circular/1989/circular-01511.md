@@ -1,15 +1,20 @@
 ---
-id: "circular-1511"
+id: "bcb:circular:1511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1511"
 titulo: "Circular Nº 1.511"
-data_publicacao: "1989-07-13"
+data: "1989-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "ENQUADRAMENTO DE FINANCIAMENTOS HABITACIONAIS COM BASE NO VALOR DE VENDA OU AVALIAÇÃO"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-13"
 ementa: "ENQUADRAMENTO DE FINANCIAMENTOS HABITACIONAIS COM BASE NO VALOR DE VENDA OU AVALIAÇÃO"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.511
 

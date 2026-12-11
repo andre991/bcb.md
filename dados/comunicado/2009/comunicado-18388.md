@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18388"
+id: "bcb:comunicado:18388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18388"
 titulo: "COMUNICADO N. 018388"
-data_publicacao: "2009-04-29"
+data: "2009-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga resultado de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-29"
 ementa: "Divulga resultado de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018388
 

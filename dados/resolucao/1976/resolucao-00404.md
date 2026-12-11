@@ -1,15 +1,20 @@
 ---
-id: "resolucao-404"
+id: "bcb:resolucao:404"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "404"
 titulo: "Resolução Nº 404"
-data_publicacao: "1976-12-23"
+data: "1976-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "FIXACAO DE LIMITE MINIMO DE CAPITAL REALIZADO PARA O FUNCIONAMENTO DE BANCOS DE INVESTIMENTO E DE CAPITAL MINIMO INTEGRALIZADO PARA AS SOCIEDADES DE CREDITO E FINANCIAMENTO. CONCESSAO DE AUTORIZACAO PARA INSTALACAO DE DEPENDENCIAS. REVOGACAO DAS RESOLUCOES 234, DE 01/09/72, 117, DE 27/05/69 E 233, DE 01/09/72."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=404"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-12-23"
 ementa: "FIXACAO DE LIMITE MINIMO DE CAPITAL REALIZADO PARA O FUNCIONAMENTO DE BANCOS DE INVESTIMENTO E DE CAPITAL MINIMO INTEGRALIZADO PARA AS SOCIEDADES DE CREDITO E FINANCIAMENTO. CONCESSAO DE AUTORIZACAO PARA INSTALACAO DE DEPENDENCIAS. REVOGACAO DAS RESOLUCOES 234, DE 01/09/72, 117, DE 27/05/69 E 233, DE 01/09/72."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=404"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 404
 

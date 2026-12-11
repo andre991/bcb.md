@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6267"
+id: "bcb:comunicado:6267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6267"
 titulo: "COMUNICADO N. 006267"
-data_publicacao: "1998-07-14"
+data: "1998-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera periodo de substituicao de Liquidante, por motivo de afasta- mento temporario do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-14"
 ementa: "Altera periodo de substituicao de Liquidante, por motivo de afasta- mento temporario do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006267
 

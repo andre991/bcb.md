@@ -1,15 +1,20 @@
 ---
-id: "circular-3123"
+id: "bcb:circular:3123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3123"
 titulo: "Circular Nº 3.123"
-data_publicacao: "2002-05-29"
+data: "2002-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o prazo para a implementação dos procedimentos estabelecidos nas Circulares 3.068, de 2001, e 3.082, de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-29"
 ementa: "Dispõe sobre o prazo para a implementação dos procedimentos estabelecidos nas Circulares 3.068, de 2001, e 3.082, de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.123
 

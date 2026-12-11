@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8218"
+id: "bcb:comunicado:8218"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8218"
 titulo: "COMUNICADO N. 008218"
-data_publicacao: "2001-02-19"
+data: "2001-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Walpires S/A Corretora de Cambio, Titulos e Valores Mobiliarios"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8218"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-19"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Walpires S/A Corretora de Cambio, Titulos e Valores Mobiliarios"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8218"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008218
 

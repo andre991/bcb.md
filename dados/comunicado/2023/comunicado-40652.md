@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40652"
+id: "bcb:comunicado:40652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40652"
 titulo: "Comunicado N° 40.652"
-data_publicacao: "2023-09-12"
+data: "2023-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do(a) CONEXION CORRETORA DE CÂMBIO LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-12"
 ementa: "Divulga Declaração de Propósito de responsabilidade do(a) CONEXION CORRETORA DE CÂMBIO LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.652
 

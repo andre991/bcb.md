@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34018"
+id: "bcb:comunicado:34018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34018"
 titulo: "Comunicado N° 34.018"
-data_publicacao: "2019-08-16"
+data: "2019-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras autorizadas a funcionar pelo Banco Central do Brasil a possibilidade de validação por aplicativo de clientes dessas instituições para credenciamento no Extrato do Registro de Informações no Banco Central do Brasil (Sistema Registrato)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-16"
 ementa: "Comunica às instituições financeiras autorizadas a funcionar pelo Banco Central do Brasil a possibilidade de validação por aplicativo de clientes dessas instituições para credenciamento no Extrato do Registro de Informações no Banco Central do Brasil (Sistema Registrato)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.018
 

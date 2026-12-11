@@ -1,15 +1,20 @@
 ---
-id: "circular-2390"
+id: "bcb:circular:2390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2390"
 titulo: "Circular Nº 2.390"
-data_publicacao: "1993-12-22"
+data: "1993-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a remessa de 10% de juros do Setor Público vencidos de 01.01.92 a 08.07.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-22"
 ementa: "Autoriza a remessa de 10% de juros do Setor Público vencidos de 01.01.92 a 08.07.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.390
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5030"
+id: "bcb:resolucao-cmn:5030"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5030"
 titulo: "Resolução CMN N° 5.030"
-data_publicacao: "2022-06-29"
+data: "2022-06-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Institui exigibilidade adicional de aplicação em crédito rural sobre os recursos à vista para o período de cumprimento de 1º de julho de 2022 a 30 de junho de 2023 e reduz a exigibilidade de direcionamento dos Recursos Obrigatórios (MCR 6-2) a partir de 1º de janeiro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5030"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-29"
 ementa: "Institui exigibilidade adicional de aplicação em crédito rural sobre os recursos à vista para o período de cumprimento de 1º de julho de 2022 a 30 de junho de 2023 e reduz a exigibilidade de direcionamento dos Recursos Obrigatórios (MCR 6-2) a partir de 1º de janeiro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5030"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.030
 

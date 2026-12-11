@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9617"
+id: "bcb:comunicado:9617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9617"
 titulo: "COMUNICADO N. 009617"
-data_publicacao: "2002-06-14"
+data: "2002-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para acolhimento de propostas para venda de Notas do Tesouro Nacional - Série D - NTN- D e de Notas do Banco Central do Brasil - Série Especial - NBCE, com vencimentos em 2004 e 2005, con- jugada com compra de Notas do Te- souro Nacional - Série D - NTN-D da carteira do Banco Central do Brasil, com vencimento em 2002, a cotação preestabelecida."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-14"
 ementa: "Divulga condições para acolhimento de propostas para venda de Notas do Tesouro Nacional - Série D - NTN- D e de Notas do Banco Central do Brasil - Série Especial - NBCE, com vencimentos em 2004 e 2005, con- jugada com compra de Notas do Te- souro Nacional - Série D - NTN-D da carteira do Banco Central do Brasil, com vencimento em 2002, a cotação preestabelecida."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009617
 

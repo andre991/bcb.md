@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4047"
+id: "bcb:resolucao:4047"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4047"
 titulo: "Resolução Nº 4.047"
-data_publicacao: "2012-01-26"
+data: "2012-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a renegociação de operações de crédito rural de custeio e investimento, no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), aos agricultores familiares que tiveram prejuízos em decorrência da estiagem nos estados da região Sul."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4047"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-26"
 ementa: "Autoriza a renegociação de operações de crédito rural de custeio e investimento, no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), aos agricultores familiares que tiveram prejuízos em decorrência da estiagem nos estados da região Sul."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4047"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.047
 

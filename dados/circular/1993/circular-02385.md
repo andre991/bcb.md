@@ -1,15 +1,20 @@
 ---
-id: "circular-2385"
+id: "bcb:circular:2385"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2385"
 titulo: "Circular Nº 2.385"
-data_publicacao: "1993-11-26"
+data: "1993-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o atendimento das exigibilidades previstas no Regulamento anexo à Resolução nº 1.980 e na Resolução nº 1.981, ambas de 30.04.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2385"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-26"
 ementa: "Dispõe sobre o atendimento das exigibilidades previstas no Regulamento anexo à Resolução nº 1.980 e na Resolução nº 1.981, ambas de 30.04.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2385"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.385
 

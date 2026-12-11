@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2749"
+id: "bcb:carta-circular:2749"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2749"
 titulo: "Carta Circular Nº 2.749"
-data_publicacao: "1997-07-17"
+data: "1997-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Promove alterações nas instruções de preenchimento do Documento nº 20 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2749"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-17"
 ementa: "Promove alterações nas instruções de preenchimento do Documento nº 20 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2749"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.749
 

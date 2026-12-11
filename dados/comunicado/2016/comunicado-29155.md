@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29155"
+id: "bcb:comunicado:29155"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29155"
 titulo: "Comunicado N° 29.155"
-data_publicacao: "2016-02-29"
+data: "2016-02-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29155"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-29"
 ementa: "Divulga o resultado de leilão de venda com recompra conjugado spot/termo de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29155"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.155
 

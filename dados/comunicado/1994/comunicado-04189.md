@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4189"
+id: "bcb:comunicado:4189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4189"
 titulo: "COMUNICADO N. 004189"
-data_publicacao: "1994-09-23"
+data: "1994-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema Especial de Liquidacao e de Custodia (SELIC). Alteracao da estrutu- ra de codigo das contas do SELIC - Tipo de custodia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-23"
 ementa: "Sistema Especial de Liquidacao e de Custodia (SELIC). Alteracao da estrutu- ra de codigo das contas do SELIC - Tipo de custodia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004189
 

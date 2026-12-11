@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-466"
+id: "bcb:instrucao-normativa-bcb:466"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "466"
 titulo: "Instrução Normativa BCB N° 466"
-data_publicacao: "2024-04-18"
+data: "2024-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga critérios para credenciamento e descredenciamento de instituições dealers que operarão com o Departamento das Reservas Internacionais (Depin)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=466"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-18"
 ementa: "Divulga critérios para credenciamento e descredenciamento de instituições dealers que operarão com o Departamento das Reservas Internacionais (Depin)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=466"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 466
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2649"
+id: "bcb:resolucao:2649"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2649"
 titulo: "Resolução Nº 2.649"
-data_publicacao: "1999-09-22"
+data: "1999-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de Empréstimos do Governo Federal (EGF) para produtos regionais e sementes, safra 1999/2000, e altera a regulamentação aplicável a financiamentos destinados à aquisição de Cédula de Produto Rural (CPR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2649"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-22"
 ementa: "Dispõe sobre a concessão de Empréstimos do Governo Federal (EGF) para produtos regionais e sementes, safra 1999/2000, e altera a regulamentação aplicável a financiamentos destinados à aquisição de Cédula de Produto Rural (CPR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2649"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.649
 

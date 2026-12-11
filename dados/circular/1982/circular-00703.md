@@ -1,15 +1,20 @@
 ---
-id: "circular-703"
+id: "bcb:circular:703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "703"
 titulo: "Circular Nº 703"
-data_publicacao: "1982-06-16"
+data: "1982-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as operações conhecidas por \"factoring\", \"compra de faturamento\" ou denominações semelhantes - em que, em geral, ocorrem aquisição, administração e garantia de liquidez dos direitos creditórios de pessoas jurídicas, decorrentes de faturamento da venda de seus bens e serviços."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-16"
 ementa: "Dispõe sobre as operações conhecidas por \"factoring\", \"compra de faturamento\" ou denominações semelhantes - em que, em geral, ocorrem aquisição, administração e garantia de liquidez dos direitos creditórios de pessoas jurídicas, decorrentes de faturamento da venda de seus bens e serviços."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 703
 

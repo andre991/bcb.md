@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9624"
+id: "bcb:comunicado:9624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9624"
 titulo: "COMUNICADO N. 009624"
-data_publicacao: "2002-06-14"
+data: "2002-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera horários previstos nos Comunicados que menciona."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-14"
 ementa: "Altera horários previstos nos Comunicados que menciona."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009624
 

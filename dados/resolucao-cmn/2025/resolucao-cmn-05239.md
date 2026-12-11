@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5239"
+id: "bcb:resolucao-cmn:5239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5239"
 titulo: "Resolução CMN N° 5.239"
-data_publicacao: "2025-08-22"
+data: "2025-08-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera o art. 3º da Resolução CMN nº 5.140, de 5 de junho de 2024, que estabelece a previsão de cláusula de compromisso de manutenção ou ampliação do número de empregos existentes anteriormente à calamidade pública nas linhas de financiamento de que trata o art. 47-A da Lei nº 12.351, de 22 de dezembro de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-22"
 ementa: "Altera o art. 3º da Resolução CMN nº 5.140, de 5 de junho de 2024, que estabelece a previsão de cláusula de compromisso de manutenção ou ampliação do número de empregos existentes anteriormente à calamidade pública nas linhas de financiamento de que trata o art. 47-A da Lei nº 12.351, de 22 de dezembro de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.239
 

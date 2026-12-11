@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30417"
+id: "bcb:comunicado:30417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30417"
 titulo: "Comunicado N° 30.417"
-data_publicacao: "2017-02-09"
+data: "2017-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento de Alagoas S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-09"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento de Alagoas S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.417
 

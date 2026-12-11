@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3786"
+id: "bcb:carta-circular:3786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3786"
 titulo: "Carta Circular N° 3.786"
-data_publicacao: "2016-10-18"
+data: "2016-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o MCR Documento 20-2, Súmula de Julgamento e de Revisão do Pedido de Cobertura do Proagro, que passa a integrar o Manual de Crédito Rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-18"
 ementa: "Institui o MCR Documento 20-2, Súmula de Julgamento e de Revisão do Pedido de Cobertura do Proagro, que passa a integrar o Manual de Crédito Rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.786
 

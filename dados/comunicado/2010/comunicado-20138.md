@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20138"
+id: "bcb:comunicado:20138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20138"
 titulo: "COMUNICADO N. 020138"
-data_publicacao: "2010-09-14"
+data: "2010-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banif Banco de Investimento (Brasil) S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banif Banco de Investimento (Brasil) S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020138
 

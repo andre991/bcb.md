@@ -1,15 +1,20 @@
 ---
-id: "resolucao-723"
+id: "bcb:resolucao:723"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "723"
 titulo: "Resolução Nº 723"
-data_publicacao: "1982-01-20"
+data: "1982-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA AS BOLSAS DE VALORES ADMITIR QUE CORRETORAS NAO ASSOCIADAS, MEMBROS DE OUTRAS BOLSAS DE VALORES, POSSAM OPERAR DIRETAMENTE EM SEUS PREGOES, PARA EXECUCAO DE ORDENS DE SEUS CLIENTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=723"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-01-20"
 ementa: "FACULTA AS BOLSAS DE VALORES ADMITIR QUE CORRETORAS NAO ASSOCIADAS, MEMBROS DE OUTRAS BOLSAS DE VALORES, POSSAM OPERAR DIRETAMENTE EM SEUS PREGOES, PARA EXECUCAO DE ORDENS DE SEUS CLIENTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=723"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 723
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9453"
+id: "bcb:comunicado:9453"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9453"
 titulo: "COMUNICADO N. 009453"
-data_publicacao: "2002-04-26"
+data: "2002-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco J.P. Morgan S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9453"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-26"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco J.P. Morgan S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9453"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009453
 

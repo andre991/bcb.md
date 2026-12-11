@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4000"
+id: "bcb:resolucao:4000"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4000"
 titulo: "Resolução Nº 4.000"
-data_publicacao: "2011-08-25"
+data: "2011-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas que dispõem sobre o direcionamento de depósitos à vista captados pelas instituições financeiras para operações de crédito destinadas à população de baixa renda e a microempreendedores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4000"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-25"
 ementa: "Altera e consolida as normas que dispõem sobre o direcionamento de depósitos à vista captados pelas instituições financeiras para operações de crédito destinadas à população de baixa renda e a microempreendedores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4000"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.000
 

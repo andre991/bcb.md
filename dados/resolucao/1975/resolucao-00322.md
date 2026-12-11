@@ -1,15 +1,20 @@
 ---
-id: "resolucao-322"
+id: "bcb:resolucao:322"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "322"
 titulo: "Resolução Nº 322"
-data_publicacao: "1975-04-15"
+data: "1975-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas referentes à captação de recursos pelas instituições financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=322"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-04-15"
 ementa: "Altera normas referentes à captação de recursos pelas instituições financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=322"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 322
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1117"
+id: "bcb:ato-do-presidente:1117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1117"
 titulo: "ATO-PRESI N. 001117"
-data_publicacao: "2006-04-11"
+data: "2006-04-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 1.026, de 22.5.2003, publicado no Diário Oficial da União de 23.5.2003, a SOUTHECCA CONSÓRCIOS S/C LTDA. (CNPJ 60.111.275/0001-24), com sede em Sorocaba (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-11"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 1.026, de 22.5.2003, publicado no Diário Oficial da União de 23.5.2003, a SOUTHECCA CONSÓRCIOS S/C LTDA. (CNPJ 60.111.275/0001-24), com sede em Sorocaba (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001117
 

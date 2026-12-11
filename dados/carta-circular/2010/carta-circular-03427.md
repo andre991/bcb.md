@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3427"
+id: "bcb:carta-circular:3427"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3427"
 titulo: "Carta Circular Nº 3.427"
-data_publicacao: "2010-01-06"
+data: "2010-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera critério para aceitação do registro de operações no âmbito do Convênio de Pagamentos e Créditos Recíprocos - CCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3427"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-06"
 ementa: "Altera critério para aceitação do registro de operações no âmbito do Convênio de Pagamentos e Créditos Recíprocos - CCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3427"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.427
 

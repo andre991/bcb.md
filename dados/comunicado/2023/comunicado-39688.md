@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39688"
+id: "bcb:comunicado:39688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39688"
 titulo: "Comunicado N° 39.688"
-data_publicacao: "2023-01-17"
+data: "2023-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em integrar o grupo de controle de Sociedade de Crédito Direto"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-17"
 ementa: "Divulga nome de pessoa com interesse em integrar o grupo de controle de Sociedade de Crédito Direto"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.688
 

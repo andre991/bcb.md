@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35615"
+id: "bcb:comunicado:35615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35615"
 titulo: "Comunicado N° 35.615"
-data_publicacao: "2020-04-30"
+data: "2020-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito rural com recursos controlados para o período de 1º de julho de 2020 a 30 de junho de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-30"
 ementa: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito rural com recursos controlados para o período de 1º de julho de 2020 a 30 de junho de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.615
 

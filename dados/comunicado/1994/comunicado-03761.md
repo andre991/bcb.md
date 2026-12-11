@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3761"
+id: "bcb:comunicado:3761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3761"
 titulo: "COMUNICADO N. 003761"
-data_publicacao: "1994-03-09"
+data: "1994-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a paridade entre o Cruzeiro Real e a Unidade Real de Valor (URV) relativa ao dia 10 de marco de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-09"
 ementa: "Divulga a paridade entre o Cruzeiro Real e a Unidade Real de Valor (URV) relativa ao dia 10 de marco de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003761
 

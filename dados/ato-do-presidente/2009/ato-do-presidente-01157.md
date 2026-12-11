@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1157"
+id: "bcb:ato-do-presidente:1157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1157"
 titulo: "ATO-PRESI N. 001157"
-data_publicacao: "2009-05-12"
+data: "2009-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que a AUTOBENS ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA.(CNPJ 80.507.114/0001- 61), com sede em Recife (PE), foi submetida pelo Ato Presi nº 977, de 1º de agosto de 2002, publicado no DOU de 2 de agosto de 2002;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-12"
 ementa: "I - declarar cessada a liquidação extrajudicial a que a AUTOBENS ADMINISTRAÇÃO DE CONSÓRCIOS S/C LTDA.(CNPJ 80.507.114/0001- 61), com sede em Recife (PE), foi submetida pelo Ato Presi nº 977, de 1º de agosto de 2002, publicado no DOU de 2 de agosto de 2002;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001157
 

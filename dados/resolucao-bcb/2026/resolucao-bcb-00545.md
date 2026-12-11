@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-545"
+id: "bcb:resolucao-bcb:545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "545"
 titulo: "Resolução BCB N° 545"
-data_publicacao: "2026-01-20"
+data: "2026-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alterações no Regulamento do Programa de Assistência à Saúde dos Servidores do Banco Central – PASBC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-20"
 ementa: "Divulga alterações no Regulamento do Programa de Assistência à Saúde dos Servidores do Banco Central – PASBC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 545
 

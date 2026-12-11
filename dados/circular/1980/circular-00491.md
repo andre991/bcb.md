@@ -1,15 +1,20 @@
 ---
-id: "circular-491"
+id: "bcb:circular:491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "491"
 titulo: "Circular Nº 491"
-data_publicacao: "1980-01-02"
+data: "1980-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE RENDA - INCIDENCIA SOBRE TITULOS DE CREDITO E DEPOSITOS A PRAZO FIXO. PERCENTUAL PARA CALCULO DO RENDIMENTO REAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-02"
 ementa: "IMPOSTO DE RENDA - INCIDENCIA SOBRE TITULOS DE CREDITO E DEPOSITOS A PRAZO FIXO. PERCENTUAL PARA CALCULO DO RENDIMENTO REAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 491
 

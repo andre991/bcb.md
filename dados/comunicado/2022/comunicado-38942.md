@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38942"
+id: "bcb:comunicado:38942"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38942"
 titulo: "Comunicado N° 38.942"
-data_publicacao: "2022-07-29"
+data: "2022-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o Resumo de Instruções para o beneficiário do Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38942"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-07-29"
 ementa: "Atualiza o Resumo de Instruções para o beneficiário do Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38942"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.942
 

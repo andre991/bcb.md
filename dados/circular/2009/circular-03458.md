@@ -1,15 +1,20 @@
 ---
-id: "circular-3458"
+id: "bcb:circular:3458"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3458"
 titulo: "Circular Nº 3.458"
-data_publicacao: "2009-07-16"
+data: "2009-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Isenta, por tempo determinado, a Secretaria do Tesouro Nacional do pagamento de tarifas por utilização do Sistema de Transferência de Reservas (STR) e altera o seu vencimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3458"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-16"
 ementa: "Isenta, por tempo determinado, a Secretaria do Tesouro Nacional do pagamento de tarifas por utilização do Sistema de Transferência de Reservas (STR) e altera o seu vencimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3458"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.458
 

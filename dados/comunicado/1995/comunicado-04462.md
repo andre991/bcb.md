@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4462"
+id: "bcb:comunicado:4462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4462"
 titulo: "COMUNICADO N. 004462"
-data_publicacao: "1995-02-22"
+data: "1995-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 21 de fevereiro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-22"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 21 de fevereiro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004462
 

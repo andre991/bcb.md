@@ -1,15 +1,20 @@
 ---
-id: "resolucao-174"
+id: "bcb:resolucao:174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "174"
 titulo: "Resolução Nº 174"
-data_publicacao: "1971-02-25"
+data: "1971-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o regulamento das atividades do fundo de participação para a execução do Programa de Integração Social - PIS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-02-25"
 ementa: "Aprova o regulamento das atividades do fundo de participação para a execução do Programa de Integração Social - PIS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 174
 

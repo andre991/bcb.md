@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3040"
+id: "bcb:resolucao:3040"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3040"
 titulo: "Resolução Nº 3.040"
-data_publicacao: "2002-11-28"
+data: "2002-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os requisitos e procedimentos para a constituição, a autorização para funcionamento, a transferência de controle societário e a reorganização societária, bem como para o cancelamento da autorização para funcionamento das instituições que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3040"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-28"
 ementa: "Dispõe sobre os requisitos e procedimentos para a constituição, a autorização para funcionamento, a transferência de controle societário e a reorganização societária, bem como para o cancelamento da autorização para funcionamento das instituições que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3040"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.040
 

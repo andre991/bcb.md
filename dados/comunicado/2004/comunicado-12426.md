@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12426"
+id: "bcb:comunicado:12426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12426"
 titulo: "COMUNICADO N. 012426"
-data_publicacao: "2004-08-10"
+data: "2004-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação junto às instituições credenciadas a operar com o Demab."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-10"
 ementa: "Divulga condições para a realização de operação junto às instituições credenciadas a operar com o Demab."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012426
 

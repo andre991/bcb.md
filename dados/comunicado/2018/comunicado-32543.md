@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32543"
+id: "bcb:comunicado:32543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32543"
 titulo: "Comunicado N° 32.543"
-data_publicacao: "2018-09-12"
+data: "2018-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2018, relativamente às operações de câmbio e respectivos registros e à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-12"
 ementa: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2018, relativamente às operações de câmbio e respectivos registros e à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.543
 

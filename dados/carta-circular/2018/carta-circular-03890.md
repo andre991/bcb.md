@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3890"
+id: "bcb:carta-circular:3890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3890"
 titulo: "Carta Circular N° 3.890"
-data_publicacao: "2018-06-29"
+data: "2018-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções de Preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que trata a Carta Circular nº 3.663, de 27 de junho de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-29"
 ementa: "Altera o Leiaute e as Instruções de Preenchimento do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO), de que trata a Carta Circular nº 3.663, de 27 de junho de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.890
 

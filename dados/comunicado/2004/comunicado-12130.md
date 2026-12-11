@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12130"
+id: "bcb:comunicado:12130"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12130"
 titulo: "COMUNICADO N. 012130"
-data_publicacao: "2004-05-11"
+data: "2004-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na ABN AMRO Real Corretora de Câmbio e Valores Mobiliários S.A. (nova denominação social da Sudameris Corretora de Câmbio e Valores Mobiliários S.A.)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12130"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-11"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na ABN AMRO Real Corretora de Câmbio e Valores Mobiliários S.A. (nova denominação social da Sudameris Corretora de Câmbio e Valores Mobiliários S.A.)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12130"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012130
 

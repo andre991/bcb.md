@@ -1,15 +1,20 @@
 ---
-id: "resolucao-963"
+id: "bcb:resolucao:963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "963"
 titulo: "Resolução Nº 963"
-data_publicacao: "1984-09-12"
+data: "1984-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "ENTIDADES ABERTAS DE PREVIDENCIA PRIVADAS - PRAZOS DE APLICACAO MINIMA DE RESERVAS TECNICAS - REVOGACAO DA REFERENCIA AO PERCENTUAL MAXIMO DE APLICACOES DE 40%, EXPRESSO NA ALINEA \"B\" DO TIEM II DA RESOLUCAO 460, DE 23/02/78."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-12"
 ementa: "ENTIDADES ABERTAS DE PREVIDENCIA PRIVADAS - PRAZOS DE APLICACAO MINIMA DE RESERVAS TECNICAS - REVOGACAO DA REFERENCIA AO PERCENTUAL MAXIMO DE APLICACOES DE 40%, EXPRESSO NA ALINEA \"B\" DO TIEM II DA RESOLUCAO 460, DE 23/02/78."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 963
 

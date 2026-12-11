@@ -1,15 +1,20 @@
 ---
-id: "circular-2100"
+id: "bcb:circular:2100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2100"
 titulo: "Circular Nº 2.100"
-data_publicacao: "1991-12-12"
+data: "1991-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA SUPLEMENTAÇÃO DE CRÉDITO EM DECORRÊNCIA DE REAJUSTE NO VBC DA LAVOURA DE CACAU."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-12"
 ementa: "AUTORIZA SUPLEMENTAÇÃO DE CRÉDITO EM DECORRÊNCIA DE REAJUSTE NO VBC DA LAVOURA DE CACAU."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.100
 

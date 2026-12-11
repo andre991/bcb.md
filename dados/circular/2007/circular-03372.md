@@ -1,15 +1,20 @@
 ---
-id: "circular-3372"
+id: "bcb:circular:3372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3372"
 titulo: "Circular Nº 3.372"
-data_publicacao: "2007-12-12"
+data: "2007-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a metodologia de apuração da taxa média de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX) e altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI) no tocante aos procedimentos relativos ao registro de operações de câmbio interbancárias eletrônicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-12"
 ementa: "Divulga a metodologia de apuração da taxa média de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX) e altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI) no tocante aos procedimentos relativos ao registro de operações de câmbio interbancárias eletrônicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.372
 

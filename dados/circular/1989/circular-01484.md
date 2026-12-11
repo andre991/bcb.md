@@ -1,15 +1,20 @@
 ---
-id: "circular-1484"
+id: "bcb:circular:1484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1484"
 titulo: "Circular Nº 1.484"
-data_publicacao: "1989-05-17"
+data: "1989-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa o prazo mínimo para os depósitos a prazo fixo, remunerados a taxa de mercado prefixada, e dispõe sobre atualização monetária das operações ativas de instituições financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-05-17"
 ementa: "Fixa o prazo mínimo para os depósitos a prazo fixo, remunerados a taxa de mercado prefixada, e dispõe sobre atualização monetária das operações ativas de instituições financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.484
 

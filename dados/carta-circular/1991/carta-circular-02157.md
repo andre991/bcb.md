@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2157"
+id: "bcb:carta-circular:2157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2157"
 titulo: "Carta Circular Nº 2.157"
-data_publicacao: "1991-03-20"
+data: "1991-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS PARA A REALIZACAO DAS TRANSFERENCIAS FINANCEIRAS PARA O EXTERIOR PREVISTAS NO ARTIGO 1., ITEM I, DA CIRCULAR N. 1.797, DE 15.08.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-20"
 ementa: "ESTABELECE PROCEDIMENTOS PARA A REALIZACAO DAS TRANSFERENCIAS FINANCEIRAS PARA O EXTERIOR PREVISTAS NO ARTIGO 1., ITEM I, DA CIRCULAR N. 1.797, DE 15.08.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.157
 

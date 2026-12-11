@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3578"
+id: "bcb:carta-circular:3578"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3578"
 titulo: "Carta Circular Nº 3.578"
-data_publicacao: "2012-12-20"
+data: "2012-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as informações que devem constar no relatório de que trata a Circular nº 3.581, de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3578"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-20"
 ementa: "Dispõe sobre as informações que devem constar no relatório de que trata a Circular nº 3.581, de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3578"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.578
 

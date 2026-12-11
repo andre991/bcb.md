@@ -1,15 +1,20 @@
 ---
-id: "circular-3540"
+id: "bcb:circular:3540"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3540"
 titulo: "Circular Nº 3.540"
-data_publicacao: "2011-06-09"
+data: "2011-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.538, de 1º de junho de 2011, que dispõe sobre os procedimentos para a retirada de circulação de cédulas suspeitas de terem sido danificadas pelo acionamento de dispositivos antifurto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3540"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-09"
 ementa: "Altera a Circular nº 3.538, de 1º de junho de 2011, que dispõe sobre os procedimentos para a retirada de circulação de cédulas suspeitas de terem sido danificadas pelo acionamento de dispositivos antifurto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3540"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.540
 

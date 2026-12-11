@@ -1,15 +1,20 @@
 ---
-id: "circular-3754"
+id: "bcb:circular:3754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3754"
 titulo: "Circular Nº 3.754"
-data_publicacao: "2015-05-06"
+data: "2015-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.640, de 4 de março de 2013, que estabelece procedimentos para o cálculo da parcela dos ativos ponderados pelo risco (RWA), relativa ao cálculo do capital requerido para o risco operacional mediante abordagem padronizada (RWAopad)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-06"
 ementa: "Altera a Circular nº 3.640, de 4 de março de 2013, que estabelece procedimentos para o cálculo da parcela dos ativos ponderados pelo risco (RWA), relativa ao cálculo do capital requerido para o risco operacional mediante abordagem padronizada (RWAopad)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.754
 

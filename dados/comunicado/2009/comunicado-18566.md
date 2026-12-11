@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18566"
+id: "bcb:comunicado:18566"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18566"
 titulo: "COMUNICADO N. 018566"
-data_publicacao: "2009-06-12"
+data: "2009-06-12"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18566"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-12"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18566"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018566
 

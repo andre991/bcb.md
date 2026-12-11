@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9353"
+id: "bcb:comunicado:9353"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9353"
 titulo: "COMUNICADO N. 009353"
-data_publicacao: "2002-03-26"
+data: "2002-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administracao de Adminis- tradora de Consorcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9353"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-26"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administracao de Adminis- tradora de Consorcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9353"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009353
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5042"
+id: "bcb:resolucao-cmn:5042"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5042"
 titulo: "Resolução CMN N° 5.042"
-data_publicacao: "2022-11-25"
+data: "2022-11-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece as diretrizes que devem ser observadas para a realização das operações no mercado de câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5042"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-25"
 ementa: "Estabelece as diretrizes que devem ser observadas para a realização das operações no mercado de câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5042"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.042
 

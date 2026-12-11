@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29249"
+id: "bcb:comunicado:29249"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29249"
 titulo: "Comunicado N° 29.249"
-data_publicacao: "2016-03-18"
+data: "2016-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29249"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-18"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29249"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.249
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22914"
+id: "bcb:comunicado:22914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22914"
 titulo: "Comunicado Nº 22.914"
-data_publicacao: "2012-09-05"
+data: "2012-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Direção S.A. - Crédito, Financiamento E Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Direção S.A. - Crédito, Financiamento E Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.914
 

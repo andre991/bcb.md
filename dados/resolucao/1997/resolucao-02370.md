@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2370"
+id: "bcb:resolucao:2370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2370"
 titulo: "Resolução Nº 2.370"
-data_publicacao: "1997-04-03"
+data: "1997-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre zoneamento agrícola para a cultura de trigo e redução da alíquota de adicional do PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-03"
 ementa: "Dispõe sobre zoneamento agrícola para a cultura de trigo e redução da alíquota de adicional do PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.370
 

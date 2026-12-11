@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2213"
+id: "bcb:resolucao:2213"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2213"
 titulo: "Resolução Nº 2.213"
-data_publicacao: "1995-11-20"
+data: "1995-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação dos prazos de vencimento das operações de EGF/sementes, safra 1994/95, e para contratação de financiamentos destinados à integralização de cotas-partes de capital social de cooperativas de produção."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2213"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-20"
 ementa: "Dispõe sobre prorrogação dos prazos de vencimento das operações de EGF/sementes, safra 1994/95, e para contratação de financiamentos destinados à integralização de cotas-partes de capital social de cooperativas de produção."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2213"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.213
 

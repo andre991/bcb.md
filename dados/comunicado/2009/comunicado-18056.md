@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18056"
+id: "bcb:comunicado:18056"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18056"
 titulo: "COMUNICADO N. 018056"
-data_publicacao: "2009-02-11"
+data: "2009-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga resultado de leilão de taxas para concessão de empréstimo em moeda estrangeira pelo Banco Central do Brasil a instituições financeiras bancárias autorizadas a operar no mercado de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18056"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-11"
 ementa: "Divulga resultado de leilão de taxas para concessão de empréstimo em moeda estrangeira pelo Banco Central do Brasil a instituições financeiras bancárias autorizadas a operar no mercado de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18056"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018056
 

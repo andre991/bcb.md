@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3219"
+id: "bcb:carta-circular:3219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3219"
 titulo: "Carta Circular Nº 3.219"
-data_publicacao: "2005-12-21"
+data: "2005-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Informa novos horários relacionados à liquidação financeira dos resultados apurados na Centralizadora da Compensação de Cheques e Outros Papéis - Compe."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-21"
 ementa: "Informa novos horários relacionados à liquidação financeira dos resultados apurados na Centralizadora da Compensação de Cheques e Outros Papéis - Compe."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.219
 

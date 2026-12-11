@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4375"
+id: "bcb:comunicado:4375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4375"
 titulo: "COMUNICADO N. 004375"
-data_publicacao: "1995-01-04"
+data: "1995-01-04"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-04"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004375
 

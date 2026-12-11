@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7611"
+id: "bcb:comunicado:7611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7611"
 titulo: "COMUNICADO N. 007611"
-data_publicacao: "2000-06-08"
+data: "2000-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Financiauto Credito, Financiamento e Investimento S.A. _ Em constituicao."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-08"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Financiauto Credito, Financiamento e Investimento S.A. _ Em constituicao."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007611
 

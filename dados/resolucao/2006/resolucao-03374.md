@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3374"
+id: "bcb:resolucao:3374"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3374"
 titulo: "Resolução Nº 3.374"
-data_publicacao: "2006-06-19"
+data: "2006-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe, no âmbito do Pronaf, sobre a reprogramação de parcelas vencidas e a concessão de prazo para pagamento de parcelas vincendas de operações de custeio e investimento e sobre a concessão de financiamento de investimento para reconversão e revitalização de unidades de produção."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3374"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-19"
 ementa: "Dispõe, no âmbito do Pronaf, sobre a reprogramação de parcelas vencidas e a concessão de prazo para pagamento de parcelas vincendas de operações de custeio e investimento e sobre a concessão de financiamento de investimento para reconversão e revitalização de unidades de produção."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3374"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.374
 

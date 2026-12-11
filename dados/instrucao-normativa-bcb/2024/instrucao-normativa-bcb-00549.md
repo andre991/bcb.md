@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-549"
+id: "bcb:instrucao-normativa-bcb:549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "549"
 titulo: "Instrução Normativa BCB N° 549"
-data_publicacao: "2024-11-11"
+data: "2024-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as regras para execução do regime de sobreaviso pelo Departamento de Operações do Mercado Aberto (Demab)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-11-11"
 ementa: "Estabelece as regras para execução do regime de sobreaviso pelo Departamento de Operações do Mercado Aberto (Demab)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 549
 

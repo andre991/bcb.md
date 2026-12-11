@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8999"
+id: "bcb:comunicado:8999"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8999"
 titulo: "COMUNICADO N. 008999"
-data_publicacao: "2001-11-06"
+data: "2001-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Barclays e Galicia S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8999"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-06"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco Barclays e Galicia S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8999"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008999
 

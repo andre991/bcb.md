@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-140"
+id: "bcb:resolucao-bcb:140"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "140"
 titulo: "Resolução BCB N° 140"
-data_publicacao: "2021-09-15"
+data: "2021-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a criação da Seção 9 (Impedimentos Sociais, Ambientais e Climáticos) no Capítulo 2 (Condições Básicas) do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=140"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-15"
 ementa: "Dispõe sobre a criação da Seção 9 (Impedimentos Sociais, Ambientais e Climáticos) no Capítulo 2 (Condições Básicas) do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=140"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 140
 

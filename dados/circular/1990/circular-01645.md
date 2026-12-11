@@ -1,15 +1,20 @@
 ---
-id: "circular-1645"
+id: "bcb:circular:1645"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1645"
 titulo: "Circular Nº 1.645"
-data_publicacao: "1990-03-31"
+data: "1990-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.03.90 NORMAS COMPLEMENTARES APLICÁVEIS AO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA - SELIC - ALTERA A CIRCULAR Nº 1.642, DE 30.03.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1645"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-31"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.03.90 NORMAS COMPLEMENTARES APLICÁVEIS AO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA - SELIC - ALTERA A CIRCULAR Nº 1.642, DE 30.03.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1645"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.645
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2686"
+id: "bcb:circular:2686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2686"
 titulo: "Circular Nº 2.686"
-data_publicacao: "1996-05-23"
+data: "1996-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a renegociação de operações de arrendamento mercantil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-23"
 ementa: "Dispõe sobre a renegociação de operações de arrendamento mercantil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.686
 

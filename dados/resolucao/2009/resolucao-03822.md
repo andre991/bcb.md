@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3822"
+id: "bcb:resolucao:3822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3822"
 titulo: "Resolução Nº 3.822"
-data_publicacao: "2009-12-16"
+data: "2009-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estende o prazo para contratação de financiamento para aquisição de Cédula de Produto Rural (CPR) com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-16"
 ementa: "Estende o prazo para contratação de financiamento para aquisição de Cédula de Produto Rural (CPR) com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.822
 

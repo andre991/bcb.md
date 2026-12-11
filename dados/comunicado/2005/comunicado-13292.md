@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13292"
+id: "bcb:comunicado:13292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13292"
 titulo: "COMUNICADO N. 013292"
-data_publicacao: "2005-05-02"
+data: "2005-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Banrisul S/A - Administradora de Consórcios"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Banrisul S/A - Administradora de Consórcios"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013292
 

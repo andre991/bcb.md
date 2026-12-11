@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22631"
+id: "bcb:comunicado:22631"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22631"
 titulo: "Comunicado Nº 22.631"
-data_publicacao: "2012-06-19"
+data: "2012-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar autorização para administrar grupos de consórcio, concedida à empresa Unicof Administradora de Consórcios Ltda., em consonância com o disposto no inciso I e § 1º do artigo 19 da Circular nº 3.433, de 3 de fevereiro de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22631"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-19"
 ementa: "Divulga intenção de cancelar autorização para administrar grupos de consórcio, concedida à empresa Unicof Administradora de Consórcios Ltda., em consonância com o disposto no inciso I e § 1º do artigo 19 da Circular nº 3.433, de 3 de fevereiro de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22631"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.631
 

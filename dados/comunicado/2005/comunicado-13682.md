@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13682"
+id: "bcb:comunicado:13682"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13682"
 titulo: "COMUNICADO N. 013682"
-data_publicacao: "2005-09-02"
+data: "2005-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13682"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-02"
 ementa: "Divulga nomes de representantes de instituições financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13682"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013682
 

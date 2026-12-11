@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-41"
+id: "bcb:resolucao-bcb:41"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "41"
 titulo: "Resolução BCB N° 41"
-data_publicacao: "2020-11-18"
+data: "2020-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Circular nº 3.796, de 16 de junho de 2016, que estabelece procedimentos a serem observados pelas instituições financeiras integrantes do Sistema Nacional de Crédito Rural (SNCR) na contratação e na fiscalização de operações de crédito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=41"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-18"
 ementa: "Revoga a Circular nº 3.796, de 16 de junho de 2016, que estabelece procedimentos a serem observados pelas instituições financeiras integrantes do Sistema Nacional de Crédito Rural (SNCR) na contratação e na fiscalização de operações de crédito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=41"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 41
 

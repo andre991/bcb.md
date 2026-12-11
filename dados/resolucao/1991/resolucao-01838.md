@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1838"
+id: "bcb:resolucao:1838"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1838"
 titulo: "Resolução Nº 1.838"
-data_publicacao: "1991-06-26"
+data: "1991-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA A REMESSA PARA O EXTERIOR DO VALOR EM MOEDA ESTRANGEIRA DAS OPERAÇÕES QUE MENCIONA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1838"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-26"
 ementa: "AUTORIZA A REMESSA PARA O EXTERIOR DO VALOR EM MOEDA ESTRANGEIRA DAS OPERAÇÕES QUE MENCIONA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1838"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.838
 

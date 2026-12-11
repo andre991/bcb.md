@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24552"
+id: "bcb:comunicado:24552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24552"
 titulo: "Comunicado Nº 24.552"
-data_publicacao: "2013-09-25"
+data: "2013-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cred Capixaba S/A Sociedade de Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-25"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cred Capixaba S/A Sociedade de Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.552
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2887"
+id: "bcb:comunicado:2887"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2887"
 titulo: "COMUNICADO N. 002887"
-data_publicacao: "1992-06-23"
+data: "1992-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "RESTRICOES CAMBIAIS - REPUBLICA FEDE- RAL DA IUGOSLAVIA (SERVIA E MONTENE- GRO)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2887"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-23"
 ementa: "RESTRICOES CAMBIAIS - REPUBLICA FEDE- RAL DA IUGOSLAVIA (SERVIA E MONTENE- GRO)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2887"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002887
 

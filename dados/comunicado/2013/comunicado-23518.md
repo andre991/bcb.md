@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23518"
+id: "bcb:comunicado:23518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23518"
 titulo: "Comunicado Nº 23.518"
-data_publicacao: "2013-02-22"
+data: "2013-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Centro Norte Goiano"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-22"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Centro Norte Goiano"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.518
 

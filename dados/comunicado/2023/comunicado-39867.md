@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39867"
+id: "bcb:comunicado:39867"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39867"
 titulo: "Comunicado N° 39.867"
-data_publicacao: "2023-03-03"
+data: "2023-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 2 de março de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39867"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-03"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 2 de março de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39867"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.867
 

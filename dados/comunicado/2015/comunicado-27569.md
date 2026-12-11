@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27569"
+id: "bcb:comunicado:27569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27569"
 titulo: "Comunicado Nº 27.569"
-data_publicacao: "2015-04-01"
+data: "2015-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o arquivamento do inquérito e o levantamento de indisponibilidade de bens dos controladores e dos ex-administradores da Cruzeiro do Sul S.A. Companhia Securitizadora de Créditos Financeiros - Em Liquidação Extrajudicial, bem como a continuidade da indisponibilidade de seus bens em relação às demais instituições do Conglomerado Cruzeiro do Sul, nos termos do Comunicado nº 22.585, de 4 de junho de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-01"
 ementa: "Comunica às instituições financeiras, às demais instituições autorizadas a funcionar pelo Banco Central do Brasil, às bolsas de valores e às entidades autorizadas a exercer a atividade de registro de ativos financeiros e de valores mobiliários o arquivamento do inquérito e o levantamento de indisponibilidade de bens dos controladores e dos ex-administradores da Cruzeiro do Sul S.A. Companhia Securitizadora de Créditos Financeiros - Em Liquidação Extrajudicial, bem como a continuidade da indisponibilidade de seus bens em relação às demais instituições do Conglomerado Cruzeiro do Sul, nos termos do Comunicado nº 22.585, de 4 de junho de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.569
 

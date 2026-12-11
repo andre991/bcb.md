@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2377"
+id: "bcb:carta-circular:2377"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2377"
 titulo: "Carta Circular Nº 2.377"
-data_publicacao: "1993-07-01"
+data: "1993-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A ATUALIZACAO DOS LIMITES DAS OPERACOES REALIZADAS NO AMBITO DO SISTEMA FINANCEIRO DA HABITACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2377"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-01"
 ementa: "ESCLARECE SOBRE A ATUALIZACAO DOS LIMITES DAS OPERACOES REALIZADAS NO AMBITO DO SISTEMA FINANCEIRO DA HABITACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2377"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.377
 

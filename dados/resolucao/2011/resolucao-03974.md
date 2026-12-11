@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3974"
+id: "bcb:resolucao:3974"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3974"
 titulo: "Resolução Nº 3.974"
-data_publicacao: "2011-05-27"
+data: "2011-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Remaneja recursos do Programa de Desenvolvimento Cooperativo para Agregação de Valor à Produção Agropecuária (Prodecoop) para o Programa de Capitalização de Cooperativas Agropecuárias (ProcapAgro), para aplicação na Safra 2010/2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3974"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-27"
 ementa: "Remaneja recursos do Programa de Desenvolvimento Cooperativo para Agregação de Valor à Produção Agropecuária (Prodecoop) para o Programa de Capitalização de Cooperativas Agropecuárias (ProcapAgro), para aplicação na Safra 2010/2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3974"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.974
 

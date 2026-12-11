@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24763"
+id: "bcb:comunicado:24763"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24763"
 titulo: "Comunicado Nº 24.763"
-data_publicacao: "2013-11-01"
+data: "2013-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados Pestanense - Sicredi Augusto Pestana RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24763"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-01"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados Pestanense - Sicredi Augusto Pestana RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24763"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.763
 

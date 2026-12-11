@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-224"
+id: "bcb:instrucao-normativa-bcb:224"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "224"
 titulo: "Instrução Normativa BCB N° 224"
-data_publicacao: "2022-01-04"
+data: "2022-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos, os documentos e as informações relativos às avaliações de que tratam o inciso X do art. 2º-B, o parágrafo único do art. 2º-C e os §§3º-A e 3º-B do art. 3º do Regulamento Anexo à Circular nº 3.743, de 8 de janeiro de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=224"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-04"
 ementa: "Estabelece os procedimentos, os documentos e as informações relativos às avaliações de que tratam o inciso X do art. 2º-B, o parágrafo único do art. 2º-C e os §§3º-A e 3º-B do art. 3º do Regulamento Anexo à Circular nº 3.743, de 8 de janeiro de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=224"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 224
 

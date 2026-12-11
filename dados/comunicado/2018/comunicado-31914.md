@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31914"
+id: "bcb:comunicado:31914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31914"
 titulo: "Comunicado N° 31.914"
-data_publicacao: "2018-04-19"
+data: "2018-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado do Amazonas S.A. - AFEAM."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado do Amazonas S.A. - AFEAM."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.914
 

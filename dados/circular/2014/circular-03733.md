@@ -1,15 +1,20 @@
 ---
-id: "circular-3733"
+id: "bcb:circular:3733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3733"
 titulo: "Circular Nº 3.733"
-data_publicacao: "2014-11-26"
+data: "2014-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações referentes às sessões de troca e de devolução no final de ano da Centralizadora da Compensação de Cheques (Compe) e à exclusão da Associação Brasileira de Bancos Estaduais (Asbace) dentre as entidades responsáveis pela indicação de membros para o Grupo Compe."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-26"
 ementa: "Dispõe sobre alterações referentes às sessões de troca e de devolução no final de ano da Centralizadora da Compensação de Cheques (Compe) e à exclusão da Associação Brasileira de Bancos Estaduais (Asbace) dentre as entidades responsáveis pela indicação de membros para o Grupo Compe."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.733
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19379"
+id: "bcb:comunicado:19379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19379"
 titulo: "COMUNICADO N. 019379"
-data_publicacao: "2010-02-24"
+data: "2010-02-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Solaris Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-24"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Solaris Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019379
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16265"
+id: "bcb:comunicado:16265"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16265"
 titulo: "COMUNICADO N. 016265"
-data_publicacao: "2007-11-13"
+data: "2007-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Micro e Pequenos Comerciantes de Confecções do Vestuário do Vale do Itajaí - Concredi em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16265"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-11-13"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Micro e Pequenos Comerciantes de Confecções do Vestuário do Vale do Itajaí - Concredi em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16265"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016265
 

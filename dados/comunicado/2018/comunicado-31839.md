@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31839"
+id: "bcb:comunicado:31839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31839"
 titulo: "Comunicado N° 31.839"
-data_publicacao: "2018-03-29"
+data: "2018-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a não realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-29"
 ementa: "Comunica a não realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.839
 

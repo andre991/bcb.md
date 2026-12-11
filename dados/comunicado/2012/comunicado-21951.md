@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21951"
+id: "bcb:comunicado:21951"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21951"
 titulo: "Comunicado Nº 21.951"
-data_publicacao: "2012-02-01"
+data: "2012-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário da Fourtrade Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21951"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-01"
 ementa: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário da Fourtrade Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21951"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.951
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1100"
+id: "bcb:circular:1100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1100"
 titulo: "Circular Nº 1.100"
-data_publicacao: "1986-12-22"
+data: "1986-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "DEMONSTRATIVO ANEXO A CIRCULAR 974, DE 12/12/85 - PROPOSTA DE SUBSTITUICAO - APERFEICOAMENTO E OPERACIONALIZACAO DAS INFORMACOES NA RUBRICA CREDITOS EM LIQUIDACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-22"
 ementa: "DEMONSTRATIVO ANEXO A CIRCULAR 974, DE 12/12/85 - PROPOSTA DE SUBSTITUICAO - APERFEICOAMENTO E OPERACIONALIZACAO DAS INFORMACOES NA RUBRICA CREDITOS EM LIQUIDACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.100
 

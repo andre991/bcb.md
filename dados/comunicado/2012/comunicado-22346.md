@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22346"
+id: "bcb:comunicado:22346"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22346"
 titulo: "Comunicado Nº 22.346"
-data_publicacao: "2012-04-24"
+data: "2012-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22346"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-24"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22346"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.346
 

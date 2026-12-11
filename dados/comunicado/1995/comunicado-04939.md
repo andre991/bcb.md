@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4939"
+id: "bcb:comunicado:4939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4939"
 titulo: "COMUNICADO N. 004939"
-data_publicacao: "1995-12-26"
+data: "1995-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 22 de dezembro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-26"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 22 de dezembro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004939
 

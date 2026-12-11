@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25963"
+id: "bcb:comunicado:25963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25963"
 titulo: "Comunicado Nº 25.963"
-data_publicacao: "2014-06-05"
+data: "2014-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 04 de junho de 2014."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-06-05"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 04 de junho de 2014."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.963
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1149"
+id: "bcb:ato-do-presidente:1149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1149"
 titulo: "ATO-PRESI N. 001149"
-data_publicacao: "2008-12-05"
+data: "2008-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica cessada a liquidação extrajudicial a que a Distribuidora United de Títulos e Valores Mobiliários Ltda. (CNPJ 00.394.116/0001-52), com sede em São Paulo (SP), foi submetida pelo Ato Presi 845, de 23 de março de 1999, publicado no Diário Oficial da União de 24 de março de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-05"
 ementa: "Art. 1º Fica cessada a liquidação extrajudicial a que a Distribuidora United de Títulos e Valores Mobiliários Ltda. (CNPJ 00.394.116/0001-52), com sede em São Paulo (SP), foi submetida pelo Ato Presi 845, de 23 de março de 1999, publicado no Diário Oficial da União de 24 de março de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001149
 

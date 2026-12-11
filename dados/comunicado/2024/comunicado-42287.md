@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42287"
+id: "bcb:comunicado:42287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42287"
 titulo: "Comunicado N° 42.287"
-data_publicacao: "2024-10-16"
+data: "2024-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a liberação, em ambiente de homologação, da remessa dos documentos 5401 – Informações sobre Cotistas de Fundos - Dados enviados pelos administradores dos fundos de investimento e 5402 - Informações sobre Cotistas de Fundos - Dados enviados pelas instituições financeiras distribuidoras de cotas de fundos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-16"
 ementa: "Comunica a liberação, em ambiente de homologação, da remessa dos documentos 5401 – Informações sobre Cotistas de Fundos - Dados enviados pelos administradores dos fundos de investimento e 5402 - Informações sobre Cotistas de Fundos - Dados enviados pelas instituições financeiras distribuidoras de cotas de fundos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.287
 

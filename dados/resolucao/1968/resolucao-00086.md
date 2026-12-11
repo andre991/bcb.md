@@ -1,15 +1,20 @@
 ---
-id: "resolucao-86"
+id: "bcb:resolucao:86"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "86"
 titulo: "Resolução Nº 86"
-data_publicacao: "1968-01-12"
+data: "1968-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS COMPLEMENTARES A SISTEMATICA DE QUE TRATA A RESOLUCAO 79, DE 26/12/67, SOBRE OPERACOES ATIVAS - CUSTO DO DINHEIRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=86"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-01-12"
 ementa: "NORMAS COMPLEMENTARES A SISTEMATICA DE QUE TRATA A RESOLUCAO 79, DE 26/12/67, SOBRE OPERACOES ATIVAS - CUSTO DO DINHEIRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=86"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 86
 

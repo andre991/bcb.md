@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28630"
+id: "bcb:comunicado:28630"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28630"
 titulo: "Comunicado N° 28.630"
-data_publicacao: "2015-10-20"
+data: "2015-10-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 30 de outubro de 2015, a autorização para operar no mercado de câmbio detida pela Adeltour Agência de Viagens Ltda. - EPP perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28630"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-20"
 ementa: "Divulga que, em 30 de outubro de 2015, a autorização para operar no mercado de câmbio detida pela Adeltour Agência de Viagens Ltda. - EPP perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28630"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.630
 

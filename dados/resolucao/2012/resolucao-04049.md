@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4049"
+id: "bcb:resolucao:4049"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4049"
 titulo: "Resolução Nº 4.049"
-data_publicacao: "2012-01-26"
+data: "2012-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha emergencial de crédito no âmbito do Programa de Capitalização de Cooperativas Agropecuárias (Procap-Agro), ao amparo de recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), em favor de cooperativas de produção agropecuárias cujos associados tiveram perda de renda em função de estiagem na região Sul, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4049"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-26"
 ementa: "Institui linha emergencial de crédito no âmbito do Programa de Capitalização de Cooperativas Agropecuárias (Procap-Agro), ao amparo de recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), em favor de cooperativas de produção agropecuárias cujos associados tiveram perda de renda em função de estiagem na região Sul, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4049"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.049
 

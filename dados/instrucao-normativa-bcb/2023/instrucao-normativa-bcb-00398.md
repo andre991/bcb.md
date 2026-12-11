@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-398"
+id: "bcb:instrucao-normativa-bcb:398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "398"
 titulo: "Instrução Normativa BCB N° 398"
-data_publicacao: "2023-06-29"
+data: "2023-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos, documentos, prazos e informações necessários à instrução dos pedidos de autorização relacionados ao funcionamento das administradoras de consórcio de que trata a Resolução BCB n° 233, de 27 de julho de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-29"
 ementa: "Divulga procedimentos, documentos, prazos e informações necessários à instrução dos pedidos de autorização relacionados ao funcionamento das administradoras de consórcio de que trata a Resolução BCB n° 233, de 27 de julho de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 398
 

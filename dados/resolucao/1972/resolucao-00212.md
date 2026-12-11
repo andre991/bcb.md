@@ -1,15 +1,20 @@
 ---
-id: "resolucao-212"
+id: "bcb:resolucao:212"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "212"
 titulo: "Resolução Nº 212"
-data_publicacao: "1972-02-02"
+data: "1972-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS REDUZINDO OS NIVEIS DE REMUNERACAO OFERECIDOS PELOS BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO, AO INVESTIDOR, PARA CAPTACAO DE RECURSOS ATRAVES DA COLOCACAO DE LETRAS DE CAMBIO NO MERCADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=212"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-02-02"
 ementa: "BAIXA NORMAS REDUZINDO OS NIVEIS DE REMUNERACAO OFERECIDOS PELOS BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO FINANCIAMENTO E INVESTIMENTO, AO INVESTIDOR, PARA CAPTACAO DE RECURSOS ATRAVES DA COLOCACAO DE LETRAS DE CAMBIO NO MERCADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=212"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 212
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2217"
+id: "bcb:carta-circular:2217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2217"
 titulo: "Carta Circular Nº 2.217"
-data_publicacao: "1991-09-09"
+data: "1991-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA TITULOS CONTABEIS, NO COSIF, EM FACE DO DISPOSTO NO ART. 18 DA LEI N. 7.827, DE 27.09.89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-09"
 ementa: "ALTERA TITULOS CONTABEIS, NO COSIF, EM FACE DO DISPOSTO NO ART. 18 DA LEI N. 7.827, DE 27.09.89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.217
 

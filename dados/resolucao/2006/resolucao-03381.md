@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3381"
+id: "bcb:resolucao:3381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3381"
 titulo: "Resolução Nº 3.381"
-data_publicacao: "2006-06-29"
+data: "2006-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo estabelecido no art. 1º da Resolução 3.105, de 2003, e estabelece novo cronograma para enquadramento do Banco Nacional de Desenvolvimento Econômico e Social - BNDES no limite de aplicação de recursos no Ativo Permanente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-29"
 ementa: "Prorroga o prazo estabelecido no art. 1º da Resolução 3.105, de 2003, e estabelece novo cronograma para enquadramento do Banco Nacional de Desenvolvimento Econômico e Social - BNDES no limite de aplicação de recursos no Ativo Permanente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.381
 

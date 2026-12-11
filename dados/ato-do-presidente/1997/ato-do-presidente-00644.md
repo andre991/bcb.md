@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-644"
+id: "bcb:ato-do-presidente:644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "644"
 titulo: "ATO-PRESI N. 000644"
-data_publicacao: "1997-03-14"
+data: "1997-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 18.11.94, publicado no Diario Oficial da Uniao de 21.11.94, a SELLER CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 58.228.446/0001-58), com sede em Santos (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-14"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 18.11.94, publicado no Diario Oficial da Uniao de 21.11.94, a SELLER CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 58.228.446/0001-58), com sede em Santos (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000644
 

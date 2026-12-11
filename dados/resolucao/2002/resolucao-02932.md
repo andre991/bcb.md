@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2932"
+id: "bcb:resolucao:2932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2932"
 titulo: "Resolução Nº 2.932"
-data_publicacao: "2002-02-28"
+data: "2002-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas que dispõem sobre o horário de funcionamento das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, bem como acerca dos dias úteis para fins de operações praticadas no mercado financeiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-02-28"
 ementa: "Altera e consolida as normas que dispõem sobre o horário de funcionamento das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, bem como acerca dos dias úteis para fins de operações praticadas no mercado financeiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.932
 

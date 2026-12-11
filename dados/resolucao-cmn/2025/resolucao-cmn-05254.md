@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5254"
+id: "bcb:resolucao-cmn:5254"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5254"
 titulo: "Resolução CMN N° 5.254"
-data_publicacao: "2025-10-10"
+data: "2025-10-10"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.209, de 30 de abril de 2025, que estabelece os encargos financeiros, os prazos de financiamento e as comissões devidas pelo tomador de financiamento, a título de administração e risco de operações de financiamento com recursos do Fundo Social – FS, destinadas ao Programa Minha Casa, Minha Vida – PMCMV."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5254"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-10"
 ementa: "Altera a Resolução CMN nº 5.209, de 30 de abril de 2025, que estabelece os encargos financeiros, os prazos de financiamento e as comissões devidas pelo tomador de financiamento, a título de administração e risco de operações de financiamento com recursos do Fundo Social – FS, destinadas ao Programa Minha Casa, Minha Vida – PMCMV."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5254"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.254
 

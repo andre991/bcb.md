@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7253"
+id: "bcb:comunicado:7253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7253"
 titulo: "COMUNICADO N. 007253"
-data_publicacao: "2000-01-28"
+data: "2000-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Operacoes de credito por adiantamento a depositantes a serem contratadas com orgaos e entidades da Administracao Publica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-28"
 ementa: "Operacoes de credito por adiantamento a depositantes a serem contratadas com orgaos e entidades da Administracao Publica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007253
 

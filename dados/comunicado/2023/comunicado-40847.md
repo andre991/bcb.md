@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40847"
+id: "bcb:comunicado:40847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40847"
 titulo: "Comunicado N° 40.847"
-data_publicacao: "2023-10-30"
+data: "2023-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em exercer o controle de Sociedade de Crédito Direto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-30"
 ementa: "Divulga nome de pessoas com interesse em exercer o controle de Sociedade de Crédito Direto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.847
 

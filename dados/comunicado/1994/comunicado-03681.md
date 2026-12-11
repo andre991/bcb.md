@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3681"
+id: "bcb:comunicado:3681"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3681"
 titulo: "COMUNICADO N. 003681"
-data_publicacao: "1994-01-13"
+data: "1994-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema de Registro de Operacoes de Credito com o Setor Publico - Transacao PDIP500 do SISBACEN - Instrucoes para fornecimento de informacoes sobre Adiantamento a Depositan- tes e Credito Rotativo"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3681"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-13"
 ementa: "Sistema de Registro de Operacoes de Credito com o Setor Publico - Transacao PDIP500 do SISBACEN - Instrucoes para fornecimento de informacoes sobre Adiantamento a Depositan- tes e Credito Rotativo"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3681"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003681
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5093"
+id: "bcb:comunicado:5093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5093"
 titulo: "COMUNICADO N. 005093"
-data_publicacao: "1996-04-19"
+data: "1996-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes finan- ceiras para compra de Bonus do Ban- co Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-19"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes finan- ceiras para compra de Bonus do Ban- co Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005093
 

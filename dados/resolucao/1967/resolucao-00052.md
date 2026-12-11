@@ -1,15 +1,20 @@
 ---
-id: "resolucao-52"
+id: "bcb:resolucao:52"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "52"
 titulo: "Resolução Nº 52"
-data_publicacao: "1967-05-04"
+data: "1967-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas para a constituição e funcionamento de Associações de Poupança e Empréstimo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=52"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-05-04"
 ementa: "Baixa normas para a constituição e funcionamento de Associações de Poupança e Empréstimo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=52"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 52
 

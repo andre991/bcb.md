@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11665"
+id: "bcb:comunicado:11665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11665"
 titulo: "COMUNICADO N. 011665"
-data_publicacao: "2003-12-09"
+data: "2003-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de transferência de controle societário da Ribeirão Diesel Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-09"
 ementa: "Divulga Declaração de Propósito de transferência de controle societário da Ribeirão Diesel Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011665
 

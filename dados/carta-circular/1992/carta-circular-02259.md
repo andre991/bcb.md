@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2259"
+id: "bcb:carta-circular:2259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2259"
 titulo: "Carta Circular Nº 2.259"
-data_publicacao: "1992-02-20"
+data: "1992-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "CRIA SUBTITULO NA CONTA DEPOSITOS DE DOMICILIADOS NO EXTERIOR, DO PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL - COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-20"
 ementa: "CRIA SUBTITULO NA CONTA DEPOSITOS DE DOMICILIADOS NO EXTERIOR, DO PLANO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL - COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.259
 

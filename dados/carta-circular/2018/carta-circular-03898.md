@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3898"
+id: "bcb:carta-circular:3898"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3898"
 titulo: "Carta Circular N° 3.898"
-data_publicacao: "2018-08-09"
+data: "2018-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga modelos de documentos necessários à instrução de processos de autorização para funcionamento, cancelamento da autorização para funcionamento, alteração de controle societário, mudança de objeto social e fusão, cisão ou incorporação das sociedades de crédito direto (SCD) e das sociedades de empréstimo entre pessoas (SEP), nos termos da Circular nº 3.898, de 17 de maio de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3898"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-09"
 ementa: "Divulga modelos de documentos necessários à instrução de processos de autorização para funcionamento, cancelamento da autorização para funcionamento, alteração de controle societário, mudança de objeto social e fusão, cisão ou incorporação das sociedades de crédito direto (SCD) e das sociedades de empréstimo entre pessoas (SEP), nos termos da Circular nº 3.898, de 17 de maio de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3898"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.898
 

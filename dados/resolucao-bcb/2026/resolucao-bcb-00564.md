@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-564"
+id: "bcb:resolucao-bcb:564"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "564"
 titulo: "Resolução BCB N° 564"
-data_publicacao: "2026-05-04"
+data: "2026-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as características e os requisitos para contratação de operações de crédito na modalidade especial de crédito com juros reduzidos de que trata a Lei nº 15.252, de 4 de novembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=564"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-04"
 ementa: "Dispõe sobre as características e os requisitos para contratação de operações de crédito na modalidade especial de crédito com juros reduzidos de que trata a Lei nº 15.252, de 4 de novembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=564"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 564
 

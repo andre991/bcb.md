@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43112"
+id: "bcb:comunicado:43112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43112"
 titulo: "Comunicado N° 43.112"
-data_publicacao: "2025-04-25"
+data: "2025-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumirem a condição de controladores de Sociedade de Crédito, Financiamento e Investimento, conforme consta do pedido de alteração de controle de 26 de dezembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-25"
 ementa: "Divulga nome de pessoas com interesse em assumirem a condição de controladores de Sociedade de Crédito, Financiamento e Investimento, conforme consta do pedido de alteração de controle de 26 de dezembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.112
 

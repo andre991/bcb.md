@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15106"
+id: "bcb:comunicado:15106"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15106"
 titulo: "COMUNICADO N. 015106"
-data_publicacao: "2006-11-30"
+data: "2006-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o número de instituições a serem credenciadas como 'dealers' de câmbio do Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15106"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-30"
 ementa: "Divulga o número de instituições a serem credenciadas como 'dealers' de câmbio do Banco Central do Brasil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15106"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015106
 

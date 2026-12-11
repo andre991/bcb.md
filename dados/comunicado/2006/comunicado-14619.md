@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14619"
+id: "bcb:comunicado:14619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14619"
 titulo: "COMUNICADO N. 014619"
-data_publicacao: "2006-06-22"
+data: "2006-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nova versão do Regulamento do Grupo Técnico de Mensagens do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-22"
 ementa: "Divulga nova versão do Regulamento do Grupo Técnico de Mensagens do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014619
 

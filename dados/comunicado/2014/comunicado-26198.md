@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26198"
+id: "bcb:comunicado:26198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26198"
 titulo: "Comunicado Nº 26.198"
-data_publicacao: "2014-07-25"
+data: "2014-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da AJB Cred - Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda., a nomeação do respectivo liquidante e a indisponibilidade dos bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-25"
 ementa: "Comunica a decretação da liquidação extrajudicial da AJB Cred - Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda., a nomeação do respectivo liquidante e a indisponibilidade dos bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.198
 

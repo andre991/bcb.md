@@ -1,15 +1,20 @@
 ---
-id: "circular-3632"
+id: "bcb:circular:3632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3632"
 titulo: "Circular Nº 3.632"
-data_publicacao: "2013-02-21"
+data: "2013-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "Define e consolida as regras do recolhimento compulsório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-21"
 ementa: "Define e consolida as regras do recolhimento compulsório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.632
 

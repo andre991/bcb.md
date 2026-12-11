@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3060"
+id: "bcb:carta-circular:3060"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3060"
 titulo: "Carta Circular Nº 3.060"
-data_publicacao: "2002-12-04"
+data: "2002-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre os limites individuais de que trata a Circular 3.146, de 30 de agosto de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3060"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-04"
 ementa: "Dispoe sobre os limites individuais de que trata a Circular 3.146, de 30 de agosto de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3060"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.060
 

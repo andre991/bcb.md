@@ -1,15 +1,20 @@
 ---
-id: "circular-3399"
+id: "bcb:circular:3399"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3399"
 titulo: "Circular Nº 3.399"
-data_publicacao: "2008-07-23"
+data: "2008-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações diárias referentes ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial e às parcelas relativas ao risco de mercado do Patrimônio de Referência Exigido (PRE), de que tratam as Resoluções nºs 3.488 e 3.490, ambas de 2007."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3399"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-23"
 ementa: "Dispõe sobre a remessa de informações diárias referentes ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial e às parcelas relativas ao risco de mercado do Patrimônio de Referência Exigido (PRE), de que tratam as Resoluções nºs 3.488 e 3.490, ambas de 2007."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3399"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.399
 

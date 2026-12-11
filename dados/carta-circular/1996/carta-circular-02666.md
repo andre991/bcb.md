@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2666"
+id: "bcb:carta-circular:2666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2666"
 titulo: "Carta Circular Nº 2.666"
-data_publicacao: "1996-07-03"
+data: "1996-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Determina a prestacao de informacoes sobre numero de quotistas de Fundos de Investimento Financeiro (FIF) e de Fundos de Aplicacao em Quotas de Fundos de Investimento Financeiro (FAQFIF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-03"
 ementa: "Determina a prestacao de informacoes sobre numero de quotistas de Fundos de Investimento Financeiro (FIF) e de Fundos de Aplicacao em Quotas de Fundos de Investimento Financeiro (FAQFIF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.666
 

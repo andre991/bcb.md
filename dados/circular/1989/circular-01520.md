@@ -1,15 +1,20 @@
 ---
-id: "circular-1520"
+id: "bcb:circular:1520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1520"
 titulo: "Circular Nº 1.520"
-data_publicacao: "1989-08-10"
+data: "1989-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITAÇÃO (SFH) - CIRCULAR N. 1.511, DE 13.07.89 - OPERAÇÕES EM CURSO NA DATA DE SUA PUBLICAÇÃO CONDIÇÕES GERAIS"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-10"
 ementa: "SISTEMA FINANCEIRO DA HABITAÇÃO (SFH) - CIRCULAR N. 1.511, DE 13.07.89 - OPERAÇÕES EM CURSO NA DATA DE SUA PUBLICAÇÃO CONDIÇÕES GERAIS"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.520
 

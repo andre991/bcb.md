@@ -1,15 +1,20 @@
 ---
-id: "circular-1826"
+id: "bcb:circular:1826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1826"
 titulo: "Circular Nº 1.826"
-data_publicacao: "1990-10-19"
+data: "1990-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "PROJETO DE MODERNIZACAO DO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - REGULAMENTO DA COMPENSACAO ELETRONICA NOS SISTEMAS INTEGRADOS REGIONAIS DE COMPENSACAO (SIRC), DO RIO DE JANEIRO (RJ) E SAO PAULO (SP) - INSTITUICAO DA SECAO 12 - COMPENSACAO ELETRONICA - NO TITULO 4, CAPITULO 3 DO MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-19"
 ementa: "PROJETO DE MODERNIZACAO DO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - REGULAMENTO DA COMPENSACAO ELETRONICA NOS SISTEMAS INTEGRADOS REGIONAIS DE COMPENSACAO (SIRC), DO RIO DE JANEIRO (RJ) E SAO PAULO (SP) - INSTITUICAO DA SECAO 12 - COMPENSACAO ELETRONICA - NO TITULO 4, CAPITULO 3 DO MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.826
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3190"
+id: "bcb:resolucao:3190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3190"
 titulo: "Resolução Nº 3.190"
-data_publicacao: "2004-04-29"
+data: "2004-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazo de renegociação de dívidas originárias do crédito rural, de que trata a Resolução 2.471, de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-29"
 ementa: "Dispõe sobre prazo de renegociação de dívidas originárias do crédito rural, de que trata a Resolução 2.471, de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.190
 

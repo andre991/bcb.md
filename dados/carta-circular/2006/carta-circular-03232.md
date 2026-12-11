@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3232"
+id: "bcb:carta-circular:3232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3232"
 titulo: "Carta Circular Nº 3.232"
-data_publicacao: "2006-04-27"
+data: "2006-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga criterios para credenciamento e descredenciamento de instituicoes \"dealers\" que operarao com o Departamento de Operacoes das Reservas Internacionais (Depin) Circular n. 3083, de 30 de janeiro de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-27"
 ementa: "Divulga criterios para credenciamento e descredenciamento de instituicoes \"dealers\" que operarao com o Departamento de Operacoes das Reservas Internacionais (Depin) Circular n. 3083, de 30 de janeiro de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.232
 

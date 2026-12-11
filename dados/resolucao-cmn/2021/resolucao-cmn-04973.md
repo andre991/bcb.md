@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4973"
+id: "bcb:resolucao-cmn:4973"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4973"
 titulo: "Resolução CMN N° 4.973"
-data_publicacao: "2021-12-16"
+data: "2021-12-16"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta as normas do Programa de Garantia de Preços para Agricultura Familiar (PGPAF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4973"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-16"
 ementa: "Ajusta as normas do Programa de Garantia de Preços para Agricultura Familiar (PGPAF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4973"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.973
 

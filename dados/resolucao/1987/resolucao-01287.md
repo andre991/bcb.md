@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1287"
+id: "bcb:resolucao:1287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1287"
 titulo: "Resolução Nº 1.287"
-data_publicacao: "1987-03-20"
+data: "1987-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS E DEMAIS INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL - ESTABELECE CONDICOES PARA RECOLHIMENTO AO BANCO CENTRAL DAS QUANTIAS RECEBIDAS NA SUBSCRICAO INICIAL E NOS AUMENTOS DE CAPITAL DAS INSTITUICOES FINANCEIRAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-20"
 ementa: "INSTITUICOES FINANCEIRAS E DEMAIS INSTITUICOES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL - ESTABELECE CONDICOES PARA RECOLHIMENTO AO BANCO CENTRAL DAS QUANTIAS RECEBIDAS NA SUBSCRICAO INICIAL E NOS AUMENTOS DE CAPITAL DAS INSTITUICOES FINANCEIRAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.287
 

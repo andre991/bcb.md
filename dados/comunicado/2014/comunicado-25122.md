@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25122"
+id: "bcb:comunicado:25122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25122"
 titulo: "Comunicado Nº 25.122"
-data_publicacao: "2014-01-15"
+data: "2014-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 16 de janeiro de 2014."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-15"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 16 de janeiro de 2014."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.122
 

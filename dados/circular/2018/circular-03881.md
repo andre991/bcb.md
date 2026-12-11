@@ -1,15 +1,20 @@
 ---
-id: "circular-3881"
+id: "bcb:circular:3881"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3881"
 titulo: "Circular N° 3.881"
-data_publicacao: "2018-03-07"
+data: "2018-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a implementação de instrumento de avaliação direta da qualidade do atendimento prestado pela ouvidoria a clientes e usuários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3881"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-07"
 ementa: "Dispõe sobre a implementação de instrumento de avaliação direta da qualidade do atendimento prestado pela ouvidoria a clientes e usuários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3881"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.881
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36643"
+id: "bcb:comunicado:36643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36643"
 titulo: "Comunicado N° 36.643"
-data_publicacao: "2021-01-15"
+data: "2021-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Safra S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Safra S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.643
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5193"
+id: "bcb:comunicado:5193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5193"
 titulo: "COMUNICADO N. 005193"
-data_publicacao: "1996-07-02"
+data: "1996-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine e cria contas no Sis- tema Especial de Liquidacao e de Custodia - SELIC, para re- gistrar a movimentacao de titu- los relativa a concessao de assistencia financeira pelo Banco Central do Brasil, nos termos da Resolucao n. 2.288, de 20.06.96."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-02"
 ementa: "Redefine e cria contas no Sis- tema Especial de Liquidacao e de Custodia - SELIC, para re- gistrar a movimentacao de titu- los relativa a concessao de assistencia financeira pelo Banco Central do Brasil, nos termos da Resolucao n. 2.288, de 20.06.96."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005193
 

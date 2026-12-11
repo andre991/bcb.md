@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37946"
+id: "bcb:comunicado:37946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37946"
 titulo: "Comunicado N° 37.946"
-data_publicacao: "2021-11-19"
+data: "2021-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-19"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.946
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1294"
+id: "bcb:circular:1294"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1294"
 titulo: "Circular Nº 1.294"
-data_publicacao: "1988-02-26"
+data: "1988-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "PRONAGRI - FIXACAO DOS ENCARGOS FINANCEIROS, A VIGORAR NO PERIODO DE 01/01/88 A 30/06/88, PARA OS FINANCIAMENTOS REALIZADOS A PARTIR DE 01/09/87 - DETERMINA QUE ESTARAO SUJEITOS, ALEM DA ATUALIZACAO MONETARIA IGUAL AO INDICE DE VARIACAO DAS OBRIGACOES DO TESOURO NACIONAL (OTN), A JUROS A TAXA REAJUSTAVEL SEMESTRALMENTE, EM FUNCAO DO CUSTO DO EMPRESTIMO JUNTO AO BANCO MUNDIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1294"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-02-26"
 ementa: "PRONAGRI - FIXACAO DOS ENCARGOS FINANCEIROS, A VIGORAR NO PERIODO DE 01/01/88 A 30/06/88, PARA OS FINANCIAMENTOS REALIZADOS A PARTIR DE 01/09/87 - DETERMINA QUE ESTARAO SUJEITOS, ALEM DA ATUALIZACAO MONETARIA IGUAL AO INDICE DE VARIACAO DAS OBRIGACOES DO TESOURO NACIONAL (OTN), A JUROS A TAXA REAJUSTAVEL SEMESTRALMENTE, EM FUNCAO DO CUSTO DO EMPRESTIMO JUNTO AO BANCO MUNDIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1294"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.294
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42759"
+id: "bcb:comunicado:42759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42759"
 titulo: "Comunicado N° 42.759"
-data_publicacao: "2025-01-28"
+data: "2025-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 4/2/2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-28"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 4/2/2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.759
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3323"
+id: "bcb:circular:3323"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3323"
 titulo: "Circular Nº 3.323"
-data_publicacao: "2006-05-30"
+data: "2006-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o limite para a utilização das disponibilidades das instituições financeiras no cumprimento do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista de que trata a Circular 3.274, de 10 de fevereiro de 2005, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3323"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-30"
 ementa: "Altera o limite para a utilização das disponibilidades das instituições financeiras no cumprimento do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista de que trata a Circular 3.274, de 10 de fevereiro de 2005, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3323"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.323
 

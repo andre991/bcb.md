@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6214"
+id: "bcb:comunicado:6214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6214"
 titulo: "COMUNICADO N. 006214"
-data_publicacao: "1998-06-12"
+data: "1998-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores, em adita- mento ao Comunicado n. 006202, so- licitacao da SUPERINTENDENCIA DE SEGUROS PRIVADOS - SUSEP referente a ex-administradores da MONTEVAN PREVIDENCIA PRIVADA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-12"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores, em adita- mento ao Comunicado n. 006202, so- licitacao da SUPERINTENDENCIA DE SEGUROS PRIVADOS - SUSEP referente a ex-administradores da MONTEVAN PREVIDENCIA PRIVADA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006214
 

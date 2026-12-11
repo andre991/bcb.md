@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2627"
+id: "bcb:comunicado:2627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2627"
 titulo: "COMUNICADO N. 002627"
-data_publicacao: "1991-12-09"
+data: "1991-12-09"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA O DIA 10 DE DEZEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-09"
 ementa: "FIXA A TRD PARA O DIA 10 DE DEZEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002627
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12813"
+id: "bcb:comunicado:12813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12813"
 titulo: "COMUNICADO N. 012813"
-data_publicacao: "2004-12-27"
+data: "2004-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Brazilian Mortgages Companhia Hipotecária"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Brazilian Mortgages Companhia Hipotecária"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012813
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3317"
+id: "bcb:carta-circular:3317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3317"
 titulo: "Carta Circular Nº 3.317"
-data_publicacao: "2008-05-02"
+data: "2008-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o documento \"Proagro Recurso à Comissão Especial de Recursos (CER)\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-02"
 ementa: "Institui o documento \"Proagro Recurso à Comissão Especial de Recursos (CER)\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.317
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2800"
+id: "bcb:carta-circular:2800"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2800"
 titulo: "Carta Circular Nº 2.800"
-data_publicacao: "1998-05-22"
+data: "1998-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções relativas ao cadastramento das operações de Desconto de Duplicata Rural (DR) e de Nota Promissória Rural (NPR) no sistema Registro Comum de Operações Rurais (RECOR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2800"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-22"
 ementa: "Divulga instruções relativas ao cadastramento das operações de Desconto de Duplicata Rural (DR) e de Nota Promissória Rural (NPR) no sistema Registro Comum de Operações Rurais (RECOR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2800"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.800
 

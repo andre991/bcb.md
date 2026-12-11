@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5260"
+id: "bcb:resolucao-cmn:5260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5260"
 titulo: "Resolução CMN N° 5.260"
-data_publicacao: "2025-10-30"
+data: "2025-10-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a concessão de empréstimos com recursos do Fundo Nacional de Aviação Civil – FNAC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-30"
 ementa: "Dispõe sobre a concessão de empréstimos com recursos do Fundo Nacional de Aviação Civil – FNAC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.260
 

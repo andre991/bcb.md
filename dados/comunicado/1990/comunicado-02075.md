@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2075"
+id: "bcb:comunicado:2075"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2075"
 titulo: "COMUNICADO N. 002075"
-data_publicacao: "1990-04-06"
+data: "1990-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O LANCAMENTO EM CIRCULACAO DE CE- DULA DE CINCO MIL CRUZEIROS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2075"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-06"
 ementa: "COMUNICA O LANCAMENTO EM CIRCULACAO DE CE- DULA DE CINCO MIL CRUZEIROS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2075"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002075
 

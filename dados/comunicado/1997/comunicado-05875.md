@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5875"
+id: "bcb:comunicado:5875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5875"
 titulo: "COMUNICADO N. 005875"
-data_publicacao: "1997-10-30"
+data: "1997-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Taxa Basica do Banco Central (TBC) e a Taxa de As- sistencia do Banco Central (TBAN) a partir de 31.10.97."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-30"
 ementa: "Altera a Taxa Basica do Banco Central (TBC) e a Taxa de As- sistencia do Banco Central (TBAN) a partir de 31.10.97."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005875
 

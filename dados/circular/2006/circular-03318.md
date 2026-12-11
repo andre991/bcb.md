@@ -1,15 +1,20 @@
 ---
-id: "circular-3318"
+id: "bcb:circular:3318"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3318"
 titulo: "Circular Nº 3.318"
-data_publicacao: "2006-03-31"
+data: "2006-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o fornecimento de informações para a apuração da Taxa Básica Financeira - TBF e da Taxa Referencial - TR , de que trata a Resolução 3.354, de 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3318"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-31"
 ementa: "Dispõe sobre o fornecimento de informações para a apuração da Taxa Básica Financeira - TBF e da Taxa Referencial - TR , de que trata a Resolução 3.354, de 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3318"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.318
 

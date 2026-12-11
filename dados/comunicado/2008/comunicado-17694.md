@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17694"
+id: "bcb:comunicado:17694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17694"
 titulo: "COMUNICADO N. 017694"
-data_publicacao: "2008-11-18"
+data: "2008-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novos códigos de empreendimentos para registro de operações de crédito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-18"
 ementa: "Divulga novos códigos de empreendimentos para registro de operações de crédito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017694
 

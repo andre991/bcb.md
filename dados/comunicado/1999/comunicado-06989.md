@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6989"
+id: "bcb:comunicado:6989"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6989"
 titulo: "COMUNICADO N. 006989"
-data_publicacao: "1999-10-14"
+data: "1999-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de administracao no Banco Agroinvest S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6989"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-14"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de administracao no Banco Agroinvest S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6989"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006989
 

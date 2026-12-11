@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28558"
+id: "bcb:comunicado:28558"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28558"
 titulo: "Comunicado N° 28.558"
-data_publicacao: "2015-10-01"
+data: "2015-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito dos Fundos de pensão, da Câmara dos Deputados (CPIFUNDO)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28558"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-01"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito dos Fundos de pensão, da Câmara dos Deputados (CPIFUNDO)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28558"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.558
 

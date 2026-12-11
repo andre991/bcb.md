@@ -1,15 +1,20 @@
 ---
-id: "circular-765"
+id: "bcb:circular:765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "765"
 titulo: "Circular Nº 765"
-data_publicacao: "1983-03-10"
+data: "1983-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS VOLUNTARIOS DE INSTITUICOES FINANCEIRAS BANCARIAS - NOVA SISTEMATICA - REGIME DE CAIXA-UNICO - ESCRITURACAO CENTRALIZADA - BANCO DO BRASIL S/A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-03-10"
 ementa: "DEPOSITOS VOLUNTARIOS DE INSTITUICOES FINANCEIRAS BANCARIAS - NOVA SISTEMATICA - REGIME DE CAIXA-UNICO - ESCRITURACAO CENTRALIZADA - BANCO DO BRASIL S/A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 765
 

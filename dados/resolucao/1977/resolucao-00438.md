@@ -1,15 +1,20 @@
 ---
-id: "resolucao-438"
+id: "bcb:resolucao:438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "438"
 titulo: "Resolução Nº 438"
-data_publicacao: "1977-07-20"
+data: "1977-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "REDUCAO PARA CR$2 MILHOES (DOIS MILHOES DE CRUZEIROS), DO CAPITAL MINIMO DE \"EMPRESAS COMERCIAIS EXPORTADORAS\" QUE SE DEDICAREM EXCLUSIVAMENTE A EXPORTACAO DE OBJETOS DE ARTE E DE ARTESANATOS BRASILEIROS - ALTERACAO DA RESOLUCAO 249, DE 15/03/73."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-07-20"
 ementa: "REDUCAO PARA CR$2 MILHOES (DOIS MILHOES DE CRUZEIROS), DO CAPITAL MINIMO DE \"EMPRESAS COMERCIAIS EXPORTADORAS\" QUE SE DEDICAREM EXCLUSIVAMENTE A EXPORTACAO DE OBJETOS DE ARTE E DE ARTESANATOS BRASILEIROS - ALTERACAO DA RESOLUCAO 249, DE 15/03/73."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 438
 

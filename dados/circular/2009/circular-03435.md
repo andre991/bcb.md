@@ -1,15 +1,20 @@
 ---
-id: "circular-3435"
+id: "bcb:circular:3435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3435"
 titulo: "Circular Nº 3.435"
-data_publicacao: "2009-02-05"
+data: "2009-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "Define o acréscimo à taxa Libor para fins de cálculo dos encargos financeiros incidentes nas operações de empréstimo em moeda estrangeira de que tratam a Resolução nº 3.672, de 17 de dezembro de 2008, e a Circular nº 3.434, de 4 de fevereiro de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-05"
 ementa: "Define o acréscimo à taxa Libor para fins de cálculo dos encargos financeiros incidentes nas operações de empréstimo em moeda estrangeira de que tratam a Resolução nº 3.672, de 17 de dezembro de 2008, e a Circular nº 3.434, de 4 de fevereiro de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.435
 

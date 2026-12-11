@@ -1,15 +1,20 @@
 ---
-id: "circular-2721"
+id: "bcb:circular:2721"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2721"
 titulo: "Circular Nº 2.721"
-data_publicacao: "1996-09-19"
+data: "1996-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Determina feriado bancário, em todo território nacional, no dia 03.10.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2721"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-19"
 ementa: "Determina feriado bancário, em todo território nacional, no dia 03.10.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2721"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.721
 

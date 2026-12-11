@@ -1,15 +1,20 @@
 ---
-id: "circular-3282"
+id: "bcb:circular:3282"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3282"
 titulo: "Circular Nº 3.282"
-data_publicacao: "2005-04-28"
+data: "2005-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazo para o registro de títulos e valores mobiliários e dispõe sobre a remessa de informações pelos sistemas de registro e de liquidação financeira, nos termos previstos na Resolução 3.272, de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3282"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-28"
 ementa: "Estabelece prazo para o registro de títulos e valores mobiliários e dispõe sobre a remessa de informações pelos sistemas de registro e de liquidação financeira, nos termos previstos na Resolução 3.272, de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3282"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.282
 

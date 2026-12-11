@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3717"
+id: "bcb:comunicado:3717"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3717"
 titulo: "COMUNICADO N. 003717"
-data_publicacao: "1994-02-07"
+data: "1994-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o fator de remuneracao das con- tas \"Depositos Especiais Remunerados- DER\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3717"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-07"
 ementa: "Divulga o fator de remuneracao das con- tas \"Depositos Especiais Remunerados- DER\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3717"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003717
 

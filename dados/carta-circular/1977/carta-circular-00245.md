@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-245"
+id: "bcb:carta-circular:245"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "245"
 titulo: "Carta Circular Nº 245"
-data_publicacao: "1977-11-28"
+data: "1977-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE QUE OS CHEQUES DE VIAGEM, ADMINISTRATIVOS E DE ORDENS DE PAGAMENTO ESTAO DISPENSADOS DAS EXIGENCIAS PREVISTAS NA CIRCULAR BCB 348/1977 QUANTO A INSCRICAO DO NUMERO DO CPF OU CGC DO CORRENTISTA NO CAMPO DESTINADO A PERSONALIZACAO DOS DOCUMENTOS EM CAUSA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=245"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-11-28"
 ementa: "DISPOE QUE OS CHEQUES DE VIAGEM, ADMINISTRATIVOS E DE ORDENS DE PAGAMENTO ESTAO DISPENSADOS DAS EXIGENCIAS PREVISTAS NA CIRCULAR BCB 348/1977 QUANTO A INSCRICAO DO NUMERO DO CPF OU CGC DO CORRENTISTA NO CAMPO DESTINADO A PERSONALIZACAO DOS DOCUMENTOS EM CAUSA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=245"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 245
 

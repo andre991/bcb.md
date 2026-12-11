@@ -1,15 +1,20 @@
 ---
-id: "resolucao-634"
+id: "bcb:resolucao:634"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "634"
 titulo: "Resolução Nº 634"
-data_publicacao: "1980-08-27"
+data: "1980-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - PRORROGACAO DA VIGENCIA DA ALIQUOTA SOBRE IMPORTACAODE BENS E SERVICOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=634"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-08-27"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - PRORROGACAO DA VIGENCIA DA ALIQUOTA SOBRE IMPORTACAODE BENS E SERVICOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=634"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 634
 

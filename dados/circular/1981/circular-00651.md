@@ -1,15 +1,20 @@
 ---
-id: "circular-651"
+id: "bcb:circular:651"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "651"
 titulo: "Circular Nº 651"
-data_publicacao: "1981-10-13"
+data: "1981-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a aprovação do \"plano de recuperação de cafezais geados - 1981/82\", e determina que as instituições financeiras devem dar prioridade ao exame de pedidos de crédito para custeio de lavouras de feijão, milho, arroz, trigo, soja, amendoim ou girassol, intercalares aos cafeeiros queimados pela geada."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=651"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-10-13"
 ementa: "Comunica a aprovação do \"plano de recuperação de cafezais geados - 1981/82\", e determina que as instituições financeiras devem dar prioridade ao exame de pedidos de crédito para custeio de lavouras de feijão, milho, arroz, trigo, soja, amendoim ou girassol, intercalares aos cafeeiros queimados pela geada."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=651"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 651
 

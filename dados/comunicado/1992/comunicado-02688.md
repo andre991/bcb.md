@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2688"
+id: "bcb:comunicado:2688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2688"
 titulo: "COMUNICADO N. 002688"
-data_publicacao: "1992-01-16"
+data: "1992-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE PROCEDIMENTOS PARA PUBLICACAO DAS DEMONSTRACOES FINANCEIRAS DE QUE TRATA A CIRCULAR N. 2.104/91 E ADOCAO DO FAP PARA EFEITO DE CORRECAO MONETA- RIA PATRIMONIAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-01-16"
 ementa: "ESCLARECE PROCEDIMENTOS PARA PUBLICACAO DAS DEMONSTRACOES FINANCEIRAS DE QUE TRATA A CIRCULAR N. 2.104/91 E ADOCAO DO FAP PARA EFEITO DE CORRECAO MONETA- RIA PATRIMONIAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002688
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46386"
+id: "bcb:comunicado:46386"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46386"
 titulo: "Comunicado N° 46.386"
-data_publicacao: "2026-11-30"
+data: "2026-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em dezembro de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46386"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-30"
 ementa: "Divulga as taxas de juros \"Pm\" e \"PMm\" vigentes em dezembro de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46386"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.386
 

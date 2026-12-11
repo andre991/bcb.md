@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-344"
+id: "bcb:ato-do-presidente:344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "344"
 titulo: "ATO-PRESI N. 000344"
-data_publicacao: "1995-08-04"
+data: "1995-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOSE ANTONIO LIMA TENORIO das funcoes de liquidante da SBC - SOCIEDADE BRASILEIRA DE CONSORCIOS E ADMINISTRACAO DE BENS LTDA, sob regime de liquidacao extrajudicial e com sede em Brasilia (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-04"
 ementa: "I - dispensar o Sr. JOSE ANTONIO LIMA TENORIO das funcoes de liquidante da SBC - SOCIEDADE BRASILEIRA DE CONSORCIOS E ADMINISTRACAO DE BENS LTDA, sob regime de liquidacao extrajudicial e com sede em Brasilia (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000344
 

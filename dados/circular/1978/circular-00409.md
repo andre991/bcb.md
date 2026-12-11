@@ -1,15 +1,20 @@
 ---
-id: "circular-409"
+id: "bcb:circular:409"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "409"
 titulo: "Circular Nº 409"
-data_publicacao: "1978-11-30"
+data: "1978-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO CONTABIL DOS BANCOS COMERCIAIS (COBAN) - ALTERACAO DO DOCUMENTO \"CARTEIRAS DE CAMBIO. NORMAS CONTABEIS\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=409"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-11-30"
 ementa: "PLANO CONTABIL DOS BANCOS COMERCIAIS (COBAN) - ALTERACAO DO DOCUMENTO \"CARTEIRAS DE CAMBIO. NORMAS CONTABEIS\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=409"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 409
 

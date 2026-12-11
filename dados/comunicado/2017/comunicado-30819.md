@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30819"
+id: "bcb:comunicado:30819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30819"
 titulo: "Comunicado N° 30.819"
-data_publicacao: "2017-06-01"
+data: "2017-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-01"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.819
 

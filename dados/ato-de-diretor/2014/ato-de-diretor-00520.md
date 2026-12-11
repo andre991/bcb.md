@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-520"
+id: "bcb:ato-de-diretor:520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "520"
 titulo: "Ato de Diretor Nº 520"
-data_publicacao: "2014-02-27"
+data: "2014-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Substitui função e nomeia membro da Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-27"
 ementa: "Substitui função e nomeia membro da Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 520
 

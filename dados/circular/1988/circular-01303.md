@@ -1,15 +1,20 @@
 ---
-id: "circular-1303"
+id: "bcb:circular:1303"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1303"
 titulo: "Circular Nº 1.303"
-data_publicacao: "1988-03-18"
+data: "1988-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "CONVERSAO DE DIVIDA EXTERNA EM INVESTIMENTO - ESTABELECE CRITERIOS PARA AS CONVERSOES EM INVESTIMENTO SUJEITAS A LEILAO DE QUE TRATA O ARTIGO SEGUNDO DA RESOLUUCAO 1460, DE 01/02/88 E PARA AS CONVERSOES EM INVESTIMENTO NAO SUJEITAS A LEILAO DE QUE TRATAM OS ARTIGOS TERCEIRO, QUINTO E SETIMO DA REFERIDA RESOLUCAO. REGULAMENTACAO COMPLEMENTAR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1303"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-03-18"
 ementa: "CONVERSAO DE DIVIDA EXTERNA EM INVESTIMENTO - ESTABELECE CRITERIOS PARA AS CONVERSOES EM INVESTIMENTO SUJEITAS A LEILAO DE QUE TRATA O ARTIGO SEGUNDO DA RESOLUUCAO 1460, DE 01/02/88 E PARA AS CONVERSOES EM INVESTIMENTO NAO SUJEITAS A LEILAO DE QUE TRATAM OS ARTIGOS TERCEIRO, QUINTO E SETIMO DA REFERIDA RESOLUCAO. REGULAMENTACAO COMPLEMENTAR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1303"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.303
 

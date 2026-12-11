@@ -1,15 +1,20 @@
 ---
-id: "circular-3262"
+id: "bcb:circular:3262"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3262"
 titulo: "Circular Nº 3.262"
-data_publicacao: "2004-11-19"
+data: "2004-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Acrescenta parágrafo único ao artigo 4º da Circular 3.091, de 1º de março de 2002, que define as regras do recolhimento compulsório e do encaixe obrigatório sobre recursos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3262"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-19"
 ementa: "Acrescenta parágrafo único ao artigo 4º da Circular 3.091, de 1º de março de 2002, que define as regras do recolhimento compulsório e do encaixe obrigatório sobre recursos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3262"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.262
 

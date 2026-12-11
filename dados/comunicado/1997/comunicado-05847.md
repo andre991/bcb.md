@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5847"
+id: "bcb:comunicado:5847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5847"
 titulo: "COMUNICADO N. 005847"
-data_publicacao: "1997-10-14"
+data: "1997-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 11, 12 e 13 de outubro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-10-14"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 11, 12 e 13 de outubro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005847
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1812"
+id: "bcb:resolucao:1812"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1812"
 titulo: "Resolução Nº 1.812"
-data_publicacao: "1991-04-05"
+data: "1991-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "ESTENDE À PETROBRÁS, À CVRD E ÀS SUAS SUBSIDIÁRIAS NO PAÍS O TRATAMENTO CONFERIDO PELA RESOLUÇÃO Nº 1.781, DE 26.12.90, ÀS ENTIDADES (DEVEDORES) DO SETOR PRIVADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1812"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-05"
 ementa: "ESTENDE À PETROBRÁS, À CVRD E ÀS SUAS SUBSIDIÁRIAS NO PAÍS O TRATAMENTO CONFERIDO PELA RESOLUÇÃO Nº 1.781, DE 26.12.90, ÀS ENTIDADES (DEVEDORES) DO SETOR PRIVADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1812"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.812
 

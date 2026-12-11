@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2229"
+id: "bcb:carta-circular:2229"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2229"
 titulo: "Carta Circular Nº 2.229"
-data_publicacao: "1991-11-05"
+data: "1991-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE E DIVULGA INSTRUCOES ADICIONAIS PARA O PREENCHIMENTO DO MAPA ANEXO A CIRCULAR 2071, DE 31/10/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2229"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-05"
 ementa: "ESCLARECE E DIVULGA INSTRUCOES ADICIONAIS PARA O PREENCHIMENTO DO MAPA ANEXO A CIRCULAR 2071, DE 31/10/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2229"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.229
 

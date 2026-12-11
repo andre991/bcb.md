@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22518"
+id: "bcb:comunicado:22518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22518"
 titulo: "Comunicado Nº 22.518"
-data_publicacao: "2012-05-21"
+data: "2012-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da C.E.C.M. DOS EMPRESÁRIOS DE RIO CLARO SICOOB CREDIACIRC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da C.E.C.M. DOS EMPRESÁRIOS DE RIO CLARO SICOOB CREDIACIRC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.518
 

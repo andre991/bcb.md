@@ -1,15 +1,20 @@
 ---
-id: "resolucao-906"
+id: "bcb:resolucao:906"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "906"
 titulo: "Resolução Nº 906"
-data_publicacao: "1984-04-05"
+data: "1984-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "EMPRESAS COMERCIAIS EXPORTADORAS - FIXA, EM 11 MIL ORTN'S, A EXIGENCIA DE CAPITAL MINIMO PARA AS EMPRESAS CONSTITUIDAS A PARTIR DE CONSORCIOS DE EXPORTACAO DE PEQUENAS E MEDIAS EMPRESAS PRODUTORAS. DETERMINA QUE MODIFICACOES NA COMPOSICAO ACIONARIA DAS EMPRESAS COMERCIAIS EXPORTADORAS SERAO SUBMETIDAS A PREVIA APRECIACAO DA CACEX E DA SECRETARIA DA RECEITA FEDERAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=906"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-04-05"
 ementa: "EMPRESAS COMERCIAIS EXPORTADORAS - FIXA, EM 11 MIL ORTN'S, A EXIGENCIA DE CAPITAL MINIMO PARA AS EMPRESAS CONSTITUIDAS A PARTIR DE CONSORCIOS DE EXPORTACAO DE PEQUENAS E MEDIAS EMPRESAS PRODUTORAS. DETERMINA QUE MODIFICACOES NA COMPOSICAO ACIONARIA DAS EMPRESAS COMERCIAIS EXPORTADORAS SERAO SUBMETIDAS A PREVIA APRECIACAO DA CACEX E DA SECRETARIA DA RECEITA FEDERAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=906"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 906
 

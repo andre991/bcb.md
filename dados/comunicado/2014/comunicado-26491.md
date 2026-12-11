@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26491"
+id: "bcb:comunicado:26491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26491"
 titulo: "Comunicado Nº 26.491"
-data_publicacao: "2014-09-24"
+data: "2014-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Rio Bravo Investimentos Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-24"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Rio Bravo Investimentos Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.491
 

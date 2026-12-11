@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11539"
+id: "bcb:comunicado:11539"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11539"
 titulo: "COMUNICADO N. 011539"
-data_publicacao: "2003-10-22"
+data: "2003-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 23 de outubro de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11539"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-10-22"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 23 de outubro de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11539"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011539
 

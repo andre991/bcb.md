@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16718"
+id: "bcb:comunicado:16718"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16718"
 titulo: "COMUNICADO N. 016718"
-data_publicacao: "2008-04-01"
+data: "2008-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29, 30 e 31 de março de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16718"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-01"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 29, 30 e 31 de março de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16718"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016718
 

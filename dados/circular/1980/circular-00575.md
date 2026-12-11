@@ -1,15 +1,20 @@
 ---
-id: "circular-575"
+id: "bcb:circular:575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "575"
 titulo: "Circular Nº 575"
-data_publicacao: "1980-10-27"
+data: "1980-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui municípios entre os amparados pelas medidas especiais divulgadas pela Circular nº 536/1980."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-10-27"
 ementa: "Inclui municípios entre os amparados pelas medidas especiais divulgadas pela Circular nº 536/1980."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 575
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1896"
+id: "bcb:circular:1896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1896"
 titulo: "Circular Nº 1.896"
-data_publicacao: "1991-02-05"
+data: "1991-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "INSTRUCOES AO SISTEMA FINANCEIR0 COM RELACAO AOS PRECOS DAS TARIFAS DE SERVICOS BANCARIOS AOS NIVEIS PRATICADOS EM 30/01/91, CONFORME MEDIDA PROVISORIA 295, DE 31/01/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-05"
 ementa: "INSTRUCOES AO SISTEMA FINANCEIR0 COM RELACAO AOS PRECOS DAS TARIFAS DE SERVICOS BANCARIOS AOS NIVEIS PRATICADOS EM 30/01/91, CONFORME MEDIDA PROVISORIA 295, DE 31/01/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.896
 

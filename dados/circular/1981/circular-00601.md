@@ -1,15 +1,20 @@
 ---
-id: "circular-601"
+id: "bcb:circular:601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "601"
 titulo: "Circular Nº 601"
-data_publicacao: "1981-01-22"
+data: "1981-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "ARRENDAMENTO A RECEBER - DESDOBRAMENTO DE TITULO DO COBIN EM FACE DO DISPOSTO NA RESOLUCAO 669, DE 17/12/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-01-22"
 ementa: "ARRENDAMENTO A RECEBER - DESDOBRAMENTO DE TITULO DO COBIN EM FACE DO DISPOSTO NA RESOLUCAO 669, DE 17/12/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 601
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14436"
+id: "bcb:comunicado:14436"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14436"
 titulo: "COMUNICADO N. 014436"
-data_publicacao: "2006-04-26"
+data: "2006-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banif Banco de Investimento (Brasil) S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14436"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-26"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banif Banco de Investimento (Brasil) S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14436"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014436
 

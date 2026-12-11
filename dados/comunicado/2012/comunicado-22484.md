@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22484"
+id: "bcb:comunicado:22484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22484"
 titulo: "Comunicado Nº 22.484"
-data_publicacao: "2012-05-16"
+data: "2012-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Luizacred S.A. Sociedade de Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-16"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Luizacred S.A. Sociedade de Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.484
 

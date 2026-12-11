@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35020"
+id: "bcb:comunicado:35020"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35020"
 titulo: "Comunicado N° 35.020"
-data_publicacao: "2020-01-10"
+data: "2020-01-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Calcred S.A. - Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35020"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-10"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Calcred S.A. - Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35020"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.020
 

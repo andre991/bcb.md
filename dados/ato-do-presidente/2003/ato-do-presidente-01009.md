@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1009"
+id: "bcb:ato-do-presidente:1009"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1009"
 titulo: "ATO-PRESI N. 001009"
-data_publicacao: "2003-03-05"
+data: "2003-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 891, de 13.04.2000, publicado no Diário Oficial da União de 14.04.2000, a LAVRA DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. (CNPJ 61.780.391/0001-07), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1009"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-05"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 891, de 13.04.2000, publicado no Diário Oficial da União de 14.04.2000, a LAVRA DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. (CNPJ 61.780.391/0001-07), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1009"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001009
 

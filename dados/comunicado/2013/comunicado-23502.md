@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23502"
+id: "bcb:comunicado:23502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23502"
 titulo: "Comunicado Nº 23.502"
-data_publicacao: "2013-02-20"
+data: "2013-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de Sergio Ascencio Tamaoki (CPF 049.465.458-91) e de Armando Ceravolo (CPF 184.058.788-15), ambos ex-administradores do Banco Lavra S.A.- Em Falência (CNPJ 57.950.982/0001-08)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-20"
 ementa: "Comunica às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de Sergio Ascencio Tamaoki (CPF 049.465.458-91) e de Armando Ceravolo (CPF 184.058.788-15), ambos ex-administradores do Banco Lavra S.A.- Em Falência (CNPJ 57.950.982/0001-08)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.502
 

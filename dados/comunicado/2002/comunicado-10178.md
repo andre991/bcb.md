@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10178"
+id: "bcb:comunicado:10178"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10178"
 titulo: "COMUNICADO N. 010178"
-data_publicacao: "2002-10-01"
+data: "2002-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 28, 29 e 30 de setembro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10178"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-01"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 28, 29 e 30 de setembro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10178"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010178
 

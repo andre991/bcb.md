@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31806"
+id: "bcb:comunicado:31806"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31806"
 titulo: "Comunicado N° 31.806"
-data_publicacao: "2018-03-23"
+data: "2018-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31806"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-23"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31806"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.806
 

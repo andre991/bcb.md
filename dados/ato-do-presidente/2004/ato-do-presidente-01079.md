@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1079"
+id: "bcb:ato-do-presidente:1079"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1079"
 titulo: "ATO-PRESI N. 001079"
-data_publicacao: "2004-10-21"
+data: "2004-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da TEDESCO ADMINISTRADORA DE BENS S/C LTDA. (CNPJ 54.708.375/0001-30), com sede em São Manuel (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1079"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-21"
 ementa: "I - decretar a liquidação extrajudicial da TEDESCO ADMINISTRADORA DE BENS S/C LTDA. (CNPJ 54.708.375/0001-30), com sede em São Manuel (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1079"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001079
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-343"
+id: "bcb:ato-de-diretor:343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "343"
 titulo: "ATO-DE-DIRETOR N. 000343"
-data_publicacao: "2007-03-21"
+data: "2007-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO nas empresas CARAVELLO S.A. - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS (CNPJ 33.767.039/0001-98) e CARAVELLO S.A. - CORRETORA DE CÂMBIO (CNPJ 03.136.334/0001-85), ambas em liquidação extrajudicial e com sede no Rio de Janeiro (RJ), COMISSÃO composta por MARIA APARECIDA GARCEZ FONSECA (Matrícula 6.828.470-5) na função de Presidente, MARLENE BESSA MAGGI (Matrícula 6.999.858-2) na função de Relatora e ANDRES CRISTIAN MACHUCA WESTPHAL (Matrícula 0.745.383-3), na função de Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-03-21"
 ementa: "I - designar, para proceder a INQUÉRITO nas empresas CARAVELLO S.A. - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS (CNPJ 33.767.039/0001-98) e CARAVELLO S.A. - CORRETORA DE CÂMBIO (CNPJ 03.136.334/0001-85), ambas em liquidação extrajudicial e com sede no Rio de Janeiro (RJ), COMISSÃO composta por MARIA APARECIDA GARCEZ FONSECA (Matrícula 6.828.470-5) na função de Presidente, MARLENE BESSA MAGGI (Matrícula 6.999.858-2) na função de Relatora e ANDRES CRISTIAN MACHUCA WESTPHAL (Matrícula 0.745.383-3), na função de Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000343
 

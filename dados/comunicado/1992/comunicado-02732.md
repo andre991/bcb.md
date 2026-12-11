@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2732"
+id: "bcb:comunicado:2732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2732"
 titulo: "COMUNICADO N. 002732"
-data_publicacao: "1992-03-06"
+data: "1992-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE A NEGOCIACAO DE DIREI- TOS CREDITORIOS DE EXPORTACAO (\"EXPORT NOTES\") DE QUE TRATA A CIRCULAR N. 1.846, DE 20.11.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-06"
 ementa: "ESCLARECE SOBRE A NEGOCIACAO DE DIREI- TOS CREDITORIOS DE EXPORTACAO (\"EXPORT NOTES\") DE QUE TRATA A CIRCULAR N. 1.846, DE 20.11.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002732
 

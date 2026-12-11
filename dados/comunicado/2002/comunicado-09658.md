@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9658"
+id: "bcb:comunicado:9658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9658"
 titulo: "COMUNICADO N. 009658"
-data_publicacao: "2002-06-24"
+data: "2002-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para acolhimento de propostas para compra de Letras Financeiras do Tesouro (LFT) da car- teira do Banco Central do Brasil, conjugada com venda de LFT com ven- cimentos em 2003 e deságio preesta- belecido."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-24"
 ementa: "Divulga condições para acolhimento de propostas para compra de Letras Financeiras do Tesouro (LFT) da car- teira do Banco Central do Brasil, conjugada com venda de LFT com ven- cimentos em 2003 e deságio preesta- belecido."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009658
 

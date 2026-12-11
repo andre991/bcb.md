@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-874"
+id: "bcb:ato-do-presidente:874"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "874"
 titulo: "ATO-PRESI N. 000874"
-data_publicacao: "1999-10-15"
+data: "1999-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do CONSORCIO NACIONAL OURO FINO S/C LTDA. (CNPJ n. 81.104.028/0001-70), com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=874"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-15"
 ementa: "I - decretar a liquidacao extrajudicial do CONSORCIO NACIONAL OURO FINO S/C LTDA. (CNPJ n. 81.104.028/0001-70), com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=874"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000874
 

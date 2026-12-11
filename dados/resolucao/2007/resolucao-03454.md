@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3454"
+id: "bcb:resolucao:3454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3454"
 titulo: "Resolução Nº 3.454"
-data_publicacao: "2007-05-30"
+data: "2007-05-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as condições para captação de depósitos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-30"
 ementa: "Dispõe sobre as condições para captação de depósitos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.454
 

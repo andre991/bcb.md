@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22326"
+id: "bcb:comunicado:22326"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22326"
 titulo: "Comunicado Nº 22.326"
-data_publicacao: "2012-04-19"
+data: "2012-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Amazônia Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22326"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Amazônia Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22326"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.326
 

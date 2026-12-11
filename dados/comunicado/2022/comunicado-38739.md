@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38739"
+id: "bcb:comunicado:38739"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38739"
 titulo: "Comunicado N° 38.739"
-data_publicacao: "2022-06-07"
+data: "2022-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38739"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-07"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38739"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.739
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-23"
+id: "bcb:resolucao:23"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "23"
 titulo: "Resolução Nº 23"
-data_publicacao: "1966-05-31"
+data: "1966-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE CAMBIO - REVOGACAO DOS LIMITES A QUE ESTAO SUJEITOS OS IMPORTADORES PARA A REALIZACAO DE OPERACOES DE FECHAMENTO DE CAMBIO DESTINADAS A IMPORTACAO DE MERCADORIAS - REVOGACAO DA INSTRUCAO SUMOC 287."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=23"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-05-31"
 ementa: "MERCADO DE CAMBIO - REVOGACAO DOS LIMITES A QUE ESTAO SUJEITOS OS IMPORTADORES PARA A REALIZACAO DE OPERACOES DE FECHAMENTO DE CAMBIO DESTINADAS A IMPORTACAO DE MERCADORIAS - REVOGACAO DA INSTRUCAO SUMOC 287."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=23"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 23
 

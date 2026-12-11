@@ -1,15 +1,20 @@
 ---
-id: "circular-282"
+id: "bcb:circular:282"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "282"
 titulo: "Circular Nº 282"
-data_publicacao: "1975-12-04"
+data: "1975-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas sobre o financiamento de colheitadeiras automotrizes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=282"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-12-04"
 ementa: "Altera normas sobre o financiamento de colheitadeiras automotrizes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=282"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 282
 

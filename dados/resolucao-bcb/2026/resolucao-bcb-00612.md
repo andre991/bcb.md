@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-612"
+id: "bcb:resolucao-bcb:612"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "612"
 titulo: "Resolução BCB N° 612"
-data_publicacao: "2026-12-03"
+data: "2026-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alterações no Regimento Interno do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=612"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-12-03"
 ementa: "Divulga alterações no Regimento Interno do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=612"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 612
 

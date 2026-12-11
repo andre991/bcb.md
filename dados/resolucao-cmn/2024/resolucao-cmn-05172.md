@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5172"
+id: "bcb:resolucao-cmn:5172"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5172"
 titulo: "Resolução CMN N° 5.172"
-data_publicacao: "2024-09-09"
+data: "2024-09-09"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.140, de 5 de junho de 2024, que estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras das linhas de financiamento disponibilizadas com recursos do superávit financeiro do Fundo Social."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5172"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-09"
 ementa: "Altera a Resolução CMN nº 5.140, de 5 de junho de 2024, que estabelece as condições, os encargos financeiros, os prazos e as demais normas regulamentadoras das linhas de financiamento disponibilizadas com recursos do superávit financeiro do Fundo Social."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5172"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.172
 

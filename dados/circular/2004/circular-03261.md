@@ -1,15 +1,20 @@
 ---
-id: "circular-3261"
+id: "bcb:circular:3261"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3261"
 titulo: "Circular Nº 3.261"
-data_publicacao: "2004-10-28"
+data: "2004-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos coletados de grupos de consórcio, o limite de alavancagem para administradoras de consórcio e a indicação de diretor responsável pela prestação de informações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3261"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-28"
 ementa: "Dispõe sobre a aplicação de recursos coletados de grupos de consórcio, o limite de alavancagem para administradoras de consórcio e a indicação de diretor responsável pela prestação de informações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3261"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.261
 

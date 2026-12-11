@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-312"
+id: "bcb:resolucao-bcb:312"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "312"
 titulo: "Resolução BCB N° 312"
-data_publicacao: "2023-04-26"
+data: "2023-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.641, de 4 de março de 2013, que estabelece os procedimentos para cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições em ouro, em moeda estrangeira e em ativos sujeitos à variação cambial cujo requerimento de capital é calculado mediante abordagem padronizada (RWACAM), de que tratam a Resolução CMN nº 4.958, de 21 de outubro de 2021, e a Resolução BCB nº 200, de 11 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=312"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-26"
 ementa: "Altera a Circular nº 3.641, de 4 de março de 2013, que estabelece os procedimentos para cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições em ouro, em moeda estrangeira e em ativos sujeitos à variação cambial cujo requerimento de capital é calculado mediante abordagem padronizada (RWACAM), de que tratam a Resolução CMN nº 4.958, de 21 de outubro de 2021, e a Resolução BCB nº 200, de 11 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=312"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 312
 

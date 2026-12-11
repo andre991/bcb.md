@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-494"
+id: "bcb:ato-do-presidente:494"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "494"
 titulo: "ATO-PRESI N. 000494"
-data_publicacao: "1996-03-13"
+data: "1996-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 23.09.94, publicado no Diario Oficial da Uniao de 26.09.94, a SATECAR ADMINISTRACAO DE CONSORCIOS LTDA. (CGC n. 30.259.279/0001-61), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=494"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-03-13"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida, por Ato de 23.09.94, publicado no Diario Oficial da Uniao de 26.09.94, a SATECAR ADMINISTRACAO DE CONSORCIOS LTDA. (CGC n. 30.259.279/0001-61), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=494"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000494
 

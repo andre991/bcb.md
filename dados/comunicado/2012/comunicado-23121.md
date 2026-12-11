@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23121"
+id: "bcb:comunicado:23121"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23121"
 titulo: "Comunicado Nº 23.121"
-data_publicacao: "2012-11-12"
+data: "2012-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 12 de dezembro de 2012, a autorização para operar no mercado de câmbio detida pela Soutur Câmbio e Turismo Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23121"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-12"
 ementa: "Divulga que, em 12 de dezembro de 2012, a autorização para operar no mercado de câmbio detida pela Soutur Câmbio e Turismo Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23121"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.121
 

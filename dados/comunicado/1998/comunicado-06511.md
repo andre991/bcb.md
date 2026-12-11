@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6511"
+id: "bcb:comunicado:6511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6511"
 titulo: "COMUNICADO N. 006511"
-data_publicacao: "1998-12-14"
+data: "1998-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Define codigo a ser utilizado no SELIC, relativamente as Notas do Tesouro Na- cional - Serie E - NTN-E."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-14"
 ementa: "Define codigo a ser utilizado no SELIC, relativamente as Notas do Tesouro Na- cional - Serie E - NTN-E."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006511
 

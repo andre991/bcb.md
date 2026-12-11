@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3552"
+id: "bcb:comunicado:3552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3552"
 titulo: "COMUNICADO N. 003552"
-data_publicacao: "1993-10-18"
+data: "1993-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa o valor da Unidade Padrao de Fi- nanciamento (UPF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-18"
 ementa: "Fixa o valor da Unidade Padrao de Fi- nanciamento (UPF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003552
 

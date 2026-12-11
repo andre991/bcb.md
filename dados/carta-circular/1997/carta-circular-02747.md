@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2747"
+id: "bcb:carta-circular:2747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2747"
 titulo: "Carta Circular Nº 2.747"
-data_publicacao: "1997-07-03"
+data: "1997-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o registro contábil das operações de empréstimo de ações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-07-03"
 ementa: "Dispõe sobre o registro contábil das operações de empréstimo de ações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.747
 

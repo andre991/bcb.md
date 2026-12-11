@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4944"
+id: "bcb:resolucao-cmn:4944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4944"
 titulo: "Resolução CMN N° 4.944"
-data_publicacao: "2021-09-15"
+data: "2021-09-15"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.606, de 19 de outubro de 2017, que dispõe sobre a metodologia facultativa simplificada para apuração do requerimento mínimo de Patrimônio de Referência Simplificado (PRS5), os requisitos para opção por essa metodologia e os requisitos adicionais para a estrutura simplificada de gerenciamento contínuo de riscos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-15"
 ementa: "Altera a Resolução nº 4.606, de 19 de outubro de 2017, que dispõe sobre a metodologia facultativa simplificada para apuração do requerimento mínimo de Patrimônio de Referência Simplificado (PRS5), os requisitos para opção por essa metodologia e os requisitos adicionais para a estrutura simplificada de gerenciamento contínuo de riscos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.944
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2418"
+id: "bcb:circular:2418"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2418"
 titulo: "Circular Nº 2.418"
-data_publicacao: "1994-04-13"
+data: "1994-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o atendimento da exigibilidade prevista no Regulamento anexo à Resolução nº 1.980, de 30.04.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2418"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-13"
 ementa: "Dispõe sobre o atendimento da exigibilidade prevista no Regulamento anexo à Resolução nº 1.980, de 30.04.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2418"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.418
 

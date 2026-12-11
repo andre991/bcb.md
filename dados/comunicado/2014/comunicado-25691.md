@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25691"
+id: "bcb:comunicado:25691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25691"
 titulo: "Comunicado Nº 25.691"
-data_publicacao: "2014-04-22"
+data: "2014-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados de Holambra - Sicredi Holambra SP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-22"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados de Holambra - Sicredi Holambra SP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.691
 

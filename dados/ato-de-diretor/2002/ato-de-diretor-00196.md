@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-196"
+id: "bcb:ato-de-diretor:196"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "196"
 titulo: "ATO-DE-DIRETOR N. 000196"
-data_publicacao: "2002-06-04"
+data: "2002-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUÉRITO na empresa BURI ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 38.890.653/0001-66), com sede no Rio de Janeiro (RJ), COMISSÃO composta por LUIZ ANTÔNIO COSTA DE OLIVEIRA (matrícula 6.388.230-2), na função de Presidente, MARCELO MARGALHO MARTINS (matrícula 6.769.752-6), na função de Relator, FÁBIO SANTOS SILVA (matrícula 3.165.415-0) e JOSÉ AMAZONAS SANTIAGO VIEIRA (matrícula 5.236.454-2), como Secretários, todos funcionários do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=196"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-04"
 ementa: "nomear, para proceder a INQUÉRITO na empresa BURI ADMINISTRADORA DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 38.890.653/0001-66), com sede no Rio de Janeiro (RJ), COMISSÃO composta por LUIZ ANTÔNIO COSTA DE OLIVEIRA (matrícula 6.388.230-2), na função de Presidente, MARCELO MARGALHO MARTINS (matrícula 6.769.752-6), na função de Relator, FÁBIO SANTOS SILVA (matrícula 3.165.415-0) e JOSÉ AMAZONAS SANTIAGO VIEIRA (matrícula 5.236.454-2), como Secretários, todos funcionários do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=196"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000196
 

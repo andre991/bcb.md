@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-416"
+id: "bcb:ato-de-diretor:416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "416"
 titulo: "ATO-DE-DIRETOR N. 000416"
-data_publicacao: "2011-02-09"
+data: "2011-02-09"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a Inquérito na Regata Administradora de Consórcios S/C Ltda. - Em liquidação extrajudicial (CNPJ 81.161.531/0001-68), com sede em Rio do Sul (SC), Comissão composta por Adão Chaves da Silva (Matrícula 0.088.160-0), na função de Presidente, Luis Fernando Trasel (Matrícula 6.365.475-X), na função de Relator, e Bernardo Kloeckner (Matrícula 1.650.359-7), na função de Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-09"
 ementa: "I - designar, para proceder a Inquérito na Regata Administradora de Consórcios S/C Ltda. - Em liquidação extrajudicial (CNPJ 81.161.531/0001-68), com sede em Rio do Sul (SC), Comissão composta por Adão Chaves da Silva (Matrícula 0.088.160-0), na função de Presidente, Luis Fernando Trasel (Matrícula 6.365.475-X), na função de Relator, e Bernardo Kloeckner (Matrícula 1.650.359-7), na função de Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000416
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-402"
+id: "bcb:resolucao:402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "402"
 titulo: "Resolução Nº 402"
-data_publicacao: "1976-12-22"
+data: "1976-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "EXTINCAO DOS PROGRAMAS DE SUBSIDIOS AO PRECO DOS FERTILIZANTES E DE SUBSIDIOS DOS ENCARGOS BANCARIOS SOBRE FINANCIAMENTOS DOS DEMAIS INSUMOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-12-22"
 ementa: "EXTINCAO DOS PROGRAMAS DE SUBSIDIOS AO PRECO DOS FERTILIZANTES E DE SUBSIDIOS DOS ENCARGOS BANCARIOS SOBRE FINANCIAMENTOS DOS DEMAIS INSUMOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 402
 

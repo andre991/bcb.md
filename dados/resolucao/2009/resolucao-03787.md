@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3787"
+id: "bcb:resolucao:3787"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3787"
 titulo: "Resolução Nº 3.787"
-data_publicacao: "2009-09-24"
+data: "2009-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o quarto trimestre de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3787"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-24"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o quarto trimestre de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3787"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.787
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3234"
+id: "bcb:circular:3234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3234"
 titulo: "Circular Nº 3.234"
-data_publicacao: "2004-04-15"
+data: "2004-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a regulamentação cambial para prever a assinatura digital em contratos de câmbio por meio da utilização de certificados digitais emitidos no âmbito da Infra-Estrutura de Chaves Públicas (ICP-Brasil), e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-04-15"
 ementa: "Altera a regulamentação cambial para prever a assinatura digital em contratos de câmbio por meio da utilização de certificados digitais emitidos no âmbito da Infra-Estrutura de Chaves Públicas (ICP-Brasil), e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.234
 

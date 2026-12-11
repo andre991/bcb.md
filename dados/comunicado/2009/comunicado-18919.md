@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18919"
+id: "bcb:comunicado:18919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18919"
 titulo: "COMUNICADO N. 018919"
-data_publicacao: "2009-09-22"
+data: "2009-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário da Corretora Geral de Valores e Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a integrar o grupo de controle societário da Corretora Geral de Valores e Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018919
 

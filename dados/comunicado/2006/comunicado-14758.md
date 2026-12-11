@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14758"
+id: "bcb:comunicado:14758"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14758"
 titulo: "COMUNICADO N. 014758"
-data_publicacao: "2006-08-09"
+data: "2006-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Única Corretora de Câmbio e Valores Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14758"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-09"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Única Corretora de Câmbio e Valores Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14758"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014758
 

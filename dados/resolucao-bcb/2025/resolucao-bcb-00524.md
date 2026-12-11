@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-524"
+id: "bcb:resolucao-bcb:524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "524"
 titulo: "Resolução BCB N° 524"
-data_publicacao: "2025-11-18"
+data: "2025-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento anexo à Resolução BCB nº 195, de 3 de março de 2022, que regulamenta o funcionamento do Sistema de Pagamentos Instantâneos – SPI e da Conta Pagamentos Instantâneos – Conta PI no Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-18"
 ementa: "Altera o regulamento anexo à Resolução BCB nº 195, de 3 de março de 2022, que regulamenta o funcionamento do Sistema de Pagamentos Instantâneos – SPI e da Conta Pagamentos Instantâneos – Conta PI no Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 524
 

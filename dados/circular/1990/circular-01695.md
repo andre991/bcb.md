@@ -1,15 +1,20 @@
 ---
-id: "circular-1695"
+id: "bcb:circular:1695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1695"
 titulo: "Circular Nº 1.695"
-data_publicacao: "1990-04-25"
+data: "1990-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS PARA A APURAÇÃO DA BASE DE CÁLCULO DO IOF INSTRUÇÃO NORMATIVA DRF/BACEN Nº 065, DE 25 DE ABRIL DE 1990."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-25"
 ementa: "ESTABELECE PROCEDIMENTOS PARA A APURAÇÃO DA BASE DE CÁLCULO DO IOF INSTRUÇÃO NORMATIVA DRF/BACEN Nº 065, DE 25 DE ABRIL DE 1990."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.695
 

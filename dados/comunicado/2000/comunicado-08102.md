@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8102"
+id: "bcb:comunicado:8102"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8102"
 titulo: "COMUNICADO N. 008102"
-data_publicacao: "2000-12-26"
+data: "2000-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da indicacao de dire- tor responsavel pela observancia das diretrizes estabelecidas para a imple- mentacao do Projeto de Reestruturacao do Sistema de Pagamentos Brasileiro, de que trata a Circular n. 3.018, de 20 de dezembro de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8102"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-26"
 ementa: "Esclarece acerca da indicacao de dire- tor responsavel pela observancia das diretrizes estabelecidas para a imple- mentacao do Projeto de Reestruturacao do Sistema de Pagamentos Brasileiro, de que trata a Circular n. 3.018, de 20 de dezembro de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8102"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008102
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5139"
+id: "bcb:comunicado:5139"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5139"
 titulo: "COMUNICADO N. 005139"
-data_publicacao: "1996-05-27"
+data: "1996-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da intervencao em empresas do Grupo BANORTE, a nomeacao do respectivo interventor e a incidencia de indis- ponibilidade sobre os bens dos con- troladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5139"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-27"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da intervencao em empresas do Grupo BANORTE, a nomeacao do respectivo interventor e a incidencia de indis- ponibilidade sobre os bens dos con- troladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5139"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005139
 

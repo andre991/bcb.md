@@ -1,15 +1,20 @@
 ---
-id: "resolucao-855"
+id: "bcb:resolucao:855"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "855"
 titulo: "Resolução Nº 855"
-data_publicacao: "1983-09-15"
+data: "1983-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - EXCLUSAO DA RELACAO ANEXA A RESOLUCAO 811, DE 29/03/83 DO OLEO DE MAMONA EM BRUTO E OLEO DE MAMONA PURIFICADO OU REFINADO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=855"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-09-15"
 ementa: "IMPOSTO DE EXPORTACAO - EXCLUSAO DA RELACAO ANEXA A RESOLUCAO 811, DE 29/03/83 DO OLEO DE MAMONA EM BRUTO E OLEO DE MAMONA PURIFICADO OU REFINADO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=855"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 855
 

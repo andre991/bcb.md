@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18517"
+id: "bcb:comunicado:18517"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18517"
 titulo: "COMUNICADO N. 018517"
-data_publicacao: "2009-05-28"
+data: "2009-05-28"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18517"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-28"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18517"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018517
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-371"
+id: "bcb:instrucao-normativa-bcb:371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "371"
 titulo: "Instrução Normativa BCB N° 371"
-data_publicacao: "2023-04-10"
+data: "2023-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 5.0 do Manual de Escopo de Dados e Serviços do Open Finance."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-10"
 ementa: "Divulga a versão 5.0 do Manual de Escopo de Dados e Serviços do Open Finance."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 371
 

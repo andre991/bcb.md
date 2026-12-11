@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1565"
+id: "bcb:resolucao:1565"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1565"
 titulo: "Resolução Nº 1.565"
-data_publicacao: "1989-01-16"
+data: "1989-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE ESTABILIZACAO ECONOMICA - REFORMA DO PADRAO MONETARIO REGULAMENTACAO. CRUZADO NOVO (NCZ$) EQUIVALENTE A CZ$1000,00 (MIL CRUZADOS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1565"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-16"
 ementa: "PROGRAMA DE ESTABILIZACAO ECONOMICA - REFORMA DO PADRAO MONETARIO REGULAMENTACAO. CRUZADO NOVO (NCZ$) EQUIVALENTE A CZ$1000,00 (MIL CRUZADOS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1565"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.565
 

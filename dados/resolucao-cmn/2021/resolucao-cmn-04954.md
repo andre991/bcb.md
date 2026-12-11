@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4954"
+id: "bcb:resolucao-cmn:4954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4954"
 titulo: "Resolução CMN N° 4.954"
-data_publicacao: "2021-10-21"
+data: "2021-10-21"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas para os financiamentos ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-21"
 ementa: "Ajusta normas para os financiamentos ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.954
 

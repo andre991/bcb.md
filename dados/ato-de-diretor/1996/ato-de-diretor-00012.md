@@ -1,14 +1,18 @@
 ---
-id: "ato-de-diretor-12"
+id: "bcb:ato-de-diretor:12"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "12"
 titulo: "ATO-DE-DIRETOR N. 000012"
-data_publicacao: "1996-12-06"
+data: "1996-12-06"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=12"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-06"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=12"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000012
 

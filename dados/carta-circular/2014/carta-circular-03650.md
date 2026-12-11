@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3650"
+id: "bcb:carta-circular:3650"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3650"
 titulo: "Carta Circular Nº 3.650"
-data_publicacao: "2014-04-16"
+data: "2014-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a aplicação dos arts. 2º e 5º da Resolução nº 4.292, de 20 de dezembro de 2013, que dispõe sobre a portabilidade de operações de crédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3650"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-16"
 ementa: "Esclarece sobre a aplicação dos arts. 2º e 5º da Resolução nº 4.292, de 20 de dezembro de 2013, que dispõe sobre a portabilidade de operações de crédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3650"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.650
 

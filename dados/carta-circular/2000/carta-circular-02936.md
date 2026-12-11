@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2936"
+id: "bcb:carta-circular:2936"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2936"
 titulo: "Carta Circular Nº 2.936"
-data_publicacao: "2000-09-18"
+data: "2000-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre a celebracao eletronica de operacoes interbancarias de cambio. Fixa horario para registro e confirmacao das operacoes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2936"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-18"
 ementa: "Dispoe sobre a celebracao eletronica de operacoes interbancarias de cambio. Fixa horario para registro e confirmacao das operacoes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2936"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.936
 

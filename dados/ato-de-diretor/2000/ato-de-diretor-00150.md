@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-150"
+id: "bcb:ato-de-diretor:150"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "150"
 titulo: "ATO-DE-DIRETOR N. 000150"
-data_publicacao: "2000-08-10"
+data: "2000-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido nas empresas BANCO LAVRA S.A. (CNPJ 57.950.982/0001-08) e LAVRA DISTRIBUIDORA DE TITULOS E VALORES MOBI- LIARIOS S.A. (CNPJ 61.780.391/0001-07), ambas Em Liquidacao Extraju- dicial, com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=150"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-10"
 ementa: "Prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido nas empresas BANCO LAVRA S.A. (CNPJ 57.950.982/0001-08) e LAVRA DISTRIBUIDORA DE TITULOS E VALORES MOBI- LIARIOS S.A. (CNPJ 61.780.391/0001-07), ambas Em Liquidacao Extraju- dicial, com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=150"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000150
 

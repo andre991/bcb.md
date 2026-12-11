@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5299"
+id: "bcb:resolucao-cmn:5299"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5299"
 titulo: "Resolução CMN N° 5.299"
-data_publicacao: "2026-05-04"
+data: "2026-05-04"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece as diretrizes que devem ser observadas na regulamentação dos direitos da pessoa natural usuária de serviços financeiros, de que trata a Lei nº 15.252, de 4 de novembro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5299"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-04"
 ementa: "Estabelece as diretrizes que devem ser observadas na regulamentação dos direitos da pessoa natural usuária de serviços financeiros, de que trata a Lei nº 15.252, de 4 de novembro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5299"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.299
 

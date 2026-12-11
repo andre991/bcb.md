@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9748"
+id: "bcb:comunicado:9748"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9748"
 titulo: "COMUNICADO N. 009748"
-data_publicacao: "2002-07-12"
+data: "2002-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Triângulo Administradora de Consórcios S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9748"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-12"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Triângulo Administradora de Consórcios S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9748"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009748
 

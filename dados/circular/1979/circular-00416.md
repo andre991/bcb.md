@@ -1,15 +1,20 @@
 ---
-id: "circular-416"
+id: "bcb:circular:416"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "416"
 titulo: "Circular Nº 416"
-data_publicacao: "1979-01-24"
+data: "1979-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES - IMPORTACOES AO AMPARO DE OPERACOES DE CREDITO EXTERNO - ELEVACAO DO PRAZO PARA EFEITO DE DISPENSA DO RECOLHIMENTO - ALTERACAO DO ITEN IV DA RESOLUCAO 443, DE 14/09/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=416"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-01-24"
 ementa: "RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES - IMPORTACOES AO AMPARO DE OPERACOES DE CREDITO EXTERNO - ELEVACAO DO PRAZO PARA EFEITO DE DISPENSA DO RECOLHIMENTO - ALTERACAO DO ITEN IV DA RESOLUCAO 443, DE 14/09/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=416"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 416
 

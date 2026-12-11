@@ -1,15 +1,20 @@
 ---
-id: "resolucao-319"
+id: "bcb:resolucao:319"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "319"
 titulo: "Resolução Nº 319"
-data_publicacao: "1975-02-28"
+data: "1975-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas referentes ao desembaraço alfandegário e à contratação de câmbio para pagamento de mercadorias importadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=319"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-02-28"
 ementa: "Baixa normas referentes ao desembaraço alfandegário e à contratação de câmbio para pagamento de mercadorias importadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=319"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 319
 

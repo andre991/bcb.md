@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27428"
+id: "bcb:comunicado:27428"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27428"
 titulo: "Comunicado Nº 27.428"
-data_publicacao: "2015-03-12"
+data: "2015-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão do Vale do Paranaíba Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27428"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão do Vale do Paranaíba Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27428"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.428
 

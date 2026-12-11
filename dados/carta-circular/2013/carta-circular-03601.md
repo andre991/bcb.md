@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3601"
+id: "bcb:carta-circular:3601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3601"
 titulo: "Carta Circular Nº 3.601"
-data_publicacao: "2013-05-31"
+data: "2013-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga critérios para credenciamento e descredenciamento de instituições 'dealers' que operarão com o Departamento das Reservas Internacionais (Depin)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-31"
 ementa: "Divulga critérios para credenciamento e descredenciamento de instituições 'dealers' que operarão com o Departamento das Reservas Internacionais (Depin)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.601
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3688"
+id: "bcb:circular:3688"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3688"
 titulo: "Circular Nº 3.688"
-data_publicacao: "2013-12-16"
+data: "2013-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga disposições sobre o Convênio de Pagamentos e Créditos Recíprocos (CCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3688"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-16"
 ementa: "Divulga disposições sobre o Convênio de Pagamentos e Créditos Recíprocos (CCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3688"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.688
 

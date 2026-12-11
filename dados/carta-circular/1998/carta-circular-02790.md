@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2790"
+id: "bcb:carta-circular:2790"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2790"
 titulo: "Carta Circular Nº 2.790"
-data_publicacao: "1998-03-04"
+data: "1998-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a quantidade de vias do bloqueto de cobranca, modelo CADOC 24044-4."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2790"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-04"
 ementa: "Altera a quantidade de vias do bloqueto de cobranca, modelo CADOC 24044-4."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2790"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.790
 

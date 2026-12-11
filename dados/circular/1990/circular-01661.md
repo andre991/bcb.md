@@ -1,15 +1,20 @@
 ---
-id: "circular-1661"
+id: "bcb:circular:1661"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1661"
 titulo: "Circular Nº 1.661"
-data_publicacao: "1990-04-10"
+data: "1990-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.03.90 DEPÓSITOS JUDICIAIS CONVERSÃO DE CRUZADOS NOVOS APENAS QUANDO DO ALVARÁ DO JUIZ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1661"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-10"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA MEDIDA PROVISÓRIA Nº 168, DE 15.03.90 DEPÓSITOS JUDICIAIS CONVERSÃO DE CRUZADOS NOVOS APENAS QUANDO DO ALVARÁ DO JUIZ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1661"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.661
 

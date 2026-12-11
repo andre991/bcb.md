@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-296"
+id: "bcb:ato-de-diretor:296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "296"
 titulo: "ATO-DE-DIRETOR N. 000296"
-data_publicacao: "2005-05-06"
+data: "2005-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na TEDESCO ADMINISTRADORA DE BENS S/C LTDA., em liquidação extrajudicial (CNPJ 54.708.375/0001-30), com sede em São Manuel (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-06"
 ementa: "prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na TEDESCO ADMINISTRADORA DE BENS S/C LTDA., em liquidação extrajudicial (CNPJ 54.708.375/0001-30), com sede em São Manuel (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000296
 

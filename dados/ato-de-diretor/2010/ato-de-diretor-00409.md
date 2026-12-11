@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-409"
+id: "bcb:ato-de-diretor:409"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "409"
 titulo: "ATO-DE-DIRETOR N. 000409"
-data_publicacao: "2010-08-19"
+data: "2010-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Fica prorrogado por 30 (trinta) dias, a contar do dia 29.8.2010, o prazo para conclusão do inquérito instaurado na Cooperativa de Crédito Rural do Vale do Subaé Ltda. - Em liquidação extrajudicial (CNPJ 04.287.631/0001-94), com sede em Feira de Santana (BA)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=409"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-19"
 ementa: "Fica prorrogado por 30 (trinta) dias, a contar do dia 29.8.2010, o prazo para conclusão do inquérito instaurado na Cooperativa de Crédito Rural do Vale do Subaé Ltda. - Em liquidação extrajudicial (CNPJ 04.287.631/0001-94), com sede em Feira de Santana (BA)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=409"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000409
 

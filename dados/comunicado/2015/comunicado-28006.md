@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28006"
+id: "bcb:comunicado:28006"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28006"
 titulo: "Comunicado Nº 28.006"
-data_publicacao: "2015-06-11"
+data: "2015-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Auto Giro Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28006"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Auto Giro Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28006"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.006
 

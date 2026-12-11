@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1966"
+id: "bcb:resolucao:1966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1966"
 titulo: "Resolução Nº 1.966"
-data_publicacao: "1992-09-30"
+data: "1992-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA ENCARGOS FINANCEIROS PARA OPERAÇÃO FORMALIZADA COM COOPERATIVA AO AMPARO DE RECURSOS DE EXIGIBILIDADES DO CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-30"
 ementa: "FIXA ENCARGOS FINANCEIROS PARA OPERAÇÃO FORMALIZADA COM COOPERATIVA AO AMPARO DE RECURSOS DE EXIGIBILIDADES DO CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.966
 

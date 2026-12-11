@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35465"
+id: "bcb:comunicado:35465"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35465"
 titulo: "Comunicado N° 35.465"
-data_publicacao: "2020-04-03"
+data: "2020-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Resultado das operações compromissadas - Comunicado 35.457"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35465"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-03"
 ementa: "Resultado das operações compromissadas - Comunicado 35.457"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35465"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.465
 

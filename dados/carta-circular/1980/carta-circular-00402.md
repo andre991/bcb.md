@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-402"
+id: "bcb:carta-circular:402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "402"
 titulo: "Carta Circular Nº 402"
-data_publicacao: "1980-01-25"
+data: "1980-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA QUE A MOVIMENTACAO DE RECURSOS RELATIVOS A RECOLHIMENTOS E DEVOLUCOES DO IMPOSTO SOBRE OPERACOES FINANCEIRAS (IOF) E A RECOLHIMENTOS E LIBERACOES DE DEPOSITOS, EM ESPECIE, PARA CONSTITUICAO OU AUMENTO DE CAPITAL, SERA FEITA, PELO BCB, ATRAVES DA CONTA \"RESERVAS BANCARIAS\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-01-25"
 ementa: "COMUNICA QUE A MOVIMENTACAO DE RECURSOS RELATIVOS A RECOLHIMENTOS E DEVOLUCOES DO IMPOSTO SOBRE OPERACOES FINANCEIRAS (IOF) E A RECOLHIMENTOS E LIBERACOES DE DEPOSITOS, EM ESPECIE, PARA CONSTITUICAO OU AUMENTO DE CAPITAL, SERA FEITA, PELO BCB, ATRAVES DA CONTA \"RESERVAS BANCARIAS\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 402
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3122"
+id: "bcb:circular:3122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3122"
 titulo: "Circular Nº 3.122"
-data_publicacao: "2002-04-23"
+data: "2002-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a obrigatoriedade de inclusão da finalidade da Transferência Eletrônica Disponível - TED e a cobrança do valor da tarifa de operação em regime de contingência no Sistema de Transferência de Recursos - STR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-23"
 ementa: "Dispõe sobre a obrigatoriedade de inclusão da finalidade da Transferência Eletrônica Disponível - TED e a cobrança do valor da tarifa de operação em regime de contingência no Sistema de Transferência de Recursos - STR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.122
 

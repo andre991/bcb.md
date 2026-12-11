@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14277"
+id: "bcb:comunicado:14277"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14277"
 titulo: "COMUNICADO N. 014277"
-data_publicacao: "2006-03-15"
+data: "2006-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Investnorte Corretora de Valores Mobiliários e Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14277"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-15"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Investnorte Corretora de Valores Mobiliários e Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14277"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014277
 

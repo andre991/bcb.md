@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33054"
+id: "bcb:comunicado:33054"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33054"
 titulo: "Comunicado N° 33.054"
-data_publicacao: "2019-01-23"
+data: "2019-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Fator S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33054"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-01-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Fator S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33054"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.054
 

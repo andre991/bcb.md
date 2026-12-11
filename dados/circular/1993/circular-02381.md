@@ -1,15 +1,20 @@
 ---
-id: "circular-2381"
+id: "bcb:circular:2381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2381"
 titulo: "Circular Nº 2.381"
-data_publicacao: "1993-11-18"
+data: "1993-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a obrigatoriedade da elaboração, publicação e remessa pelas administradoras de consórcio de demonstrações financeiras ao Banco Central, esclarece critérios de avaliação e apropriação contábil e consolida normas de contabilidade."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-18"
 ementa: "Estabelece a obrigatoriedade da elaboração, publicação e remessa pelas administradoras de consórcio de demonstrações financeiras ao Banco Central, esclarece critérios de avaliação e apropriação contábil e consolida normas de contabilidade."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.381
 

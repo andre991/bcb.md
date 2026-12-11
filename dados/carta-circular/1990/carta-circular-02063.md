@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2063"
+id: "bcb:carta-circular:2063"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2063"
 titulo: "Carta Circular Nº 2.063"
-data_publicacao: "1990-04-10"
+data: "1990-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Substitui documento relacionado com a conversão de cruzados novos para cruzeiros - Medida Provisória n° 168, de 15.03.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2063"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-10"
 ementa: "Substitui documento relacionado com a conversão de cruzados novos para cruzeiros - Medida Provisória n° 168, de 15.03.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2063"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.063
 

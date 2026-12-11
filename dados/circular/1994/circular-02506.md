@@ -1,15 +1,20 @@
 ---
-id: "circular-2506"
+id: "bcb:circular:2506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2506"
 titulo: "Circular Nº 2.506"
-data_publicacao: "1994-11-10"
+data: "1994-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos das Circulares nºs 2.499, de 20.10.94, e 2.503, de 27.10.94, e esclarece pontos duvidosos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-10"
 ementa: "Altera dispositivos das Circulares nºs 2.499, de 20.10.94, e 2.503, de 27.10.94, e esclarece pontos duvidosos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.506
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2127"
+id: "bcb:carta-circular:2127"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2127"
 titulo: "Carta Circular Nº 2.127"
-data_publicacao: "1990-12-13"
+data: "1990-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria demonstrativo de controle para as operações de crédito - Circular nº 1.848, de 21.11.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2127"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-13"
 ementa: "Cria demonstrativo de controle para as operações de crédito - Circular nº 1.848, de 21.11.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2127"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.127
 

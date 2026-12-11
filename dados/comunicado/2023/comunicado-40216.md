@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40216"
+id: "bcb:comunicado:40216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40216"
 titulo: "Comunicado N° 40.216"
-data_publicacao: "2023-05-26"
+data: "2023-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a decretação da liquidação extrajudicial da PATACÃO DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA, a nomeação da liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-26"
 ementa: "Divulga a decretação da liquidação extrajudicial da PATACÃO DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA, a nomeação da liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.216
 

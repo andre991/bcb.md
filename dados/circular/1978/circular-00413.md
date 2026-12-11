@@ -1,15 +1,20 @@
 ---
-id: "circular-413"
+id: "bcb:circular:413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "413"
 titulo: "Circular Nº 413"
-data_publicacao: "1978-12-29"
+data: "1978-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO CONTABIL DAS SOCIEDADES DE ARRENDAMENTO MERCANTIL (CODAM)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-12-29"
 ementa: "PLANO CONTABIL DAS SOCIEDADES DE ARRENDAMENTO MERCANTIL (CODAM)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 413
 

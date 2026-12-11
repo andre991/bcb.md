@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2915"
+id: "bcb:carta-circular:2915"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2915"
 titulo: "Carta Circular Nº 2.915"
-data_publicacao: "2000-06-07"
+data: "2000-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções complementares relativas a remessa de informações sobre participações societárias dependências no exterior, por parte das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2915"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-07"
 ementa: "Divulga instruções complementares relativas a remessa de informações sobre participações societárias dependências no exterior, por parte das instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2915"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.915
 

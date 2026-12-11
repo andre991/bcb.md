@@ -1,15 +1,20 @@
 ---
-id: "circular-774"
+id: "bcb:circular:774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "774"
 titulo: "Circular Nº 774"
-data_publicacao: "1983-05-09"
+data: "1983-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DO ALCOOL (PROALCOOL) - A FACULDADE DE CAPITALIZACAO DOS ENCARGOS FINANCEIROS PODERA SER ESTENDIDA AOS FINANCIAMENTOS INDUSTRIAIS DE DESTILARIAS AUTONOMAS CONTRATADAS SOB A RESOLUCAO 571, DESDE QUE REFORMULADO O ESQUEMA DE AMORTIZACOES E ADOTADOS ENCARGOS VIGENTES PARA O PROGRAMA EM 31/12/82 - PROALCOOL INDUSTRIAL. CIRCULAR EXPEDIDA PELO BANCO CENTRAL EM 09/05/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-05-09"
 ementa: "PROGRAMA NACIONAL DO ALCOOL (PROALCOOL) - A FACULDADE DE CAPITALIZACAO DOS ENCARGOS FINANCEIROS PODERA SER ESTENDIDA AOS FINANCIAMENTOS INDUSTRIAIS DE DESTILARIAS AUTONOMAS CONTRATADAS SOB A RESOLUCAO 571, DESDE QUE REFORMULADO O ESQUEMA DE AMORTIZACOES E ADOTADOS ENCARGOS VIGENTES PARA O PROGRAMA EM 31/12/82 - PROALCOOL INDUSTRIAL. CIRCULAR EXPEDIDA PELO BANCO CENTRAL EM 09/05/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 774
 

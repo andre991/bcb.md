@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21526"
+id: "bcb:comunicado:21526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21526"
 titulo: "COMUNICADO N. 021526"
-data_publicacao: "2011-09-26"
+data: "2011-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações nas Instruções de Preenchimento do Demonstrativo de Limites Operacionais (DLO), tratado na Carta Circular nº 3.471 de 11 de novembro de 2010."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-26"
 ementa: "Comunica alterações nas Instruções de Preenchimento do Demonstrativo de Limites Operacionais (DLO), tratado na Carta Circular nº 3.471 de 11 de novembro de 2010."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021526
 

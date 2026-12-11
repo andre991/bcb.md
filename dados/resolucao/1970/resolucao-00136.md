@@ -1,15 +1,20 @@
 ---
-id: "resolucao-136"
+id: "bcb:resolucao:136"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "136"
 titulo: "Resolução Nº 136"
-data_publicacao: "1970-02-18"
+data: "1970-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO - TAXA DE JUROS - REDUCAO DE 10% NO CUSTO TOTAL DAS OPERACOES DE FINANCIAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=136"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-02-18"
 ementa: "BANCOS DE INVESTIMENTO - TAXA DE JUROS - REDUCAO DE 10% NO CUSTO TOTAL DAS OPERACOES DE FINANCIAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=136"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 136
 

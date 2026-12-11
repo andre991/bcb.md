@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39956"
+id: "bcb:comunicado:39956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39956"
 titulo: "Comunicado N° 39.956"
-data_publicacao: "2023-03-23"
+data: "2023-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/05/2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-23"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/05/2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.956
 

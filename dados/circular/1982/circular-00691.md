@@ -1,15 +1,20 @@
 ---
-id: "circular-691"
+id: "bcb:circular:691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "691"
 titulo: "Circular Nº 691"
-data_publicacao: "1982-04-28"
+data: "1982-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre controle contábil das sociedades de crédito, financiamento e investimento e sobre o limite de crescimento das instituições financeiras que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-04-28"
 ementa: "Baixa normas sobre controle contábil das sociedades de crédito, financiamento e investimento e sobre o limite de crescimento das instituições financeiras que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 691
 

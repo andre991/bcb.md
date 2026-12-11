@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11237"
+id: "bcb:comunicado:11237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11237"
 titulo: "COMUNICADO N. 011237"
-data_publicacao: "2003-07-21"
+data: "2003-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Micro e Pequenos Empresários do Noroeste Fluminense Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-21"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Micro e Pequenos Empresários do Noroeste Fluminense Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011237
 

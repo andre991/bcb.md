@@ -1,15 +1,20 @@
 ---
-id: "circular-975"
+id: "bcb:circular:975"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "975"
 titulo: "Circular Nº 975"
-data_publicacao: "1985-12-12"
+data: "1985-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "PLANOS CONTABEIS DOS BANCOS DE INVESTIMENTO E DAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - PRORROGACAO DO PRAZO DE VIGENCIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=975"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-12"
 ementa: "PLANOS CONTABEIS DOS BANCOS DE INVESTIMENTO E DAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - PRORROGACAO DO PRAZO DE VIGENCIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=975"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 975
 

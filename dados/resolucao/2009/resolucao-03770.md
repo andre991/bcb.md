@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3770"
+id: "bcb:resolucao:3770"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3770"
 titulo: "Resolução Nº 3.770"
-data_publicacao: "2009-08-03"
+data: "2009-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Acrescenta o art. 9°-P à Resolução nº 2.827, de 30 de março de 2001, estabelecendo linha de financiamento do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), para contratação de operações de crédito no âmbito do Programa Um Computador por Aluno."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3770"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-03"
 ementa: "Acrescenta o art. 9°-P à Resolução nº 2.827, de 30 de março de 2001, estabelecendo linha de financiamento do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), para contratação de operações de crédito no âmbito do Programa Um Computador por Aluno."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3770"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.770
 

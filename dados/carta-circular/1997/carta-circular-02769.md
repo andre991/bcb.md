@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2769"
+id: "bcb:carta-circular:2769"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2769"
 titulo: "Carta Circular Nº 2.769"
-data_publicacao: "1997-11-12"
+data: "1997-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga criterios para apuracao de encargos de linhas de assistencia financeira do Banco Central do Brasil"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2769"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-12"
 ementa: "Divulga criterios para apuracao de encargos de linhas de assistencia financeira do Banco Central do Brasil"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2769"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.769
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2932"
+id: "bcb:carta-circular:2932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2932"
 titulo: "Carta Circular Nº 2.932"
-data_publicacao: "2000-08-21"
+data: "2000-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a relacao dos polos produtores de frutas abrangidos pelo Programa de Apoio a Fruticultura, instituido pela Resolucao n. 2.753, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-21"
 ementa: "Divulga a relacao dos polos produtores de frutas abrangidos pelo Programa de Apoio a Fruticultura, instituido pela Resolucao n. 2.753, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.932
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32592"
+id: "bcb:comunicado:32592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32592"
 titulo: "Comunicado N° 32.592"
-data_publicacao: "2018-09-26"
+data: "2018-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Honda S.A. e da Honda Leasing S.A. Arrendamento Mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-09-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Honda S.A. e da Honda Leasing S.A. Arrendamento Mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.592
 

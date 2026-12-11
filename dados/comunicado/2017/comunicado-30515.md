@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30515"
+id: "bcb:comunicado:30515"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30515"
 titulo: "Comunicado N° 30.515"
-data_publicacao: "2017-03-14"
+data: "2017-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga autorização para funcionamento de Sistemas de Registro de Ativos Financeiros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30515"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-14"
 ementa: "Divulga autorização para funcionamento de Sistemas de Registro de Ativos Financeiros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30515"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.515
 

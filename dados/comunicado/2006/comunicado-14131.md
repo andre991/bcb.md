@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14131"
+id: "bcb:comunicado:14131"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14131"
 titulo: "COMUNICADO N. 014131"
-data_publicacao: "2006-02-01"
+data: "2006-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Carlos Barbosa - SICREDI SERRANA, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14131"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-01"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Carlos Barbosa - SICREDI SERRANA, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14131"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014131
 

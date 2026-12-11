@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1330"
+id: "bcb:resolucao:1330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1330"
 titulo: "Resolução Nº 1.330"
-data_publicacao: "1987-06-04"
+data: "1987-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "SFH - SISTEMA FINANCEIRO DA HABITACAO - PRAZO MAXIMO DE FINANCIAMENTO - NIVEL DE COMPROMETIMENTO MAXIMO DA RENDA FAMILIAR BRUTA - RECURSOS DO FGTS - NORMAS SOBRE OS FINANCIAMENTOS E REFINANCIAMENTOS HABITACIONAIS DO SISTEMA FINANCEIRO DA HABITACAO (SFH) COM LASTRO EM RECURSOS DO FGTS E OUTROS FUNDOS DESTINADOS A PRODUCAO DE MORADIAS PARA BAIXA RENDA - ALTERACAO DA CIRCULAR 1161, DE 24/04/1987. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-06-04"
 ementa: "SFH - SISTEMA FINANCEIRO DA HABITACAO - PRAZO MAXIMO DE FINANCIAMENTO - NIVEL DE COMPROMETIMENTO MAXIMO DA RENDA FAMILIAR BRUTA - RECURSOS DO FGTS - NORMAS SOBRE OS FINANCIAMENTOS E REFINANCIAMENTOS HABITACIONAIS DO SISTEMA FINANCEIRO DA HABITACAO (SFH) COM LASTRO EM RECURSOS DO FGTS E OUTROS FUNDOS DESTINADOS A PRODUCAO DE MORADIAS PARA BAIXA RENDA - ALTERACAO DA CIRCULAR 1161, DE 24/04/1987. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.330
 

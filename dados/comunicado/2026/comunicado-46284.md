@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46284"
+id: "bcb:comunicado:46284"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46284"
 titulo: "Comunicado N° 46.284"
-data_publicacao: "2026-11-12"
+data: "2026-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46284"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-12"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46284"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.284
 

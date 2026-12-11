@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21825"
+id: "bcb:comunicado:21825"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21825"
 titulo: "COMUNICADO N. 021825"
-data_publicacao: "2011-12-22"
+data: "2011-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o endereço eletrônico para consulta aos parâmetros utilizados no cálculo do sVaRtpadrão - PJUR[1], estabelecidos pela Circular nº 3.568, de 21 de dezembro de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21825"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-22"
 ementa: "Comunica o endereço eletrônico para consulta aos parâmetros utilizados no cálculo do sVaRtpadrão - PJUR[1], estabelecidos pela Circular nº 3.568, de 21 de dezembro de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21825"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021825
 

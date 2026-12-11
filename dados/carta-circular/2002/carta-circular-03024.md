@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3024"
+id: "bcb:carta-circular:3024"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3024"
 titulo: "Carta Circular Nº 3.024"
-data_publicacao: "2002-06-20"
+data: "2002-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre providências aplicáveis ao cadastramento no serviço de mala-direta do sistema Central de Risco de Crédito - SCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3024"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-20"
 ementa: "Dispõe sobre providências aplicáveis ao cadastramento no serviço de mala-direta do sistema Central de Risco de Crédito - SCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3024"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.024
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14956"
+id: "bcb:comunicado:14956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14956"
 titulo: "COMUNICADO N. 014956"
-data_publicacao: "2006-10-09"
+data: "2006-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 06 de outubro de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-09"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 06 de outubro de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014956
 

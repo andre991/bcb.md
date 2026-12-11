@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36406"
+id: "bcb:comunicado:36406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36406"
 titulo: "Comunicado N° 36.406"
-data_publicacao: "2020-11-18"
+data: "2020-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-18"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.406
 

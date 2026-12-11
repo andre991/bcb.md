@@ -1,15 +1,20 @@
 ---
-id: "circular-3248"
+id: "bcb:circular:3248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3248"
 titulo: "Circular Nº 3.248"
-data_publicacao: "2004-09-27"
+data: "2004-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a transferência de recursos de que tratam os arts. 3º e 8º da Lei 9.311, de 1996, e 85 do Ato das Disposições Constitucionais Transitórias, a abertura, manutenção e movimentação de contas correntes de depósito para investimento e modalidade de depósito de poupança com rendimento adicional, bem como altera o Cosif e o Conef, para registro de depósitos para investimentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-27"
 ementa: "Dispõe sobre a transferência de recursos de que tratam os arts. 3º e 8º da Lei 9.311, de 1996, e 85 do Ato das Disposições Constitucionais Transitórias, a abertura, manutenção e movimentação de contas correntes de depósito para investimento e modalidade de depósito de poupança com rendimento adicional, bem como altera o Cosif e o Conef, para registro de depósitos para investimentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.248
 

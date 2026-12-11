@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25196"
+id: "bcb:comunicado:25196"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25196"
 titulo: "Comunicado Nº 25.196"
-data_publicacao: "2014-01-30"
+data: "2014-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil a utilização do BC Correio para solicitação de informações e formalização de exigências relacionadas com instrução de processo em exame no Departamento de Organização do Sistema Financeiro (Deorf)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25196"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-30"
 ementa: "Comunica às instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil a utilização do BC Correio para solicitação de informações e formalização de exigências relacionadas com instrução de processo em exame no Departamento de Organização do Sistema Financeiro (Deorf)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25196"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.196
 

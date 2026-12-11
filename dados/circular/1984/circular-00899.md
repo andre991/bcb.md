@@ -1,15 +1,20 @@
 ---
-id: "circular-899"
+id: "bcb:circular:899"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "899"
 titulo: "Circular Nº 899"
-data_publicacao: "1984-11-29"
+data: "1984-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS TRANSITORIOS - CIRCULAR 830, DE 21/12/83. DISPOSITIVO PARA COIBIR ACRESCIMOS ARTIFICIAIS NO VOLUME DE DEPOSITO. ALTERA PARA CR$30 MILHOES O LIMITE A PARTIR DO QUAL SERA OBRIGATORIA A ADOCAO DAS MEDIDAS INDICADAS NA CITADA CIRCULAR, NOS ULTIMOS 10 DIAS QUE ANTECEDEM O LEVANTAMENTO DE BALANCO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=899"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-11-29"
 ementa: "DEPOSITOS TRANSITORIOS - CIRCULAR 830, DE 21/12/83. DISPOSITIVO PARA COIBIR ACRESCIMOS ARTIFICIAIS NO VOLUME DE DEPOSITO. ALTERA PARA CR$30 MILHOES O LIMITE A PARTIR DO QUAL SERA OBRIGATORIA A ADOCAO DAS MEDIDAS INDICADAS NA CITADA CIRCULAR, NOS ULTIMOS 10 DIAS QUE ANTECEDEM O LEVANTAMENTO DE BALANCO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=899"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 899
 

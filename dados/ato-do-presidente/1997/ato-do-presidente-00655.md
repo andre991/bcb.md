@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-655"
+id: "bcb:ato-do-presidente:655"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "655"
 titulo: "ATO-PRESI N. 000655"
-data_publicacao: "1997-04-03"
+data: "1997-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOSE RUBENS DE OLIVEIRA das funcoes de liquidante da ATIVACAO DISTRIBUIDORA DE TITULOS E VA- LORES MOBILIARIOS LTDA. (CGC n. 96.172.069/0001-71), em liquidacao extrajudicial, com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=655"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-03"
 ementa: "I - dispensar o Sr. JOSE RUBENS DE OLIVEIRA das funcoes de liquidante da ATIVACAO DISTRIBUIDORA DE TITULOS E VA- LORES MOBILIARIOS LTDA. (CGC n. 96.172.069/0001-71), em liquidacao extrajudicial, com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=655"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000655
 

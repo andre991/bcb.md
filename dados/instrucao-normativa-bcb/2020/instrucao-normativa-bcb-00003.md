@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-3"
+id: "bcb:instrucao-normativa-bcb:3"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "3"
 titulo: "Instrução Normativa BCB N° 3"
-data_publicacao: "2020-08-03"
+data: "2020-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a tabela de serviços e valores do Sistema de Informações Banco Central (Sisbacen), de que trata o art. 17 do Regulamento do Sistema de Informações Banco Central (Sisbacen), anexo à Circular nº 3.913, de 5 de setembro de 2018, e do Sistema de Pagamentos Instantâneos (SPI), de que trata o art. 44 do Regulamento anexo à Circular nº 4.027, de 12 de junho de 2020, bem como do Sistema de Transferência de Reservas (STR), de que trata o art. 40 do Regulamento do STR anexo à Circular nº 3.100, de 28 de março de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=3"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-03"
 ementa: "Divulga a tabela de serviços e valores do Sistema de Informações Banco Central (Sisbacen), de que trata o art. 17 do Regulamento do Sistema de Informações Banco Central (Sisbacen), anexo à Circular nº 3.913, de 5 de setembro de 2018, e do Sistema de Pagamentos Instantâneos (SPI), de que trata o art. 44 do Regulamento anexo à Circular nº 4.027, de 12 de junho de 2020, bem como do Sistema de Transferência de Reservas (STR), de que trata o art. 40 do Regulamento do STR anexo à Circular nº 3.100, de 28 de março de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=3"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 3
 

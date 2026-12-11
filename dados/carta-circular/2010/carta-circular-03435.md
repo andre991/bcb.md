@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3435"
+id: "bcb:carta-circular:3435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3435"
 titulo: "Carta Circular Nº 3.435"
-data_publicacao: "2010-03-18"
+data: "2010-03-18"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da elaboração do balanço de abertura das demonstrações contábeis consolidadas, de acordo com os pronunciamentos emitidos pelo International Accounting Standards Board (IASB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-18"
 ementa: "Esclarece acerca da elaboração do balanço de abertura das demonstrações contábeis consolidadas, de acordo com os pronunciamentos emitidos pelo International Accounting Standards Board (IASB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.435
 

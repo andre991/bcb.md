@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30754"
+id: "bcb:comunicado:30754"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30754"
 titulo: "Comunicado N° 30.754"
-data_publicacao: "2017-05-17"
+data: "2017-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento do Espírito Santo S.A. BANDES."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30754"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-17"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco de Desenvolvimento do Espírito Santo S.A. BANDES."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30754"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.754
 

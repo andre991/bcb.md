@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6146"
+id: "bcb:comunicado:6146"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6146"
 titulo: "COMUNICADO N. 006146"
-data_publicacao: "1998-04-30"
+data: "1998-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria, referente a ex-administrador da Arjel Distri- buidora de Titulos e Valores Mobi- liarios Ltda., em liquidacao extra- judicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6146"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-30"
 ementa: "Transmite as Instituicoes Financei- ras e Bolsas de Valores comunicacao de autoridade judiciaria, referente a ex-administrador da Arjel Distri- buidora de Titulos e Valores Mobi- liarios Ltda., em liquidacao extra- judicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6146"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006146
 

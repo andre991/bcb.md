@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40412"
+id: "bcb:comunicado:40412"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40412"
 titulo: "Comunicado N° 40.412"
-data_publicacao: "2023-07-14"
+data: "2023-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nome de pessoa eleita ou nomeada para ocupar cargo de administração em instituição autorizada a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40412"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-14"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nome de pessoa eleita ou nomeada para ocupar cargo de administração em instituição autorizada a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40412"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.412
 

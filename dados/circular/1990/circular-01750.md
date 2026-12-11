@@ -1,15 +1,20 @@
 ---
-id: "circular-1750"
+id: "bcb:circular:1750"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1750"
 titulo: "Circular Nº 1.750"
-data_publicacao: "1990-06-07"
+data: "1990-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS DE APLICACOES DE CURTO PRAZO - QUOTAS EMITIDAS SOB A FORMA AO PORTADOR - RECOLHIMENTO E LIBERACAO DE RECURSOS DE QUE TRATAM A RESOLUCAO 1711, DE 15/05/90 E A CIRCULAR 1743, DE 29/05/90 - CONDICOES ADICIONAIS E ESCLARECIMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1750"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-06-07"
 ementa: "FUNDOS DE APLICACOES DE CURTO PRAZO - QUOTAS EMITIDAS SOB A FORMA AO PORTADOR - RECOLHIMENTO E LIBERACAO DE RECURSOS DE QUE TRATAM A RESOLUCAO 1711, DE 15/05/90 E A CIRCULAR 1743, DE 29/05/90 - CONDICOES ADICIONAIS E ESCLARECIMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1750"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.750
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3951"
+id: "bcb:carta-circular:3951"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3951"
 titulo: "Carta Circular N° 3.951"
-data_publicacao: "2019-06-03"
+data: "2019-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro de aplicações de recursos de moeda eletrônica em títulos públicos federais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3951"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-03"
 ementa: "Cria rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional para registro de aplicações de recursos de moeda eletrônica em títulos públicos federais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3951"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.951
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-687"
+id: "bcb:ato-de-diretor:687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "687"
 titulo: "Ato de Diretor N° 687"
-data_publicacao: "2023-09-05"
+data: "2023-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e designa servidor para compor Comissão de Inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-05"
 ementa: "Dispensa e designa servidor para compor Comissão de Inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 687
 

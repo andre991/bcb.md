@@ -1,15 +1,20 @@
 ---
-id: "circular-1627"
+id: "bcb:circular:1627"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1627"
 titulo: "Circular Nº 1.627"
-data_publicacao: "1990-03-27"
+data: "1990-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - ALTERACAO DA CIRCULAR 1601, QUE FIXA NOVAS ALIQUOTAS DE RECOLHIMENTO COMPULSORIO E DE ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA E SOB AVISO E CRITERIOS A SEREM OBSERVADOS NA APURACAO DE IRREGULARIDADES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1627"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-27"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - ALTERACAO DA CIRCULAR 1601, QUE FIXA NOVAS ALIQUOTAS DE RECOLHIMENTO COMPULSORIO E DE ENCAIXE OBRIGATORIO SOBRE DEPOSITOS A VISTA E SOB AVISO E CRITERIOS A SEREM OBSERVADOS NA APURACAO DE IRREGULARIDADES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1627"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.627
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-149"
+id: "bcb:resolucao-bcb:149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "149"
 titulo: "Resolução BCB N° 149"
-data_publicacao: "2021-10-06"
+data: "2021-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Circulares ns. 3.861 e 3.862, ambas de 7 de dezembro de 2017, que estabelecem os procedimentos para o cálculo das parcelas dos ativos ponderados pelo risco na forma simplificada (RWAS5) referentes à exposição em ouro, em moeda estrangeira e em ativos sujeitos à variação cambial mediante abordagem padronizada simplificada (RWACAMSimp) e às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada simplificada (RWARCSimp), respectivamente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-06"
 ementa: "Altera as Circulares ns. 3.861 e 3.862, ambas de 7 de dezembro de 2017, que estabelecem os procedimentos para o cálculo das parcelas dos ativos ponderados pelo risco na forma simplificada (RWAS5) referentes à exposição em ouro, em moeda estrangeira e em ativos sujeitos à variação cambial mediante abordagem padronizada simplificada (RWACAMSimp) e às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada simplificada (RWARCSimp), respectivamente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 149
 

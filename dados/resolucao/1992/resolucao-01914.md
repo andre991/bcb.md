@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1914"
+id: "bcb:resolucao:1914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1914"
 titulo: "Resolução Nº 1.914"
-data_publicacao: "1992-03-11"
+data: "1992-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA REGULAMENTO QUE DISCIPLINA A CONSTITUIÇÃO E O FUNCIONAMENTO DAS COOPERATIVAS DE CRÉDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-03-11"
 ementa: "DIVULGA REGULAMENTO QUE DISCIPLINA A CONSTITUIÇÃO E O FUNCIONAMENTO DAS COOPERATIVAS DE CRÉDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.914
 

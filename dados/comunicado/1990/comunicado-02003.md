@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2003"
+id: "bcb:comunicado:2003"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2003"
 titulo: "COMUNICADO N. 002003"
-data_publicacao: "1990-01-19"
+data: "1990-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O BLOQUEIO DAS CONTAS CORREN- TES, DO DESCONTO DE TITULOS CONSTITUTI- VOS DE DIVIDAS ATIVAS E DOS INVESTIMEN- TOS MOBILIARIOS, PELA FALENCIA DA FIRMA UHM MAQUINAS-MANUTENCAO,COM.E REPRES.LT- DA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2003"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-19"
 ementa: "COMUNICA O BLOQUEIO DAS CONTAS CORREN- TES, DO DESCONTO DE TITULOS CONSTITUTI- VOS DE DIVIDAS ATIVAS E DOS INVESTIMEN- TOS MOBILIARIOS, PELA FALENCIA DA FIRMA UHM MAQUINAS-MANUTENCAO,COM.E REPRES.LT- DA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2003"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002003
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3980"
+id: "bcb:circular:3980"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3980"
 titulo: "Circular N° 3.980"
-data_publicacao: "2020-01-30"
+data: "2020-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os Regulamentos anexos às Circulares nº 3.057, de 31 de agosto de 2001; nº 3.682, de 4 de novembro de 2013; e nº 3.743, de 8 de janeiro de 2015, quanto à comunicação de alterações não sujeitas à autorização prévia, em regulamentos de infraestruturas do mercado financeiro e de arranjos de pagamento; estabelece a obrigatoriedade de autorização prévia para a inclusão de novo ativo financeiro no rol de ativos financeiros elegíveis para registro e para depósito centralizado, pelos sistemas autorizados no âmbito da Circular nº 3.743, de 8 de janeiro de 2015; e revoga a Circular nº 3.875, de 23 de janeiro de 2018, que estabelece prazos a serem observados no âmbito dos processos relativos aos pedidos de autorização relacionados ao funcionamento de administradoras de consórcios e de instituições de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3980"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-30"
 ementa: "Altera os Regulamentos anexos às Circulares nº 3.057, de 31 de agosto de 2001; nº 3.682, de 4 de novembro de 2013; e nº 3.743, de 8 de janeiro de 2015, quanto à comunicação de alterações não sujeitas à autorização prévia, em regulamentos de infraestruturas do mercado financeiro e de arranjos de pagamento; estabelece a obrigatoriedade de autorização prévia para a inclusão de novo ativo financeiro no rol de ativos financeiros elegíveis para registro e para depósito centralizado, pelos sistemas autorizados no âmbito da Circular nº 3.743, de 8 de janeiro de 2015; e revoga a Circular nº 3.875, de 23 de janeiro de 2018, que estabelece prazos a serem observados no âmbito dos processos relativos aos pedidos de autorização relacionados ao funcionamento de administradoras de consórcios e de instituições de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3980"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.980
 

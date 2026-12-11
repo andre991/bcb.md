@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2553"
+id: "bcb:comunicado:2553"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2553"
 titulo: "COMUNICADO N. 002553"
-data_publicacao: "1991-10-08"
+data: "1991-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA O PERIODO DE 09 A 31 DE OUTUBRO DE 1991 E PARA O DIA 01 DE NOVEMBRO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2553"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-08"
 ementa: "DIVULGA OS FATORES DIARIOS DE REMUNERA- CAO DOS SALDOS EM CRUZADOS NOVOS PARA O PERIODO DE 09 A 31 DE OUTUBRO DE 1991 E PARA O DIA 01 DE NOVEMBRO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2553"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002553
 

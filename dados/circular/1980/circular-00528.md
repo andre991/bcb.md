@@ -1,15 +1,20 @@
 ---
-id: "circular-528"
+id: "bcb:circular:528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "528"
 titulo: "Circular Nº 528"
-data_publicacao: "1980-05-02"
+data: "1980-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "PROAGRO - COBERTURA DE FINANCIAMENTO DE LAVOURA DE TRIGO NAO DESTINADA A PRODUCAO DE SEMENTE, QUANDO OCORRER RETENCAO DO CEREAL COM AQUELA FINALIDADE - MUTUARIOS DOS FINANCIAMENTOS DE CUSTEIO DE TRIGO SERAO OBRIGADOS A RECOLHER, PARA CREDITO DO PROAGRO, NO CASO DE FRUSTRACAO PARCIAL DE SUAS LAVOURAS, AS RECEITAS APURADAS COM BASE NO PRECO DO PRODUTO DESTINADO A INDUSTRIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-02"
 ementa: "PROAGRO - COBERTURA DE FINANCIAMENTO DE LAVOURA DE TRIGO NAO DESTINADA A PRODUCAO DE SEMENTE, QUANDO OCORRER RETENCAO DO CEREAL COM AQUELA FINALIDADE - MUTUARIOS DOS FINANCIAMENTOS DE CUSTEIO DE TRIGO SERAO OBRIGADOS A RECOLHER, PARA CREDITO DO PROAGRO, NO CASO DE FRUSTRACAO PARCIAL DE SUAS LAVOURAS, AS RECEITAS APURADAS COM BASE NO PRECO DO PRODUTO DESTINADO A INDUSTRIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 528
 

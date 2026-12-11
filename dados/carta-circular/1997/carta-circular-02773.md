@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2773"
+id: "bcb:carta-circular:2773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2773"
 titulo: "Carta Circular Nº 2.773"
-data_publicacao: "1997-12-11"
+data: "1997-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Altera valor limite dos cheques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis (SCCOP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-11"
 ementa: "Altera valor limite dos cheques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis (SCCOP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.773
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17526"
+id: "bcb:comunicado:17526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17526"
 titulo: "COMUNICADO N. 017526"
-data_publicacao: "2008-10-15"
+data: "2008-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa eleita para cargo de administração na Rede Oeste Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-15"
 ementa: "Divulga nome aprovado de pessoa eleita para cargo de administração na Rede Oeste Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017526
 

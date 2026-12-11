@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6636"
+id: "bcb:comunicado:6636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6636"
 titulo: "COMUNICADO N. 006636"
-data_publicacao: "1999-03-09"
+data: "1999-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 06, 07 e 08 de marco de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-09"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 06, 07 e 08 de marco de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006636
 

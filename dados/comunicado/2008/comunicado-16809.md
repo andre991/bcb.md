@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16809"
+id: "bcb:comunicado:16809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16809"
 titulo: "COMUNICADO N. 016809"
-data_publicacao: "2008-04-18"
+data: "2008-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Arigatô - Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-18"
 ementa: "Divulga Declaração de Propósito de cancelamento de autorização para administrar grupo de consórcio da Arigatô - Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016809
 

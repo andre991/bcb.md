@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13535"
+id: "bcb:comunicado:13535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13535"
 titulo: "COMUNICADO N. 013535"
-data_publicacao: "2005-07-19"
+data: "2005-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-19"
 ementa: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013535
 

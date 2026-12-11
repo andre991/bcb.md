@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12661"
+id: "bcb:comunicado:12661"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12661"
 titulo: "COMUNICADO N. 012661"
-data_publicacao: "2004-11-12"
+data: "2004-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de transferência de controle societário do Consórcio Nacional Tradição S/S Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12661"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-12"
 ementa: "Divulga Declaração de Propósito de transferência de controle societário do Consórcio Nacional Tradição S/S Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12661"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012661
 

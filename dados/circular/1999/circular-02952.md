@@ -1,15 +1,20 @@
 ---
-id: "circular-2952"
+id: "bcb:circular:2952"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2952"
 titulo: "Circular Nº 2.952"
-data_publicacao: "1999-11-12"
+data: "1999-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas a serem observadas pelas instituições administradoras de fundos de investimento financeiro e de fundos de aplicação em quotas de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2952"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-12"
 ementa: "Estabelece normas a serem observadas pelas instituições administradoras de fundos de investimento financeiro e de fundos de aplicação em quotas de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2952"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.952
 

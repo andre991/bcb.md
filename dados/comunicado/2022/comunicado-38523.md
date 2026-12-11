@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38523"
+id: "bcb:comunicado:38523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38523"
 titulo: "Comunicado N° 38.523"
-data_publicacao: "2022-04-07"
+data: "2022-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 6 de abril de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-04-07"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 6 de abril de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.523
 

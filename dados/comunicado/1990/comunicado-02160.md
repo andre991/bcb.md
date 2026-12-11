@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2160"
+id: "bcb:comunicado:2160"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2160"
 titulo: "COMUNICADO N. 002160"
-data_publicacao: "1990-08-09"
+data: "1990-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O IMPEDIMENTO PARA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROIN- DUSTRIAL, NA FORMA DO MCR 1-6-6-A E MCA 1-4-10-1."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2160"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-09"
 ementa: "COMUNICA O IMPEDIMENTO PARA A PRATICA DE OPERACOES DE CREDITO RURAL E AGROIN- DUSTRIAL, NA FORMA DO MCR 1-6-6-A E MCA 1-4-10-1."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2160"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002160
 

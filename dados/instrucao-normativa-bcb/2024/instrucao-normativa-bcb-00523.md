@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-523"
+id: "bcb:instrucao-normativa-bcb:523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "523"
 titulo: "Instrução Normativa BCB N° 523"
-data_publicacao: "2024-09-17"
+data: "2024-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 273, de 1º de abril de 2022, e a Instrução Normativa BCB nº 315, de 27 de outubro de 2022, para criar rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-17"
 ementa: "Altera a Instrução Normativa BCB nº 273, de 1º de abril de 2022, e a Instrução Normativa BCB nº 315, de 27 de outubro de 2022, para criar rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 523
 

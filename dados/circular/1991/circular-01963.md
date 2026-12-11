@@ -1,15 +1,20 @@
 ---
-id: "circular-1963"
+id: "bcb:circular:1963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1963"
 titulo: "Circular Nº 1.963"
-data_publicacao: "1991-05-23"
+data: "1991-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a apropriação mensal do resultado de equivalência patrimonial de investimentos no exterior e em coligadas e controladas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-23"
 ementa: "Estabelece a apropriação mensal do resultado de equivalência patrimonial de investimentos no exterior e em coligadas e controladas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.963
 

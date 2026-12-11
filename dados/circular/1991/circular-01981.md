@@ -1,15 +1,20 @@
 ---
-id: "circular-1981"
+id: "bcb:circular:1981"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1981"
 titulo: "Circular Nº 1.981"
-data_publicacao: "1991-06-28"
+data: "1991-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1981"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-28"
 ementa: "DISPÕE SOBRE A EXIGIBILIDADE DE APLICAÇÕES EM CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1981"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.981
 

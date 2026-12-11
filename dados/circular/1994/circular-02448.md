@@ -1,15 +1,20 @@
 ---
-id: "circular-2448"
+id: "bcb:circular:2448"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2448"
 titulo: "Circular Nº 2.448"
-data_publicacao: "1994-07-14"
+data: "1994-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação de prazo para renegociação de dívidas de mutuários do PRODECER."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2448"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-14"
 ementa: "Dispõe sobre prorrogação de prazo para renegociação de dívidas de mutuários do PRODECER."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2448"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.448
 

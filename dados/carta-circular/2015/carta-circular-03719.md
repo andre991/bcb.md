@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3719"
+id: "bcb:carta-circular:3719"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3719"
 titulo: "Carta Circular Nº 3.719"
-data_publicacao: "2015-08-24"
+data: "2015-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza as remissões do Manual de Crédito Rural (MCR) aos Empréstimos do Governo Federal (EGF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3719"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-24"
 ementa: "Atualiza as remissões do Manual de Crédito Rural (MCR) aos Empréstimos do Governo Federal (EGF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3719"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.719
 

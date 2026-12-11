@@ -1,15 +1,20 @@
 ---
-id: "circular-871"
+id: "bcb:circular:871"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "871"
 titulo: "Circular Nº 871"
-data_publicacao: "1984-07-26"
+data: "1984-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE MULTAS AS INSTITUICOES FINANCEIRAS E AOS RESPECTIVOS ADMINISTRADORES, POR INOBSERVANCIA DO HORARIO BANCARIO, INDEPENDENTEMENTE DE OUTRAS SANCOES CABIVEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=871"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-07-26"
 ementa: "ESTABELECE MULTAS AS INSTITUICOES FINANCEIRAS E AOS RESPECTIVOS ADMINISTRADORES, POR INOBSERVANCIA DO HORARIO BANCARIO, INDEPENDENTEMENTE DE OUTRAS SANCOES CABIVEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=871"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 871
 

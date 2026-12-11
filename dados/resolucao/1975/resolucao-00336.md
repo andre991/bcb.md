@@ -1,15 +1,20 @@
 ---
-id: "resolucao-336"
+id: "bcb:resolucao:336"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "336"
 titulo: "Resolução Nº 336"
-data_publicacao: "1975-08-13"
+data: "1975-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Central do Brasil a registrar os financiamentos externos a que se refere a Resolução nº 331/1975, item V, alínea \"c\", para os fins que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=336"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-08-13"
 ementa: "Autoriza o Banco Central do Brasil a registrar os financiamentos externos a que se refere a Resolução nº 331/1975, item V, alínea \"c\", para os fins que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=336"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 336
 

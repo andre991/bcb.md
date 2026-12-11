@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1228"
+id: "bcb:resolucao:1228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1228"
 titulo: "Resolução Nº 1.228"
-data_publicacao: "1986-12-04"
+data: "1986-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE RENDA NA FONTE - ADIA PARA 01/01/87, A APLICACAO NO DISPOSTO NOS ITENS I E V, ALINEA \"B\", DA RESOLUCAO 1222, DE 24/11/86, NO QUE SE REFERE AOS GANHOS DE CAPITAL APURADO NAS OPERACOES CONTRATADAS ATE 30/11/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-04"
 ementa: "IMPOSTO DE RENDA NA FONTE - ADIA PARA 01/01/87, A APLICACAO NO DISPOSTO NOS ITENS I E V, ALINEA \"B\", DA RESOLUCAO 1222, DE 24/11/86, NO QUE SE REFERE AOS GANHOS DE CAPITAL APURADO NAS OPERACOES CONTRATADAS ATE 30/11/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.228
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1279"
+id: "bcb:resolucao:1279"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1279"
 titulo: "Resolução Nº 1.279"
-data_publicacao: "1987-03-20"
+data: "1987-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS SOBRE A CUSTODIA DOS TITULOS E VALORES MOBILIARIOS COMPONENTES DAS CARTEIRAS DAS ENTIDADES FECHADAS DE PREVIDENCIA PRIVADA, E SOBRE O DEPOSITO BANCARIO DE RECURSOS, QUANDO EM ESPECIE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1279"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-20"
 ementa: "BAIXA NORMAS SOBRE A CUSTODIA DOS TITULOS E VALORES MOBILIARIOS COMPONENTES DAS CARTEIRAS DAS ENTIDADES FECHADAS DE PREVIDENCIA PRIVADA, E SOBRE O DEPOSITO BANCARIO DE RECURSOS, QUANDO EM ESPECIE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1279"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.279
 

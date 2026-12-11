@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-945"
+id: "bcb:ato-do-presidente:945"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "945"
 titulo: "ATO-PRESI N. 000945"
-data_publicacao: "2001-10-25"
+data: "2001-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar ROBERTO RODRIGUES CAMPOS das funções de liquidante do BANCO DO ESTADO DE ALAGOAS S.A. - Em liquidação extrajudicial (CNPJ 12.275.749/0001-20), com sede em Maceió (AL);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=945"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-25"
 ementa: "I - dispensar ROBERTO RODRIGUES CAMPOS das funções de liquidante do BANCO DO ESTADO DE ALAGOAS S.A. - Em liquidação extrajudicial (CNPJ 12.275.749/0001-20), com sede em Maceió (AL);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=945"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000945
 

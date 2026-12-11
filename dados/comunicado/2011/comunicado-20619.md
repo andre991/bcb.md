@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20619"
+id: "bcb:comunicado:20619"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20619"
 titulo: "COMUNICADO N. 020619"
-data_publicacao: "2011-03-14"
+data: "2011-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga suspensão do cancelamento de autorização de agência de turismo para operar em câmbio em virtude de liminar concedida pela Justiça Federal - Seção Judiciária do Distrito Federal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20619"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-03-14"
 ementa: "Divulga suspensão do cancelamento de autorização de agência de turismo para operar em câmbio em virtude de liminar concedida pela Justiça Federal - Seção Judiciária do Distrito Federal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20619"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020619
 

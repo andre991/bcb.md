@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28159"
+id: "bcb:comunicado:28159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28159"
 titulo: "Comunicado Nº 28.159"
-data_publicacao: "2015-07-15"
+data: "2015-07-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Economia e Credito Mutuo dos Medicos e Demais Profissionais da Saude de Teofilo Otoni LTDA Unicred Três Vales."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Economia e Credito Mutuo dos Medicos e Demais Profissionais da Saude de Teofilo Otoni LTDA Unicred Três Vales."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.159
 

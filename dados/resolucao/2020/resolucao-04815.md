@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4815"
+id: "bcb:resolucao:4815"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4815"
 titulo: "Resolução N° 4.815"
-data_publicacao: "2020-05-04"
+data: "2020-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre condições e procedimentos para a realização de operações de desconto de recebíveis mercantis e de operações de crédito garantidas por esses recebíveis pelas instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4815"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-04"
 ementa: "Dispõe sobre condições e procedimentos para a realização de operações de desconto de recebíveis mercantis e de operações de crédito garantidas por esses recebíveis pelas instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4815"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.815
 

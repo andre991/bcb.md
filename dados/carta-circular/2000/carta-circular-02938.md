@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2938"
+id: "bcb:carta-circular:2938"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2938"
 titulo: "Carta Circular Nº 2.938"
-data_publicacao: "2000-09-29"
+data: "2000-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulos no COSIF para o registro de ativos representados por Certificados de Recebíveis Imobiliários - CRI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2938"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-29"
 ementa: "Cria subtítulos no COSIF para o registro de ativos representados por Certificados de Recebíveis Imobiliários - CRI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2938"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.938
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4455"
+id: "bcb:resolucao:4455"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4455"
 titulo: "Resolução N° 4.455"
-data_publicacao: "2015-12-17"
+data: "2015-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos contábeis relativos ao reconhecimento dos efeitos das variações cambiais na conversão de demonstrações financeiras de dependência e de entidade coligada ou controlada no exterior e a operações de hedge de variação cambial de dependências ou de investimentos em coligada ou controlada no exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4455"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-17"
 ementa: "Dispõe sobre procedimentos contábeis relativos ao reconhecimento dos efeitos das variações cambiais na conversão de demonstrações financeiras de dependência e de entidade coligada ou controlada no exterior e a operações de hedge de variação cambial de dependências ou de investimentos em coligada ou controlada no exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4455"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.455
 

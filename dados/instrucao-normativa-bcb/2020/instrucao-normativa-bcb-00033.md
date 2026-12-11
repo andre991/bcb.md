@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-33"
+id: "bcb:instrucao-normativa-bcb:33"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "33"
 titulo: "Instrução Normativa BCB N° 33"
-data_publicacao: "2020-10-29"
+data: "2020-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a remessa das informações de que trata a Circular nº 3.979, de 30 de janeiro de 2020, que dispõe sobre a constituição e a atualização da base de dados de risco operacional e a remessa ao Banco Central do Brasil de informações relativas a eventos de risco operacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=33"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-29"
 ementa: "Estabelece os procedimentos para a remessa das informações de que trata a Circular nº 3.979, de 30 de janeiro de 2020, que dispõe sobre a constituição e a atualização da base de dados de risco operacional e a remessa ao Banco Central do Brasil de informações relativas a eventos de risco operacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=33"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 33
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3384"
+id: "bcb:circular:3384"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3384"
 titulo: "Circular Nº 3.384"
-data_publicacao: "2008-05-07"
+data: "2008-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece o período de entrega da declaração de bens, direitos e valores possuídos no exterior por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3384"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-07"
 ementa: "Estabelece o período de entrega da declaração de bens, direitos e valores possuídos no exterior por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3384"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.384
 

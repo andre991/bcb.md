@@ -1,15 +1,20 @@
 ---
-id: "circular-3257"
+id: "bcb:circular:3257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3257"
 titulo: "Circular Nº 3.257"
-data_publicacao: "2004-09-08"
+data: "2004-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a base de incidência do recolhimento compulsório e encaixe obrigatório sobre recursos à vista e da exigibilidade adicional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-08"
 ementa: "Altera a base de incidência do recolhimento compulsório e encaixe obrigatório sobre recursos à vista e da exigibilidade adicional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.257
 

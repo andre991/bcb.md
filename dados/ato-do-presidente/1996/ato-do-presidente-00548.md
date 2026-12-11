@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-548"
+id: "bcb:ato-do-presidente:548"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "548"
 titulo: "ATO-PRESI N. 000548"
-data_publicacao: "1996-06-25"
+data: "1996-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. NILVAN DE AZEVEDO CORREIA VASCON- CELOS das funcoes de interventor no BANCO MERCANTIL S.A. (CGC n. 10.824.993/0001-70), sob intervencao e com sede em Recife (PE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=548"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-25"
 ementa: "I - dispensar o Sr. NILVAN DE AZEVEDO CORREIA VASCON- CELOS das funcoes de interventor no BANCO MERCANTIL S.A. (CGC n. 10.824.993/0001-70), sob intervencao e com sede em Recife (PE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=548"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000548
 

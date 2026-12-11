@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3705"
+id: "bcb:resolucao:3705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3705"
 titulo: "Resolução Nº 3.705"
-data_publicacao: "2009-03-26"
+data: "2009-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre percentuais da exigibilidade de aplicação em crédito rural de que trata o MCR 64 e do encaixe obrigatório da poupança rural, a partir do período de cumprimento de julho/2009 a junho/2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-26"
 ementa: "Dispõe sobre percentuais da exigibilidade de aplicação em crédito rural de que trata o MCR 64 e do encaixe obrigatório da poupança rural, a partir do período de cumprimento de julho/2009 a junho/2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.705
 

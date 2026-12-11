@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3821"
+id: "bcb:resolucao:3821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3821"
 titulo: "Resolução Nº 3.821"
-data_publicacao: "2009-12-16"
+data: "2009-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza, excepcionalmente para a safra 2009/2010, exceder os limites de crédito previstos no Manual de Crédito Rural, nos casos de concessão de crédito suplementar ao valor do financiamento de custeio para replantio de lavouras em regiões atingidas por enchentes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-16"
 ementa: "Autoriza, excepcionalmente para a safra 2009/2010, exceder os limites de crédito previstos no Manual de Crédito Rural, nos casos de concessão de crédito suplementar ao valor do financiamento de custeio para replantio de lavouras em regiões atingidas por enchentes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.821
 

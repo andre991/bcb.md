@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1116"
+id: "bcb:ato-do-presidente:1116"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1116"
 titulo: "ATO-PRESI N. 001116"
-data_publicacao: "2006-03-30"
+data: "2006-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "I) declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 638, de 21.2.97, publicado no Diário Oficial da União de 24.2.97, a LEASING PROGRESSO S.A. - ARRENDAMENTO MERCANTIL (CNPJ 42.507.152/0001-25), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1116"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-30"
 ementa: "I) declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 638, de 21.2.97, publicado no Diário Oficial da União de 24.2.97, a LEASING PROGRESSO S.A. - ARRENDAMENTO MERCANTIL (CNPJ 42.507.152/0001-25), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1116"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001116
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19872"
+id: "bcb:comunicado:19872"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19872"
 titulo: "COMUNICADO N. 019872"
-data_publicacao: "2010-06-30"
+data: "2010-06-30"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19872"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-30"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19872"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019872
 

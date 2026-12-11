@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2309"
+id: "bcb:comunicado:2309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2309"
 titulo: "COMUNICADO N. 002309"
-data_publicacao: "1991-02-07"
+data: "1991-02-07"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE CRITERIO APLICAVEL AS REMESSAS PARA O EXTERIOR DECORRENTES DE OPERACOES DE CREDITO EXTERNO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-07"
 ementa: "ESCLARECE SOBRE CRITERIO APLICAVEL AS REMESSAS PARA O EXTERIOR DECORRENTES DE OPERACOES DE CREDITO EXTERNO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002309
 

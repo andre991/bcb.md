@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-163"
+id: "bcb:ato-do-presidente:163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "163"
 titulo: "ATO-PRESI N. 000163"
-data_publicacao: "1994-12-16"
+data: "1994-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da BRASILAR ADMINISTRACAO E CONSORCIOS S/C LTDA. (CGC n. 03.652.633/0001-72), com sede em Brasilia (DF);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-16"
 ementa: "I - decretar a liquidacao extrajudicial da BRASILAR ADMINISTRACAO E CONSORCIOS S/C LTDA. (CGC n. 03.652.633/0001-72), com sede em Brasilia (DF);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000163
 

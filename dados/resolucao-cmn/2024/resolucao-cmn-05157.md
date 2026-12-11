@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5157"
+id: "bcb:resolucao-cmn:5157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5157"
 titulo: "Resolução CMN N° 5.157"
-data_publicacao: "2024-07-03"
+data: "2024-07-03"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece exigibilidade adicional de aplicação em crédito rural sobre os recursos à vista para o período de cumprimento de 1º de julho de 2024 a 30 de junho de 2025, revoga o percentual de exigibilidade sobre os recursos à vista de que trata o MCR 6-2-3-A, que seria aplicado a partir do período de cumprimento com início em 1º de julho de 2024, e revoga dispositivos da Resolução CMN nº 5.119, de 1º de fevereiro de 2024, relativos a regras aplicáveis a operações de crédito rural com recursos do direcionamento da Letra de Crédito do Agronegócio quando sujeitas à subvenção da União, sob a forma de equalização de encargos financeiros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-03"
 ementa: "Estabelece exigibilidade adicional de aplicação em crédito rural sobre os recursos à vista para o período de cumprimento de 1º de julho de 2024 a 30 de junho de 2025, revoga o percentual de exigibilidade sobre os recursos à vista de que trata o MCR 6-2-3-A, que seria aplicado a partir do período de cumprimento com início em 1º de julho de 2024, e revoga dispositivos da Resolução CMN nº 5.119, de 1º de fevereiro de 2024, relativos a regras aplicáveis a operações de crédito rural com recursos do direcionamento da Letra de Crédito do Agronegócio quando sujeitas à subvenção da União, sob a forma de equalização de encargos financeiros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.157
 

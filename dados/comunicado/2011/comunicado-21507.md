@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21507"
+id: "bcb:comunicado:21507"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21507"
 titulo: "COMUNICADO N. 021507"
-data_publicacao: "2011-09-20"
+data: "2011-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Unicred Leste Mineiro Cooperativa de Crédito Ltda - Unicred Leste Mineiro"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21507"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Unicred Leste Mineiro Cooperativa de Crédito Ltda - Unicred Leste Mineiro"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21507"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021507
 

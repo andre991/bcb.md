@@ -1,15 +1,20 @@
 ---
-id: "circular-3417"
+id: "bcb:circular:3417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3417"
 titulo: "Circular Nº 3.417"
-data_publicacao: "2008-10-30"
+data: "2008-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o cumprimento da exigibilidade de recolhimento obrigatório e encaixe obrigatório sobre recursos a prazo de que trata a Circular nº 3.091, de 1º de março de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-30"
 ementa: "Dispõe sobre o cumprimento da exigibilidade de recolhimento obrigatório e encaixe obrigatório sobre recursos a prazo de que trata a Circular nº 3.091, de 1º de março de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.417
 

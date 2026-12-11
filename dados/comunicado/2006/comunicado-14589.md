@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14589"
+id: "bcb:comunicado:14589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14589"
 titulo: "COMUNICADO N. 014589"
-data_publicacao: "2006-06-09"
+data: "2006-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Eurolease S.A. Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-09"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Eurolease S.A. Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014589
 

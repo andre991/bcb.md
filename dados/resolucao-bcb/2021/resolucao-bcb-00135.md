@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-135"
+id: "bcb:resolucao-bcb:135"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "135"
 titulo: "Resolução BCB N° 135"
-data_publicacao: "2021-09-02"
+data: "2021-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos do Regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, para disciplinar o Pix Saque e o Pix Troco."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=135"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-02"
 ementa: "Altera dispositivos do Regulamento anexo à Resolução BCB nº 1, de 12 de agosto de 2020, para disciplinar o Pix Saque e o Pix Troco."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=135"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 135
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5085"
+id: "bcb:resolucao-cmn:5085"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5085"
 titulo: "Resolução CMN N° 5.085"
-data_publicacao: "2023-06-29"
+data: "2023-06-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta regra de vedação ao enquadramento de empreendimento com perdas reincidentes no Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5085"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-29"
 ementa: "Ajusta regra de vedação ao enquadramento de empreendimento com perdas reincidentes no Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5085"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.085
 

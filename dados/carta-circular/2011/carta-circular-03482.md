@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3482"
+id: "bcb:carta-circular:3482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3482"
 titulo: "Carta Circular Nº 3.482"
-data_publicacao: "2011-01-17"
+data: "2011-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos complementares a serem observados na remessa de informações relacionadas com a contratação de correspondentes no País, de que trata a Circular nº 2.978, de 19 de abril de 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-17"
 ementa: "Estabelece procedimentos complementares a serem observados na remessa de informações relacionadas com a contratação de correspondentes no País, de que trata a Circular nº 2.978, de 19 de abril de 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.482
 

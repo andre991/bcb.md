@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2526"
+id: "bcb:resolucao:2526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2526"
 titulo: "Resolução Nº 2.526"
-data_publicacao: "1998-07-30"
+data: "1998-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Racionalização das normas aplicáveis ao crédito agroindustrial. Revogação de normas sem função, em desuso ou alteradas por regulamentação superveniente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-30"
 ementa: "Racionalização das normas aplicáveis ao crédito agroindustrial. Revogação de normas sem função, em desuso ou alteradas por regulamentação superveniente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.526
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3278"
+id: "bcb:carta-circular:3278"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3278"
 titulo: "Carta Circular Nº 3.278"
-data_publicacao: "2007-06-18"
+data: "2007-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as contas de custódia de clientes do Sistema Especial de Liquidação e de Custódia (Selic)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3278"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-18"
 ementa: "Dispõe sobre as contas de custódia de clientes do Sistema Especial de Liquidação e de Custódia (Selic)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3278"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.278
 

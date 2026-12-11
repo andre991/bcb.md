@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22055"
+id: "bcb:comunicado:22055"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22055"
 titulo: "Comunicado Nº 22.055"
-data_publicacao: "2012-02-27"
+data: "2012-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Regional de Crédito do Sudoeste Mineiro e Nordeste Paulista Ltda. - SICOOB Nossocrédito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22055"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-02-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Regional de Crédito do Sudoeste Mineiro e Nordeste Paulista Ltda. - SICOOB Nossocrédito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22055"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.055
 

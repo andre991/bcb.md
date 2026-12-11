@@ -1,15 +1,20 @@
 ---
-id: "circular-2462"
+id: "bcb:circular:2462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2462"
 titulo: "Circular Nº 2.462"
-data_publicacao: "1994-08-10"
+data: "1994-08-10"
 orgao: "Banco Central do Brasil"
+resumo: "Revê critérios acerca do recolhimento compulsório/encaixe obrigatório sobre depósitos judiciais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-10"
 ementa: "Revê critérios acerca do recolhimento compulsório/encaixe obrigatório sobre depósitos judiciais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.462
 

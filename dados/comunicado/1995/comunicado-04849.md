@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4849"
+id: "bcb:comunicado:4849"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4849"
 titulo: "COMUNICADO N. 004849"
-data_publicacao: "1995-10-26"
+data: "1995-10-26"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4849"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-26"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4849"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004849
 

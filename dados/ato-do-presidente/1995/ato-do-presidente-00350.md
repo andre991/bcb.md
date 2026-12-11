@@ -1,14 +1,18 @@
 ---
-id: "ato-do-presidente-350"
+id: "bcb:ato-do-presidente:350"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "350"
 titulo: "ATO-PRESI N. 000350"
-data_publicacao: "1995-08-11"
+data: "1995-08-11"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=350"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-11"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=350"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000350
 

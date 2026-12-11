@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10853"
+id: "bcb:comunicado:10853"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10853"
 titulo: "COMUNICADO N. 010853"
-data_publicacao: "2003-03-20"
+data: "2003-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de controladores da Sharp Administração de Consórcios S/C Ltda. - Em liquidação extrajudicial. - Retificação do Comunicado 9847, de 01.08.2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10853"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-20"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de controladores da Sharp Administração de Consórcios S/C Ltda. - Em liquidação extrajudicial. - Retificação do Comunicado 9847, de 01.08.2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10853"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010853
 

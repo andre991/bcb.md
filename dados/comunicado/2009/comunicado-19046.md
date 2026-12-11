@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19046"
+id: "bcb:comunicado:19046"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19046"
 titulo: "COMUNICADO N. 019046"
-data_publicacao: "2009-11-05"
+data: "2009-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Ibi S.A. - Banco Múltiplo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19046"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Ibi S.A. - Banco Múltiplo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19046"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019046
 

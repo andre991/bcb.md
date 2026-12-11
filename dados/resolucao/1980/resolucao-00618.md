@@ -1,15 +1,20 @@
 ---
-id: "resolucao-618"
+id: "bcb:resolucao:618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "618"
 titulo: "Resolução Nº 618"
-data_publicacao: "1980-05-23"
+data: "1980-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA NORMAS RELATIVAS A LIBERACAO DOS DEPOSITOS EM MOEDA ESTRANGEIRA DE RECURSOS INTERNADOS SOBRE A RESOLUCAO 63 PRATICADOS POR INSTITUICOES FINANCEIRAS NA FORMA DA CIRCULAR 230, DE 29/08/74, COM ALTERACOES INTRODUZIDAS PELA RESOLUCAO 589, DE 07/12/79 - REVOGACAO DA RESOLUCAO 589."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-23"
 ementa: "ALTERA NORMAS RELATIVAS A LIBERACAO DOS DEPOSITOS EM MOEDA ESTRANGEIRA DE RECURSOS INTERNADOS SOBRE A RESOLUCAO 63 PRATICADOS POR INSTITUICOES FINANCEIRAS NA FORMA DA CIRCULAR 230, DE 29/08/74, COM ALTERACOES INTRODUZIDAS PELA RESOLUCAO 589, DE 07/12/79 - REVOGACAO DA RESOLUCAO 589."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 618
 

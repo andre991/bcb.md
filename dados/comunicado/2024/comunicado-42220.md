@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42220"
+id: "bcb:comunicado:42220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42220"
 titulo: "Comunicado N° 42.220"
-data_publicacao: "2024-10-02"
+data: "2024-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa(s) com interesse em assumir a condição de controlador(es) de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de autorização para funcionamento de 22 de março de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-02"
 ementa: "Divulga nome de pessoa(s) com interesse em assumir a condição de controlador(es) de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de autorização para funcionamento de 22 de março de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.220
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13337"
+id: "bcb:comunicado:13337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13337"
 titulo: "COMUNICADO N. 013337"
-data_publicacao: "2005-05-13"
+data: "2005-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na J.A. Invest S/A - Crédito, Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-13"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na J.A. Invest S/A - Crédito, Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013337
 

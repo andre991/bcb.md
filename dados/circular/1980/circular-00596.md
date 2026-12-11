@@ -1,15 +1,20 @@
 ---
-id: "circular-596"
+id: "bcb:circular:596"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "596"
 titulo: "Circular Nº 596"
-data_publicacao: "1980-12-30"
+data: "1980-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "PLANOS ESTADUAIS DE APLICACOES DE CREDITO RURAL - PESAC - EXTINCAO CRIACAO DO PROGRAMA DE APLICACOES SELETIVAS (PROASE)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=596"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-30"
 ementa: "PLANOS ESTADUAIS DE APLICACOES DE CREDITO RURAL - PESAC - EXTINCAO CRIACAO DO PROGRAMA DE APLICACOES SELETIVAS (PROASE)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=596"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 596
 

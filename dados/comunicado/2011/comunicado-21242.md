@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21242"
+id: "bcb:comunicado:21242"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21242"
 titulo: "COMUNICADO N. 021242"
-data_publicacao: "2011-07-07"
+data: "2011-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Mercedes-Benz Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21242"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-07"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Mercedes-Benz Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21242"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021242
 

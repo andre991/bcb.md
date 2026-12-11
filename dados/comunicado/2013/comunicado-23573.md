@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23573"
+id: "bcb:comunicado:23573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23573"
 titulo: "Comunicado Nº 23.573"
-data_publicacao: "2013-03-08"
+data: "2013-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Meio Oeste Catarinense - Sicoob Credimoc SC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-08"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados do Meio Oeste Catarinense - Sicoob Credimoc SC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.573
 

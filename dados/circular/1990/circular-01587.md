@@ -1,15 +1,20 @@
 ---
-id: "circular-1587"
+id: "bcb:circular:1587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1587"
 titulo: "Circular Nº 1.587"
-data_publicacao: "1990-03-02"
+data: "1990-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA NORMAS RELACIONADAS COM O IMPEDIMENTO DE PESSOAS PARA REALIZAR PERÍCIAS DO PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-02"
 ementa: "DIVULGA NORMAS RELACIONADAS COM O IMPEDIMENTO DE PESSOAS PARA REALIZAR PERÍCIAS DO PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.587
 

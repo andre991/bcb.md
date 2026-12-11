@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-438"
+id: "bcb:instrucao-normativa-bcb:438"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "438"
 titulo: "Instrução Normativa BCB N° 438"
-data_publicacao: "2023-12-14"
+data: "2023-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 236, de 17 de fevereiro de 2022, que altera e consolida os procedimentos para a remessa de demonstrações financeiras individuais e consolidadas, anuais, semestrais e intermediárias, para fins de divulgação na Central de Demonstrações Financeiras do Sistema Financeiro Nacional (CDSFN), de que trata a Resolução BCB nº 2, de 12 de agosto de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=438"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-14"
 ementa: "Altera a Instrução Normativa BCB nº 236, de 17 de fevereiro de 2022, que altera e consolida os procedimentos para a remessa de demonstrações financeiras individuais e consolidadas, anuais, semestrais e intermediárias, para fins de divulgação na Central de Demonstrações Financeiras do Sistema Financeiro Nacional (CDSFN), de que trata a Resolução BCB nº 2, de 12 de agosto de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=438"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 438
 

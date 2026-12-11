@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14773"
+id: "bcb:comunicado:14773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14773"
 titulo: "COMUNICADO N. 014773"
-data_publicacao: "2006-08-14"
+data: "2006-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco BNP Paribas Brasil S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco BNP Paribas Brasil S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014773
 

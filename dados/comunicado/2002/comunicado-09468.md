@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9468"
+id: "bcb:comunicado:9468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9468"
 titulo: "COMUNICADO N. 009468"
-data_publicacao: "2002-05-03"
+data: "2002-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administracao em administradora de consorcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-03"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administracao em administradora de consorcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009468
 

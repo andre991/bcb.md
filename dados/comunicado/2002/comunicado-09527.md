@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9527"
+id: "bcb:comunicado:9527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9527"
 titulo: "COMUNICADO N. 009527"
-data_publicacao: "2002-05-17"
+data: "2002-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na IBM Brasil Leasing Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-17"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na IBM Brasil Leasing Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009527
 

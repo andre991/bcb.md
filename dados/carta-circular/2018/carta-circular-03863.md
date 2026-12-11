@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3863"
+id: "bcb:carta-circular:3863"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3863"
 titulo: "Carta Circular N° 3.863"
-data_publicacao: "2018-01-29"
+data: "2018-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Carta Circular nº 2.829, de 23 de dezembro de 1998, que trata dos procedimentos a serem observados na instrução de processo de prorrogação de prazo para alienação de imóveis não destinados a uso próprio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3863"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-29"
 ementa: "Revoga a Carta Circular nº 2.829, de 23 de dezembro de 1998, que trata dos procedimentos a serem observados na instrução de processo de prorrogação de prazo para alienação de imóveis não destinados a uso próprio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3863"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.863
 

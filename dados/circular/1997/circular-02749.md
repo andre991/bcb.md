@@ -1,15 +1,20 @@
 ---
-id: "circular-2749"
+id: "bcb:circular:2749"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2749"
 titulo: "Circular Nº 2.749"
-data_publicacao: "1997-04-03"
+data: "1997-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento que rege o pagamento das importações brasileiras a prazo de até 360 dias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2749"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-03"
 ementa: "Altera o regulamento que rege o pagamento das importações brasileiras a prazo de até 360 dias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2749"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.749
 

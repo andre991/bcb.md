@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27516"
+id: "bcb:comunicado:27516"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27516"
 titulo: "Comunicado Nº 27.516"
-data_publicacao: "2015-03-24"
+data: "2015-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cetelem S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27516"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-24"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Cetelem S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27516"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.516
 

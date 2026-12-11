@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4275"
+id: "bcb:resolucao:4275"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4275"
 titulo: "Resolução Nº 4.275"
-data_publicacao: "2013-10-31"
+data: "2013-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.792, de 24 de setembro de 2009, que dispõe sobre as diretrizes de aplicação dos recursos garantidores dos planos administrados pelas entidades fechadas de previdência complementar."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4275"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-31"
 ementa: "Altera a Resolução nº 3.792, de 24 de setembro de 2009, que dispõe sobre as diretrizes de aplicação dos recursos garantidores dos planos administrados pelas entidades fechadas de previdência complementar."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4275"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.275
 

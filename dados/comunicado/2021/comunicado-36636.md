@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36636"
+id: "bcb:comunicado:36636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36636"
 titulo: "Comunicado N° 36.636"
-data_publicacao: "2021-01-14"
+data: "2021-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização no arquivo Definições detalhadas das mensagens do Catálogo de Mensagens do SPI, na versão 5.01 do Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-14"
 ementa: "Comunica atualização no arquivo Definições detalhadas das mensagens do Catálogo de Mensagens do SPI, na versão 5.01 do Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.636
 

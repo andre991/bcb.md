@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14686"
+id: "bcb:comunicado:14686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14686"
 titulo: "COMUNICADO N. 014686"
-data_publicacao: "2006-07-14"
+data: "2006-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração da relação de mensagens associadas às grades de horários do Sistema de Pagamentos Brasileiro - SPB."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-07-14"
 ementa: "Comunica alteração da relação de mensagens associadas às grades de horários do Sistema de Pagamentos Brasileiro - SPB."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014686
 

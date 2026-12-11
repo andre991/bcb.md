@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13964"
+id: "bcb:comunicado:13964"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13964"
 titulo: "COMUNICADO N. 013964"
-data_publicacao: "2005-12-14"
+data: "2005-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera horários e procedimentos previstos nos Comunicados 13.956, 13.957 e 13.958, todos de 13 de dezembro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13964"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-14"
 ementa: "Altera horários e procedimentos previstos nos Comunicados 13.956, 13.957 e 13.958, todos de 13 de dezembro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13964"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013964
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12730"
+id: "bcb:comunicado:12730"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12730"
 titulo: "COMUNICADO N. 012730"
-data_publicacao: "2004-12-07"
+data: "2004-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga correspondência do Banco de la Nación Argentina sobre emissão de cartas de fiança e certificados de depósito a prazo fixo falsos em nome daquela instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12730"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-07"
 ementa: "Divulga correspondência do Banco de la Nación Argentina sobre emissão de cartas de fiança e certificados de depósito a prazo fixo falsos em nome daquela instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12730"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012730
 

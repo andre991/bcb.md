@@ -1,15 +1,20 @@
 ---
-id: "circular-2050"
+id: "bcb:circular:2050"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2050"
 titulo: "Circular Nº 2.050"
-data_publicacao: "1991-10-03"
+data: "1991-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS PARA EFEITO DA CORREÇÃO MONETÁRIA PATRIMONIAL DE QUE TRATA O ART. 1º DA LEI Nº 8.200, DE 28.06.91, BEM COMO PARA ENTREGA DAS DEMONSTRAÇÕES FINANCEIRAS DE DATA-BASE 31.08.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2050"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-03"
 ementa: "ESTABELECE PROCEDIMENTOS PARA EFEITO DA CORREÇÃO MONETÁRIA PATRIMONIAL DE QUE TRATA O ART. 1º DA LEI Nº 8.200, DE 28.06.91, BEM COMO PARA ENTREGA DAS DEMONSTRAÇÕES FINANCEIRAS DE DATA-BASE 31.08.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2050"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.050
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3973"
+id: "bcb:comunicado:3973"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3973"
 titulo: "COMUNICADO N. 003973"
-data_publicacao: "1994-06-16"
+data: "1994-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Concede novo prazo para prestacao de infor- macoes a respeito de coberturas do PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA, pen- dentes de pagamento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3973"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-16"
 ementa: "Concede novo prazo para prestacao de infor- macoes a respeito de coberturas do PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA, pen- dentes de pagamento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3973"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003973
 

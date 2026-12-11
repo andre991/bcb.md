@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41868"
+id: "bcb:comunicado:41868"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41868"
 titulo: "Comunicado N° 41.868"
-data_publicacao: "2024-07-16"
+data: "2024-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 13 de dezembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41868"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-16"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Sociedade de Crédito Direto, conforme consta do pedido de autorização para funcionamento de 13 de dezembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41868"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.868
 

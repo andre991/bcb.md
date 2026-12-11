@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18242"
+id: "bcb:comunicado:18242"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18242"
 titulo: "COMUNICADO N. 018242"
-data_publicacao: "2009-03-27"
+data: "2009-03-27"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18242"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-27"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18242"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018242
 

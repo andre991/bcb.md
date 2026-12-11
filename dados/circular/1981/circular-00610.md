@@ -1,15 +1,20 @@
 ---
-id: "circular-610"
+id: "bcb:circular:610"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "610"
 titulo: "Circular Nº 610"
-data_publicacao: "1981-02-23"
+data: "1981-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica inclusão de municípios entre os amparados pelas medidas especiais divulgadas pela Circular nº 536/1980."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=610"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-02-23"
 ementa: "Comunica inclusão de municípios entre os amparados pelas medidas especiais divulgadas pela Circular nº 536/1980."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=610"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 610
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-285"
+id: "bcb:resolucao:285"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "285"
 titulo: "Resolução Nº 285"
-data_publicacao: "1974-05-03"
+data: "1974-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "INTERVENCAO EM INSTITUICOES FINANCEIRAS BANCARIAS - O CONSELHO DECIDIU BAIXAR RESOLUCAO DEFININDO A FORMA PELA QUAL SE EXERCERIAM OS DIREITOS DOS DEPOSITOANTES DE INSTITUICAO FINANCEIRA BANCARIA SUBMETIDA A INTERVENCAO, NOS TERMOS DO ARTIGO SEGUNDO DA LEI 6024, DE 13/03/74."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=285"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-05-03"
 ementa: "INTERVENCAO EM INSTITUICOES FINANCEIRAS BANCARIAS - O CONSELHO DECIDIU BAIXAR RESOLUCAO DEFININDO A FORMA PELA QUAL SE EXERCERIAM OS DIREITOS DOS DEPOSITOANTES DE INSTITUICAO FINANCEIRA BANCARIA SUBMETIDA A INTERVENCAO, NOS TERMOS DO ARTIGO SEGUNDO DA LEI 6024, DE 13/03/74."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=285"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 285
 

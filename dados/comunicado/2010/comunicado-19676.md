@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19676"
+id: "bcb:comunicado:19676"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19676"
 titulo: "COMUNICADO N. 019676"
-data_publicacao: "2010-05-05"
+data: "2010-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de ex-administradores da BETA CORRETORA DE CÂMBIO E VALORES MOBILIÁ- RIOS S.A. (CNPJ 33.837.568/0001-10)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19676"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-05"
 ementa: "Comunica às instituições financeiras e bolsas de valores determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de ex-administradores da BETA CORRETORA DE CÂMBIO E VALORES MOBILIÁ- RIOS S.A. (CNPJ 33.837.568/0001-10)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19676"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019676
 

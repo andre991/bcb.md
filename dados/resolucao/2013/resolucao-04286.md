@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4286"
+id: "bcb:resolucao:4286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4286"
 titulo: "Resolução Nº 4.286"
-data_publicacao: "2013-11-22"
+data: "2013-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas gerais do crédito rural e programas amparados por recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), de que trata o Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-22"
 ementa: "Ajusta normas gerais do crédito rural e programas amparados por recursos do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), de que trata o Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.286
 

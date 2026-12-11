@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30530"
+id: "bcb:comunicado:30530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30530"
 titulo: "Comunicado N° 30.530"
-data_publicacao: "2017-03-20"
+data: "2017-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-20"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.530
 

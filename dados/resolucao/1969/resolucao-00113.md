@@ -1,15 +1,20 @@
 ---
-id: "resolucao-113"
+id: "bcb:resolucao:113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "113"
 titulo: "Resolução Nº 113"
-data_publicacao: "1969-04-28"
+data: "1969-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "APLICACAO DAS RESERVAS TECNICAS CONSTITUIDAS PELAS SOCIEDADES SEGURADORAS - REVOGACAO DAS RESOLUCOES 92, DE 26/06/68 E 110, DE 13/02/69."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-04-28"
 ementa: "APLICACAO DAS RESERVAS TECNICAS CONSTITUIDAS PELAS SOCIEDADES SEGURADORAS - REVOGACAO DAS RESOLUCOES 92, DE 26/06/68 E 110, DE 13/02/69."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 113
 

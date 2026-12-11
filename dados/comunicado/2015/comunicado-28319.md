@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28319"
+id: "bcb:comunicado:28319"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28319"
 titulo: "Comunicado Nº 28.319"
-data_publicacao: "2015-08-19"
+data: "2015-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa e Economia e Crédito Mútuo de Livre Admissão de Araraquara e Região - Sicoob Iesacred."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28319"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa e Economia e Crédito Mútuo de Livre Admissão de Araraquara e Região - Sicoob Iesacred."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28319"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.319
 

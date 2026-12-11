@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25662"
+id: "bcb:comunicado:25662"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25662"
 titulo: "Comunicado Nº 25.662"
-data_publicacao: "2014-04-16"
+data: "2014-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados do Planalto Gaúcho - Sicredi Planalto Gaúcho"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25662"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Associados do Planalto Gaúcho - Sicredi Planalto Gaúcho"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25662"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.662
 

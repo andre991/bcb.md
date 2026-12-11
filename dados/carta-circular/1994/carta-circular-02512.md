@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2512"
+id: "bcb:carta-circular:2512"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2512"
 titulo: "Carta Circular Nº 2.512"
-data_publicacao: "1994-12-01"
+data: "1994-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a epoca em que deve ser contratada a operacao de cambio correspondente a importacoes amparadas em cartas de credito a vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2512"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-01"
 ementa: "Esclarece a epoca em que deve ser contratada a operacao de cambio correspondente a importacoes amparadas em cartas de credito a vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2512"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.512
 

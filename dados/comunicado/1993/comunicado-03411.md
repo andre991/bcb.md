@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3411"
+id: "bcb:comunicado:3411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3411"
 titulo: "COMUNICADO N. 003411"
-data_publicacao: "1993-07-16"
+data: "1993-07-16"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-16"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003411
 

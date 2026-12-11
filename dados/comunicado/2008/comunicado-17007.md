@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17007"
+id: "bcb:comunicado:17007"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17007"
 titulo: "COMUNICADO N. 017007"
-data_publicacao: "2008-06-12"
+data: "2008-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Didier Levy Associados Corretora De Câmbio S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17007"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-06-12"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Didier Levy Associados Corretora De Câmbio S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17007"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017007
 

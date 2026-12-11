@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24281"
+id: "bcb:comunicado:24281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24281"
 titulo: "Comunicado Nº 24.281"
-data_publicacao: "2013-08-02"
+data: "2013-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-08-02"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.281
 

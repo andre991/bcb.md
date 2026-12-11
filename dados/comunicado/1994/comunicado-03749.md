@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3749"
+id: "bcb:comunicado:3749"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3749"
 titulo: "COMUNICADO N. 003749"
-data_publicacao: "1994-03-03"
+data: "1994-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AO DIA 1. DE MARCO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3749"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-03"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AO DIA 1. DE MARCO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3749"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003749
 

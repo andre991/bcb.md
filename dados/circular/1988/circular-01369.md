@@ -1,15 +1,20 @@
 ---
-id: "circular-1369"
+id: "bcb:circular:1369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1369"
 titulo: "Circular Nº 1.369"
-data_publicacao: "1988-10-19"
+data: "1988-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICOES FINANCEIRAS - ANTECIPACAO DO FERIADO BANCARIO DO DIA 02/11/88 PARA O DIA 31/10/88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-10-19"
 ementa: "INSTITUICOES FINANCEIRAS - ANTECIPACAO DO FERIADO BANCARIO DO DIA 02/11/88 PARA O DIA 31/10/88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.369
 

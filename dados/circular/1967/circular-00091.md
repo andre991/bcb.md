@@ -1,15 +1,20 @@
 ---
-id: "circular-91"
+id: "bcb:circular:91"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "91"
 titulo: "Circular Nº 91"
-data_publicacao: "1967-06-13"
+data: "1967-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "CONVENIO PARA PRESTACAO DE SERVICOS PARA ARRECADACAO E PAGAMENTO ENTRE O INSTITUTO NACIONAL DE PREVIDENCIA SOCIAL (INPS) E A REDE BANCARIA - REGULAMENTACAO - CANCELAMENTO DA CIRCULAR 10, DE 02/09/65."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=91"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-06-13"
 ementa: "CONVENIO PARA PRESTACAO DE SERVICOS PARA ARRECADACAO E PAGAMENTO ENTRE O INSTITUTO NACIONAL DE PREVIDENCIA SOCIAL (INPS) E A REDE BANCARIA - REGULAMENTACAO - CANCELAMENTO DA CIRCULAR 10, DE 02/09/65."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=91"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 91
 

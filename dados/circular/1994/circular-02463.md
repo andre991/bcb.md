@@ -1,15 +1,20 @@
 ---
-id: "circular-2463"
+id: "bcb:circular:2463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2463"
 titulo: "Circular Nº 2.463"
-data_publicacao: "1994-08-12"
+data: "1994-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre operações ativas e passivas realizadas no mercado financeiro com cláusula de reajuste por índice de preços, bem como sobre formas de remuneração e prazos mínimos de depósitos interfinanceiros, e altera o prazo de resgate de Títulos de Desenvolvimento Econômico - TDE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-12"
 ementa: "Dispõe sobre operações ativas e passivas realizadas no mercado financeiro com cláusula de reajuste por índice de preços, bem como sobre formas de remuneração e prazos mínimos de depósitos interfinanceiros, e altera o prazo de resgate de Títulos de Desenvolvimento Econômico - TDE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.463
 

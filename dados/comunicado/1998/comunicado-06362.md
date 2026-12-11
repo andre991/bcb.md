@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6362"
+id: "bcb:comunicado:6362"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6362"
 titulo: "COMUNICADO N. 006362"
-data_publicacao: "1998-09-08"
+data: "1998-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica disponibilidade de nova versao da transacao PPED500 do Sistema de In- formacoes Banco Central (SISBACEN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6362"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-08"
 ementa: "Comunica disponibilidade de nova versao da transacao PPED500 do Sistema de In- formacoes Banco Central (SISBACEN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6362"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006362
 

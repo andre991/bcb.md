@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25661"
+id: "bcb:comunicado:25661"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25661"
 titulo: "Comunicado Nº 25.661"
-data_publicacao: "2014-04-16"
+data: "2014-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito Mútuo dos empresários de Rio Claro - Sicoob Crediacirc"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25661"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito Mútuo dos empresários de Rio Claro - Sicoob Crediacirc"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25661"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.661
 

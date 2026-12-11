@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41289"
+id: "bcb:comunicado:41289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41289"
 titulo: "Comunicado N° 41.289"
-data_publicacao: "2024-02-27"
+data: "2024-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 24, 25 e 26 de fevereiro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-02-27"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 24, 25 e 26 de fevereiro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.289
 

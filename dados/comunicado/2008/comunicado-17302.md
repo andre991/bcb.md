@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17302"
+id: "bcb:comunicado:17302"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17302"
 titulo: "COMUNICADO N. 017302"
-data_publicacao: "2008-08-20"
+data: "2008-08-20"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores, determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de ex-administra-dores do BFC Banco S.A. (CNPJ 25.635.129/0001-05)"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17302"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-20"
 ementa: "Transmite às instituições financeiras e bolsas de valores, determinação de autoridade judiciária referente ao levantamento da indisponibilidade de bens de ex-administra-dores do BFC Banco S.A. (CNPJ 25.635.129/0001-05)"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17302"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017302
 

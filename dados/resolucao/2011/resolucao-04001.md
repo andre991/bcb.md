@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4001"
+id: "bcb:resolucao:4001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4001"
 titulo: "Resolução Nº 4.001"
-data_publicacao: "2011-08-25"
+data: "2011-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera condições para contratação de operações de crédito de custeio, de investimento e de comercialização, e para renegociação das operações ao amparo da Resolução nº 3.992, de 14 de julho de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-25"
 ementa: "Altera condições para contratação de operações de crédito de custeio, de investimento e de comercialização, e para renegociação das operações ao amparo da Resolução nº 3.992, de 14 de julho de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.001
 

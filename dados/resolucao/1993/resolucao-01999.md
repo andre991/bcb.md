@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1999"
+id: "bcb:resolucao:1999"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1999"
 titulo: "Resolução Nº 1.999"
-data_publicacao: "1993-06-30"
+data: "1993-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE CRITÉRIOS DE TRANSFERÊNCIA PARA CRÉDITOS EM LIQUIDAÇÃO E APROPRIAÇÃO CONTÁBIL DE OPERAÇÕES COM O SETOR PÚBLICO E ATUALIZA O PARÂMETRO DOS CRÉDITOS DE PEQUENO VALOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1999"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-30"
 ementa: "ESTABELECE CRITÉRIOS DE TRANSFERÊNCIA PARA CRÉDITOS EM LIQUIDAÇÃO E APROPRIAÇÃO CONTÁBIL DE OPERAÇÕES COM O SETOR PÚBLICO E ATUALIZA O PARÂMETRO DOS CRÉDITOS DE PEQUENO VALOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1999"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.999
 

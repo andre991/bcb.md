@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4218"
+id: "bcb:comunicado:4218"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4218"
 titulo: "COMUNICADO N. 004218"
-data_publicacao: "1994-10-07"
+data: "1994-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 06 de outubro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4218"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-07"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 06 de outubro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4218"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004218
 

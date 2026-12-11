@@ -1,15 +1,20 @@
 ---
-id: "circular-3004"
+id: "bcb:circular:3004"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3004"
 titulo: "Circular Nº 3.004"
-data_publicacao: "2000-08-31"
+data: "2000-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a remessa de informações relativas aos fundos de investimento - capital estrangeiro, fundos de conversão capital estrangeiro, fundos de investimento em títulos e valores mobiliários, fundos mútuos de privatização FGTS e fundos mútuos de privatização - FGTS carteira livre."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3004"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-31"
 ementa: "Dispõe sobre a remessa de informações relativas aos fundos de investimento - capital estrangeiro, fundos de conversão capital estrangeiro, fundos de investimento em títulos e valores mobiliários, fundos mútuos de privatização FGTS e fundos mútuos de privatização - FGTS carteira livre."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3004"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.004
 

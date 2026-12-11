@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13607"
+id: "bcb:comunicado:13607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13607"
 titulo: "COMUNICADO N. 013607"
-data_publicacao: "2005-08-09"
+data: "2005-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-09"
 ementa: "Divulga oferta de venda, conjugada a compra, de Letras do Tesouro Nacio- nal (LTN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013607
 

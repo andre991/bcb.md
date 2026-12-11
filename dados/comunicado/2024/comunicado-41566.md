@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41566"
+id: "bcb:comunicado:41566"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41566"
 titulo: "Comunicado N° 41.566"
-data_publicacao: "2024-04-30"
+data: "2024-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito não rural realizadas com recursos dos Fundos Constitucionais de Financiamento do Norte (FNO), do Nordeste (FNE) e do Centro-Oeste (FCO) para o período de 1º de julho de 2024 a 31 de dezembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41566"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-30"
 ementa: "Divulga o Fator de Inflação Implícita (FII) aplicável às operações de crédito não rural realizadas com recursos dos Fundos Constitucionais de Financiamento do Norte (FNO), do Nordeste (FNE) e do Centro-Oeste (FCO) para o período de 1º de julho de 2024 a 31 de dezembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41566"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.566
 

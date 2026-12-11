@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3414"
+id: "bcb:carta-circular:3414"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3414"
 titulo: "Carta Circular Nº 3.414"
-data_publicacao: "2009-09-30"
+data: "2009-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da periodicidade de elaboração e publicação da Demonstração dos Fluxos de Caixa DFC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3414"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-30"
 ementa: "Esclarece acerca da periodicidade de elaboração e publicação da Demonstração dos Fluxos de Caixa DFC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3414"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.414
 

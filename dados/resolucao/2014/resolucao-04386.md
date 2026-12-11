@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4386"
+id: "bcb:resolucao:4386"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4386"
 titulo: "Resolução Nº 4.386"
-data_publicacao: "2014-12-18"
+data: "2014-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas de financiamento de comercialização e do Programa de Incentivo à Inovação Tecnológica na Produção Agropecuária (Inovagro)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4386"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-18"
 ementa: "Ajusta as normas de financiamento de comercialização e do Programa de Incentivo à Inovação Tecnológica na Produção Agropecuária (Inovagro)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4386"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.386
 

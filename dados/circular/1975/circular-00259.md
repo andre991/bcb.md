@@ -1,15 +1,20 @@
 ---
-id: "circular-259"
+id: "bcb:circular:259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "259"
 titulo: "Circular Nº 259"
-data_publicacao: "1975-06-19"
+data: "1975-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o regulamento do Programa de Desenvolvimento dos Cerrados (Polocentro)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-06-19"
 ementa: "Aprova o regulamento do Programa de Desenvolvimento dos Cerrados (Polocentro)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 259
 

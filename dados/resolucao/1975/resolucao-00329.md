@@ -1,15 +1,20 @@
 ---
-id: "resolucao-329"
+id: "bcb:resolucao:329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "329"
 titulo: "Resolução Nº 329"
-data_publicacao: "1975-07-16"
+data: "1975-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece linha especial de redesconto destinada a oferecer suporte financeiro aos bancos comerciais autorizados a operar em cambio, para o financiamento de empresas comerciais exportadoras nacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-07-16"
 ementa: "Estabelece linha especial de redesconto destinada a oferecer suporte financeiro aos bancos comerciais autorizados a operar em cambio, para o financiamento de empresas comerciais exportadoras nacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 329
 

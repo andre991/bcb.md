@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2397"
+id: "bcb:carta-circular:2397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2397"
 titulo: "Carta Circular Nº 2.397"
-data_publicacao: "1993-08-17"
+data: "1993-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Cria codigo para registro de taxas de juros das obrigacoes registradas no Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-17"
 ementa: "Cria codigo para registro de taxas de juros das obrigacoes registradas no Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.397
 

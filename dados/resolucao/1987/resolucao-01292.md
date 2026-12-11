@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1292"
+id: "bcb:resolucao:1292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1292"
 titulo: "Resolução Nº 1.292"
-data_publicacao: "1987-03-24"
+data: "1987-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO A ZERO DA ALIQUOTA, DE QUE TRATAM O DECRETO-LEI 1783, DE 18/04/80, E A RESOLUCAO 816, DE 06/04/83, INCIDENTES NA LIQUIDACAO DE OPERACOES DE PAGAMENTO DE IMPORTACOES DE 660 TONELADAS DE SORO DE LEITE DISMINERALIZADO EM PO CLASSIFICADO NO CODIGO 04-02-02-99 DA NOMENCLATURA BRASILEIRA (NBM)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-24"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - REDUCAO A ZERO DA ALIQUOTA, DE QUE TRATAM O DECRETO-LEI 1783, DE 18/04/80, E A RESOLUCAO 816, DE 06/04/83, INCIDENTES NA LIQUIDACAO DE OPERACOES DE PAGAMENTO DE IMPORTACOES DE 660 TONELADAS DE SORO DE LEITE DISMINERALIZADO EM PO CLASSIFICADO NO CODIGO 04-02-02-99 DA NOMENCLATURA BRASILEIRA (NBM)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.292
 

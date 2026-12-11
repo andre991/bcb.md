@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-234"
+id: "bcb:instrucao-normativa-bcb:234"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "234"
 titulo: "Instrução Normativa BCB N° 234"
-data_publicacao: "2022-02-15"
+data: "2022-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos operacionais a serem observados no redesconto do Banco Central do Brasil no âmbito do Sistema de Transferências de Reservas (STR) e no âmbito do Sistema de Pagamentos Instantâneos (SPI), de que trata o Regulamento anexo à Resolução BCB nº 175, de 15 de dezembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=234"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-02-15"
 ementa: "Divulga procedimentos operacionais a serem observados no redesconto do Banco Central do Brasil no âmbito do Sistema de Transferências de Reservas (STR) e no âmbito do Sistema de Pagamentos Instantâneos (SPI), de que trata o Regulamento anexo à Resolução BCB nº 175, de 15 de dezembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=234"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 234
 

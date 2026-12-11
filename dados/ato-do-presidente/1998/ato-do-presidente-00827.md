@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-827"
+id: "bcb:ato-do-presidente:827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "827"
 titulo: "ATO-PRESI N. 000827"
-data_publicacao: "1998-08-25"
+data: "1998-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar EVALDO DIAS BARBOSA das funcoes de liquidante da HOT DISTRIBUI-DORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 27.683.465/0001-40), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-25"
 ementa: "I - dispensar EVALDO DIAS BARBOSA das funcoes de liquidante da HOT DISTRIBUI-DORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 27.683.465/0001-40), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000827
 

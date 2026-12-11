@@ -1,15 +1,20 @@
 ---
-id: "circular-3549"
+id: "bcb:circular:3549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3549"
 titulo: "Circular Nº 3.549"
-data_publicacao: "2011-07-18"
+data: "2011-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.512, de 25 de novembro de 2010, e a Circular nº 3.360, de 12 de setembro de 2007, para dispor sobre assuntos relativos a contratos de cartão de crédito que prevejam pagamento das faturas por meio de consignação em folha."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-18"
 ementa: "Altera a Circular nº 3.512, de 25 de novembro de 2010, e a Circular nº 3.360, de 12 de setembro de 2007, para dispor sobre assuntos relativos a contratos de cartão de crédito que prevejam pagamento das faturas por meio de consignação em folha."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.549
 

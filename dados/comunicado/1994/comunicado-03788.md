@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3788"
+id: "bcb:comunicado:3788"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3788"
 titulo: "COMUNICADO N. 003788"
-data_publicacao: "1994-03-23"
+data: "1994-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Lancamento em circulacao da cedula de cinquenta mil cruzeiros reais"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3788"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-23"
 ementa: "Lancamento em circulacao da cedula de cinquenta mil cruzeiros reais"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3788"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003788
 

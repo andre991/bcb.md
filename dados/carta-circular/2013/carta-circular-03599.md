@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3599"
+id: "bcb:carta-circular:3599"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3599"
 titulo: "Carta Circular Nº 3.599"
-data_publicacao: "2013-05-28"
+data: "2013-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para o registro de operações de crédito contratadas ao amparo do §4º do art. 9º, da Resolução nº 2.827, de 30 de março de 2001, incluído pela Resolução nº 3.835, de 28 de janeiro de 2010, e alterado pela Resolução nº 3.894, de 29 de julho de 2010, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3599"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-28"
 ementa: "Divulga instruções para o registro de operações de crédito contratadas ao amparo do §4º do art. 9º, da Resolução nº 2.827, de 30 de março de 2001, incluído pela Resolução nº 3.835, de 28 de janeiro de 2010, e alterado pela Resolução nº 3.894, de 29 de julho de 2010, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3599"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.599
 

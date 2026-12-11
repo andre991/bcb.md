@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2875"
+id: "bcb:resolucao:2875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2875"
 titulo: "Resolução Nº 2.875"
-data_publicacao: "2001-07-26"
+data: "2001-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os dias úteis para fins de operações praticadas no mercado financeiro e sobre o atendimento ao público nas dependências de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-26"
 ementa: "Dispõe sobre os dias úteis para fins de operações praticadas no mercado financeiro e sobre o atendimento ao público nas dependências de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.875
 

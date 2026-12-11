@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2815"
+id: "bcb:resolucao:2815"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2815"
 titulo: "Resolução Nº 2.815"
-data_publicacao: "2001-01-24"
+data: "2001-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 2º da Resolução nº 2.099, de 1994, que dispõe sobre a observância dos padrões de capital e/ou patrimônio líquido de que tratam os Anexos II e IV à referida Resolução e revoga o art. 17 do Regulamento Anexo III, permitindo às instituições financeiras sob controle direto ou indireto de capital estrangeiro a abertura de agências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2815"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-24"
 ementa: "Altera o art. 2º da Resolução nº 2.099, de 1994, que dispõe sobre a observância dos padrões de capital e/ou patrimônio líquido de que tratam os Anexos II e IV à referida Resolução e revoga o art. 17 do Regulamento Anexo III, permitindo às instituições financeiras sob controle direto ou indireto de capital estrangeiro a abertura de agências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2815"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.815
 

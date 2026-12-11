@@ -1,15 +1,20 @@
 ---
-id: "circular-1890"
+id: "bcb:circular:1890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1890"
 titulo: "Circular Nº 1.890"
-data_publicacao: "1991-02-02"
+data: "1991-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "VEDA A REALIZAÇÃO DE OPERAÇÕES COMPROMISSADAS COM PESSOAS FÍSICAS E PESSOAS JURÍDICAS NÃO FINANCEIRAS E TENDO POR OBJETO TÍTULOS DE EMISSÃO DE ENTIDADES OU EMPRESAS NÃO FINANCEIRAS LIGADAS, A PARTIR DE 01.03.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-02"
 ementa: "VEDA A REALIZAÇÃO DE OPERAÇÕES COMPROMISSADAS COM PESSOAS FÍSICAS E PESSOAS JURÍDICAS NÃO FINANCEIRAS E TENDO POR OBJETO TÍTULOS DE EMISSÃO DE ENTIDADES OU EMPRESAS NÃO FINANCEIRAS LIGADAS, A PARTIR DE 01.03.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.890
 

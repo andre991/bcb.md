@@ -1,15 +1,20 @@
 ---
-id: "circular-4008"
+id: "bcb:circular:4008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4008"
 titulo: "Circular N° 4.008"
-data_publicacao: "2020-04-28"
+data: "2020-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece normas especiais sobre a disponibilização ao cliente de cheque devolvido, enquanto perdurar a situação de risco à saúde pública decorrente do novo Coronavírus (Covid-19)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-28"
 ementa: "Estabelece normas especiais sobre a disponibilização ao cliente de cheque devolvido, enquanto perdurar a situação de risco à saúde pública decorrente do novo Coronavírus (Covid-19)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.008
 

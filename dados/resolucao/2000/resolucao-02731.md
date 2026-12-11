@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2731"
+id: "bcb:resolucao:2731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2731"
 titulo: "Resolução Nº 2.731"
-data_publicacao: "2000-06-14"
+data: "2000-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de crédito no âmbito do Programa de Revitalização de Cooperativas de Produção Agropecuária (RECOOP), de que tratam a Medida Provisória nº 1.961-23, de 2000, e o Decreto nº 3.469, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-14"
 ementa: "Dispõe sobre concessão de crédito no âmbito do Programa de Revitalização de Cooperativas de Produção Agropecuária (RECOOP), de que tratam a Medida Provisória nº 1.961-23, de 2000, e o Decreto nº 3.469, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.731
 

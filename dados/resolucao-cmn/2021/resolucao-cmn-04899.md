@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4899"
+id: "bcb:resolucao-cmn:4899"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4899"
 titulo: "Resolução CMN N° 4.899"
-data_publicacao: "2021-03-25"
+data: "2021-03-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Consolida as disposições relativas aos encargos financeiros e aos limites de crédito no Capítulo 7 (Encargos Financeiros e Limites de Crédito) do Manual de Crédito Rural (MCR), em conformidade com o disposto no art. 5º do Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4899"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-25"
 ementa: "Consolida as disposições relativas aos encargos financeiros e aos limites de crédito no Capítulo 7 (Encargos Financeiros e Limites de Crédito) do Manual de Crédito Rural (MCR), em conformidade com o disposto no art. 5º do Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4899"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.899
 

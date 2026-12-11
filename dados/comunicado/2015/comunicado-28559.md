@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28559"
+id: "bcb:comunicado:28559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28559"
 titulo: "Comunicado N° 28.559"
-data_publicacao: "2015-10-01"
+data: "2015-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Fator S.A. e da Fator S.A. Corretora de Valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-01"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Fator S.A. e da Fator S.A. Corretora de Valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.559
 

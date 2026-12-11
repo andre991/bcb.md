@@ -1,15 +1,20 @@
 ---
-id: "circular-3205"
+id: "bcb:circular:3205"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3205"
 titulo: "Circular Nº 3.205"
-data_publicacao: "2003-09-18"
+data: "2003-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os prazos de liquidação de operações de câmbio de natureza financeira em que o cliente seja a Secretaria do Tesouro Nacional."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3205"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-18"
 ementa: "Altera os prazos de liquidação de operações de câmbio de natureza financeira em que o cliente seja a Secretaria do Tesouro Nacional."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3205"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.205
 

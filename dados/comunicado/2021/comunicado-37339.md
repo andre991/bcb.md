@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37339"
+id: "bcb:comunicado:37339"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37339"
 titulo: "Comunicado N° 37.339"
-data_publicacao: "2021-06-30"
+data: "2021-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em julho de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37339"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-30"
 ementa: "Divulga o percentual e o limite máximo de taxa de juros para os contratos firmados a taxas prefixadas no âmbito do Sistema Financeiro da Habitação (SFH) com vigência em julho de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37339"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.339
 

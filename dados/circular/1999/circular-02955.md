@@ -1,15 +1,20 @@
 ---
-id: "circular-2955"
+id: "bcb:circular:2955"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2955"
 titulo: "Circular Nº 2.955"
-data_publicacao: "1999-12-15"
+data: "1999-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento sobre o Convênio de Pagamentos e Créditos Recíprocos - CCR, exigindo recolhimento ao Banco Central do Brasil na situação que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2955"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-12-15"
 ementa: "Altera o Regulamento sobre o Convênio de Pagamentos e Créditos Recíprocos - CCR, exigindo recolhimento ao Banco Central do Brasil na situação que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2955"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.955
 

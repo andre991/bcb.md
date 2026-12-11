@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25837"
+id: "bcb:comunicado:25837"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25837"
 titulo: "Comunicado Nº 25.837"
-data_publicacao: "2014-05-13"
+data: "2014-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a disponibilização de testes em ambiente de homologação do sistema de Extrato do Registro de Informações no Banco Central do Brasil (Sistema Registrato)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25837"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-05-13"
 ementa: "Divulga a disponibilização de testes em ambiente de homologação do sistema de Extrato do Registro de Informações no Banco Central do Brasil (Sistema Registrato)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25837"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.837
 

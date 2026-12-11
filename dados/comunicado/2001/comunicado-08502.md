@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8502"
+id: "bcb:comunicado:8502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8502"
 titulo: "COMUNICADO N. 008502"
-data_publicacao: "2001-06-01"
+data: "2001-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica sobre o credenciamento para a realizacao de testes de sistemas, no ambi- to da implementação da Reestruturação do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-01"
 ementa: "Comunica sobre o credenciamento para a realizacao de testes de sistemas, no ambi- to da implementação da Reestruturação do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008502
 

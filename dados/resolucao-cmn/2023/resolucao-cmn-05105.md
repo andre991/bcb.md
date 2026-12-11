@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5105"
+id: "bcb:resolucao-cmn:5105"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5105"
 titulo: "Resolução CMN N° 5.105"
-data_publicacao: "2023-09-28"
+data: "2023-09-28"
 orgao: "Conselho Monetário Nacional"
+resumo: "Estabelece diretrizes mínimas para a disciplina das condições de constituição e de funcionamento, para a autorização para constituição e funcionamento e para a supervisão das atividades das sociedades corretoras de títulos e valores mobiliários, das sociedades corretoras de câmbio e das sociedades distribuidoras de títulos e valores mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5105"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-28"
 ementa: "Estabelece diretrizes mínimas para a disciplina das condições de constituição e de funcionamento, para a autorização para constituição e funcionamento e para a supervisão das atividades das sociedades corretoras de títulos e valores mobiliários, das sociedades corretoras de câmbio e das sociedades distribuidoras de títulos e valores mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5105"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.105
 

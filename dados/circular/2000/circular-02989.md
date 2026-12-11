@@ -1,15 +1,20 @@
 ---
-id: "circular-2989"
+id: "bcb:circular:2989"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2989"
 titulo: "Circular Nº 2.989"
-data_publicacao: "2000-06-28"
+data: "2000-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas relativas ao cheque."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2989"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-28"
 ementa: "Altera normas relativas ao cheque."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2989"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.989
 

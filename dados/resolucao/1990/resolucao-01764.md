@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1764"
+id: "bcb:resolucao:1764"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1764"
 titulo: "Resolução Nº 1.764"
-data_publicacao: "1990-10-31"
+data: "1990-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Programa Federal de Desregulamentação - Decreto nº 99.179, de 15.03.90 - Autoriza a celebração de convênios para a prestação de serviços e relaciona as instituições financeiras que podem atuar como agentes fiduciários de empréstimos com garantia hipotecária, de que trata o Decreto-Lei nº 70, de 21.11.66."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1764"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-31"
 ementa: "Programa Federal de Desregulamentação - Decreto nº 99.179, de 15.03.90 - Autoriza a celebração de convênios para a prestação de serviços e relaciona as instituições financeiras que podem atuar como agentes fiduciários de empréstimos com garantia hipotecária, de que trata o Decreto-Lei nº 70, de 21.11.66."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1764"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.764
 

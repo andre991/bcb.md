@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32200"
+id: "bcb:comunicado:32200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32200"
 titulo: "Comunicado N° 32.200"
-data_publicacao: "2018-06-19"
+data: "2018-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 16, 17 e 18 de junho de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-19"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 16, 17 e 18 de junho de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.200
 

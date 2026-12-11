@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-109"
+id: "bcb:instrucao-normativa-bcb:109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "109"
 titulo: "Instrução Normativa BCB N° 109"
-data_publicacao: "2021-05-24"
+data: "2021-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o leiaute, as instruções de preenchimento e o esquema de validação XSD (XML Schema Definition) do Documento 5050 (DRO - Demonstrativo de Risco Operacional), de que trata a Instrução Normativa BCB nº 33, de 29 de outubro de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-24"
 ementa: "Altera o leiaute, as instruções de preenchimento e o esquema de validação XSD (XML Schema Definition) do Documento 5050 (DRO - Demonstrativo de Risco Operacional), de que trata a Instrução Normativa BCB nº 33, de 29 de outubro de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 109
 

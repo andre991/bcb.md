@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2484"
+id: "bcb:resolucao:2484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2484"
 titulo: "Resolução Nº 2.484"
-data_publicacao: "1998-04-30"
+data: "1998-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o regulamento do Programa Nacional de Aproveitamento de Várzeas Irrigáveis (PROVÁRZEAS)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-30"
 ementa: "Altera o regulamento do Programa Nacional de Aproveitamento de Várzeas Irrigáveis (PROVÁRZEAS)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.484
 

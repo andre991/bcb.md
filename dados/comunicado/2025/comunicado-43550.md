@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43550"
+id: "bcb:comunicado:43550"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43550"
 titulo: "Comunicado N° 43.550"
-data_publicacao: "2025-07-22"
+data: "2025-07-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43550"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-22"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43550"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.550
 

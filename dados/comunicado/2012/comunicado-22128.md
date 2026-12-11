@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22128"
+id: "bcb:comunicado:22128"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22128"
 titulo: "Comunicado Nº 22.128"
-data_publicacao: "2012-03-15"
+data: "2012-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da UNICRED CRATEÚS - Cooperativa de Crédito de Pequenos Empresários, Microempresários e Microempreendedores da Região de Crateús Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22128"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da UNICRED CRATEÚS - Cooperativa de Crédito de Pequenos Empresários, Microempresários e Microempreendedores da Região de Crateús Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22128"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.128
 

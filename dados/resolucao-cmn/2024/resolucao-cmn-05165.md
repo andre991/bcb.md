@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5165"
+id: "bcb:resolucao-cmn:5165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5165"
 titulo: "Resolução CMN N° 5.165"
-data_publicacao: "2024-08-22"
+data: "2024-08-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas na Seção 9 (Contratos de Opção de Compra e Venda como Instrumento de Política Agrícola) do Capítulo 4 (Finalidades e Instrumentos Especiais de Política Agrícola) do Manual de Crédito Rural – MCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-22"
 ementa: "Ajusta normas na Seção 9 (Contratos de Opção de Compra e Venda como Instrumento de Política Agrícola) do Capítulo 4 (Finalidades e Instrumentos Especiais de Política Agrícola) do Manual de Crédito Rural – MCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.165
 

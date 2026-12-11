@@ -1,15 +1,20 @@
 ---
-id: "resolucao-67"
+id: "bcb:resolucao:67"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "67"
 titulo: "Resolução Nº 67"
-data_publicacao: "1967-09-21"
+data: "1967-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTACAO DE CONSORCIOS DE BENS MOVEIS - NORMAS PARA A ABERTURA E MANUTENCAO DE CONTAS DE DEPOSITOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=67"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-09-21"
 ementa: "REGULAMENTACAO DE CONSORCIOS DE BENS MOVEIS - NORMAS PARA A ABERTURA E MANUTENCAO DE CONTAS DE DEPOSITOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=67"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 67
 

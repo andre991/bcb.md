@@ -1,15 +1,20 @@
 ---
-id: "circular-2573"
+id: "bcb:circular:2573"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2573"
 titulo: "Circular Nº 2.573"
-data_publicacao: "1995-05-18"
+data: "1995-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera remuneração do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais e cédulas pignoratícias de debêntures."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2573"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-18"
 ementa: "Altera remuneração do recolhimento compulsório/encaixe obrigatório sobre depósitos a prazo, recursos de aceites cambiais e cédulas pignoratícias de debêntures."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2573"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.573
 

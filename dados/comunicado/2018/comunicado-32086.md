@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32086"
+id: "bcb:comunicado:32086"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32086"
 titulo: "Comunicado N° 32.086"
-data_publicacao: "2018-05-24"
+data: "2018-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da BR-Capital Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32086"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-24"
 ementa: "Divulga Declaração de Propósito de responsabilidade da BR-Capital Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32086"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.086
 

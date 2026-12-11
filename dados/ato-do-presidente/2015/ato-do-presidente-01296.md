@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1296"
+id: "bcb:ato-do-presidente:1296"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1296"
 titulo: "Ato do Presidente Nº 1.296"
-data_publicacao: "2015-08-13"
+data: "2015-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a Liquidação Extrajudicial do Banco BRJ S.A. (CNPJ 27.937.333/0001-06), com sede no Rio de Janeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1296"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-13"
 ementa: "Decreta a Liquidação Extrajudicial do Banco BRJ S.A. (CNPJ 27.937.333/0001-06), com sede no Rio de Janeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1296"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente Nº 1.296
 

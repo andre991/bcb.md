@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3281"
+id: "bcb:resolucao:3281"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3281"
 titulo: "Resolução Nº 3.281"
-data_publicacao: "2005-05-02"
+data: "2005-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Disciplina o disposto no art. 12 da Lei 11.110, de 25 de abril de 2005, que trata da concessão de cobertura, pelo \"Proagro Mais\", de cultivo de produto diverso do constante do instrumento de crédito e autoriza o Banco Central do Brasil a definir prazos e procedimentos para o Proagro, relativamente ao Programa de Aquisição de Alimentos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3281"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-02"
 ementa: "Disciplina o disposto no art. 12 da Lei 11.110, de 25 de abril de 2005, que trata da concessão de cobertura, pelo \"Proagro Mais\", de cultivo de produto diverso do constante do instrumento de crédito e autoriza o Banco Central do Brasil a definir prazos e procedimentos para o Proagro, relativamente ao Programa de Aquisição de Alimentos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3281"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.281
 

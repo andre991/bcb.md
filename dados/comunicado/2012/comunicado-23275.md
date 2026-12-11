@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23275"
+id: "bcb:comunicado:23275"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23275"
 titulo: "Comunicado Nº 23.275"
-data_publicacao: "2012-12-19"
+data: "2012-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados de Posse/GO e Região - Sicredi Integração"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23275"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados de Posse/GO e Região - Sicredi Integração"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23275"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.275
 

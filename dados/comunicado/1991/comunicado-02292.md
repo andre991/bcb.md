@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2292"
+id: "bcb:comunicado:2292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2292"
 titulo: "COMUNICADO N. 002292"
-data_publicacao: "1991-02-01"
+data: "1991-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA PROCEDIMENTOS A SEREM OBSERVA- DOS PARA ENTREGA DA MOEDA ESTRANGEIRA EM 1. DE FEVEREIRO DE 1991, DE OPERA- COES COM O BANCO CENTRAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-01"
 ementa: "COMUNICA PROCEDIMENTOS A SEREM OBSERVA- DOS PARA ENTREGA DA MOEDA ESTRANGEIRA EM 1. DE FEVEREIRO DE 1991, DE OPERA- COES COM O BANCO CENTRAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002292
 

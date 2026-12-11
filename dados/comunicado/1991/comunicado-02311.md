@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2311"
+id: "bcb:comunicado:2311"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2311"
 titulo: "COMUNICADO N. 002311"
-data_publicacao: "1991-02-08"
+data: "1991-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS SOBRE CHEQUES CUJA EMISSAO DEVE SER SOB A FORMA NOMI- NATIVA - LEI N. 8.021, DE 12.04.90, E MEDIDA PROVISORIA N. 294, DE 31.01.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2311"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-08"
 ementa: "PRESTA ESCLARECIMENTOS SOBRE CHEQUES CUJA EMISSAO DEVE SER SOB A FORMA NOMI- NATIVA - LEI N. 8.021, DE 12.04.90, E MEDIDA PROVISORIA N. 294, DE 31.01.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2311"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002311
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3149"
+id: "bcb:circular:3149"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3149"
 titulo: "Circular Nº 3.149"
-data_publicacao: "2002-09-11"
+data: "2002-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui o Banco Nacional de Desenvolvimento Econômico e Social - BNDES da Centralizadora da Compensação de Cheques e Outros Papéis - Compe."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3149"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-11"
 ementa: "Exclui o Banco Nacional de Desenvolvimento Econômico e Social - BNDES da Centralizadora da Compensação de Cheques e Outros Papéis - Compe."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3149"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.149
 

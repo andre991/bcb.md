@@ -1,15 +1,20 @@
 ---
-id: "circular-3033"
+id: "bcb:circular:3033"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3033"
 titulo: "Circular Nº 3.033"
-data_publicacao: "2001-05-11"
+data: "2001-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o prazo de entrega do documento Informações Financeiras Trimestrais - IFT."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3033"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-11"
 ementa: "Dispõe sobre o prazo de entrega do documento Informações Financeiras Trimestrais - IFT."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3033"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.033
 

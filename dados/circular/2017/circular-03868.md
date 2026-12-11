@@ -1,15 +1,20 @@
 ---
-id: "circular-3868"
+id: "bcb:circular:3868"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3868"
 titulo: "Circular N° 3.868"
-data_publicacao: "2017-12-19"
+data: "2017-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novo Regulamento do Comitê de Política Monetária (Copom)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3868"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-19"
 ementa: "Divulga novo Regulamento do Comitê de Política Monetária (Copom)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3868"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.868
 

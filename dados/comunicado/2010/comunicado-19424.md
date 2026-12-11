@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19424"
+id: "bcb:comunicado:19424"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19424"
 titulo: "COMUNICADO N. 019424"
-data_publicacao: "2010-03-09"
+data: "2010-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Sinosserra Financeira S.A. - Sociedade de Crédito, Financiamento e Investimento e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19424"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-03-09"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Sinosserra Financeira S.A. - Sociedade de Crédito, Financiamento e Investimento e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19424"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019424
 

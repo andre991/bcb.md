@@ -1,15 +1,20 @@
 ---
-id: "circular-2392"
+id: "bcb:circular:2392"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2392"
 titulo: "Circular Nº 2.392"
-data_publicacao: "1993-12-22"
+data: "1993-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre exigibilidade de aplicações em crédito rural (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2392"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-22"
 ementa: "Dispõe sobre exigibilidade de aplicações em crédito rural (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2392"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.392
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38126"
+id: "bcb:comunicado:38126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38126"
 titulo: "Comunicado N° 38.126"
-data_publicacao: "2021-12-29"
+data: "2021-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica publicação de nova versão do Manual de Segurança do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-29"
 ementa: "Comunica publicação de nova versão do Manual de Segurança do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.126
 

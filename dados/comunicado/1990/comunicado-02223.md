@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2223"
+id: "bcb:comunicado:2223"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2223"
 titulo: "COMUNICADO N. 002223"
-data_publicacao: "1990-11-07"
+data: "1990-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS ACERCA DO RECO- LHIMENTO DO IMPOSTO DE RENDA NAS OPERA- COES DE CAMBIO REFERENTES A REMESSAS DE RENDIMENTOS PARA FORA DO PAIS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2223"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-07"
 ementa: "PRESTA ESCLARECIMENTOS ACERCA DO RECO- LHIMENTO DO IMPOSTO DE RENDA NAS OPERA- COES DE CAMBIO REFERENTES A REMESSAS DE RENDIMENTOS PARA FORA DO PAIS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2223"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002223
 

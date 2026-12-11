@@ -1,15 +1,20 @@
 ---
-id: "circular-64"
+id: "bcb:circular:64"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "64"
 titulo: "Circular Nº 64"
-data_publicacao: "1966-12-20"
+data: "1966-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTOS COMPULSORIOS - O REAJUSTAMENTO DOS RECOLHIMENTOS COMPULSORIOS, A QUE SE REFERE A RESOLUCAO 10, DE 26/11/65, DEVERA SER FEITO A PARTIR DE 31/12/66, COM BASE NOS SALDOS DE DEPOSITOS CONSTANTES DOS BALANCOS, NAO MAIS SE PERMITINDO A OPCAO ALUDIDA NO ITEM 3 DA CIRCULAR 76, DE 25/03/65 DA EXTINTA SUMOC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=64"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-12-20"
 ementa: "RECOLHIMENTOS COMPULSORIOS - O REAJUSTAMENTO DOS RECOLHIMENTOS COMPULSORIOS, A QUE SE REFERE A RESOLUCAO 10, DE 26/11/65, DEVERA SER FEITO A PARTIR DE 31/12/66, COM BASE NOS SALDOS DE DEPOSITOS CONSTANTES DOS BALANCOS, NAO MAIS SE PERMITINDO A OPCAO ALUDIDA NO ITEM 3 DA CIRCULAR 76, DE 25/03/65 DA EXTINTA SUMOC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=64"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 64
 

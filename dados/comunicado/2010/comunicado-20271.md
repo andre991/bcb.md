@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20271"
+id: "bcb:comunicado:20271"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20271"
 titulo: "COMUNICADO N. 020271"
-data_publicacao: "2010-11-03"
+data: "2010-11-03"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20271"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-03"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20271"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020271
 

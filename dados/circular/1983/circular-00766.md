@@ -1,15 +1,20 @@
 ---
-id: "circular-766"
+id: "bcb:circular:766"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "766"
 titulo: "Circular Nº 766"
-data_publicacao: "1983-03-16"
+data: "1983-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL, CREDITO AGROINDUSTRIAL - CONSOLIDACAO DAS NORMAS - TRANSFERENCIA DO TITULO 29 DO MNI PARA O 9 DO MANUAL 9 DO MANUAL DE CREDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=766"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-03-16"
 ementa: "CREDITO RURAL, CREDITO AGROINDUSTRIAL - CONSOLIDACAO DAS NORMAS - TRANSFERENCIA DO TITULO 29 DO MNI PARA O 9 DO MANUAL 9 DO MANUAL DE CREDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=766"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 766
 

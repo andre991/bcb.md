@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45437"
+id: "bcb:comunicado:45437"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45437"
 titulo: "Comunicado N° 45.437"
-data_publicacao: "2026-06-22"
+data: "2026-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45437"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-22"
 ementa: "Divulga o resultado de leilão de venda à vista de moeda estrangeira no mercado interbancário de câmbio pela Ptax"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45437"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.437
 

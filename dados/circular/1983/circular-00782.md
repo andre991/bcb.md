@@ -1,15 +1,20 @@
 ---
-id: "circular-782"
+id: "bcb:circular:782"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "782"
 titulo: "Circular Nº 782"
-data_publicacao: "1983-06-07"
+data: "1983-06-07"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os prazos de carência e de resgate nos casos das opções exercidas ao amparo da Circular nº 774/1983 que trata da faculdade de capitalização dos encargos financeiros no Proálcool."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=782"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-07"
 ementa: "Dispõe sobre os prazos de carência e de resgate nos casos das opções exercidas ao amparo da Circular nº 774/1983 que trata da faculdade de capitalização dos encargos financeiros no Proálcool."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=782"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 782
 

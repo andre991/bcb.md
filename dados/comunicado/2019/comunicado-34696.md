@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34696"
+id: "bcb:comunicado:34696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34696"
 titulo: "Comunicado N° 34.696"
-data_publicacao: "2019-11-14"
+data: "2019-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a realização de leilão de venda à vista de dólares dos Estados Unidos referenciado à taxa Ptax."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-14"
 ementa: "Comunica a realização de leilão de venda à vista de dólares dos Estados Unidos referenciado à taxa Ptax."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.696
 

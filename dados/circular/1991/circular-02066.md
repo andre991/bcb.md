@@ -1,15 +1,20 @@
 ---
-id: "circular-2066"
+id: "bcb:circular:2066"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2066"
 titulo: "Circular Nº 2.066"
-data_publicacao: "1991-10-24"
+data: "1991-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE O RECEBIMENTO DE CONTRIBUICOES E REMESSA DE INFORMACOES AO FUNDO DE GARANTIA DOS DEPOSITOS E LETRAS IMOBILIARIAS (FGDLI) - UTILIZACAO DA TRANSACAO SISBACEN PESP560."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2066"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-24"
 ementa: "DISPOE SOBRE O RECEBIMENTO DE CONTRIBUICOES E REMESSA DE INFORMACOES AO FUNDO DE GARANTIA DOS DEPOSITOS E LETRAS IMOBILIARIAS (FGDLI) - UTILIZACAO DA TRANSACAO SISBACEN PESP560."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2066"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.066
 

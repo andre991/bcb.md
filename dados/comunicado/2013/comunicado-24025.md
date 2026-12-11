@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24025"
+id: "bcb:comunicado:24025"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24025"
 titulo: "Comunicado Nº 24.025"
-data_publicacao: "2013-06-03"
+data: "2013-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento e Desenvolvimento do Estado do Piauí S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24025"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-03"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento e Desenvolvimento do Estado do Piauí S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24025"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.025
 

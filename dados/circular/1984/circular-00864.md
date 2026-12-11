@@ -1,15 +1,20 @@
 ---
-id: "circular-864"
+id: "bcb:circular:864"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "864"
 titulo: "Circular Nº 864"
-data_publicacao: "1984-06-15"
+data: "1984-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas regulamentares sobre empréstimo externo, a serem observadas pelas instituições financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=864"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-06-15"
 ementa: "Baixa normas regulamentares sobre empréstimo externo, a serem observadas pelas instituições financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=864"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 864
 

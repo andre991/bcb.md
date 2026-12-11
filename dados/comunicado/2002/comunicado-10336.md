@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10336"
+id: "bcb:comunicado:10336"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10336"
 titulo: "COMUNICADO N. 010336"
-data_publicacao: "2002-10-29"
+data: "2002-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para acolhimen- to de propostas de instituições financeiras para venda de Letras Financeiras do Tesouro (LFT)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10336"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-29"
 ementa: "Divulga condições para acolhimen- to de propostas de instituições financeiras para venda de Letras Financeiras do Tesouro (LFT)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10336"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010336
 

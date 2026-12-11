@@ -1,14 +1,18 @@
 ---
-id: "comunicado-17983"
+id: "bcb:comunicado:17983"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17983"
 titulo: "COMUNICADO N. 017983"
-data_publicacao: "2009-01-28"
+data: "2009-01-28"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17983"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-28"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17983"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017983
 

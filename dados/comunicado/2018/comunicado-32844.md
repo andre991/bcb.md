@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32844"
+id: "bcb:comunicado:32844"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32844"
 titulo: "Comunicado N° 32.844"
-data_publicacao: "2018-12-03"
+data: "2018-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/01/2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32844"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-03"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/01/2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32844"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.844
 

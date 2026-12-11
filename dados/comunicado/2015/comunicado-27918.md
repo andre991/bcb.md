@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27918"
+id: "bcb:comunicado:27918"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27918"
 titulo: "Comunicado Nº 27.918"
-data_publicacao: "2015-05-22"
+data: "2015-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Rio Claro e Região LTDA. Unicred Rio Claro e Região."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27918"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-22"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Rio Claro e Região LTDA. Unicred Rio Claro e Região."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27918"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.918
 

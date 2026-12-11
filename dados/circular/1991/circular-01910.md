@@ -1,15 +1,20 @@
 ---
-id: "circular-1910"
+id: "bcb:circular:1910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1910"
 titulo: "Circular Nº 1.910"
-data_publicacao: "1991-03-14"
+data: "1991-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGA OS NORMATIVOS QUE MENCIONA, EM FACE DO DISPOSTO NA RESOLUÇÃO Nº 1.798, DE 27.02.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-14"
 ementa: "REVOGA OS NORMATIVOS QUE MENCIONA, EM FACE DO DISPOSTO NA RESOLUÇÃO Nº 1.798, DE 27.02.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.910
 

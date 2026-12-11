@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21006"
+id: "bcb:comunicado:21006"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21006"
 titulo: "COMUNICADO N. 021006"
-data_publicacao: "2011-05-05"
+data: "2011-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banif Banco de Investimento (Brasil) S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21006"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banif Banco de Investimento (Brasil) S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21006"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021006
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3228"
+id: "bcb:carta-circular:3228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3228"
 titulo: "Carta Circular Nº 3.228"
-data_publicacao: "2006-03-07"
+data: "2006-03-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Manual do Declarante de Capitais Brasileiros no Exterior Data-Base 2005"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-07"
 ementa: "Divulga o Manual do Declarante de Capitais Brasileiros no Exterior Data-Base 2005"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.228
 

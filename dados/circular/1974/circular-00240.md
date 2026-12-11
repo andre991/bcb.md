@@ -1,15 +1,20 @@
 ---
-id: "circular-240"
+id: "bcb:circular:240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "240"
 titulo: "Circular Nº 240"
-data_publicacao: "1974-12-04"
+data: "1974-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que a custódia referida no Decreto-lei nº 1.351/1974, art. 6º, § 1º, deverá ser feita em banco comercial, em banco de investimento ou, através de sociedade corretora filiada, em bolsa de valores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-12-04"
 ementa: "Comunica que a custódia referida no Decreto-lei nº 1.351/1974, art. 6º, § 1º, deverá ser feita em banco comercial, em banco de investimento ou, através de sociedade corretora filiada, em bolsa de valores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 240
 

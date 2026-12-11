@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1119"
+id: "bcb:ato-do-presidente:1119"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1119"
 titulo: "ATO-PRESI N. 001119"
-data_publicacao: "2006-08-07"
+data: "2006-08-07"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 1.052, de 19.02.2004, publicado no Diário Oficial da União de 20.02.2004, o CONSÓRCIO NACIONAL AUTOREDE LTDA. (CNPJ 61.418.893/0001-84), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1119"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-08-07"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida pelo Ato PRESI 1.052, de 19.02.2004, publicado no Diário Oficial da União de 20.02.2004, o CONSÓRCIO NACIONAL AUTOREDE LTDA. (CNPJ 61.418.893/0001-84), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1119"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001119
 

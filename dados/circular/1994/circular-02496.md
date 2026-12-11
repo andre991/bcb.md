@@ -1,15 +1,20 @@
 ---
-id: "circular-2496"
+id: "bcb:circular:2496"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2496"
 titulo: "Circular Nº 2.496"
-data_publicacao: "1994-10-19"
+data: "1994-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende a concessão de autorização para administrar e formar grupos de consórcio referenciados em eletrodomésticos e eletroeletrônicos, fixa prazo máximo de duração de grupos referenciados nos veículos automotores que especifica e veda a contemplação por lance."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2496"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-19"
 ementa: "Suspende a concessão de autorização para administrar e formar grupos de consórcio referenciados em eletrodomésticos e eletroeletrônicos, fixa prazo máximo de duração de grupos referenciados nos veículos automotores que especifica e veda a contemplação por lance."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2496"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.496
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2267"
+id: "bcb:carta-circular:2267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2267"
 titulo: "Carta Circular Nº 2.267"
-data_publicacao: "1992-04-07"
+data: "1992-04-07"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - DIVULGA ALTERACAO NO RATEIO DE CUSTOS DE TRANSPORTE DOS SISTEMAS INTEGRADOS REGIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-07"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - DIVULGA ALTERACAO NO RATEIO DE CUSTOS DE TRANSPORTE DOS SISTEMAS INTEGRADOS REGIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.267
 

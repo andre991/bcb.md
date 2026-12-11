@@ -1,15 +1,20 @@
 ---
-id: "circular-3058"
+id: "bcb:circular:3058"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3058"
 titulo: "Circular Nº 3.058"
-data_publicacao: "2001-09-05"
+data: "2001-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os prazos a serem observados no cumprimento das disposições da Resolução 2878, de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3058"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-05"
 ementa: "Dispõe sobre os prazos a serem observados no cumprimento das disposições da Resolução 2878, de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3058"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.058
 

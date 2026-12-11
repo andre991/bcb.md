@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3574"
+id: "bcb:carta-circular:3574"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3574"
 titulo: "Carta Circular Nº 3.574"
-data_publicacao: "2012-11-21"
+data: "2012-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos operacionais a serem observados em leilões eletrônicos de moeda estrangeira no mercado interbancário de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3574"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-21"
 ementa: "Divulga procedimentos operacionais a serem observados em leilões eletrônicos de moeda estrangeira no mercado interbancário de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3574"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.574
 

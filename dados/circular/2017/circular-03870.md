@@ -1,15 +1,20 @@
 ---
-id: "circular-3870"
+id: "bcb:circular:3870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3870"
 titulo: "Circular N° 3.870"
-data_publicacao: "2017-12-19"
+data: "2017-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o fornecimento de informações relativas a operações de crédito ao Sistema de Informações de Créditos (SCR), de que trata a Resolução nº 4.571, de 26 de maio de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-19"
 ementa: "Dispõe sobre o fornecimento de informações relativas a operações de crédito ao Sistema de Informações de Créditos (SCR), de que trata a Resolução nº 4.571, de 26 de maio de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.870
 

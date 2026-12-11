@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2102"
+id: "bcb:comunicado:2102"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2102"
 titulo: "COMUNICADO N. 002102"
-data_publicacao: "1990-05-16"
+data: "1990-05-16"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2102"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-16"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2102"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002102
 

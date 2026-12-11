@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32017"
+id: "bcb:comunicado:32017"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32017"
 titulo: "Comunicado N° 32.017"
-data_publicacao: "2018-05-11"
+data: "2018-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Mercantil do Brasil Corretora S.A. - Câmbio, Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32017"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Mercantil do Brasil Corretora S.A. - Câmbio, Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32017"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.017
 

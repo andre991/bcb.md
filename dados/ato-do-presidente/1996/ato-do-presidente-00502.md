@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-502"
+id: "bcb:ato-do-presidente:502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "502"
 titulo: "ATO-PRESI N. 000502"
-data_publicacao: "1996-04-08"
+data: "1996-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. AYRTHON SANTANA VIEIRA das funcoes de Presidente da Comissao instaurada para proceder a IN- QUERITO na empresa BRASICON BRASIL ADMINISTRADORA DE SISTEMA CONSOR- CIO LTDA. (CGC n. 25.105.933/0001-74), em liquidacao extrajudicial e com sede em Goiania (GO);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-08"
 ementa: "I - dispensar o Sr. AYRTHON SANTANA VIEIRA das funcoes de Presidente da Comissao instaurada para proceder a IN- QUERITO na empresa BRASICON BRASIL ADMINISTRADORA DE SISTEMA CONSOR- CIO LTDA. (CGC n. 25.105.933/0001-74), em liquidacao extrajudicial e com sede em Goiania (GO);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000502
 

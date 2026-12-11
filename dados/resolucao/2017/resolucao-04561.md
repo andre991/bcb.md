@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4561"
+id: "bcb:resolucao:4561"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4561"
 titulo: "Resolução N° 4.561"
-data_publicacao: "2017-03-31"
+data: "2017-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Define os encargos financeiros e o bônus de adimplência dos financiamentos realizados ao amparo de recursos dos Fundos Constitucionais de Financiamento do Norte (FNO), Nordeste (FNE) e Centro-Oeste (FCO), para o período de 1º de abril de 2017 a 31 de dezembro de 2017, e dá outras providências. Constitucionais de Financiamento do Norte (FNO), Nordeste (FNE) e Centro-Oeste (FCO), para o período de 1º de abril de 2017 a 31 de dezembro de 2017, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4561"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-31"
 ementa: "Define os encargos financeiros e o bônus de adimplência dos financiamentos realizados ao amparo de recursos dos Fundos Constitucionais de Financiamento do Norte (FNO), Nordeste (FNE) e Centro-Oeste (FCO), para o período de 1º de abril de 2017 a 31 de dezembro de 2017, e dá outras providências. Constitucionais de Financiamento do Norte (FNO), Nordeste (FNE) e Centro-Oeste (FCO), para o período de 1º de abril de 2017 a 31 de dezembro de 2017, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4561"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.561
 

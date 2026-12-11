@@ -1,15 +1,20 @@
 ---
-id: "decisao-conjunta-7"
+id: "bcb:decisao-conjunta:7"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Decisão Conjunta"
 numero: "7"
 titulo: "DECISAO-CONJUNTA N. 000007"
-data_publicacao: "1999-09-23"
+data: "1999-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre as condicoes de remuneracao das deben-tures."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=7"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-23"
 ementa: "Dispoe sobre as condicoes de remuneracao das deben-tures."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=7"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # DECISAO-CONJUNTA N. 000007
 

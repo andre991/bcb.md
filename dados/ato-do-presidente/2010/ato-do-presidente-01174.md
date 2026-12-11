@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1174"
+id: "bcb:ato-do-presidente:1174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1174"
 titulo: "ATO-PRESI N. 001174"
-data_publicacao: "2010-08-19"
+data: "2010-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que a AGENTE BR SOCIEDADE CORRETORA DE CÂMBIO LTDA (CNPJ 66.595.083/0001- 17), com sede em São Paulo (SP), foi submetida pelo Ato-Presi nº 1.150, de 9 de janeiro de 2009, publicado no Diário Oficial da União de 12 de janeiro de 2009;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-19"
 ementa: "I - declarar cessada a liquidação extrajudicial a que a AGENTE BR SOCIEDADE CORRETORA DE CÂMBIO LTDA (CNPJ 66.595.083/0001- 17), com sede em São Paulo (SP), foi submetida pelo Ato-Presi nº 1.150, de 9 de janeiro de 2009, publicado no Diário Oficial da União de 12 de janeiro de 2009;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001174
 

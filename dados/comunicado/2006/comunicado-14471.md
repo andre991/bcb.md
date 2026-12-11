@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14471"
+id: "bcb:comunicado:14471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14471"
 titulo: "COMUNICADO N. 014471"
-data_publicacao: "2006-05-08"
+data: "2006-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco Gerdau S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-08"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco Gerdau S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014471
 

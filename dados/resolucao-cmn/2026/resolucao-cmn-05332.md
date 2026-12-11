@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5332"
+id: "bcb:resolucao-cmn:5332"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5332"
 titulo: "Resolução CMN N° 5.332"
-data_publicacao: "2026-07-30"
+data: "2026-07-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.130, de 25 de abril de 2024, que dispõe sobre os financiamentos ao amparo da Linha de Mobilização de Capital Privado Externo e Proteção Cambial – Linha Eco Invest Brasil –, no âmbito do Fundo Nacional sobre Mudança do Clima – FNMC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5332"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-30"
 ementa: "Altera a Resolução CMN nº 5.130, de 25 de abril de 2024, que dispõe sobre os financiamentos ao amparo da Linha de Mobilização de Capital Privado Externo e Proteção Cambial – Linha Eco Invest Brasil –, no âmbito do Fundo Nacional sobre Mudança do Clima – FNMC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5332"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.332
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20854"
+id: "bcb:comunicado:20854"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20854"
 titulo: "COMUNICADO N. 020854"
-data_publicacao: "2011-04-04"
+data: "2011-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Crédito do Norte do Brasil - SICOOB Central NORTE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20854"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa Central de Crédito do Norte do Brasil - SICOOB Central NORTE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20854"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020854
 

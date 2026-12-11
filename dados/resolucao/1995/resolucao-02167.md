@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2167"
+id: "bcb:resolucao:2167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2167"
 titulo: "Resolução Nº 2.167"
-data_publicacao: "1995-06-30"
+data: "1995-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta a concessão de financiamento para aquisição de Cédula de Produto Rural (CPR), de que trata a Lei nº 8.929, de 22.08.94, ao amparo de recursos captados com base na Resolução nº 2.148, de 16.03.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-30"
 ementa: "Faculta a concessão de financiamento para aquisição de Cédula de Produto Rural (CPR), de que trata a Lei nº 8.929, de 22.08.94, ao amparo de recursos captados com base na Resolução nº 2.148, de 16.03.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.167
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3712"
+id: "bcb:resolucao:3712"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3712"
 titulo: "Resolução Nº 3.712"
-data_publicacao: "2009-04-16"
+data: "2009-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os prazos para renegociação das operações de crédito rural, no âmbito da Lei nº 11.775, de 17 de setembro de 2008."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3712"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-16"
 ementa: "Altera os prazos para renegociação das operações de crédito rural, no âmbito da Lei nº 11.775, de 17 de setembro de 2008."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3712"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.712
 

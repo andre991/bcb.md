@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-25"
+id: "bcb:ato-do-presidente:25"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "25"
 titulo: "ATO-PRESI N. 000025"
-data_publicacao: "1994-06-01"
+data: "1994-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ANTONIO CARLOS DOS SANTOS MELLO das funcoes de liquidante da SBC SOCIEDADE BRASILEIRA DE CONSORCIOS ADMINISTRADORA DE BENS LTDA. - Em Liquidacao Extrajudicial, com sede nesta Cidade;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=25"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-01"
 ementa: "I - dispensar o Sr. ANTONIO CARLOS DOS SANTOS MELLO das funcoes de liquidante da SBC SOCIEDADE BRASILEIRA DE CONSORCIOS ADMINISTRADORA DE BENS LTDA. - Em Liquidacao Extrajudicial, com sede nesta Cidade;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=25"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000025
 

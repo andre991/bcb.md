@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5226"
+id: "bcb:resolucao-cmn:5226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5226"
 titulo: "Resolução CMN N° 5.226"
-data_publicacao: "2025-06-26"
+data: "2025-06-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.557, de 23 de fevereiro de 2017, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-26"
 ementa: "Altera a Resolução nº 4.557, de 23 de fevereiro de 2017, que dispõe sobre a estrutura de gerenciamento de riscos, a estrutura de gerenciamento de capital e a política de divulgação de informações."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.226
 

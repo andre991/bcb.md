@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2473"
+id: "bcb:carta-circular:2473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2473"
 titulo: "Carta Circular Nº 2.473"
-data_publicacao: "1994-07-05"
+data: "1994-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os Valores Basicos de Custeio (VBC) para a lavoura de cacau, safra 1994/1995."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-05"
 ementa: "Divulga os Valores Basicos de Custeio (VBC) para a lavoura de cacau, safra 1994/1995."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.473
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43666"
+id: "bcb:comunicado:43666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43666"
 titulo: "Comunicado N° 43.666"
-data_publicacao: "2025-08-13"
+data: "2025-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladora de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 30 de junho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-13"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladora de instituição de pagamento, conforme consta do pedido de autorização para funcionamento de 30 de junho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.666
 

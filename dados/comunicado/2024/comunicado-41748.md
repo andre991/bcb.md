@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41748"
+id: "bcb:comunicado:41748"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41748"
 titulo: "Comunicado N° 41.748"
-data_publicacao: "2024-06-17"
+data: "2024-06-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 14 de junho de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41748"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-17"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 14 de junho de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41748"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.748
 

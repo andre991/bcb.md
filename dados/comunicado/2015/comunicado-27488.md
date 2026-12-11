@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27488"
+id: "bcb:comunicado:27488"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27488"
 titulo: "Comunicado Nº 27.488"
-data_publicacao: "2015-03-20"
+data: "2015-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa Central de Crédito de Mato Grosso do Sul, Goiás, Distrito Federal e Tocantins, Central Sicredi Brasil Central"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27488"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa Central de Crédito de Mato Grosso do Sul, Goiás, Distrito Federal e Tocantins, Central Sicredi Brasil Central"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27488"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.488
 

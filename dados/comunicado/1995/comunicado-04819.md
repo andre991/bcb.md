@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4819"
+id: "bcb:comunicado:4819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4819"
 titulo: "COMUNICADO N. 004819"
-data_publicacao: "1995-10-05"
+data: "1995-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para alteracao e inclusao, fora do prazo, de dados rela- tivos aos Fundos de Investimento Finan- ceiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-05"
 ementa: "Estabelece procedimentos para alteracao e inclusao, fora do prazo, de dados rela- tivos aos Fundos de Investimento Finan- ceiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004819
 

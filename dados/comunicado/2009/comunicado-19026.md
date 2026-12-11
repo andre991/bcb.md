@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19026"
+id: "bcb:comunicado:19026"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19026"
 titulo: "COMUNICADO N. 019026"
-data_publicacao: "2009-10-29"
+data: "2009-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Pine S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19026"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-29"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Pine S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19026"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019026
 

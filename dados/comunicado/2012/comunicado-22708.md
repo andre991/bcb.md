@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22708"
+id: "bcb:comunicado:22708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22708"
 titulo: "Comunicado Nº 22.708"
-data_publicacao: "2012-07-09"
+data: "2012-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Standard de Investimentos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Standard de Investimentos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.708
 

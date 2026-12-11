@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8653"
+id: "bcb:comunicado:8653"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8653"
 titulo: "COMUNICADO N. 008653"
-data_publicacao: "2001-07-17"
+data: "2001-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas elei- tas para cargos de orgaos estatutarios de instituicoes financeiras e demais so- ciedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8653"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-17"
 ementa: "Divulga nomes aprovados de pessoas elei- tas para cargos de orgaos estatutarios de instituicoes financeiras e demais so- ciedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8653"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008653
 

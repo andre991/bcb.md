@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12838"
+id: "bcb:comunicado:12838"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12838"
 titulo: "COMUNICADO N. 012838"
-data_publicacao: "2005-01-04"
+data: "2005-01-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no CIT Brasil Arredamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12838"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-01-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no CIT Brasil Arredamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12838"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012838
 

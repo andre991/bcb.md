@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6059"
+id: "bcb:comunicado:6059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6059"
 titulo: "COMUNICADO N. 006059"
-data_publicacao: "1998-03-04"
+data: "1998-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais - TR e as Taxas Basicas Financeiras - TBF referentes aos dias 28 de fevereiro e 01 e 02 de marco de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-03-04"
 ementa: "Divulga as Taxas Referenciais - TR e as Taxas Basicas Financeiras - TBF referentes aos dias 28 de fevereiro e 01 e 02 de marco de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006059
 

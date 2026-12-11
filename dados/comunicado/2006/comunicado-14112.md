@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14112"
+id: "bcb:comunicado:14112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14112"
 titulo: "COMUNICADO N. 014112"
-data_publicacao: "2006-01-27"
+data: "2006-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituição financeira e demais sociedade autorizada a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-01-27"
 ementa: "Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituição financeira e demais sociedade autorizada a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014112
 

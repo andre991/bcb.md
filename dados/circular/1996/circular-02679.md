@@ -1,15 +1,20 @@
 ---
-id: "circular-2679"
+id: "bcb:circular:2679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2679"
 titulo: "Circular Nº 2.679"
-data_publicacao: "1996-04-12"
+data: "1996-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a renegociação de operações de crédito com as pessoas físicas e jurídicas que menciona e a instituição do Depósito Interfinanceiro Vinculado a Dívidas Renegociadas - DIDR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-12"
 ementa: "Dispõe sobre a renegociação de operações de crédito com as pessoas físicas e jurídicas que menciona e a instituição do Depósito Interfinanceiro Vinculado a Dívidas Renegociadas - DIDR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.679
 

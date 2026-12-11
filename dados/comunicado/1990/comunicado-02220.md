@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2220"
+id: "bcb:comunicado:2220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2220"
 titulo: "COMUNICADO N. 002220"
-data_publicacao: "1990-11-05"
+data: "1990-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O CANCELAMENTO DE CERTIFICADO DE REGISTRO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-05"
 ementa: "COMUNICA O CANCELAMENTO DE CERTIFICADO DE REGISTRO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002220
 

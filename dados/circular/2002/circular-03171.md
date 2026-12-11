@@ -1,15 +1,20 @@
 ---
-id: "circular-3171"
+id: "bcb:circular:3171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3171"
 titulo: "Circular Nº 3.171"
-data_publicacao: "2002-12-30"
+data: "2002-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para reconhecimento, registro contábil e avaliação de créditos tributários e obrigações fiscais diferidas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-30"
 ementa: "Estabelece procedimentos para reconhecimento, registro contábil e avaliação de créditos tributários e obrigações fiscais diferidas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.171
 

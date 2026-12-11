@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3390"
+id: "bcb:carta-circular:3390"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3390"
 titulo: "Carta Circular Nº 3.390"
-data_publicacao: "2009-03-27"
+data: "2009-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca das operações de financiamento para aquisição de material de construção destinadas à população de baixa renda e a microempreendedores, para fins do cumprimento da Resolução nº 3.422, de 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3390"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-27"
 ementa: "Esclarece acerca das operações de financiamento para aquisição de material de construção destinadas à população de baixa renda e a microempreendedores, para fins do cumprimento da Resolução nº 3.422, de 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3390"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.390
 

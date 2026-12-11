@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2120"
+id: "bcb:carta-circular:2120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2120"
 titulo: "Carta Circular Nº 2.120"
-data_publicacao: "1990-11-05"
+data: "1990-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Programa federal de desregulamentação revoga normativos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-05"
 ementa: "Programa federal de desregulamentação revoga normativos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.120
 

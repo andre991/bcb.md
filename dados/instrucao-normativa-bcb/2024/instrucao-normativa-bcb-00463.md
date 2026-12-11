@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-463"
+id: "bcb:instrucao-normativa-bcb:463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "463"
 titulo: "Instrução Normativa BCB N° 463"
-data_publicacao: "2024-04-10"
+data: "2024-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 6.0 do Manual de Experiência do Cliente no Open Finance."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-10"
 ementa: "Divulga a versão 6.0 do Manual de Experiência do Cliente no Open Finance."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 463
 

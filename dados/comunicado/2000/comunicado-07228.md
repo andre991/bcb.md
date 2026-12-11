@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7228"
+id: "bcb:comunicado:7228"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7228"
 titulo: "COMUNICADO N. 007228"
-data_publicacao: "2000-01-19"
+data: "2000-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Calendario das Reunioes Ordi- narias do Comite de Politica Monetaria (COPOM) para o ano 2000."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7228"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-19"
 ementa: "Divulga o Calendario das Reunioes Ordi- narias do Comite de Politica Monetaria (COPOM) para o ano 2000."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7228"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007228
 

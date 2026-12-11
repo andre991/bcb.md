@@ -1,15 +1,20 @@
 ---
-id: "circular-2098"
+id: "bcb:circular:2098"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2098"
 titulo: "Circular Nº 2.098"
-data_publicacao: "1991-12-11"
+data: "1991-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "VALORES A ORDEM DO BANCO CENTRAL - DISPOE SOBRE O LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS DE QUE TRATAM AS CIRCULARES 1663, 1687, 1724, 1736, 1759, 1814, 1841, DE 11/04/90, 20/04/90, 10/05/90, 24/05/90, 15/06/90, 12/09/90, 18/09/90 E 12/11/90 RESPECTIVAMENTE - PROPOE O ESTABELECIMENTO DE UM CRONOGRAMA CONTEMPLANDO AS 8 PARCELAS RESTANTES DE LIBERACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2098"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-11"
 ementa: "VALORES A ORDEM DO BANCO CENTRAL - DISPOE SOBRE O LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS DE QUE TRATAM AS CIRCULARES 1663, 1687, 1724, 1736, 1759, 1814, 1841, DE 11/04/90, 20/04/90, 10/05/90, 24/05/90, 15/06/90, 12/09/90, 18/09/90 E 12/11/90 RESPECTIVAMENTE - PROPOE O ESTABELECIMENTO DE UM CRONOGRAMA CONTEMPLANDO AS 8 PARCELAS RESTANTES DE LIBERACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2098"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.098
 

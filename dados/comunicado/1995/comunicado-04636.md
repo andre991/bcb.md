@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4636"
+id: "bcb:comunicado:4636"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4636"
 titulo: "COMUNICADO N. 004636"
-data_publicacao: "1995-06-20"
+data: "1995-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 17, 18 e 19 de junho de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4636"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-20"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 17, 18 e 19 de junho de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4636"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004636
 

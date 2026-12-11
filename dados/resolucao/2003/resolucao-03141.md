@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3141"
+id: "bcb:resolucao:3141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3141"
 titulo: "Resolução Nº 3.141"
-data_publicacao: "2003-11-27"
+data: "2003-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera disposições relativas aos requisitos e procedimentos para a constituição, a autorização para funcionamento, a transferência de controle societário e a reorganização societária de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, bem como ao exercício de cargos em órgãos estatutários de referidas instituições."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-27"
 ementa: "Altera disposições relativas aos requisitos e procedimentos para a constituição, a autorização para funcionamento, a transferência de controle societário e a reorganização societária de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, bem como ao exercício de cargos em órgãos estatutários de referidas instituições."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.141
 

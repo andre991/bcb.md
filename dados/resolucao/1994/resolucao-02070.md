@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2070"
+id: "bcb:resolucao:2070"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2070"
 titulo: "Resolução Nº 2.070"
-data_publicacao: "1994-05-06"
+data: "1994-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza a emissão e negociação de valores mobiliários em Unidade Real de Valor - URV."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2070"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-06"
 ementa: "Autoriza a emissão e negociação de valores mobiliários em Unidade Real de Valor - URV."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2070"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.070
 

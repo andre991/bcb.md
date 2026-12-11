@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29262"
+id: "bcb:comunicado:29262"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29262"
 titulo: "Comunicado N° 29.262"
-data_publicacao: "2016-03-23"
+data: "2016-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio em antecipação à rolagem do vencimento de 4 de abril de 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29262"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-23"
 ementa: "Divulga a realização de leilões de venda conjugados com leilões de compra de moeda estrangeira no mercado interbancário de câmbio em antecipação à rolagem do vencimento de 4 de abril de 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29262"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.262
 

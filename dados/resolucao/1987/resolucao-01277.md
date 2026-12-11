@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1277"
+id: "bcb:resolucao:1277"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1277"
 titulo: "Resolução Nº 1.277"
-data_publicacao: "1987-03-20"
+data: "1987-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - TRANSFERENCIA DO FUNDO DE COMPENSACAO DE VARIACOES SALARIAIS (FCVS) PARA O BANCO CENTRAL, NO PRAZO DE 60 DIAS - NESTE PERIODO, O REFERIDO FUNDO SERA GERIDO PELA CEF - CAIXA ECONOMICA FEDERAL, EM CONFORMIDADE COM O PARAGRAFO PRIMEIRO DO ARTIGO PRIMEIRO DO DECRETO-LEI 2291, DE 21/11/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1277"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-20"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - TRANSFERENCIA DO FUNDO DE COMPENSACAO DE VARIACOES SALARIAIS (FCVS) PARA O BANCO CENTRAL, NO PRAZO DE 60 DIAS - NESTE PERIODO, O REFERIDO FUNDO SERA GERIDO PELA CEF - CAIXA ECONOMICA FEDERAL, EM CONFORMIDADE COM O PARAGRAFO PRIMEIRO DO ARTIGO PRIMEIRO DO DECRETO-LEI 2291, DE 21/11/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1277"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.277
 

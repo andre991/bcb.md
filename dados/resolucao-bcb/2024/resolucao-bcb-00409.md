@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-409"
+id: "bcb:resolucao-bcb:409"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "409"
 titulo: "Resolução BCB N° 409"
-data_publicacao: "2024-08-29"
+data: "2024-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia – Selic, anexo à Resolução BCB nº 55, de 16 de dezembro de 2020, para dispor sobre a constituição de gravames e ônus no âmbito do programa Tesouro Direto, a participação de fundos garantidores de crédito e a atualização de procedimentos e nomenclaturas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=409"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-29"
 ementa: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia – Selic, anexo à Resolução BCB nº 55, de 16 de dezembro de 2020, para dispor sobre a constituição de gravames e ônus no âmbito do programa Tesouro Direto, a participação de fundos garantidores de crédito e a atualização de procedimentos e nomenclaturas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=409"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 409
 

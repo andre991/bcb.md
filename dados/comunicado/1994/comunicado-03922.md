@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3922"
+id: "bcb:comunicado:3922"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3922"
 titulo: "COMUNICADO N. 003922"
-data_publicacao: "1994-05-26"
+data: "1994-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 24 DE MAIO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3922"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-26"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 24 DE MAIO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3922"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003922
 

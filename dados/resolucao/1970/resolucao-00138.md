@@ -1,15 +1,20 @@
 ---
-id: "resolucao-138"
+id: "bcb:resolucao:138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "138"
 titulo: "Resolução Nº 138"
-data_publicacao: "1970-02-18"
+data: "1970-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "PADRONIZACAO DA CONTABILIDADE DOS ESTABELECIMENTOS BANCARIOS - ALTERACAO DE NORMAS DE CONTABILIZACAO DO ATIVO IMOBILIZADO - FIXACAO DE PERCENTUAIS MINIMOS PARA A DEPRECIACAO SEMESTRAL OBRIGATORIA DE BENS INSCRITOS EM \"IMOVEIS DE USO\" E \"MOVEIS E UTENSILIOS\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-02-18"
 ementa: "PADRONIZACAO DA CONTABILIDADE DOS ESTABELECIMENTOS BANCARIOS - ALTERACAO DE NORMAS DE CONTABILIZACAO DO ATIVO IMOBILIZADO - FIXACAO DE PERCENTUAIS MINIMOS PARA A DEPRECIACAO SEMESTRAL OBRIGATORIA DE BENS INSCRITOS EM \"IMOVEIS DE USO\" E \"MOVEIS E UTENSILIOS\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 138
 

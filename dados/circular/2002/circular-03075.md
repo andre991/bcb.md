@@ -1,15 +1,20 @@
 ---
-id: "circular-3075"
+id: "bcb:circular:3075"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3075"
 titulo: "Circular Nº 3.075"
-data_publicacao: "2002-01-07"
+data: "2002-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimento para pagamento em moeda estrangeira efetuado por residente no exterior a residente no País em decorrência de venda de produtos com entrega no território brasileiro nas situações não abrangidas pelo art. 6º da Lei 9.826, de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3075"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-07"
 ementa: "Estabelece procedimento para pagamento em moeda estrangeira efetuado por residente no exterior a residente no País em decorrência de venda de produtos com entrega no território brasileiro nas situações não abrangidas pelo art. 6º da Lei 9.826, de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3075"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.075
 

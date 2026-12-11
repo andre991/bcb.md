@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21217"
+id: "bcb:comunicado:21217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21217"
 titulo: "COMUNICADO N. 021217"
-data_publicacao: "2011-06-30"
+data: "2011-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento de moedas de prata comemorativas de Ouro Preto - Patrimô- nio da Humanidade - Unesco."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-30"
 ementa: "Divulga o lançamento de moedas de prata comemorativas de Ouro Preto - Patrimô- nio da Humanidade - Unesco."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021217
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4661"
+id: "bcb:comunicado:4661"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4661"
 titulo: "COMUNICADO N. 004661"
-data_publicacao: "1995-07-04"
+data: "1995-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca dos reajustes dos con- tratos firmados no ambito do Sistema Financeiro da Habitacao (SFH) ao amparo de Plano de Equivalencia Salarial (PES)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4661"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-04"
 ementa: "Esclarece acerca dos reajustes dos con- tratos firmados no ambito do Sistema Financeiro da Habitacao (SFH) ao amparo de Plano de Equivalencia Salarial (PES)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4661"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004661
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1498"
+id: "bcb:resolucao:1498"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1498"
 titulo: "Resolução Nº 1.498"
-data_publicacao: "1988-07-27"
+data: "1988-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - EXIGIBILIDADES DO CAPITULO 18 DO MANUAL DE CREDITO RURAL (MCR) - ENQUADRAMENTO DO CREDITO PARA ATIVIDADE PESQUEIRA COMO PRIORITARIO - PROPOE ESTENDER A ATIVIDADE PESQUEIRA O CONCEITO DE PRIORIDADE A QUE SE REFERE O ITEM III DA RESOLUCAO 1349, DE DE 01/07/87 - DETERMINA QUE ESSA ATIVIDADE NAO ALCANCARA A PESCA INDUSTRIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1498"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-07-27"
 ementa: "CREDITO RURAL - EXIGIBILIDADES DO CAPITULO 18 DO MANUAL DE CREDITO RURAL (MCR) - ENQUADRAMENTO DO CREDITO PARA ATIVIDADE PESQUEIRA COMO PRIORITARIO - PROPOE ESTENDER A ATIVIDADE PESQUEIRA O CONCEITO DE PRIORIDADE A QUE SE REFERE O ITEM III DA RESOLUCAO 1349, DE DE 01/07/87 - DETERMINA QUE ESSA ATIVIDADE NAO ALCANCARA A PESCA INDUSTRIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1498"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.498
 

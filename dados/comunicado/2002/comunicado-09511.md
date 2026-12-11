@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9511"
+id: "bcb:comunicado:9511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9511"
 titulo: "COMUNICADO N. 009511"
-data_publicacao: "2002-05-14"
+data: "2002-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de cancelamento de autorizacao para administrar grupos de consorcio da Tavox Administracao e Empreendimentos sociedade Civil Limitada"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-14"
 ementa: "Divulga Declaracao de Proposito de cancelamento de autorizacao para administrar grupos de consorcio da Tavox Administracao e Empreendimentos sociedade Civil Limitada"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009511
 

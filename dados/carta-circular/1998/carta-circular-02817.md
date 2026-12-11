@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2817"
+id: "bcb:carta-circular:2817"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2817"
 titulo: "Carta Circular Nº 2.817"
-data_publicacao: "1998-09-22"
+data: "1998-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza as tabelas Moeda/Pais e Pais/Moeda do Regulamento sobre Contrato de Cambio e Classificacao de Operacoes e do Regulamento do Mercado de Cambio de Taxas Flutuantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2817"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-22"
 ementa: "Atualiza as tabelas Moeda/Pais e Pais/Moeda do Regulamento sobre Contrato de Cambio e Classificacao de Operacoes e do Regulamento do Mercado de Cambio de Taxas Flutuantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2817"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.817
 

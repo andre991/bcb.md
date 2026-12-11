@@ -1,15 +1,20 @@
 ---
-id: "circular-674"
+id: "bcb:circular:674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "674"
 titulo: "Circular Nº 674"
-data_publicacao: "1982-01-19"
+data: "1982-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre a aplicação de recursos obrigatórios (MCR-18) em créditos a cooperativas para adiantamentos a cooperados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-01-19"
 ementa: "Baixa normas sobre a aplicação de recursos obrigatórios (MCR-18) em créditos a cooperativas para adiantamentos a cooperados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 674
 

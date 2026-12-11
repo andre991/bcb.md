@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20093"
+id: "bcb:comunicado:20093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20093"
 titulo: "COMUNICADO N. 020093"
-data_publicacao: "2010-09-01"
+data: "2010-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novos códigos de empreendimentos para registro de operações de crédito rural no Recor."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-09-01"
 ementa: "Divulga novos códigos de empreendimentos para registro de operações de crédito rural no Recor."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020093
 

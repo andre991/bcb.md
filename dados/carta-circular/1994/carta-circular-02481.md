@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2481"
+id: "bcb:carta-circular:2481"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2481"
 titulo: "Carta Circular Nº 2.481"
-data_publicacao: "1994-07-29"
+data: "1994-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Da nova redacao ao item \"4\" da CartaCircular n. 2.478, de 13.07.94, e altera denominacoes de campos no Demonstrativo do Saldo Exigivel - Depositos a Prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2481"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-29"
 ementa: "Da nova redacao ao item \"4\" da CartaCircular n. 2.478, de 13.07.94, e altera denominacoes de campos no Demonstrativo do Saldo Exigivel - Depositos a Prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2481"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.481
 

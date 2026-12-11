@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32988"
+id: "bcb:comunicado:32988"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32988"
 titulo: "Comunicado N° 32.988"
-data_publicacao: "2019-01-07"
+data: "2019-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Máxima."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32988"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-01-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Máxima."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32988"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.988
 

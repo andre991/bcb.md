@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32818"
+id: "bcb:comunicado:32818"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32818"
 titulo: "Comunicado N° 32.818"
-data_publicacao: "2018-11-28"
+data: "2018-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32818"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-28"
 ementa: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32818"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.818
 

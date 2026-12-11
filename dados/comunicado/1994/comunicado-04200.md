@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4200"
+id: "bcb:comunicado:4200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4200"
 titulo: "COMUNICADO N. 004200"
-data_publicacao: "1994-09-27"
+data: "1994-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AOS DIAS 24, 25 E 26 DE SETEMBRO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-27"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RELATIVAS AOS DIAS 24, 25 E 26 DE SETEMBRO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004200
 

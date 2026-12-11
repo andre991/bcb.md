@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21259"
+id: "bcb:comunicado:21259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21259"
 titulo: "COMUNICADO N. 021259"
-data_publicacao: "2011-07-12"
+data: "2011-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Caixa Estadual S.A. - Agência de Fomento/RS (Badesul Desenvolvimento)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-07-12"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Caixa Estadual S.A. - Agência de Fomento/RS (Badesul Desenvolvimento)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021259
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-681"
+id: "bcb:instrucao-normativa-bcb:681"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "681"
 titulo: "Instrução Normativa BCB N° 681"
-data_publicacao: "2025-11-13"
+data: "2025-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a constituição da Comissão de Apoio ao Acolhimento e ao Acompanhamento em Situações de Conflito, Assédio e Discriminação"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=681"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-13"
 ementa: "Dispõe sobre a constituição da Comissão de Apoio ao Acolhimento e ao Acompanhamento em Situações de Conflito, Assédio e Discriminação"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=681"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 681
 

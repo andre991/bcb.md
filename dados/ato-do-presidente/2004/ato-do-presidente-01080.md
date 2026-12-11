@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1080"
+id: "bcb:ato-do-presidente:1080"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1080"
 titulo: "ATO-PRESI N. 001080"
-data_publicacao: "2004-10-27"
+data: "2004-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 940, de 13.9.2001, publicado no Diário Oficial da União de 14.9.2001, a ADMINISTRADORA DE CONSÓRCIOS VARASCHIN S/C LTDA. (CNPJ 78.243.441/0001-01), com sede em Pato Branco (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1080"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-27"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 940, de 13.9.2001, publicado no Diário Oficial da União de 14.9.2001, a ADMINISTRADORA DE CONSÓRCIOS VARASCHIN S/C LTDA. (CNPJ 78.243.441/0001-01), com sede em Pato Branco (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1080"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001080
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2239"
+id: "bcb:carta-circular:2239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2239"
 titulo: "Carta Circular Nº 2.239"
-data_publicacao: "1991-12-11"
+data: "1991-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA DOCUMENTOS DO REGULAMENTO DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) E ATUALIZA O MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-11"
 ementa: "DIVULGA DOCUMENTOS DO REGULAMENTO DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA (PROAGRO) E ATUALIZA O MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.239
 

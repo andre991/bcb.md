@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-404"
+id: "bcb:ato-de-diretor:404"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "404"
 titulo: "ATO-DE-DIRETOR N. 000404"
-data_publicacao: "2010-02-18"
+data: "2010-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na EURO DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. (CNPJ 05.006.016/0001-25), em liquidação extrajudicial, com sede no Rio de Janeiro (RJ), COMISSÃO composta por VALTER GUEDES DOS SANTOS (Matrícula 9.450.600-0), na função de Presidente, RAIMUNDO NONATO ALMEIDA FILHO (Matrícula 8.393.928-8), na função de Relator, e LUIS OTAVIO MELO REZENDE (Matrícula 6.367.800-4), na função de Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=404"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-18"
 ementa: "I - designar, para proceder a INQUÉRITO na EURO DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. (CNPJ 05.006.016/0001-25), em liquidação extrajudicial, com sede no Rio de Janeiro (RJ), COMISSÃO composta por VALTER GUEDES DOS SANTOS (Matrícula 9.450.600-0), na função de Presidente, RAIMUNDO NONATO ALMEIDA FILHO (Matrícula 8.393.928-8), na função de Relator, e LUIS OTAVIO MELO REZENDE (Matrícula 6.367.800-4), na função de Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=404"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000404
 

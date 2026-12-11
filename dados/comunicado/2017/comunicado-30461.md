@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30461"
+id: "bcb:comunicado:30461"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30461"
 titulo: "Comunicado N° 30.461"
-data_publicacao: "2017-02-22"
+data: "2017-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações sobre o novo Sistema de Gerência de Autorizações do Sisbacen (Autran)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30461"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-02-22"
 ementa: "Divulga informações sobre o novo Sistema de Gerência de Autorizações do Sisbacen (Autran)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30461"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.461
 

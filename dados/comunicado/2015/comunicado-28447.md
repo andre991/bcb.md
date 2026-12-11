@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28447"
+id: "bcb:comunicado:28447"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28447"
 titulo: "Comunicado N° 28.447"
-data_publicacao: "2015-09-14"
+data: "2015-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Get Money Corretora de Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28447"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-14"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Get Money Corretora de Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28447"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.447
 

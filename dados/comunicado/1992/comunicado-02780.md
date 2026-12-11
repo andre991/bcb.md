@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2780"
+id: "bcb:comunicado:2780"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2780"
 titulo: "COMUNICADO N. 002780"
-data_publicacao: "1992-04-01"
+data: "1992-04-01"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2780"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-01"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2780"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002780
 

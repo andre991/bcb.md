@@ -1,15 +1,20 @@
 ---
-id: "circular-3329"
+id: "bcb:circular:3329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3329"
 titulo: "Circular Nº 3.329"
-data_publicacao: "2006-10-11"
+data: "2006-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização do Censo 2006 de Capitais Estrangeiros no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-11"
 ementa: "Divulga a realização do Censo 2006 de Capitais Estrangeiros no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.329
 

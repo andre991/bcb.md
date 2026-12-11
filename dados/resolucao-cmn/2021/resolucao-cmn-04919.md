@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4919"
+id: "bcb:resolucao-cmn:4919"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4919"
 titulo: "Resolução CMN N° 4.919"
-data_publicacao: "2021-06-24"
+data: "2021-06-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a consolidação das normas que regulamentam a aplicação dos recursos do Fundo da Marinha Mercante (FMM)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4919"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-24"
 ementa: "Dispõe sobre a consolidação das normas que regulamentam a aplicação dos recursos do Fundo da Marinha Mercante (FMM)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4919"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.919
 

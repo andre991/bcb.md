@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4608"
+id: "bcb:resolucao:4608"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4608"
 titulo: "Resolução N° 4.608"
-data_publicacao: "2017-11-30"
+data: "2017-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "Define condições para o direcionamento da subexigibilidade do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4608"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-30"
 ementa: "Define condições para o direcionamento da subexigibilidade do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4608"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.608
 

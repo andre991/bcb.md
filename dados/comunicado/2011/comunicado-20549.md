@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20549"
+id: "bcb:comunicado:20549"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20549"
 titulo: "COMUNICADO N. 020549"
-data_publicacao: "2011-01-31"
+data: "2011-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica novas versões dos documentos 3020 e 3030, de que trata a Carta-Circular nº 3.419, de 2009, referentes ao Sistema de Informações de Créditos (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20549"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-31"
 ementa: "Comunica novas versões dos documentos 3020 e 3030, de que trata a Carta-Circular nº 3.419, de 2009, referentes ao Sistema de Informações de Créditos (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20549"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020549
 

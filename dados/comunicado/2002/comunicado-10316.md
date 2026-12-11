@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10316"
+id: "bcb:comunicado:10316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10316"
 titulo: "COMUNICADO N. 010316"
-data_publicacao: "2002-10-23"
+data: "2002-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento temporário da titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-23"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento temporário da titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010316
 

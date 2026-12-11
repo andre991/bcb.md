@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3105"
+id: "bcb:carta-circular:3105"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3105"
 titulo: "Carta Circular Nº 3.105"
-data_publicacao: "2003-11-06"
+data: "2003-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera funções de títulos contábeis do Cosif."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3105"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-06"
 ementa: "Altera funções de títulos contábeis do Cosif."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3105"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.105
 

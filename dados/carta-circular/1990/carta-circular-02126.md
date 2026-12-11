@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2126"
+id: "bcb:carta-circular:2126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2126"
 titulo: "Carta Circular Nº 2.126"
-data_publicacao: "1990-12-04"
+data: "1990-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Cria titulo e subtítulo para registro de descontos concedidos pelos agentes financeiros nas transferências e liquidações antecipadas de contratos no âmbito do SFH."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-04"
 ementa: "Cria titulo e subtítulo para registro de descontos concedidos pelos agentes financeiros nas transferências e liquidações antecipadas de contratos no âmbito do SFH."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.126
 

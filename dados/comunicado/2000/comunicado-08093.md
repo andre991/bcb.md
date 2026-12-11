@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8093"
+id: "bcb:comunicado:8093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8093"
 titulo: "COMUNICADO N. 008093"
-data_publicacao: "2000-12-21"
+data: "2000-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RESULTADO DE LEILAO DE VEN- DA A TERMO CONJUGADO COM LEILAO DE COMPRA A TERMO DE MOEDA ESTRANGEIRA"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-21"
 ementa: "DIVULGA RESULTADO DE LEILAO DE VEN- DA A TERMO CONJUGADO COM LEILAO DE COMPRA A TERMO DE MOEDA ESTRANGEIRA"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008093
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25141"
+id: "bcb:comunicado:25141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25141"
 titulo: "Comunicado Nº 25.141"
-data_publicacao: "2014-01-20"
+data: "2014-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica procedimentos e prazo para alterações de portas do MQ-Series nos ambientes de homologação da RSFN"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-20"
 ementa: "Comunica procedimentos e prazo para alterações de portas do MQ-Series nos ambientes de homologação da RSFN"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.141
 

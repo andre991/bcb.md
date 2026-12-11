@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26851"
+id: "bcb:comunicado:26851"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26851"
 titulo: "Comunicado Nº 26.851"
-data_publicacao: "2014-12-03"
+data: "2014-12-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Material de Construção de Governador Valadares, em transformação para cooperativa de crédito de livre admissão de associados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26851"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-03"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Material de Construção de Governador Valadares, em transformação para cooperativa de crédito de livre admissão de associados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26851"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.851
 

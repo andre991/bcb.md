@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39920"
+id: "bcb:comunicado:39920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39920"
 titulo: "Comunicado N° 39.920"
-data_publicacao: "2023-03-15"
+data: "2023-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-15"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.920
 

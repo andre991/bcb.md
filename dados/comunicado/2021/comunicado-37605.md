@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37605"
+id: "bcb:comunicado:37605"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37605"
 titulo: "Comunicado N° 37.605"
-data_publicacao: "2021-08-31"
+data: "2021-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em exercer o controle de Sociedade de Empréstimo entre Pessoas"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37605"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-31"
 ementa: "Divulga nome de pessoa com interesse em exercer o controle de Sociedade de Empréstimo entre Pessoas"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37605"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.605
 

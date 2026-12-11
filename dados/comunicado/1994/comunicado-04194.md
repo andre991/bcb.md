@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4194"
+id: "bcb:comunicado:4194"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4194"
 titulo: "COMUNICADO N. 004194"
-data_publicacao: "1994-09-26"
+data: "1994-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o fator de remuneracao das con- tas \"Depositos Especiais Remunerados- DER\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4194"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-26"
 ementa: "Divulga o fator de remuneracao das con- tas \"Depositos Especiais Remunerados- DER\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4194"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004194
 

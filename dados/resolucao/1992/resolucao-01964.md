@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1964"
+id: "bcb:resolucao:1964"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1964"
 titulo: "Resolução Nº 1.964"
-data_publicacao: "1992-09-25"
+data: "1992-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 - DISPÕE SOBRE O PAGAMENTO DAS EXPORTAÇÕES BRASILEIRAS E A CELEBRAÇÃO E LIQUIDAÇÃO DOS CORRESPONDENTES CONTRATOS DE CÂMBIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1964"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-25"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 - DISPÕE SOBRE O PAGAMENTO DAS EXPORTAÇÕES BRASILEIRAS E A CELEBRAÇÃO E LIQUIDAÇÃO DOS CORRESPONDENTES CONTRATOS DE CÂMBIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1964"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.964
 

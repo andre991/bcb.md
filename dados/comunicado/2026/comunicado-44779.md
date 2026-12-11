@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44779"
+id: "bcb:comunicado:44779"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44779"
 titulo: "Comunicado N° 44.779"
-data_publicacao: "2026-02-26"
+data: "2026-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Sociedade de Empréstimo entre Pessoas, conforme consta do pedido de autorização para alteração de controle de 13 de setembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44779"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-26"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de Sociedade de Empréstimo entre Pessoas, conforme consta do pedido de autorização para alteração de controle de 13 de setembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44779"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.779
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8454"
+id: "bcb:comunicado:8454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8454"
 titulo: "COMUNICADO N. 008454"
-data_publicacao: "2001-05-18"
+data: "2001-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica decisoes do Banco Central do Brasil, relativas a implementacao da Reestruturacao do Sistema de Pagamen- tos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-18"
 ementa: "Comunica decisoes do Banco Central do Brasil, relativas a implementacao da Reestruturacao do Sistema de Pagamen- tos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008454
 

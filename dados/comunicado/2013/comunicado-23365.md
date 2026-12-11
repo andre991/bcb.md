@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23365"
+id: "bcb:comunicado:23365"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23365"
 titulo: "Comunicado Nº 23.365"
-data_publicacao: "2013-01-14"
+data: "2013-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa GFI Brasil Corretora de Títulos e Valores Mobiliários Ltda. e de pretendentes a cargo de diretor na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23365"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-14"
 ementa: "Divulga Declaração de Propósito de constituição da empresa GFI Brasil Corretora de Títulos e Valores Mobiliários Ltda. e de pretendentes a cargo de diretor na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23365"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.365
 

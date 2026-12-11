@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14966"
+id: "bcb:comunicado:14966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14966"
 titulo: "COMUNICADO N. 014966"
-data_publicacao: "2006-10-13"
+data: "2006-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa MANAUS Distribuidora de Títulos e Valores Mobiliários LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-13"
 ementa: "Divulga Declaração de Propósito de constituição da empresa MANAUS Distribuidora de Títulos e Valores Mobiliários LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014966
 

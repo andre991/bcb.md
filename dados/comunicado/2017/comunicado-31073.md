@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31073"
+id: "bcb:comunicado:31073"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31073"
 titulo: "Comunicado N° 31.073"
-data_publicacao: "2017-08-08"
+data: "2017-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras a inclusão das Distribuidoras de Títulos e Valores Mobiliários, Corretoras de Títulos e Valores Mobiliários e Sociedades de Crédito, Financiamento e Investimento no Cadastro de Clientes do Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31073"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-08"
 ementa: "Comunica às instituições financeiras a inclusão das Distribuidoras de Títulos e Valores Mobiliários, Corretoras de Títulos e Valores Mobiliários e Sociedades de Crédito, Financiamento e Investimento no Cadastro de Clientes do Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31073"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.073
 

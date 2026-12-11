@@ -1,15 +1,20 @@
 ---
-id: "circular-2049"
+id: "bcb:circular:2049"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2049"
 titulo: "Circular Nº 2.049"
-data_publicacao: "1991-10-03"
+data: "1991-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGA O PRAZO PARA VIGÊNCIA DA CIRCULAR Nº 1.976, DE 20.06.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2049"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-03"
 ementa: "PRORROGA O PRAZO PARA VIGÊNCIA DA CIRCULAR Nº 1.976, DE 20.06.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2049"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.049
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-949"
+id: "bcb:carta-circular:949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "949"
 titulo: "Carta Circular Nº 949"
-data_publicacao: "1983-10-17"
+data: "1983-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-10-17"
 ementa: "Atualiza o MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 949
 

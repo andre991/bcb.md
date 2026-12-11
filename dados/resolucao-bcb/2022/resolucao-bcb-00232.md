@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-232"
+id: "bcb:resolucao-bcb:232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "232"
 titulo: "Resolução BCB N° 232"
-data_publicacao: "2022-07-27"
+data: "2022-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.809, de 25 de agosto de 2016, que estabelece os procedimentos para o reconhecimento de instrumentos mitigadores no cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWACPAD), para consolidar o disposto na Circular nº 3.877, de 8 de fevereiro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-07-27"
 ementa: "Altera a Circular nº 3.809, de 25 de agosto de 2016, que estabelece os procedimentos para o reconhecimento de instrumentos mitigadores no cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWACPAD), para consolidar o disposto na Circular nº 3.877, de 8 de fevereiro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 232
 

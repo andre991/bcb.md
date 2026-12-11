@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2257"
+id: "bcb:carta-circular:2257"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2257"
 titulo: "Carta Circular Nº 2.257"
-data_publicacao: "1992-02-19"
+data: "1992-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO DECRETO N. 99.179/90. SIMPLIFICACAO DOS PROCEDIMENTOS PARA A REMESSA AO EXTERIOR DO VALOR DE DESPESAS CAMBIAIS LIGADAS A EXPORTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2257"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-19"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO DECRETO N. 99.179/90. SIMPLIFICACAO DOS PROCEDIMENTOS PARA A REMESSA AO EXTERIOR DO VALOR DE DESPESAS CAMBIAIS LIGADAS A EXPORTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2257"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.257
 

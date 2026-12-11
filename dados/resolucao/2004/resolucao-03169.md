@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3169"
+id: "bcb:resolucao:3169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3169"
 titulo: "Resolução Nº 3.169"
-data_publicacao: "2004-01-30"
+data: "2004-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os prazos de vencimento de parcelas de operações de crédito destinadas ao financiamento de estocagem de álcool etílico combustível, amparadas em recursos oriundos da Contribuição de Intervenção no Domínio Econômico (Cide), contratadas sob a égide da Resolução 3.096, de 2003."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-30"
 ementa: "Altera os prazos de vencimento de parcelas de operações de crédito destinadas ao financiamento de estocagem de álcool etílico combustível, amparadas em recursos oriundos da Contribuição de Intervenção no Domínio Econômico (Cide), contratadas sob a égide da Resolução 3.096, de 2003."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.169
 

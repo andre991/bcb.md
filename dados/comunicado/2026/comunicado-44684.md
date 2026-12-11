@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44684"
+id: "bcb:comunicado:44684"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44684"
 titulo: "Comunicado N° 44.684"
-data_publicacao: "2026-02-06"
+data: "2026-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Cancelamento de Leilão de Swap Cambial Tradicional"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44684"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-06"
 ementa: "Cancelamento de Leilão de Swap Cambial Tradicional"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44684"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.684
 

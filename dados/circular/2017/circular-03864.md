@@ -1,15 +1,20 @@
 ---
-id: "circular-3864"
+id: "bcb:circular:3864"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3864"
 titulo: "Circular N° 3.864"
-data_publicacao: "2017-12-07"
+data: "2017-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 2.905, de 30 de junho de 1999, que dispõe acerca de prazos mínimos e da remuneração das operações ativas e passivas realizadas no mercado financeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3864"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-07"
 ementa: "Altera a Circular nº 2.905, de 30 de junho de 1999, que dispõe acerca de prazos mínimos e da remuneração das operações ativas e passivas realizadas no mercado financeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3864"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.864
 

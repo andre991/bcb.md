@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42847"
+id: "bcb:comunicado:42847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42847"
 titulo: "Comunicado N° 42.847"
-data_publicacao: "2025-02-17"
+data: "2025-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 6/3/2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-17"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra de moeda estrangeira no mercado interbancário de câmbio, na modalidade pós-fixado Selic, para fins de rolagem do vencimento de 6/3/2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.847
 

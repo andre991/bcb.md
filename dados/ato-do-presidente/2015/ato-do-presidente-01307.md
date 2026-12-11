@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1307"
+id: "bcb:ato-do-presidente:1307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1307"
 titulo: "Ato do Presidente N° 1.307"
-data_publicacao: "2015-10-07"
+data: "2015-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da Previbank S.A. Distribuidora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-07"
 ementa: "Decreta a liquidação extrajudicial da Previbank S.A. Distribuidora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.307
 

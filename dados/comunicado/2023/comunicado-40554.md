@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40554"
+id: "bcb:comunicado:40554"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40554"
 titulo: "Comunicado N° 40.554"
-data_publicacao: "2023-08-18"
+data: "2023-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de nova versão do Catálogo de Serviços do SFN e de alterações no Dicionário de Domínios e na Relação de Códigos de Erros."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40554"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-18"
 ementa: "Comunica a publicação de nova versão do Catálogo de Serviços do SFN e de alterações no Dicionário de Domínios e na Relação de Códigos de Erros."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40554"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.554
 

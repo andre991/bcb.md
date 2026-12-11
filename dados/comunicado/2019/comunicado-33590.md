@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33590"
+id: "bcb:comunicado:33590"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33590"
 titulo: "Comunicado N° 33.590"
-data_publicacao: "2019-05-20"
+data: "2019-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/07/2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33590"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-05-20"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/07/2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33590"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.590
 

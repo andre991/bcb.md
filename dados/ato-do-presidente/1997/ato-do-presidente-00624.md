@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-624"
+id: "bcb:ato-do-presidente:624"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "624"
 titulo: "ATO-PRESI N. 000624"
-data_publicacao: "1997-02-21"
+data: "1997-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da SPLIT DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 69.151.330/0001-84), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=624"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-21"
 ementa: "I - decretar a liquidacao extrajudicial da SPLIT DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 69.151.330/0001-84), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=624"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000624
 

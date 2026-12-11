@@ -1,15 +1,20 @@
 ---
-id: "circular-1706"
+id: "bcb:circular:1706"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1706"
 titulo: "Circular Nº 1.706"
-data_publicacao: "1990-05-02"
+data: "1990-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - ESTABELECE PROCEDIMENTOS PARA A CONVERSAO DE CRUZADOS NOVOS NOS TERMOS DA PARTARIA DO MINISTERIO DA ECONOMIA, FAZENDA E PLANEJAMENTO 191, DE 12/04/90 - ENTIDADES DE PREVIDENCIA ABERTAS, SOB REGIME DE LIQUIDACAO EXTRAJUDICIAL E DE SEUS CREDORES - NORMAS OPERACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1706"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-02"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - ESTABELECE PROCEDIMENTOS PARA A CONVERSAO DE CRUZADOS NOVOS NOS TERMOS DA PARTARIA DO MINISTERIO DA ECONOMIA, FAZENDA E PLANEJAMENTO 191, DE 12/04/90 - ENTIDADES DE PREVIDENCIA ABERTAS, SOB REGIME DE LIQUIDACAO EXTRAJUDICIAL E DE SEUS CREDORES - NORMAS OPERACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1706"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.706
 

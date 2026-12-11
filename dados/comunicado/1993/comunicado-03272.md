@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3272"
+id: "bcb:comunicado:3272"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3272"
 titulo: "COMUNICADO N. 003272"
-data_publicacao: "1993-04-06"
+data: "1993-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os fatores diarios de remunera- cao dos saldos das contas de deposito especial remunerado decorrentes da con- versao de que trata a Circular n. 2.001, de 06.08.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3272"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-06"
 ementa: "Divulga os fatores diarios de remunera- cao dos saldos das contas de deposito especial remunerado decorrentes da con- versao de que trata a Circular n. 2.001, de 06.08.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3272"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003272
 

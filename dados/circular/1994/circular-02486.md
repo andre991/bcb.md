@@ -1,15 +1,20 @@
 ---
-id: "circular-2486"
+id: "bcb:circular:2486"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2486"
 titulo: "Circular Nº 2.486"
-data_publicacao: "1994-09-30"
+data: "1994-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA ALTERAÇÃO NO REGULAMENTO DE CÂMBIO DE EXPORTAÇÃO INSTITUÍDO PELA CIRCULAR Nº 2.231, DE 25.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2486"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-30"
 ementa: "DIVULGA ALTERAÇÃO NO REGULAMENTO DE CÂMBIO DE EXPORTAÇÃO INSTITUÍDO PELA CIRCULAR Nº 2.231, DE 25.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2486"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.486
 

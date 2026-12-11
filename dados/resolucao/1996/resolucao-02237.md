@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2237"
+id: "bcb:resolucao:2237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2237"
 titulo: "Resolução Nº 2.237"
-data_publicacao: "1996-01-31"
+data: "1996-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Limita as operações de Antecipação da Receita Orçamentária (ARO) aos saldos que especifica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-31"
 ementa: "Limita as operações de Antecipação da Receita Orçamentária (ARO) aos saldos que especifica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.237
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-183"
+id: "bcb:resolucao:183"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "183"
 titulo: "Resolução Nº 183"
-data_publicacao: "1971-04-27"
+data: "1971-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "PASEP - PROGRAMA DE FORMACAO DO PATRIMONIO DO SERVIDOR PUBLICO - ANTEPROJETO DE REGULAMENTO - LEI COMPLEMENTAR 08, DE 03/12/70."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=183"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-04-27"
 ementa: "PASEP - PROGRAMA DE FORMACAO DO PATRIMONIO DO SERVIDOR PUBLICO - ANTEPROJETO DE REGULAMENTO - LEI COMPLEMENTAR 08, DE 03/12/70."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=183"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 183
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2019"
+id: "bcb:resolucao:2019"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2019"
 titulo: "Resolução Nº 2.019"
-data_publicacao: "1993-10-18"
+data: "1993-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece o Coeficiente de Equiparação Salarial (CES) para os financiamentos habitacionais regidos pela Lei nº 8.692, de 28.07.93, e altera o Regulamento anexo à Resolução nº 1.980 e a Resolução nº 1.981, ambas de 30.04.93."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2019"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-18"
 ementa: "Estabelece o Coeficiente de Equiparação Salarial (CES) para os financiamentos habitacionais regidos pela Lei nº 8.692, de 28.07.93, e altera o Regulamento anexo à Resolução nº 1.980 e a Resolução nº 1.981, ambas de 30.04.93."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2019"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.019
 

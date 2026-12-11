@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28254"
+id: "bcb:comunicado:28254"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28254"
 titulo: "Comunicado Nº 28.254"
-data_publicacao: "2015-08-05"
+data: "2015-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento do terceiro conjunto de nove moedas comemorativas do programa numismático dos Jogos Olímpicos e Paralímpicos Rio 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28254"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-05"
 ementa: "Divulga o lançamento do terceiro conjunto de nove moedas comemorativas do programa numismático dos Jogos Olímpicos e Paralímpicos Rio 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28254"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.254
 

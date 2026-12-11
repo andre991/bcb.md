@@ -1,15 +1,20 @@
 ---
-id: "circular-2478"
+id: "bcb:circular:2478"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2478"
 titulo: "Circular Nº 2.478"
-data_publicacao: "1994-09-14"
+data: "1994-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Segmento de Câmbio de Taxas Flutuantes - Atualização nº 36."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2478"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-14"
 ementa: "Segmento de Câmbio de Taxas Flutuantes - Atualização nº 36."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2478"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.478
 

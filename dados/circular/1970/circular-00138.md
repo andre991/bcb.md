@@ -1,15 +1,20 @@
 ---
-id: "circular-138"
+id: "bcb:circular:138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "138"
 titulo: "Circular Nº 138"
-data_publicacao: "1970-07-01"
+data: "1970-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "EXIMBANK - EXPORT IMPORT BANK OF THE UNITED STATES- EMPRESTIMOS A INSTITUICOES FINANCEIRAS, PARA REPASSE A EMPRESAS DE MENOR PORTE, APLICAVEL NA AQUISICAO DE MAQUINARIA, EQUIPAMENTOS, MATERIAIS E SERVICOS, DE ORIGEM AMERICANA. RELENDINGCREDITS. REFORMULACAO DAS CLAUSULAS CONTRATUAIS, A FIM DE ADAPTA-LASAOS REGULAMENTOS BRASILEIROS. SISTEMA OPERATIVO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-07-01"
 ementa: "EXIMBANK - EXPORT IMPORT BANK OF THE UNITED STATES- EMPRESTIMOS A INSTITUICOES FINANCEIRAS, PARA REPASSE A EMPRESAS DE MENOR PORTE, APLICAVEL NA AQUISICAO DE MAQUINARIA, EQUIPAMENTOS, MATERIAIS E SERVICOS, DE ORIGEM AMERICANA. RELENDINGCREDITS. REFORMULACAO DAS CLAUSULAS CONTRATUAIS, A FIM DE ADAPTA-LASAOS REGULAMENTOS BRASILEIROS. SISTEMA OPERATIVO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 138
 

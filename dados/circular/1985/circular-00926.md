@@ -1,15 +1,20 @@
 ---
-id: "circular-926"
+id: "bcb:circular:926"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "926"
 titulo: "Circular Nº 926"
-data_publicacao: "1985-05-07"
+data: "1985-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "ENDIVIDAMENTO PUBLICO - PROPOSTA DE ALTERACAO DA RESOLUCAO 991, DE 13/12/84 - REVOGACAO DA CIRCULAR 910, DE 16/01/85 E DA RESOLUCAO 991, DE 13/12/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=926"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-05-07"
 ementa: "ENDIVIDAMENTO PUBLICO - PROPOSTA DE ALTERACAO DA RESOLUCAO 991, DE 13/12/84 - REVOGACAO DA CIRCULAR 910, DE 16/01/85 E DA RESOLUCAO 991, DE 13/12/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=926"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 926
 

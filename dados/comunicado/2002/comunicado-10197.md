@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10197"
+id: "bcb:comunicado:10197"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10197"
 titulo: "COMUNICADO N. 010197"
-data_publicacao: "2002-10-03"
+data: "2002-10-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para acolhimento de propostas para compra de No- tas do Tesouro Nacional - Série D (NTN-D)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10197"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-03"
 ementa: "Divulga condições para acolhimento de propostas para compra de No- tas do Tesouro Nacional - Série D (NTN-D)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10197"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010197
 

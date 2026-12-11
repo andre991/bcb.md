@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3240"
+id: "bcb:resolucao:3240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3240"
 titulo: "Resolução Nº 3.240"
-data_publicacao: "2004-10-28"
+data: "2004-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o reembolso dos financiamentos de custeio de soja, safra 2004/2005, ao amparo de recursos controlados do crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-28"
 ementa: "Dispõe sobre o reembolso dos financiamentos de custeio de soja, safra 2004/2005, ao amparo de recursos controlados do crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.240
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5091"
+id: "bcb:resolucao-cmn:5091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5091"
 titulo: "Resolução CMN N° 5.091"
-data_publicacao: "2023-06-30"
+data: "2023-06-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Fixa a meta para a inflação e seu respectivo intervalo de tolerância para o ano de 2026."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-30"
 ementa: "Fixa a meta para a inflação e seu respectivo intervalo de tolerância para o ano de 2026."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.091
 

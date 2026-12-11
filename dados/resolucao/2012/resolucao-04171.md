@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4171"
+id: "bcb:resolucao:4171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4171"
 titulo: "Resolução Nº 4.171"
-data_publicacao: "2012-12-20"
+data: "2012-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios, condições e prazos para a concessão de financiamentos ao amparo de recursos do Fundo de Desenvolvimento da Amazônia (FDA), do Fundo de Desenvolvimento do Nordeste (FDNE) e do Fundo de Desenvolvimento do Centro-Oeste (FDCO), inclusive aqueles passíveis de subvenção econômica pela União a instituições financeiras oficiais federais, define a remuneração dessas instituições enquanto agentes operadores dos Fundos e regulamenta a assunção de risco integral pelos agentes operadores em financiamentos já contratados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-20"
 ementa: "Estabelece critérios, condições e prazos para a concessão de financiamentos ao amparo de recursos do Fundo de Desenvolvimento da Amazônia (FDA), do Fundo de Desenvolvimento do Nordeste (FDNE) e do Fundo de Desenvolvimento do Centro-Oeste (FDCO), inclusive aqueles passíveis de subvenção econômica pela União a instituições financeiras oficiais federais, define a remuneração dessas instituições enquanto agentes operadores dos Fundos e regulamenta a assunção de risco integral pelos agentes operadores em financiamentos já contratados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.171
 

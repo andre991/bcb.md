@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30703"
+id: "bcb:comunicado:30703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30703"
 titulo: "Comunicado N° 30.703"
-data_publicacao: "2017-05-05"
+data: "2017-05-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Mercantil do Brasil Financeira S.A. Crédito, Financiamento e Investimentos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-05-05"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Mercantil do Brasil Financeira S.A. Crédito, Financiamento e Investimentos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.703
 

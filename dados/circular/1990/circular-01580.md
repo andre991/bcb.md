@@ -1,15 +1,20 @@
 ---
-id: "circular-1580"
+id: "bcb:circular:1580"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1580"
 titulo: "Circular Nº 1.580"
-data_publicacao: "1990-02-14"
+data: "1990-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "(SCCOP) E OUTROS PAPEIS - REAJUSTE DO VALOR LIMITE DOS CHEQUES PARA TROCA NAS SESSOES ESPECIFICAS PARA NCZ$2.999,99. ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1580"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-14"
 ementa: "(SCCOP) E OUTROS PAPEIS - REAJUSTE DO VALOR LIMITE DOS CHEQUES PARA TROCA NAS SESSOES ESPECIFICAS PARA NCZ$2.999,99. ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1580"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.580
 

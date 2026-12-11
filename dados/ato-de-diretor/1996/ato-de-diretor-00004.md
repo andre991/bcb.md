@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-4"
+id: "bcb:ato-de-diretor:4"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "4"
 titulo: "ATO-DE-DIRETOR N. 000004"
-data_publicacao: "1996-09-18"
+data: "1996-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO nas empresas BANCO UNIVERSAL S.A. (CGC n. 68.700.376/0001-42), TAS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 86.766.102/0001-38), ambas em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ), COMISSAO composta pelo Sr. WALDEMIRO LAZARO MENDES FERREIRA (matricula n. 9.622.500-9), na funcao de Presidente, e pelos Srs. JOAO DE ALMEIDA MARTINS (matri- cula n. 4.724.698-7) e LEA MARIA DOMINGUES (matricula n² 6.170.104- 1), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=4"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-18"
 ementa: "nomear, para proceder a INQUERITO nas empresas BANCO UNIVERSAL S.A. (CGC n. 68.700.376/0001-42), TAS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 86.766.102/0001-38), ambas em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ), COMISSAO composta pelo Sr. WALDEMIRO LAZARO MENDES FERREIRA (matricula n. 9.622.500-9), na funcao de Presidente, e pelos Srs. JOAO DE ALMEIDA MARTINS (matri- cula n. 4.724.698-7) e LEA MARIA DOMINGUES (matricula n² 6.170.104- 1), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=4"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000004
 

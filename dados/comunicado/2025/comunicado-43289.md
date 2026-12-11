@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43289"
+id: "bcb:comunicado:43289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43289"
 titulo: "Comunicado N° 43.289"
-data_publicacao: "2025-06-09"
+data: "2025-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 6 de junho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-09"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 6 de junho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.289
 

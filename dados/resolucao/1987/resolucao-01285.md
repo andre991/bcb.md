@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1285"
+id: "bcb:resolucao:1285"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1285"
 titulo: "Resolução Nº 1.285"
-data_publicacao: "1987-03-20"
+data: "1987-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA BRASILEIRO DE POUPANCA E EMPRESTIMO (SBPE) - REGULAMENTACAO DA CADERNETA DE POUPANCA DO TIPO PECULIO, INSTITUIDA PELO DECRETO-LEI 2301, DE 21/11/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1285"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-20"
 ementa: "SISTEMA BRASILEIRO DE POUPANCA E EMPRESTIMO (SBPE) - REGULAMENTACAO DA CADERNETA DE POUPANCA DO TIPO PECULIO, INSTITUIDA PELO DECRETO-LEI 2301, DE 21/11/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1285"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.285
 

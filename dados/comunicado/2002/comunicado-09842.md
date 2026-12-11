@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9842"
+id: "bcb:comunicado:9842"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9842"
 titulo: "COMUNICADO N. 009842"
-data_publicacao: "2002-08-01"
+data: "2002-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Villa Del Rey Consorcio de Imoveis S/C Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9842"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-01"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Villa Del Rey Consorcio de Imoveis S/C Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9842"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009842
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-378"
+id: "bcb:circular:378"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "378"
 titulo: "Circular Nº 378"
-data_publicacao: "1978-06-20"
+data: "1978-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS DOS BANCOS COMERCIAIS - NOVA SISTEMATICA DE AJUSTAMENTO - TAXA ALINHADA A DAS OPERACOES INTRALIMITES DE ASSISTENCIA FINANCEIRA DE EMERGENCIA - ALTERACOES NOS FORMULARIOS E NO MNI."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=378"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-06-20"
 ementa: "DEPOSITOS COMPULSORIOS DOS BANCOS COMERCIAIS - NOVA SISTEMATICA DE AJUSTAMENTO - TAXA ALINHADA A DAS OPERACOES INTRALIMITES DE ASSISTENCIA FINANCEIRA DE EMERGENCIA - ALTERACOES NOS FORMULARIOS E NO MNI."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=378"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 378
 

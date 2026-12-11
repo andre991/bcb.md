@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3826"
+id: "bcb:resolucao:3826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3826"
 titulo: "Resolução Nº 3.826"
-data_publicacao: "2009-12-16"
+data: "2009-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para o embarque de mercadorias ou para a prestação de serviços com entrega de documentos pactuada em contrato de câmbio de exportação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-16"
 ementa: "Prorroga o prazo para o embarque de mercadorias ou para a prestação de serviços com entrega de documentos pactuada em contrato de câmbio de exportação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.826
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4403"
+id: "bcb:comunicado:4403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4403"
 titulo: "COMUNICADO N. 004403"
-data_publicacao: "1995-01-19"
+data: "1995-01-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-01-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004403
 

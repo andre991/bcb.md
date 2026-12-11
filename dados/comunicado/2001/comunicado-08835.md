@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8835"
+id: "bcb:comunicado:8835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8835"
 titulo: "COMUNICADO N. 008835"
-data_publicacao: "2001-09-12"
+data: "2001-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga normativos da area de cambio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-12"
 ementa: "Revoga normativos da area de cambio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008835
 

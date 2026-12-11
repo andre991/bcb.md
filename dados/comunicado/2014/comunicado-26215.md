@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26215"
+id: "bcb:comunicado:26215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26215"
 titulo: "Comunicado Nº 26.215"
-data_publicacao: "2014-07-29"
+data: "2014-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-29"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.215
 

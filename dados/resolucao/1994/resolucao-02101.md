@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2101"
+id: "bcb:resolucao:2101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2101"
 titulo: "Resolução Nº 2.101"
-data_publicacao: "1994-08-25"
+data: "1994-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Crédito Rural. Programa de Valorização da Pequena Produção Rural (PROVAPE) Safra de Verão 1994/95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-25"
 ementa: "Crédito Rural. Programa de Valorização da Pequena Produção Rural (PROVAPE) Safra de Verão 1994/95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.101
 

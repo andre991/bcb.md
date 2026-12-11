@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-746"
+id: "bcb:instrucao-normativa-bcb:746"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "746"
 titulo: "Instrução Normativa BCB N° 746"
-data_publicacao: "2026-06-16"
+data: "2026-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 512, de 30 de agosto de 2024, que dispõe sobre os limites de valor para as transações no âmbito do Pix, para ajustar dispositivos relacionados ao limite de valor que deve ser observado para a iniciação de transações por aproximação e para a iniciação de transações por meio do compartilhamento do serviço de iniciação de transação de pagamento sem redirecionamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=746"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-16"
 ementa: "Altera a Instrução Normativa BCB nº 512, de 30 de agosto de 2024, que dispõe sobre os limites de valor para as transações no âmbito do Pix, para ajustar dispositivos relacionados ao limite de valor que deve ser observado para a iniciação de transações por aproximação e para a iniciação de transações por meio do compartilhamento do serviço de iniciação de transação de pagamento sem redirecionamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=746"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 746
 

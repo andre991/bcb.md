@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11678"
+id: "bcb:comunicado:11678"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11678"
 titulo: "COMUNICADO N. 011678"
-data_publicacao: "2003-12-12"
+data: "2003-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece serviços referentes ao Sistema de Informações de Crédito-SCR a usuários do Sis- tema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11678"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-12"
 ementa: "Estabelece serviços referentes ao Sistema de Informações de Crédito-SCR a usuários do Sis- tema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11678"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011678
 

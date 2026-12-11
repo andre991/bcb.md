@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1051"
+id: "bcb:ato-do-presidente:1051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1051"
 titulo: "ATO-PRESI N. 001051"
-data_publicacao: "2003-11-27"
+data: "2003-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 936, de 02.08.2001, publicado no Diário Oficial da União de 08.08.2001, a MARLIN S.A. CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS (CNPJ 28.317.501/0001-15), com sede no Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-27"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 936, de 02.08.2001, publicado no Diário Oficial da União de 08.08.2001, a MARLIN S.A. CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS (CNPJ 28.317.501/0001-15), com sede no Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001051
 

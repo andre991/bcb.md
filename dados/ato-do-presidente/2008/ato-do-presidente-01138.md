@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1138"
+id: "bcb:ato-do-presidente:1138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1138"
 titulo: "ATO-PRESI N. 001138"
-data_publicacao: "2008-03-19"
+data: "2008-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "I) declarar cessada a liquidação extrajudicial a que a GNPP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.(CNPJ 17.302.522/0001-40), com sede no Rio de Janeiro (RJ), foi submetida pelo Ato PRESI 422, de 05 de dezembro de 1995, publicado no Diário Oficial da União de 06 de dezembro de 1995;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-03-19"
 ementa: "I) declarar cessada a liquidação extrajudicial a que a GNPP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.(CNPJ 17.302.522/0001-40), com sede no Rio de Janeiro (RJ), foi submetida pelo Ato PRESI 422, de 05 de dezembro de 1995, publicado no Diário Oficial da União de 06 de dezembro de 1995;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001138
 

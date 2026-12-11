@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4202"
+id: "bcb:resolucao:4202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4202"
 titulo: "Resolução Nº 4.202"
-data_publicacao: "2013-03-28"
+data: "2013-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a abertura e a manutenção, no Banco Central do Brasil, de contas de depósito em reais tituladas por bancos centrais estrangeiros destinadas à realização de operações de swap de moedas locais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-28"
 ementa: "Regulamenta a abertura e a manutenção, no Banco Central do Brasil, de contas de depósito em reais tituladas por bancos centrais estrangeiros destinadas à realização de operações de swap de moedas locais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.202
 

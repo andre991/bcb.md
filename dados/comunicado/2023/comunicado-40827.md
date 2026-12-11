@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40827"
+id: "bcb:comunicado:40827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40827"
 titulo: "Comunicado N° 40.827"
-data_publicacao: "2023-10-25"
+data: "2023-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em participar do controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-25"
 ementa: "Divulga nomes de pessoas com interesse em participar do controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.827
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1032"
+id: "bcb:ato-do-presidente:1032"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1032"
 titulo: "ATO-PRESI N. 001032"
-data_publicacao: "2003-06-11"
+data: "2003-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 897, de 13.07.2000, publicado no Diário Oficial da União de 14.07.2000, o BANCO HEXABANCO S.A. (CNPJ 47.206.529/0001-20), com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1032"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-11"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetido, pelo Ato PRESI 897, de 13.07.2000, publicado no Diário Oficial da União de 14.07.2000, o BANCO HEXABANCO S.A. (CNPJ 47.206.529/0001-20), com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1032"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001032
 

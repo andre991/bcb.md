@@ -1,15 +1,20 @@
 ---
-id: "circular-467"
+id: "bcb:circular:467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "467"
 titulo: "Circular Nº 467"
-data_publicacao: "1979-10-24"
+data: "1979-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO ROTATIVO DE CUSTEIO AGRICOLA - ALTERACAO DE NORMAS PARA CONCESSAO - VALOR DE 100 VEZES O VBC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-10-24"
 ementa: "CREDITO ROTATIVO DE CUSTEIO AGRICOLA - ALTERACAO DE NORMAS PARA CONCESSAO - VALOR DE 100 VEZES O VBC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 467
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1120"
+id: "bcb:circular:1120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1120"
 titulo: "Circular Nº 1.120"
-data_publicacao: "1987-01-30"
+data: "1987-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO DE INVESTIMENTO - SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO. SOCIEDADES DE CREDITO IMOBILIARIO. OPERACOES COM PESSOAS FISICAS E AQUISICAO DE DIREITOS CREDITORIOS VINCULADOS A ESTAS OPERACOES. DISCIPLINAMENTO - REVOGACAO DAS CIRCULARES 1045, 1059, 1092 E DAS CARTAS-CIRCULARES 1431, 1433, 1482."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-01-30"
 ementa: "BANCO DE INVESTIMENTO - SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO. SOCIEDADES DE CREDITO IMOBILIARIO. OPERACOES COM PESSOAS FISICAS E AQUISICAO DE DIREITOS CREDITORIOS VINCULADOS A ESTAS OPERACOES. DISCIPLINAMENTO - REVOGACAO DAS CIRCULARES 1045, 1059, 1092 E DAS CARTAS-CIRCULARES 1431, 1433, 1482."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.120
 

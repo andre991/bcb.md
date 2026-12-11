@@ -1,15 +1,20 @@
 ---
-id: "circular-3215"
+id: "bcb:circular:3215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3215"
 titulo: "Circular Nº 3.215"
-data_publicacao: "2003-12-12"
+data: "2003-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relativos à remessa de estatutos e contratos sociais de instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e de administradoras de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-12-12"
 ementa: "Estabelece procedimentos relativos à remessa de estatutos e contratos sociais de instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e de administradoras de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.215
 

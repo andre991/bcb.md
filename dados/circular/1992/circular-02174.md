@@ -1,15 +1,20 @@
 ---
-id: "circular-2174"
+id: "bcb:circular:2174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2174"
 titulo: "Circular Nº 2.174"
-data_publicacao: "1992-05-06"
+data: "1992-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA PARÂMETROS DE CLASSIFICAÇÃO DE PRODUTORES PARA EFEITOS DO CRÉDITO RURAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-06"
 ementa: "ATUALIZA PARÂMETROS DE CLASSIFICAÇÃO DE PRODUTORES PARA EFEITOS DO CRÉDITO RURAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.174
 

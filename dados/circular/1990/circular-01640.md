@@ -1,15 +1,20 @@
 ---
-id: "circular-1640"
+id: "bcb:circular:1640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1640"
 titulo: "Circular Nº 1.640"
-data_publicacao: "1990-03-30"
+data: "1990-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - HORARIO DE EXPEDIENTE BANCARIO PARA ATENDIMENTO AO PUBLICO NOS DIAS 02 A 30/04/90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-30"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - HORARIO DE EXPEDIENTE BANCARIO PARA ATENDIMENTO AO PUBLICO NOS DIAS 02 A 30/04/90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.640
 

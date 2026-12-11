@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32403"
+id: "bcb:comunicado:32403"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32403"
 titulo: "Comunicado N° 32.403"
-data_publicacao: "2018-08-08"
+data: "2018-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Super Pagamentos e Administração de Meios Eletrônicos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32403"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Super Pagamentos e Administração de Meios Eletrônicos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32403"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.403
 

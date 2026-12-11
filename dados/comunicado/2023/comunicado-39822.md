@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39822"
+id: "bcb:comunicado:39822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39822"
 titulo: "Comunicado N° 39.822"
-data_publicacao: "2023-02-17"
+data: "2023-02-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Central Cooperativa de Crédito no Estado do Espírito Santo - Cecoop, em consonância com o disposto no artigo 23, inciso I e §1º, inciso I, da Resolução nº 4.970, de 25 de novembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-17"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Central Cooperativa de Crédito no Estado do Espírito Santo - Cecoop, em consonância com o disposto no artigo 23, inciso I e §1º, inciso I, da Resolução nº 4.970, de 25 de novembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.822
 

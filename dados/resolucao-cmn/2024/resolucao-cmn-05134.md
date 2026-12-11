@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5134"
+id: "bcb:resolucao-cmn:5134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5134"
 titulo: "Resolução CMN N° 5.134"
-data_publicacao: "2024-05-13"
+data: "2024-05-13"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre os critérios para a mensuração da provisão para créditos de liquidação duvidosa das operações renegociadas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil em virtude das consequências econômicas derivadas de eventos climáticos no estado do Rio Grande do Sul."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-13"
 ementa: "Dispõe sobre os critérios para a mensuração da provisão para créditos de liquidação duvidosa das operações renegociadas pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil em virtude das consequências econômicas derivadas de eventos climáticos no estado do Rio Grande do Sul."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.134
 

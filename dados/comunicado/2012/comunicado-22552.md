@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22552"
+id: "bcb:comunicado:22552"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22552"
 titulo: "Comunicado Nº 22.552"
-data_publicacao: "2012-05-29"
+data: "2012-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os limites para consulta às informações de clientes no âmbito do Sistema de Informações de Créditos (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22552"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-29"
 ementa: "Comunica os limites para consulta às informações de clientes no âmbito do Sistema de Informações de Créditos (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22552"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.552
 

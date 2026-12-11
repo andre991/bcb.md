@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41939"
+id: "bcb:comunicado:41939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41939"
 titulo: "Comunicado N° 41.939"
-data_publicacao: "2024-08-02"
+data: "2024-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga orientações sobre agendamento, registro e realização de audiências de membros da Diretoria Colegiada do Banco Central do Brasil com público audiente externo e sobre participação desses membros como palestrantes em eventos externos que tratem de conjuntura econômica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-02"
 ementa: "Divulga orientações sobre agendamento, registro e realização de audiências de membros da Diretoria Colegiada do Banco Central do Brasil com público audiente externo e sobre participação desses membros como palestrantes em eventos externos que tratem de conjuntura econômica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.939
 

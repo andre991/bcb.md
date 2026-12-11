@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24520"
+id: "bcb:comunicado:24520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24520"
 titulo: "Comunicado Nº 24.520"
-data_publicacao: "2013-09-18"
+data: "2013-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Pimenta Ltda. - Sicoob Credipimenta."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-18"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Pimenta Ltda. - Sicoob Credipimenta."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.520
 

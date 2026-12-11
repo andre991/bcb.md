@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4956"
+id: "bcb:comunicado:4956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4956"
 titulo: "COMUNICADO N. 004956"
-data_publicacao: "1996-01-05"
+data: "1996-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 04 de janeiro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-05"
 ementa: "Divulga a taxa referencial-TR e a taxa basica financeira-TBF relativas ao dia 04 de janeiro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004956
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2783"
+id: "bcb:circular:2783"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2783"
 titulo: "Circular Nº 2.783"
-data_publicacao: "1997-11-13"
+data: "1997-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece prazos mínimos para a contratação, renovação e prorrogação de operações de empréstimo externo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2783"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-13"
 ementa: "Estabelece prazos mínimos para a contratação, renovação e prorrogação de operações de empréstimo externo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2783"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.783
 

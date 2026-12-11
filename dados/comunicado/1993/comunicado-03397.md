@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3397"
+id: "bcb:comunicado:3397"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3397"
 titulo: "COMUNICADO N. 003397"
-data_publicacao: "1993-07-08"
+data: "1993-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA OS VALORES PARA EFEITO DE CO- BRANCA DAS TAXAS DE SERVICO PREVISTAS NO REGULAMENTO ANEXO A RESOLUCAO N. 1.682, DE 31.01.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3397"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-08"
 ementa: "ALTERA OS VALORES PARA EFEITO DE CO- BRANCA DAS TAXAS DE SERVICO PREVISTAS NO REGULAMENTO ANEXO A RESOLUCAO N. 1.682, DE 31.01.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3397"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003397
 

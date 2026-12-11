@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44297"
+id: "bcb:comunicado:44297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44297"
 titulo: "Comunicado N° 44.297"
-data_publicacao: "2025-11-28"
+data: "2025-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições para a realização de operações compromissadas conjugadas com instituições credenciadas a operar como dealers com o Demab."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-28"
 ementa: "Divulga as condições para a realização de operações compromissadas conjugadas com instituições credenciadas a operar como dealers com o Demab."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.297
 

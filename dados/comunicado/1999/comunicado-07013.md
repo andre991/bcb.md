@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7013"
+id: "bcb:comunicado:7013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7013"
 titulo: "COMUNICADO N. 007013"
-data_publicacao: "1999-10-26"
+data: "1999-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Informa a divulgacao de boletins intermediarios com as taxas prati- cadas no mercado de cambio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-26"
 ementa: "Informa a divulgacao de boletins intermediarios com as taxas prati- cadas no mercado de cambio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007013
 

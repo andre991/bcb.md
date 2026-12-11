@@ -1,15 +1,20 @@
 ---
-id: "circular-1171"
+id: "bcb:circular:1171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1171"
 titulo: "Circular Nº 1.171"
-data_publicacao: "1987-05-14"
+data: "1987-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "ATUALIZA O PLANO CONTABIL DOS BANCOS COMERCIAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-05-14"
 ementa: "ATUALIZA O PLANO CONTABIL DOS BANCOS COMERCIAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.171
 

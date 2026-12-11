@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30653"
+id: "bcb:comunicado:30653"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30653"
 titulo: "Comunicado N° 30.653"
-data_publicacao: "2017-04-20"
+data: "2017-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco do Estado de Sergipe S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30653"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-04-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco do Estado de Sergipe S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30653"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.653
 

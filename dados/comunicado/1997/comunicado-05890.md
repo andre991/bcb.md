@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5890"
+id: "bcb:comunicado:5890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5890"
 titulo: "COMUNICADO N. 005890"
-data_publicacao: "1997-11-07"
+data: "1997-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica prorrogacao do horario limite para constituicao do deposito volunta- rio com recursos dos Fundos de Investi- mento Financeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-07"
 ementa: "Comunica prorrogacao do horario limite para constituicao do deposito volunta- rio com recursos dos Fundos de Investi- mento Financeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005890
 

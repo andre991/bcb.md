@@ -1,15 +1,20 @@
 ---
-id: "resolucao-84"
+id: "bcb:resolucao:84"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "84"
 titulo: "Resolução Nº 84"
-data_publicacao: "1968-01-03"
+data: "1968-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "POSICOES DE CAMBIO - REGISTRO DAS OPERACOES DE CAMBIO SACADO MANUAL - VENDAS DE CAMBIO PARA ATENDER A GASTOS PESSOAIS DE VIAJANTES, INTRODUZINDO, PROCEDIMENTO BUROCRATICO MAIS SIMPLIFICADO - REVOGA OS ITENS II E IV DA RESOLUCAO 62, DE 17/08/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=84"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1968-01-03"
 ementa: "POSICOES DE CAMBIO - REGISTRO DAS OPERACOES DE CAMBIO SACADO MANUAL - VENDAS DE CAMBIO PARA ATENDER A GASTOS PESSOAIS DE VIAJANTES, INTRODUZINDO, PROCEDIMENTO BUROCRATICO MAIS SIMPLIFICADO - REVOGA OS ITENS II E IV DA RESOLUCAO 62, DE 17/08/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=84"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 84
 

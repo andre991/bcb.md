@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4894"
+id: "bcb:resolucao-cmn:4894"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4894"
 titulo: "Resolução CMN N° 4.894"
-data_publicacao: "2021-02-26"
+data: "2021-02-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Prorroga as medidas de caráter emergencial de que trata a Resolução nº 4.810, de 30 de abril de 2020, aplicáveis aos procedimentos relativos à concessão, ao controle e à fiscalização das operações de crédito rural, em decorrência das medidas de distanciamento social adotadas para mitigar os impactos da pandemia provocada pela Covid-19."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4894"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-26"
 ementa: "Prorroga as medidas de caráter emergencial de que trata a Resolução nº 4.810, de 30 de abril de 2020, aplicáveis aos procedimentos relativos à concessão, ao controle e à fiscalização das operações de crédito rural, em decorrência das medidas de distanciamento social adotadas para mitigar os impactos da pandemia provocada pela Covid-19."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4894"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.894
 

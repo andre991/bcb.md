@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1288"
+id: "bcb:resolucao:1288"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1288"
 titulo: "Resolução Nº 1.288"
-data_publicacao: "1987-03-20"
+data: "1987-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - ALTERACAO DE QUATRO PARA SEIS MESES, DO PRAZO MAXIMO PARA AS OPERACOES DE FINANCIAMENTO DE BENS E SERVICOS FIXADO NA ALINEA \"C\" DO ITEM I DA RESOLUCAO 1094, DE 20/02/86, PRATICADO PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO, OPERACAO COM REAJUSTES A TAXAS POS-FIXADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1288"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-03-20"
 ementa: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - ALTERACAO DE QUATRO PARA SEIS MESES, DO PRAZO MAXIMO PARA AS OPERACOES DE FINANCIAMENTO DE BENS E SERVICOS FIXADO NA ALINEA \"C\" DO ITEM I DA RESOLUCAO 1094, DE 20/02/86, PRATICADO PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO, OPERACAO COM REAJUSTES A TAXAS POS-FIXADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1288"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.288
 

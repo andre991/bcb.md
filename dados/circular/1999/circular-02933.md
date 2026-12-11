@@ -1,15 +1,20 @@
 ---
-id: "circular-2933"
+id: "bcb:circular:2933"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2933"
 titulo: "Circular Nº 2.933"
-data_publicacao: "1999-09-30"
+data: "1999-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Mantém a fixação dos encargos financeiros das operações de assistência financeira com base na Taxa SELIC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2933"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-30"
 ementa: "Mantém a fixação dos encargos financeiros das operações de assistência financeira com base na Taxa SELIC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2933"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.933
 

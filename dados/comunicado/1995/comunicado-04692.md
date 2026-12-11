@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4692"
+id: "bcb:comunicado:4692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4692"
 titulo: "COMUNICADO N. 004692"
-data_publicacao: "1995-07-24"
+data: "1995-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial-TR e a taxa basi- ca financeira-TBF relativas ao dia 21 de ju- lho de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-24"
 ementa: "Divulga a taxa referencial-TR e a taxa basi- ca financeira-TBF relativas ao dia 21 de ju- lho de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004692
 

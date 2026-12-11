@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35822"
+id: "bcb:comunicado:35822"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35822"
 titulo: "Comunicado N° 35.822"
-data_publicacao: "2020-06-18"
+data: "2020-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações complementares sobre a utilização das mensagens de afastamento de sigilo bancário do Catálogo 4.14 do CCS (mensagens CCS0011 e CCS0012)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35822"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-18"
 ementa: "Divulga informações complementares sobre a utilização das mensagens de afastamento de sigilo bancário do Catálogo 4.14 do CCS (mensagens CCS0011 e CCS0012)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35822"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.822
 

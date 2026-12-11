@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2165"
+id: "bcb:carta-circular:2165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2165"
 titulo: "Carta Circular Nº 2.165"
-data_publicacao: "1991-05-13"
+data: "1991-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "INFORMA ACERCA DOS CRITERIOS PARA AUTORIZACAO E REGISTRO RELATIVOS A INVESTIMENTOS DE CAPITAL ESTRANGEIRO, SOB A FORMA DE CONFERENCIA DE BENS IMPORTADOS SEM COBERTURA CAMBIAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-13"
 ementa: "INFORMA ACERCA DOS CRITERIOS PARA AUTORIZACAO E REGISTRO RELATIVOS A INVESTIMENTOS DE CAPITAL ESTRANGEIRO, SOB A FORMA DE CONFERENCIA DE BENS IMPORTADOS SEM COBERTURA CAMBIAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.165
 

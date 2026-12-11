@@ -1,15 +1,20 @@
 ---
-id: "circular-2153"
+id: "bcb:circular:2153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2153"
 titulo: "Circular Nº 2.153"
-data_publicacao: "1992-04-06"
+data: "1992-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "REGULAMENTA AS DISPOSIÇÕES DAS CIRCULARES NºS 1.742, DE 29.05.90, 1.788, DE 31.07.90, E 1.878, DE 09.01.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-06"
 ementa: "REGULAMENTA AS DISPOSIÇÕES DAS CIRCULARES NºS 1.742, DE 29.05.90, 1.788, DE 31.07.90, E 1.878, DE 09.01.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.153
 

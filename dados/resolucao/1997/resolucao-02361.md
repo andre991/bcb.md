@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2361"
+id: "bcb:resolucao:2361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2361"
 titulo: "Resolução Nº 2.361"
-data_publicacao: "1997-02-28"
+data: "1997-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação de prazo de vencimento de operações de custeio de trigo da safra 1996."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-28"
 ementa: "Dispõe sobre prorrogação de prazo de vencimento de operações de custeio de trigo da safra 1996."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.361
 

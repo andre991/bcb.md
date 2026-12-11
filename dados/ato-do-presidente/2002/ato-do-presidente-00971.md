@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-971"
+id: "bcb:ato-do-presidente:971"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "971"
 titulo: "ATO-PRESI N. 000971"
-data_publicacao: "2002-05-16"
+data: "2002-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidação extrajudicial da XIMENES ORGANIZAÇÃO E EMPREENDIMENTOS S/C LTDA. (CNPJ 78.213.709/0001-62), com sede em Botucatu (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=971"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-16"
 ementa: "I - decretar a liquidação extrajudicial da XIMENES ORGANIZAÇÃO E EMPREENDIMENTOS S/C LTDA. (CNPJ 78.213.709/0001-62), com sede em Botucatu (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=971"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000971
 

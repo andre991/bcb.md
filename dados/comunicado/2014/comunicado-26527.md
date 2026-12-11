@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26527"
+id: "bcb:comunicado:26527"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26527"
 titulo: "Comunicado Nº 26.527"
-data_publicacao: "2014-10-01"
+data: "2014-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Central de Crédito de Mato Grosso do Sul, Goiás, Distrito Federal e Tocantins - Central Sicredi Brasil Central."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26527"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-01"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Central de Crédito de Mato Grosso do Sul, Goiás, Distrito Federal e Tocantins - Central Sicredi Brasil Central."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26527"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.527
 

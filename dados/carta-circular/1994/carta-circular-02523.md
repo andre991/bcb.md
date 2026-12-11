@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2523"
+id: "bcb:carta-circular:2523"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2523"
 titulo: "Carta Circular Nº 2.523"
-data_publicacao: "1994-12-26"
+data: "1994-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os anexos II, III e V da Circular n. 2.466, de 18.08.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2523"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-26"
 ementa: "Altera os anexos II, III e V da Circular n. 2.466, de 18.08.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2523"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.523
 

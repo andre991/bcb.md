@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33665"
+id: "bcb:comunicado:33665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33665"
 titulo: "Comunicado N° 33.665"
-data_publicacao: "2019-06-04"
+data: "2019-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento do Sudoeste Sicredi Sudoeste MT PA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-04"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento do Sudoeste Sicredi Sudoeste MT PA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.665
 

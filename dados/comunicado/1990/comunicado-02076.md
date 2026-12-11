@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2076"
+id: "bcb:comunicado:2076"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2076"
 titulo: "COMUNICADO N. 002076"
-data_publicacao: "1990-04-09"
+data: "1990-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSA DE DEPOSITO NO BANCO CENTRAL SOB A RESOLUCAO N. 1.564, DE 16.01.89, AS RECEITAS DE PASSAGENS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2076"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-09"
 ementa: "DISPENSA DE DEPOSITO NO BANCO CENTRAL SOB A RESOLUCAO N. 1.564, DE 16.01.89, AS RECEITAS DE PASSAGENS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2076"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002076
 

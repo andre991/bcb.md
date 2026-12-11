@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1474"
+id: "bcb:resolucao:1474"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1474"
 titulo: "Resolução Nº 1.474"
-data_publicacao: "1988-03-29"
+data: "1988-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "ARRENDAMENTO MERCANTIL - PROPOE FACULTAR AS SOCIEDADES DE ARRENDAMENTO MERCANTIL A AQUISICAO, NO MERCADO INTERNO, DE DIREITOS E OBRIGACOES DECORRENTES DE CONTRATOS DE ARRENDAMENTO CELEBRADOS COM ENTIDADES NO EXTERIOR, COM A FINALIDADE EXCLUSIVA DE POSTERIOR SUBARRENDAMENTO DOS BENS, CONFORME ARTIGO 16 DO REGULAMENTO ANEXO A RESOLUCAO 980, DE 13/12/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1474"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-03-29"
 ementa: "ARRENDAMENTO MERCANTIL - PROPOE FACULTAR AS SOCIEDADES DE ARRENDAMENTO MERCANTIL A AQUISICAO, NO MERCADO INTERNO, DE DIREITOS E OBRIGACOES DECORRENTES DE CONTRATOS DE ARRENDAMENTO CELEBRADOS COM ENTIDADES NO EXTERIOR, COM A FINALIDADE EXCLUSIVA DE POSTERIOR SUBARRENDAMENTO DOS BENS, CONFORME ARTIGO 16 DO REGULAMENTO ANEXO A RESOLUCAO 980, DE 13/12/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1474"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.474
 

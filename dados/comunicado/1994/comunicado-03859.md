@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3859"
+id: "bcb:comunicado:3859"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3859"
 titulo: "COMUNICADO N. 003859"
-data_publicacao: "1994-04-29"
+data: "1994-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Adita o Comunicado n. 3.783, de 21.03.94, que divulgou restricoes cambiais a Repu- blica Arabe da Libia, nos termos da Reso- lucao n. 883 (1993) do Conselho de Segu- ranca das Nacoes Unidas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3859"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-29"
 ementa: "Adita o Comunicado n. 3.783, de 21.03.94, que divulgou restricoes cambiais a Repu- blica Arabe da Libia, nos termos da Reso- lucao n. 883 (1993) do Conselho de Segu- ranca das Nacoes Unidas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3859"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003859
 

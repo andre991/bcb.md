@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13190"
+id: "bcb:comunicado:13190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13190"
 titulo: "COMUNICADO N. 013190"
-data_publicacao: "2005-04-05"
+data: "2005-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 02, 03 e 04 de abril de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-04-05"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 02, 03 e 04 de abril de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013190
 

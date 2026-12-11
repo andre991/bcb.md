@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6787"
+id: "bcb:comunicado:6787"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6787"
 titulo: "COMUNICADO N. 006787"
-data_publicacao: "1999-06-15"
+data: "1999-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basicas Financeiras- TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12, 13 e 14 de junho de 1999."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6787"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-15"
 ementa: "Divulga as Taxas Basicas Financeiras- TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12, 13 e 14 de junho de 1999."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6787"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006787
 

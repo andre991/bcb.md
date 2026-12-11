@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38721"
+id: "bcb:comunicado:38721"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38721"
 titulo: "Comunicado N° 38.721"
-data_publicacao: "2022-06-01"
+data: "2022-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/07/2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38721"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-01"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/07/2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38721"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.721
 

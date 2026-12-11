@@ -1,15 +1,20 @@
 ---
-id: "resolucao-442"
+id: "bcb:resolucao:442"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "442"
 titulo: "Resolução Nº 442"
-data_publicacao: "1977-08-24"
+data: "1977-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - AUTORIZACAO AS SOCIEDADES PARA DESTINAREM PARCELA DE SUAS OPERACOES DE ACEITES CAMBIAIS AO REFINANCIAMENTO DE OPERACOES DE ARRENDAMENTO MERCANTIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=442"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-08-24"
 ementa: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - AUTORIZACAO AS SOCIEDADES PARA DESTINAREM PARCELA DE SUAS OPERACOES DE ACEITES CAMBIAIS AO REFINANCIAMENTO DE OPERACOES DE ARRENDAMENTO MERCANTIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=442"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 442
 

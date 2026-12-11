@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2771"
+id: "bcb:resolucao:2771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2771"
 titulo: "Resolução Nº 2.771"
-data_publicacao: "2000-08-30"
+data: "2000-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova Regulamento que disciplina a constituição e o funcionamento de cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-30"
 ementa: "Aprova Regulamento que disciplina a constituição e o funcionamento de cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.771
 

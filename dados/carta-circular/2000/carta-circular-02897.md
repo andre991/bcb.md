@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2897"
+id: "bcb:carta-circular:2897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2897"
 titulo: "Carta Circular Nº 2.897"
-data_publicacao: "2000-02-11"
+data: "2000-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos a serem observados nas operacoes do Redesconto do Banco Central, de que trata a Circular n. 2.965, de 8 de fevereiro de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-11"
 ementa: "Divulga procedimentos a serem observados nas operacoes do Redesconto do Banco Central, de que trata a Circular n. 2.965, de 8 de fevereiro de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.897
 

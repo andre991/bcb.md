@@ -1,15 +1,20 @@
 ---
-id: "comunicado-24696"
+id: "bcb:comunicado:24696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "24696"
 titulo: "Comunicado Nº 24.696"
-data_publicacao: "2013-10-21"
+data: "2013-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Acrescenta o Decreto nº 8.120, de 16 de outubro de 2013, à relação dos Decretos em vigor que dispõem sobre a execução, no território nacional, das Resoluções do Conselho de Segurança das Nações Unidas (CSNU)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-10-21"
 ementa: "Acrescenta o Decreto nº 8.120, de 16 de outubro de 2013, à relação dos Decretos em vigor que dispõem sobre a execução, no território nacional, das Resoluções do Conselho de Segurança das Nações Unidas (CSNU)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=24696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 24.696
 

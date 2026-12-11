@@ -1,15 +1,20 @@
 ---
-id: "circular-848"
+id: "bcb:circular:848"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "848"
 titulo: "Circular Nº 848"
-data_publicacao: "1984-03-09"
+data: "1984-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa a taxa de juros de 35% a.a., nos financiamentos de custeio, por força do item II da Resolução nº 876/1983 e determina que poderão ser consolidadas as dívidas dos produtores e de suas cooperativas, nos casos enquadráveis na Resolução nº 829/1983, na Circular nº 789/1983, em suas normas complementares."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=848"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-03-09"
 ementa: "Fixa a taxa de juros de 35% a.a., nos financiamentos de custeio, por força do item II da Resolução nº 876/1983 e determina que poderão ser consolidadas as dívidas dos produtores e de suas cooperativas, nos casos enquadráveis na Resolução nº 829/1983, na Circular nº 789/1983, em suas normas complementares."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=848"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 848
 

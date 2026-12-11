@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17156"
+id: "bcb:comunicado:17156"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17156"
 titulo: "COMUNICADO N. 017156"
-data_publicacao: "2008-07-23"
+data: "2008-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradoras de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17156"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-23"
 ementa: "Divulga nomes aprovados de pessoas nomeadas para cargos de administração em administradoras de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17156"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017156
 

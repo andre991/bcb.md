@@ -1,15 +1,20 @@
 ---
-id: "circular-2543"
+id: "bcb:circular:2543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2543"
 titulo: "Circular Nº 2.543"
-data_publicacao: "1995-02-22"
+data: "1995-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa prazo máximo para a duração de grupos de consórcio e limita a utilização do instrumento de lance."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-22"
 ementa: "Fixa prazo máximo para a duração de grupos de consórcio e limita a utilização do instrumento de lance."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.543
 

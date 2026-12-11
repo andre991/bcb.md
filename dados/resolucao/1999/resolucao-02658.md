@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2658"
+id: "bcb:resolucao:2658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2658"
 titulo: "Resolução Nº 2.658"
-data_publicacao: "1999-10-06"
+data: "1999-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prorrogação do vencimento da parcela dos créditos de investimento formalizados ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-10-06"
 ementa: "Dispõe sobre a prorrogação do vencimento da parcela dos créditos de investimento formalizados ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar (PRONAF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.658
 

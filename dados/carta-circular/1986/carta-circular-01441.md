@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1441"
+id: "bcb:carta-circular:1441"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1441"
 titulo: "Carta Circular Nº 1.441"
-data_publicacao: "1986-07-16"
+data: "1986-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUI O \"DEMONSTRATIVO FINANCEIRO\" PARA ACOMPANHAR A CARTA-PROPOSTA SOBRE A CONCESSAO DE ASSISTENCIA FINANCEIRA DO BCB AOS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO, SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO E AS CAIXAS ECONOMICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1441"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-16"
 ementa: "INSTITUI O \"DEMONSTRATIVO FINANCEIRO\" PARA ACOMPANHAR A CARTA-PROPOSTA SOBRE A CONCESSAO DE ASSISTENCIA FINANCEIRA DO BCB AOS BANCOS COMERCIAIS, BANCOS DE INVESTIMENTO, SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO E AS CAIXAS ECONOMICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1441"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.441
 

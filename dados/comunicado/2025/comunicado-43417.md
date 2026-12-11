@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43417"
+id: "bcb:comunicado:43417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43417"
 titulo: "Comunicado N° 43.417"
-data_publicacao: "2025-07-01"
+data: "2025-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-01"
 ementa: "Divulga a realização de leilão de Swap Cambial Tradicional para fins de rolagem"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.417
 

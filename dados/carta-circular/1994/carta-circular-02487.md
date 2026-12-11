@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2487"
+id: "bcb:carta-circular:2487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2487"
 titulo: "Carta Circular Nº 2.487"
-data_publicacao: "1994-09-01"
+data: "1994-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Institui sistematica de informacoes necessarias ao controle da exigibilidade de aplicacoes em credito rural de que trata o MCR 6-2."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-09-01"
 ementa: "Institui sistematica de informacoes necessarias ao controle da exigibilidade de aplicacoes em credito rural de que trata o MCR 6-2."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.487
 

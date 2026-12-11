@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3673"
+id: "bcb:comunicado:3673"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3673"
 titulo: "COMUNICADO N. 003673"
-data_publicacao: "1994-01-07"
+data: "1994-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Notas do Tesouro Na- cional, Serie D - NTN-D."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3673"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-07"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Notas do Tesouro Na- cional, Serie D - NTN-D."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3673"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003673
 

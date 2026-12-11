@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29117"
+id: "bcb:comunicado:29117"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29117"
 titulo: "Comunicado N° 29.117"
-data_publicacao: "2016-02-18"
+data: "2016-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento do quarto conjunto de nove moedas comemorativas do programa numismático dos Jogos Olímpicos e Paralímpicos Rio 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29117"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-18"
 ementa: "Divulga o lançamento do quarto conjunto de nove moedas comemorativas do programa numismático dos Jogos Olímpicos e Paralímpicos Rio 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29117"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.117
 

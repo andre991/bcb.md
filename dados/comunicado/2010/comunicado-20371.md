@@ -1,14 +1,18 @@
 ---
-id: "comunicado-20371"
+id: "bcb:comunicado:20371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20371"
 titulo: "COMUNICADO N. 020371"
-data_publicacao: "2010-12-06"
+data: "2010-12-06"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-06"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020371
 

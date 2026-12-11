@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1389"
+id: "bcb:resolucao:1389"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1389"
 titulo: "Resolução Nº 1.389"
-data_publicacao: "1987-08-27"
+data: "1987-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - APERFEICOAMENTO DO DISPOSTO NAS RESOLUCOES 1010, DE 02/05/85, E 1135, DE 15/05/86. REVOGACAO DA RESOLUCAO 1135 E DAS CIRCULARES 1029, DE 16/05/86, 1061, DE 21/08/86, DA CARTA-CIRCULAR 1410, DE 21/05/86, E DOS COMUNICADOS DEBAN 090, DE 30/06/86, 091, DE 19/09/86, E 092, DE 27/10/86 - CANCELAMENTO DO VOTO CMN 230, DE 18/06/87. RORAIMA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1389"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-27"
 ementa: "CONTINGENCIAMENTO DO CREDITO AO SETOR PUBLICO - APERFEICOAMENTO DO DISPOSTO NAS RESOLUCOES 1010, DE 02/05/85, E 1135, DE 15/05/86. REVOGACAO DA RESOLUCAO 1135 E DAS CIRCULARES 1029, DE 16/05/86, 1061, DE 21/08/86, DA CARTA-CIRCULAR 1410, DE 21/05/86, E DOS COMUNICADOS DEBAN 090, DE 30/06/86, 091, DE 19/09/86, E 092, DE 27/10/86 - CANCELAMENTO DO VOTO CMN 230, DE 18/06/87. RORAIMA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1389"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.389
 

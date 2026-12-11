@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3086"
+id: "bcb:comunicado:3086"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3086"
 titulo: "COMUNICADO N. 003086"
-data_publicacao: "1992-11-12"
+data: "1992-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TR PARA O MES DE NOVEMBRO DE 1992 E A TRD PARA OS DIAS 13, 16, 17, 18, 19, 20, 23, 24, 25, 26, 27 E 30 DE NOVEMBRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3086"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-11-12"
 ementa: "FIXA A TR PARA O MES DE NOVEMBRO DE 1992 E A TRD PARA OS DIAS 13, 16, 17, 18, 19, 20, 23, 24, 25, 26, 27 E 30 DE NOVEMBRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3086"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003086
 

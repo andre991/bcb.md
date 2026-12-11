@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22545"
+id: "bcb:comunicado:22545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22545"
 titulo: "Comunicado Nº 22.545"
-data_publicacao: "2012-05-25"
+data: "2012-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Piracicaba -Sicoob Coopcred"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Economia e Crédito Mútuo dos Empresários de Piracicaba -Sicoob Coopcred"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.545
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18123"
+id: "bcb:comunicado:18123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18123"
 titulo: "COMUNICADO N. 018123"
-data_publicacao: "2009-03-03"
+data: "2009-03-03"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-03"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018123
 

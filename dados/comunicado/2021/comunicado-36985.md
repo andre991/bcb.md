@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36985"
+id: "bcb:comunicado:36985"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36985"
 titulo: "Comunicado N° 36.985"
-data_publicacao: "2021-04-06"
+data: "2021-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 2, 3, 4 e 5 de abril de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36985"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-04-06"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 2, 3, 4 e 5 de abril de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36985"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.985
 

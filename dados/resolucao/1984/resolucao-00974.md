@@ -1,15 +1,20 @@
 ---
-id: "resolucao-974"
+id: "bcb:resolucao:974"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "974"
 titulo: "Resolução Nº 974"
-data_publicacao: "1984-12-07"
+data: "1984-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IOF - REDUZ PARA ZERO A ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE MOLIBDENIO 99 (NBM 28-50-02-00), MATERIAL DE USO HOSPITALAR DESTINADO A TRATAMENTOS RADIOTERAPICOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=974"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-07"
 ementa: "POLITICA DE ABASTECIMENTO DO GOVERNO FEDERAL - IOF - REDUZ PARA ZERO A ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE MOLIBDENIO 99 (NBM 28-50-02-00), MATERIAL DE USO HOSPITALAR DESTINADO A TRATAMENTOS RADIOTERAPICOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=974"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 974
 

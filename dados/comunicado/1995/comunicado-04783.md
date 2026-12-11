@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4783"
+id: "bcb:comunicado:4783"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4783"
 titulo: "COMUNICADO N. 004783"
-data_publicacao: "1995-09-22"
+data: "1995-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da liberacao dos reco- lhimentos compulsorios mantidos no Ban- co Central, quando da extincao dos Fun- dos de Aplicacao Financeira e dos Fun- dos de Renda Fixa - Curto Prazo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4783"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-22"
 ementa: "Esclarece acerca da liberacao dos reco- lhimentos compulsorios mantidos no Ban- co Central, quando da extincao dos Fun- dos de Aplicacao Financeira e dos Fun- dos de Renda Fixa - Curto Prazo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4783"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004783
 

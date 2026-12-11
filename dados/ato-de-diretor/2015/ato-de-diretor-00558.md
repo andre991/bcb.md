@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-558"
+id: "bcb:ato-de-diretor:558"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "558"
 titulo: "Ato de Diretor Nº 558"
-data_publicacao: "2015-07-31"
+data: "2015-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Nomeia membro para integrar comissão de inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=558"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-31"
 ementa: "Nomeia membro para integrar comissão de inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=558"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 558
 

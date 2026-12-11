@@ -1,15 +1,20 @@
 ---
-id: "circular-1715"
+id: "bcb:circular:1715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1715"
 titulo: "Circular Nº 1.715"
-data_publicacao: "1990-05-04"
+data: "1990-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A CONVERSÃO, PARA CRUZEIROS, DE SALDOS EM CRUZADOS NOVOS NOMINATIVOS A IMPORTADORES, TOMADORES DE CARTAS DE CRÉDITO DE IMPORTAÇÃO INSTITUÍDAS ATÉ 13.03.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-04"
 ementa: "DISPÕE SOBRE A CONVERSÃO, PARA CRUZEIROS, DE SALDOS EM CRUZADOS NOVOS NOMINATIVOS A IMPORTADORES, TOMADORES DE CARTAS DE CRÉDITO DE IMPORTAÇÃO INSTITUÍDAS ATÉ 13.03.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.715
 

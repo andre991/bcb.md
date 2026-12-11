@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2930"
+id: "bcb:resolucao:2930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2930"
 titulo: "Resolução Nº 2.930"
-data_publicacao: "2002-01-24"
+data: "2002-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre bônus de adimplência aplicável às operações renegociadas ao amparo das Resoluções 2.238, de 1996, 2.666, de 1999, e 2.919, de 2001, em função do disposto na Medida Provisória 24, de 23 de janeiro de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-24"
 ementa: "Dispõe sobre bônus de adimplência aplicável às operações renegociadas ao amparo das Resoluções 2.238, de 1996, 2.666, de 1999, e 2.919, de 2001, em função do disposto na Medida Provisória 24, de 23 de janeiro de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.930
 

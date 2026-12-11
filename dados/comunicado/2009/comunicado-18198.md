@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18198"
+id: "bcb:comunicado:18198"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18198"
 titulo: "COMUNICADO N. 018198"
-data_publicacao: "2009-03-19"
+data: "2009-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito Mútuo de Pequeno Empresário, Microempresário e ou Micro-Empreendedor de Concórdia e Região - SICOOB- TRANSCREDI."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18198"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-19"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito Mútuo de Pequeno Empresário, Microempresário e ou Micro-Empreendedor de Concórdia e Região - SICOOB- TRANSCREDI."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18198"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018198
 

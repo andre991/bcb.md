@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13643"
+id: "bcb:comunicado:13643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13643"
 titulo: "COMUNICADO N. 013643"
-data_publicacao: "2005-08-19"
+data: "2005-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Sul América Investimentos Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-08-19"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção na Sul América Investimentos Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013643
 

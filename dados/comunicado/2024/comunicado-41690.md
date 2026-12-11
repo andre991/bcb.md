@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41690"
+id: "bcb:comunicado:41690"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41690"
 titulo: "Comunicado N° 41.690"
-data_publicacao: "2024-06-03"
+data: "2024-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 30 e 31 de maio de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41690"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-06-03"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 30 e 31 de maio de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41690"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.690
 

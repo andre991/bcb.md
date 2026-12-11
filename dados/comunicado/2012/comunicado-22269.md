@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22269"
+id: "bcb:comunicado:22269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22269"
 titulo: "Comunicado Nº 22.269"
-data_publicacao: "2012-04-09"
+data: "2012-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Norte do Paraná - SICOOB NORTE DO PARANÁ"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Norte do Paraná - SICOOB NORTE DO PARANÁ"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.269
 

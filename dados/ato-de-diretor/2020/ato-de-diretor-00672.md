@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-672"
+id: "bcb:ato-de-diretor:672"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "672"
 titulo: "Ato de Diretor N° 672"
-data_publicacao: "2020-09-02"
+data: "2020-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Encerra a liquidação extrajudicial da Albatross Corretora de Câmbio e Valores S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=672"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-09-02"
 ementa: "Encerra a liquidação extrajudicial da Albatross Corretora de Câmbio e Valores S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=672"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 672
 

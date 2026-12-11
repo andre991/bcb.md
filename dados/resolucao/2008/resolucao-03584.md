@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3584"
+id: "bcb:resolucao:3584"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3584"
 titulo: "Resolução Nº 3.584"
-data_publicacao: "2008-07-01"
+data: "2008-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa a meta para a inflação e seu intervalo de tolerância para o ano de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3584"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-01"
 ementa: "Fixa a meta para a inflação e seu intervalo de tolerância para o ano de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3584"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.584
 

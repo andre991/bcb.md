@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-324"
+id: "bcb:resolucao-bcb:324"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "324"
 titulo: "Resolução BCB N° 324"
-data_publicacao: "2023-06-14"
+data: "2023-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.809, de 25 de agosto de 2016, que estabelece os procedimentos para o reconhecimento de instrumentos mitigadores no cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWACPAD) de que tratam a Resolução CMN nº 4.958, de 21 de outubro de 2021, e a Resolução BCB nº 200, de 11 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=324"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-14"
 ementa: "Altera a Circular nº 3.809, de 25 de agosto de 2016, que estabelece os procedimentos para o reconhecimento de instrumentos mitigadores no cálculo da parcela dos ativos ponderados pelo risco (RWA) referente às exposições ao risco de crédito sujeitas ao cálculo do requerimento de capital mediante abordagem padronizada (RWACPAD) de que tratam a Resolução CMN nº 4.958, de 21 de outubro de 2021, e a Resolução BCB nº 200, de 11 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=324"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 324
 

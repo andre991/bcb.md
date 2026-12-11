@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2988"
+id: "bcb:carta-circular:2988"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2988"
 titulo: "Carta Circular Nº 2.988"
-data_publicacao: "2001-12-04"
+data: "2001-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Cria título e subtítulos no Cosif para registro de despesas de descontos concedidos em renegociações de operações de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2988"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-04"
 ementa: "Cria título e subtítulos no Cosif para registro de despesas de descontos concedidos em renegociações de operações de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2988"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.988
 

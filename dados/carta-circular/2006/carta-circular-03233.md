@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3233"
+id: "bcb:carta-circular:3233"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3233"
 titulo: "Carta Circular Nº 3.233"
-data_publicacao: "2006-05-03"
+data: "2006-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para o registro de pleitos e contratações de operações no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip), ao amparo do art. 9º - F, da Resolução 2.827, de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3233"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-05-03"
 ementa: "Divulga instruções para o registro de pleitos e contratações de operações no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip), ao amparo do art. 9º - F, da Resolução 2.827, de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3233"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.233
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4663"
+id: "bcb:resolucao:4663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4663"
 titulo: "Resolução N° 4.663"
-data_publicacao: "2018-06-05"
+data: "2018-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga a data de obrigatoriedade de apresentação do recibo de inscrição no Cadastro Ambiental Rural (CAR) para a concessão de crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-05"
 ementa: "Prorroga a data de obrigatoriedade de apresentação do recibo de inscrição no Cadastro Ambiental Rural (CAR) para a concessão de crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.663
 

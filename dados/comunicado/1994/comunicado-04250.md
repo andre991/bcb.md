@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4250"
+id: "bcb:comunicado:4250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4250"
 titulo: "COMUNICADO N. 004250"
-data_publicacao: "1994-10-26"
+data: "1994-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga taxa de juros para calculo dos encargos financeiros das operacoes ao amparo da Linha de Credito de Liquidez - Circulares n. 2.455 e 2.464, de 27.07 e 17.08.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-26"
 ementa: "Divulga taxa de juros para calculo dos encargos financeiros das operacoes ao amparo da Linha de Credito de Liquidez - Circulares n. 2.455 e 2.464, de 27.07 e 17.08.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004250
 

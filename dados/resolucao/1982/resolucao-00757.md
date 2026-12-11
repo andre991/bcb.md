@@ -1,15 +1,20 @@
 ---
-id: "resolucao-757"
+id: "bcb:resolucao:757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "757"
 titulo: "Resolução Nº 757"
-data_publicacao: "1982-08-12"
+data: "1982-08-12"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE INTEGRACAO SOCIAL (PIS) - DECRETO-LEI 491, DE 05/03/69 - EXCLUSAO DO CREDITO PREMIO DA BASE DE CALCULO DA CONTRIBUICAO DAS EMPRESAS - ALTERACAO DA RESOLUCAO 482, DE 20/06/78."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-08-12"
 ementa: "PROGRAMA DE INTEGRACAO SOCIAL (PIS) - DECRETO-LEI 491, DE 05/03/69 - EXCLUSAO DO CREDITO PREMIO DA BASE DE CALCULO DA CONTRIBUICAO DAS EMPRESAS - ALTERACAO DA RESOLUCAO 482, DE 20/06/78."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 757
 

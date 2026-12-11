@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43958"
+id: "bcb:comunicado:43958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43958"
 titulo: "Comunicado N° 43.958"
-data_publicacao: "2025-10-01"
+data: "2025-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o procedimento a ser adotado pelas instituições financeiras para envio e recebimento de informações e documentos relativos à contratação de operações de crédito garantidas pelos direitos de resgate assegurados aos participantes de planos de previdência complementar aberta, aos segurados de seguros de pessoas e aos titulares de títulos de capitalização, de que trata Resolução Conjunta nº 12, de 26 de setembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-01"
 ementa: "Comunica o procedimento a ser adotado pelas instituições financeiras para envio e recebimento de informações e documentos relativos à contratação de operações de crédito garantidas pelos direitos de resgate assegurados aos participantes de planos de previdência complementar aberta, aos segurados de seguros de pessoas e aos titulares de títulos de capitalização, de que trata Resolução Conjunta nº 12, de 26 de setembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.958
 

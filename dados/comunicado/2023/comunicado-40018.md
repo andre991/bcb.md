@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40018"
+id: "bcb:comunicado:40018"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40018"
 titulo: "Comunicado N° 40.018"
-data_publicacao: "2023-04-06"
+data: "2023-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a liberação, em ambiente de homologação, da remessa do documento de código 4076 - Relatório do Conglomerado Prudencial (RCP), de que trata a Instrução Normativa BCB nº 311, de 19 de outubro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40018"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-06"
 ementa: "Comunica a liberação, em ambiente de homologação, da remessa do documento de código 4076 - Relatório do Conglomerado Prudencial (RCP), de que trata a Instrução Normativa BCB nº 311, de 19 de outubro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40018"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.018
 

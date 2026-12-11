@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1502"
+id: "bcb:resolucao:1502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1502"
 titulo: "Resolução Nº 1.502"
-data_publicacao: "1988-07-28"
+data: "1988-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o aceite por bancos comerciais em letras de câmbio, emitidas em decorrência de operações de crédito garantidas com caução de warrants."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-07-28"
 ementa: "Autoriza o aceite por bancos comerciais em letras de câmbio, emitidas em decorrência de operações de crédito garantidas com caução de warrants."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.502
 

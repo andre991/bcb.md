@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7801"
+id: "bcb:comunicado:7801"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7801"
 titulo: "COMUNICADO N. 007801"
-data_publicacao: "2000-08-24"
+data: "2000-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na ARC Corretora de Cambio, Associados Gouveia, Campedelli S.A. _ Em constituicao"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7801"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-24"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na ARC Corretora de Cambio, Associados Gouveia, Campedelli S.A. _ Em constituicao"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7801"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007801
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3998"
+id: "bcb:carta-circular:3998"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3998"
 titulo: "Carta Circular N° 3.998"
-data_publicacao: "2019-12-30"
+data: "2019-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da cobrança de juros remuneratórios incidentes sobre o saldo devedor de cheque especial concedido por instituições financeiras em conta de depósitos à vista titulada por pessoa natural e por microempreendedor individual, cria e altera rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3998"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-30"
 ementa: "Esclarece acerca da cobrança de juros remuneratórios incidentes sobre o saldo devedor de cheque especial concedido por instituições financeiras em conta de depósitos à vista titulada por pessoa natural e por microempreendedor individual, cria e altera rubricas contábeis no Plano Contábil das Instituições do Sistema Financeiro Nacional."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3998"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.998
 

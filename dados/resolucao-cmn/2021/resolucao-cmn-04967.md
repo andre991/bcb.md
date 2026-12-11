@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4967"
+id: "bcb:resolucao-cmn:4967"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4967"
 titulo: "Resolução CMN N° 4.967"
-data_publicacao: "2021-11-25"
+data: "2021-11-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre os critérios a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil no reconhecimento, na mensuração e na evidenciação contábeis de propriedades para investimento e de ativos não financeiros adquiridos com a finalidade de venda futura e de geração de lucros com base nas variações dos seus preços no mercado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4967"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-25"
 ementa: "Dispõe sobre os critérios a serem observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil no reconhecimento, na mensuração e na evidenciação contábeis de propriedades para investimento e de ativos não financeiros adquiridos com a finalidade de venda futura e de geração de lucros com base nas variações dos seus preços no mercado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4967"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.967
 

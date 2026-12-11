@@ -1,15 +1,20 @@
 ---
-id: "circular-2995"
+id: "bcb:circular:2995"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2995"
 titulo: "Circular Nº 2.995"
-data_publicacao: "2000-07-26"
+data: "2000-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera critério de apropriação contábil de receitas e despesas decorrentes de operações ativas e passivas, do COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2995"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-07-26"
 ementa: "Altera critério de apropriação contábil de receitas e despesas decorrentes de operações ativas e passivas, do COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2995"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.995
 

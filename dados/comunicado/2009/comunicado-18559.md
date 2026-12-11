@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18559"
+id: "bcb:comunicado:18559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18559"
 titulo: "COMUNICADO N. 018559"
-data_publicacao: "2009-06-09"
+data: "2009-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição da empresa Moreira Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-09"
 ementa: "Divulga Declaração de Propósito de constituição da empresa Moreira Corretora de Câmbio Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018559
 

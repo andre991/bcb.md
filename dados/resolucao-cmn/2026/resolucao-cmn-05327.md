@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5327"
+id: "bcb:resolucao-cmn:5327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5327"
 titulo: "Resolução CMN N° 5.327"
-data_publicacao: "2026-07-10"
+data: "2026-07-10"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 4.897, de 25 de março de 2021, para ajustar as condições do Proex Financiamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-10"
 ementa: "Altera a Resolução CMN nº 4.897, de 25 de março de 2021, para ajustar as condições do Proex Financiamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.327
 

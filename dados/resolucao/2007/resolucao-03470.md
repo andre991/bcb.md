@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3470"
+id: "bcb:resolucao:3470"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3470"
 titulo: "Resolução Nº 3.470"
-data_publicacao: "2007-07-02"
+data: "2007-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Nacional de Desenvolvimento Econômico e Social (BNDES) a repassar recursos equalizados pelo Tesouro Nacional a cooperativas singulares e centrais de crédito credenciadas, na safra 2007/2008, para aplicação nas linhas de crédito de custeio agropecuário dos Grupos \"D\" e \"E\" do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3470"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-02"
 ementa: "Autoriza o Banco Nacional de Desenvolvimento Econômico e Social (BNDES) a repassar recursos equalizados pelo Tesouro Nacional a cooperativas singulares e centrais de crédito credenciadas, na safra 2007/2008, para aplicação nas linhas de crédito de custeio agropecuário dos Grupos \"D\" e \"E\" do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3470"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.470
 

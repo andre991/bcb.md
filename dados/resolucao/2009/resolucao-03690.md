@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3690"
+id: "bcb:resolucao:3690"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3690"
 titulo: "Resolução Nº 3.690"
-data_publicacao: "2009-03-04"
+data: "2009-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as Resoluções ns. 3.596 e 3.681, de 31 de julho de 2008 e 29 de janeiro de 2009, respectivamente, no âmbito do Programa REVITALIZA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3690"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-04"
 ementa: "Altera as Resoluções ns. 3.596 e 3.681, de 31 de julho de 2008 e 29 de janeiro de 2009, respectivamente, no âmbito do Programa REVITALIZA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3690"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.690
 

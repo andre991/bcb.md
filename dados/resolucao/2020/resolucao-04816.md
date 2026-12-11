@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4816"
+id: "bcb:resolucao:4816"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4816"
 titulo: "Resolução N° 4.816"
-data_publicacao: "2020-05-13"
+data: "2020-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.802, de 9 de abril de 2020, que autoriza, para produtores rurais e cooperativas singulares de produção agropecuária que tenham sofrido perdas na renda em decorrência de seca ou estiagem, a renegociação de operações de crédito rural de custeio e de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4816"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-13"
 ementa: "Altera a Resolução nº 4.802, de 9 de abril de 2020, que autoriza, para produtores rurais e cooperativas singulares de produção agropecuária que tenham sofrido perdas na renda em decorrência de seca ou estiagem, a renegociação de operações de crédito rural de custeio e de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4816"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.816
 

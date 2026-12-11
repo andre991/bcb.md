@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4547"
+id: "bcb:resolucao:4547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4547"
 titulo: "Resolução N° 4.547"
-data_publicacao: "2016-12-21"
+data: "2016-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as normas do Programa de Garantia da Atividade Agropecuária (Proagro) e do Programa de Garantia da Atividade Agropecuária da Agricultura Familiar (Proagro Mais), de que trata o Capítulo 16 (Programa de Garantia da Atividade Agropecuária - Proagro) do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-21"
 ementa: "Ajusta as normas do Programa de Garantia da Atividade Agropecuária (Proagro) e do Programa de Garantia da Atividade Agropecuária da Agricultura Familiar (Proagro Mais), de que trata o Capítulo 16 (Programa de Garantia da Atividade Agropecuária - Proagro) do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.547
 

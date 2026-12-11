@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14310"
+id: "bcb:comunicado:14310"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14310"
 titulo: "COMUNICADO N. 014310"
-data_publicacao: "2006-03-23"
+data: "2006-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Informa os procedimentos para o cancelamento de registros nos termos § 8º do Art. 9º B da Resolução 2.827, de 2001 e alterações posteriores, no Sistema de Registro de Operações de Crédito com o Setor Público - CADIP."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14310"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-23"
 ementa: "Informa os procedimentos para o cancelamento de registros nos termos § 8º do Art. 9º B da Resolução 2.827, de 2001 e alterações posteriores, no Sistema de Registro de Operações de Crédito com o Setor Público - CADIP."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14310"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014310
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3648"
+id: "bcb:comunicado:3648"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3648"
 titulo: "COMUNICADO N. 003648"
-data_publicacao: "1993-12-23"
+data: "1993-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 21 DE DEZEMBRO DE 1993"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3648"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-23"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 21 DE DEZEMBRO DE 1993"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3648"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003648
 

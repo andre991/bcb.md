@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46197"
+id: "bcb:comunicado:46197"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46197"
 titulo: "Comunicado N° 46.197"
-data_publicacao: "2026-10-28"
+data: "2026-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 27.8.2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46197"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-28"
 ementa: "Divulga nomes de pessoas com interesse em assumir a condição de controladores de Instituição de Pagamento, conforme consta do pedido de autorização para funcionamento de 27.8.2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46197"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.197
 

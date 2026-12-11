@@ -1,15 +1,20 @@
 ---
-id: "resolucao-652"
+id: "bcb:resolucao:652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "652"
 titulo: "Resolução Nº 652"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS COMPULSORIOS DOS BANCOS COMERCIAIS - DIFERENCIACAO DE TAXA EM FUNCAO DO PORTE DO BANCO - CLASSIFICACAO DOS BANCOS POR PORTE EM GRANDES, MEDIOS E PEQUENOS - ALTERACOES NA SISTEMATICA DE RECOLHIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "DEPOSITOS COMPULSORIOS DOS BANCOS COMERCIAIS - DIFERENCIACAO DE TAXA EM FUNCAO DO PORTE DO BANCO - CLASSIFICACAO DOS BANCOS POR PORTE EM GRANDES, MEDIOS E PEQUENOS - ALTERACOES NA SISTEMATICA DE RECOLHIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 652
 

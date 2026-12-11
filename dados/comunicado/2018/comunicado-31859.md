@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31859"
+id: "bcb:comunicado:31859"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31859"
 titulo: "Comunicado N° 31.859"
-data_publicacao: "2018-04-06"
+data: "2018-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Monte Carmelo e Região Ltda Sicoob Montecredi."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31859"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Monte Carmelo e Região Ltda Sicoob Montecredi."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31859"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.859
 

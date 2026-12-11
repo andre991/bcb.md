@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9559"
+id: "bcb:comunicado:9559"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9559"
 titulo: "COMUNICADO N. 009559"
-data_publicacao: "2002-06-03"
+data: "2002-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração na Relação de Domínios associada ao Catálogo de Mensagens do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9559"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-03"
 ementa: "Comunica alteração na Relação de Domínios associada ao Catálogo de Mensagens do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9559"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009559
 

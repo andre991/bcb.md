@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5330"
+id: "bcb:resolucao-cmn:5330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5330"
 titulo: "Resolução CMN N° 5.330"
-data_publicacao: "2026-07-23"
+data: "2026-07-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a contratação, pelas instituições financeiras, de linha de crédito rural para composição de dívidas rurais para liquidação ou amortização de operações de crédito rural e sobre a prorrogação do vencimento de operações de crédito rural que se enquadrem na linha de composição de dívidas, nos termos da Medida Provisória nº 1.376, de 15 de julho de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-23"
 ementa: "Dispõe sobre a contratação, pelas instituições financeiras, de linha de crédito rural para composição de dívidas rurais para liquidação ou amortização de operações de crédito rural e sobre a prorrogação do vencimento de operações de crédito rural que se enquadrem na linha de composição de dívidas, nos termos da Medida Provisória nº 1.376, de 15 de julho de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.330
 

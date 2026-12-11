@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25689"
+id: "bcb:comunicado:25689"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25689"
 titulo: "Comunicado Nº 25.689"
-data_publicacao: "2014-04-22"
+data: "2014-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados do Meio Oeste Catarinense SICOOB CREDIMOC SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25689"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-22"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados do Meio Oeste Catarinense SICOOB CREDIMOC SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25689"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.689
 

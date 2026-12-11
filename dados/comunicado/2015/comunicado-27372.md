@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27372"
+id: "bcb:comunicado:27372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27372"
 titulo: "Comunicado Nº 27.372"
-data_publicacao: "2015-03-05"
+data: "2015-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no BRB-Banco de Brasília S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no BRB-Banco de Brasília S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.372
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1811"
+id: "bcb:resolucao:1811"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1811"
 titulo: "Resolução Nº 1.811"
-data_publicacao: "1991-03-27"
+data: "1991-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA AS ALÍQUOTAS DE IMPOSTO DE EXPORTAÇÃO DE QUE TRATA A RESOLUÇÃO Nº 1.011, DE 06.05.85."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1811"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-03-27"
 ementa: "ALTERA AS ALÍQUOTAS DE IMPOSTO DE EXPORTAÇÃO DE QUE TRATA A RESOLUÇÃO Nº 1.011, DE 06.05.85."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1811"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.811
 

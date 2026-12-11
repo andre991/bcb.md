@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2325"
+id: "bcb:carta-circular:2325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2325"
 titulo: "Carta Circular Nº 2.325"
-data_publicacao: "1992-10-06"
+data: "1992-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA PROCEDIMENTOS E CRITERIOS APLICAVEIS AS OPERACOES DE ARRENDAMENTO MERCANTIL EXTERNO (\"LEASING\") RESOLUCAO N. 1.969, DE 30.09.92 E CIRCULAR N. 2.238,DE 30.09.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-06"
 ementa: "DIVULGA PROCEDIMENTOS E CRITERIOS APLICAVEIS AS OPERACOES DE ARRENDAMENTO MERCANTIL EXTERNO (\"LEASING\") RESOLUCAO N. 1.969, DE 30.09.92 E CIRCULAR N. 2.238,DE 30.09.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.325
 

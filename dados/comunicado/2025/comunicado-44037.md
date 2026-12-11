@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44037"
+id: "bcb:comunicado:44037"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44037"
 titulo: "Comunicado N° 44.037"
-data_publicacao: "2025-10-15"
+data: "2025-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44037"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-15"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44037"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.037
 

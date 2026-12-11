@@ -1,15 +1,20 @@
 ---
-id: "circular-2653"
+id: "bcb:circular:2653"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2653"
 titulo: "Circular Nº 2.653"
-data_publicacao: "1996-01-03"
+data: "1996-01-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivo do regulamento anexo à Resolução nº 1.786, de 1º.02.91, referente à linha de empréstimo de liquidez."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2653"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-03"
 ementa: "Altera dispositivo do regulamento anexo à Resolução nº 1.786, de 1º.02.91, referente à linha de empréstimo de liquidez."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2653"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.653
 

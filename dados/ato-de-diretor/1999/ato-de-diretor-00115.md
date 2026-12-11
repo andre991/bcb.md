@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-115"
+id: "bcb:ato-de-diretor:115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "115"
 titulo: "ATO-DE-DIRETOR N. 000115"
-data_publicacao: "1999-01-12"
+data: "1999-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa MAFRA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 16.608.978/0001-70), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ), COMISSAO composta por LADISLAU CORREA DE SOUZA NETO (matricula n. 6.100.660- 2), na funcao de Presidente, JAYME PINA ROCIO (matricula n. 4.664.740-6), e IZALINA VITORIA VILLELA (matricula n. 4.542.700-3), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-12"
 ementa: "nomear, para proceder a INQUERITO na empresa MAFRA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 16.608.978/0001-70), em liquidacao extrajudicial, com sede no Rio de Janeiro (RJ), COMISSAO composta por LADISLAU CORREA DE SOUZA NETO (matricula n. 6.100.660- 2), na funcao de Presidente, JAYME PINA ROCIO (matricula n. 4.664.740-6), e IZALINA VITORIA VILLELA (matricula n. 4.542.700-3), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000115
 

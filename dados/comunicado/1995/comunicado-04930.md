@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4930"
+id: "bcb:comunicado:4930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4930"
 titulo: "COMUNICADO N. 004930"
-data_publicacao: "1995-12-20"
+data: "1995-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza as instituicoes financei- ras oficiais estaduais a definirem os produtos cujo montante de cre- ditos, ao amparo de recursos obri- gatorios (MCR 6-2), ficam limita- dos a R! 150.000,00 por tomador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-20"
 ementa: "Autoriza as instituicoes financei- ras oficiais estaduais a definirem os produtos cujo montante de cre- ditos, ao amparo de recursos obri- gatorios (MCR 6-2), ficam limita- dos a R! 150.000,00 por tomador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004930
 

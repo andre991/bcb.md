@@ -1,15 +1,20 @@
 ---
-id: "circular-982"
+id: "bcb:circular:982"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "982"
 titulo: "Circular Nº 982"
-data_publicacao: "1985-12-26"
+data: "1985-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE GARANTIA DE PRECOS MINIMOS (PGPM) - AQUISICAO DE PRODUTOS (AGF). PROPOE CRITERIOS PARA A OPERACIONALIZACAO DAS COMPRAS E O CONTROLE DOS ESTOQUES DO GOVERNO. A PARTIR DE 02/01/86, AS AQUISICOES DO GOVERNO FEDERAL SERAO REALIZADAS EXCLUSIVAMENTE PELOS BANCOS OFICIAIS FEDERAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=982"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-12-26"
 ementa: "POLITICA DE GARANTIA DE PRECOS MINIMOS (PGPM) - AQUISICAO DE PRODUTOS (AGF). PROPOE CRITERIOS PARA A OPERACIONALIZACAO DAS COMPRAS E O CONTROLE DOS ESTOQUES DO GOVERNO. A PARTIR DE 02/01/86, AS AQUISICOES DO GOVERNO FEDERAL SERAO REALIZADAS EXCLUSIVAMENTE PELOS BANCOS OFICIAIS FEDERAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=982"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 982
 

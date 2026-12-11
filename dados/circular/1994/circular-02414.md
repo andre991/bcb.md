@@ -1,15 +1,20 @@
 ---
-id: "circular-2414"
+id: "bcb:circular:2414"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2414"
 titulo: "Circular Nº 2.414"
-data_publicacao: "1994-03-17"
+data: "1994-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as datas para os pagamentos de juros de obrigações externas de responsabilidade do Setor Público objeto do acordo de reestruturação da dívida externa junto aos credores privados internacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2414"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-17"
 ementa: "Estabelece as datas para os pagamentos de juros de obrigações externas de responsabilidade do Setor Público objeto do acordo de reestruturação da dívida externa junto aos credores privados internacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2414"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.414
 

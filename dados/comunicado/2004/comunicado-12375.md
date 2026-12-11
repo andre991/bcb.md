@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12375"
+id: "bcb:comunicado:12375"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12375"
 titulo: "COMUNICADO N. 012375"
-data_publicacao: "2004-07-23"
+data: "2004-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de La Provincia de Bueno Aires"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12375"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-07-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de La Provincia de Bueno Aires"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12375"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012375
 

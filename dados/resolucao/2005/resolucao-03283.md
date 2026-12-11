@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3283"
+id: "bcb:resolucao:3283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3283"
 titulo: "Resolução Nº 3.283"
-data_publicacao: "2005-05-02"
+data: "2005-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alterações no Regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-02"
 ementa: "Dispõe sobre alterações no Regulamento do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.283
 

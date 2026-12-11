@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4111"
+id: "bcb:resolucao:4111"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4111"
 titulo: "Resolução Nº 4.111"
-data_publicacao: "2012-07-10"
+data: "2012-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Eleva o limite de enquadramento e fixa alíquota de adicional do Programa de Garantia da Atividade Agropecuária (Proagro), bem como altera a relação dos recursos controlados e não controlados do crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4111"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-10"
 ementa: "Eleva o limite de enquadramento e fixa alíquota de adicional do Programa de Garantia da Atividade Agropecuária (Proagro), bem como altera a relação dos recursos controlados e não controlados do crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4111"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.111
 

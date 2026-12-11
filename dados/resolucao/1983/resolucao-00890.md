@@ -1,15 +1,20 @@
 ---
-id: "resolucao-890"
+id: "bcb:resolucao:890"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "890"
 titulo: "Resolução Nº 890"
-data_publicacao: "1983-12-28"
+data: "1983-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "OBRIGACOES FINANCEIRAS JUNTA A ENTIDADES OFICIAIS ESTRANGEIRAS - RENEGOCIACAO DA DIVIDA EXTERNA COM O CLUBE DE PARIS - INSTITUICAO DE DEPOSITOS EM MOEDA ESTRANGEIRA NO BANCO CENTRAL DAS OPERACOES DE CAMBIO LIQUIDADAS PARA PAGAMENTO DE PARCELAS DE PRINCIPAL E JUROS DAS OBRIGACOES DE NATUREZA FINANCEIRA COM VENCIMENTOS FIXADOS PARA 31/12/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=890"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-12-28"
 ementa: "OBRIGACOES FINANCEIRAS JUNTA A ENTIDADES OFICIAIS ESTRANGEIRAS - RENEGOCIACAO DA DIVIDA EXTERNA COM O CLUBE DE PARIS - INSTITUICAO DE DEPOSITOS EM MOEDA ESTRANGEIRA NO BANCO CENTRAL DAS OPERACOES DE CAMBIO LIQUIDADAS PARA PAGAMENTO DE PARCELAS DE PRINCIPAL E JUROS DAS OBRIGACOES DE NATUREZA FINANCEIRA COM VENCIMENTOS FIXADOS PARA 31/12/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=890"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 890
 

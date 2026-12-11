@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34165"
+id: "bcb:comunicado:34165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34165"
 titulo: "Comunicado N° 34.165"
-data_publicacao: "2019-09-09"
+data: "2019-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 6 de setembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-09"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 6 de setembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.165
 

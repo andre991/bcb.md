@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-147"
+id: "bcb:ato-de-diretor:147"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "147"
 titulo: "ATO-DE-DIRETOR N. 000147"
-data_publicacao: "2000-02-10"
+data: "2000-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa COOPERATIVA DE CREDITO RURAL DE NOVA FRIBURGO LTDA. - Em Liquidacao Extrajudicial (CNPJ n. 86.811.130/0001-20), com sede em Nova Friburgo (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=147"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-02-10"
 ementa: "Prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido na empresa COOPERATIVA DE CREDITO RURAL DE NOVA FRIBURGO LTDA. - Em Liquidacao Extrajudicial (CNPJ n. 86.811.130/0001-20), com sede em Nova Friburgo (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=147"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000147
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45539"
+id: "bcb:comunicado:45539"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45539"
 titulo: "Comunicado N° 45.539"
-data_publicacao: "2026-07-10"
+data: "2026-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de sociedade de crédito, financiamento e investimento, conforme consta do pedido de 19 de maio de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45539"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-10"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de sociedade de crédito, financiamento e investimento, conforme consta do pedido de 19 de maio de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45539"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.539
 

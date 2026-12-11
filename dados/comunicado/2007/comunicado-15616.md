@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15616"
+id: "bcb:comunicado:15616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15616"
 titulo: "COMUNICADO N. 015616"
-data_publicacao: "2007-04-23"
+data: "2007-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados de Mirassol e Região - SICREDI Noroeste Paulista"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados de Mirassol e Região - SICREDI Noroeste Paulista"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015616
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4487"
+id: "bcb:resolucao:4487"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4487"
 titulo: "Resolução N° 4.487"
-data_publicacao: "2016-05-31"
+data: "2016-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta dispositivos da Seção 1 (Disposições Gerais) do Capítulo 2 (Condições Básicas) do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4487"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-31"
 ementa: "Ajusta dispositivos da Seção 1 (Disposições Gerais) do Capítulo 2 (Condições Básicas) do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4487"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.487
 

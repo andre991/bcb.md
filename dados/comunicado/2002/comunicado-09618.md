@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9618"
+id: "bcb:comunicado:9618"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9618"
 titulo: "COMUNICADO N. 009618"
-data_publicacao: "2002-06-14"
+data: "2002-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para acolhimento de propostas para venda de Letras Financeiras do Tesouro(LFT) com ven- cimentos em 2004, 2005 e 2006, con- jugada com compra de LFT da carteira do Banco Central do Brasil, com ven- cimento em 2002, a cotação preesta- belecida."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9618"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-14"
 ementa: "Divulga condições para acolhimento de propostas para venda de Letras Financeiras do Tesouro(LFT) com ven- cimentos em 2004, 2005 e 2006, con- jugada com compra de LFT da carteira do Banco Central do Brasil, com ven- cimento em 2002, a cotação preesta- belecida."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9618"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009618
 

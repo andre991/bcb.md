@@ -1,15 +1,20 @@
 ---
-id: "circular-1665"
+id: "bcb:circular:1665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1665"
 titulo: "Circular Nº 1.665"
-data_publicacao: "1990-04-12"
+data: "1990-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - MEDIDA PROVISORIA 168, DE 15/03/90 PROCEDIMENTOS PARA A CONVERSAO DE CRUZADOS NOVOS DOS TESOUROS FEDERAL, ESTADUAIS E MUNICIPAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-12"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - MEDIDA PROVISORIA 168, DE 15/03/90 PROCEDIMENTOS PARA A CONVERSAO DE CRUZADOS NOVOS DOS TESOUROS FEDERAL, ESTADUAIS E MUNICIPAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.665
 

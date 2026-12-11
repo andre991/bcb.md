@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-123"
+id: "bcb:ato-do-presidente:123"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "123"
 titulo: "ATO-PRESI N. 000123"
-data_publicacao: "1994-11-17"
+data: "1994-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da REALCAR ADMINISTRADORA DE CONSORCIO LTDA., CGC n. 49.889.850/0001-81, com se- de em Lins (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=123"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-17"
 ementa: "I - decretar a liquidacao extrajudicial da REALCAR ADMINISTRADORA DE CONSORCIO LTDA., CGC n. 49.889.850/0001-81, com se- de em Lins (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=123"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000123
 

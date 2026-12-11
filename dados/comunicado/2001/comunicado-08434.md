@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8434"
+id: "bcb:comunicado:8434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8434"
 titulo: "COMUNICADO N. 008434"
-data_publicacao: "2001-05-16"
+data: "2001-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores comunicacao de autoridade judiciaria referente a liberacao da indisponibilidade dos bens de ex-administrador da empresa PROCRED Ltda. Empreendimentos e Servicos S/C."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-16"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores comunicacao de autoridade judiciaria referente a liberacao da indisponibilidade dos bens de ex-administrador da empresa PROCRED Ltda. Empreendimentos e Servicos S/C."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008434
 

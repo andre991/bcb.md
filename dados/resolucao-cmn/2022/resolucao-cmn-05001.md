@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5001"
+id: "bcb:resolucao-cmn:5001"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5001"
 titulo: "Resolução CMN N° 5.001"
-data_publicacao: "2022-03-24"
+data: "2022-03-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a emissão de Letras Imobiliárias Garantidas pelas instituições financeiras que específica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5001"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-24"
 ementa: "Dispõe sobre a emissão de Letras Imobiliárias Garantidas pelas instituições financeiras que específica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5001"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.001
 

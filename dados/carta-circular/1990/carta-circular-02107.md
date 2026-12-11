@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2107"
+id: "bcb:carta-circular:2107"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2107"
 titulo: "Carta Circular Nº 2.107"
-data_publicacao: "1990-08-08"
+data: "1990-08-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a suspensão temporária da utilização do mecanismo especial para pagamentos da dívida externa com depósitos vinculados ao Plano Brasileiro de Financiamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2107"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-08-08"
 ementa: "Comunica a suspensão temporária da utilização do mecanismo especial para pagamentos da dívida externa com depósitos vinculados ao Plano Brasileiro de Financiamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2107"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.107
 

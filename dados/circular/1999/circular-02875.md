@@ -1,15 +1,20 @@
 ---
-id: "circular-2875"
+id: "bcb:circular:2875"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2875"
 titulo: "Circular Nº 2.875"
-data_publicacao: "1999-03-10"
+data: "1999-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "Altera alíquota e forma do recolhimento compulsório/encaixe obrigatório sobre contratos de assunção de obrigações vinculados a operações realizadas com o exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2875"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-10"
 ementa: "Altera alíquota e forma do recolhimento compulsório/encaixe obrigatório sobre contratos de assunção de obrigações vinculados a operações realizadas com o exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2875"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.875
 

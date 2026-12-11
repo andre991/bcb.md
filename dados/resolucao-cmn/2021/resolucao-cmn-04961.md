@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4961"
+id: "bcb:resolucao-cmn:4961"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4961"
 titulo: "Resolução CMN N° 4.961"
-data_publicacao: "2021-10-21"
+data: "2021-10-21"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 3.568, de 29 de maio de 2008, que dispõe sobre o mercado de câmbio e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4961"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-21"
 ementa: "Altera a Resolução nº 3.568, de 29 de maio de 2008, que dispõe sobre o mercado de câmbio e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4961"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.961
 

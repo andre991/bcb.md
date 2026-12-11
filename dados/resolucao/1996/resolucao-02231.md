@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2231"
+id: "bcb:resolucao:2231"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2231"
 titulo: "Resolução Nº 2.231"
-data_publicacao: "1996-01-05"
+data: "1996-01-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre medidas de amparo aos produtores rurais prejudicados por eventos climáticos adversos no Estado do Rio Grande do Sul safra 1995/96 no âmbito do Crédito Rural e do PROAGRO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2231"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-01-05"
 ementa: "Dispõe sobre medidas de amparo aos produtores rurais prejudicados por eventos climáticos adversos no Estado do Rio Grande do Sul safra 1995/96 no âmbito do Crédito Rural e do PROAGRO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2231"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.231
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25687"
+id: "bcb:comunicado:25687"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25687"
 titulo: "Comunicado Nº 25.687"
-data_publicacao: "2014-04-22"
+data: "2014-04-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à aquisição do controle societário da Corretora Amazonense de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25687"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-22"
 ementa: "Divulga Declaração de Propósito relativa à aquisição do controle societário da Corretora Amazonense de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25687"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.687
 

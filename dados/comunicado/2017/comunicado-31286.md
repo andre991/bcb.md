@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31286"
+id: "bcb:comunicado:31286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31286"
 titulo: "Comunicado N° 31.286"
-data_publicacao: "2017-10-16"
+data: "2017-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de Pernambuco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-16"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Agência de Fomento do Estado de Pernambuco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.286
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-221"
+id: "bcb:instrucao-normativa-bcb:221"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "221"
 titulo: "Instrução Normativa BCB N° 221"
-data_publicacao: "2021-12-27"
+data: "2021-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Leiaute e as Instruções de Preenchimento do documento 2080 - Posição de Cotas e de Grupos das Operações de Consórcio - Bens Imóveis e Móveis, de que tratam a Circular nº 3.394, de 9 de julho de 2008, e a Carta Circular nº 3.335, de 1º de agosto de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=221"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-12-27"
 ementa: "Altera o Leiaute e as Instruções de Preenchimento do documento 2080 - Posição de Cotas e de Grupos das Operações de Consórcio - Bens Imóveis e Móveis, de que tratam a Circular nº 3.394, de 9 de julho de 2008, e a Carta Circular nº 3.335, de 1º de agosto de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=221"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 221
 

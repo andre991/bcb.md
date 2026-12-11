@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-462"
+id: "bcb:resolucao-bcb:462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "462"
 titulo: "Resolução BCB N° 462"
-data_publicacao: "2025-04-09"
+data: "2025-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o regulamento do Comitê de Administração – Coad do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-09"
 ementa: "Aprova o regulamento do Comitê de Administração – Coad do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 462
 

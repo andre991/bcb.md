@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3116"
+id: "bcb:carta-circular:3116"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3116"
 titulo: "Carta Circular Nº 3.116"
-data_publicacao: "2004-01-15"
+data: "2004-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a prestação de informações de que trata a Circular 2.894, de 1999, com as alterações introduzidas pela Circular 3.217, de 2003, relativas ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3116"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-15"
 ementa: "Esclarece sobre a prestação de informações de que trata a Circular 2.894, de 1999, com as alterações introduzidas pela Circular 3.217, de 2003, relativas ao acompanhamento e ao controle da exposição em ouro, em moedas estrangeiras e em ativos e passivos sujeitos à variação cambial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3116"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.116
 

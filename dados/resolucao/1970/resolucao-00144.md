@@ -1,15 +1,20 @@
 ---
-id: "resolucao-144"
+id: "bcb:resolucao:144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "144"
 titulo: "Resolução Nº 144"
-data_publicacao: "1970-03-31"
+data: "1970-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA MONETARIO - NOVA DENOMINACAO DA UNIDADE DO PADRAO MONETARIO DE CRUZEIRO NOVO (NCR$) PARA CRUZEIRO (CR$) A PARTIR DE 15/05/70. FABRICACAO DO PAPEL-MOEDA NO BRASIL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-03-31"
 ementa: "SISTEMA MONETARIO - NOVA DENOMINACAO DA UNIDADE DO PADRAO MONETARIO DE CRUZEIRO NOVO (NCR$) PARA CRUZEIRO (CR$) A PARTIR DE 15/05/70. FABRICACAO DO PAPEL-MOEDA NO BRASIL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 144
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1837"
+id: "bcb:circular:1837"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1837"
 titulo: "Circular Nº 1.837"
-data_publicacao: "1990-11-01"
+data: "1990-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o item 1.1.6.10 do Cosif que trata de “visto judicial”."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1837"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-01"
 ementa: "Altera o item 1.1.6.10 do Cosif que trata de “visto judicial”."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1837"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.837
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-870"
+id: "bcb:circular:870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "870"
 titulo: "Circular Nº 870"
-data_publicacao: "1984-07-24"
+data: "1984-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - SISTEMATICA DE CONTROLE PARA TRIBUTACAO NAS OPERACOES DE CAMBIO SOB A MODALIDADE DRAW BACK DESCARACTERIZADAS PELA INADIMPLENCIA DO COMPROMISSO DE EXPORTAR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-07-24"
 ementa: "IOF - SISTEMATICA DE CONTROLE PARA TRIBUTACAO NAS OPERACOES DE CAMBIO SOB A MODALIDADE DRAW BACK DESCARACTERIZADAS PELA INADIMPLENCIA DO COMPROMISSO DE EXPORTAR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 870
 

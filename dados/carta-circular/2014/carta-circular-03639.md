@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3639"
+id: "bcb:carta-circular:3639"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3639"
 titulo: "Carta Circular Nº 3.639"
-data_publicacao: "2014-03-21"
+data: "2014-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Anexo I da Carta Circular nº 3.636, de 6 de março de 2014."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3639"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-21"
 ementa: "Altera o Anexo I da Carta Circular nº 3.636, de 6 de março de 2014."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3639"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.639
 

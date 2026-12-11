@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43729"
+id: "bcb:comunicado:43729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43729"
 titulo: "Comunicado N° 43.729"
-data_publicacao: "2025-08-22"
+data: "2025-08-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-22"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.729
 

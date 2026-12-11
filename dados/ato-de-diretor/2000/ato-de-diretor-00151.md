@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-151"
+id: "bcb:ato-de-diretor:151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "151"
 titulo: "ATO-DE-DIRETOR N. 000151"
-data_publicacao: "2000-10-24"
+data: "2000-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido nas empresas BANCO HEXABANCO S.A. (CNPJ 47.206.529/0001-20) e PRIME EMPREENDIMENTOS COMERCIAIS LTDA. (CNPJ 54.649.033/0001-96), ambas Em Liquidacao Extrajudicial, com sede em Sao Paulo (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-24"
 ementa: "Prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido nas empresas BANCO HEXABANCO S.A. (CNPJ 47.206.529/0001-20) e PRIME EMPREENDIMENTOS COMERCIAIS LTDA. (CNPJ 54.649.033/0001-96), ambas Em Liquidacao Extrajudicial, com sede em Sao Paulo (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000151
 

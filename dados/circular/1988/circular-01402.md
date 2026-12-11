@@ -1,15 +1,20 @@
 ---
-id: "circular-1402"
+id: "bcb:circular:1402"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1402"
 titulo: "Circular Nº 1.402"
-data_publicacao: "1988-12-29"
+data: "1988-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Institui Regulamento do Mercado de Câmbio de Taxas Flutuantes, em complemento à Resolução nº 1.552, de 22/12/1988, a partir de 9/1/1989."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1402"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-29"
 ementa: "Institui Regulamento do Mercado de Câmbio de Taxas Flutuantes, em complemento à Resolução nº 1.552, de 22/12/1988, a partir de 9/1/1989."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1402"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.402
 

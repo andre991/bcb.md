@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2604"
+id: "bcb:carta-circular:2604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2604"
 titulo: "Carta Circular Nº 2.604"
-data_publicacao: "1995-12-06"
+data: "1995-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre cartas de credito sob o Convenio de Pagamentos e Creditos Reciprocos - CCR"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-06"
 ementa: "Dispoe sobre cartas de credito sob o Convenio de Pagamentos e Creditos Reciprocos - CCR"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.604
 

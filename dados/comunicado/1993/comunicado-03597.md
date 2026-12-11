@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3597"
+id: "bcb:comunicado:3597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3597"
 titulo: "COMUNICADO N. 003597"
-data_publicacao: "1993-11-19"
+data: "1993-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa o valor da Unidade de Referencia Rural e Agroindustrial (UREF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-19"
 ementa: "Fixa o valor da Unidade de Referencia Rural e Agroindustrial (UREF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003597
 

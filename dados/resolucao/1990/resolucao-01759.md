@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1759"
+id: "bcb:resolucao:1759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1759"
 titulo: "Resolução Nº 1.759"
-data_publicacao: "1990-10-31"
+data: "1990-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 ESTABELECE QUE AS NORMAS REGULADORAS DAS EXPORTAÇÕES EM GERAL APLICAM-SE ÀS EXPORTAÇÕES DE CAFÉ."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-31"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 ESTABELECE QUE AS NORMAS REGULADORAS DAS EXPORTAÇÕES EM GERAL APLICAM-SE ÀS EXPORTAÇÕES DE CAFÉ."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.759
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2834"
+id: "bcb:carta-circular:2834"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2834"
 titulo: "Carta Circular Nº 2.834"
-data_publicacao: "1999-01-29"
+data: "1999-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Promove modificações no Documento nº 24 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2834"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-01-29"
 ementa: "Promove modificações no Documento nº 24 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2834"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.834
 

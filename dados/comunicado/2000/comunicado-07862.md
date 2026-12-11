@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7862"
+id: "bcb:comunicado:7862"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7862"
 titulo: "COMUNICADO N. 007862"
-data_publicacao: "2000-09-20"
+data: "2000-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituicoes financeiras ou assemelhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7862"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-20"
 ementa: "Divulga nomes de representantes de instituicoes financeiras ou assemelhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7862"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007862
 

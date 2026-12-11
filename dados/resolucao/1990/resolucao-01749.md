@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1749"
+id: "bcb:resolucao:1749"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1749"
 titulo: "Resolução Nº 1.749"
-data_publicacao: "1990-09-13"
+data: "1990-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "SUSPENDE A EXIGÊNCIA DE FINANCIAMENTO EXTERNO PARA AS IMPORTAÇÕES COM COBERTURA CAMBIAL DE MÁQUINAS, EQUIPAMENTOS, APARELHOS E INSTRUMENTOS, DE QUE TRATA A RESOLUÇÃO Nº 1.537, DE 30.11.88."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1749"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-13"
 ementa: "SUSPENDE A EXIGÊNCIA DE FINANCIAMENTO EXTERNO PARA AS IMPORTAÇÕES COM COBERTURA CAMBIAL DE MÁQUINAS, EQUIPAMENTOS, APARELHOS E INSTRUMENTOS, DE QUE TRATA A RESOLUÇÃO Nº 1.537, DE 30.11.88."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1749"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.749
 

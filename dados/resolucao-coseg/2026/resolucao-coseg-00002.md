@@ -1,15 +1,20 @@
 ---
-id: "resolucao-coseg-2"
+id: "bcb:resolucao-coseg:2"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução Coseg"
 numero: "2"
 titulo: "Resolução Coseg N° 2"
-data_publicacao: "2026-06-16"
+data: "2026-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o Regulamento do Edifício-Sede do Banco Central do Brasil, em Belo Horizonte."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Coseg&numero=2"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-16"
 ementa: "Divulga o Regulamento do Edifício-Sede do Banco Central do Brasil, em Belo Horizonte."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Coseg&numero=2"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Coseg N° 2
 

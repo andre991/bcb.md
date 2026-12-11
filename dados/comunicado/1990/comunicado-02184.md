@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2184"
+id: "bcb:comunicado:2184"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2184"
 titulo: "COMUNICADO N. 002184"
-data_publicacao: "1990-09-15"
+data: "1990-09-15"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2184"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-09-15"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2184"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002184
 

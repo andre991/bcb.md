@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3726"
+id: "bcb:resolucao:3726"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3726"
 titulo: "Resolução Nº 3.726"
-data_publicacao: "2009-05-28"
+data: "2009-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.709, de 16 de abril de 2009, que dispõe sobre as condições para pagamento de equalização no âmbito do Programa Minha Casa, Minha Vida (PMCMV), de que trata a Medida Provisória nº 459, de 25 de março de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3726"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-28"
 ementa: "Altera a Resolução nº 3.709, de 16 de abril de 2009, que dispõe sobre as condições para pagamento de equalização no âmbito do Programa Minha Casa, Minha Vida (PMCMV), de que trata a Medida Provisória nº 459, de 25 de março de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3726"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.726
 

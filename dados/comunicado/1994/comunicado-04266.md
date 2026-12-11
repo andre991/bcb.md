@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4266"
+id: "bcb:comunicado:4266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4266"
 titulo: "COMUNICADO N. 004266"
-data_publicacao: "1994-11-08"
+data: "1994-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 05, 06 e 07 de novembro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-08"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 05, 06 e 07 de novembro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004266
 

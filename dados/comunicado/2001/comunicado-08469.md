@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8469"
+id: "bcb:comunicado:8469"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8469"
 titulo: "COMUNICADO N. 008469"
-data_publicacao: "2001-05-23"
+data: "2001-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na IBM Brasil Leasing Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8469"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-23"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na IBM Brasil Leasing Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8469"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008469
 

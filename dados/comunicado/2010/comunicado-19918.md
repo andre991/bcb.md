@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19918"
+id: "bcb:comunicado:19918"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19918"
 titulo: "COMUNICADO N. 019918"
-data_publicacao: "2010-07-14"
+data: "2010-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções do Norte do Paraná - Sicoob Norte do Paraná."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19918"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Economia e Crédito Mútuo dos Comerciantes de Confecções do Norte do Paraná - Sicoob Norte do Paraná."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19918"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019918
 

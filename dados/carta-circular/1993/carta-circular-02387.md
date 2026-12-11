@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2387"
+id: "bcb:carta-circular:2387"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2387"
 titulo: "Carta Circular Nº 2.387"
-data_publicacao: "1993-07-29"
+data: "1993-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE PROCEDIMENTOS PARA O ACOLHIMENTO E O TRANSITO NO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS (SCCOP) DE DOCUMENTOS GRAFADOS EM CRUZEIROS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2387"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-29"
 ementa: "ESTABELECE PROCEDIMENTOS PARA O ACOLHIMENTO E O TRANSITO NO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS (SCCOP) DE DOCUMENTOS GRAFADOS EM CRUZEIROS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2387"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.387
 

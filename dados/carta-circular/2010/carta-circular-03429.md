@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3429"
+id: "bcb:carta-circular:3429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3429"
 titulo: "Carta Circular Nº 3.429"
-data_publicacao: "2010-02-11"
+data: "2010-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca dos procedimentos para o registro contábil de obrigações tributárias em discussão judicial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-11"
 ementa: "Esclarece acerca dos procedimentos para o registro contábil de obrigações tributárias em discussão judicial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.429
 

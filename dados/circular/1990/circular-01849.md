@@ -1,15 +1,20 @@
 ---
-id: "circular-1849"
+id: "bcb:circular:1849"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1849"
 titulo: "Circular Nº 1.849"
-data_publicacao: "1990-11-21"
+data: "1990-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DO DEMONSTRATIVO DE CAPTACAO DE DEPOSITOS DE POUPANCA INSTITUIDO PELA CIRCULAR 1582, DE 15/02/90, EM DECORRENCIA DA EXTINCAO DA COMPULSORIEDADE DE AQUISICAO, PELAS SOCIEDADES DE CREDITO IMOBILIARIO E CAIXA ECONOMICAS ESTADUAIS, DE LETRAS HIPOTECARIAS DE EMISSAO DA CAIXA ECONOMICA FEDERAL - (CEF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1849"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-21"
 ementa: "ALTERACAO DO DEMONSTRATIVO DE CAPTACAO DE DEPOSITOS DE POUPANCA INSTITUIDO PELA CIRCULAR 1582, DE 15/02/90, EM DECORRENCIA DA EXTINCAO DA COMPULSORIEDADE DE AQUISICAO, PELAS SOCIEDADES DE CREDITO IMOBILIARIO E CAIXA ECONOMICAS ESTADUAIS, DE LETRAS HIPOTECARIAS DE EMISSAO DA CAIXA ECONOMICA FEDERAL - (CEF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1849"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.849
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25554"
+id: "bcb:comunicado:25554"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25554"
 titulo: "Comunicado Nº 25.554"
-data_publicacao: "2014-04-02"
+data: "2014-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados do Planalto Catarinense Sicoob Crediplanalto SC."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25554"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-02"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Cooperativa de Crédito de Livre Admissão de Associados do Planalto Catarinense Sicoob Crediplanalto SC."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25554"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.554
 

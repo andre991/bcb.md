@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-418"
+id: "bcb:instrucao-normativa-bcb:418"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "418"
 titulo: "Instrução Normativa BCB N° 418"
-data_publicacao: "2023-10-26"
+data: "2023-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 7.1 do Manual Operacional do Diretório de Identificadores de Contas Transacionais (DICT), que compõe o Regulamento do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=418"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-26"
 ementa: "Divulga a versão 7.1 do Manual Operacional do Diretório de Identificadores de Contas Transacionais (DICT), que compõe o Regulamento do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=418"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 418
 

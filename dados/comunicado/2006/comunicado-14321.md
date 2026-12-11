@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14321"
+id: "bcb:comunicado:14321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14321"
 titulo: "COMUNICADO N. 014321"
-data_publicacao: "2006-03-27"
+data: "2006-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira ou assemelhada sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-27"
 ementa: "Divulga nome de representante de instituição financeira ou assemelhada sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014321
 

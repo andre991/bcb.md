@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5643"
+id: "bcb:comunicado:5643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5643"
 titulo: "COMUNICADO N. 005643"
-data_publicacao: "1997-05-21"
+data: "1997-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financei- ras e Bolsas de Valores retifica- cao do comunicado n. 005640."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-21"
 ementa: "Comunica as Instituicoes Financei- ras e Bolsas de Valores retifica- cao do comunicado n. 005640."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005643
 

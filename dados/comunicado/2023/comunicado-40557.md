@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40557"
+id: "bcb:comunicado:40557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40557"
 titulo: "Comunicado N° 40.557"
-data_publicacao: "2023-08-18"
+data: "2023-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de autorização para funcionamento de 8 de dezembro de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-18"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de sociedade distribuidora de títulos e valores mobiliários, conforme consta do pedido de autorização para funcionamento de 8 de dezembro de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.557
 

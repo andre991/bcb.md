@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30063"
+id: "bcb:comunicado:30063"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30063"
 titulo: "Comunicado N° 30.063"
-data_publicacao: "2016-10-21"
+data: "2016-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições participantes alterações no Sistema BACEN JUD 2.0"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30063"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-10-21"
 ementa: "Comunica às instituições participantes alterações no Sistema BACEN JUD 2.0"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30063"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.063
 

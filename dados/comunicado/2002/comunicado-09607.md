@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9607"
+id: "bcb:comunicado:9607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9607"
 titulo: "COMUNICADO N. 009607"
-data_publicacao: "2002-06-12"
+data: "2002-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Caixa Estadual S.A.-Agencia de Fomento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-12"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Caixa Estadual S.A.-Agencia de Fomento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009607
 

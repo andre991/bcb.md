@@ -1,15 +1,20 @@
 ---
-id: "resolucao-950"
+id: "bcb:resolucao:950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "950"
 titulo: "Resolução Nº 950"
-data_publicacao: "1984-08-21"
+data: "1984-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "INCLUI OS BANCOS DE DESENVOLVIMENTO E AS CARTEIRAS DE DESENVOLVIMENTO DOS BANCOS COMERCIAIS ESTADUAIS, ENTRE OS AGENTES FINANCEIROS PARTICIPANTES DO PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-21"
 ementa: "INCLUI OS BANCOS DE DESENVOLVIMENTO E AS CARTEIRAS DE DESENVOLVIMENTO DOS BANCOS COMERCIAIS ESTADUAIS, ENTRE OS AGENTES FINANCEIROS PARTICIPANTES DO PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 950
 

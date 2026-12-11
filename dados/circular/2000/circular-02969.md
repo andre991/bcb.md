@@ -1,15 +1,20 @@
 ---
-id: "circular-2969"
+id: "bcb:circular:2969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2969"
 titulo: "Circular Nº 2.969"
-data_publicacao: "2000-03-29"
+data: "2000-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Reduz a alíquota do recolhimento compulsório/encaixe obrigatório sobre recursos à vista de que trata a Circular nº 2.700, de de 28 de junho de 1996."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-29"
 ementa: "Reduz a alíquota do recolhimento compulsório/encaixe obrigatório sobre recursos à vista de que trata a Circular nº 2.700, de de 28 de junho de 1996."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.969
 

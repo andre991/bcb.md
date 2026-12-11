@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2330"
+id: "bcb:resolucao:2330"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2330"
 titulo: "Resolução Nº 2.330"
-data_publicacao: "1996-10-31"
+data: "1996-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos das sociedades, dos fundos e das carteiras de investimento instituídos pelos Regulamentos Anexos I, II, III e IV à Resolução nº 1.289, de 20.03.87, em debêntures conversíveis em ações de distribuição pública."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2330"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-31"
 ementa: "Dispõe sobre a aplicação de recursos das sociedades, dos fundos e das carteiras de investimento instituídos pelos Regulamentos Anexos I, II, III e IV à Resolução nº 1.289, de 20.03.87, em debêntures conversíveis em ações de distribuição pública."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2330"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.330
 

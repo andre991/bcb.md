@@ -1,15 +1,20 @@
 ---
-id: "resolucao-896"
+id: "bcb:resolucao:896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "896"
 titulo: "Resolução Nº 896"
-data_publicacao: "1984-02-02"
+data: "1984-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS VOLUNTARIOS - A OCORRENCIA DE SALDOS DEVEDORES NAS CONTAS DE DEPOSITOS VOLUNTARIOS, MANTIDAS PELOS BANCOS COMERCIAIS E CAIXAS ECONOMICAS JUNTO AO BANCO DO BRASIL S/A SUJEITA A ENTIDADE INFRATORA A CUSTOS COMPLEMENTARES - REVOGACAO DO ITEM II DA RESOLUCAO 629, DE 23/07/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-02-02"
 ementa: "DEPOSITOS VOLUNTARIOS - A OCORRENCIA DE SALDOS DEVEDORES NAS CONTAS DE DEPOSITOS VOLUNTARIOS, MANTIDAS PELOS BANCOS COMERCIAIS E CAIXAS ECONOMICAS JUNTO AO BANCO DO BRASIL S/A SUJEITA A ENTIDADE INFRATORA A CUSTOS COMPLEMENTARES - REVOGACAO DO ITEM II DA RESOLUCAO 629, DE 23/07/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 896
 

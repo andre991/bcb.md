@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37255"
+id: "bcb:comunicado:37255"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37255"
 titulo: "Comunicado N° 37.255"
-data_publicacao: "2021-06-10"
+data: "2021-06-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/08/2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37255"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-10"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/08/2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37255"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.255
 

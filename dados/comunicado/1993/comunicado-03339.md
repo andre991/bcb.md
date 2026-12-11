@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3339"
+id: "bcb:comunicado:3339"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3339"
 titulo: "COMUNICADO N. 003339"
-data_publicacao: "1993-05-28"
+data: "1993-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA APERFEICOAMENTOS NAS TRANSACOES DE CONSULTA A TAXAS DE CAMBIO (PTAX800) E AO MOVIMENTO CAMBIAL DE PRACAS (PCAM410)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3339"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-28"
 ementa: "DIVULGA APERFEICOAMENTOS NAS TRANSACOES DE CONSULTA A TAXAS DE CAMBIO (PTAX800) E AO MOVIMENTO CAMBIAL DE PRACAS (PCAM410)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3339"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003339
 

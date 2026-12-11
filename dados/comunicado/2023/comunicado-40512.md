@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40512"
+id: "bcb:comunicado:40512"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40512"
 titulo: "Comunicado N° 40.512"
-data_publicacao: "2023-08-09"
+data: "2023-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito criada pelo Requerimento de Criação de CPI (RCP) nº 4, de 2023, da Câmara dos Deputados, com a finalidade de investigar indícios de operações fraudulentas sofisticadas na gestão de diversas empresas de serviços financeiros que prometem gerar patrimônio por meio de gestão de criptomoedas, com divulgação de informações falsas sobre projetos ou serviços e promessa de rentabilidade anormalmente alta ou garantida e inexistência de taxas, mas constituindo-se em sistema de remuneração alimentado pela entrada de novos participantes – “CPI das Pirâmides Financeiras”"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40512"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-09"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito criada pelo Requerimento de Criação de CPI (RCP) nº 4, de 2023, da Câmara dos Deputados, com a finalidade de investigar indícios de operações fraudulentas sofisticadas na gestão de diversas empresas de serviços financeiros que prometem gerar patrimônio por meio de gestão de criptomoedas, com divulgação de informações falsas sobre projetos ou serviços e promessa de rentabilidade anormalmente alta ou garantida e inexistência de taxas, mas constituindo-se em sistema de remuneração alimentado pela entrada de novos participantes – “CPI das Pirâmides Financeiras”"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40512"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.512
 

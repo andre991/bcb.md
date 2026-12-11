@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22086"
+id: "bcb:comunicado:22086"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22086"
 titulo: "Comunicado Nº 22.086"
-data_publicacao: "2012-03-05"
+data: "2012-03-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão do Sudoeste Integrado - Sicoob Integrado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22086"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão do Sudoeste Integrado - Sicoob Integrado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22086"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.086
 

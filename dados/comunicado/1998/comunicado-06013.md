@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6013"
+id: "bcb:comunicado:6013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6013"
 titulo: "COMUNICADO N. 006013"
-data_publicacao: "1998-01-29"
+data: "1998-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a extincao da Delegacia Regional em Brasilia (DEBRA) e a redefinicao das areas de jurisdicao."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-29"
 ementa: "Comunica a extincao da Delegacia Regional em Brasilia (DEBRA) e a redefinicao das areas de jurisdicao."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006013
 

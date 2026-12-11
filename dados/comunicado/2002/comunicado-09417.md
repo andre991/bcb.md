@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9417"
+id: "bcb:comunicado:9417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9417"
 titulo: "COMUNICADO N. 009417"
-data_publicacao: "2002-04-18"
+data: "2002-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituicao financeira ou assemelhada sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-18"
 ementa: "Divulga nome de representante de instituicao financeira ou assemelhada sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009417
 

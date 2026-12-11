@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2806"
+id: "bcb:resolucao:2806"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2806"
 titulo: "Resolução Nº 2.806"
-data_publicacao: "2000-12-21"
+data: "2000-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prazo para formalização das renegociações ao amparo da Resolução nº 2.765, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2806"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-21"
 ementa: "Dispõe sobre prazo para formalização das renegociações ao amparo da Resolução nº 2.765, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2806"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.806
 

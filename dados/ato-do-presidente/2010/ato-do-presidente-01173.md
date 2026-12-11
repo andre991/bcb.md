@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1173"
+id: "bcb:ato-do-presidente:1173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1173"
 titulo: "ATO-PRESI N. 001173"
-data_publicacao: "2010-08-19"
+data: "2010-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que a AGENTE ASSESSORIA E PLANEJAMENTO EM CÂMBIO, COMÉRCIO EXTERIOR, FINANÇAS E COMUNICAÇÕES LTDA.(CNPJ 59.485.151/0001-20), com sede em São Paulo (SP), foi submetida pelo Ato-Presi nº 1.151, de 9 de janeiro de 2009, publicado no Diário Oficial da União de 12 de janeiro de 2009;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-19"
 ementa: "I - declarar cessada a liquidação extrajudicial a que a AGENTE ASSESSORIA E PLANEJAMENTO EM CÂMBIO, COMÉRCIO EXTERIOR, FINANÇAS E COMUNICAÇÕES LTDA.(CNPJ 59.485.151/0001-20), com sede em São Paulo (SP), foi submetida pelo Ato-Presi nº 1.151, de 9 de janeiro de 2009, publicado no Diário Oficial da União de 12 de janeiro de 2009;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001173
 

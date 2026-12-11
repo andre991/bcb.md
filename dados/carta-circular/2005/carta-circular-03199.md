@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3199"
+id: "bcb:carta-circular:3199"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3199"
 titulo: "Carta Circular Nº 3.199"
-data_publicacao: "2005-07-27"
+data: "2005-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para o registro de operações contratadas ao amparo do art. 9º-D no Sistema de Registro de Operações com o Setor Público (Cadip), com base na Resolução 2.827, de 2001, e alterações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3199"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-27"
 ementa: "Divulga instruções para o registro de operações contratadas ao amparo do art. 9º-D no Sistema de Registro de Operações com o Setor Público (Cadip), com base na Resolução 2.827, de 2001, e alterações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3199"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.199
 

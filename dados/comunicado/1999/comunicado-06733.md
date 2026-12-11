@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6733"
+id: "bcb:comunicado:6733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6733"
 titulo: "COMUNICADO N. 006733"
-data_publicacao: "1999-05-10"
+data: "1999-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial das empresas GIROBANK S.A. CREDITO, FINANCIAMENTO E INVESTIMENTO, GIROBANK DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA., e GIROBANK ADMINISTRADORA DE CONSORCIOS LTDA., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens do controlador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-10"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores a decretacao da liquidacao extrajudicial das empresas GIROBANK S.A. CREDITO, FINANCIAMENTO E INVESTIMENTO, GIROBANK DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA., e GIROBANK ADMINISTRADORA DE CONSORCIOS LTDA., a nomeacao do respectivo liquidante e a incidencia de indisponibilidade sobre os bens do controlador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006733
 

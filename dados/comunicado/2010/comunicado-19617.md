@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19617"
+id: "bcb:comunicado:19617"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19617"
 titulo: "COMUNICADO N. 019617"
-data_publicacao: "2010-04-20"
+data: "2010-04-20"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de liquidante por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19617"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-20"
 ementa: "Designa substituto de liquidante por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19617"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019617
 

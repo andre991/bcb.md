@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14969"
+id: "bcb:comunicado:14969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14969"
 titulo: "COMUNICADO N. 014969"
-data_publicacao: "2006-10-16"
+data: "2006-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12 e 13 de outubro de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-16"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 12 e 13 de outubro de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014969
 

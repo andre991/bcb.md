@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33833"
+id: "bcb:comunicado:33833"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33833"
 titulo: "Comunicado N° 33.833"
-data_publicacao: "2019-07-08"
+data: "2019-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Votorantim Asset Management Distribuidora de Títulos e Valores Mobiliários LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33833"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Votorantim Asset Management Distribuidora de Títulos e Valores Mobiliários LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33833"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.833
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25500"
+id: "bcb:comunicado:25500"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25500"
 titulo: "Comunicado Nº 25.500"
-data_publicacao: "2014-03-25"
+data: "2014-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Omni S/A Arrendamento Mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25500"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-25"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Omni S/A Arrendamento Mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25500"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.500
 

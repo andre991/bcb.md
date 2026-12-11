@@ -1,15 +1,20 @@
 ---
-id: "circular-920"
+id: "bcb:circular:920"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "920"
 titulo: "Circular Nº 920"
-data_publicacao: "1985-03-01"
+data: "1985-03-01"
 orgao: "Banco Central do Brasil"
+resumo: "DESBUROCRATIZACAO DOS CREDITOS DE CUSTEIO DE PRODUTOS COM VALOR BASICO DE CUSTEIO (VBC) - EXTENSAO DOS PROCEDIMENTOS A TODAS AS MODALIDADES DE FINANCIAMENTOS AGROPECUARIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=920"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-03-01"
 ementa: "DESBUROCRATIZACAO DOS CREDITOS DE CUSTEIO DE PRODUTOS COM VALOR BASICO DE CUSTEIO (VBC) - EXTENSAO DOS PROCEDIMENTOS A TODAS AS MODALIDADES DE FINANCIAMENTOS AGROPECUARIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=920"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 920
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43057"
+id: "bcb:comunicado:43057"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43057"
 titulo: "Comunicado N° 43.057"
-data_publicacao: "2025-04-10"
+data: "2025-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 2/5/2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43057"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-04-10"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 2/5/2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43057"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.057
 

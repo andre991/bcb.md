@@ -1,15 +1,20 @@
 ---
-id: "circular-701"
+id: "bcb:circular:701"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "701"
 titulo: "Circular Nº 701"
-data_publicacao: "1982-06-15"
+data: "1982-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Institui minuta-padrão de convênio interbancário de prestação de serviços para aplicações de recursos obrigatórios em financiamento de capital de giro a microempresas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=701"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-15"
 ementa: "Institui minuta-padrão de convênio interbancário de prestação de serviços para aplicações de recursos obrigatórios em financiamento de capital de giro a microempresas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=701"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 701
 

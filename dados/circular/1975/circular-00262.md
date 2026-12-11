@@ -1,15 +1,20 @@
 ---
-id: "circular-262"
+id: "bcb:circular:262"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "262"
 titulo: "Circular Nº 262"
-data_publicacao: "1975-07-10"
+data: "1975-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dá nova redação ao Capítulo V - Operações com Cooperativas, do Regulamento do PROGRAMA DE SUBSÍDIOS AO PREÇO DE FERTILIZANTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=262"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-07-10"
 ementa: "Dá nova redação ao Capítulo V - Operações com Cooperativas, do Regulamento do PROGRAMA DE SUBSÍDIOS AO PREÇO DE FERTILIZANTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=262"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 262
 

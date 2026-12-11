@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-508"
+id: "bcb:instrucao-normativa-bcb:508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "508"
 titulo: "Instrução Normativa BCB N° 508"
-data_publicacao: "2024-08-30"
+data: "2024-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos necessários para os testes formais de homologação no Diretório de Identificadores de Contas Transacionais (DICT), para a validação de QR Codes, para a validação da prestação de serviço de iniciação de transação de pagamento, para os testes de homologação para publicação de informações relativas ao serviço de saque e para os testes de homologação dos serviços do Pix Automático, no âmbito do Pix."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-30"
 ementa: "Estabelece os procedimentos necessários para os testes formais de homologação no Diretório de Identificadores de Contas Transacionais (DICT), para a validação de QR Codes, para a validação da prestação de serviço de iniciação de transação de pagamento, para os testes de homologação para publicação de informações relativas ao serviço de saque e para os testes de homologação dos serviços do Pix Automático, no âmbito do Pix."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 508
 

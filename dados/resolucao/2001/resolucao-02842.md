@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2842"
+id: "bcb:resolucao:2842"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2842"
 titulo: "Resolução Nº 2.842"
-data_publicacao: "2001-06-28"
+data: "2001-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa a meta para a inflação e seus respectivos intervalos de tolerância para o ano de 2003."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2842"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-28"
 ementa: "Fixa a meta para a inflação e seus respectivos intervalos de tolerância para o ano de 2003."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2842"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.842
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1471"
+id: "bcb:resolucao:1471"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1471"
 titulo: "Resolução Nº 1.471"
-data_publicacao: "1988-03-25"
+data: "1988-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE NORMAS E VALORES PARA O FINANCIAMENTO DE CUSTEIO DAS CULTURAS DE TRIGO E TRITICALE NA REGIAO CENTRO-SUL E CULTURAS IRRIGADAS DE TRIGO EM TODO O TERRITORIO NACIONAL - SAFRA 1988."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1471"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-03-25"
 ementa: "CREDITO RURAL - ESTABELECE NORMAS E VALORES PARA O FINANCIAMENTO DE CUSTEIO DAS CULTURAS DE TRIGO E TRITICALE NA REGIAO CENTRO-SUL E CULTURAS IRRIGADAS DE TRIGO EM TODO O TERRITORIO NACIONAL - SAFRA 1988."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1471"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.471
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1205"
+id: "bcb:ato-do-presidente:1205"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1205"
 titulo: "ATO-PRESI N. 001205"
-data_publicacao: "2011-10-25"
+data: "2011-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica decretada a liquidação extrajudicial do Banco Morada S.A., CNPJ 43.717.511/0001-31, com sede na cidade do Rio de Janeiro (RJ), ora sob o regime de intervenção decretado pelo Ato Presi nº 1.185, de 28 de abril de 2011, publicado no Diário Oficial da União de 29 de abril de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1205"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-10-25"
 ementa: "Art. 1º Fica decretada a liquidação extrajudicial do Banco Morada S.A., CNPJ 43.717.511/0001-31, com sede na cidade do Rio de Janeiro (RJ), ora sob o regime de intervenção decretado pelo Ato Presi nº 1.185, de 28 de abril de 2011, publicado no Diário Oficial da União de 29 de abril de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1205"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001205
 

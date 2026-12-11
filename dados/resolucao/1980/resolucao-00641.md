@@ -1,15 +1,20 @@
 ---
-id: "resolucao-641"
+id: "bcb:resolucao:641"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "641"
 titulo: "Resolução Nº 641"
-data_publicacao: "1980-10-22"
+data: "1980-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO (PRODUEX) - ALTERACAO DOS ITENS III E IV DA RESOLUCAO 602, 05/03/80 - REVOGACAO DA RESOLUCAO 633, 27/08/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=641"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-10-22"
 ementa: "PROGRAMA DE FINANCIAMENTO A PRODUCAO PARA EXPORTACAO (PRODUEX) - ALTERACAO DOS ITENS III E IV DA RESOLUCAO 602, 05/03/80 - REVOGACAO DA RESOLUCAO 633, 27/08/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=641"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 641
 

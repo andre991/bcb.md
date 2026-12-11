@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-762"
+id: "bcb:ato-do-presidente:762"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "762"
 titulo: "ATO-PRESI N. 000762"
-data_publicacao: "1997-11-18"
+data: "1997-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a liquidacao ex- trajudicial da NACIONAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIA- RIOS LTDA. (CGC n. 33.695.750/0001-84), com sede no Rio de Janeiro (RJ), ora sob regime de administracao especial temporaria, determina- do pelo Ato PRESI N. 408, de 18.11.95, publicado no D.O.U. de 21.11.95 e prorrogado pelo Ato PRESI N. 586, de 13.11.96, publicado no D.O.U. de 18.11.96;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=762"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-18"
 ementa: "I - decretar, por extensao, a liquidacao ex- trajudicial da NACIONAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIA- RIOS LTDA. (CGC n. 33.695.750/0001-84), com sede no Rio de Janeiro (RJ), ora sob regime de administracao especial temporaria, determina- do pelo Ato PRESI N. 408, de 18.11.95, publicado no D.O.U. de 21.11.95 e prorrogado pelo Ato PRESI N. 586, de 13.11.96, publicado no D.O.U. de 18.11.96;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=762"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000762
 

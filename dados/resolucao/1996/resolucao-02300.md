@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2300"
+id: "bcb:resolucao:2300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2300"
 titulo: "Resolução Nº 2.300"
-data_publicacao: "1996-07-08"
+data: "1996-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Acrescenta novo inciso no art. 5º da Resolução nº 2.237, de 31.01.96, determinando a redução do limite para contratação de operações de Antecipação da Receita Orçamentária (ARO) no valor dos créditos cedidos à Caixa Econômica Federal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-08"
 ementa: "Acrescenta novo inciso no art. 5º da Resolução nº 2.237, de 31.01.96, determinando a redução do limite para contratação de operações de Antecipação da Receita Orçamentária (ARO) no valor dos créditos cedidos à Caixa Econômica Federal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.300
 

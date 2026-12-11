@@ -1,15 +1,20 @@
 ---
-id: "circular-2063"
+id: "bcb:circular:2063"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2063"
 titulo: "Circular Nº 2.063"
-data_publicacao: "1991-10-16"
+data: "1991-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "ADMITE, NAS CONDIÇÕES QUE ESPECIFICA, A REALIZAÇÃO DE OPERAÇÕES COMPROMISSADAS COM PESSOAS FÍSICAS E PESSOAS JURÍDICAS NÃO FINANCEIRAS E DISPÕE SOBRE A APLICAÇÃO, EM OPERAÇÕES DA ESPÉCIE, DE RECURSOS DOS FUNDOS DE APLICAÇÃO FINANCEIRA, BEM ASSIM DAS CONTAS DE DEPÓSITOS ESPECIAIS REMUNERADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2063"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-16"
 ementa: "ADMITE, NAS CONDIÇÕES QUE ESPECIFICA, A REALIZAÇÃO DE OPERAÇÕES COMPROMISSADAS COM PESSOAS FÍSICAS E PESSOAS JURÍDICAS NÃO FINANCEIRAS E DISPÕE SOBRE A APLICAÇÃO, EM OPERAÇÕES DA ESPÉCIE, DE RECURSOS DOS FUNDOS DE APLICAÇÃO FINANCEIRA, BEM ASSIM DAS CONTAS DE DEPÓSITOS ESPECIAIS REMUNERADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2063"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.063
 

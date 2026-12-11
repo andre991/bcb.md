@@ -1,15 +1,20 @@
 ---
-id: "resolucao-434"
+id: "bcb:resolucao:434"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "434"
 titulo: "Resolução Nº 434"
-data_publicacao: "1977-06-30"
+data: "1977-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "SOJA E DERIVADOS - REDUCAO DA QUOTA DE CONTRIBUICAO \"AD VALOREM\" SOBRE OS PRECOS FOB DE EXPORTACAO - MINUTA DE COMUNICADO DECAM."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=434"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-06-30"
 ementa: "SOJA E DERIVADOS - REDUCAO DA QUOTA DE CONTRIBUICAO \"AD VALOREM\" SOBRE OS PRECOS FOB DE EXPORTACAO - MINUTA DE COMUNICADO DECAM."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=434"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 434
 

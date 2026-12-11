@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41192"
+id: "bcb:comunicado:41192"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41192"
 titulo: "Comunicado N° 41.192"
-data_publicacao: "2024-01-30"
+data: "2024-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga pedido de cancelamento da autorização para funcionamento da CPCI - Companhia de Crédito Imobiliário S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41192"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-30"
 ementa: "Divulga pedido de cancelamento da autorização para funcionamento da CPCI - Companhia de Crédito Imobiliário S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41192"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.192
 

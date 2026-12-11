@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1729"
+id: "bcb:resolucao:1729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1729"
 titulo: "Resolução Nº 1.729"
-data_publicacao: "1990-07-10"
+data: "1990-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O REGULAMENTO ANEXO À RESOLUÇÃO Nº 1.286, DE 20.03.87, QUE DISCIPLINA A CONSTITUIÇÃO E O FUNCIONAMENTO DOS FUNDOS MÚTUOS DE RENDA FIXA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-10"
 ementa: "ALTERA O REGULAMENTO ANEXO À RESOLUÇÃO Nº 1.286, DE 20.03.87, QUE DISCIPLINA A CONSTITUIÇÃO E O FUNCIONAMENTO DOS FUNDOS MÚTUOS DE RENDA FIXA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.729
 

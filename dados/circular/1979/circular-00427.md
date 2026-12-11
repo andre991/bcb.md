@@ -1,15 +1,20 @@
 ---
-id: "circular-427"
+id: "bcb:circular:427"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "427"
 titulo: "Circular Nº 427"
-data_publicacao: "1979-04-06"
+data: "1979-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA GRADUAL REPASSES DE FUNDOS - COMPOSICAO DE GRUPOS DE BANCOS - TRANSFERENCIA DA ARRECADACAO PARA O BANCO DO BRASIL S/A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=427"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-04-06"
 ementa: "SISTEMA GRADUAL REPASSES DE FUNDOS - COMPOSICAO DE GRUPOS DE BANCOS - TRANSFERENCIA DA ARRECADACAO PARA O BANCO DO BRASIL S/A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=427"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 427
 

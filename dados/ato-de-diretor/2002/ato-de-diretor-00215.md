@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-215"
+id: "bcb:ato-de-diretor:215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "215"
 titulo: "ATO-DE-DIRETOR N. 000215"
-data_publicacao: "2002-09-12"
+data: "2002-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUÉRITO na empresa SHARP ADMINISTRAÇAO DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 44.388.429/0001-73), com sede em São Paulo (SP), COMISSÃO composta por FLÁVIO ANTÔNIO GARRIDO (matrícula 3.298.304-2), na função de Presidente, VANDERLEI ZANGROSSI (matrícula 9.456.316-0) e SÉRGIO ANTÔNIO CRUZ BRAGA (matrícula 9.042.868-4), na função de Relatores, e MARIA APARECIDA PEREIRA (matrícula 6.828.824-7), como Secretária, todos funcionários do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-12"
 ementa: "nomear, para proceder a INQUÉRITO na empresa SHARP ADMINISTRAÇAO DE CONSÓRCIOS S/C LTDA. - Em liquidação extrajudicial - (CNPJ 44.388.429/0001-73), com sede em São Paulo (SP), COMISSÃO composta por FLÁVIO ANTÔNIO GARRIDO (matrícula 3.298.304-2), na função de Presidente, VANDERLEI ZANGROSSI (matrícula 9.456.316-0) e SÉRGIO ANTÔNIO CRUZ BRAGA (matrícula 9.042.868-4), na função de Relatores, e MARIA APARECIDA PEREIRA (matrícula 6.828.824-7), como Secretária, todos funcionários do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000215
 

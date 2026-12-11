@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5201"
+id: "bcb:resolucao-cmn:5201"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5201"
 titulo: "Resolução CMN N° 5.201"
-data_publicacao: "2025-02-27"
+data: "2025-02-27"
 orgao: "Conselho Monetário Nacional"
+resumo: "Propõe alterar os limites globais anuais autorizados para contratação de operações de crédito com os órgãos e entidades do setor público para 2025 e 2026, por meio da modificação do Anexo à Resolução CMN nº 4.995, de 24 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5201"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-27"
 ementa: "Propõe alterar os limites globais anuais autorizados para contratação de operações de crédito com os órgãos e entidades do setor público para 2025 e 2026, por meio da modificação do Anexo à Resolução CMN nº 4.995, de 24 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5201"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.201
 

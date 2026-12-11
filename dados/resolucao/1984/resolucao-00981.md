@@ -1,15 +1,20 @@
 ---
-id: "resolucao-981"
+id: "bcb:resolucao:981"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "981"
 titulo: "Resolução Nº 981"
-data_publicacao: "1984-12-13"
+data: "1984-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES COM TITULOS DE RENDA FIXA - OUTORGA AO BANCO CENTRAL PODERES PARA FIXAR PADROES MINIMOS DE CONTROLES INTERNOS, COLETA E DIVULGACAO DE INFORMACOES QUE PERMITAM ADEQUADO ACOMPANHAMENTO DAS OPERACOES COM TITULOS DE RENDA FIXA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=981"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-12-13"
 ementa: "OPERACOES COM TITULOS DE RENDA FIXA - OUTORGA AO BANCO CENTRAL PODERES PARA FIXAR PADROES MINIMOS DE CONTROLES INTERNOS, COLETA E DIVULGACAO DE INFORMACOES QUE PERMITAM ADEQUADO ACOMPANHAMENTO DAS OPERACOES COM TITULOS DE RENDA FIXA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=981"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 981
 

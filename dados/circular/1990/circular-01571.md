@@ -1,15 +1,20 @@
 ---
-id: "circular-1571"
+id: "bcb:circular:1571"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1571"
 titulo: "Circular Nº 1.571"
-data_publicacao: "1990-01-31"
+data: "1990-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGA PROCEDIMENTOS PARA COBRANÇA DE GASTOS COM ORIENTAÇÃO TÉCNICA (MCR 2-4-9) E ALTERA A BASE DE CÁLCULO PARA APURAÇÃO DE DESPESAS DE ESTUDO TÉCNICO ISOLADO (PLANO OU PROJETO) E OUTROS SERVIÇOS (MCR 2-4-10)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1571"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-31"
 ementa: "REVOGA PROCEDIMENTOS PARA COBRANÇA DE GASTOS COM ORIENTAÇÃO TÉCNICA (MCR 2-4-9) E ALTERA A BASE DE CÁLCULO PARA APURAÇÃO DE DESPESAS DE ESTUDO TÉCNICO ISOLADO (PLANO OU PROJETO) E OUTROS SERVIÇOS (MCR 2-4-10)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1571"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.571
 

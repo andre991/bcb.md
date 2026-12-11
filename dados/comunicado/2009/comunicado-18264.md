@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18264"
+id: "bcb:comunicado:18264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18264"
 titulo: "COMUNICADO N. 018264"
-data_publicacao: "2009-03-31"
+data: "2009-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Empresários de Cascavel - Sicoob Cascavel."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-31"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Empresários de Cascavel - Sicoob Cascavel."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018264
 

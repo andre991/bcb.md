@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-421"
+id: "bcb:resolucao-bcb:421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "421"
 titulo: "Resolução BCB N° 421"
-data_publicacao: "2024-10-09"
+data: "2024-10-09"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 69, de 10 de fevereiro de 2021, que altera e consolida os procedimentos para a remessa de informações relativas à apuração dos limites e padrões regulamentares que especifica."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-09"
 ementa: "Altera a Resolução BCB nº 69, de 10 de fevereiro de 2021, que altera e consolida os procedimentos para a remessa de informações relativas à apuração dos limites e padrões regulamentares que especifica."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 421
 

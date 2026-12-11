@@ -1,15 +1,20 @@
 ---
-id: "circular-100"
+id: "bcb:circular:100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "100"
 titulo: "Circular Nº 100"
-data_publicacao: "1967-10-24"
+data: "1967-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "CRÉDITO RURAL - NORMAS COMPLEMENTARES À RESOLUÇÃO Nº 69, DE 22/09/67. CRITÉRIOS PARA ENQUADRAMENTO DE OPERAÇÕES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-10-24"
 ementa: "CRÉDITO RURAL - NORMAS COMPLEMENTARES À RESOLUÇÃO Nº 69, DE 22/09/67. CRITÉRIOS PARA ENQUADRAMENTO DE OPERAÇÕES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 100
 

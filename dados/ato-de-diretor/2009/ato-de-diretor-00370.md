@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-370"
+id: "bcb:ato-de-diretor:370"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "370"
 titulo: "ATO-DE-DIRETOR N. 000370"
-data_publicacao: "2009-01-08"
+data: "2009-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 90 (noventa) dias, a contar do dia 11.01.2009, o prazo para conclusão do inquérito procedido na empresa EMPREENDIMENTOS MAFRA LTDA. - Em liquidação extrajudicial (CNPJ 21.997.259/0001-29), com sede em Belo Horizonte (MG)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=370"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-08"
 ementa: "prorrogar, por 90 (noventa) dias, a contar do dia 11.01.2009, o prazo para conclusão do inquérito procedido na empresa EMPREENDIMENTOS MAFRA LTDA. - Em liquidação extrajudicial (CNPJ 21.997.259/0001-29), com sede em Belo Horizonte (MG)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=370"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000370
 

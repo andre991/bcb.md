@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20285"
+id: "bcb:comunicado:20285"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20285"
 titulo: "COMUNICADO N. 020285"
-data_publicacao: "2010-11-05"
+data: "2010-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20285"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-05"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituições financeiras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20285"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020285
 

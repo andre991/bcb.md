@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4166"
+id: "bcb:resolucao:4166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4166"
 titulo: "Resolução Nº 4.166"
-data_publicacao: "2012-12-20"
+data: "2012-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo de contratação das linhas especiais de crédito, com recursos do Fundo Constitucional de Financiamento do Norte (FNO), para atender agricultores familiares, produtores rurais e empreendedores afetados pelas enchentes ou enxurradas na região Norte, de que tratam as Resoluções ns. 4.078, 4.079 e 4.080, de 22 de maio de 2012, e 4.093, de 30 de maio de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-20"
 ementa: "Altera o prazo de contratação das linhas especiais de crédito, com recursos do Fundo Constitucional de Financiamento do Norte (FNO), para atender agricultores familiares, produtores rurais e empreendedores afetados pelas enchentes ou enxurradas na região Norte, de que tratam as Resoluções ns. 4.078, 4.079 e 4.080, de 22 de maio de 2012, e 4.093, de 30 de maio de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.166
 

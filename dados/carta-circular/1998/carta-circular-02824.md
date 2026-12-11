@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2824"
+id: "bcb:carta-circular:2824"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2824"
 titulo: "Carta Circular Nº 2.824"
-data_publicacao: "1998-12-01"
+data: "1998-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o Manual de Credito Rural - MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2824"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-12-01"
 ementa: "Atualiza o Manual de Credito Rural - MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2824"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.824
 

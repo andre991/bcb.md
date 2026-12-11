@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1309"
+id: "bcb:ato-do-presidente:1309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1309"
 titulo: "Ato do Presidente N° 1.309"
-data_publicacao: "2015-10-27"
+data: "2015-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da DJC Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-27"
 ementa: "Declara cessada a liquidação extrajudicial da DJC Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.309
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8052"
+id: "bcb:comunicado:8052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8052"
 titulo: "COMUNICADO N. 008052"
-data_publicacao: "2000-12-07"
+data: "2000-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Confidence Corretora de Cambio Ltda. _ Em constituicao"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-07"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Confidence Corretora de Cambio Ltda. _ Em constituicao"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008052
 

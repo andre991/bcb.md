@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-2"
+id: "bcb:ato-do-presidente:2"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "2"
 titulo: "ATO-PRESI N. 000002"
-data_publicacao: "1994-02-22"
+data: "1994-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. ELSO BRITO DE MELO TAVARES das funcoes de liquidante da CELTON CORRETORA DE TITULOS E VALORES MOBI- LIARIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=2"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-22"
 ementa: "I - dispensar o Sr. ELSO BRITO DE MELO TAVARES das funcoes de liquidante da CELTON CORRETORA DE TITULOS E VALORES MOBI- LIARIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=2"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000002
 

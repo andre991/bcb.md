@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28626"
+id: "bcb:comunicado:28626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28626"
 titulo: "Comunicado N° 28.626"
-data_publicacao: "2015-10-19"
+data: "2015-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Itaú BBA S.A., CNPJ nº 17.298.092/0001-30 e Itaú Unibanco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-10-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Itaú BBA S.A., CNPJ nº 17.298.092/0001-30 e Itaú Unibanco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.626
 

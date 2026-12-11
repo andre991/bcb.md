@@ -1,15 +1,20 @@
 ---
-id: "circular-3898"
+id: "bcb:circular:3898"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3898"
 titulo: "Circular N° 3.898"
-data_publicacao: "2018-05-17"
+data: "2018-05-17"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos para instrução de processos de autorização para funcionamento, de cancelamento da autorização para funcionamento, de autorização para transferência de controle societário e para reorganização societária e sobre procedimentos para comunicação de alteração em participação qualificada da sociedade de crédito direto e da sociedade de empréstimo entre pessoas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3898"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-17"
 ementa: "Dispõe sobre procedimentos para instrução de processos de autorização para funcionamento, de cancelamento da autorização para funcionamento, de autorização para transferência de controle societário e para reorganização societária e sobre procedimentos para comunicação de alteração em participação qualificada da sociedade de crédito direto e da sociedade de empréstimo entre pessoas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3898"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.898
 

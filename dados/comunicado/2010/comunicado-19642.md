@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19642"
+id: "bcb:comunicado:19642"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19642"
 titulo: "COMUNICADO N. 019642"
-data_publicacao: "2010-04-28"
+data: "2010-04-28"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19642"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-04-28"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19642"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019642
 

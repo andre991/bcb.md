@@ -1,15 +1,20 @@
 ---
-id: "resolucao-692"
+id: "bcb:resolucao:692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "692"
 titulo: "Resolução Nº 692"
-data_publicacao: "1981-04-30"
+data: "1981-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - FIXACAO DA ALIQUOTA INCIDENTE SOBRE MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICO, CALCADOS E OUTRAS, EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA - REVOGACAO DA RESOLUCAO 599, DE 24/01/80, E DA RESOLUCAO 603, DE 05/03/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-04-30"
 ementa: "IMPOSTO DE EXPORTACAO - FIXACAO DA ALIQUOTA INCIDENTE SOBRE MATERIAS TEXTEIS E SUAS OBRAS, OBRAS DE COURO, BORRACHA, PLASTICO, CALCADOS E OUTRAS, EXPORTADAS PARA OS ESTADOS UNIDOS DA AMERICA - REVOGACAO DA RESOLUCAO 599, DE 24/01/80, E DA RESOLUCAO 603, DE 05/03/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 692
 

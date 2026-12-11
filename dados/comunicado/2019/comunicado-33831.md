@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33831"
+id: "bcb:comunicado:33831"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33831"
 titulo: "Comunicado N° 33.831"
-data_publicacao: "2019-07-08"
+data: "2019-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento do Sudoeste MT PA Sicredi Sudoeste MT PA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33831"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-07-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito, Poupança e Investimento do Sudoeste MT PA Sicredi Sudoeste MT PA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33831"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.831
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18164"
+id: "bcb:comunicado:18164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18164"
 titulo: "COMUNICADO N. 018164"
-data_publicacao: "2009-03-12"
+data: "2009-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga resultado de leilão de taxas para concessão de empréstimo em moeda estrangeira pelo Banco Central do Brasil a instituições financeiras bancárias autorizadas a operar no mercado de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-12"
 ementa: "Divulga resultado de leilão de taxas para concessão de empréstimo em moeda estrangeira pelo Banco Central do Brasil a instituições financeiras bancárias autorizadas a operar no mercado de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018164
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4226"
+id: "bcb:resolucao:4226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4226"
 titulo: "Resolução Nº 4.226"
-data_publicacao: "2013-06-18"
+data: "2013-06-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas de financiamento de custeio, de investimento e de comercialização com recursos do crédito rural, a partir de 1º de julho de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-06-18"
 ementa: "Dispõe sobre ajustes nas normas de financiamento de custeio, de investimento e de comercialização com recursos do crédito rural, a partir de 1º de julho de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.226
 

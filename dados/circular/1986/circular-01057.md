@@ -1,15 +1,20 @@
 ---
-id: "circular-1057"
+id: "bcb:circular:1057"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1057"
 titulo: "Circular Nº 1.057"
-data_publicacao: "1986-08-13"
+data: "1986-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - NECESSIDADE DE ADAPTACAO DO REGULAMENTO DO IMPOSTO AS ALTERACOES DECORRENTES DA EDICAO DO DECRETO-LEI 2284, DE 10/03/86. OPERACOES NO AMBITO DOS SISTEMAS GERIDOS PELO BNH."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1057"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-08-13"
 ementa: "IOF - NECESSIDADE DE ADAPTACAO DO REGULAMENTO DO IMPOSTO AS ALTERACOES DECORRENTES DA EDICAO DO DECRETO-LEI 2284, DE 10/03/86. OPERACOES NO AMBITO DOS SISTEMAS GERIDOS PELO BNH."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1057"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.057
 

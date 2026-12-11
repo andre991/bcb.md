@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15051"
+id: "bcb:comunicado:15051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15051"
 titulo: "COMUNICADO N. 015051"
-data_publicacao: "2006-11-14"
+data: "2006-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito Mútuo dos Empresários do Município de Guarulhos E Região - Sicredi Empresários de Guarulhos SP"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-14"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito Mútuo dos Empresários do Município de Guarulhos E Região - Sicredi Empresários de Guarulhos SP"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015051
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-70"
+id: "bcb:circular:70"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "70"
 titulo: "Circular Nº 70"
-data_publicacao: "1967-01-23"
+data: "1967-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova modelos de documentos que as sociedades de crédito e financiamento e as do tipo misto devem remeter a gerência de mercado de capitais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=70"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-01-23"
 ementa: "Aprova modelos de documentos que as sociedades de crédito e financiamento e as do tipo misto devem remeter a gerência de mercado de capitais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=70"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 70
 

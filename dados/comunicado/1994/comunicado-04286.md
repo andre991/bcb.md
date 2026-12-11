@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4286"
+id: "bcb:comunicado:4286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4286"
 titulo: "COMUNICADO N. 004286"
-data_publicacao: "1994-11-16"
+data: "1994-11-16"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-16"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004286
 

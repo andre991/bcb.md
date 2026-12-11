@@ -1,15 +1,20 @@
 ---
-id: "circular-2417"
+id: "bcb:circular:2417"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2417"
 titulo: "Circular Nº 2.417"
-data_publicacao: "1994-04-06"
+data: "1994-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação de prazo para renegociação de dívidas de mutuários do PRODECER."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2417"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-04-06"
 ementa: "Dispõe sobre prorrogação de prazo para renegociação de dívidas de mutuários do PRODECER."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2417"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.417
 

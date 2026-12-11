@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31408"
+id: "bcb:comunicado:31408"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31408"
 titulo: "Comunicado N° 31.408"
-data_publicacao: "2017-11-28"
+data: "2017-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados no dia 29 de dezembro de 2017, relativamente às operações de câmbio e respectivos registros e à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31408"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-28"
 ementa: "Define os procedimentos a serem observados no dia 29 de dezembro de 2017, relativamente às operações de câmbio e respectivos registros e à apuração da taxa de câmbio real/dólar divulgada pelo Banco Central do Brasil (PTAX)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31408"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.408
 

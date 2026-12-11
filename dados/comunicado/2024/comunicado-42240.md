@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42240"
+id: "bcb:comunicado:42240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42240"
 titulo: "Comunicado N° 42.240"
-data_publicacao: "2024-10-07"
+data: "2024-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-07"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.240
 

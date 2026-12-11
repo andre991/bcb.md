@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13065"
+id: "bcb:comunicado:13065"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13065"
 titulo: "COMUNICADO N. 013065"
-data_publicacao: "2005-03-04"
+data: "2005-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de nova versão do Dicionário de Domínios e a alteração da relação de mensagens associadas às grades de horários do Sistema de Pagamentos Brasileiro - SPB."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13065"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-04"
 ementa: "Comunica a publicação de nova versão do Dicionário de Domínios e a alteração da relação de mensagens associadas às grades de horários do Sistema de Pagamentos Brasileiro - SPB."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13065"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013065
 

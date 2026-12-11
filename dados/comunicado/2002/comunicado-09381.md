@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9381"
+id: "bcb:comunicado:9381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9381"
 titulo: "COMUNICADO N. 009381"
-data_publicacao: "2002-04-05"
+data: "2002-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga critérios para a liquidação das operações de câmbio contratadas com o Banco Central do Brasil no mercado inter bancário de câmbio e para a realização de débitos, de qualquer natureza, na conta Reservas Bancárias."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-05"
 ementa: "Divulga critérios para a liquidação das operações de câmbio contratadas com o Banco Central do Brasil no mercado inter bancário de câmbio e para a realização de débitos, de qualquer natureza, na conta Reservas Bancárias."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009381
 

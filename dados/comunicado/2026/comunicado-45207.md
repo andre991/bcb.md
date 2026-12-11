@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45207"
+id: "bcb:comunicado:45207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45207"
 titulo: "Comunicado N° 45.207"
-data_publicacao: "2026-05-08"
+data: "2026-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-08"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.207
 

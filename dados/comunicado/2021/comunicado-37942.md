@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37942"
+id: "bcb:comunicado:37942"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37942"
 titulo: "Comunicado N° 37.942"
-data_publicacao: "2021-11-18"
+data: "2021-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a decisão do valor do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil) e os aspectos nela considerados, conforme Regulamento anexo à Circular nº 3.927, de 11 de fevereiro de 2019 (\"Regulamento do Comef\")."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37942"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-18"
 ementa: "Divulga a decisão do valor do Adicional Contracíclico de Capital Principal relativo ao Brasil (ACCPBrasil) e os aspectos nela considerados, conforme Regulamento anexo à Circular nº 3.927, de 11 de fevereiro de 2019 (\"Regulamento do Comef\")."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37942"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.942
 

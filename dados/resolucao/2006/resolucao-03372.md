@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3372"
+id: "bcb:resolucao:3372"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3372"
 titulo: "Resolução Nº 3.372"
-data_publicacao: "2006-06-16"
+data: "2006-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DE CRÉDITO AO SETOR PÚBLICO - Resolução nº 2.827, de 30 de março de 2001. Alteração do inciso IV do § 3º do art. 9º-B - Saneamento Ambiental. Inclusão do art. 9º-G - Programa de Intervenções Viárias (Provias)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3372"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-16"
 ementa: "CONTINGENCIAMENTO DE CRÉDITO AO SETOR PÚBLICO - Resolução nº 2.827, de 30 de março de 2001. Alteração do inciso IV do § 3º do art. 9º-B - Saneamento Ambiental. Inclusão do art. 9º-G - Programa de Intervenções Viárias (Provias)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3372"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.372
 

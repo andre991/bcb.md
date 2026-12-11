@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29463"
+id: "bcb:comunicado:29463"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29463"
 titulo: "Comunicado N° 29.463"
-data_publicacao: "2016-05-06"
+data: "2016-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco do Estado do Espírito Santo."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29463"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-05-06"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco do Estado do Espírito Santo."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29463"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.463
 

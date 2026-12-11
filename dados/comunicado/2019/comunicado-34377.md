@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34377"
+id: "bcb:comunicado:34377"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34377"
 titulo: "Comunicado N° 34.377"
-data_publicacao: "2019-10-07"
+data: "2019-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34377"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Banrisul S.A. Corretora de Valores Mobiliários e Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34377"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.377
 

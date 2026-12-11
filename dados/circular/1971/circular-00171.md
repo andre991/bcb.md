@@ -1,15 +1,20 @@
 ---
-id: "circular-171"
+id: "bcb:circular:171"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "171"
 titulo: "Circular Nº 171"
-data_publicacao: "1971-12-20"
+data: "1971-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "PADRONIZACAO DO CHEQUE - INSTITUICAO DO CMC-7 COMO CARATER PADRAO NOS CHEQUES E OUTROS DOCUMENTOS BANCARIOS, TORNANDO OBRIGATORIA, A PARTIR DE 01/01/73, SUA IMPRESSAO NAQUELES QUE TRANSITAREM PELAS CAMARAS DE COMPENSACAO DA GUANABARA E DA CIDADE DE SAO PAULO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=171"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-12-20"
 ementa: "PADRONIZACAO DO CHEQUE - INSTITUICAO DO CMC-7 COMO CARATER PADRAO NOS CHEQUES E OUTROS DOCUMENTOS BANCARIOS, TORNANDO OBRIGATORIA, A PARTIR DE 01/01/73, SUA IMPRESSAO NAQUELES QUE TRANSITAREM PELAS CAMARAS DE COMPENSACAO DA GUANABARA E DA CIDADE DE SAO PAULO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=171"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 171
 

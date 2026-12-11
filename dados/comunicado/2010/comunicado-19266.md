@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19266"
+id: "bcb:comunicado:19266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19266"
 titulo: "COMUNICADO N. 019266"
-data_publicacao: "2010-01-13"
+data: "2010-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alteração de prazo para a divulgação de documentos previstos no COSIF, por meio do Sistema de Informações Banco Central (Sisbacen) e da página do Banco Central do Brasil na Internet."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-01-13"
 ementa: "Comunica alteração de prazo para a divulgação de documentos previstos no COSIF, por meio do Sistema de Informações Banco Central (Sisbacen) e da página do Banco Central do Brasil na Internet."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019266
 

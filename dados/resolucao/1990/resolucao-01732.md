@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1732"
+id: "bcb:resolucao:1732"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1732"
 titulo: "Resolução Nº 1.732"
-data_publicacao: "1990-07-19"
+data: "1990-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA NORMAS DE CRÉDITO RURAL PARA FINANCIAMENTO DE CUSTEIO E DE COMERCIALIZAÇÃO DE CAFÉ - SAFRA 1990/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1732"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-19"
 ementa: "DIVULGA NORMAS DE CRÉDITO RURAL PARA FINANCIAMENTO DE CUSTEIO E DE COMERCIALIZAÇÃO DE CAFÉ - SAFRA 1990/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1732"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.732
 

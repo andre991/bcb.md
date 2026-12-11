@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3367"
+id: "bcb:carta-circular:3367"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3367"
 titulo: "Carta Circular Nº 3.367"
-data_publicacao: "2008-12-26"
+data: "2008-12-26"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca da contagem de prazos para fins de substituição de responsável técnico, diretor, gerente, supervisor e qualquer outro integrante, com função de gerência, da equipe envolvida nos trabalhos de auditoria, de que trata o art. 9º do Regulamento anexo à Resolução nº 3.198, de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3367"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-26"
 ementa: "Esclarece acerca da contagem de prazos para fins de substituição de responsável técnico, diretor, gerente, supervisor e qualquer outro integrante, com função de gerência, da equipe envolvida nos trabalhos de auditoria, de que trata o art. 9º do Regulamento anexo à Resolução nº 3.198, de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3367"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.367
 

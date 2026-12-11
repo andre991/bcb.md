@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6110"
+id: "bcb:comunicado:6110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6110"
 titulo: "COMUNICADO N. 006110"
-data_publicacao: "1998-04-06"
+data: "1998-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito do BANCO PORTO SEGURO S.A. e o levantamento da indisponi- bilidade de bens do controlador e dos ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-04-06"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito do BANCO PORTO SEGURO S.A. e o levantamento da indisponi- bilidade de bens do controlador e dos ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006110
 

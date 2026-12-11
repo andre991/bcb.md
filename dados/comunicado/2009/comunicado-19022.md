@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19022"
+id: "bcb:comunicado:19022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19022"
 titulo: "COMUNICADO N. 019022"
-data_publicacao: "2009-10-29"
+data: "2009-10-29"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-29"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019022
 

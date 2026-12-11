@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32744"
+id: "bcb:comunicado:32744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32744"
 titulo: "Comunicado N° 32.744"
-data_publicacao: "2018-11-06"
+data: "2018-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 2, 3, 4 e 5 de novembro de 2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-06"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 2, 3, 4 e 5 de novembro de 2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.744
 

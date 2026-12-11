@@ -1,15 +1,20 @@
 ---
-id: "resolucao-811"
+id: "bcb:resolucao:811"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "811"
 titulo: "Resolução Nº 811"
-data_publicacao: "1983-03-29"
+data: "1983-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO SOBRE DIVERSOS PRODUTOS - REDUCAO DA ALIQUOTA - ALTERACAO DO ESQUEMA DE REDUCAO RELATIVAMENTE A CACAU E DERIVADOS - REVOGACAO DAS RESOLUCOES: 800, DE 22/02/83, 801, DE 03/03/83, 809, DE 14/03/83, E 810, DE 16/03/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=811"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-03-29"
 ementa: "IMPOSTO DE EXPORTACAO SOBRE DIVERSOS PRODUTOS - REDUCAO DA ALIQUOTA - ALTERACAO DO ESQUEMA DE REDUCAO RELATIVAMENTE A CACAU E DERIVADOS - REVOGACAO DAS RESOLUCOES: 800, DE 22/02/83, 801, DE 03/03/83, 809, DE 14/03/83, E 810, DE 16/03/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=811"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 811
 

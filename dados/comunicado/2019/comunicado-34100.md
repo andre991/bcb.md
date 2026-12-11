@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34100"
+id: "bcb:comunicado:34100"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34100"
 titulo: "Comunicado N° 34.100"
-data_publicacao: "2019-08-29"
+data: "2019-08-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Itaú Unibanco S.A. e Banco Itaú BBA S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34100"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-08-29"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Itaú Unibanco S.A. e Banco Itaú BBA S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34100"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.100
 

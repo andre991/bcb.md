@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3276"
+id: "bcb:carta-circular:3276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3276"
 titulo: "Carta Circular Nº 3.276"
-data_publicacao: "2007-05-31"
+data: "2007-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Manual do Declarante de Capitais Brasileiros no Exterior Data-Base 2006."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-31"
 ementa: "Altera o Manual do Declarante de Capitais Brasileiros no Exterior Data-Base 2006."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.276
 

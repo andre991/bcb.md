@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45745"
+id: "bcb:comunicado:45745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45745"
 titulo: "Comunicado N° 45.745"
-data_publicacao: "2026-08-14"
+data: "2026-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da Simpala Lançadora e Administradora de Consórcios Ltda., a nomeação da liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-14"
 ementa: "Comunica a decretação da liquidação extrajudicial da Simpala Lançadora e Administradora de Consórcios Ltda., a nomeação da liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.745
 

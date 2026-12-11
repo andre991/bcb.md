@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-1661"
+id: "bcb:carta-circular:1661"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "1661"
 titulo: "Carta Circular Nº 1.661"
-data_publicacao: "1987-07-02"
+data: "1987-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA QUE, NA OCORRENCIA DE FERIADO MUNICIPAL EM PRACA CENTRALIZADORA DE SISTEMA INTEGRADO REGIONAL DE COMPENSACAO, O EVENTO DEVE SER CONSIDERADO EM TODO O SISTEMA PARA EFEITO DE PRAZO DE DEVOLUCAO E DE ENCAMINHAMENTO DE DOCUMENTOS COMPENSAVEIS AO SERVICO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1661"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-07-02"
 ementa: "COMUNICA QUE, NA OCORRENCIA DE FERIADO MUNICIPAL EM PRACA CENTRALIZADORA DE SISTEMA INTEGRADO REGIONAL DE COMPENSACAO, O EVENTO DEVE SER CONSIDERADO EM TODO O SISTEMA PARA EFEITO DE PRAZO DE DEVOLUCAO E DE ENCAMINHAMENTO DE DOCUMENTOS COMPENSAVEIS AO SERVICO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=1661"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 1.661
 

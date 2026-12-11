@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3555"
+id: "bcb:comunicado:3555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3555"
 titulo: "COMUNICADO N. 003555"
-data_publicacao: "1993-10-19"
+data: "1993-10-19"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-19"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003555
 

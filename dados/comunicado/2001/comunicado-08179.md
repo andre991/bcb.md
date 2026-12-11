@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8179"
+id: "bcb:comunicado:8179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8179"
 titulo: "COMUNICADO N. 008179"
-data_publicacao: "2001-01-30"
+data: "2001-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco de Desenvolvimento do Espirito Santo S/A - BANDES"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-01-30"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Banco de Desenvolvimento do Espirito Santo S/A - BANDES"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008179
 

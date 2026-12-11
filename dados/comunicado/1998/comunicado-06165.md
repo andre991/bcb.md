@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6165"
+id: "bcb:comunicado:6165"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6165"
 titulo: "COMUNICADO N. 006165"
-data_publicacao: "1998-05-12"
+data: "1998-05-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a relacao dos Estados cujas dividas foram objeto de assuncao e refinanciamento pela Uniao, no ambito do Pro- grama de Apoio a Reestrutura- cao e ao Ajuste Fiscal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6165"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-12"
 ementa: "Altera a relacao dos Estados cujas dividas foram objeto de assuncao e refinanciamento pela Uniao, no ambito do Pro- grama de Apoio a Reestrutura- cao e ao Ajuste Fiscal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6165"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006165
 

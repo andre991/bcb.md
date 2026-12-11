@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15161"
+id: "bcb:comunicado:15161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15161"
 titulo: "COMUNICADO N. 015161"
-data_publicacao: "2006-12-20"
+data: "2006-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no BPN Brasil Banco Múltiplo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-20"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no BPN Brasil Banco Múltiplo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015161
 

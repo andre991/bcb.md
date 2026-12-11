@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1388"
+id: "bcb:resolucao:1388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1388"
 titulo: "Resolução Nº 1.388"
-data_publicacao: "1987-08-27"
+data: "1987-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "REAJUSTES DO PRECO DE AQUISICAO DO TRIGO E TRITICALE E DOS PRECOS MINIMOS PARA AVEIA, CENTEIO E CEVADA CERVEJEIRA - SAFRA 1987 1988 - OS VALORES PROPOSTOS ENTRARAO EM VIGOR EM 01/09/87 E SERAO CORRIGIDOS MENSALMENTE COM BASE NAS VARIACOES DA OTN - PROPOE QUE, A PARTIR DE 01/09/87, AS VENDAS DE TRIGO EM GRAO AOS MOINHOS SEJAM FEITAS, EXCLUSIVAMENTE, A VISTA, FICANDO EXTINTO O PRAZO DE 30 DIAS, ORA EM VIGOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-27"
 ementa: "REAJUSTES DO PRECO DE AQUISICAO DO TRIGO E TRITICALE E DOS PRECOS MINIMOS PARA AVEIA, CENTEIO E CEVADA CERVEJEIRA - SAFRA 1987 1988 - OS VALORES PROPOSTOS ENTRARAO EM VIGOR EM 01/09/87 E SERAO CORRIGIDOS MENSALMENTE COM BASE NAS VARIACOES DA OTN - PROPOE QUE, A PARTIR DE 01/09/87, AS VENDAS DE TRIGO EM GRAO AOS MOINHOS SEJAM FEITAS, EXCLUSIVAMENTE, A VISTA, FICANDO EXTINTO O PRAZO DE 30 DIAS, ORA EM VIGOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.388
 

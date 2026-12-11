@@ -1,15 +1,20 @@
 ---
-id: "circular-2223"
+id: "bcb:circular:2223"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2223"
 titulo: "Circular Nº 2.223"
-data_publicacao: "1992-09-03"
+data: "1992-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE CONVERSÃO DOS VALORES RELATIVOS A CUSTOS COM MEDIÇÃO DE LAVOURAS E PASTAGENS EM UREF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2223"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-03"
 ementa: "DISPÕE SOBRE CONVERSÃO DOS VALORES RELATIVOS A CUSTOS COM MEDIÇÃO DE LAVOURAS E PASTAGENS EM UREF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2223"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.223
 

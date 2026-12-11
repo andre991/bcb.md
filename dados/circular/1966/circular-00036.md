@@ -1,15 +1,20 @@
 ---
-id: "circular-36"
+id: "bcb:circular:36"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "36"
 titulo: "Circular Nº 36"
-data_publicacao: "1966-04-29"
+data: "1966-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSA DA OBRIGATORIEDADE DA COBRANCA DE DEPOSITO DE GARANTIA NAS VENDAS DE CAMBIO PARA LIQUIDACAO FUTURA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=36"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-04-29"
 ementa: "DISPENSA DA OBRIGATORIEDADE DA COBRANCA DE DEPOSITO DE GARANTIA NAS VENDAS DE CAMBIO PARA LIQUIDACAO FUTURA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=36"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 36
 

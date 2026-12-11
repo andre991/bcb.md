@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26607"
+id: "bcb:comunicado:26607"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26607"
 titulo: "Comunicado Nº 26.607"
-data_publicacao: "2014-10-16"
+data: "2014-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 27 de outubro de 2014, a autorização para operar no mercado de câmbio detida pela Empresa de Câmbio e Turismo Ltda - ME perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26607"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-16"
 ementa: "Divulga que, em 27 de outubro de 2014, a autorização para operar no mercado de câmbio detida pela Empresa de Câmbio e Turismo Ltda - ME perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26607"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.607
 

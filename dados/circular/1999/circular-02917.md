@@ -1,15 +1,20 @@
 ---
-id: "circular-2917"
+id: "bcb:circular:2917"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2917"
 titulo: "Circular Nº 2.917"
-data_publicacao: "1999-08-11"
+data: "1999-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO Mercado de Câmbio de Taxas Flutuantes Elimina a exigência de emissão, impressão e guarda do \"Registro Geral de Operações de Câmbio - RGO\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2917"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-11"
 ementa: "PROGRAMA NACIONAL DE DESBUROCRATIZAÇÃO Mercado de Câmbio de Taxas Flutuantes Elimina a exigência de emissão, impressão e guarda do \"Registro Geral de Operações de Câmbio - RGO\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2917"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.917
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2011"
+id: "bcb:resolucao:2011"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2011"
 titulo: "Resolução Nº 2.011"
-data_publicacao: "1993-07-28"
+data: "1993-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui as aquisições de debêntures cujos recursos sejam direcionados a em preendimentos imobiliários entre as operações facultadas às entidades integrantes do SPBE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2011"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-28"
 ementa: "Inclui as aquisições de debêntures cujos recursos sejam direcionados a em preendimentos imobiliários entre as operações facultadas às entidades integrantes do SPBE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2011"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.011
 

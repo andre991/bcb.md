@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4888"
+id: "bcb:comunicado:4888"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4888"
 titulo: "COMUNICADO N. 004888"
-data_publicacao: "1995-11-21"
+data: "1995-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF refe- rentes aos dias 18, 19 e 20 de novem- bro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4888"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-21"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF refe- rentes aos dias 18, 19 e 20 de novem- bro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4888"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004888
 

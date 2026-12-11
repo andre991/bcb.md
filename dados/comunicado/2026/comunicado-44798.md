@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44798"
+id: "bcb:comunicado:44798"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44798"
 titulo: "Comunicado N° 44.798"
-data_publicacao: "2026-03-03"
+data: "2026-03-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44798"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-03-03"
 ementa: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44798"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.798
 

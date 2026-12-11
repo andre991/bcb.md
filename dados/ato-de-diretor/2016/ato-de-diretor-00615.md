@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-615"
+id: "bcb:ato-de-diretor:615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "615"
 titulo: "Ato de Diretor N° 615"
-data_publicacao: "2016-12-14"
+data: "2016-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão dos trabalhos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-14"
 ementa: "Prorroga o prazo para conclusão dos trabalhos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 615
 

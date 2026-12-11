@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32810"
+id: "bcb:comunicado:32810"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32810"
 titulo: "Comunicado N° 32.810"
-data_publicacao: "2018-11-27"
+data: "2018-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32810"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-27"
 ementa: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32810"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.810
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1011"
+id: "bcb:circular:1011"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1011"
 titulo: "Circular Nº 1.011"
-data_publicacao: "1986-03-21"
+data: "1986-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - CLASSIFICACAO DAS AGENCIAS BANCARIAS EM CATEGORIAS QUE ASSEGURE AOS BANCOS COMERCIAIS, NOS CASOS DE ENCERRAMENTO ESPONTANEO DE SUAS DEPENDENCIAS, SOB COMUNICACAO BANCO CENTRAL, A UTILIZACAO DOS RESPECTIVOS PONTOS, ENSEJANDO AOS BANCOS O REDIMENSIONAMENTO DA SUA REDE DE AGENCIAS, POSSIBILITANDO A ADAPTACAO AOS EFEITOS DO DECRETO-LEI 2284, DE 10/03/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1011"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-03-21"
 ementa: "BANCOS COMERCIAIS - CLASSIFICACAO DAS AGENCIAS BANCARIAS EM CATEGORIAS QUE ASSEGURE AOS BANCOS COMERCIAIS, NOS CASOS DE ENCERRAMENTO ESPONTANEO DE SUAS DEPENDENCIAS, SOB COMUNICACAO BANCO CENTRAL, A UTILIZACAO DOS RESPECTIVOS PONTOS, ENSEJANDO AOS BANCOS O REDIMENSIONAMENTO DA SUA REDE DE AGENCIAS, POSSIBILITANDO A ADAPTACAO AOS EFEITOS DO DECRETO-LEI 2284, DE 10/03/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1011"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.011
 

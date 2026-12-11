@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13181"
+id: "bcb:comunicado:13181"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13181"
 titulo: "COMUNICADO N. 013181"
-data_publicacao: "2005-03-31"
+data: "2005-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Bittencourt S.A - Corretora de Títulos e Valores e Câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13181"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-31"
 ementa: "Divulga Declaração de Propósito de cancelamento da autorização para funcionamento da Bittencourt S.A - Corretora de Títulos e Valores e Câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13181"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013181
 

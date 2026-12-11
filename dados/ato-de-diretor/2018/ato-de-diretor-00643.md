@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-643"
+id: "bcb:ato-de-diretor:643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "643"
 titulo: "Ato de Diretor N° 643"
-data_publicacao: "2018-10-11"
+data: "2018-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-11"
 ementa: "Dispensa e nomeia liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 643
 

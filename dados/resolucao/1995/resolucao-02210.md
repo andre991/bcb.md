@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2210"
+id: "bcb:resolucao:2210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2210"
 titulo: "Resolução Nº 2.210"
-data_publicacao: "1995-11-16"
+data: "1995-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Define créditos de difícil recuperação para fins do disposto no art. 2º da Medida Provisória nº 1.179, de 03.11.95."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-11-16"
 ementa: "Define créditos de difícil recuperação para fins do disposto no art. 2º da Medida Provisória nº 1.179, de 03.11.95."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.210
 

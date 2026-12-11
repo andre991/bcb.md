@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4597"
+id: "bcb:resolucao:4597"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4597"
 titulo: "Resolução N° 4.597"
-data_publicacao: "2017-08-28"
+data: "2017-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta normas do crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4597"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-08-28"
 ementa: "Ajusta normas do crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4597"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.597
 

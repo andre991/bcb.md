@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2904"
+id: "bcb:carta-circular:2904"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2904"
 titulo: "Carta Circular Nº 2.904"
-data_publicacao: "2000-03-24"
+data: "2000-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Cria no COSIF titulos e subtitulos destinados ao registro dos valores relativos a movimentacao ou transmissao de valores e de creditos e direitos de natureza financeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2904"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-24"
 ementa: "Cria no COSIF titulos e subtitulos destinados ao registro dos valores relativos a movimentacao ou transmissao de valores e de creditos e direitos de natureza financeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2904"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.904
 

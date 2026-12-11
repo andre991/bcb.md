@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12528"
+id: "bcb:comunicado:12528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12528"
 titulo: "COMUNICADO N. 012528"
-data_publicacao: "2004-09-21"
+data: "2004-09-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Agência de Fomento do Estado de Roraima S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-21"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Agência de Fomento do Estado de Roraima S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012528
 

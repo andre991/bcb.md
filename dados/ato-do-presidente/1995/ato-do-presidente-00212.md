@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-212"
+id: "bcb:ato-do-presidente:212"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "212"
 titulo: "ATO-PRESI N. 000212"
-data_publicacao: "1995-02-13"
+data: "1995-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO COMERCIAL BANCESA S.A. (CGC n. 07.814.999/0001-51), com sede em For- taleza (CE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=212"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-13"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO COMERCIAL BANCESA S.A. (CGC n. 07.814.999/0001-51), com sede em For- taleza (CE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=212"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000212
 

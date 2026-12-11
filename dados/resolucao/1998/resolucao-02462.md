@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2462"
+id: "bcb:resolucao:2462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2462"
 titulo: "Resolução Nº 2.462"
-data_publicacao: "1998-01-08"
+data: "1998-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Define as condições para a troca de títulos de responsabilidade da União por títulos de emissão do Banco Central do Brasil na hipótese que menciona."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-08"
 ementa: "Define as condições para a troca de títulos de responsabilidade da União por títulos de emissão do Banco Central do Brasil na hipótese que menciona."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.462
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2202"
+id: "bcb:circular:2202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2202"
 titulo: "Circular Nº 2.202"
-data_publicacao: "1992-07-23"
+data: "1992-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. MERCADO DE CÂMBIO DE TAXAS FLUTUANTES ATUALIZAÇÃO Nº 20."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-23"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO. MERCADO DE CÂMBIO DE TAXAS FLUTUANTES ATUALIZAÇÃO Nº 20."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.202
 

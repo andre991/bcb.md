@@ -1,15 +1,20 @@
 ---
-id: "resolucao-522"
+id: "bcb:resolucao:522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "522"
 titulo: "Resolução Nº 522"
-data_publicacao: "1979-03-14"
+data: "1979-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - PRAZOS MAXIMOS DE FINANCIAMENTO - BANCOS COMERCIAIS - ELEVACAO DO PERCENTUAL DAS \"APLICACOES PRIORITARIAS\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-03-14"
 ementa: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - PRAZOS MAXIMOS DE FINANCIAMENTO - BANCOS COMERCIAIS - ELEVACAO DO PERCENTUAL DAS \"APLICACOES PRIORITARIAS\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 522
 

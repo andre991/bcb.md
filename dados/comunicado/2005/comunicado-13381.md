@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13381"
+id: "bcb:comunicado:13381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13381"
 titulo: "COMUNICADO N. 013381"
-data_publicacao: "2005-05-24"
+data: "2005-05-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 21, 22 e 23 de maio de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-05-24"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 21, 22 e 23 de maio de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013381
 

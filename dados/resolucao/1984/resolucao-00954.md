@@ -1,15 +1,20 @@
 ---
-id: "resolucao-954"
+id: "bcb:resolucao:954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "954"
 titulo: "Resolução Nº 954"
-data_publicacao: "1984-09-12"
+data: "1984-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE PETROLEO EM BRUTO EFETUADAS PELA PETROBRAS - PETROLEO BRASILEIRO S/A, A PARTIR DE 01/10/84."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-09-12"
 ementa: "IOF - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - REDUCAO PARA ZERO DA ALIQUOTA INCIDENTE NA LIQUIDACAO DE OPERACOES DE CAMBIO EM PAGAMENTO DE IMPORTACOES DE PETROLEO EM BRUTO EFETUADAS PELA PETROBRAS - PETROLEO BRASILEIRO S/A, A PARTIR DE 01/10/84."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 954
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37733"
+id: "bcb:comunicado:37733"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37733"
 titulo: "Comunicado N° 37.733"
-data_publicacao: "2021-09-29"
+data: "2021-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37733"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-29"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37733"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.733
 

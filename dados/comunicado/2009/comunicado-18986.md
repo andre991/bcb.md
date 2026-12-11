@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18986"
+id: "bcb:comunicado:18986"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18986"
 titulo: "COMUNICADO N. 018986"
-data_publicacao: "2009-10-15"
+data: "2009-10-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de assunção de controle acionário e de pretendentes a cargos de administração no Santa Emília Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18986"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-10-15"
 ementa: "Divulga Declaração de Propósito de assunção de controle acionário e de pretendentes a cargos de administração no Santa Emília Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18986"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018986
 

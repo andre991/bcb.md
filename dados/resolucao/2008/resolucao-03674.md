@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3674"
+id: "bcb:resolucao:3674"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3674"
 titulo: "Resolução Nº 3.674"
-data_publicacao: "2008-12-30"
+data: "2008-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o tratamento de provisão adicional para operações de crédito, arrendamento mercantil e outras operações com características de concessão de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3674"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-30"
 ementa: "Dispõe sobre o tratamento de provisão adicional para operações de crédito, arrendamento mercantil e outras operações com características de concessão de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3674"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.674
 

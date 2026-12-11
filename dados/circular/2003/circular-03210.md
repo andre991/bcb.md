@@ -1,15 +1,20 @@
 ---
-id: "circular-3210"
+id: "bcb:circular:3210"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3210"
 titulo: "Circular Nº 3.210"
-data_publicacao: "2003-11-13"
+data: "2003-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic), aprovado pela Circular 3.108, de 10 de abril de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3210"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-13"
 ementa: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic), aprovado pela Circular 3.108, de 10 de abril de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3210"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.210
 

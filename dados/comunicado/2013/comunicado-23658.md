@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23658"
+id: "bcb:comunicado:23658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23658"
 titulo: "Comunicado Nº 23.658"
-data_publicacao: "2013-03-26"
+data: "2013-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados de Caçador - Sicoob Caçador SC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-26"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados de Caçador - Sicoob Caçador SC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.658
 

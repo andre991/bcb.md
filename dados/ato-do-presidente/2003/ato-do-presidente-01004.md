@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1004"
+id: "bcb:ato-do-presidente:1004"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1004"
 titulo: "ATO-PRESI N. 001004"
-data_publicacao: "2003-01-28"
+data: "2003-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 978, de 01.08.02, publicado no Diário Oficial da União de 02.08.02, a RODOLAR ADMINISTRADORA DE CONSÓRCIO LTDA (CNPJ 88.231.444/0001-89), com sede em Santa Cruz do Sul (RS);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1004"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-01-28"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 978, de 01.08.02, publicado no Diário Oficial da União de 02.08.02, a RODOLAR ADMINISTRADORA DE CONSÓRCIO LTDA (CNPJ 88.231.444/0001-89), com sede em Santa Cruz do Sul (RS);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1004"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001004
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27190"
+id: "bcb:comunicado:27190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27190"
 titulo: "Comunicado Nº 27.190"
-data_publicacao: "2015-02-02"
+data: "2015-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-02"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.190
 

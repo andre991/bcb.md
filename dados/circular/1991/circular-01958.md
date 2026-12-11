@@ -1,15 +1,20 @@
 ---
-id: "circular-1958"
+id: "bcb:circular:1958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1958"
 titulo: "Circular Nº 1.958"
-data_publicacao: "1991-05-10"
+data: "1991-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Programa Federal de Desregulamentação - Decreto nº 99.179, de 15.3.90. Institui formulário cadastral simplificado."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-10"
 ementa: "Programa Federal de Desregulamentação - Decreto nº 99.179, de 15.3.90. Institui formulário cadastral simplificado."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.958
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3144"
+id: "bcb:resolucao:3144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3144"
 titulo: "Resolução Nº 3.144"
-data_publicacao: "2003-11-27"
+data: "2003-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 3º da Resolução 3.034, de 2002, que disciplina a aplicação dos recursos das reservas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização e das entidades abertas de previdência complementar, bem como a aceitação dos ativos correspondentes como garantidores dos respectivos recursos, na forma da legislação e da regulamentação em vigor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-27"
 ementa: "Altera o art. 3º da Resolução 3.034, de 2002, que disciplina a aplicação dos recursos das reservas, das provisões e dos fundos das sociedades seguradoras, das sociedades de capitalização e das entidades abertas de previdência complementar, bem como a aceitação dos ativos correspondentes como garantidores dos respectivos recursos, na forma da legislação e da regulamentação em vigor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.144
 

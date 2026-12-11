@@ -1,15 +1,20 @@
 ---
-id: "circular-351"
+id: "bcb:circular:351"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "351"
 titulo: "Circular Nº 351"
-data_publicacao: "1977-06-27"
+data: "1977-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Faculta horário especial de atendimento ao público, nos dias 01, 04 e 05 de julho/1977, às instituições de que trata a Resolução nº 428/1977, para efeito exclusivo de recebimento de depósitos em cadernetas de poupança."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=351"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-06-27"
 ementa: "Faculta horário especial de atendimento ao público, nos dias 01, 04 e 05 de julho/1977, às instituições de que trata a Resolução nº 428/1977, para efeito exclusivo de recebimento de depósitos em cadernetas de poupança."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=351"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 351
 

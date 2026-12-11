@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-703"
+id: "bcb:ato-de-diretor:703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "703"
 titulo: "Ato de Diretor N° 703"
-data_publicacao: "2026-07-10"
+data: "2026-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "Designa servidores para compor a Comissão que procederá a inquérito na Creditag."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-10"
 ementa: "Designa servidores para compor a Comissão que procederá a inquérito na Creditag."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 703
 

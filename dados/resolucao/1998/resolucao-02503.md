@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2503"
+id: "bcb:resolucao:2503"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2503"
 titulo: "Resolução Nº 2.503"
-data_publicacao: "1998-05-28"
+data: "1998-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições especiais para operações destinadas ao financiamento de despesas de custeio de feijão, ao amparo de recursos controlados do crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2503"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-28"
 ementa: "Estabelece condições especiais para operações destinadas ao financiamento de despesas de custeio de feijão, ao amparo de recursos controlados do crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2503"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.503
 

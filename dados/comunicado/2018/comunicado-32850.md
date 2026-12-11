@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32850"
+id: "bcb:comunicado:32850"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32850"
 titulo: "Comunicado N° 32.850"
-data_publicacao: "2018-12-04"
+data: "2018-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32850"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-12-04"
 ementa: "Divulga a realização de leilão de venda com recompra conjugado de moeda estrangeira no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32850"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.850
 

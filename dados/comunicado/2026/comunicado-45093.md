@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45093"
+id: "bcb:comunicado:45093"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45093"
 titulo: "Comunicado N° 45.093"
-data_publicacao: "2026-04-17"
+data: "2026-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Manutenção programada obrigatória para alteração dos endereços IP de interfaces dos roteadores da RSFN, no período de 4 de maio a 31 de julho de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45093"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-04-17"
 ementa: "Manutenção programada obrigatória para alteração dos endereços IP de interfaces dos roteadores da RSFN, no período de 4 de maio a 31 de julho de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45093"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.093
 

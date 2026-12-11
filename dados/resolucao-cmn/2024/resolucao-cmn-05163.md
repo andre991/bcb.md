@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5163"
+id: "bcb:resolucao-cmn:5163"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5163"
 titulo: "Resolução CMN N° 5.163"
-data_publicacao: "2024-08-22"
+data: "2024-08-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.118, de 1º de fevereiro de 2024, que dispõe sobre o lastro da emissão de Certificados de Recebíveis do Agronegócio – CRAs e de Certificados de Recebíveis Imobiliários – CRIs, para dispor sobre o lastro da emissão de Certificados de Direitos Creditórios do Agronegócio – CDCAs."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5163"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-22"
 ementa: "Altera a Resolução CMN nº 5.118, de 1º de fevereiro de 2024, que dispõe sobre o lastro da emissão de Certificados de Recebíveis do Agronegócio – CRAs e de Certificados de Recebíveis Imobiliários – CRIs, para dispor sobre o lastro da emissão de Certificados de Direitos Creditórios do Agronegócio – CDCAs."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5163"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.163
 

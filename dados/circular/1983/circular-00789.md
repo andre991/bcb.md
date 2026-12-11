@@ -1,15 +1,20 @@
 ---
-id: "circular-789"
+id: "bcb:circular:789"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "789"
 titulo: "Circular Nº 789"
-data_publicacao: "1983-06-28"
+data: "1983-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "MEDIDAS DE APOIO AOS PRODUTORES PREJUDICADOS PELA ESTIAGEM - RESOLUCAO 829 DE 09/06/83 - NORMAS COMPLEMENTARES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=789"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-06-28"
 ementa: "MEDIDAS DE APOIO AOS PRODUTORES PREJUDICADOS PELA ESTIAGEM - RESOLUCAO 829 DE 09/06/83 - NORMAS COMPLEMENTARES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=789"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 789
 

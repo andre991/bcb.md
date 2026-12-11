@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4414"
+id: "bcb:resolucao:4414"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4414"
 titulo: "Resolução Nº 4.414"
-data_publicacao: "2015-06-02"
+data: "2015-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas de financiamento com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé) a partir da Safra 2015/2016."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4414"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-02"
 ementa: "Dispõe sobre ajustes nas normas de financiamento com recursos do Fundo de Defesa da Economia Cafeeira (Funcafé) a partir da Safra 2015/2016."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4414"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.414
 

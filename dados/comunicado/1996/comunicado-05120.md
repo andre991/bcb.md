@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5120"
+id: "bcb:comunicado:5120"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5120"
 titulo: "COMUNICADO N. 005120"
-data_publicacao: "1996-05-15"
+data: "1996-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de empresas estatais federais para efeito de informacao referente a ESTFIN-ESTATISTICA ECONOMICO- FINANCEIRA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5120"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-05-15"
 ementa: "Divulga relacao de empresas estatais federais para efeito de informacao referente a ESTFIN-ESTATISTICA ECONOMICO- FINANCEIRA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5120"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005120
 

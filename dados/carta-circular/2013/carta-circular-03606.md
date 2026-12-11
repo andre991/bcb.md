@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3606"
+id: "bcb:carta-circular:3606"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3606"
 titulo: "Carta Circular Nº 3.606"
-data_publicacao: "2013-07-05"
+data: "2013-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Cria rubricas contábeis e altera títulos e subtítulos do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro dos valores relativos à aplicação em operações de microcrédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3606"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-07-05"
 ementa: "Cria rubricas contábeis e altera títulos e subtítulos do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) para registro dos valores relativos à aplicação em operações de microcrédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3606"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.606
 

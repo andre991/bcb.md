@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3049"
+id: "bcb:resolucao:3049"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3049"
 titulo: "Resolução Nº 3.049"
-data_publicacao: "2002-11-28"
+data: "2002-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Contingenciamento de Crédito ao Setor Público e Alteração de Limites - Inclusão do art. 9º A na Resolução nº 2.827, de 30 de março de 2001."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3049"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-28"
 ementa: "Contingenciamento de Crédito ao Setor Público e Alteração de Limites - Inclusão do art. 9º A na Resolução nº 2.827, de 30 de março de 2001."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3049"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.049
 

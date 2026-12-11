@@ -1,15 +1,20 @@
 ---
-id: "circular-283"
+id: "bcb:circular:283"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "283"
 titulo: "Circular Nº 283"
-data_publicacao: "1975-12-23"
+data: "1975-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre isenção de encargos bancários em operações de crédito para insumos subsidiáveis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=283"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-12-23"
 ementa: "Baixa normas sobre isenção de encargos bancários em operações de crédito para insumos subsidiáveis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=283"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 283
 

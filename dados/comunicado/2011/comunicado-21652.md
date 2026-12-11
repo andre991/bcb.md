@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21652"
+id: "bcb:comunicado:21652"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21652"
 titulo: "COMUNICADO N. 021652"
-data_publicacao: "2011-11-01"
+data: "2011-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Ca- tálogo de Mensagens e de Arquivos da RSFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21652"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-11-01"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Ca- tálogo de Mensagens e de Arquivos da RSFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21652"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021652
 

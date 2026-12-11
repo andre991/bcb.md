@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35078"
+id: "bcb:comunicado:35078"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35078"
 titulo: "Comunicado N° 35.078"
-data_publicacao: "2020-01-27"
+data: "2020-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Administradora de Consórcio Econômico Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35078"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Administradora de Consórcio Econômico Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35078"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.078
 

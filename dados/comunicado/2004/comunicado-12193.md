@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12193"
+id: "bcb:comunicado:12193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12193"
 titulo: "COMUNICADO N. 012193"
-data_publicacao: "2004-05-27"
+data: "2004-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação de novos códigos de Programas para registro de operações de crédito rural no RECOR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-27"
 ementa: "Divulga relação de novos códigos de Programas para registro de operações de crédito rural no RECOR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012193
 

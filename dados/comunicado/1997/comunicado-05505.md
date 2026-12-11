@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5505"
+id: "bcb:comunicado:5505"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5505"
 titulo: "COMUNICADO N. 005505"
-data_publicacao: "1997-02-18"
+data: "1997-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA NOVOS LIMITES DENTRO DA SIS- TEMATICA DE \"FAIXAS DE FLUTUACAO\" (BANDAS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5505"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-18"
 ementa: "DIVULGA NOVOS LIMITES DENTRO DA SIS- TEMATICA DE \"FAIXAS DE FLUTUACAO\" (BANDAS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5505"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005505
 

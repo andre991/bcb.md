@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2022"
+id: "bcb:resolucao:2022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2022"
 titulo: "Resolução Nº 2.022"
-data_publicacao: "1993-11-08"
+data: "1993-11-08"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre prorrogação de prazos de financiamentos de custeio de colheita de café da safra 1992/1993."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-08"
 ementa: "Dispõe sobre prorrogação de prazos de financiamentos de custeio de colheita de café da safra 1992/1993."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.022
 

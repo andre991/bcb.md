@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3989"
+id: "bcb:carta-circular:3989"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3989"
 titulo: "Carta Circular N° 3.989"
-data_publicacao: "2019-12-06"
+data: "2019-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida os procedimentos e o formato para remessa das informações diárias referentes ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial e à apuração das respectivas parcelas no cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I, de Capital Principal e de Adicional de Capital Principal, de que tratam as Resoluções ns. 3.488, de 29 de agosto de 2007, e 4.193, de 1º de março de 2013, e a Circular nº 3.742, de 8 de janeiro de 2015, relativos ao documento de código 2011 - Demonstrativo diário de acompanhamento das parcelas de requerimento de capital e dos limites operacionais (DDR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3989"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-06"
 ementa: "Altera e consolida os procedimentos e o formato para remessa das informações diárias referentes ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial e à apuração das respectivas parcelas no cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I, de Capital Principal e de Adicional de Capital Principal, de que tratam as Resoluções ns. 3.488, de 29 de agosto de 2007, e 4.193, de 1º de março de 2013, e a Circular nº 3.742, de 8 de janeiro de 2015, relativos ao documento de código 2011 - Demonstrativo diário de acompanhamento das parcelas de requerimento de capital e dos limites operacionais (DDR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3989"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.989
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33745"
+id: "bcb:comunicado:33745"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33745"
 titulo: "Comunicado N° 33.745"
-data_publicacao: "2019-06-19"
+data: "2019-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33745"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-06-19"
 ementa: "Divulga a realização de leilão de venda conjugado com leilão de compra pós-fixado Selic no mercado interbancário de câmbio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33745"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.745
 

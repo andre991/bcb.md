@@ -1,15 +1,20 @@
 ---
-id: "circular-482"
+id: "bcb:circular:482"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "482"
 titulo: "Circular Nº 482"
-data_publicacao: "1979-12-18"
+data: "1979-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - RESOLUCAO 592, DE 07/12/79 - REGULAMENTACAO - PRODUTOS SUJEITOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=482"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-18"
 ementa: "IMPOSTO DE EXPORTACAO - RESOLUCAO 592, DE 07/12/79 - REGULAMENTACAO - PRODUTOS SUJEITOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=482"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 482
 

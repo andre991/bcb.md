@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4109"
+id: "bcb:comunicado:4109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4109"
 titulo: "COMUNICADO N. 004109"
-data_publicacao: "1994-08-15"
+data: "1994-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a constituicao/libera- cao, junto ao Banco Central, do encaixe obrigatorio sobre os recursos de depo- sitos de poupanca."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-15"
 ementa: "Esclarece sobre a constituicao/libera- cao, junto ao Banco Central, do encaixe obrigatorio sobre os recursos de depo- sitos de poupanca."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004109
 

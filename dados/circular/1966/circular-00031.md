@@ -1,15 +1,20 @@
 ---
-id: "circular-31"
+id: "bcb:circular:31"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "31"
 titulo: "Circular Nº 31"
-data_publicacao: "1966-03-29"
+data: "1966-03-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica deliberação referente à Resolução nº 15/1966, que trata de depósitos em bancos e casas bancárias e estabelece suas respectivas taxas de juros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=31"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-03-29"
 ementa: "Comunica deliberação referente à Resolução nº 15/1966, que trata de depósitos em bancos e casas bancárias e estabelece suas respectivas taxas de juros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=31"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 31
 

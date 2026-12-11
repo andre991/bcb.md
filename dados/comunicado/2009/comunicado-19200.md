@@ -1,14 +1,18 @@
 ---
-id: "comunicado-19200"
+id: "bcb:comunicado:19200"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19200"
 titulo: "COMUNICADO N. 019200"
-data_publicacao: "2009-12-21"
+data: "2009-12-21"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19200"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-21"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19200"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019200
 

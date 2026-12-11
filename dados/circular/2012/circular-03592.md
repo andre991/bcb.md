@@ -1,15 +1,20 @@
 ---
-id: "circular-3592"
+id: "bcb:circular:3592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3592"
 titulo: "Circular Nº 3.592"
-data_publicacao: "2012-05-02"
+data: "2012-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o disposto na Resolução nº 4.074, de 26 de abril de 2012, que dispõe sobre a concessão de crédito decorrente do uso da sistemática de exportação indireta, prevista na Lei nº 9.529, de 10 de dezembro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-02"
 ementa: "Regulamenta o disposto na Resolução nº 4.074, de 26 de abril de 2012, que dispõe sobre a concessão de crédito decorrente do uso da sistemática de exportação indireta, prevista na Lei nº 9.529, de 10 de dezembro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.592
 

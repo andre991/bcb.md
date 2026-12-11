@@ -1,15 +1,20 @@
 ---
-id: "circular-694"
+id: "bcb:circular:694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "694"
 titulo: "Circular Nº 694"
-data_publicacao: "1982-05-07"
+data: "1982-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas tendo em vista a frustração parcial de lavouras de soja em algumas regiões do Rio Grande do Sul atingidas por estiagem."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-05-07"
 ementa: "Baixa normas tendo em vista a frustração parcial de lavouras de soja em algumas regiões do Rio Grande do Sul atingidas por estiagem."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 694
 

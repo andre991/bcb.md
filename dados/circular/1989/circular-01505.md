@@ -1,15 +1,20 @@
 ---
-id: "circular-1505"
+id: "bcb:circular:1505"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1505"
 titulo: "Circular Nº 1.505"
-data_publicacao: "1989-07-04"
+data: "1989-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Circular BCB nº 1.418/1989 que limita as operações de empréstimo e cheques especiais, em conta bancária, a pessoa física."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1505"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-04"
 ementa: "Revoga a Circular BCB nº 1.418/1989 que limita as operações de empréstimo e cheques especiais, em conta bancária, a pessoa física."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1505"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.505
 

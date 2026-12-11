@@ -1,15 +1,20 @@
 ---
-id: "circular-9"
+id: "bcb:circular:9"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "9"
 titulo: "Circular Nº 9"
-data_publicacao: "1965-09-01"
+data: "1965-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Define o termo \"administrador\" na Circular nº 2/1965."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=9"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-09-01"
 ementa: "Define o termo \"administrador\" na Circular nº 2/1965."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=9"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 9
 

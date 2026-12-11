@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-285"
+id: "bcb:ato-de-diretor:285"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "285"
 titulo: "ATO-DE-DIRETOR N. 000285"
-data_publicacao: "2004-10-26"
+data: "2004-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "I - prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na COOPERATIVA DE CRÉDITO POPULAR DE OLÍMPIA LTDA - Em liquidação extrajudicial - (CNPJ 53.224.630/0001-06), com sede em Olímpia (SP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=285"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-10-26"
 ementa: "I - prorrogar, por 60 (sessenta) dias, o prazo para conclusão do inquérito procedido na COOPERATIVA DE CRÉDITO POPULAR DE OLÍMPIA LTDA - Em liquidação extrajudicial - (CNPJ 53.224.630/0001-06), com sede em Olímpia (SP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=285"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000285
 

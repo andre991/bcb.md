@@ -1,15 +1,20 @@
 ---
-id: "circular-615"
+id: "bcb:circular:615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "615"
 titulo: "Circular Nº 615"
-data_publicacao: "1981-03-25"
+data: "1981-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "ADVERTENCIA AOS ESTABELECIMENTOS BANCARIOS PARA A PROGRESSIVIDADE DAS PENAS DE QUE TRATA O ARTIGO 44 DA LEI 4595, DE 3/12/64 - PENALIZACAO PELA ELEVACAO DOS CUSTOS DOS PROGRAMAS RELATIVOS AS RESOLUCOES 388, DE 15/09/76, 330, DE 16/07/75, 643, DE 22/10/80 E 674, DE 22/01/81 E AO MCR-18."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-03-25"
 ementa: "ADVERTENCIA AOS ESTABELECIMENTOS BANCARIOS PARA A PROGRESSIVIDADE DAS PENAS DE QUE TRATA O ARTIGO 44 DA LEI 4595, DE 3/12/64 - PENALIZACAO PELA ELEVACAO DOS CUSTOS DOS PROGRAMAS RELATIVOS AS RESOLUCOES 388, DE 15/09/76, 330, DE 16/07/75, 643, DE 22/10/80 E 674, DE 22/01/81 E AO MCR-18."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 615
 

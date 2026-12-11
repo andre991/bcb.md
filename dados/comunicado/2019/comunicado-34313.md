@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34313"
+id: "bcb:comunicado:34313"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34313"
 titulo: "Comunicado N° 34.313"
-data_publicacao: "2019-09-26"
+data: "2019-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do BTG Pactual Asset Management S.A. Distribuidora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34313"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-26"
 ementa: "Divulga Declaração de Propósito de responsabilidade do BTG Pactual Asset Management S.A. Distribuidora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34313"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.313
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9354"
+id: "bcb:comunicado:9354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9354"
 titulo: "COMUNICADO N. 009354"
-data_publicacao: "2002-03-26"
+data: "2002-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Auto America Administradora de Consorcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-26"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Auto America Administradora de Consorcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009354
 

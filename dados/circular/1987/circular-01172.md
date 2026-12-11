@@ -1,15 +1,20 @@
 ---
-id: "circular-1172"
+id: "bcb:circular:1172"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1172"
 titulo: "Circular Nº 1.172"
-data_publicacao: "1987-05-15"
+data: "1987-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "OTN - DIVULGACAO DO COEFICIENTE DE ATUALIZACAO MENSAL - ITEM III DA RESOLUCAO 1216, DE 24/11/86, RESULTANTE DA VARIACAO DO INDICE DE PRECOS AO CONSUMIDOR (IPC) DE 01 A 30 DE ABRIL DE 1987 - INFORMA RENDIMENTO PRODUZIDO PELA LETRAS DO BANCO CENTRAL DO BRASIL (LBC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1172"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-05-15"
 ementa: "OTN - DIVULGACAO DO COEFICIENTE DE ATUALIZACAO MENSAL - ITEM III DA RESOLUCAO 1216, DE 24/11/86, RESULTANTE DA VARIACAO DO INDICE DE PRECOS AO CONSUMIDOR (IPC) DE 01 A 30 DE ABRIL DE 1987 - INFORMA RENDIMENTO PRODUZIDO PELA LETRAS DO BANCO CENTRAL DO BRASIL (LBC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1172"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.172
 

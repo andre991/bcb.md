@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5914"
+id: "bcb:comunicado:5914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5914"
 titulo: "COMUNICADO N. 005914"
-data_publicacao: "1997-11-19"
+data: "1997-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de As- s i stencia do Banco Central (TBAN) para o mes de dezembro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-19"
 ementa: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de As- s i stencia do Banco Central (TBAN) para o mes de dezembro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005914
 

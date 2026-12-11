@@ -1,15 +1,20 @@
 ---
-id: "circular-524"
+id: "bcb:circular:524"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "524"
 titulo: "Circular Nº 524"
-data_publicacao: "1980-04-25"
+data: "1980-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Com a finalidade de excluir do MNI documentos expressamente revogados ou cancelados, recomenda retirar do título \"29 - disposições transitórias\" os documentos que relaciona."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=524"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-04-25"
 ementa: "Com a finalidade de excluir do MNI documentos expressamente revogados ou cancelados, recomenda retirar do título \"29 - disposições transitórias\" os documentos que relaciona."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=524"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 524
 

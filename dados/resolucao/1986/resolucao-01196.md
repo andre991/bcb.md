@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1196"
+id: "bcb:resolucao:1196"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1196"
 titulo: "Resolução Nº 1.196"
-data_publicacao: "1986-09-25"
+data: "1986-09-25"
 orgao: "Banco Central do Brasil"
+resumo: "CONTINGENCIAMENTO DO CREDITO A PESSOAS FISICAS - BANCOS COMERCIAIS E CAIXAS ECONOMICAS - PROPOSTA DE ALTERACAO DO ITEM IV DA RESOLUCAO 1146, DE 26/06/86 E DAS LIMITACOES IMPOSTAS PELA RESOLUCAO 1096, DE 20/02/86 - PROPOE QUE AS INSTITUICOES FINANCEIRAS SEJAM DISPENSADAS DO RECOLHIMENTO DE EXCESSOS ACASO VERIFICADOS EM FACE DO NAO CUMPRIMENTO DO DISPOSTO NA RESOLUCAO 1096, ATE A POSICAO DE SETEMBRO DE 1986."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1196"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-09-25"
 ementa: "CONTINGENCIAMENTO DO CREDITO A PESSOAS FISICAS - BANCOS COMERCIAIS E CAIXAS ECONOMICAS - PROPOSTA DE ALTERACAO DO ITEM IV DA RESOLUCAO 1146, DE 26/06/86 E DAS LIMITACOES IMPOSTAS PELA RESOLUCAO 1096, DE 20/02/86 - PROPOE QUE AS INSTITUICOES FINANCEIRAS SEJAM DISPENSADAS DO RECOLHIMENTO DE EXCESSOS ACASO VERIFICADOS EM FACE DO NAO CUMPRIMENTO DO DISPOSTO NA RESOLUCAO 1096, ATE A POSICAO DE SETEMBRO DE 1986."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1196"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.196
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-968"
+id: "bcb:resolucao:968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "968"
 titulo: "Resolução Nº 968"
-data_publicacao: "1984-11-07"
+data: "1984-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO - PROIBICAO DA REALIZACAO DE OPERACOES DETERMINADAS A ALINEA \"C\" DO ITEM XIX DA RESOLUCAO 18, DE 18/02/66, (APLICACOES EFETUADAS COM RECURSOS DE TERCEIROS ENTREGUES OU COLOCADOS A DISPOSICAO DO BANCO PARA DETERMINADA OPERACAO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-11-07"
 ementa: "BANCOS DE INVESTIMENTO - PROIBICAO DA REALIZACAO DE OPERACOES DETERMINADAS A ALINEA \"C\" DO ITEM XIX DA RESOLUCAO 18, DE 18/02/66, (APLICACOES EFETUADAS COM RECURSOS DE TERCEIROS ENTREGUES OU COLOCADOS A DISPOSICAO DO BANCO PARA DETERMINADA OPERACAO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 968
 

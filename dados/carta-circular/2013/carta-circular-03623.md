@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3623"
+id: "bcb:carta-circular:3623"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3623"
 titulo: "Carta Circular Nº 3.623"
-data_publicacao: "2013-12-19"
+data: "2013-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulos para registro contábil de Certificado de Operações Estruturadas (COE) no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3623"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-19"
 ementa: "Cria títulos e subtítulos para registro contábil de Certificado de Operações Estruturadas (COE) no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3623"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.623
 

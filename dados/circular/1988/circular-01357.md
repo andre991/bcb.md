@@ -1,15 +1,20 @@
 ---
-id: "circular-1357"
+id: "bcb:circular:1357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1357"
 titulo: "Circular Nº 1.357"
-data_publicacao: "1988-09-28"
+data: "1988-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a venda de moeda estrangeira em espécie ou travellers checks, para atender a gastos pessoais de viajantes ao exterior."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-09-28"
 ementa: "Dispõe sobre a venda de moeda estrangeira em espécie ou travellers checks, para atender a gastos pessoais de viajantes ao exterior."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.357
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2809"
+id: "bcb:carta-circular:2809"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2809"
 titulo: "Carta Circular Nº 2.809"
-data_publicacao: "1998-08-19"
+data: "1998-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca dos procedimentos para a restituição de recursos recolhidos ao Tesouro Nacional, correspondentes a contas de depósitos não recadastradas e da instruções."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2809"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-19"
 ementa: "Esclarece acerca dos procedimentos para a restituição de recursos recolhidos ao Tesouro Nacional, correspondentes a contas de depósitos não recadastradas e da instruções."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2809"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.809
 

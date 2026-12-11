@@ -1,15 +1,20 @@
 ---
-id: "circular-1860"
+id: "bcb:circular:1860"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1860"
 titulo: "Circular Nº 1.860"
-data_publicacao: "1990-12-17"
+data: "1990-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO NA FORMA DE CALCULO PARA APURACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS - FIXACAO DE PERCENTUAL DE REDUCAO DO LIMITE II.C, DE QUE TRATA O ITEM II DO ARTIGO TERCEIRO DA CIRCULAR 1841, DE 16/07/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1860"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-17"
 ementa: "ALTERACAO NA FORMA DE CALCULO PARA APURACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS - FIXACAO DE PERCENTUAL DE REDUCAO DO LIMITE II.C, DE QUE TRATA O ITEM II DO ARTIGO TERCEIRO DA CIRCULAR 1841, DE 16/07/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1860"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.860
 

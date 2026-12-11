@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6467"
+id: "bcb:comunicado:6467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6467"
 titulo: "COMUNICADO N. 006467"
-data_publicacao: "1998-11-16"
+data: "1998-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento dos inqueritos procedidos nas empresas BMD S.A. CREDITO, FINANCIAMENTO E INVESTIMENTOS e BMD LEASING S.A. ARRENDAMENTO MERCANTIL e o levantamento da indisponibilidade de bens de ex- administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-11-16"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento dos inqueritos procedidos nas empresas BMD S.A. CREDITO, FINANCIAMENTO E INVESTIMENTOS e BMD LEASING S.A. ARRENDAMENTO MERCANTIL e o levantamento da indisponibilidade de bens de ex- administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006467
 

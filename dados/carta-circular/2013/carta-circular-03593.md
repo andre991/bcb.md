@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3593"
+id: "bcb:carta-circular:3593"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3593"
 titulo: "Carta Circular Nº 3.593"
-data_publicacao: "2013-04-19"
+data: "2013-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca das disposições da Resolução nº 4.197, de 15 de março de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3593"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-04-19"
 ementa: "Esclarece acerca das disposições da Resolução nº 4.197, de 15 de março de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3593"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.593
 

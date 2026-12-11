@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39804"
+id: "bcb:comunicado:39804"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39804"
 titulo: "Comunicado N° 39.804"
-data_publicacao: "2023-02-14"
+data: "2023-02-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/04/2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39804"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-14"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 03/04/2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39804"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.804
 

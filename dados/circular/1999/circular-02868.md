@@ -1,15 +1,20 @@
 ---
-id: "circular-2868"
+id: "bcb:circular:2868"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2868"
 titulo: "Circular Nº 2.868"
-data_publicacao: "1999-03-04"
+data: "1999-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece período de vigência da meta para a Taxa SELIC, seu eventual viés e aprova o novo Regulamento do Comitê de Política Monetária (COPOM)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2868"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-03-04"
 ementa: "Estabelece período de vigência da meta para a Taxa SELIC, seu eventual viés e aprova o novo Regulamento do Comitê de Política Monetária (COPOM)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2868"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.868
 

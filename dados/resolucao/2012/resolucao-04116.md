@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4116"
+id: "bcb:resolucao:4116"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4116"
 titulo: "Resolução Nº 4.116"
-data_publicacao: "2012-08-02"
+data: "2012-08-02"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as disposições do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) constantes no Manual de Crédito Rural (MCR); o prazo para manifestação dos agricultores familiares interessados na linha de crédito instituída pela Resolução nº 4.028, de 18 de novembro de 2011; e dispensa o cumprimento do limite de 8%, previsto no MCR 10-1-24, para efeito da renegociação de que trata a Resolução nº 4.047, de 26 de janeiro de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4116"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-08-02"
 ementa: "Altera as disposições do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) constantes no Manual de Crédito Rural (MCR); o prazo para manifestação dos agricultores familiares interessados na linha de crédito instituída pela Resolução nº 4.028, de 18 de novembro de 2011; e dispensa o cumprimento do limite de 8%, previsto no MCR 10-1-24, para efeito da renegociação de que trata a Resolução nº 4.047, de 26 de janeiro de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4116"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.116
 

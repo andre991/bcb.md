@@ -1,15 +1,20 @@
 ---
-id: "resolucao-189"
+id: "bcb:resolucao:189"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "189"
 titulo: "Resolução Nº 189"
-data_publicacao: "1971-05-20"
+data: "1971-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS MUTUOS DE INVESTIMENTO - APLICACOES EM TITULOS ESTADUAIS E MUNICIPAIS - INCLUSAO ENTRE OS TITULOS DE RENDA FIXA FACULTADOS NO ARTIGO 30, INCISO II DO REGULAMENTO ANEXO A RESOLUCAO 145, OBEDECIDO O LIMITE DE 10% DO VALOR GLOBAL DO FUNDO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=189"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1971-05-20"
 ementa: "FUNDOS MUTUOS DE INVESTIMENTO - APLICACOES EM TITULOS ESTADUAIS E MUNICIPAIS - INCLUSAO ENTRE OS TITULOS DE RENDA FIXA FACULTADOS NO ARTIGO 30, INCISO II DO REGULAMENTO ANEXO A RESOLUCAO 145, OBEDECIDO O LIMITE DE 10% DO VALOR GLOBAL DO FUNDO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=189"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 189
 

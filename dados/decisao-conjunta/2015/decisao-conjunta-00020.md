@@ -1,15 +1,20 @@
 ---
-id: "decisao-conjunta-20"
+id: "bcb:decisao-conjunta:20"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Decisão Conjunta"
 numero: "20"
 titulo: "Decisão Conjunta N° 20"
-data_publicacao: "2015-12-01"
+data: "2015-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as condições e os procedimentos operacionais necessários para a transferência de recursos decorrente do resgate de cotas de Fundo de Aposentadoria Programada Individual (Fapi) para aquisição de renda vinculada a plano de previdência oferecido por entidades abertas de previdência complementar ou sociedades seguradoras."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=20"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-01"
 ementa: "Estabelece as condições e os procedimentos operacionais necessários para a transferência de recursos decorrente do resgate de cotas de Fundo de Aposentadoria Programada Individual (Fapi) para aquisição de renda vinculada a plano de previdência oferecido por entidades abertas de previdência complementar ou sociedades seguradoras."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Decis%C3%A3o%20Conjunta&numero=20"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Decisão Conjunta N° 20
 

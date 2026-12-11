@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27250"
+id: "bcb:comunicado:27250"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27250"
 titulo: "Comunicado Nº 27.250"
-data_publicacao: "2015-02-12"
+data: "2015-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco de Desenvolvimento do Espírito Santo S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27250"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-12"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco de Desenvolvimento do Espírito Santo S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27250"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.250
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1683"
+id: "bcb:circular:1683"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1683"
 titulo: "Circular Nº 1.683"
-data_publicacao: "1990-04-19"
+data: "1990-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZAÇÃO ECONÔMICA - LEI Nº 8.024, DE 12.04.90 NORMAS OPERACIONAIS APLICÁVEIS AO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA - SELIC"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1683"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-19"
 ementa: "PLANO DE ESTABILIZAÇÃO ECONÔMICA - LEI Nº 8.024, DE 12.04.90 NORMAS OPERACIONAIS APLICÁVEIS AO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA - SELIC"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1683"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.683
 

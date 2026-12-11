@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2329"
+id: "bcb:resolucao:2329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2329"
 titulo: "Resolução Nº 2.329"
-data_publicacao: "1996-10-30"
+data: "1996-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a verificação do cumprimento da exigibilidade de aplicações em crédito rural (MCR 6-2), de que trata o art. 12 da Resolução nº 2.295, de 28.06.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-10-30"
 ementa: "Dispõe sobre a verificação do cumprimento da exigibilidade de aplicações em crédito rural (MCR 6-2), de que trata o art. 12 da Resolução nº 2.295, de 28.06.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.329
 

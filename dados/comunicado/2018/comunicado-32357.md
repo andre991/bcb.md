@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32357"
+id: "bcb:comunicado:32357"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32357"
 titulo: "Comunicado N° 32.357"
-data_publicacao: "2018-07-25"
+data: "2018-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/08/2018."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32357"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-25"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/08/2018."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32357"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.357
 

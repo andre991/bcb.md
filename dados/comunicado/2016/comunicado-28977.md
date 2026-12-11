@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28977"
+id: "bcb:comunicado:28977"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28977"
 titulo: "Comunicado N° 28.977"
-data_publicacao: "2016-01-07"
+data: "2016-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Opportunity Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28977"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Opportunity Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28977"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.977
 

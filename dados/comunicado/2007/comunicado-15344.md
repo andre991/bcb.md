@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15344"
+id: "bcb:comunicado:15344"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15344"
 titulo: "COMUNICADO N. 015344"
-data_publicacao: "2007-02-15"
+data: "2007-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente(s) a cargo(s) de direção na Cooperativa de Crédito de Livre Admissão Sudoeste - SICREDI Iguaçu PR"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15344"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-15"
 ementa: "Divulga Declaração de Propósito de pretendente(s) a cargo(s) de direção na Cooperativa de Crédito de Livre Admissão Sudoeste - SICREDI Iguaçu PR"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15344"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015344
 

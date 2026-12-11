@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5214"
+id: "bcb:resolucao-cmn:5214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5214"
 titulo: "Resolução CMN N° 5.214"
-data_publicacao: "2025-05-22"
+data: "2025-05-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 4.955, de 21 de outubro de 2021, que dispõe sobre a metodologia para apuração do Patrimônio de Referência – PR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-22"
 ementa: "Altera a Resolução CMN nº 4.955, de 21 de outubro de 2021, que dispõe sobre a metodologia para apuração do Patrimônio de Referência – PR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.214
 

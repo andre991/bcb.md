@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-138"
+id: "bcb:instrucao-normativa-bcb:138"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "138"
 titulo: "Instrução Normativa BCB N° 138"
-data_publicacao: "2021-08-04"
+data: "2021-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtítulo contábil no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=138"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-04"
 ementa: "Cria subtítulo contábil no Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=138"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 138
 

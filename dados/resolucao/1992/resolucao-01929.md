@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1929"
+id: "bcb:resolucao:1929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1929"
 titulo: "Resolução Nº 1.929"
-data_publicacao: "1992-05-27"
+data: "1992-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "FACULTA AOS BANCOS MÚLTIPLOS COM CARTEIRA DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO E ÀS SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO A REALIZAÇÃO DE OPERAÇÕES COMPROMISSADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-27"
 ementa: "FACULTA AOS BANCOS MÚLTIPLOS COM CARTEIRA DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO E ÀS SOCIEDADES DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO A REALIZAÇÃO DE OPERAÇÕES COMPROMISSADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.929
 

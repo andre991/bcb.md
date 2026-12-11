@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3468"
+id: "bcb:resolucao:3468"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3468"
 titulo: "Resolução Nº 3.468"
-data_publicacao: "2007-07-02"
+data: "2007-07-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão do bônus de adimplência de que trata o art. 15 da Lei nº 11.322, de 2006, com a redação dada pela Medida Provisória nº 372, de 2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3468"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-07-02"
 ementa: "Dispõe sobre concessão do bônus de adimplência de que trata o art. 15 da Lei nº 11.322, de 2006, com a redação dada pela Medida Provisória nº 372, de 2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3468"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.468
 

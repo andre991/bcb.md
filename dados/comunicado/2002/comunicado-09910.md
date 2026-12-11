@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9910"
+id: "bcb:comunicado:9910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9910"
 titulo: "COMUNICADO N. 009910"
-data_publicacao: "2002-08-15"
+data: "2002-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Credit Lyonnais Brasil S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Credit Lyonnais Brasil S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009910
 

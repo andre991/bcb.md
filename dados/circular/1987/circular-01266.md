@@ -1,15 +1,20 @@
 ---
-id: "circular-1266"
+id: "bcb:circular:1266"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1266"
 titulo: "Circular Nº 1.266"
-data_publicacao: "1987-12-18"
+data: "1987-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS INTERFINANCEIROS - LIMITES DE CAPTACAO - PROPOSTA DE MODIFICACAO - NORMAS COMPLEMENTARES A RESOLUCAO 1102, DE 28/02/86, QUE TRATA DO RECEBIMENTO DE DEPOSITO A PRAZO FIXO PELOS BANCO COMERCIAIS, BANCOS DE DESENVOVIMENTO E BANCOS DE INVESTIMENTOS - REVOGACAO DA CIRCULAR 1249, DE 29/10/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1266"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-18"
 ementa: "DEPOSITOS INTERFINANCEIROS - LIMITES DE CAPTACAO - PROPOSTA DE MODIFICACAO - NORMAS COMPLEMENTARES A RESOLUCAO 1102, DE 28/02/86, QUE TRATA DO RECEBIMENTO DE DEPOSITO A PRAZO FIXO PELOS BANCO COMERCIAIS, BANCOS DE DESENVOVIMENTO E BANCOS DE INVESTIMENTOS - REVOGACAO DA CIRCULAR 1249, DE 29/10/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1266"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.266
 

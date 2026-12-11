@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-422"
+id: "bcb:instrucao-normativa-bcb:422"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "422"
 titulo: "Instrução Normativa BCB N° 422"
-data_publicacao: "2023-11-24"
+data: "2023-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 291, de 29 de julho de 2022, que estabelece os procedimentos necessários para a adesão ao Pix, para ajustar dispositivos referentes à prestação de informações de quantitativo de contas e à revisão de erros formais na documentação encaminhada."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=422"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-24"
 ementa: "Altera a Instrução Normativa BCB nº 291, de 29 de julho de 2022, que estabelece os procedimentos necessários para a adesão ao Pix, para ajustar dispositivos referentes à prestação de informações de quantitativo de contas e à revisão de erros formais na documentação encaminhada."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=422"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 422
 

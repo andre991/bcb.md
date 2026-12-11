@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36634"
+id: "bcb:comunicado:36634"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36634"
 titulo: "Comunicado N° 36.634"
-data_publicacao: "2021-01-14"
+data: "2021-01-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 13 de janeiro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36634"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-14"
 ementa: "Divulga a Taxa Básica Financeira (TBF), o Redutor \"R\" e a Taxa Referencial (TR) relativos a 13 de janeiro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36634"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.634
 

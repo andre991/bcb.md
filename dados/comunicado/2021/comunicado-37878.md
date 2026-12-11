@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37878"
+id: "bcb:comunicado:37878"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37878"
 titulo: "Comunicado N° 37.878"
-data_publicacao: "2021-10-29"
+data: "2021-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37878"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-29"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37878"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.878
 

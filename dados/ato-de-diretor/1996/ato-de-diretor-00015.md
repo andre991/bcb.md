@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-15"
+id: "bcb:ato-de-diretor:15"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "15"
 titulo: "ATO-DE-DIRETOR N. 000015"
-data_publicacao: "1996-12-27"
+data: "1996-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa CONSORCIO NORTE SUL LTDA. (CGC n. 25.693.912/0001-17), em liquidacao extrajudicial, com sede em Belo Horizonte (MG), COMISSAO composta pelo Sr. JOSE RAMOS BORGES (matricula n. 5.800.548-X), na funcao de Presidente, e pelos Srs. ANTONIO SERGIO CARVALHO ELIZEU (matricula n. 1.111.753-2) e FLA- VIO RAMOS TRIBUZI (matricula n² 3.312.550-3), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=15"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-27"
 ementa: "nomear, para proceder a INQUERITO na empresa CONSORCIO NORTE SUL LTDA. (CGC n. 25.693.912/0001-17), em liquidacao extrajudicial, com sede em Belo Horizonte (MG), COMISSAO composta pelo Sr. JOSE RAMOS BORGES (matricula n. 5.800.548-X), na funcao de Presidente, e pelos Srs. ANTONIO SERGIO CARVALHO ELIZEU (matricula n. 1.111.753-2) e FLA- VIO RAMOS TRIBUZI (matricula n² 3.312.550-3), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=15"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000015
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3110"
+id: "bcb:circular:3110"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3110"
 titulo: "Circular Nº 3.110"
-data_publicacao: "2002-04-15"
+data: "2002-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os artigos 3º e 4º da Circular 3.071, de 7 de dezembro de 2001, que estabeleceu forma, limites e condições de declaração de bens e de valores detidos no exterior por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3110"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-15"
 ementa: "Altera os artigos 3º e 4º da Circular 3.071, de 7 de dezembro de 2001, que estabeleceu forma, limites e condições de declaração de bens e de valores detidos no exterior por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3110"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.110
 

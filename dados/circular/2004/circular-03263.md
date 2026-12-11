@@ -1,15 +1,20 @@
 ---
-id: "circular-3263"
+id: "bcb:circular:3263"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3263"
 titulo: "Circular Nº 3.263"
-data_publicacao: "2004-11-24"
+data: "2004-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para os depósitos interfinanceiros vinculados a operações de microfinanças (DIM)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3263"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-24"
 ementa: "Estabelece procedimentos para os depósitos interfinanceiros vinculados a operações de microfinanças (DIM)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3263"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.263
 

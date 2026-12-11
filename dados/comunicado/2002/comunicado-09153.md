@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9153"
+id: "bcb:comunicado:9153"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9153"
 titulo: "COMUNICADO N. 009153"
-data_publicacao: "2002-01-08"
+data: "2002-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Itau Banco de Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9153"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-08"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao no Itau Banco de Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9153"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009153
 

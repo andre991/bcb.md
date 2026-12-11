@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42897"
+id: "bcb:comunicado:42897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42897"
 titulo: "Comunicado N° 42.897"
-data_publicacao: "2025-02-28"
+data: "2025-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que o Comitê Provisório de Governança de Boletos encontra-se apto a receber a indicação da associação que representará a instituição participante na estrutura de governança da convenção do arranjo do boleto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-02-28"
 ementa: "Divulga que o Comitê Provisório de Governança de Boletos encontra-se apto a receber a indicação da associação que representará a instituição participante na estrutura de governança da convenção do arranjo do boleto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.897
 

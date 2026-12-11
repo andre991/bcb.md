@@ -1,15 +1,20 @@
 ---
-id: "resolucao-943"
+id: "bcb:resolucao:943"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "943"
 titulo: "Resolução Nº 943"
-data_publicacao: "1984-08-21"
+data: "1984-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA AS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO A REALIZAR OPERACOES DE CREDITO COM PESSOAS JURIDICAS DE DIREITO PRIVADO EXCLUSIVAMENTE PARA FINS DE BENS DE CONSUMO E QUE O LIMITE DE DIRECIONAMENTO DO CREDITO SEM COMPROVACAO SEJA ELEVADO DE 50 PARA 200 ORTN - ALTERACAO DO ITEM II DA RESOLUCAO 763, DE 14/09/82, DO ITEM VII DA RESOLUCAO 716, DE 22/12/81 E REVOGACAO DA RESOLUCAO 745, DE 30/06/82."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=943"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-21"
 ementa: "AUTORIZA AS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO A REALIZAR OPERACOES DE CREDITO COM PESSOAS JURIDICAS DE DIREITO PRIVADO EXCLUSIVAMENTE PARA FINS DE BENS DE CONSUMO E QUE O LIMITE DE DIRECIONAMENTO DO CREDITO SEM COMPROVACAO SEJA ELEVADO DE 50 PARA 200 ORTN - ALTERACAO DO ITEM II DA RESOLUCAO 763, DE 14/09/82, DO ITEM VII DA RESOLUCAO 716, DE 22/12/81 E REVOGACAO DA RESOLUCAO 745, DE 30/06/82."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=943"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 943
 

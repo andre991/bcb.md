@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11868"
+id: "bcb:comunicado:11868"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11868"
 titulo: "COMUNICADO N. 011868"
-data_publicacao: "2004-02-06"
+data: "2004-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Honda S.A. e na Honda Leasing S.A. Arrendamento Mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11868"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-06"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Honda S.A. e na Honda Leasing S.A. Arrendamento Mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11868"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011868
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3897"
+id: "bcb:carta-circular:3897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3897"
 titulo: "Carta Circular N° 3.897"
-data_publicacao: "2018-08-09"
+data: "2018-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga modelos de documentos necessários à instrução de processos de que trata a Circular nº 3.885, de 26 de março de 2018, referentes a autorização para funcionamento, alteração de controle, reorganização societária, cancelamento da autorização para funcionamento, eleição de administradores de instituições de pagamento, bem como de prestação de serviços de pagamento por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-09"
 ementa: "Divulga modelos de documentos necessários à instrução de processos de que trata a Circular nº 3.885, de 26 de março de 2018, referentes a autorização para funcionamento, alteração de controle, reorganização societária, cancelamento da autorização para funcionamento, eleição de administradores de instituições de pagamento, bem como de prestação de serviços de pagamento por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.897
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2755"
+id: "bcb:circular:2755"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2755"
 titulo: "Circular Nº 2.755"
-data_publicacao: "1997-05-22"
+data: "1997-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o disposto na Resolução nº 2.383, de 22.05.97, quanto aos critérios para credenciamento e autorização de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos Municípios, de suas autarquias, fundações e empresas, sem garantia da União, e dá nova redação ao art. 4º da Circular nº 2.384, de 26.11.93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2755"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-22"
 ementa: "Regulamenta o disposto na Resolução nº 2.383, de 22.05.97, quanto aos critérios para credenciamento e autorização de operações de crédito externo de interesse dos Estados, do Distrito Federal, dos Municípios, de suas autarquias, fundações e empresas, sem garantia da União, e dá nova redação ao art. 4º da Circular nº 2.384, de 26.11.93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2755"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.755
 

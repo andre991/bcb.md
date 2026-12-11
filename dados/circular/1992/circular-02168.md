@@ -1,15 +1,20 @@
 ---
-id: "circular-2168"
+id: "bcb:circular:2168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2168"
 titulo: "Circular Nº 2.168"
-data_publicacao: "1992-04-29"
+data: "1992-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Institui recolhimento compulsório sobre recursos de depósitos e de garantias realizadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-04-29"
 ementa: "Institui recolhimento compulsório sobre recursos de depósitos e de garantias realizadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.168
 

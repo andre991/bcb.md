@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29233"
+id: "bcb:comunicado:29233"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29233"
 titulo: "Comunicado N° 29.233"
-data_publicacao: "2016-03-16"
+data: "2016-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 15 de março de 2016"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29233"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-16"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos ao dia 15 de março de 2016"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29233"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.233
 

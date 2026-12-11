@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3811"
+id: "bcb:resolucao:3811"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3811"
 titulo: "Resolução Nº 3.811"
-data_publicacao: "2009-11-19"
+data: "2009-11-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a cobertura securitária prevista no art. 2º da Medida Provisória nº 2.197-43, de 24 de agosto de 2001, com redação dada pela Lei nº 11.977, de 7 de julho de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3811"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-11-19"
 ementa: "Dispõe sobre a cobertura securitária prevista no art. 2º da Medida Provisória nº 2.197-43, de 24 de agosto de 2001, com redação dada pela Lei nº 11.977, de 7 de julho de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3811"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.811
 

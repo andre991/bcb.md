@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45262"
+id: "bcb:comunicado:45262"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45262"
 titulo: "Comunicado N° 45.262"
-data_publicacao: "2026-05-18"
+data: "2026-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulgacondições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45262"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-05-18"
 ementa: "Divulgacondições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45262"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.262
 

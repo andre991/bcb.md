@@ -1,15 +1,20 @@
 ---
-id: "circular-19"
+id: "bcb:circular:19"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "19"
 titulo: "Circular Nº 19"
-data_publicacao: "1965-12-10"
+data: "1965-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas para a incidência de recolhimentos compulsórios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=19"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-12-10"
 ementa: "Baixa normas para a incidência de recolhimentos compulsórios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=19"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 19
 

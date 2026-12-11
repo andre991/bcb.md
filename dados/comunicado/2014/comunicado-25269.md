@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25269"
+id: "bcb:comunicado:25269"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25269"
 titulo: "Comunicado Nº 25.269"
-data_publicacao: "2014-02-12"
+data: "2014-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito de Livre Admissão de Pará de Minas Ltda. Sicoob Ascicred."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25269"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-12"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito de Livre Admissão de Pará de Minas Ltda. Sicoob Ascicred."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25269"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.269
 

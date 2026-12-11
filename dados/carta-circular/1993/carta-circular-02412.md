@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2412"
+id: "bcb:carta-circular:2412"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2412"
 titulo: "Carta Circular Nº 2.412"
-data_publicacao: "1993-10-01"
+data: "1993-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Cria subtitulos contabeis no COSIF e altera a funcao do titulo que menciona."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2412"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-10-01"
 ementa: "Cria subtitulos contabeis no COSIF e altera a funcao do titulo que menciona."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2412"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.412
 

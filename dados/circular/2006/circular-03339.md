@@ -1,15 +1,20 @@
 ---
-id: "circular-3339"
+id: "bcb:circular:3339"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3339"
 titulo: "Circular Nº 3.339"
-data_publicacao: "2006-12-22"
+data: "2006-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca dos procedimentos a serem observados pelos bancos múltiplos, bancos comerciais, caixas econômicas, cooperativas de crédito e associações de poupança e empréstimo para o acompanhamento das movimentações financeiras de pessoas politicamente expostas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3339"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-22"
 ementa: "Dispõe acerca dos procedimentos a serem observados pelos bancos múltiplos, bancos comerciais, caixas econômicas, cooperativas de crédito e associações de poupança e empréstimo para o acompanhamento das movimentações financeiras de pessoas politicamente expostas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3339"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.339
 

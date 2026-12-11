@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8572"
+id: "bcb:comunicado:8572"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8572"
 titulo: "COMUNICADO N. 008572"
-data_publicacao: "2001-06-22"
+data: "2001-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao de autori- dade judiciaria referente a decretacao da falencia do Banco Open S.A. e da Open S.A. Corretora de Cambio e Valores Mobi- liarios."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8572"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-22"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao de autori- dade judiciaria referente a decretacao da falencia do Banco Open S.A. e da Open S.A. Corretora de Cambio e Valores Mobi- liarios."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8572"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008572
 

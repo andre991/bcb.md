@@ -1,15 +1,20 @@
 ---
-id: "circular-105"
+id: "bcb:circular:105"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "105"
 titulo: "Circular Nº 105"
-data_publicacao: "1967-11-29"
+data: "1967-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "Promulga o regulamento do serviço de microfilmagem e devolução de cheques pagos ou liquidados pelos estabelecimentos bancários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=105"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-11-29"
 ementa: "Promulga o regulamento do serviço de microfilmagem e devolução de cheques pagos ou liquidados pelos estabelecimentos bancários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=105"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 105
 

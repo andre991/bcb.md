@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4216"
+id: "bcb:comunicado:4216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4216"
 titulo: "COMUNICADO N. 004216"
-data_publicacao: "1994-10-06"
+data: "1994-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a taxa referencial - TR relativa ao dia 05 de outubro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-06"
 ementa: "Divulga a taxa referencial - TR relativa ao dia 05 de outubro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004216
 

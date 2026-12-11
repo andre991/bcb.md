@@ -1,15 +1,20 @@
 ---
-id: "circular-2467"
+id: "bcb:circular:2467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2467"
 titulo: "Circular Nº 2.467"
-data_publicacao: "1994-08-18"
+data: "1994-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a participação societária de administradoras de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-18"
 ementa: "Dispõe sobre a participação societária de administradoras de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.467
 

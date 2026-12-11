@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4267"
+id: "bcb:resolucao:4267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4267"
 titulo: "Resolução Nº 4.267"
-data_publicacao: "2013-09-30"
+data: "2013-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre financiamentos ao amparo de recursos do Fundo Nacional sobre Mudança do Clima (FNMC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-30"
 ementa: "Dispõe sobre financiamentos ao amparo de recursos do Fundo Nacional sobre Mudança do Clima (FNMC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.267
 

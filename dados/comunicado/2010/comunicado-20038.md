@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20038"
+id: "bcb:comunicado:20038"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20038"
 titulo: "COMUNICADO N. 020038"
-data_publicacao: "2010-08-19"
+data: "2010-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica atualização de informações referentes ao anexo do leiaute e às instruções de preenchimento do documento de que trata a Carta- Circular nº 3.451, de 7 de junho de 2010, relativas ao Sistema de Informações de Crédito (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20038"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-08-19"
 ementa: "Comunica atualização de informações referentes ao anexo do leiaute e às instruções de preenchimento do documento de que trata a Carta- Circular nº 3.451, de 7 de junho de 2010, relativas ao Sistema de Informações de Crédito (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20038"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020038
 

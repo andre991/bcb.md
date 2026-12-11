@@ -1,15 +1,20 @@
 ---
-id: "resolucao-843"
+id: "bcb:resolucao:843"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "843"
 titulo: "Resolução Nº 843"
-data_publicacao: "1983-07-08"
+data: "1983-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - REDUZCAO, PARA 1% (UM POR CENTO), DA ALIQUOTA INCIDENTE SOBRE AS EXPORTACOES DE SUCO DE LARANJA CONCENTRADO, DE QUE TRATA A RESOLUCAO 837, DE 09/06/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=843"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-07-08"
 ementa: "IMPOSTO DE EXPORTACAO - REDUZCAO, PARA 1% (UM POR CENTO), DA ALIQUOTA INCIDENTE SOBRE AS EXPORTACOES DE SUCO DE LARANJA CONCENTRADO, DE QUE TRATA A RESOLUCAO 837, DE 09/06/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=843"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 843
 

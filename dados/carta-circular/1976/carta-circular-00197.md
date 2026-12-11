@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-197"
+id: "bcb:carta-circular:197"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "197"
 titulo: "Carta Circular Nº 197"
-data_publicacao: "1976-10-28"
+data: "1976-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE QUE, TENDO EM VISTA DISPOSICOES RELATIVAS A JUROS E ENCARGOS DE OPERACOES ATIVAS, CONSTANTES DA RES CMN 389/1976, FICA FACULTADA A COBRANCA, A TAXA DE MERCADO NO DIA DO PAGAMENTO, DA \"COMISSAO DE PERMANENCIA\" SOBRE TITULOS DESCONTADOS LIQUIDADOS APOS O VENCIMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=197"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-10-28"
 ementa: "DISPOE QUE, TENDO EM VISTA DISPOSICOES RELATIVAS A JUROS E ENCARGOS DE OPERACOES ATIVAS, CONSTANTES DA RES CMN 389/1976, FICA FACULTADA A COBRANCA, A TAXA DE MERCADO NO DIA DO PAGAMENTO, DA \"COMISSAO DE PERMANENCIA\" SOBRE TITULOS DESCONTADOS LIQUIDADOS APOS O VENCIMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=197"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 197
 

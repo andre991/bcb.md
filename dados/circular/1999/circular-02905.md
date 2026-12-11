@@ -1,15 +1,20 @@
 ---
-id: "circular-2905"
+id: "bcb:circular:2905"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2905"
 titulo: "Circular Nº 2.905"
-data_publicacao: "1999-06-30"
+data: "1999-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe acerca de prazos mínimos e da remuneração das operações ativas e passivas realizadas no mercado financeiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2905"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-30"
 ementa: "Dispõe acerca de prazos mínimos e da remuneração das operações ativas e passivas realizadas no mercado financeiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2905"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.905
 

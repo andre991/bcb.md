@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12716"
+id: "bcb:comunicado:12716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12716"
 titulo: "COMUNICADO N. 012716"
-data_publicacao: "2004-12-01"
+data: "2004-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre o exame de pleitos de interesse das instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcio. Revoga os Comunicados 3.874, de 05.05.1994, e 10.872, de 26.03.2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-01"
 ementa: "Esclarece sobre o exame de pleitos de interesse das instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcio. Revoga os Comunicados 3.874, de 05.05.1994, e 10.872, de 26.03.2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012716
 

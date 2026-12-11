@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2058"
+id: "bcb:comunicado:2058"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2058"
 titulo: "COMUNICADO N. 002058"
-data_publicacao: "1990-03-19"
+data: "1990-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "REVOGA O COMUNICADO N. 2.056, DE 18.3.90."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2058"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-19"
 ementa: "REVOGA O COMUNICADO N. 2.056, DE 18.3.90."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2058"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002058
 

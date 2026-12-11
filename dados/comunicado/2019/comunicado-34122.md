@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34122"
+id: "bcb:comunicado:34122"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34122"
 titulo: "Comunicado N° 34.122"
-data_publicacao: "2019-09-03"
+data: "2019-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 31 de agosto e 1 e 2 de setembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34122"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-03"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 31 de agosto e 1 e 2 de setembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34122"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.122
 

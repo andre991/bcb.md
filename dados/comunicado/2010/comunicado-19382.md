@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19382"
+id: "bcb:comunicado:19382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19382"
 titulo: "COMUNICADO N. 019382"
-data_publicacao: "2010-02-25"
+data: "2010-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores das Regiões Metropolitana, Vale dos Sinos e Paranhana - SICREDI Empreendedores RS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-25"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito dos Pequenos Empresários, Microempresários e Microempreendedores das Regiões Metropolitana, Vale dos Sinos e Paranhana - SICREDI Empreendedores RS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019382
 

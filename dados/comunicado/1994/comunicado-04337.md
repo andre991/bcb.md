@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4337"
+id: "bcb:comunicado:4337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4337"
 titulo: "COMUNICADO N. 004337"
-data_publicacao: "1994-12-13"
+data: "1994-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais - TR relativas aos dias 10, 11 e 12 de dezembro de 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-13"
 ementa: "Divulga as taxas referenciais - TR relativas aos dias 10, 11 e 12 de dezembro de 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004337
 

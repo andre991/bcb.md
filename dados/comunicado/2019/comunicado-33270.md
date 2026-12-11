@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33270"
+id: "bcb:comunicado:33270"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33270"
 titulo: "Comunicado N° 33.270"
-data_publicacao: "2019-03-14"
+data: "2019-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa Central de Crédito Rural Horizontes Novos Crehnor Central, com fundamento no disposto nos incisos I e II do artigo 49 da Resolução nº 4.434, de 5 de agosto de 2015, e em consonância com o artigo 49, §1º, inciso III, da referida Resolução."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33270"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-03-14"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Cooperativa Central de Crédito Rural Horizontes Novos Crehnor Central, com fundamento no disposto nos incisos I e II do artigo 49 da Resolução nº 4.434, de 5 de agosto de 2015, e em consonância com o artigo 49, §1º, inciso III, da referida Resolução."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33270"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.270
 

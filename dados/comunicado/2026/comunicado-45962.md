@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45962"
+id: "bcb:comunicado:45962"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45962"
 titulo: "Comunicado N° 45.962"
-data_publicacao: "2026-09-16"
+data: "2026-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45962"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-09-16"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45962"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.962
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42248"
+id: "bcb:comunicado:42248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42248"
 titulo: "Comunicado N° 42.248"
-data_publicacao: "2024-10-08"
+data: "2024-10-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Dank Sociedade de Crédito Direto S.A."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-08"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Dank Sociedade de Crédito Direto S.A."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.248
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3516"
+id: "bcb:resolucao:3516"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3516"
 titulo: "Resolução Nº 3.516"
-data_publicacao: "2007-12-06"
+data: "2007-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Veda a cobrança de tarifa em decorrência de liquidação antecipada de contratos de concessão de crédito e de arrendamento mercantil financeiro e estabelece critérios para cálculo do valor presente para amortização ou liquidação desses contratos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3516"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-06"
 ementa: "Veda a cobrança de tarifa em decorrência de liquidação antecipada de contratos de concessão de crédito e de arrendamento mercantil financeiro e estabelece critérios para cálculo do valor presente para amortização ou liquidação desses contratos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3516"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.516
 

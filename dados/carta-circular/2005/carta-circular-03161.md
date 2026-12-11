@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3161"
+id: "bcb:carta-circular:3161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3161"
 titulo: "Carta Circular Nº 3.161"
-data_publicacao: "2005-02-02"
+data: "2005-02-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos acerca da remessa de informações relativas ao direcionamento obrigatório dos depósitos de poupança para financiamento imobiliário pelas entidades do Sistema Brasileiro de Poupança e Empréstimo - SBPE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-02"
 ementa: "Divulga esclarecimentos acerca da remessa de informações relativas ao direcionamento obrigatório dos depósitos de poupança para financiamento imobiliário pelas entidades do Sistema Brasileiro de Poupança e Empréstimo - SBPE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.161
 

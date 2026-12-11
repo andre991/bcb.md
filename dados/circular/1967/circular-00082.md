@@ -1,15 +1,20 @@
 ---
-id: "circular-82"
+id: "bcb:circular:82"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "82"
 titulo: "Circular Nº 82"
-data_publicacao: "1967-03-15"
+data: "1967-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "COMISSAO DE PERMANENCIA COBRADA PELOS ESTABELECIMENTOS BANCARIOS E CAIXAS ECONOMICAS - NORMAS COMPLEMENTARES A RESOLUCAO 15, DE 28/01/66, RELACIONADAS A COBRANCA DE COMISSAO DE PERMANENCIA QUE NAO ULTRAPASSE O NIVEL DOS ENCARGOS (JUROS E COMISSOES) COBRADOS DO CEDENTE NA OPERACAO PRIMITIVA, E QUE NAO SEJAM COBRADOS JUROS DE MORA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=82"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-03-15"
 ementa: "COMISSAO DE PERMANENCIA COBRADA PELOS ESTABELECIMENTOS BANCARIOS E CAIXAS ECONOMICAS - NORMAS COMPLEMENTARES A RESOLUCAO 15, DE 28/01/66, RELACIONADAS A COBRANCA DE COMISSAO DE PERMANENCIA QUE NAO ULTRAPASSE O NIVEL DOS ENCARGOS (JUROS E COMISSOES) COBRADOS DO CEDENTE NA OPERACAO PRIMITIVA, E QUE NAO SEJAM COBRADOS JUROS DE MORA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=82"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 82
 

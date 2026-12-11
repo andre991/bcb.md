@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4680"
+id: "bcb:resolucao:4680"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4680"
 titulo: "Resolução N° 4.680"
-data_publicacao: "2018-07-31"
+data: "2018-07-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a apuração do Capital Principal do Patrimônio de Referência, de que trata a Resolução nº 4.192, de 1º de março de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4680"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-07-31"
 ementa: "Dispõe sobre a apuração do Capital Principal do Patrimônio de Referência, de que trata a Resolução nº 4.192, de 1º de março de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4680"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.680
 

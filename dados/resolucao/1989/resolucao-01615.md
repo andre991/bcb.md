@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1615"
+id: "bcb:resolucao:1615"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1615"
 titulo: "Resolução Nº 1.615"
-data_publicacao: "1989-07-26"
+data: "1989-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PRODECER II - PROGRAMA DE COOPERACAO NIPO BRASILEIRO PARA O DESENVOLVIMENTO DOS CERRADOS - SEGUNDA FASE - JAPAO. ALTERACAO DO VALOR MAXIMO FINANCIAVEL DE 70.000 OTN PARA 30.000 MVR A PEDIDO DA COMPANHIA DE PROMOCAO AGRICOLA CAMPO - EMPRESA RESPONSAVEL PELA COORDENACAO TECNICA DO PROGRAMA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1615"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-07-26"
 ementa: "CREDITO RURAL - PRODECER II - PROGRAMA DE COOPERACAO NIPO BRASILEIRO PARA O DESENVOLVIMENTO DOS CERRADOS - SEGUNDA FASE - JAPAO. ALTERACAO DO VALOR MAXIMO FINANCIAVEL DE 70.000 OTN PARA 30.000 MVR A PEDIDO DA COMPANHIA DE PROMOCAO AGRICOLA CAMPO - EMPRESA RESPONSAVEL PELA COORDENACAO TECNICA DO PROGRAMA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1615"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.615
 

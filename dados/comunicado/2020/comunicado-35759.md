@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35759"
+id: "bcb:comunicado:35759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35759"
 titulo: "Comunicado N° 35.759"
-data_publicacao: "2020-06-02"
+data: "2020-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-02"
 ementa: "Divulga nome de pessoas com intenção de ocupar cargos de administração em instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.759
 

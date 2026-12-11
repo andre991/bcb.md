@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2046"
+id: "bcb:resolucao:2046"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2046"
 titulo: "Resolução Nº 2.046"
-data_publicacao: "1994-01-19"
+data: "1994-01-19"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA DISPOSITIVOS DOS REGULAMENTOS ANEXOS I, II, III E IV À RESOLUÇÃO Nº 1.289, DE 20.03.87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2046"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-19"
 ementa: "ALTERA DISPOSITIVOS DOS REGULAMENTOS ANEXOS I, II, III E IV À RESOLUÇÃO Nº 1.289, DE 20.03.87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2046"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.046
 

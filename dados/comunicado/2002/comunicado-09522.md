@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9522"
+id: "bcb:comunicado:9522"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9522"
 titulo: "COMUNICADO N. 009522"
-data_publicacao: "2002-05-16"
+data: "2002-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquida- cao extrajudicial da Marcas Reunidas Admi- nistradora de Consorcios S/C Ltda., a no- meacao do respectivo liquidante e a inci- dencia de indisponibilidade sobre os bens dos controladores e ex-administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9522"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-16"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a decretacao da liquida- cao extrajudicial da Marcas Reunidas Admi- nistradora de Consorcios S/C Ltda., a no- meacao do respectivo liquidante e a inci- dencia de indisponibilidade sobre os bens dos controladores e ex-administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9522"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009522
 

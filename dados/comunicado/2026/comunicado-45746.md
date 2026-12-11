@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45746"
+id: "bcb:comunicado:45746"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45746"
 titulo: "Comunicado N° 45.746"
-data_publicacao: "2026-08-14"
+data: "2026-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da Simpala S.A. Crédito, Financiamento e Investimento, a nomeação da liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45746"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-08-14"
 ementa: "Comunica a decretação da liquidação extrajudicial da Simpala S.A. Crédito, Financiamento e Investimento, a nomeação da liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45746"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.746
 

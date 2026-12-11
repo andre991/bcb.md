@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-595"
+id: "bcb:ato-de-diretor:595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "595"
 titulo: "Ato de Diretor N° 595"
-data_publicacao: "2016-06-01"
+data: "2016-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispensa e nomeia liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-01"
 ementa: "Dispensa e nomeia liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor N° 595
 

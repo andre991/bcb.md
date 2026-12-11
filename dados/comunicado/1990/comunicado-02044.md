@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2044"
+id: "bcb:comunicado:2044"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2044"
 titulo: "COMUNICADO N. 002044"
-data_publicacao: "1990-03-06"
+data: "1990-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "SOLICITACAO DE INFORMACOES ACERCA DE CONTAS CORRENTES BANCARIAS, EM NOME DE CIRO ROBERTO DE AZEVEDO MARQUES, DAGO- BERTO DA COSTA, CLAUDIA COELHO BASSANET- TO E ADRIANA DE OLIVEIRA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2044"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-06"
 ementa: "SOLICITACAO DE INFORMACOES ACERCA DE CONTAS CORRENTES BANCARIAS, EM NOME DE CIRO ROBERTO DE AZEVEDO MARQUES, DAGO- BERTO DA COSTA, CLAUDIA COELHO BASSANET- TO E ADRIANA DE OLIVEIRA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2044"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002044
 

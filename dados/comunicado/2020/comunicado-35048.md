@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35048"
+id: "bcb:comunicado:35048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35048"
 titulo: "Comunicado N° 35.048"
-data_publicacao: "2020-01-16"
+data: "2020-01-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Portopar Distribuidora de Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-01-16"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Portopar Distribuidora de Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.048
 

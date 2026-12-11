@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-47"
+id: "bcb:ato-de-diretor:47"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "47"
 titulo: "ATO-DE-DIRETOR N. 000047"
-data_publicacao: "1997-06-13"
+data: "1997-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. PAULO GARCIA DE ANDRADE da funcao de Presidente das Comissoes nomeadas para proceder a INQUE- RITO nas empresas SPLIT CORRETORA DE MERCADORIAS LTDA. (CGC n. 67.483.727/0001-48), ATIVACAO DISTRIBUIDORA DE TITULOS E VALORES MO- BILIARIOS LTDA. (CGC n. 96.172.069/0001-71), NEGOCIAL S.A. DISTRIBUI- DORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 62.269.352/0001-02), OLIMPIA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.152.673/0001-14), SPLIT DISTRIBUIDORA DE TITULOS E VALORES MOBI- LIARIOS LTDA. (CGC n. 69.151.330/0001-84), VITORIA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 62.339.981/0001-53), com sede em Sao Paulo (SP), e PERFIL CORRETORA DE CAMBIO, TITULOS E VALO- RES MOBILIARIOS LTDA. (CGC n. 24.543.688/0001-14), com sede em Recife (PE), todas em liquidacao extrajudicial;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=47"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-06-13"
 ementa: "I - dispensar o Sr. PAULO GARCIA DE ANDRADE da funcao de Presidente das Comissoes nomeadas para proceder a INQUE- RITO nas empresas SPLIT CORRETORA DE MERCADORIAS LTDA. (CGC n. 67.483.727/0001-48), ATIVACAO DISTRIBUIDORA DE TITULOS E VALORES MO- BILIARIOS LTDA. (CGC n. 96.172.069/0001-71), NEGOCIAL S.A. DISTRIBUI- DORA DE TITULOS E VALORES MOBILIARIOS (CGC n. 62.269.352/0001-02), OLIMPIA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 62.152.673/0001-14), SPLIT DISTRIBUIDORA DE TITULOS E VALORES MOBI- LIARIOS LTDA. (CGC n. 69.151.330/0001-84), VITORIA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 62.339.981/0001-53), com sede em Sao Paulo (SP), e PERFIL CORRETORA DE CAMBIO, TITULOS E VALO- RES MOBILIARIOS LTDA. (CGC n. 24.543.688/0001-14), com sede em Recife (PE), todas em liquidacao extrajudicial;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=47"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000047
 

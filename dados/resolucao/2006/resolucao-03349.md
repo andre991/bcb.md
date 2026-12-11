@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3349"
+id: "bcb:resolucao:3349"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3349"
 titulo: "Resolução Nº 3.349"
-data_publicacao: "2006-02-23"
+data: "2006-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre aplicações de investidor residente, domiciliado ou com sede no exterior nos mercados financeiro e de capitais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3349"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-23"
 ementa: "Dispõe sobre aplicações de investidor residente, domiciliado ou com sede no exterior nos mercados financeiro e de capitais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3349"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.349
 

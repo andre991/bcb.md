@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6179"
+id: "bcb:comunicado:6179"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6179"
 titulo: "COMUNICADO N. 006179"
-data_publicacao: "1998-05-20"
+data: "1998-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de Assistencia do Banco Central (TBAN) a partir de 21 de maio de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6179"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-20"
 ementa: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de Assistencia do Banco Central (TBAN) a partir de 21 de maio de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6179"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006179
 

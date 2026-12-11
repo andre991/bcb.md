@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9467"
+id: "bcb:comunicado:9467"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9467"
 titulo: "COMUNICADO N. 009467"
-data_publicacao: "2002-05-03"
+data: "2002-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Agencia de Fomento do Estado do Amazonas S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9467"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-03"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Agencia de Fomento do Estado do Amazonas S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9467"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009467
 

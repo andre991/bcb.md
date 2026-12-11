@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30888"
+id: "bcb:comunicado:30888"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30888"
 titulo: "Comunicado N° 30.888"
-data_publicacao: "2017-06-21"
+data: "2017-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30888"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-21"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30888"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.888
 

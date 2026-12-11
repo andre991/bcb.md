@@ -1,15 +1,20 @@
 ---
-id: "circular-193"
+id: "bcb:circular:193"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "193"
 titulo: "Circular Nº 193"
-data_publicacao: "1972-11-24"
+data: "1972-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "CONDICOES PARA CREDENCIAMENTO DE AGENTES AUTONOMOS DE INVESTIMENTOS - REVOGACAO DAS DISPOSICOES CONTIDAS NOS ITENS VI, VIII E IX DA RESOLUCAO 76, DE 22/11/67 - CANCELALMENTO DO ANEXO 4 DA CIRCULAR 102, DE 22/11/67 - A REGULAMENTACAO SUBSTITUI O VOTO CMN 366/72."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=193"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1972-11-24"
 ementa: "CONDICOES PARA CREDENCIAMENTO DE AGENTES AUTONOMOS DE INVESTIMENTOS - REVOGACAO DAS DISPOSICOES CONTIDAS NOS ITENS VI, VIII E IX DA RESOLUCAO 76, DE 22/11/67 - CANCELALMENTO DO ANEXO 4 DA CIRCULAR 102, DE 22/11/67 - A REGULAMENTACAO SUBSTITUI O VOTO CMN 366/72."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=193"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 193
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14274"
+id: "bcb:comunicado:14274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14274"
 titulo: "COMUNICADO N. 014274"
-data_publicacao: "2006-03-15"
+data: "2006-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administradoras da Garantia Administradora de Consórcio S/C Ltda. - Em liquidação extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-03-15"
 ementa: "Comunica às instituições financeiras e bolsas de valores a incidência da indisponibilidade sobre os bens de ex- administradoras da Garantia Administradora de Consórcio S/C Ltda. - Em liquidação extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014274
 

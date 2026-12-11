@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13961"
+id: "bcb:comunicado:13961"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13961"
 titulo: "COMUNICADO N. 013961"
-data_publicacao: "2005-12-13"
+data: "2005-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Rodobens S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13961"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-13"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Rodobens S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13961"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013961
 

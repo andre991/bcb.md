@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4185"
+id: "bcb:resolucao:4185"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4185"
 titulo: "Resolução Nº 4.185"
-data_publicacao: "2013-01-31"
+data: "2013-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.170, de 20 de dezembro de 2012, que estabelece as condições para a contratação dos financiamentos passíveis de subvenção econômica de que tratam as Leis ns. 12.096, de 24 de novembro de 2009, e 12.409, de 25 de maio de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4185"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-31"
 ementa: "Altera a Resolução nº 4.170, de 20 de dezembro de 2012, que estabelece as condições para a contratação dos financiamentos passíveis de subvenção econômica de que tratam as Leis ns. 12.096, de 24 de novembro de 2009, e 12.409, de 25 de maio de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4185"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.185
 

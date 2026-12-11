@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8587"
+id: "bcb:comunicado:8587"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8587"
 titulo: "COMUNICADO N. 008587"
-data_publicacao: "2001-06-28"
+data: "2001-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Informa a divulgacao do Relatorio de Gestao na \"internet\" e a disponibilizacao aos ci- dadaos, nas centrais de atendimento do Ban- co, das pecas integrantes da prestacao de contas ao Tribunal de Contas da Uniao."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8587"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-28"
 ementa: "Informa a divulgacao do Relatorio de Gestao na \"internet\" e a disponibilizacao aos ci- dadaos, nas centrais de atendimento do Ban- co, das pecas integrantes da prestacao de contas ao Tribunal de Contas da Uniao."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8587"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008587
 

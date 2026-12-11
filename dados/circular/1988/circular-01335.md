@@ -1,15 +1,20 @@
 ---
-id: "circular-1335"
+id: "bcb:circular:1335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1335"
 titulo: "Circular Nº 1.335"
-data_publicacao: "1988-07-27"
+data: "1988-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "BOLSAS DE MERCADORIAS E FUTUROS - NEGOCIACAO DE CONTRATOS NA BOLSA DE MERCADORIAS E FUTUROS RELACIONADAS A BOI GORDO E GARROTE, REALIZADA SOB CONDICOES ARTIFICIAIS - REVOGACAO DAS CIRCULARES 1166, DE 30/04/87 E 1259, DE 27/11/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-07-27"
 ementa: "BOLSAS DE MERCADORIAS E FUTUROS - NEGOCIACAO DE CONTRATOS NA BOLSA DE MERCADORIAS E FUTUROS RELACIONADAS A BOI GORDO E GARROTE, REALIZADA SOB CONDICOES ARTIFICIAIS - REVOGACAO DAS CIRCULARES 1166, DE 30/04/87 E 1259, DE 27/11/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.335
 

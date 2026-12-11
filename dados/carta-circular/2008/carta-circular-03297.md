@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3297"
+id: "bcb:carta-circular:3297"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3297"
 titulo: "Carta Circular Nº 3.297"
-data_publicacao: "2008-02-18"
+data: "2008-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Define tipo de custódia no Sistema Especial de Liquidação e de Custódia (Selic) para títulos públicos federais vinculados ao recolhimento compulsório e encaixe obrigatório sobre recursos de depósitos interfinanceiros."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3297"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-18"
 ementa: "Define tipo de custódia no Sistema Especial de Liquidação e de Custódia (Selic) para títulos públicos federais vinculados ao recolhimento compulsório e encaixe obrigatório sobre recursos de depósitos interfinanceiros."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3297"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.297
 

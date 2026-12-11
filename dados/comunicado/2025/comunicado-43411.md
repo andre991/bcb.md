@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43411"
+id: "bcb:comunicado:43411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43411"
 titulo: "Comunicado N° 43.411"
-data_publicacao: "2025-07-01"
+data: "2025-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 28, 29 e 30 de junho de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-01"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 28, 29 e 30 de junho de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.411
 

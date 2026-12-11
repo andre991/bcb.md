@@ -1,15 +1,20 @@
 ---
-id: "circular-1286"
+id: "bcb:circular:1286"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1286"
 titulo: "Circular Nº 1.286"
-data_publicacao: "1988-01-29"
+data: "1988-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "OTN - DIVULGACAO DO VALOR DO COFICIENTE PARA ATUALIZACAO DA OBRIGACAO DO TESOURO NACIONAL, CONFORME ESTABELECIDO NO ITEM V DA RESOLUCAO 1338, DE 15/06/87, NO M»S DE FEVEREIRO DE 1988."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1286"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-01-29"
 ementa: "OTN - DIVULGACAO DO VALOR DO COFICIENTE PARA ATUALIZACAO DA OBRIGACAO DO TESOURO NACIONAL, CONFORME ESTABELECIDO NO ITEM V DA RESOLUCAO 1338, DE 15/06/87, NO M»S DE FEVEREIRO DE 1988."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1286"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.286
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19894"
+id: "bcb:comunicado:19894"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19894"
 titulo: "COMUNICADO N. 019894"
-data_publicacao: "2010-07-07"
+data: "2010-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Fator S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19894"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-07-07"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Fator S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19894"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019894
 

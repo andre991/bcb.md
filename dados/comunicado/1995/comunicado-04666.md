@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4666"
+id: "bcb:comunicado:4666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4666"
 titulo: "COMUNICADO N. 004666"
-data_publicacao: "1995-07-05"
+data: "1995-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DA REMESSA AO BANCO CENTRAL DE INFORMACOES SOBRE DEPOSITOS A PRAZO DE REAPLICACAO AUTOMATICA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-05"
 ementa: "ESCLARECE ACERCA DA REMESSA AO BANCO CENTRAL DE INFORMACOES SOBRE DEPOSITOS A PRAZO DE REAPLICACAO AUTOMATICA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004666
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2521"
+id: "bcb:resolucao:2521"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2521"
 titulo: "Resolução Nº 2.521"
-data_publicacao: "1998-07-08"
+data: "1998-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras e limites para o contingenciamento do crédito ao setor público, mediante nova redação ao art. 4º e acréscimo de art. 8º à Resolução nº 2.461, de 26.12.97."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2521"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-08"
 ementa: "Redefine regras e limites para o contingenciamento do crédito ao setor público, mediante nova redação ao art. 4º e acréscimo de art. 8º à Resolução nº 2.461, de 26.12.97."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2521"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.521
 

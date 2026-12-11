@@ -1,15 +1,20 @@
 ---
-id: "circular-1710"
+id: "bcb:circular:1710"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1710"
 titulo: "Circular Nº 1.710"
-data_publicacao: "1990-05-03"
+data: "1990-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - CONVERSAO DE RECURSOS EM CRUZADOS NOVOS, EXISTENTES EM 15/03/90, EM NOME DE COOPERATIVAS DE MOTORISTAS AUTONOMOS DE TRANSPORTES DE PASSAGEIROS POR TARIFAS PREESTABELECIDAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1710"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-03"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - CONVERSAO DE RECURSOS EM CRUZADOS NOVOS, EXISTENTES EM 15/03/90, EM NOME DE COOPERATIVAS DE MOTORISTAS AUTONOMOS DE TRANSPORTES DE PASSAGEIROS POR TARIFAS PREESTABELECIDAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1710"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.710
 

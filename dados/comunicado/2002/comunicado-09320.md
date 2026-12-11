@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9320"
+id: "bcb:comunicado:9320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9320"
 titulo: "COMUNICADO N. 009320"
-data_publicacao: "2002-03-14"
+data: "2002-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as instituicoes financeiras e bolsas de valores a incidencia da indisponibilidade sobre os bens de ex- administrador do Consocio Nacional Liderauto Ltda. - Em liquidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-14"
 ementa: "Comunica as instituicoes financeiras e bolsas de valores a incidencia da indisponibilidade sobre os bens de ex- administrador do Consocio Nacional Liderauto Ltda. - Em liquidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009320
 

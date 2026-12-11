@@ -1,15 +1,20 @@
 ---
-id: "circular-2075"
+id: "bcb:circular:2075"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2075"
 titulo: "Circular Nº 2.075"
-data_publicacao: "1991-11-07"
+data: "1991-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "DISPOE SOBRE A POSSIBILIDADE DE AS INSTITUICOES FINANCEIRAS INICIAREM O ATENDIMENTO AO PUBLICO ANTES DO INICIO DO HORARIO BANCARIO DA PRACA, PARA O FIM EXCLUSIVO DE EFETUAR PAGAMENTOS DE BENEFICIOS LIGADOS AO INSS, AO FGTS E AO PIS/PASEP."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2075"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-07"
 ementa: "DISPOE SOBRE A POSSIBILIDADE DE AS INSTITUICOES FINANCEIRAS INICIAREM O ATENDIMENTO AO PUBLICO ANTES DO INICIO DO HORARIO BANCARIO DA PRACA, PARA O FIM EXCLUSIVO DE EFETUAR PAGAMENTOS DE BENEFICIOS LIGADOS AO INSS, AO FGTS E AO PIS/PASEP."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2075"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.075
 

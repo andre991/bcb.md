@@ -1,15 +1,20 @@
 ---
-id: "circular-2915"
+id: "bcb:circular:2915"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2915"
 titulo: "Circular Nº 2.915"
-data_publicacao: "1999-08-05"
+data: "1999-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relativos à autorização e ao funcionamento de sociedades de crédito ao microempreendedor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2915"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-05"
 ementa: "Estabelece procedimentos relativos à autorização e ao funcionamento de sociedades de crédito ao microempreendedor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2915"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.915
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-260"
+id: "bcb:ato-do-presidente:260"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "260"
 titulo: "ATO-PRESI N. 000260"
-data_publicacao: "1995-04-19"
+data: "1995-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. PAULO GARCIA DE ANDRADE do Conselho Diretor do BANCO DO ESTADO DE SAO PAULO S.A., ora sob regime de administracao especial temporaria;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=260"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-19"
 ementa: "I - dispensar o Sr. PAULO GARCIA DE ANDRADE do Conselho Diretor do BANCO DO ESTADO DE SAO PAULO S.A., ora sob regime de administracao especial temporaria;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=260"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000260
 

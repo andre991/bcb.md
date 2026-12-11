@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2209"
+id: "bcb:carta-circular:2209"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2209"
 titulo: "Carta Circular Nº 2.209"
-data_publicacao: "1991-08-26"
+data: "1991-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "DEFINE \"MARGEM DISPONIVEL\" PARA EFEITO DO DISPOSTO NA CIRCULAR 2017, DE 15/08/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2209"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-26"
 ementa: "DEFINE \"MARGEM DISPONIVEL\" PARA EFEITO DO DISPOSTO NA CIRCULAR 2017, DE 15/08/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2209"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.209
 

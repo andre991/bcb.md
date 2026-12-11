@@ -1,15 +1,20 @@
 ---
-id: "circular-1708"
+id: "bcb:circular:1708"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1708"
 titulo: "Circular Nº 1.708"
-data_publicacao: "1990-05-03"
+data: "1990-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGA O INÍCIO DA VIGÊNCIA DO REGULAMENTO DO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA SELIC, APROVADO PELA CIRCULAR Nº 1.594, DE 9.3.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1708"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-03"
 ementa: "PRORROGA O INÍCIO DA VIGÊNCIA DO REGULAMENTO DO SISTEMA ESPECIAL DE LIQUIDAÇÃO E DE CUSTÓDIA SELIC, APROVADO PELA CIRCULAR Nº 1.594, DE 9.3.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1708"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.708
 

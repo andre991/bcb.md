@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-992"
+id: "bcb:ato-do-presidente:992"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "992"
 titulo: "ATO-PRESI N. 000992"
-data_publicacao: "2002-10-24"
+data: "2002-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 920 de 28.03.2001, publicado no Diário Oficial da União de 29.03.2001, a MAPPIN ADMINISTRADORA DE CONSÓRCIO S/C LTDA. (CNPJ 59.584.888/0001-08), com sede em Barueri (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=992"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-24"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 920 de 28.03.2001, publicado no Diário Oficial da União de 29.03.2001, a MAPPIN ADMINISTRADORA DE CONSÓRCIO S/C LTDA. (CNPJ 59.584.888/0001-08), com sede em Barueri (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=992"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000992
 

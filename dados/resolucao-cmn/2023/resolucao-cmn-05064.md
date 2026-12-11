@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5064"
+id: "bcb:resolucao-cmn:5064"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5064"
 titulo: "Resolução CMN N° 5.064"
-data_publicacao: "2023-03-30"
+data: "2023-03-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.056, de 15 de dezembro de 2022, que dispõe sobre o encargo financeiro de que trata o art. 7º da Lei nº 14.286, de 29 de dezembro de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5064"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-03-30"
 ementa: "Altera a Resolução CMN nº 5.056, de 15 de dezembro de 2022, que dispõe sobre o encargo financeiro de que trata o art. 7º da Lei nº 14.286, de 29 de dezembro de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5064"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.064
 

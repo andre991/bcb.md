@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-533"
+id: "bcb:instrucao-normativa-bcb:533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "533"
 titulo: "Instrução Normativa BCB N° 533"
-data_publicacao: "2024-10-31"
+data: "2024-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a versão 2.7.0 do Manual de Padrões para Iniciação do Pix, que compõe o Regulamento do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-10-31"
 ementa: "Divulga a versão 2.7.0 do Manual de Padrões para Iniciação do Pix, que compõe o Regulamento do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 533
 

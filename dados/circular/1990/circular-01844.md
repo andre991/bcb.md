@@ -1,15 +1,20 @@
 ---
-id: "circular-1844"
+id: "bcb:circular:1844"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1844"
 titulo: "Circular Nº 1.844"
-data_publicacao: "1990-11-14"
+data: "1990-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Torna obrigatória a pré-marcação, pelo banco sacado, dos campos 1, 2 e 3 do formulário de cheque especificado no documento 1 do MNI 16-8 - Resolução 885, de 22/12/83."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1844"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-14"
 ementa: "Torna obrigatória a pré-marcação, pelo banco sacado, dos campos 1, 2 e 3 do formulário de cheque especificado no documento 1 do MNI 16-8 - Resolução 885, de 22/12/83."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1844"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.844
 

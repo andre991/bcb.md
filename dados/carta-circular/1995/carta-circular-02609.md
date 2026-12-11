@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2609"
+id: "bcb:carta-circular:2609"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2609"
 titulo: "Carta Circular Nº 2.609"
-data_publicacao: "1995-12-28"
+data: "1995-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a aplicacao de multas decorrentes do registro de dados no Sistema de Registro de Operacoes de Credito com o Setor Publico - CADIP"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2609"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-28"
 ementa: "Regulamenta a aplicacao de multas decorrentes do registro de dados no Sistema de Registro de Operacoes de Credito com o Setor Publico - CADIP"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2609"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.609
 

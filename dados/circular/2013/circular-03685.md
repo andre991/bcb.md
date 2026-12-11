@@ -1,15 +1,20 @@
 ---
-id: "circular-3685"
+id: "bcb:circular:3685"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3685"
 titulo: "Circular Nº 3.685"
-data_publicacao: "2013-11-20"
+data: "2013-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para avaliação da relação entre o investimento inicial em Certificado de Operações Estruturadas (COE) e os seus resultados potenciais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3685"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-20"
 ementa: "Estabelece critérios para avaliação da relação entre o investimento inicial em Certificado de Operações Estruturadas (COE) e os seus resultados potenciais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3685"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.685
 

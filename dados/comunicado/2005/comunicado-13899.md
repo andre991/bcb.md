@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13899"
+id: "bcb:comunicado:13899"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13899"
 titulo: "COMUNICADO N. 013899"
-data_publicacao: "2005-11-28"
+data: "2005-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito Mútuo dos Micro e Pequenos Empresários e Microempreendedores de Santo André - Sicoob Crediacisa"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13899"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-11-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito Mútuo dos Micro e Pequenos Empresários e Microempreendedores de Santo André - Sicoob Crediacisa"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13899"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013899
 

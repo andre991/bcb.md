@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6264"
+id: "bcb:comunicado:6264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6264"
 titulo: "COMUNICADO N. 006264"
-data_publicacao: "1998-07-13"
+data: "1998-07-13"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a redefinicao das areas de jurisdicao das Delegacias Regio- nais."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-07-13"
 ementa: "Comunica a redefinicao das areas de jurisdicao das Delegacias Regio- nais."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006264
 

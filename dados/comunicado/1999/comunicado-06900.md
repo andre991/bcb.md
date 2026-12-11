@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6900"
+id: "bcb:comunicado:6900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6900"
 titulo: "COMUNICADO N. 006900"
-data_publicacao: "1999-08-16"
+data: "1999-08-16"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de Liquidante, por motivo de afastamento temporario do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-16"
 ementa: "Designa substituto de Liquidante, por motivo de afastamento temporario do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006900
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13777"
+id: "bcb:comunicado:13777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13777"
 titulo: "COMUNICADO N. 013777"
-data_publicacao: "2005-10-11"
+data: "2005-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Société Générale Leasing S.A. Arrendamento Mercantil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-10-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Société Générale Leasing S.A. Arrendamento Mercantil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013777
 

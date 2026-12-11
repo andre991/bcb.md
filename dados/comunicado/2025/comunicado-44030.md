@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44030"
+id: "bcb:comunicado:44030"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44030"
 titulo: "Comunicado N° 44.030"
-data_publicacao: "2025-10-14"
+data: "2025-10-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44030"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-14"
 ementa: "Divulga condições para a realização de operações compromissadas com instituições financeiras participantes do módulo Oferta Pública (Ofpub)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44030"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.030
 

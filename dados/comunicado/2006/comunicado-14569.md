@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14569"
+id: "bcb:comunicado:14569"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14569"
 titulo: "COMUNICADO N. 014569"
-data_publicacao: "2006-06-05"
+data: "2006-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Paraopeba Ltda. - Sicoob Crediparaopeba, em transfor- mação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14569"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-05"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Paraopeba Ltda. - Sicoob Crediparaopeba, em transfor- mação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14569"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014569
 

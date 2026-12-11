@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35689"
+id: "bcb:comunicado:35689"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35689"
 titulo: "Comunicado N° 35.689"
-data_publicacao: "2020-05-19"
+data: "2020-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35689"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-05-19"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35689"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.689
 

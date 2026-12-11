@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1629"
+id: "bcb:resolucao:1629"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1629"
 titulo: "Resolução Nº 1.629"
-data_publicacao: "1989-08-24"
+data: "1989-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PROAGRO. ENQUADRAMENTO DE OPERACAO FORMALIZADA APOS A CONCESSAO DO PRIMEIRO CREDITO (MCR 7-2-4). PROPOE O ENQUADRAMENTO DE CREDITO COMPLEMENTAR, AINDA QUE FORMALIZADO EM CEDULA DISTINTA, DESDE QUE NA MESMA DATA DO CREDITO PRINCIPAL E COM A MESMA INSTITUICAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1629"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-24"
 ementa: "CREDITO RURAL - PROAGRO. ENQUADRAMENTO DE OPERACAO FORMALIZADA APOS A CONCESSAO DO PRIMEIRO CREDITO (MCR 7-2-4). PROPOE O ENQUADRAMENTO DE CREDITO COMPLEMENTAR, AINDA QUE FORMALIZADO EM CEDULA DISTINTA, DESDE QUE NA MESMA DATA DO CREDITO PRINCIPAL E COM A MESMA INSTITUICAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1629"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.629
 

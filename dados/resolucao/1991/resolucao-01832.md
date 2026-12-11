@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1832"
+id: "bcb:resolucao:1832"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1832"
 titulo: "Resolução Nº 1.832"
-data_publicacao: "1991-05-31"
+data: "1991-05-31"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA REGULAMENTO QUE DISCIPLINA A CONSTITUIÇÃO E A ADMINISTRAÇÃO DE CARTEIRA DE VALORES MOBILIÁRIOS MANTIDA NO PAÍS POR INVESTIDORES INSTITUCIONAIS CONSTITUÍDOS NO EXTERIOR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1832"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-31"
 ementa: "DIVULGA REGULAMENTO QUE DISCIPLINA A CONSTITUIÇÃO E A ADMINISTRAÇÃO DE CARTEIRA DE VALORES MOBILIÁRIOS MANTIDA NO PAÍS POR INVESTIDORES INSTITUCIONAIS CONSTITUÍDOS NO EXTERIOR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1832"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.832
 

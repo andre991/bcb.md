@@ -1,15 +1,20 @@
 ---
-id: "circular-2288"
+id: "bcb:circular:2288"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2288"
 titulo: "Circular Nº 2.288"
-data_publicacao: "1993-03-11"
+data: "1993-03-11"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A EXIGIBILIDADE DE RECOLHIMENTO COMPULSÓRIO COM BASE NOS RECURSOS CONSTITUTIVOS DE DEPÓSITOS ESPECIAIS REMUNERADOS DE QUE TRATA A CIRCULAR Nº 2.269, DE 20.01.93, DAS INSTITUIÇÕES FINANCEIRAS DETENTORAS DE CARTEIRA DE CRÉDITO IMOBILIÁRIO E QUE APRESENTARAM INSUFICIÊNCIA NO RECOLHIMENTO DE CRUZADOS NOVOS NO PERÍODO DE AGOSTO DE 1.991 A AGOSTO DE 1.992."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2288"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-03-11"
 ementa: "DISPÕE SOBRE A EXIGIBILIDADE DE RECOLHIMENTO COMPULSÓRIO COM BASE NOS RECURSOS CONSTITUTIVOS DE DEPÓSITOS ESPECIAIS REMUNERADOS DE QUE TRATA A CIRCULAR Nº 2.269, DE 20.01.93, DAS INSTITUIÇÕES FINANCEIRAS DETENTORAS DE CARTEIRA DE CRÉDITO IMOBILIÁRIO E QUE APRESENTARAM INSUFICIÊNCIA NO RECOLHIMENTO DE CRUZADOS NOVOS NO PERÍODO DE AGOSTO DE 1.991 A AGOSTO DE 1.992."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2288"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.288
 

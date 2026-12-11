@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3637"
+id: "bcb:carta-circular:3637"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3637"
 titulo: "Carta Circular Nº 3.637"
-data_publicacao: "2014-03-17"
+data: "2014-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para remessa das informações relativas às contas simplificadas, de que trata a Circular nº 3.665, de 21 de agosto de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3637"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-17"
 ementa: "Divulga procedimentos para remessa das informações relativas às contas simplificadas, de que trata a Circular nº 3.665, de 21 de agosto de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3637"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.637
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2656"
+id: "bcb:comunicado:2656"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2656"
 titulo: "COMUNICADO N. 002656"
-data_publicacao: "1991-12-30"
+data: "1991-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 02, 03 E 06 DE JANEIRO DE 1992."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2656"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-12-30"
 ementa: "FIXA A TRD PARA OS DIAS 02, 03 E 06 DE JANEIRO DE 1992."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2656"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002656
 

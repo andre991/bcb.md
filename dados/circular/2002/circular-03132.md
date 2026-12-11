@@ -1,15 +1,20 @@
 ---
-id: "circular-3132"
+id: "bcb:circular:3132"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3132"
 titulo: "Circular Nº 3.132"
-data_publicacao: "2002-07-05"
+data: "2002-07-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre operações conduzidas pelo Departamento de Operações do Mercado Aberto (Demab)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3132"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-07-05"
 ementa: "Dispõe sobre operações conduzidas pelo Departamento de Operações do Mercado Aberto (Demab)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3132"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.132
 

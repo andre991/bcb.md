@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12158"
+id: "bcb:comunicado:12158"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12158"
 titulo: "COMUNICADO N. 012158"
-data_publicacao: "2004-05-14"
+data: "2004-05-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na CIT Brasil Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12158"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-05-14"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na CIT Brasil Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12158"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012158
 

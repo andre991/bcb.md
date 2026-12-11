@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3973"
+id: "bcb:resolucao:3973"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3973"
 titulo: "Resolução Nº 3.973"
-data_publicacao: "2011-05-26"
+data: "2011-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos aplicáveis à contabilização e divulgação de eventos subsequentes ao período a que se referem as demonstrações contábeis."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3973"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-26"
 ementa: "Dispõe sobre procedimentos aplicáveis à contabilização e divulgação de eventos subsequentes ao período a que se referem as demonstrações contábeis."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3973"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.973
 

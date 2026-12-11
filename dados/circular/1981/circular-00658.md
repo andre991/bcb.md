@@ -1,15 +1,20 @@
 ---
-id: "circular-658"
+id: "bcb:circular:658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "658"
 titulo: "Circular Nº 658"
-data_publicacao: "1981-12-02"
+data: "1981-12-02"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas em aditamento a Circular nº 653/1981, que institui linha especial de crédito para obras de infraestrutura em propriedades rurais atingidas pela seca na região nordeste."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-12-02"
 ementa: "Baixa normas em aditamento a Circular nº 653/1981, que institui linha especial de crédito para obras de infraestrutura em propriedades rurais atingidas pela seca na região nordeste."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 658
 

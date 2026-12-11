@@ -1,15 +1,20 @@
 ---
-id: "circular-2803"
+id: "bcb:circular:2803"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2803"
 titulo: "Circular Nº 2.803"
-data_publicacao: "1998-02-04"
+data: "1998-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos complementares com vistas à adequação dos sistemas eletrônicos de informação ao processamento de datas posteriores ao ano de 1999."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2803"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-04"
 ementa: "Estabelece procedimentos complementares com vistas à adequação dos sistemas eletrônicos de informação ao processamento de datas posteriores ao ano de 1999."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2803"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.803
 

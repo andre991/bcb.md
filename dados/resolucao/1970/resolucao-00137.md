@@ -1,15 +1,20 @@
 ---
-id: "resolucao-137"
+id: "bcb:resolucao:137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "137"
 titulo: "Resolução Nº 137"
-data_publicacao: "1970-02-18"
+data: "1970-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "REMUNERACAO DAS SOCIEDADES DISTRIBUIDORAS - REDUCAO DE 3% PARA 2%, DO LIMITE MAXIMO PARA A TAXA DE COLOCACAO A QUE SE REFERE A RESOLUCAO 95, DE 19/07/68 (TAXA DE CORRETAGEM)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-02-18"
 ementa: "REMUNERACAO DAS SOCIEDADES DISTRIBUIDORAS - REDUCAO DE 3% PARA 2%, DO LIMITE MAXIMO PARA A TAXA DE COLOCACAO A QUE SE REFERE A RESOLUCAO 95, DE 19/07/68 (TAXA DE CORRETAGEM)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 137
 

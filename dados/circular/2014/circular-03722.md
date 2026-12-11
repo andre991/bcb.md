@@ -1,15 +1,20 @@
 ---
-id: "circular-3722"
+id: "bcb:circular:3722"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3722"
 titulo: "Circular Nº 3.722"
-data_publicacao: "2014-10-07"
+data: "2014-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.693, de 20 de dezembro de 2013, que estabelece procedimentos para contabilização da remuneração de correspondentes no País."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3722"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-07"
 ementa: "Altera a Circular nº 3.693, de 20 de dezembro de 2013, que estabelece procedimentos para contabilização da remuneração de correspondentes no País."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3722"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.722
 

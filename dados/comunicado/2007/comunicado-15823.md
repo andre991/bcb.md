@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15823"
+id: "bcb:comunicado:15823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15823"
 titulo: "COMUNICADO N. 015823"
-data_publicacao: "2007-06-27"
+data: "2007-06-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região Metropolitana de Curitiba - SICREDI COPERCREDI PR"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-06-27"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão da Região Metropolitana de Curitiba - SICREDI COPERCREDI PR"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015823
 

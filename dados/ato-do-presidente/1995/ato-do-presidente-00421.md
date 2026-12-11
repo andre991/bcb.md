@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-421"
+id: "bcb:ato-do-presidente:421"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "421"
 titulo: "ATO-PRESI N. 000421"
-data_publicacao: "1995-12-05"
+data: "1995-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO GNPP S.A. (CGC n. 42.159.129/0001-97), com sede no Rio de Ja- neiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=421"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-12-05"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO GNPP S.A. (CGC n. 42.159.129/0001-97), com sede no Rio de Ja- neiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=421"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000421
 

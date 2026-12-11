@@ -1,15 +1,20 @@
 ---
-id: "resolucao-566"
+id: "bcb:resolucao:566"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "566"
 titulo: "Resolução Nº 566"
-data_publicacao: "1979-09-20"
+data: "1979-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "DEPOSITOS PRAZO FIXO - REDUCAO DO PRAZO DE RECEBIMENTO DE DEPOSITOS A PRAZO, COM OU SEM EMISSAO DE CERTIFICADO, PELOS BANCOS COMERCIAIS, BANCO DE INVESTIMENTO E BANCOS DE DESENVOLVIMENTO. REVOGACAO DA RESOLUCAO 530, DE 18/04/79."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=566"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-20"
 ementa: "DEPOSITOS PRAZO FIXO - REDUCAO DO PRAZO DE RECEBIMENTO DE DEPOSITOS A PRAZO, COM OU SEM EMISSAO DE CERTIFICADO, PELOS BANCOS COMERCIAIS, BANCO DE INVESTIMENTO E BANCOS DE DESENVOLVIMENTO. REVOGACAO DA RESOLUCAO 530, DE 18/04/79."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=566"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 566
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-371"
+id: "bcb:circular:371"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "371"
 titulo: "Circular Nº 371"
-data_publicacao: "1978-04-05"
+data: "1978-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "DISPENSA DE RECOLHIMENTO RESTITUIVEL PARA IMPORTACAO DE BENS DESTINADOS A PROJETOS PRIORITARIOS DE EMPRESAS DE ENERGIA ELETRICA - INCLUI DNAEE - DEPARTAMENTO NACIONAL DE AGUAS E ENERGIA ELETRICA E ORGAOS HABILITADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=371"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-04-05"
 ementa: "DISPENSA DE RECOLHIMENTO RESTITUIVEL PARA IMPORTACAO DE BENS DESTINADOS A PROJETOS PRIORITARIOS DE EMPRESAS DE ENERGIA ELETRICA - INCLUI DNAEE - DEPARTAMENTO NACIONAL DE AGUAS E ENERGIA ELETRICA E ORGAOS HABILITADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=371"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 371
 

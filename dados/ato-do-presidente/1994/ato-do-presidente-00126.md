@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-126"
+id: "bcb:ato-do-presidente:126"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "126"
 titulo: "ATO-PRESI N. 000126"
-data_publicacao: "1994-11-18"
+data: "1994-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do BANCO SELLER S.A. (CGC n. 57.774.325/0001-49), com sede em Sao Paulo-SP;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=126"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-18"
 ementa: "I - decretar a liquidacao extrajudicial do BANCO SELLER S.A. (CGC n. 57.774.325/0001-49), com sede em Sao Paulo-SP;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=126"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000126
 

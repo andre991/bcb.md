@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18426"
+id: "bcb:comunicado:18426"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18426"
 titulo: "COMUNICADO N. 018426"
-data_publicacao: "2009-05-07"
+data: "2009-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Daycoval S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18426"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-07"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Daycoval S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18426"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018426
 

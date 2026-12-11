@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1190"
+id: "bcb:ato-do-presidente:1190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1190"
 titulo: "ATO-PRESI N. 001190"
-data_publicacao: "2011-06-01"
+data: "2011-06-01"
 orgao: "Banco Central do Brasil"
+resumo: "Art. 1º Fica cessada a liquidação extrajudicial a que o Banco BMD S.A. (CNPJ 60.892.304/0001-32) com sede na cidade de São Paulo (SP), foi submetido pelo Ato PRESI nº 804, de 15 de maio de 1998, publicado no Diário Oficial da União, de 18 de maio de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-01"
 ementa: "Art. 1º Fica cessada a liquidação extrajudicial a que o Banco BMD S.A. (CNPJ 60.892.304/0001-32) com sede na cidade de São Paulo (SP), foi submetido pelo Ato PRESI nº 804, de 15 de maio de 1998, publicado no Diário Oficial da União, de 18 de maio de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001190
 

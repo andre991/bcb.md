@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32053"
+id: "bcb:comunicado:32053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32053"
 titulo: "Comunicado N° 32.053"
-data_publicacao: "2018-05-18"
+data: "2018-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica ampliação de datas-bases a serem consultadas ou retificadas pelas instituições com acesso ao Sistema de Informações de Créditos (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-18"
 ementa: "Comunica ampliação de datas-bases a serem consultadas ou retificadas pelas instituições com acesso ao Sistema de Informações de Créditos (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.053
 

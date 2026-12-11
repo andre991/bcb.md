@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17208"
+id: "bcb:comunicado:17208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17208"
 titulo: "COMUNICADO N. 017208"
-data_publicacao: "2008-08-05"
+data: "2008-08-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no BRB - Banco de Brasília S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-08-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no BRB - Banco de Brasília S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017208
 

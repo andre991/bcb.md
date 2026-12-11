@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34715"
+id: "bcb:comunicado:34715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34715"
 titulo: "Comunicado N° 34.715"
-data_publicacao: "2019-11-20"
+data: "2019-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a atualização de certificados digitais do Banco Central do Brasil para uso exclusivo nas mensagerias dos domínios MES e SPB, no ambiente de homologação, na Rede do Sistema Financeiro Nacional (RSFN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-20"
 ementa: "Comunica a atualização de certificados digitais do Banco Central do Brasil para uso exclusivo nas mensagerias dos domínios MES e SPB, no ambiente de homologação, na Rede do Sistema Financeiro Nacional (RSFN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.715
 

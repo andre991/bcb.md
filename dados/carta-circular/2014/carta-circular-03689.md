@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3689"
+id: "bcb:carta-circular:3689"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3689"
 titulo: "Carta Circular Nº 3.689"
-data_publicacao: "2014-12-31"
+data: "2014-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a tabela “Origem do Documento” do Anexo 1 da Carta Circular nº 3.627, de 27 de dezembro de 2013, que dispõe sobre os procedimentos para a remessa das informações diárias referentes ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial e à apuração das respectivas parcelas no cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e de Capital Adicional, de que tratam as Resoluções ns. 3.488, de 29 de agosto de 2007, e 4.193, de 1º de março de 2013, e a Circular nº 3.399, de 23 de julho de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3689"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-31"
 ementa: "Altera a tabela “Origem do Documento” do Anexo 1 da Carta Circular nº 3.627, de 27 de dezembro de 2013, que dispõe sobre os procedimentos para a remessa das informações diárias referentes ao total de exposição em ouro, em moeda estrangeira e em operações sujeitas à variação cambial e à apuração das respectivas parcelas no cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I e de Capital Principal e de Capital Adicional, de que tratam as Resoluções ns. 3.488, de 29 de agosto de 2007, e 4.193, de 1º de março de 2013, e a Circular nº 3.399, de 23 de julho de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3689"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.689
 

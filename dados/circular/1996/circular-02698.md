@@ -1,15 +1,20 @@
 ---
-id: "circular-2698"
+id: "bcb:circular:2698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2698"
 titulo: "Circular Nº 2.698"
-data_publicacao: "1996-06-20"
+data: "1996-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Cria a Taxa Básica do Banco Central (TBC) e o Comitê de Política Monetária (COPOM)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-20"
 ementa: "Cria a Taxa Básica do Banco Central (TBC) e o Comitê de Política Monetária (COPOM)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.698
 

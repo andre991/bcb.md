@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-290"
+id: "bcb:instrucao-normativa-bcb:290"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "290"
 titulo: "Instrução Normativa BCB N° 290"
-data_publicacao: "2022-07-29"
+data: "2022-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos necessários para os testes formais de homologação no Diretório de Identificadores de Contas Transacionais (DICT), para a validação de QR Codes, para a validação da prestação de serviço de iniciação de transação de pagamento e para os testes de homologação para publicação de informações relativas ao serviço de saque, no âmbito do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=290"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-07-29"
 ementa: "Estabelece os procedimentos necessários para os testes formais de homologação no Diretório de Identificadores de Contas Transacionais (DICT), para a validação de QR Codes, para a validação da prestação de serviço de iniciação de transação de pagamento e para os testes de homologação para publicação de informações relativas ao serviço de saque, no âmbito do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=290"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 290
 

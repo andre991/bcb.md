@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1543"
+id: "bcb:resolucao:1543"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1543"
 titulo: "Resolução Nº 1.543"
-data_publicacao: "1988-12-22"
+data: "1988-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "TRIGO NACIONAL - REAJUSTE DO PRECO DE AQUISICAO PELO GOVERNO. PROPOE, EM CARATER DE ABSOLUTA EXCEPCIONALIDADE E APENAS PARA O MES DE DEZEMBRO DO CORRENTE ANO, O REAJUSTE DO PRECO DO TRIGO NACIONAL, DE QUE TRATA A RESOLUCAO 1508, DE 08/08/88, COM BASE NA VARIACAO DAS (OTN FISCAL), COM O QUE SE ESTARIA ANULANDO, EM FAVOR DOS TRITICULTORES, PELO MENOS O IMPACTO DO REAJUSTE DOS DEBITOS DE CUSTEIO POR ELES CONTRAIDOS JUNTO A REDE BANCARIA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1543"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-22"
 ementa: "TRIGO NACIONAL - REAJUSTE DO PRECO DE AQUISICAO PELO GOVERNO. PROPOE, EM CARATER DE ABSOLUTA EXCEPCIONALIDADE E APENAS PARA O MES DE DEZEMBRO DO CORRENTE ANO, O REAJUSTE DO PRECO DO TRIGO NACIONAL, DE QUE TRATA A RESOLUCAO 1508, DE 08/08/88, COM BASE NA VARIACAO DAS (OTN FISCAL), COM O QUE SE ESTARIA ANULANDO, EM FAVOR DOS TRITICULTORES, PELO MENOS O IMPACTO DO REAJUSTE DOS DEBITOS DE CUSTEIO POR ELES CONTRAIDOS JUNTO A REDE BANCARIA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1543"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.543
 

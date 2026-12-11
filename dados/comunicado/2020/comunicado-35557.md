@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35557"
+id: "bcb:comunicado:35557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35557"
 titulo: "Comunicado N° 35.557"
-data_publicacao: "2020-04-23"
+data: "2020-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Tentos S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Tentos S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.557
 

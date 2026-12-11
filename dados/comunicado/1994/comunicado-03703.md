@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3703"
+id: "bcb:comunicado:3703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3703"
 titulo: "COMUNICADO N. 003703"
-data_publicacao: "1994-01-27"
+data: "1994-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a prestacao de informa- coes, relativas aos dias 10 e 11.02.94, que servem de base para calculo dos de- positos compulsorios, junto ao Banco Central, incidentes sobre os recursos dos Fundos de Aplicacao Financeira - FAF."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-27"
 ementa: "Esclarece sobre a prestacao de informa- coes, relativas aos dias 10 e 11.02.94, que servem de base para calculo dos de- positos compulsorios, junto ao Banco Central, incidentes sobre os recursos dos Fundos de Aplicacao Financeira - FAF."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003703
 

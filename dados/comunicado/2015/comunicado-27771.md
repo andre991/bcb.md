@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27771"
+id: "bcb:comunicado:27771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27771"
 titulo: "Comunicado Nº 27.771"
-data_publicacao: "2015-04-30"
+data: "2015-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a publicação de nova versão do Catálogo de Serviços do SFN e as alterações no Dicionário de Domínios e na Relação de Códigos de Erros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-30"
 ementa: "Comunica a publicação de nova versão do Catálogo de Serviços do SFN e as alterações no Dicionário de Domínios e na Relação de Códigos de Erros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.771
 

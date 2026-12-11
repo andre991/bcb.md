@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3665"
+id: "bcb:carta-circular:3665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3665"
 titulo: "Carta Circular Nº 3.665"
-data_publicacao: "2014-07-23"
+data: "2014-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para o registro de operações de crédito contratadas ao amparo dos arts. 9º-R, inciso II e 9º-Y, inciso III, da Resolução nº 2.827, de 30 de março de 2001, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-07-23"
 ementa: "Divulga instruções para o registro de operações de crédito contratadas ao amparo dos arts. 9º-R, inciso II e 9º-Y, inciso III, da Resolução nº 2.827, de 30 de março de 2001, no Sistema de Registro de Operações de Crédito com o Setor Público (Cadip)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.665
 

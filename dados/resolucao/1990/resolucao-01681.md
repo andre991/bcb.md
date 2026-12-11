@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1681"
+id: "bcb:resolucao:1681"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1681"
 titulo: "Resolução Nº 1.681"
-data_publicacao: "1990-01-31"
+data: "1990-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O REGULAMENTO ANEXO À RESOLUÇÃO Nº 980, DE 13.12.84, PERMITINDO ÀS SOCIEDADES DE ARRENDAMENTO MERCANTIL APLICAR SUAS DISPONIBILIDADES EM OURO E LETRAS HIPOTECÁRIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1681"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-31"
 ementa: "ALTERA O REGULAMENTO ANEXO À RESOLUÇÃO Nº 980, DE 13.12.84, PERMITINDO ÀS SOCIEDADES DE ARRENDAMENTO MERCANTIL APLICAR SUAS DISPONIBILIDADES EM OURO E LETRAS HIPOTECÁRIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1681"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.681
 

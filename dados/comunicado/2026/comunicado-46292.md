@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46292"
+id: "bcb:comunicado:46292"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46292"
 titulo: "Comunicado N° 46.292"
-data_publicacao: "2026-11-13"
+data: "2026-11-13"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para conclusão de inquérito"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46292"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-11-13"
 ementa: "Prorroga o prazo para conclusão de inquérito"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46292"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.292
 

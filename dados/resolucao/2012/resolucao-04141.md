@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4141"
+id: "bcb:resolucao:4141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4141"
 titulo: "Resolução Nº 4.141"
-data_publicacao: "2012-09-27"
+data: "2012-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece as condições para contratação dos financiamentos passíveis de subvenção econômica de que tratam as Leis ns. 12.096, de 24 de novembro de 2009, e 12.409, de 25 de maio de 2011, e revoga a Resolução nº 3.759, de 9 de julho de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-27"
 ementa: "Estabelece as condições para contratação dos financiamentos passíveis de subvenção econômica de que tratam as Leis ns. 12.096, de 24 de novembro de 2009, e 12.409, de 25 de maio de 2011, e revoga a Resolução nº 3.759, de 9 de julho de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.141
 

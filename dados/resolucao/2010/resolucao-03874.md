@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3874"
+id: "bcb:resolucao:3874"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3874"
 titulo: "Resolução Nº 3.874"
-data_publicacao: "2010-06-22"
+data: "2010-06-22"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Programa de financiamento para estocagem de etanol combustível."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3874"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-06-22"
 ementa: "Dispõe sobre o Programa de financiamento para estocagem de etanol combustível."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3874"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.874
 

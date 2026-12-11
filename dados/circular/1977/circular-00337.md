@@ -1,15 +1,20 @@
 ---
-id: "circular-337"
+id: "bcb:circular:337"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "337"
 titulo: "Circular Nº 337"
-data_publicacao: "1977-02-16"
+data: "1977-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO RESTITUIVEL RELATIVO A GASOLINA - REGULAMENTACAO DA RESOLUCAO 414, CRIACAO DO CERTIFICADO DE RECOLHIMENTO RESTITUIVEL - CRR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=337"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-02-16"
 ementa: "RECOLHIMENTO RESTITUIVEL RELATIVO A GASOLINA - REGULAMENTACAO DA RESOLUCAO 414, CRIACAO DO CERTIFICADO DE RECOLHIMENTO RESTITUIVEL - CRR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=337"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 337
 

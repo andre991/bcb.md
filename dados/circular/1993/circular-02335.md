@@ -1,15 +1,20 @@
 ---
-id: "circular-2335"
+id: "bcb:circular:2335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2335"
 titulo: "Circular Nº 2.335"
-data_publicacao: "1993-07-14"
+data: "1993-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 INSTITUI RITO SUMÁRIO PARA APROVAÇÃO DE PROCESSOS DE AUMENTO DE CAPITAL E DE ELEIÇÃO OU NOMEAÇÃO DE ADMINISTRADORES E DE MEMBROS DE ÓRGÃOS PREVISTOS NOS ESTATUTOS OU CONTRATOS SOCIAIS DAS INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-07-14"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTAÇÃO DECRETO Nº 99.179, DE 15.03.90 INSTITUI RITO SUMÁRIO PARA APROVAÇÃO DE PROCESSOS DE AUMENTO DE CAPITAL E DE ELEIÇÃO OU NOMEAÇÃO DE ADMINISTRADORES E DE MEMBROS DE ÓRGÃOS PREVISTOS NOS ESTATUTOS OU CONTRATOS SOCIAIS DAS INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.335
 

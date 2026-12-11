@@ -1,15 +1,20 @@
 ---
-id: "circular-1415"
+id: "bcb:circular:1415"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1415"
 titulo: "Circular Nº 1.415"
-data_publicacao: "1989-01-13"
+data: "1989-01-13"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares à Resolução nº 1.524/1988, dispondo que as instituições interessadas na constituição de instituições financeiras múltiplas ficam desobrigadas de apresentar ao Banco Central do Brasil solicitação de aprovação precária, sendo esta transformada em pedido definitivo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1415"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-13"
 ementa: "Baixa normas complementares à Resolução nº 1.524/1988, dispondo que as instituições interessadas na constituição de instituições financeiras múltiplas ficam desobrigadas de apresentar ao Banco Central do Brasil solicitação de aprovação precária, sendo esta transformada em pedido definitivo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1415"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.415
 

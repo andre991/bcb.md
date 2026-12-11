@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33195"
+id: "bcb:comunicado:33195"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33195"
 titulo: "Comunicado N° 33.195"
-data_publicacao: "2019-02-22"
+data: "2019-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Calcred S.A. Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33195"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-02-22"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Calcred S.A. Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33195"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.195
 

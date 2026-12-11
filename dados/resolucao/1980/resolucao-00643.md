@@ -1,15 +1,20 @@
 ---
-id: "resolucao-643"
+id: "bcb:resolucao:643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "643"
 titulo: "Resolução Nº 643"
-data_publicacao: "1980-10-22"
+data: "1980-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "REFORMULA A LINHA ESPECIAL DE REDESCONTO AOS BANCOS COMERCIAIS AUTORIZADOS A OPERAR EM CAMBIO, DESTINADA A OFERECER SUPORTE FINANCEIRO NECESSARIO A REALIZACAO DE OPERACOES DE CREDITO COM EMPRESAS COMERCIAIS EXPORTADORAS NACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-10-22"
 ementa: "REFORMULA A LINHA ESPECIAL DE REDESCONTO AOS BANCOS COMERCIAIS AUTORIZADOS A OPERAR EM CAMBIO, DESTINADA A OFERECER SUPORTE FINANCEIRO NECESSARIO A REALIZACAO DE OPERACOES DE CREDITO COM EMPRESAS COMERCIAIS EXPORTADORAS NACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 643
 

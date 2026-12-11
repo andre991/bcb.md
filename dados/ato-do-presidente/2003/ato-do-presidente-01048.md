@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1048"
+id: "bcb:ato-do-presidente:1048"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1048"
 titulo: "ATO-PRESI N. 001048"
-data_publicacao: "2003-11-21"
+data: "2003-11-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 954, de 07.02.2002, publicado no Diário Oficial da União de 13.02.2002, a ADMINISTRADORA TRILHO OTERO LTDA. (CNPJ 88.390.166/0001-02), com sede em Pelotas (RS);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1048"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-11-21"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 954, de 07.02.2002, publicado no Diário Oficial da União de 13.02.2002, a ADMINISTRADORA TRILHO OTERO LTDA. (CNPJ 88.390.166/0001-02), com sede em Pelotas (RS);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1048"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001048
 

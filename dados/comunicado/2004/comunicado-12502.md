@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12502"
+id: "bcb:comunicado:12502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12502"
 titulo: "COMUNICADO N. 012502"
-data_publicacao: "2004-09-13"
+data: "2004-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito de Livre Admissão de Associados do Planalto Gaúcho - Sicredi Planalto"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito de Livre Admissão de Associados do Planalto Gaúcho - Sicredi Planalto"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012502
 

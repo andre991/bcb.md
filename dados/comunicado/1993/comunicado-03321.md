@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3321"
+id: "bcb:comunicado:3321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3321"
 titulo: "COMUNICADO N. 003321"
-data_publicacao: "1993-05-19"
+data: "1993-05-19"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 15, 16 E 17 DE MAIO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-19"
 ementa: "DIVULGA AS TAXAS REFERENCIAIS - TR RE- LATIVAS AOS DIAS 15, 16 E 17 DE MAIO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003321
 

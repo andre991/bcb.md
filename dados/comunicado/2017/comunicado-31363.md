@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31363"
+id: "bcb:comunicado:31363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31363"
 titulo: "Comunicado N° 31.363"
-data_publicacao: "2017-11-09"
+data: "2017-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 8 de dezembro de 2017, as autorizações para operar no mercado de câmbio detidas pela Frontur - Fronteira e Turismo Ltda., Scappini Câmbio e Turismo Ltda. - ME, Seventur Turismo e Câmbio Ltda., STTC Turismo Ltda. -EPP e Turamar Agência de Viagens Ltda. - ME perderão a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-11-09"
 ementa: "Divulga que, em 8 de dezembro de 2017, as autorizações para operar no mercado de câmbio detidas pela Frontur - Fronteira e Turismo Ltda., Scappini Câmbio e Turismo Ltda. - ME, Seventur Turismo e Câmbio Ltda., STTC Turismo Ltda. -EPP e Turamar Agência de Viagens Ltda. - ME perderão a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.363
 

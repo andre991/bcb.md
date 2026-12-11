@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15551"
+id: "bcb:comunicado:15551"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15551"
 titulo: "COMUNICADO N. 015551"
-data_publicacao: "2007-04-05"
+data: "2007-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Mútuo dos Empresários do Setor Industrial Associados do CIESP do ABCD Paulista - SICREDI CIESP ABCD"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15551"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-05"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito Mútuo dos Empresários do Setor Industrial Associados do CIESP do ABCD Paulista - SICREDI CIESP ABCD"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15551"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015551
 

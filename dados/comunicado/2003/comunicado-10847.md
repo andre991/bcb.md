@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10847"
+id: "bcb:comunicado:10847"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10847"
 titulo: "COMUNICADO N. 010847"
-data_publicacao: "2003-03-19"
+data: "2003-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de representantes de instituições financeiras ou asse- melhadas sediadas no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10847"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-03-19"
 ementa: "Divulga nomes de representantes de instituições financeiras ou asse- melhadas sediadas no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10847"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010847
 

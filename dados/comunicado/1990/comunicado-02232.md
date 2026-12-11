@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2232"
+id: "bcb:comunicado:2232"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2232"
 titulo: "COMUNICADO N. 002232"
-data_publicacao: "1990-11-20"
+data: "1990-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O EXTRAVIO DE CERTIFICADO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2232"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-20"
 ementa: "COMUNICA O EXTRAVIO DE CERTIFICADO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2232"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002232
 

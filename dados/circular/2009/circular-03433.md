@@ -1,15 +1,20 @@
 ---
-id: "circular-3433"
+id: "bcb:circular:3433"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3433"
 titulo: "Circular Nº 3.433"
-data_publicacao: "2009-02-03"
+data: "2009-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre concessão de autorização para funcionamento, transferência de controle societário, cisão, fusão, incorporação, prática de outros atos societários e exercício de cargos em órgãos estatutários ou contratuais em administradoras de consórcio, bem como sobre o cancelamento de autorização para funcionamento e para administração de grupos de consórcio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3433"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-03"
 ementa: "Dispõe sobre concessão de autorização para funcionamento, transferência de controle societário, cisão, fusão, incorporação, prática de outros atos societários e exercício de cargos em órgãos estatutários ou contratuais em administradoras de consórcio, bem como sobre o cancelamento de autorização para funcionamento e para administração de grupos de consórcio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3433"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.433
 

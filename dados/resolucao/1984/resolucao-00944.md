@@ -1,15 +1,20 @@
 ---
-id: "resolucao-944"
+id: "bcb:resolucao:944"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "944"
 titulo: "Resolução Nº 944"
-data_publicacao: "1984-08-21"
+data: "1984-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO - AUTORIZACAO PARA OPERAR EM CAMBIO, DESDE QUE ATENDIDAS AS CONDICOES ESTABELECIDAS NAS RESOLUCOES DE 663 E 664, AMBAS DE 17/12/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=944"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-08-21"
 ementa: "BANCOS DE INVESTIMENTO - AUTORIZACAO PARA OPERAR EM CAMBIO, DESDE QUE ATENDIDAS AS CONDICOES ESTABELECIDAS NAS RESOLUCOES DE 663 E 664, AMBAS DE 17/12/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=944"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 944
 

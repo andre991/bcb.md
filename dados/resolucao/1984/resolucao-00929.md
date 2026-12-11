@@ -1,15 +1,20 @@
 ---
-id: "resolucao-929"
+id: "bcb:resolucao:929"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "929"
 titulo: "Resolução Nº 929"
-data_publicacao: "1984-06-28"
+data: "1984-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - RENOVACAO DE DO IMPOSTO SOBRE OPERACOES DE CAMBIO (ISOC), INCIDENTE NA LIQUIDACAO DAS OPERACOES DE CAMBIO EM PAGAMENTO DE CONTRAPRESTACOES CONTRATUAIS RELATIVAS A LOCACAO, ALUGUEL OU ARRENDAMENTO DE EMBARCACOES ESTRANGEIRAS PARA PESCA DE CAMARAO OU ATUM."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=929"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-06-28"
 ementa: "IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF) - RENOVACAO DE DO IMPOSTO SOBRE OPERACOES DE CAMBIO (ISOC), INCIDENTE NA LIQUIDACAO DAS OPERACOES DE CAMBIO EM PAGAMENTO DE CONTRAPRESTACOES CONTRATUAIS RELATIVAS A LOCACAO, ALUGUEL OU ARRENDAMENTO DE EMBARCACOES ESTRANGEIRAS PARA PESCA DE CAMARAO OU ATUM."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=929"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 929
 

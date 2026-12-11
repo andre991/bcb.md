@@ -1,15 +1,20 @@
 ---
-id: "circular-747"
+id: "bcb:circular:747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "747"
 titulo: "Circular Nº 747"
-data_publicacao: "1982-11-24"
+data: "1982-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às Instituições Financeiras do Sistema Nacional de Crédito Rural a instituição do Registro Comum de Operações Rurais (RECOR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-11-24"
 ementa: "Comunica às Instituições Financeiras do Sistema Nacional de Crédito Rural a instituição do Registro Comum de Operações Rurais (RECOR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 747
 

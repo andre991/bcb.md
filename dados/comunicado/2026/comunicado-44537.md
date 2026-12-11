@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44537"
+id: "bcb:comunicado:44537"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44537"
 titulo: "Comunicado N° 44.537"
-data_publicacao: "2026-01-15"
+data: "2026-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da Advanced Corretora de Câmbio Ltda., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44537"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-15"
 ementa: "Comunica a decretação da liquidação extrajudicial da Advanced Corretora de Câmbio Ltda., a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos controladores e ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44537"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.537
 

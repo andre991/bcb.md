@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43530"
+id: "bcb:comunicado:43530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43530"
 titulo: "Comunicado N° 43.530"
-data_publicacao: "2025-07-17"
+data: "2025-07-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/08/2025"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-17"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/08/2025"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.530
 

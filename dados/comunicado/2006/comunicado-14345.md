@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14345"
+id: "bcb:comunicado:14345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14345"
 titulo: "COMUNICADO N. 014345"
-data_publicacao: "2006-04-04"
+data: "2006-04-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01, 02 e 03 de abril de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-04"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01, 02 e 03 de abril de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014345
 

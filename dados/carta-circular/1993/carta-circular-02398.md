@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2398"
+id: "bcb:carta-circular:2398"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2398"
 titulo: "Carta Circular Nº 2.398"
-data_publicacao: "1993-08-18"
+data: "1993-08-18"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA FEDERAL DE DESREGULAMENTACAO Decreto n. 99.179, de 15.03.90 Instituicoes Financeiras e demais entidades autorizadas a funcionar pelo Banco Central. Circular n. 2.335, de 14.07.93. Modelo de Declaracao."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2398"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-18"
 ementa: "PROGRAMA FEDERAL DE DESREGULAMENTACAO Decreto n. 99.179, de 15.03.90 Instituicoes Financeiras e demais entidades autorizadas a funcionar pelo Banco Central. Circular n. 2.335, de 14.07.93. Modelo de Declaracao."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2398"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.398
 

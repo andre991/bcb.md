@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3581"
+id: "bcb:carta-circular:3581"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3581"
 titulo: "Carta Circular Nº 3.581"
-data_publicacao: "2013-01-17"
+data: "2013-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o prazo previsto no Documento 5-A do Manual de Crédito Rural (MCR), para o envio da primeira remessa de arquivos contendo campos dinâmicos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3581"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-01-17"
 ementa: "Altera o prazo previsto no Documento 5-A do Manual de Crédito Rural (MCR), para o envio da primeira remessa de arquivos contendo campos dinâmicos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3581"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.581
 

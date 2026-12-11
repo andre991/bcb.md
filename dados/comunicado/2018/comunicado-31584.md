@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31584"
+id: "bcb:comunicado:31584"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31584"
 titulo: "Comunicado N° 31.584"
-data_publicacao: "2018-01-18"
+data: "2018-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da Cooperativa de Crédito Mútuo dos Servidores Públicos Municipais do Município de Bauru - Crediserv, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos ex-administradores daquela instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31584"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-01-18"
 ementa: "Comunica a decretação da liquidação extrajudicial da Cooperativa de Crédito Mútuo dos Servidores Públicos Municipais do Município de Bauru - Crediserv, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos ex-administradores daquela instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31584"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.584
 

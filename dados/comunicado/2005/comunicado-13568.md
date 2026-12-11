@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13568"
+id: "bcb:comunicado:13568"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13568"
 titulo: "COMUNICADO N. 013568"
-data_publicacao: "2005-07-28"
+data: "2005-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco Cédula S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13568"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-28"
 ementa: "Divulga Declaração de Propósito de pretendente ao cargo de direção no Banco Cédula S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13568"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013568
 

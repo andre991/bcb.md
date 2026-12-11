@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19168"
+id: "bcb:comunicado:19168"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19168"
 titulo: "COMUNICADO N. 019168"
-data_publicacao: "2009-12-11"
+data: "2009-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Standard Chartered Bank (Brasil) - Banco de Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19168"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-11"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Standard Chartered Bank (Brasil) - Banco de Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19168"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019168
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2460"
+id: "bcb:circular:2460"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2460"
 titulo: "Circular Nº 2.460"
-data_publicacao: "1994-08-04"
+data: "1994-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga disposição sobre concessão de aval ou fiança por parte das instituições financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2460"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-08-04"
 ementa: "Revoga disposição sobre concessão de aval ou fiança por parte das instituições financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2460"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.460
 

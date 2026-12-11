@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3335"
+id: "bcb:resolucao:3335"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3335"
 titulo: "Resolução Nº 3.335"
-data_publicacao: "2005-12-22"
+data: "2005-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga disposições do Manual de Crédito Rural que dispensam comprovação individual de perdas em empreendimentos amparados pelo Programa de Garantia da Atividade Agropecuária (Proagro)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3335"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-22"
 ementa: "Revoga disposições do Manual de Crédito Rural que dispensam comprovação individual de perdas em empreendimentos amparados pelo Programa de Garantia da Atividade Agropecuária (Proagro)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3335"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.335
 

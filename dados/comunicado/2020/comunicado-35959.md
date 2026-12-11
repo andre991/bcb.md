@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35959"
+id: "bcb:comunicado:35959"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35959"
 titulo: "Comunicado N° 35.959"
-data_publicacao: "2020-07-23"
+data: "2020-07-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35959"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-23"
 ementa: "Divulga nome aprovado de pessoas eleitas/nomeadas para cargos de órgãos estatutários ou contratuais de sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35959"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.959
 

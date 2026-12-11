@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20658"
+id: "bcb:comunicado:20658"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20658"
 titulo: "COMUNICADO N. 020658"
-data_publicacao: "2011-02-25"
+data: "2011-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Ágora Corretora de Títulos e Valores Mobiliários S.A. e na Bradesco S.A. Corretora de Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20658"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-25"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Ágora Corretora de Títulos e Valores Mobiliários S.A. e na Bradesco S.A. Corretora de Títulos e Valores Mobiliários."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20658"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020658
 

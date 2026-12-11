@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41199"
+id: "bcb:comunicado:41199"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41199"
 titulo: "Comunicado N° 41.199"
-data_publicacao: "2024-01-31"
+data: "2024-01-31"
 orgao: "Banco Central do Brasil"
+resumo: "Retifica o comunicado Nº 41.191, de 30 de Janeiro de 2024, que comunica a atualização de certificados digitais do Banco Central do Brasil para uso exclusivo nas mensagerias dos domínios MES e SPB, nos ambientes de homologação e de produção, na Rede do Sistema Financeiro Nacional (RSFN)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41199"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-01-31"
 ementa: "Retifica o comunicado Nº 41.191, de 30 de Janeiro de 2024, que comunica a atualização de certificados digitais do Banco Central do Brasil para uso exclusivo nas mensagerias dos domínios MES e SPB, nos ambientes de homologação e de produção, na Rede do Sistema Financeiro Nacional (RSFN)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41199"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.199
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3861"
+id: "bcb:resolucao:3861"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3861"
 titulo: "Resolução Nº 3.861"
-data_publicacao: "2010-05-27"
+data: "2010-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a autorização antecipada para prorrogação de operações de crédito fundiário com recursos do Fundo de Terras e da Reforma Agrária de que tratam a Lei Complementar nº 93, de 4 de fevereiro de 1998, e o Decreto nº 4.892, de 25 de novembro de 2003."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3861"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-05-27"
 ementa: "Dispõe sobre a autorização antecipada para prorrogação de operações de crédito fundiário com recursos do Fundo de Terras e da Reforma Agrária de que tratam a Lei Complementar nº 93, de 4 de fevereiro de 1998, e o Decreto nº 4.892, de 25 de novembro de 2003."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3861"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.861
 

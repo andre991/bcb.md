@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21508"
+id: "bcb:comunicado:21508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21508"
 titulo: "COMUNICADO N. 021508"
-data_publicacao: "2011-09-20"
+data: "2011-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica às instituições financeiras e bolsas de valores, em aditamento ao Comunicado 21.489, de 15.9.2011, a incidência de indisponibilidade sobre os bens dos ex-administradores da Oboé Tecnologia e Serviços Financeiros S.A. - sob intervenção."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-20"
 ementa: "Comunica às instituições financeiras e bolsas de valores, em aditamento ao Comunicado 21.489, de 15.9.2011, a incidência de indisponibilidade sobre os bens dos ex-administradores da Oboé Tecnologia e Serviços Financeiros S.A. - sob intervenção."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021508
 

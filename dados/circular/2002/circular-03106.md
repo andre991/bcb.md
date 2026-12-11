@@ -1,15 +1,20 @@
 ---
-id: "circular-3106"
+id: "bcb:circular:3106"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3106"
 titulo: "Circular Nº 3.106"
-data_publicacao: "2002-04-10"
+data: "2002-04-10"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a realização de operações de derivativos de crédito de que trata a Resolução 2.933, de 28 de fevereiro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3106"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-10"
 ementa: "Dispõe sobre a realização de operações de derivativos de crédito de que trata a Resolução 2.933, de 28 de fevereiro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3106"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.106
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18925"
+id: "bcb:comunicado:18925"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18925"
 titulo: "COMUNICADO N. 018925"
-data_publicacao: "2009-09-23"
+data: "2009-09-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Sofisa S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18925"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-09-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Sofisa S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18925"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018925
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2077"
+id: "bcb:comunicado:2077"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2077"
 titulo: "COMUNICADO N. 002077"
-data_publicacao: "1990-04-17"
+data: "1990-04-17"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2077"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-17"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2077"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002077
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2819"
+id: "bcb:carta-circular:2819"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2819"
 titulo: "Carta Circular Nº 2.819"
-data_publicacao: "1998-10-29"
+data: "1998-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o COSIF para o registro de contas do capital e de aumento de capital e de obrigações híbridas e subordinadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2819"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-10-29"
 ementa: "Altera o COSIF para o registro de contas do capital e de aumento de capital e de obrigações híbridas e subordinadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2819"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.819
 

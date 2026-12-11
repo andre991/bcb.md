@@ -1,15 +1,20 @@
 ---
-id: "circular-3395"
+id: "bcb:circular:3395"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3395"
 titulo: "Circular Nº 3.395"
-data_publicacao: "2008-07-16"
+data: "2008-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a amostra de que trata o art. 1º da Resolução 3.354, de 2006, para fins de cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3395"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-07-16"
 ementa: "Divulga a amostra de que trata o art. 1º da Resolução 3.354, de 2006, para fins de cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3395"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.395
 

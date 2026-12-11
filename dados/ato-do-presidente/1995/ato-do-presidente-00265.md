@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-265"
+id: "bcb:ato-do-presidente:265"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "265"
 titulo: "ATO-PRESI N. 000265"
-data_publicacao: "1995-05-04"
+data: "1995-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa BANCO AGRIMISA S.A., ora sob regime de liquidacao extrajudicial, com sede em Belo Horizonte (MG), a comissao composta pelo Sr. CARLOS VITOR ALVES DELAMONICA (matricula n. 1.902.211-5), na funcao de Presidente e pelos Srs. WILLIAM MORENO EMEDIATO (matricula n. 9.843.123-4) e MARIA DE LOURDES VIEIRA ARAUJO (matricula n. 6.857.500-9), todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=265"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-04"
 ementa: "nomear, para proceder a INQUERITO na empresa BANCO AGRIMISA S.A., ora sob regime de liquidacao extrajudicial, com sede em Belo Horizonte (MG), a comissao composta pelo Sr. CARLOS VITOR ALVES DELAMONICA (matricula n. 1.902.211-5), na funcao de Presidente e pelos Srs. WILLIAM MORENO EMEDIATO (matricula n. 9.843.123-4) e MARIA DE LOURDES VIEIRA ARAUJO (matricula n. 6.857.500-9), todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=265"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000265
 

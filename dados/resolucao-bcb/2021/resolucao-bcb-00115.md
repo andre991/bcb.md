@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-115"
+id: "bcb:resolucao-bcb:115"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "115"
 titulo: "Resolução BCB N° 115"
-data_publicacao: "2021-07-14"
+data: "2021-07-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Política de Segurança da Informação do Banco Central do Brasil (PSIBC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=115"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-07-14"
 ementa: "Divulga a Política de Segurança da Informação do Banco Central do Brasil (PSIBC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=115"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 115
 

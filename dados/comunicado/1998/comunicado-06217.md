@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6217"
+id: "bcb:comunicado:6217"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6217"
 titulo: "COMUNICADO N. 006217"
-data_publicacao: "1998-06-15"
+data: "1998-06-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a relacao dos Estados cujas dividas foram objeto de assuncao e refinanciamento pela Uniao, no ambito do Programa de Apoio a Reestruturacao e ao Ajuste Fiscal dos Estados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6217"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-15"
 ementa: "Altera a relacao dos Estados cujas dividas foram objeto de assuncao e refinanciamento pela Uniao, no ambito do Programa de Apoio a Reestruturacao e ao Ajuste Fiscal dos Estados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6217"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006217
 

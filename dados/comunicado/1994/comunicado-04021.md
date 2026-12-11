@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4021"
+id: "bcb:comunicado:4021"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4021"
 titulo: "COMUNICADO N. 004021"
-data_publicacao: "1994-07-01"
+data: "1994-07-01"
 orgao: "Banco Central do Brasil"
+resumo: "Sistema Especial de Liquidacao e de Custodia - SELIC. Procede modifi- cacoes relativamente ao desdobra- mento das contas de CLIENTES."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4021"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-01"
 ementa: "Sistema Especial de Liquidacao e de Custodia - SELIC. Procede modifi- cacoes relativamente ao desdobra- mento das contas de CLIENTES."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4021"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004021
 

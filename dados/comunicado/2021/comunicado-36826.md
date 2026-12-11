@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36826"
+id: "bcb:comunicado:36826"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36826"
 titulo: "Comunicado N° 36.826"
-data_publicacao: "2021-03-02"
+data: "2021-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o valor da Unidade Padrão de Capital (UPC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36826"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-02"
 ementa: "Divulga o valor da Unidade Padrão de Capital (UPC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36826"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.826
 

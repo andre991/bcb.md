@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20313"
+id: "bcb:comunicado:20313"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20313"
 titulo: "COMUNICADO N. 020313"
-data_publicacao: "2010-11-16"
+data: "2010-11-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Centro Norte do Mato Grosso - SICREDI CENTRO NORTE MT."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20313"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-16"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Associados Centro Norte do Mato Grosso - SICREDI CENTRO NORTE MT."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20313"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020313
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44759"
+id: "bcb:comunicado:44759"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44759"
 titulo: "Comunicado N° 44.759"
-data_publicacao: "2026-02-20"
+data: "2026-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga designação de substituto de liquidante e administrador especial temporário, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44759"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-20"
 ementa: "Divulga designação de substituto de liquidante e administrador especial temporário, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44759"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.759
 

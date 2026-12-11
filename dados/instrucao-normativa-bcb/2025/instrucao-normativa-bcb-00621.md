@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-621"
+id: "bcb:instrucao-normativa-bcb:621"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "621"
 titulo: "Instrução Normativa BCB N° 621"
-data_publicacao: "2025-05-13"
+data: "2025-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a remessa de informações mensais ao Banco Central do Brasil referentes aos juros e encargos acumulados nas operações de cartão de crédito rotativo e de parcelamento de fatura referentes a cartões de crédito e demais instrumentos de pagamento pós-pagos, de que trata a Resolução BCB nº 468, de 30 de abril de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=621"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-05-13"
 ementa: "Estabelece os procedimentos para a remessa de informações mensais ao Banco Central do Brasil referentes aos juros e encargos acumulados nas operações de cartão de crédito rotativo e de parcelamento de fatura referentes a cartões de crédito e demais instrumentos de pagamento pós-pagos, de que trata a Resolução BCB nº 468, de 30 de abril de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=621"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 621
 

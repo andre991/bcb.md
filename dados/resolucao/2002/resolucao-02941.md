@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2941"
+id: "bcb:resolucao:2941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2941"
 titulo: "Resolução Nº 2.941"
-data_publicacao: "2002-03-27"
+data: "2002-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução 1.964, de 25 de setembro de 1992, tendo em vista a reestruturação do Sistema de Pagamentos Brasileiro."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-27"
 ementa: "Altera a Resolução 1.964, de 25 de setembro de 1992, tendo em vista a reestruturação do Sistema de Pagamentos Brasileiro."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.941
 

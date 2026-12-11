@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3354"
+id: "bcb:comunicado:3354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3354"
 titulo: "COMUNICADO N. 003354"
-data_publicacao: "1993-06-09"
+data: "1993-06-09"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-09"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003354
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27472"
+id: "bcb:comunicado:27472"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27472"
 titulo: "Comunicado Nº 27.472"
-data_publicacao: "2015-03-19"
+data: "2015-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27472"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-19"
 ementa: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27472"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.472
 

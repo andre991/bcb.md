@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3724"
+id: "bcb:resolucao:3724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3724"
 titulo: "Resolução Nº 3.724"
-data_publicacao: "2009-05-15"
+data: "2009-05-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de prazo adicional para pagamento de prestações de operações de custeio e investimento contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) em regiões atingidas por enchentes ou por seca e institui Linha Emergencial de Crédito para financiamento de atividades dos agricultores familiares atingidas por enchentes ou por seca."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-05-15"
 ementa: "Dispõe sobre a concessão de prazo adicional para pagamento de prestações de operações de custeio e investimento contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) em regiões atingidas por enchentes ou por seca e institui Linha Emergencial de Crédito para financiamento de atividades dos agricultores familiares atingidas por enchentes ou por seca."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.724
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2380"
+id: "bcb:comunicado:2380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2380"
 titulo: "COMUNICADO N. 002380"
-data_publicacao: "1991-04-30"
+data: "1991-04-30"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA OS FATORES DE DEFLACAO DIARIOS APLICAVEIS AS OBRIGACOES E AOS TITULOS COM VENCIMENTO NO MES DE MAIO DE 1991."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-30"
 ementa: "DIVULGA OS FATORES DE DEFLACAO DIARIOS APLICAVEIS AS OBRIGACOES E AOS TITULOS COM VENCIMENTO NO MES DE MAIO DE 1991."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002380
 

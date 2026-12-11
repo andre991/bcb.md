@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22915"
+id: "bcb:comunicado:22915"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22915"
 titulo: "Comunicado Nº 22.915"
-data_publicacao: "2012-09-05"
+data: "2012-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Boa Viagem Sociedade Corretora de Câmbio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22915"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-09-05"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Boa Viagem Sociedade Corretora de Câmbio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22915"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.915
 

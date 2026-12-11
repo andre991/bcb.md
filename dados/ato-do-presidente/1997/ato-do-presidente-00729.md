@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-729"
+id: "bcb:ato-do-presidente:729"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "729"
 titulo: "ATO-PRESI N. 000729"
-data_publicacao: "1997-09-04"
+data: "1997-09-04"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial da AUTO PLAN LAR EMPREENDIMENTOS PARTICIPACOES NEGOCIOS S/C LTDA. (CGC n. 53.339.313/0001-35), com sede em Aracatuba (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=729"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-04"
 ementa: "I - decretar a liquidacao extrajudicial da AUTO PLAN LAR EMPREENDIMENTOS PARTICIPACOES NEGOCIOS S/C LTDA. (CGC n. 53.339.313/0001-35), com sede em Aracatuba (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=729"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000729
 

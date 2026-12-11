@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3946"
+id: "bcb:resolucao:3946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3946"
 titulo: "Resolução Nº 3.946"
-data_publicacao: "2011-01-27"
+data: "2011-01-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o volume e a fonte de recursos da linha especial de crédito para apoio aos agricultores familiares dos municípios do estado do Mato Grosso atingidos por queimadas sem controle."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-27"
 ementa: "Altera o volume e a fonte de recursos da linha especial de crédito para apoio aos agricultores familiares dos municípios do estado do Mato Grosso atingidos por queimadas sem controle."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.946
 

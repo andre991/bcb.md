@@ -1,15 +1,20 @@
 ---
-id: "circular-3226"
+id: "bcb:circular:3226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3226"
 titulo: "Circular Nº 3.226"
-data_publicacao: "2004-02-18"
+data: "2004-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a prestação de serviços por parte de bancos múltiplos, bancos comerciais e Caixa Econômica Federal a cooperativas de crédito, referentes à compensação de cheques e acesso a sistemas de liquidação de pagamentos e transferências interbancárias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-02-18"
 ementa: "Dispõe sobre a prestação de serviços por parte de bancos múltiplos, bancos comerciais e Caixa Econômica Federal a cooperativas de crédito, referentes à compensação de cheques e acesso a sistemas de liquidação de pagamentos e transferências interbancárias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.226
 

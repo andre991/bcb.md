@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2643"
+id: "bcb:carta-circular:2643"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2643"
 titulo: "Carta Circular Nº 2.643"
-data_publicacao: "1996-04-24"
+data: "1996-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de municipios dos Estados do Mato Grosso do Sul, Rio Grande do Sul e Santa Catarina considerados aptos para o plantio de trigo, conforme previsto na Resolucao no 2.273, de 23.04.96."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2643"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-04-24"
 ementa: "Divulga relacao de municipios dos Estados do Mato Grosso do Sul, Rio Grande do Sul e Santa Catarina considerados aptos para o plantio de trigo, conforme previsto na Resolucao no 2.273, de 23.04.96."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2643"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.643
 

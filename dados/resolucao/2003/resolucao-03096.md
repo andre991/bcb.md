@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3096"
+id: "bcb:resolucao:3096"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3096"
 titulo: "Resolução Nº 3.096"
-data_publicacao: "2003-06-25"
+data: "2003-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito destinada ao financiamento de estocagem de álcool etílico combustível, ao amparo de recursos oriundos da Contribuição de Intervenção no Domínio Econômico (Cide)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3096"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-06-25"
 ementa: "Institui linha de crédito destinada ao financiamento de estocagem de álcool etílico combustível, ao amparo de recursos oriundos da Contribuição de Intervenção no Domínio Econômico (Cide)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3096"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.096
 

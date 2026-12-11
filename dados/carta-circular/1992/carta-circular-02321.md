@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2321"
+id: "bcb:carta-circular:2321"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2321"
 titulo: "Carta Circular Nº 2.321"
-data_publicacao: "1992-09-29"
+data: "1992-09-29"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE ACERCA DO LIMITE DE DIVERSIFICACAO DE RISCO DE QUE TRATAM O ITEM III DA RESOLUCAO N. 1.559, DE 22.12.88, E O ART. 1. DA RESOLUCAO N. 1.948, DE 29.07.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2321"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-09-29"
 ementa: "ESCLARECE ACERCA DO LIMITE DE DIVERSIFICACAO DE RISCO DE QUE TRATAM O ITEM III DA RESOLUCAO N. 1.559, DE 22.12.88, E O ART. 1. DA RESOLUCAO N. 1.948, DE 29.07.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2321"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.321
 

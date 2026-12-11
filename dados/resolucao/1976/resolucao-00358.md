@@ -1,15 +1,20 @@
 ---
-id: "resolucao-358"
+id: "bcb:resolucao:358"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "358"
 titulo: "Resolução Nº 358"
-data_publicacao: "1976-02-05"
+data: "1976-02-05"
 orgao: "Banco Central do Brasil"
+resumo: "ISENCAO DO RECOLHIMENTO RESTITUIVEL DE QUE TRATA A RESOLUCAO 354, DE 02/12/75 - INCLUSAO DE NOVOS ITENS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=358"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-02-05"
 ementa: "ISENCAO DO RECOLHIMENTO RESTITUIVEL DE QUE TRATA A RESOLUCAO 354, DE 02/12/75 - INCLUSAO DE NOVOS ITENS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=358"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 358
 

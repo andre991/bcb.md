@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8802"
+id: "bcb:comunicado:8802"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8802"
 titulo: "COMUNICADO N. 008802"
-data_publicacao: "2001-08-31"
+data: "2001-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 03/09 a 06/09/2001"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8802"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-31"
 ementa: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 03/09 a 06/09/2001"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8802"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008802
 

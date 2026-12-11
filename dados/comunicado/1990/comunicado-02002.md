@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2002"
+id: "bcb:comunicado:2002"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2002"
 titulo: "COMUNICADO N. 002002"
-data_publicacao: "1990-01-15"
+data: "1990-01-15"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA QUE AS TAXAS ESTIMADA E DE RE- MUNERACAO DAS LETRAS FINANCEIRAS DO TE- SOURO - LFT SERAO EXPRESSAS SOB A FORMA MENSAL COM 2 (DUAS) CASAS DECIMAIS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2002"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-01-15"
 ementa: "COMUNICA QUE AS TAXAS ESTIMADA E DE RE- MUNERACAO DAS LETRAS FINANCEIRAS DO TE- SOURO - LFT SERAO EXPRESSAS SOB A FORMA MENSAL COM 2 (DUAS) CASAS DECIMAIS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2002"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002002
 

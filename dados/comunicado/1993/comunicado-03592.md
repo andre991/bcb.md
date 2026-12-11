@@ -1,14 +1,18 @@
 ---
-id: "comunicado-3592"
+id: "bcb:comunicado:3592"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3592"
 titulo: "COMUNICADO N. 003592"
-data_publicacao: "1993-11-18"
+data: "1993-11-18"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3592"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-18"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3592"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003592
 

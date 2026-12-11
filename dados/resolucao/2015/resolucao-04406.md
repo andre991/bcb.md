@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4406"
+id: "bcb:resolucao:4406"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4406"
 titulo: "Resolução Nº 4.406"
-data_publicacao: "2015-04-23"
+data: "2015-04-23"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Resolução nº 3.346, de 8 de fevereiro de 2006, que instituiu o Programa de Capitalização de Cooperativas de Crédito (Procapcred)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4406"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-23"
 ementa: "Revoga a Resolução nº 3.346, de 8 de fevereiro de 2006, que instituiu o Programa de Capitalização de Cooperativas de Crédito (Procapcred)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4406"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.406
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3449"
+id: "bcb:circular:3449"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3449"
 titulo: "Circular Nº 3.449"
-data_publicacao: "2009-03-31"
+data: "2009-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a base de cálculo e o recolhimento das contribuições ao Fundo Garantidor de Créditos (FGC) para garantia especial dos depósitos a prazo de que trata a Resolução nº 3.692, de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3449"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-31"
 ementa: "Dispõe sobre a base de cálculo e o recolhimento das contribuições ao Fundo Garantidor de Créditos (FGC) para garantia especial dos depósitos a prazo de que trata a Resolução nº 3.692, de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3449"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.449
 

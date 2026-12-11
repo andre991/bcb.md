@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19220"
+id: "bcb:comunicado:19220"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19220"
 titulo: "COMUNICADO N. 019220"
-data_publicacao: "2009-12-28"
+data: "2009-12-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Bradesco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19220"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Bradesco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19220"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019220
 

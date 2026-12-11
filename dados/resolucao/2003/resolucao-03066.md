@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3066"
+id: "bcb:resolucao:3066"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3066"
 titulo: "Resolução Nº 3.066"
-data_publicacao: "2003-02-19"
+data: "2003-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre direcionamento dos Recursos Obrigatórios (MCR 6-2) do crédito rural."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3066"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-02-19"
 ementa: "Dispõe sobre direcionamento dos Recursos Obrigatórios (MCR 6-2) do crédito rural."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3066"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.066
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44395"
+id: "bcb:comunicado:44395"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44395"
 titulo: "Comunicado N° 44.395"
-data_publicacao: "2025-12-16"
+data: "2025-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Alpha Administradora de Consórcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44395"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-12-16"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Alpha Administradora de Consórcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44395"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.395
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2802"
+id: "bcb:carta-circular:2802"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2802"
 titulo: "Carta Circular Nº 2.802"
-data_publicacao: "1998-05-29"
+data: "1998-05-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções relativas ao cadastramento das operações renegociadas com base na Resolução nº 2.471, de 26.02.98, no sistema Registro Comum de Operações Rurais (RECOR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2802"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-05-29"
 ementa: "Divulga instruções relativas ao cadastramento das operações renegociadas com base na Resolução nº 2.471, de 26.02.98, no sistema Registro Comum de Operações Rurais (RECOR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2802"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.802
 

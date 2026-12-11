@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38454"
+id: "bcb:comunicado:38454"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38454"
 titulo: "Comunicado N° 38.454"
-data_publicacao: "2022-03-17"
+data: "2022-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38454"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-17"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições de pagamento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38454"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.454
 

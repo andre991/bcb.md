@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18675"
+id: "bcb:comunicado:18675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18675"
 titulo: "COMUNICADO N. 018675"
-data_publicacao: "2009-07-08"
+data: "2009-07-08"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-08"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018675
 

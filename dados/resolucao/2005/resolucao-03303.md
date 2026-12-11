@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3303"
+id: "bcb:resolucao:3303"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3303"
 titulo: "Resolução Nº 3.303"
-data_publicacao: "2005-07-29"
+data: "2005-07-29"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo para a concessão de financiamentos ao amparo do Modermaq, de que trata a Resolução 3.227, de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3303"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-29"
 ementa: "Prorroga o prazo para a concessão de financiamentos ao amparo do Modermaq, de que trata a Resolução 3.227, de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3303"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.303
 

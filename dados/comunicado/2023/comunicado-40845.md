@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40845"
+id: "bcb:comunicado:40845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40845"
 titulo: "Comunicado N° 40.845"
-data_publicacao: "2023-10-30"
+data: "2023-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Corretora de Câmbio, conforme consta do pedido de autorização para funcionamento de 4.11.2022"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-10-30"
 ementa: "Divulga nome de pessoas com interesse em assumir a condição de controladores de Corretora de Câmbio, conforme consta do pedido de autorização para funcionamento de 4.11.2022"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.845
 

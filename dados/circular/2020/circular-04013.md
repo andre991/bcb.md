@@ -1,15 +1,20 @@
 ---
-id: "circular-4013"
+id: "bcb:circular:4013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "4013"
 titulo: "Circular N° 4.013"
-data_publicacao: "2020-04-28"
+data: "2020-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.590, de 26 de abril de 2012, que dispõe sobre a análise de atos de concentração no Sistema Financeiro Nacional pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-28"
 ementa: "Altera a Circular nº 3.590, de 26 de abril de 2012, que dispõe sobre a análise de atos de concentração no Sistema Financeiro Nacional pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=4013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 4.013
 

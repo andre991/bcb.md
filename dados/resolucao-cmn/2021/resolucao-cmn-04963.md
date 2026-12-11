@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4963"
+id: "bcb:resolucao-cmn:4963"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4963"
 titulo: "Resolução CMN N° 4.963"
-data_publicacao: "2021-11-25"
+data: "2021-11-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre as aplicações dos recursos dos regimes próprios de previdência social instituídos pela União, pelos Estados, pelo Distrito Federal e pelos Municípios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4963"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-25"
 ementa: "Dispõe sobre as aplicações dos recursos dos regimes próprios de previdência social instituídos pela União, pelos Estados, pelo Distrito Federal e pelos Municípios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4963"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.963
 

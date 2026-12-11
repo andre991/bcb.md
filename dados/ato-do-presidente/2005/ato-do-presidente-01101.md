@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1101"
+id: "bcb:ato-do-presidente:1101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1101"
 titulo: "ATO-PRESI N. 001101"
-data_publicacao: "2005-07-28"
+data: "2005-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 987, de 16.10.2002, publicado no Diário Oficial da União de 17.10.2002, a IDEAL ADMINISTRAÇÃO DE CONSÓRCIOS LTDA. (CNPJ 21.944.681/0001-16), com sede em Ribeirão Preto (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-07-28"
 ementa: "I - declarar cessada a liquidação extrajudicial a que foi submetida, pelo Ato PRESI 987, de 16.10.2002, publicado no Diário Oficial da União de 17.10.2002, a IDEAL ADMINISTRAÇÃO DE CONSÓRCIOS LTDA. (CNPJ 21.944.681/0001-16), com sede em Ribeirão Preto (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001101
 

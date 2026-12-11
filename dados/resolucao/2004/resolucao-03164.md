@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3164"
+id: "bcb:resolucao:3164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3164"
 titulo: "Resolução Nº 3.164"
-data_publicacao: "2004-01-20"
+data: "2004-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Autoriza o Banco Nacional de Desenvolvimento Econômico e Social (BNDES) a financiar, nas condições que estabelece, a aquisição de caminhões, caminhõestratores, reboques, semireboques, chassis e carrocerias, novos e usados por período não superior a sete anos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-01-20"
 ementa: "Autoriza o Banco Nacional de Desenvolvimento Econômico e Social (BNDES) a financiar, nas condições que estabelece, a aquisição de caminhões, caminhõestratores, reboques, semireboques, chassis e carrocerias, novos e usados por período não superior a sete anos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.164
 

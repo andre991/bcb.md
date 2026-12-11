@@ -1,15 +1,20 @@
 ---
-id: "circular-3164"
+id: "bcb:circular:3164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3164"
 titulo: "Circular Nº 3.164"
-data_publicacao: "2002-11-27"
+data: "2002-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as disposições relativas à base de cálculo e ao recolhimento das contribuições ordinárias das instituições associadas ao Fundo Garantidor de Créditos - FGC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-11-27"
 ementa: "Altera e consolida as disposições relativas à base de cálculo e ao recolhimento das contribuições ordinárias das instituições associadas ao Fundo Garantidor de Créditos - FGC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.164
 

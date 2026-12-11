@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3750"
+id: "bcb:resolucao:3750"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3750"
 titulo: "Resolução Nº 3.750"
-data_publicacao: "2009-06-30"
+data: "2009-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios e condições para a divulgação, em notas explicativas, de informações sobre partes relacionadas por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3750"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-06-30"
 ementa: "Estabelece critérios e condições para a divulgação, em notas explicativas, de informações sobre partes relacionadas por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3750"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.750
 

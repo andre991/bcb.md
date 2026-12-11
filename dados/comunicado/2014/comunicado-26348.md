@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26348"
+id: "bcb:comunicado:26348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26348"
 titulo: "Comunicado Nº 26.348"
-data_publicacao: "2014-08-25"
+data: "2014-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Paraná S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-08-25"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Agência de Fomento do Paraná S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.348
 

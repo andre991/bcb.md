@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29226"
+id: "bcb:comunicado:29226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29226"
 titulo: "Comunicado N° 29.226"
-data_publicacao: "2016-03-15"
+data: "2016-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a estrutura administrativa do Departamento de Organização do Sistema Financeiro - Deorf"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-15"
 ementa: "Divulga a estrutura administrativa do Departamento de Organização do Sistema Financeiro - Deorf"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.226
 

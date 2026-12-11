@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25089"
+id: "bcb:comunicado:25089"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25089"
 titulo: "Comunicado Nº 25.089"
-data_publicacao: "2014-01-09"
+data: "2014-01-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Keb do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25089"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Keb do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25089"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.089
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25164"
+id: "bcb:comunicado:25164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25164"
 titulo: "Comunicado Nº 25.164"
-data_publicacao: "2014-01-23"
+data: "2014-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os sistemas de compensação e de liquidação, depósito centralizado e registro de ativos financeiros e de valores mobiliários em funcionamento no âmbito do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-01-23"
 ementa: "Divulga os sistemas de compensação e de liquidação, depósito centralizado e registro de ativos financeiros e de valores mobiliários em funcionamento no âmbito do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.164
 

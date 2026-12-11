@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3248"
+id: "bcb:carta-circular:3248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3248"
 titulo: "Carta Circular Nº 3.248"
-data_publicacao: "2006-11-03"
+data: "2006-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca do disposto no art. 1º da Resolução 3.401, de 2006, quanto à quitação antecipada de operações de arrendamento mercantil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-03"
 ementa: "Esclarece acerca do disposto no art. 1º da Resolução 3.401, de 2006, quanto à quitação antecipada de operações de arrendamento mercantil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.248
 

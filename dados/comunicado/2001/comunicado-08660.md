@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8660"
+id: "bcb:comunicado:8660"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8660"
 titulo: "COMUNICADO N. 008660"
-data_publicacao: "2001-07-18"
+data: "2001-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC, a partir de 19 de julho de 2001."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8660"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-07-18"
 ementa: "Divulga a meta para a Taxa SELIC, a partir de 19 de julho de 2001."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8660"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008660
 

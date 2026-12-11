@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4326"
+id: "bcb:resolucao:4326"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4326"
 titulo: "Resolução Nº 4.326"
-data_publicacao: "2014-04-25"
+data: "2014-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.050, de 26 de janeiro de 2012, que dispõe sobre o cumprimento do direcionamento de depósitos à vista captados pelas instituições financeiras de que trata a Resolução nº 4.000, de 25 de agosto de 2011, com operações de crédito para aquisição de bens e serviços de tecnologia assistiva destinados a pessoas com deficiência, bem como sobre as condições para a contratação dos financiamentos passíveis de subvenção econômica de que trata a Lei nº 12.613, de 18 de abril de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4326"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-25"
 ementa: "Altera a Resolução nº 4.050, de 26 de janeiro de 2012, que dispõe sobre o cumprimento do direcionamento de depósitos à vista captados pelas instituições financeiras de que trata a Resolução nº 4.000, de 25 de agosto de 2011, com operações de crédito para aquisição de bens e serviços de tecnologia assistiva destinados a pessoas com deficiência, bem como sobre as condições para a contratação dos financiamentos passíveis de subvenção econômica de que trata a Lei nº 12.613, de 18 de abril de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4326"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.326
 

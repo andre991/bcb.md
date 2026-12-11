@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26808"
+id: "bcb:comunicado:26808"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26808"
 titulo: "Comunicado Nº 26.808"
-data_publicacao: "2014-11-25"
+data: "2014-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento das primeiras nove moedas comemorativas do programa numismático dos Jogos Olímpicos e Paralímpicos Rio 2016."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26808"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-25"
 ementa: "Divulga o lançamento das primeiras nove moedas comemorativas do programa numismático dos Jogos Olímpicos e Paralímpicos Rio 2016."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26808"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.808
 

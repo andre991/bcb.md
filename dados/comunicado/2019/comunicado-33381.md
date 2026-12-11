@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33381"
+id: "bcb:comunicado:33381"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33381"
 titulo: "Comunicado N° 33.381"
-data_publicacao: "2019-04-09"
+data: "2019-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Intrader Distribuidora de Títulos e Valores Mobiliários LTDA."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33381"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-04-09"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Intrader Distribuidora de Títulos e Valores Mobiliários LTDA."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33381"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.381
 

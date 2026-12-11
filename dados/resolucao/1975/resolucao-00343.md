@@ -1,15 +1,20 @@
 ---
-id: "resolucao-343"
+id: "bcb:resolucao:343"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "343"
 titulo: "Resolução Nº 343"
-data_publicacao: "1975-10-01"
+data: "1975-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas referentes à fixação de comissões para cobrir despesas de custeio realizadas pela CEF, Banco do Brasil, BNDES, relativamente ao PIS e ao Pasep."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=343"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-10-01"
 ementa: "Altera normas referentes à fixação de comissões para cobrir despesas de custeio realizadas pela CEF, Banco do Brasil, BNDES, relativamente ao PIS e ao Pasep."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=343"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 343
 

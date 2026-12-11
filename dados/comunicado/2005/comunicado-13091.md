@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13091"
+id: "bcb:comunicado:13091"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13091"
 titulo: "COMUNICADO N. 013091"
-data_publicacao: "2005-03-09"
+data: "2005-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco American Express S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13091"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco American Express S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13091"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013091
 

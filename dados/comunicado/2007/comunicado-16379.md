@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16379"
+id: "bcb:comunicado:16379"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16379"
 titulo: "COMUNICADO N. 016379"
-data_publicacao: "2007-12-21"
+data: "2007-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Cruzeiro do Sul S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16379"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-12-21"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Cruzeiro do Sul S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16379"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016379
 

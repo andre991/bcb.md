@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3670"
+id: "bcb:comunicado:3670"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3670"
 titulo: "COMUNICADO N. 003670"
-data_publicacao: "1994-01-06"
+data: "1994-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Notas do Tesouro Na- cional, Serie D - NTN-D."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3670"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-01-06"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes financeiras para compra de Notas do Tesouro Na- cional, Serie D - NTN-D."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3670"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003670
 

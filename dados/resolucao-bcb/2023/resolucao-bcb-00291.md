@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-291"
+id: "bcb:resolucao-bcb:291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "291"
 titulo: "Resolução BCB N° 291"
-data_publicacao: "2023-02-08"
+data: "2023-02-08"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco (RWA) relativa às exposições ao risco de variação do valor dos instrumentos financeiros derivativos em decorrência da variação da qualidade creditícia da contraparte (RWACVA), e altera a Circular nº 3.646, de 4 de março de 2013."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-08"
 ementa: "Estabelece os procedimentos para o cálculo da parcela dos ativos ponderados pelo risco (RWA) relativa às exposições ao risco de variação do valor dos instrumentos financeiros derivativos em decorrência da variação da qualidade creditícia da contraparte (RWACVA), e altera a Circular nº 3.646, de 4 de março de 2013."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 291
 

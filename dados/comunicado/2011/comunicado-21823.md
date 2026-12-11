@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21823"
+id: "bcb:comunicado:21823"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21823"
 titulo: "COMUNICADO N. 021823"
-data_publicacao: "2011-12-22"
+data: "2011-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na NOMINAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21823"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-22"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na NOMINAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21823"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021823
 

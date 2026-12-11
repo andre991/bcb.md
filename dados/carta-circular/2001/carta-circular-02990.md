@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2990"
+id: "bcb:carta-circular:2990"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2990"
 titulo: "Carta Circular Nº 2.990"
-data_publicacao: "2001-12-12"
+data: "2001-12-12"
 orgao: "Banco Central do Brasil"
+resumo: "Cria titulos e subtitulos contabeis no Cosif para registro de operacoes compromissadas e da outras providencias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2990"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-12"
 ementa: "Cria titulos e subtitulos contabeis no Cosif para registro de operacoes compromissadas e da outras providencias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2990"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.990
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-20"
+id: "bcb:resolucao-bcb:20"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "20"
 titulo: "Resolução BCB N° 20"
-data_publicacao: "2020-10-01"
+data: "2020-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a linha de redesconto a ser concedida, pelo Banco Central do Brasil, às instituições financeiras participantes diretas do Sistema de Pagamentos Instantâneos (SPI), de que trata a Resolução nº 4.781, de 20 de fevereiro de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=20"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-01"
 ementa: "Dispõe sobre a linha de redesconto a ser concedida, pelo Banco Central do Brasil, às instituições financeiras participantes diretas do Sistema de Pagamentos Instantâneos (SPI), de que trata a Resolução nº 4.781, de 20 de fevereiro de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=20"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 20
 

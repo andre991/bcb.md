@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-570"
+id: "bcb:instrucao-normativa-bcb:570"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "570"
 titulo: "Instrução Normativa BCB N° 570"
-data_publicacao: "2024-12-20"
+data: "2024-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a data-limite para a remessa das datas-bases dos meses de janeiro, fevereiro e março de 2025 do documento de código 4111 – Saldos Contábeis Diários, de que trata a Instrução Normativa BCB nº 524, de 18 de setembro de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=570"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-20"
 ementa: "Dispõe sobre a data-limite para a remessa das datas-bases dos meses de janeiro, fevereiro e março de 2025 do documento de código 4111 – Saldos Contábeis Diários, de que trata a Instrução Normativa BCB nº 524, de 18 de setembro de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=570"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 570
 

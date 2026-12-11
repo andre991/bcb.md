@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1958"
+id: "bcb:resolucao:1958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1958"
 titulo: "Resolução Nº 1.958"
-data_publicacao: "1992-08-13"
+data: "1992-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE PRORROGAÇÃO DE OPERAÇÕES DE EMPRÉSTIMO DO GOVERNO FEDERAL (EGF) - SAFRA DE VERÃO 1991/92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-13"
 ementa: "DISPÕE SOBRE PRORROGAÇÃO DE OPERAÇÕES DE EMPRÉSTIMO DO GOVERNO FEDERAL (EGF) - SAFRA DE VERÃO 1991/92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.958
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2696"
+id: "bcb:circular:2696"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2696"
 titulo: "Circular Nº 2.696"
-data_publicacao: "1996-06-21"
+data: "1996-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Define custos financeiros por deficiências nos recolhimentos compulsórios/encaixes obrigatórios e na conta Reservas Bancárias."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2696"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-21"
 ementa: "Define custos financeiros por deficiências nos recolhimentos compulsórios/encaixes obrigatórios e na conta Reservas Bancárias."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2696"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.696
 

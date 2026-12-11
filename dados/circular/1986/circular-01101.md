@@ -1,15 +1,20 @@
 ---
-id: "circular-1101"
+id: "bcb:circular:1101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1101"
 titulo: "Circular Nº 1.101"
-data_publicacao: "1986-12-30"
+data: "1986-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA DE ESTABILIZACAO ECONOMICA - DEMONSTRACOES FINANCEIRAS DE 31/12/86 DECRETO-LEI 2284, DE 10/03/86 PROCEDIMENTOS CONTABEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-30"
 ementa: "PROGRAMA DE ESTABILIZACAO ECONOMICA - DEMONSTRACOES FINANCEIRAS DE 31/12/86 DECRETO-LEI 2284, DE 10/03/86 PROCEDIMENTOS CONTABEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.101
 

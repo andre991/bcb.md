@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2164"
+id: "bcb:carta-circular:2164"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2164"
 titulo: "Carta Circular Nº 2.164"
-data_publicacao: "1991-05-13"
+data: "1991-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos contábeis, no Cosif, em face do disposto nas Circulares n.s 1.903, de 26.02.91, e 1.944, de 18.04.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2164"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-13"
 ementa: "Cria títulos contábeis, no Cosif, em face do disposto nas Circulares n.s 1.903, de 26.02.91, e 1.944, de 18.04.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2164"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.164
 

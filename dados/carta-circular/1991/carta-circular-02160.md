@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2160"
+id: "bcb:carta-circular:2160"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2160"
 titulo: "Carta Circular Nº 2.160"
-data_publicacao: "1991-04-15"
+data: "1991-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE QUE A AQUISICAO DE MAPAS, LIVROS, PUBLICACOES E ASSINATURAS DE PERIODICOS NO EXTERIOR, POR PESSOAS FISICAS, PODE SER EFETUADA, ALTERNATIVAMENTE, MEDIANTE VALES POSTAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2160"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-15"
 ementa: "ESTABELECE QUE A AQUISICAO DE MAPAS, LIVROS, PUBLICACOES E ASSINATURAS DE PERIODICOS NO EXTERIOR, POR PESSOAS FISICAS, PODE SER EFETUADA, ALTERNATIVAMENTE, MEDIANTE VALES POSTAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2160"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.160
 

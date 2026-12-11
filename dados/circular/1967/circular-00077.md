@@ -1,15 +1,20 @@
 ---
-id: "circular-77"
+id: "bcb:circular:77"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "77"
 titulo: "Circular Nº 77"
-data_publicacao: "1967-02-23"
+data: "1967-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA NORMAS E ESCLARECIMENTOS COM REFERENCIA A RES CMN 15/66, NO TOCANTE A DEPOSITOS BANCARIOS, COMISSAO DE PERMANENCIA E TRANSPORTE DE NUMERARIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=77"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-02-23"
 ementa: "DIVULGA NORMAS E ESCLARECIMENTOS COM REFERENCIA A RES CMN 15/66, NO TOCANTE A DEPOSITOS BANCARIOS, COMISSAO DE PERMANENCIA E TRANSPORTE DE NUMERARIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=77"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 77
 

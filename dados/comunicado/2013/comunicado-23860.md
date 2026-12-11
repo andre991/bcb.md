@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23860"
+id: "bcb:comunicado:23860"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23860"
 titulo: "Comunicado Nº 23.860"
-data_publicacao: "2013-05-03"
+data: "2013-05-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Dores do Indaiá Ltda. - Sicoob Credindaiá"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23860"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-03"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Dores do Indaiá Ltda. - Sicoob Credindaiá"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23860"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.860
 

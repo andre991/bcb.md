@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4604"
+id: "bcb:resolucao:4604"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4604"
 titulo: "Resolução N° 4.604"
-data_publicacao: "2017-10-19"
+data: "2017-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.922, de 25 de novembro de 2010, que dispõe sobre as aplicações dos recursos dos regimes próprios de previdência social instituídos pela União, Estados, Distrito Federal e Municípios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4604"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-10-19"
 ementa: "Altera a Resolução nº 3.922, de 25 de novembro de 2010, que dispõe sobre as aplicações dos recursos dos regimes próprios de previdência social instituídos pela União, Estados, Distrito Federal e Municípios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4604"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.604
 

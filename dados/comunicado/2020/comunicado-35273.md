@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35273"
+id: "bcb:comunicado:35273"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35273"
 titulo: "Comunicado N° 35.273"
-data_publicacao: "2020-03-06"
+data: "2020-03-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos inerentes à comunicação eletrônica de dados no âmbito do Sistema Financeiro Nacional (SFN), referentes às mensagens e aos arquivos de serviços em que o Departamento de Operações Bancárias e de Sistema de Pagamentos (Deban) seja a unidade de negócio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35273"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-06"
 ementa: "Divulga procedimentos inerentes à comunicação eletrônica de dados no âmbito do Sistema Financeiro Nacional (SFN), referentes às mensagens e aos arquivos de serviços em que o Departamento de Operações Bancárias e de Sistema de Pagamentos (Deban) seja a unidade de negócio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35273"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.273
 

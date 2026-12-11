@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2806"
+id: "bcb:carta-circular:2806"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2806"
 titulo: "Carta Circular Nº 2.806"
-data_publicacao: "1998-08-06"
+data: "1998-08-06"
 orgao: "Banco Central do Brasil"
+resumo: "Cria título no COSIF para registro das contas vinculadas remuneradas para constituição de garantias a operações de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2806"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-06"
 ementa: "Cria título no COSIF para registro das contas vinculadas remuneradas para constituição de garantias a operações de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2806"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.806
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3486"
+id: "bcb:resolucao:3486"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3486"
 titulo: "Resolução Nº 3.486"
-data_publicacao: "2007-08-03"
+data: "2007-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Institui linha de crédito especial, com subvenção econômica pela União, para financiamentos e empréstimos a empresas dos setores de calçados e artefatos de couro; de têxteis, exceto fiação; de confecção, inclusive linha lar, e de móveis de madeira."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3486"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-08-03"
 ementa: "Institui linha de crédito especial, com subvenção econômica pela União, para financiamentos e empréstimos a empresas dos setores de calçados e artefatos de couro; de têxteis, exceto fiação; de confecção, inclusive linha lar, e de móveis de madeira."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3486"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.486
 

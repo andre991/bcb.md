@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2386"
+id: "bcb:comunicado:2386"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2386"
 titulo: "COMUNICADO N. 002386"
-data_publicacao: "1991-05-07"
+data: "1991-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "PRESTA ESCLARECIMENTOS ACERCA DA CON- TRATACAO DE CAMBIO DE IMPORTACAO POSTE- RIORMENTE A 31.03.91."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2386"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-07"
 ementa: "PRESTA ESCLARECIMENTOS ACERCA DA CON- TRATACAO DE CAMBIO DE IMPORTACAO POSTE- RIORMENTE A 31.03.91."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2386"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002386
 

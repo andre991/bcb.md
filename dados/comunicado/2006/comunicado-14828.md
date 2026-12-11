@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14828"
+id: "bcb:comunicado:14828"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14828"
 titulo: "COMUNICADO N. 014828"
-data_publicacao: "2006-09-01"
+data: "2006-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Companhia de Arrendamento Mercantil Renault Do Brasil e Companhia de Crédito, Financiamento e Investimento Renault Do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14828"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-01"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Companhia de Arrendamento Mercantil Renault Do Brasil e Companhia de Crédito, Financiamento e Investimento Renault Do Brasil"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14828"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014828
 

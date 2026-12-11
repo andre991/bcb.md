@@ -1,15 +1,20 @@
 ---
-id: "circular-294"
+id: "bcb:circular:294"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "294"
 titulo: "Circular Nº 294"
-data_publicacao: "1976-03-12"
+data: "1976-03-12"
 orgao: "Banco Central do Brasil"
+resumo: "Altera os custos da assistência financeira de que trata a Resolução nº 168/1971."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=294"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-03-12"
 ementa: "Altera os custos da assistência financeira de que trata a Resolução nº 168/1971."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=294"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 294
 

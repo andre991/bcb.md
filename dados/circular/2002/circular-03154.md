@@ -1,15 +1,20 @@
 ---
-id: "circular-3154"
+id: "bcb:circular:3154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3154"
 titulo: "Circular Nº 3.154"
-data_publicacao: "2002-09-26"
+data: "2002-09-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic), aprovado pela Circular 3.108, de 10 de abril de 2002."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-09-26"
 ementa: "Altera o Regulamento do Sistema Especial de Liquidação e de Custódia (Selic), aprovado pela Circular 3.108, de 10 de abril de 2002."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.154
 

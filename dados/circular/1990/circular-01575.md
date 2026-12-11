@@ -1,15 +1,20 @@
 ---
-id: "circular-1575"
+id: "bcb:circular:1575"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1575"
 titulo: "Circular Nº 1.575"
-data_publicacao: "1990-02-06"
+data: "1990-02-06"
 orgao: "Banco Central do Brasil"
+resumo: "EXTINGUE A POSSIBILIDADE DE REALIZAÇÃO DE DEPÓSITOS SOB O REGIME DA RESOLUÇÃO Nº 1.646, E CIRCULAR Nº 1.541, AMBAS DE 6.10.89, QUANDO VINCULADOS A IMPORTAÇÕES FINANCIADAS POR PRAZOS INFERIORES A 360 DIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1575"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-02-06"
 ementa: "EXTINGUE A POSSIBILIDADE DE REALIZAÇÃO DE DEPÓSITOS SOB O REGIME DA RESOLUÇÃO Nº 1.646, E CIRCULAR Nº 1.541, AMBAS DE 6.10.89, QUANDO VINCULADOS A IMPORTAÇÕES FINANCIADAS POR PRAZOS INFERIORES A 360 DIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1575"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.575
 

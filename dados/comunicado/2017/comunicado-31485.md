@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31485"
+id: "bcb:comunicado:31485"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31485"
 titulo: "Comunicado N° 31.485"
-data_publicacao: "2017-12-15"
+data: "2017-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da JBCRED S.A. Sociedade de Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31485"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade da JBCRED S.A. Sociedade de Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31485"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.485
 

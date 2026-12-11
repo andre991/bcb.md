@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-677"
+id: "bcb:instrucao-normativa-bcb:677"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "677"
 titulo: "Instrução Normativa BCB N° 677"
-data_publicacao: "2025-10-29"
+data: "2025-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos e procedimentos a respeito da Resolução BCB nº 188, de 23 de fevereiro de 2022, que define e consolida as regras do recolhimento compulsório sobre recursos de depósitos de poupança."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=677"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-29"
 ementa: "Divulga esclarecimentos e procedimentos a respeito da Resolução BCB nº 188, de 23 de fevereiro de 2022, que define e consolida as regras do recolhimento compulsório sobre recursos de depósitos de poupança."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=677"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 677
 

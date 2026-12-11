@@ -1,15 +1,20 @@
 ---
-id: "circular-241"
+id: "bcb:circular:241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "241"
 titulo: "Circular Nº 241"
-data_publicacao: "1974-12-23"
+data: "1974-12-23"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que o programa de garantia da atividade agropecuária (Proagro) iniciará suas operações a partir de 1º/1/1975, e baixa normas complementares."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-12-23"
 ementa: "Comunica que o programa de garantia da atividade agropecuária (Proagro) iniciará suas operações a partir de 1º/1/1975, e baixa normas complementares."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 241
 

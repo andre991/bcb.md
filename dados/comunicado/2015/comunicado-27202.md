@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27202"
+id: "bcb:comunicado:27202"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27202"
 titulo: "Comunicado Nº 27.202"
-data_publicacao: "2015-02-04"
+data: "2015-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco J.P. Morgan S.A., J.P. Morgan Corretora de Câmbio e Valores Mobiliários S.A., J.P Morgan S.A. Distribuidora de Títulos e Valores Mobiliários e J.P. Morgan Chase Bank, National Association."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27202"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-04"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco J.P. Morgan S.A., J.P. Morgan Corretora de Câmbio e Valores Mobiliários S.A., J.P Morgan S.A. Distribuidora de Títulos e Valores Mobiliários e J.P. Morgan Chase Bank, National Association."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27202"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.202
 

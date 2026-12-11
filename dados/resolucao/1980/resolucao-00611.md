@@ -1,15 +1,20 @@
 ---
-id: "resolucao-611"
+id: "bcb:resolucao:611"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "611"
 titulo: "Resolução Nº 611"
-data_publicacao: "1980-04-29"
+data: "1980-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - COUROS E PELESDE BOVINOS - REDUCAO DA ALIQUOTA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=611"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-04-29"
 ementa: "IMPOSTO DE EXPORTACAO - COUROS E PELESDE BOVINOS - REDUCAO DA ALIQUOTA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=611"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 611
 

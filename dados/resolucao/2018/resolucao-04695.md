@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4695"
+id: "bcb:resolucao:4695"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4695"
 titulo: "Resolução N° 4.695"
-data_publicacao: "2018-11-27"
+data: "2018-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.922, de 25 de novembro de 2010, que dispõe sobre as aplicações dos recursos dos regimes próprios de previdência social instituídos pela União, Estados, Distrito Federal e Municípios e a Resolução nº 4.661, de 25 de maio de 2018, que dispõe sobre as diretrizes de aplicação dos recursos garantidores dos planos administrados pelas entidades fechadas de previdência complementar."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4695"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-27"
 ementa: "Altera a Resolução nº 3.922, de 25 de novembro de 2010, que dispõe sobre as aplicações dos recursos dos regimes próprios de previdência social instituídos pela União, Estados, Distrito Federal e Municípios e a Resolução nº 4.661, de 25 de maio de 2018, que dispõe sobre as diretrizes de aplicação dos recursos garantidores dos planos administrados pelas entidades fechadas de previdência complementar."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4695"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.695
 

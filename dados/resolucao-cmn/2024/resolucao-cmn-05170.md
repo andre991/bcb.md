@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5170"
+id: "bcb:resolucao-cmn:5170"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5170"
 titulo: "Resolução CMN N° 5.170"
-data_publicacao: "2024-08-22"
+data: "2024-08-22"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta o fator de ponderação incidente sobre as operações de custeio ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf, de que trata o MCR 6-2-12."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5170"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-08-22"
 ementa: "Ajusta o fator de ponderação incidente sobre as operações de custeio ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar – Pronaf, de que trata o MCR 6-2-12."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5170"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.170
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-53"
+id: "bcb:ato-de-diretor:53"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "53"
 titulo: "ATO-DE-DIRETOR N. 000053"
-data_publicacao: "1997-09-01"
+data: "1997-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido nas empresas BANCO EMPRESARIAL S.A. (CGC n. 32.067.787/0001-03) e EMPRESARIAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 36.240.497/0001-62), ambas em liquidacao extrajudicial, com sede em Sao Jose do Rio Preto (SP) e Rio de Janeiro (RJ), respectivamente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=53"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-09-01"
 ementa: "prorrogar, por 120 (cento e vinte) dias, o prazo para conclusao do inquerito procedido nas empresas BANCO EMPRESARIAL S.A. (CGC n. 32.067.787/0001-03) e EMPRESARIAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 36.240.497/0001-62), ambas em liquidacao extrajudicial, com sede em Sao Jose do Rio Preto (SP) e Rio de Janeiro (RJ), respectivamente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=53"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000053
 

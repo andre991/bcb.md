@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9927"
+id: "bcb:comunicado:9927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9927"
 titulo: "COMUNICADO N. 009927"
-data_publicacao: "2002-08-21"
+data: "2002-08-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa SELIC e seu viés, a partir de 22 de agosto de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-21"
 ementa: "Divulga a meta para a Taxa SELIC e seu viés, a partir de 22 de agosto de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009927
 

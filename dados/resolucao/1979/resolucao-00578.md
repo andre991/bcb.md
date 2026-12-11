@@ -1,15 +1,20 @@
 ---
-id: "resolucao-578"
+id: "bcb:resolucao:578"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "578"
 titulo: "Resolução Nº 578"
-data_publicacao: "1979-11-29"
+data: "1979-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO DO PERCENTUAL DA QUOTA DE CONTRIBUICAO INCIDENTE SOBRE OS PRECOS FOB \"AD VALOREM\" DE EXPORTACAO DO QUARTZO EM LASCAS - REDUCAO DE 40% PARA 20%. VER RESOLUCOES CMN 302, DE 10/10/74, 315, DE 31/12/74 E 410, DE 23/12/76. HISTORICO SOBRE O QUARTZO. VER VOTO CMN 346/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=578"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-11-29"
 ementa: "ALTERACAO DO PERCENTUAL DA QUOTA DE CONTRIBUICAO INCIDENTE SOBRE OS PRECOS FOB \"AD VALOREM\" DE EXPORTACAO DO QUARTZO EM LASCAS - REDUCAO DE 40% PARA 20%. VER RESOLUCOES CMN 302, DE 10/10/74, 315, DE 31/12/74 E 410, DE 23/12/76. HISTORICO SOBRE O QUARTZO. VER VOTO CMN 346/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=578"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 578
 

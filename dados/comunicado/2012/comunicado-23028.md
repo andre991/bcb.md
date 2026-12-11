@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23028"
+id: "bcb:comunicado:23028"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23028"
 titulo: "Comunicado Nº 23.028"
-data_publicacao: "2012-10-10"
+data: "2012-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a meta para a Taxa Selic, a partir de 11 de outubro de 2012."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23028"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-10-10"
 ementa: "Divulga a meta para a Taxa Selic, a partir de 11 de outubro de 2012."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23028"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.028
 

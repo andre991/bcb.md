@@ -1,15 +1,20 @@
 ---
-id: "circular-2216"
+id: "bcb:circular:2216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2216"
 titulo: "Circular Nº 2.216"
-data_publicacao: "1992-08-19"
+data: "1992-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O PRAZO MÍNIMO DE OPERAÇÕES CONTRATADAS A TAXAS FLUTUANTES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-19"
 ementa: "ALTERA O PRAZO MÍNIMO DE OPERAÇÕES CONTRATADAS A TAXAS FLUTUANTES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.216
 

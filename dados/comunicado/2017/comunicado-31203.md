@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31203"
+id: "bcb:comunicado:31203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31203"
 titulo: "Comunicado N° 31.203"
-data_publicacao: "2017-09-19"
+data: "2017-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica os limites para consulta às informações de clientes no âmbito do Sistema de Informações de Créditos (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-19"
 ementa: "Comunica os limites para consulta às informações de clientes no âmbito do Sistema de Informações de Créditos (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.203
 

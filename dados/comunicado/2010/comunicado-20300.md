@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20300"
+id: "bcb:comunicado:20300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20300"
 titulo: "COMUNICADO N. 020300"
-data_publicacao: "2010-11-10"
+data: "2010-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa nomeada para cargo de administração em administradora de consórcio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-11-10"
 ementa: "Divulga nome aprovado de pessoa nomeada para cargo de administração em administradora de consórcio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020300
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1159"
+id: "bcb:resolucao:1159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1159"
 titulo: "Resolução Nº 1.159"
-data_publicacao: "1986-07-24"
+data: "1986-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PROJETO NORDESTE - PROGRAMA DE DESENVOLVIMENTO DA REGIAO NORDESTE (PAPP). PROGRAMA DE APOIO AO PEQUENO PRODUTOR RURAL (PAPP). FINANCIAMENTO DAS DESPESAS DE CUSTEIO DO PRIMEIRO ANO. VER VOTO CMN 014/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-24"
 ementa: "CREDITO RURAL - PROJETO NORDESTE - PROGRAMA DE DESENVOLVIMENTO DA REGIAO NORDESTE (PAPP). PROGRAMA DE APOIO AO PEQUENO PRODUTOR RURAL (PAPP). FINANCIAMENTO DAS DESPESAS DE CUSTEIO DO PRIMEIRO ANO. VER VOTO CMN 014/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.159
 

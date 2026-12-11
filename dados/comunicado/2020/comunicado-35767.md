@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35767"
+id: "bcb:comunicado:35767"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35767"
 titulo: "Comunicado N° 35.767"
-data_publicacao: "2020-06-03"
+data: "2020-06-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a realização de operações compromissadas em moeda estrangeira pelo Banco Central do Brasil, mediante a venda, à vista, de títulos soberanos por instituição financeira para o Banco Central do Brasil, com simultânea assunção, pela vendedora, de compromisso de recompra de títulos com as mesmas características em data futura."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35767"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-06-03"
 ementa: "Divulga a realização de operações compromissadas em moeda estrangeira pelo Banco Central do Brasil, mediante a venda, à vista, de títulos soberanos por instituição financeira para o Banco Central do Brasil, com simultânea assunção, pela vendedora, de compromisso de recompra de títulos com as mesmas características em data futura."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35767"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.767
 

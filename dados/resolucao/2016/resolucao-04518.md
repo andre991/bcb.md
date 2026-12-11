@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4518"
+id: "bcb:resolucao:4518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4518"
 titulo: "Resolução N° 4.518"
-data_publicacao: "2016-08-24"
+data: "2016-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.284, de 5 de novembro de 2013, e altera e consolida as normas que dispõem sobre o Estatuto e o Regulamento do Fundo Garantidor do Cooperativismo de Crédito (FGCoop)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-08-24"
 ementa: "Altera a Resolução nº 4.284, de 5 de novembro de 2013, e altera e consolida as normas que dispõem sobre o Estatuto e o Regulamento do Fundo Garantidor do Cooperativismo de Crédito (FGCoop)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.518
 

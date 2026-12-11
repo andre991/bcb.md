@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9534"
+id: "bcb:comunicado:9534"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9534"
 titulo: "COMUNICADO N. 009534"
-data_publicacao: "2002-05-20"
+data: "2002-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite às instituições financeiras e bolsas de valores solicitação da Superintendência de Seguros Privados - SUSEP, referente a indisponibilidade de bens de ex-administradores da Martinelli Seguradora S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9534"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-20"
 ementa: "Transmite às instituições financeiras e bolsas de valores solicitação da Superintendência de Seguros Privados - SUSEP, referente a indisponibilidade de bens de ex-administradores da Martinelli Seguradora S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9534"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009534
 

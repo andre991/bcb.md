@@ -1,15 +1,20 @@
 ---
-id: "circular-1986"
+id: "bcb:circular:1986"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1986"
 titulo: "Circular Nº 1.986"
-data_publicacao: "1991-07-11"
+data: "1991-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "DETERMINA A PRESTAÇÃO DIÁRIA DAS INFORMAÇÕES REFERIDAS NA RESOLUÇÃO Nº 1.805/91, COM AS ALTERAÇÕES INTRODUZIDAS PELA RESOLUÇÃO Nº 1.826/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1986"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-11"
 ementa: "DETERMINA A PRESTAÇÃO DIÁRIA DAS INFORMAÇÕES REFERIDAS NA RESOLUÇÃO Nº 1.805/91, COM AS ALTERAÇÕES INTRODUZIDAS PELA RESOLUÇÃO Nº 1.826/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1986"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.986
 

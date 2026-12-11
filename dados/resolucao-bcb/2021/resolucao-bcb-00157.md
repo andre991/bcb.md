@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-157"
+id: "bcb:resolucao-bcb:157"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "157"
 titulo: "Resolução BCB N° 157"
-data_publicacao: "2021-10-28"
+data: "2021-10-28"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga atos normativos já revogados tacitamente, cujos efeitos tenham se exaurido no tempo ou vigentes, cuja necessidade ou cujo significado não pode ser identificado."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=157"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-28"
 ementa: "Revoga atos normativos já revogados tacitamente, cujos efeitos tenham se exaurido no tempo ou vigentes, cuja necessidade ou cujo significado não pode ser identificado."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=157"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 157
 

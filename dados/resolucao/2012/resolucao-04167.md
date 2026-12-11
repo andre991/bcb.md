@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4167"
+id: "bcb:resolucao:4167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4167"
 titulo: "Resolução Nº 4.167"
-data_publicacao: "2012-12-20"
+data: "2012-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação do art. 9º-B da Resolução nº 2.827, de 30 de março de 2001, ampliando o limite para contratação de operações de crédito de saneamento inseridas no Programa de Aceleração do Crescimento (PAC), e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-12-20"
 ementa: "Altera a redação do art. 9º-B da Resolução nº 2.827, de 30 de março de 2001, ampliando o limite para contratação de operações de crédito de saneamento inseridas no Programa de Aceleração do Crescimento (PAC), e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.167
 

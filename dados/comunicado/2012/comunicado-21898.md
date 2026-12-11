@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21898"
+id: "bcb:comunicado:21898"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21898"
 titulo: "Comunicado Nº 21.898"
-data_publicacao: "2012-01-17"
+data: "2012-01-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição do Banco Ideal S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21898"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-01-17"
 ementa: "Divulga Declaração de Propósito relativa à constituição do Banco Ideal S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21898"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 21.898
 

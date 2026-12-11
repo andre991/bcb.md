@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8786"
+id: "bcb:comunicado:8786"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8786"
 titulo: "COMUNICADO N. 008786"
-data_publicacao: "2001-08-27"
+data: "2001-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as instituicoes financeiras e bolsas de valores solicitacao de autorida- de judiciaria referente a levantamento de indisponibilidade de bens de ex- administradores do Banco Pontual S.A. - Em liquidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8786"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-27"
 ementa: "Transmite as instituicoes financeiras e bolsas de valores solicitacao de autorida- de judiciaria referente a levantamento de indisponibilidade de bens de ex- administradores do Banco Pontual S.A. - Em liquidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8786"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008786
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44724"
+id: "bcb:comunicado:44724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44724"
 titulo: "Comunicado N° 44.724"
-data_publicacao: "2026-02-12"
+data: "2026-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de sociedade de crédito direto, conforme consta do pedido de autorização para alteração de controle de 2 de dezembro de 2025"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-02-12"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de sociedade de crédito direto, conforme consta do pedido de autorização para alteração de controle de 2 de dezembro de 2025"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.724
 

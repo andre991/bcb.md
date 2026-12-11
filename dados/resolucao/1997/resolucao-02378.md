@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2378"
+id: "bcb:resolucao:2378"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2378"
 titulo: "Resolução Nº 2.378"
-data_publicacao: "1997-04-24"
+data: "1997-04-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de empréstimos ou financiamentos, ao amparo de recursos captados com base na Resolução nº 2.148, de 16.03.95, para os complexos industriais de fertilizantes e defensivos utilizados na agropecuária."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2378"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-04-24"
 ementa: "Dispõe sobre a concessão de empréstimos ou financiamentos, ao amparo de recursos captados com base na Resolução nº 2.148, de 16.03.95, para os complexos industriais de fertilizantes e defensivos utilizados na agropecuária."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2378"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.378
 

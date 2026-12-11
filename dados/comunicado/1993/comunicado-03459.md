@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3459"
+id: "bcb:comunicado:3459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3459"
 titulo: "COMUNICADO N. 003459"
-data_publicacao: "1993-08-17"
+data: "1993-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o fator de remuneracao das con- tas \"Depositos Especiais Remunerados- DER\"."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-17"
 ementa: "Divulga o fator de remuneracao das con- tas \"Depositos Especiais Remunerados- DER\"."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003459
 

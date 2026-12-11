@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3055"
+id: "bcb:resolucao:3055"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3055"
 titulo: "Resolução Nº 3.055"
-data_publicacao: "2002-12-19"
+data: "2002-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos das entidades fechadas de previdência complementar em cédulas de crédito bancário."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3055"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-19"
 ementa: "Dispõe sobre a aplicação de recursos das entidades fechadas de previdência complementar em cédulas de crédito bancário."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3055"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.055
 

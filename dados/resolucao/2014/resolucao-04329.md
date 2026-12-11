@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4329"
+id: "bcb:resolucao:4329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4329"
 titulo: "Resolução Nº 4.329"
-data_publicacao: "2014-04-25"
+data: "2014-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Resolução nº 3.198, de 27 de maio de 2004, que dispõe sobre a prestação de serviços de auditoria independente para as instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e para as câmaras e prestadores de serviços de compensação e de liquidação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-04-25"
 ementa: "Altera o Regulamento anexo à Resolução nº 3.198, de 27 de maio de 2004, que dispõe sobre a prestação de serviços de auditoria independente para as instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e para as câmaras e prestadores de serviços de compensação e de liquidação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.329
 

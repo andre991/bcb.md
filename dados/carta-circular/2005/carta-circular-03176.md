@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3176"
+id: "bcb:carta-circular:3176"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3176"
 titulo: "Carta Circular Nº 3.176"
-data_publicacao: "2005-03-14"
+data: "2005-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece sobre a remessa das informações relativas à Resolução nº 2.303, de 1996 - Serviços Tarifados e respectivos valores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3176"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-14"
 ementa: "Esclarece sobre a remessa das informações relativas à Resolução nº 2.303, de 1996 - Serviços Tarifados e respectivos valores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3176"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.176
 

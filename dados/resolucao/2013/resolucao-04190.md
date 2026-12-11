@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4190"
+id: "bcb:resolucao:4190"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4190"
 titulo: "Resolução Nº 4.190"
-data_publicacao: "2013-02-28"
+data: "2013-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga os prazos para contratação das linhas especiais de crédito de investimento e de custeio para os agricultores familiares enquadrados no Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) afetados pela seca ou estiagem na área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene), de que trata o Manual de Crédito Rural (MCR 10-19-7 e 9)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4190"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-02-28"
 ementa: "Prorroga os prazos para contratação das linhas especiais de crédito de investimento e de custeio para os agricultores familiares enquadrados no Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) afetados pela seca ou estiagem na área de atuação da Superintendência de Desenvolvimento do Nordeste (Sudene), de que trata o Manual de Crédito Rural (MCR 10-19-7 e 9)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4190"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.190
 

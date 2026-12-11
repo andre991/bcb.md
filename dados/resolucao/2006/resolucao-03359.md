@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3359"
+id: "bcb:resolucao:3359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3359"
 titulo: "Resolução Nº 3.359"
-data_publicacao: "2006-04-05"
+data: "2006-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a comercialização de trigo ao amparo da Linha Especial de Crédito (LEC)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-04-05"
 ementa: "Dispõe sobre a comercialização de trigo ao amparo da Linha Especial de Crédito (LEC)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.359
 

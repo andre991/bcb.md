@@ -1,15 +1,20 @@
 ---
-id: "circular-2892"
+id: "bcb:circular:2892"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2892"
 titulo: "Circular Nº 2.892"
-data_publicacao: "1999-05-27"
+data: "1999-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece diretrizes com vistas à implementação de plano destinado a assegurar a continuidade operacional e a integridade das informações das instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcio, ante eventuais situações emergenciais que possam afetar os sistemas eletrônicos de informação automatizados na passagem para o ano 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2892"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-05-27"
 ementa: "Estabelece diretrizes com vistas à implementação de plano destinado a assegurar a continuidade operacional e a integridade das informações das instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e administradoras de consórcio, ante eventuais situações emergenciais que possam afetar os sistemas eletrônicos de informação automatizados na passagem para o ano 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2892"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.892
 

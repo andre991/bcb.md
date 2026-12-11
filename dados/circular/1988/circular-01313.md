@@ -1,15 +1,20 @@
 ---
-id: "circular-1313"
+id: "bcb:circular:1313"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1313"
 titulo: "Circular Nº 1.313"
-data_publicacao: "1988-04-29"
+data: "1988-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "CONVERSOES EM INVESTIMENTO, NAO SUJEITAS A LEILAO, DE DEPOSITOS CONSTITUIDOS NO BANCO CENTRAL - FIXACAO DE TETOS PARA LIBERACAO DOS RECURSOS, CONSTITUIDOS SOB A CIRCULAR 230, DE 29/08/74 E DA RESOLUCAO 432, DE 23/06/77, EM US$200 MILHOES PARA MAIO DE 1988."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1313"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-04-29"
 ementa: "CONVERSOES EM INVESTIMENTO, NAO SUJEITAS A LEILAO, DE DEPOSITOS CONSTITUIDOS NO BANCO CENTRAL - FIXACAO DE TETOS PARA LIBERACAO DOS RECURSOS, CONSTITUIDOS SOB A CIRCULAR 230, DE 29/08/74 E DA RESOLUCAO 432, DE 23/06/77, EM US$200 MILHOES PARA MAIO DE 1988."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1313"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.313
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2203"
+id: "bcb:carta-circular:2203"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2203"
 titulo: "Carta Circular Nº 2.203"
-data_publicacao: "1991-08-23"
+data: "1991-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Operações de consórcios - instrução de processos - institui modelos de declarações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2203"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-08-23"
 ementa: "Operações de consórcios - instrução de processos - institui modelos de declarações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2203"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.203
 

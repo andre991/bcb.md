@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30167"
+id: "bcb:comunicado:30167"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30167"
 titulo: "Comunicado N° 30.167"
-data_publicacao: "2016-11-22"
+data: "2016-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Solidez Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30167"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-11-22"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Solidez Corretora de Câmbio, Títulos e Valores Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30167"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.167
 

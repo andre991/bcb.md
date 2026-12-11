@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2215"
+id: "bcb:carta-circular:2215"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2215"
 titulo: "Carta Circular Nº 2.215"
-data_publicacao: "1991-09-03"
+data: "1991-09-03"
 orgao: "Banco Central do Brasil"
+resumo: "Cria títulos e subtítulos no COSIF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2215"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-03"
 ementa: "Cria títulos e subtítulos no COSIF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2215"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.215
 

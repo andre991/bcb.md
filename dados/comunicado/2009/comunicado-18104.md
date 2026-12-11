@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18104"
+id: "bcb:comunicado:18104"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18104"
 titulo: "COMUNICADO N. 018104"
-data_publicacao: "2009-02-20"
+data: "2009-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Unicred Norte do Paraná - Cooperativa de Economia e Crédito Mútuo dos Médicos, Profissionais da Área da Saúde e Empresários da Região Norte do Paraná Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18104"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Unicred Norte do Paraná - Cooperativa de Economia e Crédito Mútuo dos Médicos, Profissionais da Área da Saúde e Empresários da Região Norte do Paraná Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18104"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018104
 

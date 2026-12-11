@@ -1,15 +1,20 @@
 ---
-id: "circular-2927"
+id: "bcb:circular:2927"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2927"
 titulo: "Circular Nº 2.927"
-data_publicacao: "1999-09-08"
+data: "1999-09-08"
 orgao: "Banco Central do Brasil"
+resumo: "Reduz a alíquota do recolhimento compulsório/encaixe obrigatório sobre recursos à vista, de que trata a Circular nº 2.700, de 28 de junho de 1996."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2927"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-08"
 ementa: "Reduz a alíquota do recolhimento compulsório/encaixe obrigatório sobre recursos à vista, de que trata a Circular nº 2.700, de 28 de junho de 1996."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2927"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.927
 

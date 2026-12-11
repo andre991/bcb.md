@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14950"
+id: "bcb:comunicado:14950"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14950"
 titulo: "COMUNICADO N. 014950"
-data_publicacao: "2006-10-05"
+data: "2006-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimento para cadastramento, no Registro Comum de Operações Rurais (RECOR) do Sistema de Informações Banco Central (Sisbacen), das operações de custeio agrícola dos produtores rurais enquadrados no Grupo \"B\" do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14950"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-05"
 ementa: "Divulga procedimento para cadastramento, no Registro Comum de Operações Rurais (RECOR) do Sistema de Informações Banco Central (Sisbacen), das operações de custeio agrícola dos produtores rurais enquadrados no Grupo \"B\" do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14950"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014950
 

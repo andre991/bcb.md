@@ -1,15 +1,20 @@
 ---
-id: "circular-917"
+id: "bcb:circular:917"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "917"
 titulo: "Circular Nº 917"
-data_publicacao: "1985-02-25"
+data: "1985-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que os bancos comerciais, as caixas econômicas e as cooperativas de crédito poderão manter, em suas dependências, mais de uma conta de depósitos, pessoal ou conjunta, em nome de uma mesma pessoa física."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=917"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-02-25"
 ementa: "Comunica que os bancos comerciais, as caixas econômicas e as cooperativas de crédito poderão manter, em suas dependências, mais de uma conta de depósitos, pessoal ou conjunta, em nome de uma mesma pessoa física."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=917"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 917
 

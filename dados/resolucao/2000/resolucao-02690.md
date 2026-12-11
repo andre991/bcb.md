@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2690"
+id: "bcb:resolucao:2690"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2690"
 titulo: "Resolução Nº 2.690"
-data_publicacao: "2000-01-28"
+data: "2000-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas que disciplinam a constituição, a organização e o funcionamento das bolsas de valores."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2690"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-01-28"
 ementa: "Altera e consolida as normas que disciplinam a constituição, a organização e o funcionamento das bolsas de valores."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2690"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.690
 

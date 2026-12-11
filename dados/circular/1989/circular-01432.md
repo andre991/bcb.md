@@ -1,15 +1,20 @@
 ---
-id: "circular-1432"
+id: "bcb:circular:1432"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1432"
 titulo: "Circular Nº 1.432"
-data_publicacao: "1989-01-26"
+data: "1989-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa os novos percentuais de recolhimento compulsório, incidentes nos depósitos à vista dos bancos comerciais, e encaixe obrigatório sobre depósitos à vista movimentáveis por cheque das caixas econômicas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1432"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-26"
 ementa: "Fixa os novos percentuais de recolhimento compulsório, incidentes nos depósitos à vista dos bancos comerciais, e encaixe obrigatório sobre depósitos à vista movimentáveis por cheque das caixas econômicas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1432"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.432
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2445"
+id: "bcb:carta-circular:2445"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2445"
 titulo: "Carta Circular Nº 2.445"
-data_publicacao: "1994-03-21"
+data: "1994-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Cria codigo de classificacao para as operacoes amparadas pela Resolucao n. 1.927, de 18.05.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2445"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-03-21"
 ementa: "Cria codigo de classificacao para as operacoes amparadas pela Resolucao n. 1.927, de 18.05.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2445"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.445
 

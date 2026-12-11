@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2742"
+id: "bcb:resolucao:2742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2742"
 titulo: "Resolução Nº 2.742"
-data_publicacao: "2000-06-28"
+data: "2000-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o prazo para adaptação da modalidade de investimento estrangeiro mencionada no Regulamento Anexo IV à Resolução nº 1.289, de 1987, às disposições da Resolução nº 2.689, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-28"
 ementa: "Dispõe sobre o prazo para adaptação da modalidade de investimento estrangeiro mencionada no Regulamento Anexo IV à Resolução nº 1.289, de 1987, às disposições da Resolução nº 2.689, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.742
 

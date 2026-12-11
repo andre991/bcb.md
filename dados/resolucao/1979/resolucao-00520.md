@@ -1,15 +1,20 @@
 ---
-id: "resolucao-520"
+id: "bcb:resolucao:520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "520"
 titulo: "Resolução Nº 520"
-data_publicacao: "1979-03-14"
+data: "1979-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - PRAZOS MAXIMOS DE FINANCIAMENTO - BANCOS COMERCIAIS - ELEVACAO DO PERCENTUAL DAS \"APLICACOES PRIORITARIAS\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-03-14"
 ementa: "SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - PRAZOS MAXIMOS DE FINANCIAMENTO - BANCOS COMERCIAIS - ELEVACAO DO PERCENTUAL DAS \"APLICACOES PRIORITARIAS\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 520
 

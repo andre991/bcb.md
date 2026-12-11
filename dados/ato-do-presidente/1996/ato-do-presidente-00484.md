@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-484"
+id: "bcb:ato-do-presidente:484"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "484"
 titulo: "ATO-PRESI N. 000484"
-data_publicacao: "1996-02-12"
+data: "1996-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. EDUARDO FELIX BIANCHINI das funcoes de liquidante da IRMAOS GUIMARAES - CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 59.312.306/0001-26), em liquidacao extrajudicial e com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=484"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-02-12"
 ementa: "I - dispensar o Sr. EDUARDO FELIX BIANCHINI das funcoes de liquidante da IRMAOS GUIMARAES - CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS LTDA. (CGC n. 59.312.306/0001-26), em liquidacao extrajudicial e com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=484"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000484
 

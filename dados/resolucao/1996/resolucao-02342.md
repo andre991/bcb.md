@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2342"
+id: "bcb:resolucao:2342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2342"
 titulo: "Resolução Nº 2.342"
-data_publicacao: "1996-12-13"
+data: "1996-12-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o pagamento das importações brasileiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-13"
 ementa: "Dispõe sobre o pagamento das importações brasileiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.342
 

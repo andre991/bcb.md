@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9068"
+id: "bcb:comunicado:9068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9068"
 titulo: "COMUNICADO N. 009068"
-data_publicacao: "2001-12-04"
+data: "2001-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga esclarecimentos e recomendações sobre ofertas de doações provenientes do exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-12-04"
 ementa: "Divulga esclarecimentos e recomendações sobre ofertas de doações provenientes do exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009068
 

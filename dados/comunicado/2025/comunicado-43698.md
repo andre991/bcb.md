@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43698"
+id: "bcb:comunicado:43698"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43698"
 titulo: "Comunicado N° 43.698"
-data_publicacao: "2025-08-19"
+data: "2025-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 16, 17 e 18 de agosto de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43698"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-08-19"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 16, 17 e 18 de agosto de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43698"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.698
 

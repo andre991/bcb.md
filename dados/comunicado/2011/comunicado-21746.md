@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21746"
+id: "bcb:comunicado:21746"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21746"
 titulo: "COMUNICADO N. 021746"
-data_publicacao: "2011-12-01"
+data: "2011-12-01"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21746"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-01"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21746"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021746
 

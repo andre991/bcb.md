@@ -1,15 +1,20 @@
 ---
-id: "resolucao-107"
+id: "bcb:resolucao:107"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "107"
 titulo: "Resolução Nº 107"
-data_publicacao: "1969-02-03"
+data: "1969-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "TRANSFERENCIAS DE AGENCIAS BANCARIAS DE BANCOS COMERCIAIS. REGULAMENTACAO. ALTERACAO DA RESOLUCAO 72, DE 17/11/67."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=107"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-02-03"
 ementa: "TRANSFERENCIAS DE AGENCIAS BANCARIAS DE BANCOS COMERCIAIS. REGULAMENTACAO. ALTERACAO DA RESOLUCAO 72, DE 17/11/67."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=107"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 107
 

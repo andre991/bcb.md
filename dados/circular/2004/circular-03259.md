@@ -1,15 +1,20 @@
 ---
-id: "circular-3259"
+id: "bcb:circular:3259"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3259"
 titulo: "Circular Nº 3.259"
-data_publicacao: "2004-09-28"
+data: "2004-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o registro contábil dos recursos recebidos pelos grupos de consórcio em formação."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3259"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-28"
 ementa: "Altera o registro contábil dos recursos recebidos pelos grupos de consórcio em formação."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3259"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.259
 

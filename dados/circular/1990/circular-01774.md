@@ -1,15 +1,20 @@
 ---
-id: "circular-1774"
+id: "bcb:circular:1774"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1774"
 titulo: "Circular Nº 1.774"
-data_publicacao: "1990-07-10"
+data: "1990-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDOS DE APLICACOES DE CURTO PRAZO - DECRETO 99374/90 - ADAPTACAO DA REGULAMENTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1774"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-10"
 ementa: "FUNDOS DE APLICACOES DE CURTO PRAZO - DECRETO 99374/90 - ADAPTACAO DA REGULAMENTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1774"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.774
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2818"
+id: "bcb:resolucao:2818"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2818"
 titulo: "Resolução Nº 2.818"
-data_publicacao: "2001-02-22"
+data: "2001-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo estabelecido no no art. 4º, parágrafo único, da Resolução nº 2.791, de 2000."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2818"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-02-22"
 ementa: "Prorroga o prazo estabelecido no no art. 4º, parágrafo único, da Resolução nº 2.791, de 2000."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2818"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.818
 

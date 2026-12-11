@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-783"
+id: "bcb:ato-do-presidente:783"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "783"
 titulo: "ATO-PRESI N. 000783"
-data_publicacao: "1998-02-16"
+data: "1998-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar a liquidacao extrajudicial do MILBANCO S.A. (CGC n. 17.346.222/0001-63), com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=783"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-02-16"
 ementa: "I - decretar a liquidacao extrajudicial do MILBANCO S.A. (CGC n. 17.346.222/0001-63), com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=783"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000783
 

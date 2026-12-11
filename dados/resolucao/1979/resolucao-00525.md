@@ -1,15 +1,20 @@
 ---
-id: "resolucao-525"
+id: "bcb:resolucao:525"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "525"
 titulo: "Resolução Nº 525"
-data_publicacao: "1979-03-14"
+data: "1979-03-14"
 orgao: "Banco Central do Brasil"
+resumo: "PROPOE QUE SEJA DEFINIDO QUE, NO CASO DE TITULOS DE RENDA PREFIXADA, O ADICIONAL DE 10% DO IMPOSTO DE RENDA RETIDO NA FONTE, INSTITUIDO PELO ARTIGO SEGUNDO DO DECRETO-LEI 1672, DE 16/02/79, NAO E DEVIDO SOBRE O IMPOSTO DE 50% INSTITUIDO POR MEIO DO ARTIGO SETIMO DO DECRETO-LEI 1641, DE 07/12/78, MESMO QUANDO FACULTADA A RESPECTIVA DEDUCAO NA DECLARACAO DE RENDIMENTOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=525"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-03-14"
 ementa: "PROPOE QUE SEJA DEFINIDO QUE, NO CASO DE TITULOS DE RENDA PREFIXADA, O ADICIONAL DE 10% DO IMPOSTO DE RENDA RETIDO NA FONTE, INSTITUIDO PELO ARTIGO SEGUNDO DO DECRETO-LEI 1672, DE 16/02/79, NAO E DEVIDO SOBRE O IMPOSTO DE 50% INSTITUIDO POR MEIO DO ARTIGO SETIMO DO DECRETO-LEI 1641, DE 07/12/78, MESMO QUANDO FACULTADA A RESPECTIVA DEDUCAO NA DECLARACAO DE RENDIMENTOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=525"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 525
 

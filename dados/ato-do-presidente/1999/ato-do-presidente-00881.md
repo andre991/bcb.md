@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-881"
+id: "bcb:ato-do-presidente:881"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "881"
 titulo: "ATO-PRESI N. 000881"
-data_publicacao: "1999-11-05"
+data: "1999-11-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudicial a que foi submetido, por Ato de 15.10.92, publicado no Diario Oficial da Uniao de 16.10.92, o CONSORCIO BANDEIRANTE S/C LTDA. (CNPJ n. 55.750.921/0001-63), com sede em Aracatuba (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=881"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-11-05"
 ementa: "I - declarar cessada a liquidacao extrajudicial a que foi submetido, por Ato de 15.10.92, publicado no Diario Oficial da Uniao de 16.10.92, o CONSORCIO BANDEIRANTE S/C LTDA. (CNPJ n. 55.750.921/0001-63), com sede em Aracatuba (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=881"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000881
 

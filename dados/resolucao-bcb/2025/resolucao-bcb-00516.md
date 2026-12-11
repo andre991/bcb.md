@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-516"
+id: "bcb:resolucao-bcb:516"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "516"
 titulo: "Resolução BCB N° 516"
-data_publicacao: "2025-10-29"
+data: "2025-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.870, de 19 de dezembro de 2017, que dispõe sobre o fornecimento de informações relativas a operações de crédito ao Sistema de Informações de Créditos – SCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=516"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-10-29"
 ementa: "Altera a Circular nº 3.870, de 19 de dezembro de 2017, que dispõe sobre o fornecimento de informações relativas a operações de crédito ao Sistema de Informações de Créditos – SCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=516"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 516
 

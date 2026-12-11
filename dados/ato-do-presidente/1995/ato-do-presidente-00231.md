@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-231"
+id: "bcb:ato-do-presidente:231"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "231"
 titulo: "ATO-PRESI N. 000231"
-data_publicacao: "1995-03-02"
+data: "1995-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. RAFFAELE CUPELLO das funcoes de liquidante da ETICA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade do Rio de Ja- neiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=231"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-03-02"
 ementa: "I - dispensar o Sr. RAFFAELE CUPELLO das funcoes de liquidante da ETICA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. - Em Liquidacao Extrajudicial, com sede na cidade do Rio de Ja- neiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=231"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000231
 

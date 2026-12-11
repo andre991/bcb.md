@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4222"
+id: "bcb:resolucao:4222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4222"
 titulo: "Resolução Nº 4.222"
-data_publicacao: "2013-05-23"
+data: "2013-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas que dispõem sobre o estatuto e o regulamento do Fundo Garantidor de Créditos (FGC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-23"
 ementa: "Altera e consolida as normas que dispõem sobre o estatuto e o regulamento do Fundo Garantidor de Créditos (FGC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.222
 

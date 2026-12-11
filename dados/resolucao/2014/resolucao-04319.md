@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4319"
+id: "bcb:resolucao:4319"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4319"
 titulo: "Resolução Nº 4.319"
-data_publicacao: "2014-03-27"
+data: "2014-03-27"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta as transferências internacionais em reais em contas de depósito em moeda nacional tituladas por organismo internacional acreditado pelo Governo brasileiro, domiciliado ou com sede no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4319"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-03-27"
 ementa: "Regulamenta as transferências internacionais em reais em contas de depósito em moeda nacional tituladas por organismo internacional acreditado pelo Governo brasileiro, domiciliado ou com sede no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4319"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.319
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4835"
+id: "bcb:comunicado:4835"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4835"
 titulo: "COMUNICADO N. 004835"
-data_publicacao: "1995-10-17"
+data: "1995-10-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF refe- rentes aos dias 14, 15 e 16 de outu- bro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4835"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-17"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF refe- rentes aos dias 14, 15 e 16 de outu- bro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4835"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004835
 

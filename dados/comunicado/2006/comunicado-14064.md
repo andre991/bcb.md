@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14064"
+id: "bcb:comunicado:14064"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14064"
 titulo: "COMUNICADO N. 014064"
-data_publicacao: "2006-01-12"
+data: "2006-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a liberação, exclusi- vamente para fins de testes de homologação, do Sistema de In- formações de Crédito do Banco Central - SCR, de que trata a Circular 3.098, de 2002, para as cooperativas de crédito e sociedades de crédito ao micro- empreendedor, nos termos do art. 1º, inciso II e § 1º, da Circular 3.310, de 12 de janei- ro de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14064"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-01-12"
 ementa: "Comunica a liberação, exclusi- vamente para fins de testes de homologação, do Sistema de In- formações de Crédito do Banco Central - SCR, de que trata a Circular 3.098, de 2002, para as cooperativas de crédito e sociedades de crédito ao micro- empreendedor, nos termos do art. 1º, inciso II e § 1º, da Circular 3.310, de 12 de janei- ro de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14064"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014064
 

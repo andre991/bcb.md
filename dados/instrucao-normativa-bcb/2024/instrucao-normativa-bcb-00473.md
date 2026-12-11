@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-473"
+id: "bcb:instrucao-normativa-bcb:473"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "473"
 titulo: "Instrução Normativa BCB N° 473"
-data_publicacao: "2024-05-23"
+data: "2024-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 210, de 21 de dezembro de 2021, que altera e consolida os procedimentos de remessa do Balancete e do Balanço Patrimonial Analítico do Conglomerado Prudencial e os procedimentos de registro das instituições que não integram conglomerado prudencial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=473"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-05-23"
 ementa: "Altera a Instrução Normativa BCB nº 210, de 21 de dezembro de 2021, que altera e consolida os procedimentos de remessa do Balancete e do Balanço Patrimonial Analítico do Conglomerado Prudencial e os procedimentos de registro das instituições que não integram conglomerado prudencial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=473"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 473
 

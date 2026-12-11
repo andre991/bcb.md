@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15348"
+id: "bcb:comunicado:15348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15348"
 titulo: "COMUNICADO N. 015348"
-data_publicacao: "2007-02-15"
+data: "2007-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Safra de Investimentos S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-15"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção no Banco Safra de Investimentos S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015348
 

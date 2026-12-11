@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1666"
+id: "bcb:resolucao:1666"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1666"
 titulo: "Resolução Nº 1.666"
-data_publicacao: "1989-11-29"
+data: "1989-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - CACAUICULTURA - REESCALONAMENTO DOS VENCIMENTOS DAS OPERACOES DE CREDITO RURAL REALIZADAS COM RECURSOS DE QUALQUER ORIGEM, INCLUSIVE DO ORCAMENTO DAS OPERACOES OFICIAIS DE CREDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1666"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-11-29"
 ementa: "CREDITO RURAL - CACAUICULTURA - REESCALONAMENTO DOS VENCIMENTOS DAS OPERACOES DE CREDITO RURAL REALIZADAS COM RECURSOS DE QUALQUER ORIGEM, INCLUSIVE DO ORCAMENTO DAS OPERACOES OFICIAIS DE CREDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1666"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.666
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-625"
+id: "bcb:circular:625"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "625"
 titulo: "Circular Nº 625"
-data_publicacao: "1981-04-01"
+data: "1981-04-01"
 orgao: "Banco Central do Brasil"
+resumo: "CONVOCACAO DE ASSEMBLEIA GERAL PELAS INSTITUICOES FINANCEIRAS OU OUTRAS ENTIDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL - EXIGENCIA DA MENCAO DOS NOMES DAS PESSOAS RESPONSAVEIS PELA CONVOCACAO, NOS EDITAIS OU ANUNCIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=625"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-04-01"
 ementa: "CONVOCACAO DE ASSEMBLEIA GERAL PELAS INSTITUICOES FINANCEIRAS OU OUTRAS ENTIDADES AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL - EXIGENCIA DA MENCAO DOS NOMES DAS PESSOAS RESPONSAVEIS PELA CONVOCACAO, NOS EDITAIS OU ANUNCIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=625"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 625
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2897"
+id: "bcb:resolucao:2897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2897"
 titulo: "Resolução Nº 2.897"
-data_publicacao: "2001-10-31"
+data: "2001-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre consolidação e alongamento de dívidas, ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé), e sobre prorrogação dos prazos de vencimento dos financiamentos de lavouras de café, amparados em recursos do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-31"
 ementa: "Dispõe sobre consolidação e alongamento de dívidas, ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé), e sobre prorrogação dos prazos de vencimento dos financiamentos de lavouras de café, amparados em recursos do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.897
 

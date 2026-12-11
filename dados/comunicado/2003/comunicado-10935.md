@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10935"
+id: "bcb:comunicado:10935"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10935"
 titulo: "COMUNICADO N. 010935"
-data_publicacao: "2003-04-14"
+data: "2003-04-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na cooperativa de Crédito Mútuo dos microempresários, pequenos empresários e microempreendedores de Francisco Beltrão - Siccob Cresud"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10935"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-14"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na cooperativa de Crédito Mútuo dos microempresários, pequenos empresários e microempreendedores de Francisco Beltrão - Siccob Cresud"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10935"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010935
 

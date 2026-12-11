@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3691"
+id: "bcb:resolucao:3691"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3691"
 titulo: "Resolução Nº 3.691"
-data_publicacao: "2009-03-23"
+data: "2009-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.622, de 9 de outubro de 2008."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3691"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-23"
 ementa: "Altera a Resolução nº 3.622, de 9 de outubro de 2008."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3691"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.691
 

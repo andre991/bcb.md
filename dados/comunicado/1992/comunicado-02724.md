@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2724"
+id: "bcb:comunicado:2724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2724"
 titulo: "COMUNICADO N. 002724"
-data_publicacao: "1992-02-27"
+data: "1992-02-27"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O DIA DE AQUISICAO, NO MES DE MARCO DE 1992, DE QUOTAS DO FUNDO DE DESENVOLVIMENTO SOCIAL POR PARTE DOS FUNDOS DE APLICACAO FINANCEIRA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-02-27"
 ementa: "ALTERA O DIA DE AQUISICAO, NO MES DE MARCO DE 1992, DE QUOTAS DO FUNDO DE DESENVOLVIMENTO SOCIAL POR PARTE DOS FUNDOS DE APLICACAO FINANCEIRA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002724
 

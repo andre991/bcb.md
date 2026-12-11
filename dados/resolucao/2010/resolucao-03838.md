@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3838"
+id: "bcb:resolucao:3838"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3838"
 titulo: "Resolução Nº 3.838"
-data_publicacao: "2010-02-25"
+data: "2010-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera dispositivos da Resolução nº 3.739, de 22 de junho de 2009, que instituiu o Programa de Capitalização de Cooperativas Agropecuárias (Procap-Agro)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3838"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-25"
 ementa: "Altera dispositivos da Resolução nº 3.739, de 22 de junho de 2009, que instituiu o Programa de Capitalização de Cooperativas Agropecuárias (Procap-Agro)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3838"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.838
 

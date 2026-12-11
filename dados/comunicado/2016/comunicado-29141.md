@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29141"
+id: "bcb:comunicado:29141"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29141"
 titulo: "Comunicado N° 29.141"
-data_publicacao: "2016-02-25"
+data: "2016-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 23 de março de 2016, a autorização para operar no mercado de câmbio detida pela Mônaco Câmbio e Turismo Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29141"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-02-25"
 ementa: "Divulga que, em 23 de março de 2016, a autorização para operar no mercado de câmbio detida pela Mônaco Câmbio e Turismo Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29141"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.141
 

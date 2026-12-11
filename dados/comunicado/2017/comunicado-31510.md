@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31510"
+id: "bcb:comunicado:31510"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31510"
 titulo: "Comunicado N° 31.510"
-data_publicacao: "2017-12-22"
+data: "2017-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira, o Redutor-R e a Taxa Referencial-TR relativos ao dia 21 de dezembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31510"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-22"
 ementa: "Divulga a Taxa Básica Financeira, o Redutor-R e a Taxa Referencial-TR relativos ao dia 21 de dezembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31510"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.510
 

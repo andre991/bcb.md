@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1113"
+id: "bcb:ato-do-presidente:1113"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1113"
 titulo: "ATO-PRESI N. 001113"
-data_publicacao: "2006-02-23"
+data: "2006-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "retificar a denominação social do \"CONSÓRCIO NACIONAL OBJETIVA LTDA.\" para \"OBJETIVA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA.\", CNPJ 79.197.976/0001-56, com sede em Curitiba (PR), cuja liquidação extrajudicial foi decretada pelo ATO PRESI 1.103, de 28 de setembro de 2005."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1113"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-23"
 ementa: "retificar a denominação social do \"CONSÓRCIO NACIONAL OBJETIVA LTDA.\" para \"OBJETIVA ADMINISTRADORA DE CONSÓRCIOS S/C LTDA.\", CNPJ 79.197.976/0001-56, com sede em Curitiba (PR), cuja liquidação extrajudicial foi decretada pelo ATO PRESI 1.103, de 28 de setembro de 2005."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1113"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001113
 

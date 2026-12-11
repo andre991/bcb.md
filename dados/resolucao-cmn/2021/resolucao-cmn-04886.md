@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4886"
+id: "bcb:resolucao-cmn:4886"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4886"
 titulo: "Resolução CMN N° 4.886"
-data_publicacao: "2021-01-28"
+data: "2021-01-28"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta regras aplicáveis à linha de financiamento para atendimento a cooperados, de que trata a Seção 2 (Atendimento a Cooperados) do Capítulo 5 (Créditos a Cooperativas de Produção Agropecuária) do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4886"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-01-28"
 ementa: "Ajusta regras aplicáveis à linha de financiamento para atendimento a cooperados, de que trata a Seção 2 (Atendimento a Cooperados) do Capítulo 5 (Créditos a Cooperativas de Produção Agropecuária) do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4886"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.886
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7820"
+id: "bcb:comunicado:7820"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7820"
 titulo: "COMUNICADO N. 007820"
-data_publicacao: "2000-09-01"
+data: "2000-09-01"
 orgao: "Banco Central do Brasil"
+resumo: "ZONEAMENTO GEOGRAFICO."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7820"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-01"
 ementa: "ZONEAMENTO GEOGRAFICO."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7820"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007820
 

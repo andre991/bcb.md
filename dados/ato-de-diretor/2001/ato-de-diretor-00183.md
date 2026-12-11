@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-183"
+id: "bcb:ato-de-diretor:183"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "183"
 titulo: "ATO-DE-DIRETOR N. 000183"
-data_publicacao: "2001-11-27"
+data: "2001-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar Marcelo Margalho Martins da função de relator da Comissão nomeada pelo ATO DE DIRETOR 175, de 29.10.2001, publicado no Diário Oficial da União de 01.11.2001, para proceder a INQUÉRITO na empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS EM EMPRESAS PRIVADAS DE TELECOMUNICAÇÕES - CREDITEL - Em liquidação extrajudicial - (CNPJ 27.059.344/0001-22), com sede em Vitória (ES);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=183"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-11-27"
 ementa: "I - dispensar Marcelo Margalho Martins da função de relator da Comissão nomeada pelo ATO DE DIRETOR 175, de 29.10.2001, publicado no Diário Oficial da União de 01.11.2001, para proceder a INQUÉRITO na empresa COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS EMPREGADOS EM EMPRESAS PRIVADAS DE TELECOMUNICAÇÕES - CREDITEL - Em liquidação extrajudicial - (CNPJ 27.059.344/0001-22), com sede em Vitória (ES);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=183"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000183
 

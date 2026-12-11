@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21012"
+id: "bcb:comunicado:21012"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21012"
 titulo: "COMUNICADO N. 021012"
-data_publicacao: "2011-05-06"
+data: "2011-05-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituição financeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21012"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-05-06"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de órgãos estatutários de instituição financeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21012"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021012
 

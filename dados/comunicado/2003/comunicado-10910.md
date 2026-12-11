@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10910"
+id: "bcb:comunicado:10910"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10910"
 titulo: "COMUNICADO N. 010910"
-data_publicacao: "2003-04-08"
+data: "2003-04-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 05, 06 e 07 de abril de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10910"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-04-08"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 05, 06 e 07 de abril de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10910"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010910
 

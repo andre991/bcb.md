@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-38"
+id: "bcb:resolucao-bcb:38"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "38"
 titulo: "Resolução BCB N° 38"
-data_publicacao: "2020-11-11"
+data: "2020-11-11"
 orgao: "Banco Central do Brasil"
+resumo: "Consolida a remessa de informações sobre cotistas de fundos de investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=38"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-11"
 ementa: "Consolida a remessa de informações sobre cotistas de fundos de investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=38"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 38
 

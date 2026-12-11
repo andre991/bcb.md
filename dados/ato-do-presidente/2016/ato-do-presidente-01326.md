@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1326"
+id: "bcb:ato-do-presidente:1326"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1326"
 titulo: "Ato do Presidente N° 1.326"
-data_publicacao: "2016-09-06"
+data: "2016-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial da Catedral Corretora de Câmbio e Títulos Mobiliários Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1326"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-09-06"
 ementa: "Declara cessada a liquidação extrajudicial da Catedral Corretora de Câmbio e Títulos Mobiliários Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1326"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.326
 

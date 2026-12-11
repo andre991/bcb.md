@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23148"
+id: "bcb:comunicado:23148"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23148"
 titulo: "Comunicado Nº 23.148"
-data_publicacao: "2012-11-22"
+data: "2012-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os sistemas de compensação e de liquidação em funcionamento no âmbito do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23148"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-11-22"
 ementa: "Divulga os sistemas de compensação e de liquidação em funcionamento no âmbito do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23148"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.148
 

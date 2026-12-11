@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2057"
+id: "bcb:comunicado:2057"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2057"
 titulo: "COMUNICADO N. 002057"
-data_publicacao: "1990-03-19"
+data: "1990-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A NOVA COMPOSICAO DO MEIO CIR- CULANTE, INFORMANDO QUAIS AS CEDULAS E MOEDAS QUE PERDERAO O PODER LIBERATO- RIO, EM DECORRENCIA DA REFORMA MONETA- RIA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2057"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-19"
 ementa: "COMUNICA A NOVA COMPOSICAO DO MEIO CIR- CULANTE, INFORMANDO QUAIS AS CEDULAS E MOEDAS QUE PERDERAO O PODER LIBERATO- RIO, EM DECORRENCIA DA REFORMA MONETA- RIA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2057"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002057
 

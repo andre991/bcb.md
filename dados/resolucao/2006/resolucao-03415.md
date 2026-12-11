@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3415"
+id: "bcb:resolucao:3415"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3415"
 titulo: "Resolução Nº 3.415"
-data_publicacao: "2006-10-13"
+data: "2006-10-13"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta o inciso II do art. 5º da Lei nº 10.260, de 12 de julho de 2001, que trata do Fundo de Financiamento ao Estudante do Ensino Superior - FIES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3415"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-10-13"
 ementa: "Regulamenta o inciso II do art. 5º da Lei nº 10.260, de 12 de julho de 2001, que trata do Fundo de Financiamento ao Estudante do Ensino Superior - FIES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3415"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.415
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2932"
+id: "bcb:circular:2932"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2932"
 titulo: "Circular Nº 2.932"
-data_publicacao: "1999-09-30"
+data: "1999-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relativamente ao exercício de cargos em órgãos estatutários de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2932"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-09-30"
 ementa: "Estabelece procedimentos relativamente ao exercício de cargos em órgãos estatutários de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2932"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.932
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1265"
+id: "bcb:circular:1265"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1265"
 titulo: "Circular Nº 1.265"
-data_publicacao: "1987-12-18"
+data: "1987-12-18"
 orgao: "Banco Central do Brasil"
+resumo: "AGENTES FINANCEIROS DO SISTEMA FINANCEIRO DA HABITACAO (SFH) - APLICACOES DA FAIXA LIVRE SUSPENSAO DO CONTINGENCIAMENTO DE QUE TRATA A RESOLUCAO 1385, DE 27/08/87 ALTERACAO DO ITEM 3 DA CIRCULAR 1214, DE 04/08/87 REVOGACAO DA CIRCULAR 1241, DE 22/10/87 E DA CARTA-CIRCULAR 1716, DE 09/09/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1265"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-18"
 ementa: "AGENTES FINANCEIROS DO SISTEMA FINANCEIRO DA HABITACAO (SFH) - APLICACOES DA FAIXA LIVRE SUSPENSAO DO CONTINGENCIAMENTO DE QUE TRATA A RESOLUCAO 1385, DE 27/08/87 ALTERACAO DO ITEM 3 DA CIRCULAR 1214, DE 04/08/87 REVOGACAO DA CIRCULAR 1241, DE 22/10/87 E DA CARTA-CIRCULAR 1716, DE 09/09/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1265"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.265
 

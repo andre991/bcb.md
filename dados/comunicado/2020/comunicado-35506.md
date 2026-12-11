@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35506"
+id: "bcb:comunicado:35506"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35506"
 titulo: "Comunicado N° 35.506"
-data_publicacao: "2020-04-13"
+data: "2020-04-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Redenção Administradora de Consorcio Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35506"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-13"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Redenção Administradora de Consorcio Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35506"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.506
 

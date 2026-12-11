@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42675"
+id: "bcb:comunicado:42675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42675"
 titulo: "Comunicado N° 42.675"
-data_publicacao: "2025-01-08"
+data: "2025-01-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em integrar o grupo de controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-08"
 ementa: "Divulga nome de pessoa com interesse em integrar o grupo de controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.675
 

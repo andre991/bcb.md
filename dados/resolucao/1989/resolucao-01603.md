@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1603"
+id: "bcb:resolucao:1603"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1603"
 titulo: "Resolução Nº 1.603"
-data_publicacao: "1989-05-11"
+data: "1989-05-11"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO AGRICOLA - ADITAMENTO AO VOTO CMN 054, DE 22/02/89, QUE ESTABELECEU AS DIRETRIZES E REGRAS PARA O FINANCIAMENTO DE CUSTEIO DA SAFRA DE TRIGO (IRRIGADO E SEQUEIRO), TRITICALE, AVEIA, CENTEIO E CEVADA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1603"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-05-11"
 ementa: "CREDITO AGRICOLA - ADITAMENTO AO VOTO CMN 054, DE 22/02/89, QUE ESTABELECEU AS DIRETRIZES E REGRAS PARA O FINANCIAMENTO DE CUSTEIO DA SAFRA DE TRIGO (IRRIGADO E SEQUEIRO), TRITICALE, AVEIA, CENTEIO E CEVADA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1603"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.603
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-532"
+id: "bcb:ato-de-diretor:532"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "532"
 titulo: "Ato de Diretor Nº 532"
-data_publicacao: "2014-10-29"
+data: "2014-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Vila Velha Administradora de Consórcios Ltda. - Em liquidação extrajudicial. Prorroga o prazo para conclusão do inquérito."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=532"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-29"
 ementa: "Vila Velha Administradora de Consórcios Ltda. - Em liquidação extrajudicial. Prorroga o prazo para conclusão do inquérito."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=532"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato de Diretor Nº 532
 

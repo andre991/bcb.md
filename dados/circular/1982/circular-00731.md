@@ -1,15 +1,20 @@
 ---
-id: "circular-731"
+id: "bcb:circular:731"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "731"
 titulo: "Circular Nº 731"
-data_publicacao: "1982-09-14"
+data: "1982-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a incidência de percentuais de recolhimento compulsório tendo em vista a Resolução nº 761/1982 que dispõe sobre o recolhimento, por bancos comerciais, bancos de desenvolvimento e banco de investimento de taxa percentual sobre o crescimento dos depósitos a prazo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=731"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-09-14"
 ementa: "Dispõe sobre a incidência de percentuais de recolhimento compulsório tendo em vista a Resolução nº 761/1982 que dispõe sobre o recolhimento, por bancos comerciais, bancos de desenvolvimento e banco de investimento de taxa percentual sobre o crescimento dos depósitos a prazo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=731"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 731
 

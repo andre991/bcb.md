@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-951"
+id: "bcb:ato-do-presidente:951"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "951"
 titulo: "ATO-PRESI N. 000951"
-data_publicacao: "2002-01-18"
+data: "2002-01-18"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar ORLANDO SILVA DANTAS das funções de liquidante do BANCO COMERCIAL BANCESA S.A. - Em liquidação extrajudicial - (CNPJ 07.814.999/0001-51), com sede em Fortaleza (CE);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=951"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-18"
 ementa: "I - dispensar ORLANDO SILVA DANTAS das funções de liquidante do BANCO COMERCIAL BANCESA S.A. - Em liquidação extrajudicial - (CNPJ 07.814.999/0001-51), com sede em Fortaleza (CE);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=951"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000951
 

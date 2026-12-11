@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-388"
+id: "bcb:instrucao-normativa-bcb:388"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "388"
 titulo: "Instrução Normativa BCB N° 388"
-data_publicacao: "2023-06-06"
+data: "2023-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a redação das Cartas Circulares ns. 3.850, 3.851, 3.852, 3.853 e 3.854, todas de 19 de dezembro de 2017."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=388"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-06"
 ementa: "Altera a redação das Cartas Circulares ns. 3.850, 3.851, 3.852, 3.853 e 3.854, todas de 19 de dezembro de 2017."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=388"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 388
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3871"
+id: "bcb:circular:3871"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3871"
 titulo: "Circular N° 3.871"
-data_publicacao: "2017-12-21"
+data: "2017-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o Convênio de Pagamentos e Créditos Recíprocos (CCR) e revoga a Circular nº 3.688, de 16 de dezembro de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3871"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-21"
 ementa: "Dispõe sobre o Convênio de Pagamentos e Créditos Recíprocos (CCR) e revoga a Circular nº 3.688, de 16 de dezembro de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3871"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.871
 

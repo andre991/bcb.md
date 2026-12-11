@@ -1,15 +1,20 @@
 ---
-id: "circular-1850"
+id: "bcb:circular:1850"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1850"
 titulo: "Circular Nº 1.850"
-data_publicacao: "1990-11-22"
+data: "1990-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "DEFINICAO DAS REGRAS DE CONVERSAO DOS RECURSOS RECOLHIDOS AO BANCO CENTRAL POR INSUFICIENCIA DE APLICACOES EM FINANCIAMENTOS HABITACIONAIS E ALTERACOES NO DEMONSTRATIVO DE DIRECIONAMENTO DE APLICACOES DOS AGENTES FINANCEIROS DO SISTEMA FINANCEIRO DA HABITACAO (SFH). DEMONSTRATIVO DAS OBRIGATORIEDADES DE APLICACAO - POUPANCA LIVRE E PECULIO MAPA 4."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1850"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-11-22"
 ementa: "DEFINICAO DAS REGRAS DE CONVERSAO DOS RECURSOS RECOLHIDOS AO BANCO CENTRAL POR INSUFICIENCIA DE APLICACOES EM FINANCIAMENTOS HABITACIONAIS E ALTERACOES NO DEMONSTRATIVO DE DIRECIONAMENTO DE APLICACOES DOS AGENTES FINANCEIROS DO SISTEMA FINANCEIRO DA HABITACAO (SFH). DEMONSTRATIVO DAS OBRIGATORIEDADES DE APLICACAO - POUPANCA LIVRE E PECULIO MAPA 4."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1850"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.850
 

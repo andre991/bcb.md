@@ -1,15 +1,20 @@
 ---
-id: "circular-3459"
+id: "bcb:circular:3459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3459"
 titulo: "Circular Nº 3.459"
-data_publicacao: "2009-07-20"
+data: "2009-07-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a amostra de que trata o art. 1º da Resolução nº 3.354, de 31 de março de 2006, para fins de cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-07-20"
 ementa: "Divulga a amostra de que trata o art. 1º da Resolução nº 3.354, de 31 de março de 2006, para fins de cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.459
 

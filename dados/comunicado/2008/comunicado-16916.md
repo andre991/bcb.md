@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16916"
+id: "bcb:comunicado:16916"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16916"
 titulo: "COMUNICADO N. 016916"
-data_publicacao: "2008-05-20"
+data: "2008-05-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Safra de Investimento S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16916"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-05-20"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração no Banco Safra de Investimento S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16916"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016916
 

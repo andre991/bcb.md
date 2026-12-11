@@ -1,15 +1,20 @@
 ---
-id: "circular-3968"
+id: "bcb:circular:3968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3968"
 titulo: "Circular N° 3.968"
-data_publicacao: "2019-10-31"
+data: "2019-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Circular nº 3.743, de 8 de janeiro de 2015, disciplinando a exigência de interoperabilidade entre sistemas de registro que ofertam o registro de um mesmo tipo de ativo financeiro para constituição de ônus e gravames sobre esses ativos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-31"
 ementa: "Altera o Regulamento anexo à Circular nº 3.743, de 8 de janeiro de 2015, disciplinando a exigência de interoperabilidade entre sistemas de registro que ofertam o registro de um mesmo tipo de ativo financeiro para constituição de ônus e gravames sobre esses ativos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.968
 

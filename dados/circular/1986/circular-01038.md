@@ -1,15 +1,20 @@
 ---
-id: "circular-1038"
+id: "bcb:circular:1038"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1038"
 titulo: "Circular Nº 1.038"
-data_publicacao: "1986-06-05"
+data: "1986-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - APLICACAO EM INVESTIMENTO AGROPECUARIO RECURSOS A MINI E PEQUENOS PRODUTORES COMPLEMENTACAO AS DETERMINACOES DAS RESOLUCOES 1130 E 1131, DE 15/05/86 E DA CIRCULAR 1030, DE 15/05/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1038"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-06-05"
 ementa: "CREDITO RURAL - APLICACAO EM INVESTIMENTO AGROPECUARIO RECURSOS A MINI E PEQUENOS PRODUTORES COMPLEMENTACAO AS DETERMINACOES DAS RESOLUCOES 1130 E 1131, DE 15/05/86 E DA CIRCULAR 1030, DE 15/05/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1038"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.038
 

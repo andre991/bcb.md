@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1703"
+id: "bcb:resolucao:1703"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1703"
 titulo: "Resolução Nº 1.703"
-data_publicacao: "1990-04-26"
+data: "1990-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE ENCARGOS FINANCEIROS PARA AS OPERAÇÕES DE CRÉDITO RURAL E AGROINDUSTRIAL, CONTRATADAS COM RECURSOS DO ORÇAMENTO DAS OPERAÇÕES OFICIAIS DE CRÉDITO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1703"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-26"
 ementa: "ESTABELECE ENCARGOS FINANCEIROS PARA AS OPERAÇÕES DE CRÉDITO RURAL E AGROINDUSTRIAL, CONTRATADAS COM RECURSOS DO ORÇAMENTO DAS OPERAÇÕES OFICIAIS DE CRÉDITO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1703"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.703
 

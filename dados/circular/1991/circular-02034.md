@@ -1,15 +1,20 @@
 ---
-id: "circular-2034"
+id: "bcb:circular:2034"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2034"
 titulo: "Circular Nº 2.034"
-data_publicacao: "1991-09-09"
+data: "1991-09-09"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critério para transferência de LBC para o SELIC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2034"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-09"
 ementa: "Estabelece critério para transferência de LBC para o SELIC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2034"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.034
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2316"
+id: "bcb:circular:2316"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2316"
 titulo: "Circular Nº 2.316"
-data_publicacao: "1993-05-26"
+data: "1993-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "ELIMINA OS LIMITES PARA A AQUISIÇÃO DE MOEDA ESTRANGEIRA NAS VIAGENS COM DESTINO AOS PAÍSES SIGNATÁRIOS DO TRATADO DE ASSUNÇÃO (MERCOSUL)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2316"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-05-26"
 ementa: "ELIMINA OS LIMITES PARA A AQUISIÇÃO DE MOEDA ESTRANGEIRA NAS VIAGENS COM DESTINO AOS PAÍSES SIGNATÁRIOS DO TRATADO DE ASSUNÇÃO (MERCOSUL)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2316"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.316
 

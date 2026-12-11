@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8829"
+id: "bcb:comunicado:8829"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8829"
 titulo: "COMUNICADO N. 008829"
-data_publicacao: "2001-09-10"
+data: "2001-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Uniletra S/A Sociedade de Credito Financiamento e Investimento"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8829"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-10"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Uniletra S/A Sociedade de Credito Financiamento e Investimento"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8829"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008829
 

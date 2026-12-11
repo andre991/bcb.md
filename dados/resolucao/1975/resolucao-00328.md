@@ -1,15 +1,20 @@
 ---
-id: "resolucao-328"
+id: "bcb:resolucao:328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "328"
 titulo: "Resolução Nº 328"
-data_publicacao: "1975-07-04"
+data: "1975-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas referentes à vedação, para as sociedades corretoras de títulos e valores mobiliários, da manutenção de carteira própria de ações."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-07-04"
 ementa: "Baixa normas referentes à vedação, para as sociedades corretoras de títulos e valores mobiliários, da manutenção de carteira própria de ações."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 328
 

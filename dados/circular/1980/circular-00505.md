@@ -1,15 +1,20 @@
 ---
-id: "circular-505"
+id: "bcb:circular:505"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "505"
 titulo: "Circular Nº 505"
-data_publicacao: "1980-02-21"
+data: "1980-02-21"
 orgao: "Banco Central do Brasil"
+resumo: "POLITICA DE GARANTIA DE PRECOS MINIMOS - REGULAMENTO DO PROGRAMA DO PROGRAMA PARA SUA EXECUCAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=505"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-02-21"
 ementa: "POLITICA DE GARANTIA DE PRECOS MINIMOS - REGULAMENTO DO PROGRAMA DO PROGRAMA PARA SUA EXECUCAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=505"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 505
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2175"
+id: "bcb:carta-circular:2175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2175"
 titulo: "Carta Circular Nº 2.175"
-data_publicacao: "1991-06-05"
+data: "1991-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "SOLICITA INFORMACOES RELATIVAS A QUALIFICACAO DAS INSTITUICOES ADMINISTRADORAS, PARA EFEITO DE ENQUADRAMENTO NAS DISPOSICOES DA CIRCULAR 1941, DE 17/04/91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-06-05"
 ementa: "SOLICITA INFORMACOES RELATIVAS A QUALIFICACAO DAS INSTITUICOES ADMINISTRADORAS, PARA EFEITO DE ENQUADRAMENTO NAS DISPOSICOES DA CIRCULAR 1941, DE 17/04/91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.175
 

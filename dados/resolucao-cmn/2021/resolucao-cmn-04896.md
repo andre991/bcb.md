@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4896"
+id: "bcb:resolucao-cmn:4896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4896"
 titulo: "Resolução CMN N° 4.896"
-data_publicacao: "2021-02-26"
+data: "2021-02-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Admite o cumprimento da exigibilidade de crédito rural dos Recursos Obrigatórios (MCR 6-2) com operações de investimento realizadas com beneficiários do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e amplia, em caráter excepcional, o prazo de reembolso de operações contratadas no âmbito da linha de crédito de industrialização para Agroindústria Familiar, de que trata a Seção 11 (Pronaf Industrialização de Agroindústria Familiar) do Capítulo 10 (Pronaf) do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-26"
 ementa: "Admite o cumprimento da exigibilidade de crédito rural dos Recursos Obrigatórios (MCR 6-2) com operações de investimento realizadas com beneficiários do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e amplia, em caráter excepcional, o prazo de reembolso de operações contratadas no âmbito da linha de crédito de industrialização para Agroindústria Familiar, de que trata a Seção 11 (Pronaf Industrialização de Agroindústria Familiar) do Capítulo 10 (Pronaf) do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.896
 

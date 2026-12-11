@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31207"
+id: "bcb:comunicado:31207"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31207"
 titulo: "Comunicado N° 31.207"
-data_publicacao: "2017-09-19"
+data: "2017-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Minasmáquinas Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31207"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-19"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Minasmáquinas Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31207"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.207
 

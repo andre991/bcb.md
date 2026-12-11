@@ -1,15 +1,20 @@
 ---
-id: "resolucao-897"
+id: "bcb:resolucao:897"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "897"
 titulo: "Resolução Nº 897"
-data_publicacao: "1984-03-13"
+data: "1984-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - FIXA, EM 27,42%, A ALIQUOTA CALCULADA SOBRE O VALOR FOB DA OPERACAO, SEM DEDUCOES, PARA EXPORTACAO DE PRODUTOS SIDERURGICOS EXCLUSIVAMENTE PARA OS ESTADOS UNIDOS DA AMERICA - LAMINADOS PLANOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=897"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1984-03-13"
 ementa: "IMPOSTO DE EXPORTACAO - FIXA, EM 27,42%, A ALIQUOTA CALCULADA SOBRE O VALOR FOB DA OPERACAO, SEM DEDUCOES, PARA EXPORTACAO DE PRODUTOS SIDERURGICOS EXCLUSIVAMENTE PARA OS ESTADOS UNIDOS DA AMERICA - LAMINADOS PLANOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=897"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 897
 

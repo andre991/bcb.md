@@ -1,15 +1,20 @@
 ---
-id: "circular-1829"
+id: "bcb:circular:1829"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1829"
 titulo: "Circular Nº 1.829"
-data_publicacao: "1990-10-25"
+data: "1990-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "INSTITUICAO DO DOCUMENTO DE REPASSE DE ARRECADACOES (DRA) - DESTINADO AS ARRECADACOES DECORRENTES DE CONTRIBUICOES PREVIDENCIARIAS, DO FGTS E DE IMPOSTOS ESTADUAIS E MUNICIPAIS - O FORMULARIO SERA PADRONIZADO PELO BANCO DO BRASIL S/A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1829"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-25"
 ementa: "INSTITUICAO DO DOCUMENTO DE REPASSE DE ARRECADACOES (DRA) - DESTINADO AS ARRECADACOES DECORRENTES DE CONTRIBUICOES PREVIDENCIARIAS, DO FGTS E DE IMPOSTOS ESTADUAIS E MUNICIPAIS - O FORMULARIO SERA PADRONIZADO PELO BANCO DO BRASIL S/A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1829"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.829
 

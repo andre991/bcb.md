@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4394"
+id: "bcb:resolucao:4394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4394"
 titulo: "Resolução Nº 4.394"
-data_publicacao: "2014-12-19"
+data: "2014-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o primeiro trimestre de 2015."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-12-19"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o primeiro trimestre de 2015."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.394
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-1348"
+id: "bcb:circular:1348"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1348"
 titulo: "Circular Nº 1.348"
-data_publicacao: "1988-08-17"
+data: "1988-08-17"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA COSIF - CONSOLIDACAO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL - DILACAO DE PRAZO DE ENTREGA - FIXACAO DE PRAZOS PARA A DATA-BASE DE 31/07/1988: A) ATE 26/08/1988, PARA DEMONSTRATIVOS ENCAMINHADOS ATRAVES DE FORMA IMPRESSA; B) ATE 31/08/1988, PARA DEMONSTRATIVOS EMCAMINHADOS ATRAVES DE MEIOS MAGNETICOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1348"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-08-17"
 ementa: "SISTEMA COSIF - CONSOLIDACAO CONTABIL DAS INSTITUICOES DO SISTEMA FINANCEIRO NACIONAL - DILACAO DE PRAZO DE ENTREGA - FIXACAO DE PRAZOS PARA A DATA-BASE DE 31/07/1988: A) ATE 26/08/1988, PARA DEMONSTRATIVOS ENCAMINHADOS ATRAVES DE FORMA IMPRESSA; B) ATE 31/08/1988, PARA DEMONSTRATIVOS EMCAMINHADOS ATRAVES DE MEIOS MAGNETICOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1348"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.348
 

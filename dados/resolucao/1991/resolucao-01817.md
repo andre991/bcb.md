@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1817"
+id: "bcb:resolucao:1817"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1817"
 titulo: "Resolução Nº 1.817"
-data_publicacao: "1991-04-15"
+data: "1991-04-15"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA AS CONDIÇÕES PARA FINANCIAMENTO DE CUSTEIO DE TRIGO E TRITICALE - SAFRA 1991."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1817"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-15"
 ementa: "DIVULGA AS CONDIÇÕES PARA FINANCIAMENTO DE CUSTEIO DE TRIGO E TRITICALE - SAFRA 1991."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1817"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.817
 

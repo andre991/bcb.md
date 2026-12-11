@@ -1,15 +1,20 @@
 ---
-id: "circular-1943"
+id: "bcb:circular:1943"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1943"
 titulo: "Circular Nº 1.943"
-data_publicacao: "1991-04-18"
+data: "1991-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS COMPLEMENTARES PARA O CONTINGENCIAMENTO DO CRÉDITO DETERMINADO PELA RESOLUÇÃO Nº 1.715, DE 29.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1943"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-18"
 ementa: "ESTABELECE NORMAS COMPLEMENTARES PARA O CONTINGENCIAMENTO DO CRÉDITO DETERMINADO PELA RESOLUÇÃO Nº 1.715, DE 29.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1943"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.943
 

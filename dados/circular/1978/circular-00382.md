@@ -1,15 +1,20 @@
 ---
-id: "circular-382"
+id: "bcb:circular:382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "382"
 titulo: "Circular Nº 382"
-data_publicacao: "1978-06-30"
+data: "1978-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "COMERCIALIZACAO DAS SAFRAS AGROPECUARIAS 1978 1979 DE CAFE - PROGRAMACAO DE REDESCONTO - BASES DE FINANCIAMENTO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-06-30"
 ementa: "COMERCIALIZACAO DAS SAFRAS AGROPECUARIAS 1978 1979 DE CAFE - PROGRAMACAO DE REDESCONTO - BASES DE FINANCIAMENTO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 382
 

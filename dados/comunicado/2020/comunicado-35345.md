@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35345"
+id: "bcb:comunicado:35345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35345"
 titulo: "Comunicado N° 35.345"
-data_publicacao: "2020-03-17"
+data: "2020-03-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Safra S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-03-17"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Safra S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.345
 

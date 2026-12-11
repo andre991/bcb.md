@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4475"
+id: "bcb:resolucao:4475"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4475"
 titulo: "Resolução N° 4.475"
-data_publicacao: "2016-03-31"
+data: "2016-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o segundo trimestre de 2016."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4475"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-03-31"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o segundo trimestre de 2016."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4475"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.475
 

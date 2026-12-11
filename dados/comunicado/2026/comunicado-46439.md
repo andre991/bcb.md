@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46439"
+id: "bcb:comunicado:46439"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46439"
 titulo: "Comunicado N° 46.439"
-data_publicacao: "2026-12-04"
+data: "2026-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a decretação da liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda., a nomeação da liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46439"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-12-04"
 ementa: "Comunica a decretação da liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda., a nomeação da liquidante extrajudicial e a indisponibilidade dos bens dos controladores e dos ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46439"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.439
 

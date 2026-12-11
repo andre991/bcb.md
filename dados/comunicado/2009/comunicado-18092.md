@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18092"
+id: "bcb:comunicado:18092"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18092"
 titulo: "COMUNICADO N. 018092"
-data_publicacao: "2009-02-19"
+data: "2009-02-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de constituição do Standard Chartered Bank (Brasil) S.A. - Banco de Investimento e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18092"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-19"
 ementa: "Divulga Declaração de Propósito de constituição do Standard Chartered Bank (Brasil) S.A. - Banco de Investimento e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18092"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018092
 

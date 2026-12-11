@@ -1,15 +1,20 @@
 ---
-id: "circular-54"
+id: "bcb:circular:54"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "54"
 titulo: "Circular Nº 54"
-data_publicacao: "1966-10-05"
+data: "1966-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "COMPANHIA DE SEGURO - INSTITUI SERVICO DE COBRANCA DE PREMIOS E CONEXOS RESULTANTES DE CONTRATOS DE SEGURO, PELA REDE BANCARIA NACIONAL, COM BASE NO DISPOSTO NO ARTIGO PRIMEIRO DO DECRETO 59/95, DE 08/09/66."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=54"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-10-05"
 ementa: "COMPANHIA DE SEGURO - INSTITUI SERVICO DE COBRANCA DE PREMIOS E CONEXOS RESULTANTES DE CONTRATOS DE SEGURO, PELA REDE BANCARIA NACIONAL, COM BASE NO DISPOSTO NO ARTIGO PRIMEIRO DO DECRETO 59/95, DE 08/09/66."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=54"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 54
 

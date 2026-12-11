@@ -1,15 +1,20 @@
 ---
-id: "circular-2744"
+id: "bcb:circular:2744"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2744"
 titulo: "Circular Nº 2.744"
-data_publicacao: "1997-02-28"
+data: "1997-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a linha especial de reestruturação da carteira de ativos e/ou do passivo de instituição financeira estadual, contemplada pelo Programa de Incentivo à Redução do Setor Público Estadual na Atividade Bancária (PROES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2744"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-28"
 ementa: "Regulamenta a linha especial de reestruturação da carteira de ativos e/ou do passivo de instituição financeira estadual, contemplada pelo Programa de Incentivo à Redução do Setor Público Estadual na Atividade Bancária (PROES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2744"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.744
 

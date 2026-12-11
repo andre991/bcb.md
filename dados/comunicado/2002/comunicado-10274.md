@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10274"
+id: "bcb:comunicado:10274"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10274"
 titulo: "COMUNICADO N. 010274"
-data_publicacao: "2002-10-16"
+data: "2002-10-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10274"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-16"
 ementa: "Divulga a atuacao do Banco Central do Brasil no Mercado de Cambio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10274"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010274
 

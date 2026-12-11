@@ -1,15 +1,20 @@
 ---
-id: "circular-1444"
+id: "bcb:circular:1444"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1444"
 titulo: "Circular Nº 1.444"
-data_publicacao: "1989-02-16"
+data: "1989-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o item 6 da Circular nº 1.398/1988, dispondo sobre os saldos contábeis dos valores constantes do ativo permanente - diferido, relativos a aquisição de pontos pelas instituições financeiras junto ao BCB."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1444"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-16"
 ementa: "Altera o item 6 da Circular nº 1.398/1988, dispondo sobre os saldos contábeis dos valores constantes do ativo permanente - diferido, relativos a aquisição de pontos pelas instituições financeiras junto ao BCB."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1444"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.444
 

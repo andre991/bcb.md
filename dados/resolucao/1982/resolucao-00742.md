@@ -1,15 +1,20 @@
 ---
-id: "resolucao-742"
+id: "bcb:resolucao:742"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "742"
 titulo: "Resolução Nº 742"
-data_publicacao: "1982-06-16"
+data: "1982-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO - SUCOS DE LARANJA E TANGERINA DA SAFRA DE 1982 1983 - REDUZ 1%, A ALIQUOTA DO IMPOSTO SOBRE AS EXPORTACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=742"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-06-16"
 ementa: "IMPOSTO DE EXPORTACAO - SUCOS DE LARANJA E TANGERINA DA SAFRA DE 1982 1983 - REDUZ 1%, A ALIQUOTA DO IMPOSTO SOBRE AS EXPORTACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=742"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 742
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27205"
+id: "bcb:comunicado:27205"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27205"
 titulo: "Comunicado Nº 27.205"
-data_publicacao: "2015-02-04"
+data: "2015-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Mizuho do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27205"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-02-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração no Banco Mizuho do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27205"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.205
 

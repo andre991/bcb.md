@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-329"
+id: "bcb:instrucao-normativa-bcb:329"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "329"
 titulo: "Instrução Normativa BCB N° 329"
-data_publicacao: "2022-11-24"
+data: "2022-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 81, de 23 de fevereiro de 2021, que consolida os procedimentos para a remessa das informações relativas às apurações de limites e padrões regulamentares de que trata o art. 1º da Resolução BCB nº 69, de 10 de fevereiro de 2021, e altera as Instruções de preenchimento e o Leiaute do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=329"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-24"
 ementa: "Altera a Instrução Normativa BCB nº 81, de 23 de fevereiro de 2021, que consolida os procedimentos para a remessa das informações relativas às apurações de limites e padrões regulamentares de que trata o art. 1º da Resolução BCB nº 69, de 10 de fevereiro de 2021, e altera as Instruções de preenchimento e o Leiaute do documento de código 2061 - Demonstrativo de Limites Operacionais (DLO)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=329"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 329
 

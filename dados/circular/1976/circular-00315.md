@@ -1,15 +1,20 @@
 ---
-id: "circular-315"
+id: "bcb:circular:315"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "315"
 titulo: "Circular Nº 315"
-data_publicacao: "1976-11-03"
+data: "1976-11-03"
 orgao: "Banco Central do Brasil"
+resumo: "INCLUSAO DO DEPARTAMENTO REGIONAL DE BELEM DEBEL NO SISTEMA DE RECOLHIMENTO INSTITUIDO PELA CIRCULAR 287."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=315"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-11-03"
 ementa: "INCLUSAO DO DEPARTAMENTO REGIONAL DE BELEM DEBEL NO SISTEMA DE RECOLHIMENTO INSTITUIDO PELA CIRCULAR 287."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=315"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 315
 

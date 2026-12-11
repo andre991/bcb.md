@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7839"
+id: "bcb:comunicado:7839"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7839"
 titulo: "COMUNICADO N. 007839"
-data_publicacao: "2000-09-12"
+data: "2000-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Finasa Distribuidora de Titulos e Valores Mobiliarios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7839"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-12"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Finasa Distribuidora de Titulos e Valores Mobiliarios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7839"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007839
 

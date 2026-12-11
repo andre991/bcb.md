@@ -1,15 +1,20 @@
 ---
-id: "circular-583"
+id: "bcb:circular:583"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "583"
 titulo: "Circular Nº 583"
-data_publicacao: "1980-11-26"
+data: "1980-11-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que o regulamento das operações rurais do Programa Nacional do Álcool foi transferido do MNI para o MCR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=583"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-11-26"
 ementa: "Comunica que o regulamento das operações rurais do Programa Nacional do Álcool foi transferido do MNI para o MCR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=583"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 583
 

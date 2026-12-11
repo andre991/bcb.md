@@ -1,15 +1,20 @@
 ---
-id: "circular-211"
+id: "bcb:circular:211"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "211"
 titulo: "Circular Nº 211"
-data_publicacao: "1973-07-24"
+data: "1973-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova normas com o objetivo de assegurar a concessão de crédito rural aos produtores de sementes ou mudas melhoradas e seus cooperantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=211"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-07-24"
 ementa: "Aprova normas com o objetivo de assegurar a concessão de crédito rural aos produtores de sementes ou mudas melhoradas e seus cooperantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=211"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 211
 

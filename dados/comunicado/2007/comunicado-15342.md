@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15342"
+id: "bcb:comunicado:15342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15342"
 titulo: "COMUNICADO N. 015342"
-data_publicacao: "2007-02-15"
+data: "2007-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no BANCO PSA FINANCE BRASIL S.A. e do PSA FINANCE ARRENDAMENTO MERCANTIL S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-02-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no BANCO PSA FINANCE BRASIL S.A. e do PSA FINANCE ARRENDAMENTO MERCANTIL S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015342
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-338"
+id: "bcb:resolucao-bcb:338"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "338"
 titulo: "Resolução BCB N° 338"
-data_publicacao: "2023-08-23"
+data: "2023-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Institui procedimentos para acesso de entes públicos aos dados vinculados às chaves Pix armazenadas no Diretório de Identificadores de Contas Transacionais (DICT) e divulga Regulamento para adesão dos interessados."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=338"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-08-23"
 ementa: "Institui procedimentos para acesso de entes públicos aos dados vinculados às chaves Pix armazenadas no Diretório de Identificadores de Contas Transacionais (DICT) e divulga Regulamento para adesão dos interessados."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=338"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 338
 

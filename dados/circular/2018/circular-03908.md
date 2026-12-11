@@ -1,15 +1,20 @@
 ---
-id: "circular-3908"
+id: "bcb:circular:3908"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3908"
 titulo: "Circular N° 3.908"
-data_publicacao: "2018-08-15"
+data: "2018-08-15"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.720, de 11 de setembro de 2014, que dispõe sobre a remessa do documento de Informações de Cooperados por parte das cooperativas singulares de crédito, e estabelece a obrigatoriedade de registro, no Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad), do nome do diretor responsável pela observância do disposto na Resolução nº 4.659, de 26 de abril de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3908"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-08-15"
 ementa: "Altera a Circular nº 3.720, de 11 de setembro de 2014, que dispõe sobre a remessa do documento de Informações de Cooperados por parte das cooperativas singulares de crédito, e estabelece a obrigatoriedade de registro, no Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad), do nome do diretor responsável pela observância do disposto na Resolução nº 4.659, de 26 de abril de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3908"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.908
 

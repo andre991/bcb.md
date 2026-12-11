@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39808"
+id: "bcb:comunicado:39808"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39808"
 titulo: "Comunicado N° 39.808"
-data_publicacao: "2023-02-15"
+data: "2023-02-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a decretação da liquidação extrajudicial da COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL DE PORTO ALEGRE - MUNICRED, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos ex-administradores da instituição."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39808"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-15"
 ementa: "Divulga a decretação da liquidação extrajudicial da COOPERATIVA DE ECONOMIA E CRÉDITO MÚTUO DOS SERVIDORES DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL DE PORTO ALEGRE - MUNICRED, a nomeação do liquidante extrajudicial e a indisponibilidade dos bens dos ex-administradores da instituição."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39808"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.808
 

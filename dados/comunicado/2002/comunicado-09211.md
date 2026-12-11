@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9211"
+id: "bcb:comunicado:9211"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9211"
 titulo: "COMUNICADO N. 009211"
-data_publicacao: "2002-01-24"
+data: "2002-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o horário de atendimento ao publico pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil para a Quarta- Feira de Cinzas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9211"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-24"
 ementa: "Comunica o horário de atendimento ao publico pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil para a Quarta- Feira de Cinzas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9211"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009211
 

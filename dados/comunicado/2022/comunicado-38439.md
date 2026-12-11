@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38439"
+id: "bcb:comunicado:38439"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38439"
 titulo: "Comunicado N° 38.439"
-data_publicacao: "2022-03-15"
+data: "2022-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 12, 13 e 14 de março de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38439"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-15"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 12, 13 e 14 de março de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38439"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.439
 

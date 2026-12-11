@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27937"
+id: "bcb:comunicado:27937"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27937"
 titulo: "Comunicado Nº 27.937"
-data_publicacao: "2015-05-27"
+data: "2015-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito das PRÓTESES."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27937"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-27"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito das PRÓTESES."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27937"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.937
 

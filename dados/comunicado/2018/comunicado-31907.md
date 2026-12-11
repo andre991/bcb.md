@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31907"
+id: "bcb:comunicado:31907"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31907"
 titulo: "Comunicado N° 31.907"
-data_publicacao: "2018-04-18"
+data: "2018-04-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco ABC Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31907"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-04-18"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco ABC Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31907"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.907
 

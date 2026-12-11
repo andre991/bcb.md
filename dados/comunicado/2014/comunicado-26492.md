@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26492"
+id: "bcb:comunicado:26492"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26492"
 titulo: "Comunicado Nº 26.492"
-data_publicacao: "2014-09-24"
+data: "2014-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga que, em 13 de outubro de 2014, a autorização para operar no mercado de câmbio detida pela Arikawatur Viagens e Turismo Ltda. perderá a validade."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26492"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-24"
 ementa: "Divulga que, em 13 de outubro de 2014, a autorização para operar no mercado de câmbio detida pela Arikawatur Viagens e Turismo Ltda. perderá a validade."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26492"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.492
 

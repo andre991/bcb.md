@@ -1,15 +1,20 @@
 ---
-id: "circular-21"
+id: "bcb:circular:21"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "21"
 titulo: "Circular Nº 21"
-data_publicacao: "1965-12-21"
+data: "1965-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa capital mínimo necessário para autorizações de funcionamento de sociedades de crédito, financiamento e investimento ou mistas, e estipula prazo para que as sociedades já autorizadas ajustem seu capital ao mínimo previsto."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=21"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-12-21"
 ementa: "Fixa capital mínimo necessário para autorizações de funcionamento de sociedades de crédito, financiamento e investimento ou mistas, e estipula prazo para que as sociedades já autorizadas ajustem seu capital ao mínimo previsto."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=21"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 21
 

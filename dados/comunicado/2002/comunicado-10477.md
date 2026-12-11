@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10477"
+id: "bcb:comunicado:10477"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10477"
 titulo: "COMUNICADO N. 010477"
-data_publicacao: "2002-12-04"
+data: "2002-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA RESULTADO DE LEILÕES DE VENDA CONJUGADOS COM LEILÕES DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCÁRIO DE CÂMBIO"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10477"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-04"
 ementa: "DIVULGA RESULTADO DE LEILÕES DE VENDA CONJUGADOS COM LEILÕES DE COM- PRA DE MOEDA ESTRANGEIRA NO MERCADO INTERBANCÁRIO DE CÂMBIO"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10477"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010477
 

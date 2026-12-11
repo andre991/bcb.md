@@ -1,15 +1,20 @@
 ---
-id: "comunicado-25258"
+id: "bcb:comunicado:25258"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "25258"
 titulo: "Comunicado Nº 25.258"
-data_publicacao: "2014-02-11"
+data: "2014-02-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na BRKB Distribuidora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25258"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-02-11"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na BRKB Distribuidora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=25258"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 25.258
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-294"
+id: "bcb:ato-do-presidente:294"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "294"
 titulo: "ATO-PRESI N. 000294"
-data_publicacao: "1995-06-05"
+data: "1995-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. JOSE VIEIRA ASSUMPCAO das funcoes de liquidante da CELTON CORRETORA DE TITULOS E VALORES MOBILIARIOS LTDA.,ora sob regime de liquidacao extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=294"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-05"
 ementa: "I - dispensar o Sr. JOSE VIEIRA ASSUMPCAO das funcoes de liquidante da CELTON CORRETORA DE TITULOS E VALORES MOBILIARIOS LTDA.,ora sob regime de liquidacao extrajudicial, com sede na cidade do Rio de Janeiro (RJ);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=294"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000294
 

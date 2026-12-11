@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13941"
+id: "bcb:comunicado:13941"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13941"
 titulo: "COMUNICADO N. 013941"
-data_publicacao: "2005-12-07"
+data: "2005-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13941"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-12-07"
 ementa: "Divulga as condições de oferta pú- blica para a realização de opera- ções de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13941"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013941
 

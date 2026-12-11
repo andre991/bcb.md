@@ -1,15 +1,20 @@
 ---
-id: "resolucao-382"
+id: "bcb:resolucao:382"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "382"
 titulo: "Resolução Nº 382"
-data_publicacao: "1976-07-21"
+data: "1976-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO DOS BANCOS COMERCIAIS - ELEVACAO DE 33% PARA 35% O RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A VISTA. REVOGACAO DOS ITENS I E V DA RESOLUCAO 375, DE 09/04/76, E ITEM IV DA RESOLUCAO 377, DE 27/05/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=382"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-07-21"
 ementa: "RECOLHIMENTO COMPULSORIO DOS BANCOS COMERCIAIS - ELEVACAO DE 33% PARA 35% O RECOLHIMENTO COMPULSORIO SOBRE DEPOSITOS A VISTA. REVOGACAO DOS ITENS I E V DA RESOLUCAO 375, DE 09/04/76, E ITEM IV DA RESOLUCAO 377, DE 27/05/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=382"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 382
 

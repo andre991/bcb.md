@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13052"
+id: "bcb:comunicado:13052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13052"
 titulo: "COMUNICADO N. 013052"
-data_publicacao: "2005-03-02"
+data: "2005-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação de venda de títulos da carteira do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-03-02"
 ementa: "Divulga condições para a realização de operação de venda de títulos da carteira do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013052
 

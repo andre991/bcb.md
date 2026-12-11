@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36713"
+id: "bcb:comunicado:36713"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36713"
 titulo: "Comunicado N° 36.713"
-data_publicacao: "2021-02-01"
+data: "2021-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a atualização do esquema Canais de Atendimento referente aos Dados Abertos do Sistema Financeiro Nacional"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36713"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-01"
 ementa: "Comunica a atualização do esquema Canais de Atendimento referente aos Dados Abertos do Sistema Financeiro Nacional"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36713"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.713
 

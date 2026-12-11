@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5053"
+id: "bcb:resolucao-cmn:5053"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5053"
 titulo: "Resolução CMN N° 5.053"
-data_publicacao: "2022-12-15"
+data: "2022-12-15"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta as normas do Programa de Garantia de Preços para Agricultura Familiar (PGPAF), no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5053"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-12-15"
 ementa: "Ajusta as normas do Programa de Garantia de Preços para Agricultura Familiar (PGPAF), no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5053"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.053
 

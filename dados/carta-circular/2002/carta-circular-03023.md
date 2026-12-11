@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3023"
+id: "bcb:carta-circular:3023"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3023"
 titulo: "Carta Circular Nº 3.023"
-data_publicacao: "2002-06-11"
+data: "2002-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Cria, exclui e altera subgrupo, desdobramento de subgrupo, títulos e subtítulos do Cosif e esclarece acerca de procedimentos para registro dos títulos e valores mobiliários e instrumentos financeiros derivativos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3023"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-06-11"
 ementa: "Cria, exclui e altera subgrupo, desdobramento de subgrupo, títulos e subtítulos do Cosif e esclarece acerca de procedimentos para registro dos títulos e valores mobiliários e instrumentos financeiros derivativos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3023"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.023
 

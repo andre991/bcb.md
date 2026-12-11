@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9404"
+id: "bcb:comunicado:9404"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9404"
 titulo: "COMUNICADO N. 009404"
-data_publicacao: "2002-04-16"
+data: "2002-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Invixx _ Distribuidora de Titulos e Valores Mobiliarios S.A., em constituicao."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9404"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-16"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Invixx _ Distribuidora de Titulos e Valores Mobiliarios S.A., em constituicao."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9404"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009404
 

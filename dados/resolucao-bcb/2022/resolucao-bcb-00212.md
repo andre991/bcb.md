@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-212"
+id: "bcb:resolucao-bcb:212"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "212"
 titulo: "Resolução BCB N° 212"
-data_publicacao: "2022-03-23"
+data: "2022-03-23"
 orgao: "Banco Central do Brasil"
+resumo: "Institui diretrizes e responsabilidades para a Gestão do Conhecimento e a Aprendizagem no âmbito do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=212"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-23"
 ementa: "Institui diretrizes e responsabilidades para a Gestão do Conhecimento e a Aprendizagem no âmbito do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=212"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 212
 

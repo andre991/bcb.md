@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-654"
+id: "bcb:ato-do-presidente:654"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "654"
 titulo: "ATO-PRESI N. 000654"
-data_publicacao: "1997-03-26"
+data: "1997-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "I - decretar, por extensao, a intervencao na FUNDACAO BAMERINDUS DE ASSISTENCIA SOCIAL (CGC n. 75.058.990/0001- 18), com sede em Curitiba (PR);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=654"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-03-26"
 ementa: "I - decretar, por extensao, a intervencao na FUNDACAO BAMERINDUS DE ASSISTENCIA SOCIAL (CGC n. 75.058.990/0001- 18), com sede em Curitiba (PR);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=654"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000654
 

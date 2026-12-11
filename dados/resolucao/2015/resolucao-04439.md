@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4439"
+id: "bcb:resolucao:4439"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4439"
 titulo: "Resolução N° 4.439"
-data_publicacao: "2015-09-24"
+data: "2015-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 4.222, de 23 de maio de 2013, que dispõe sobre o Fundo Garantidor de Créditos (FGC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4439"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-09-24"
 ementa: "Altera a Resolução nº 4.222, de 23 de maio de 2013, que dispõe sobre o Fundo Garantidor de Créditos (FGC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4439"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.439
 

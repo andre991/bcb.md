@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4264"
+id: "bcb:resolucao:4264"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4264"
 titulo: "Resolução Nº 4.264"
-data_publicacao: "2013-09-30"
+data: "2013-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Define a Taxa de Juros de Longo Prazo (TJLP) para o quarto trimestre de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4264"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-09-30"
 ementa: "Define a Taxa de Juros de Longo Prazo (TJLP) para o quarto trimestre de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4264"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.264
 

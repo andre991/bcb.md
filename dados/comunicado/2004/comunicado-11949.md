@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11949"
+id: "bcb:comunicado:11949"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11949"
 titulo: "COMUNICADO N. 011949"
-data_publicacao: "2004-03-04"
+data: "2004-03-04"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a disponibilização de arquivo para efeito de conferência das medidas judiciais cadastradas no Sistema de Informações de Crédito do Banco Central - SCR, de que trata a Carta-Circular 3.107, de 26 de novembro de 2003."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11949"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-03-04"
 ementa: "Comunica a disponibilização de arquivo para efeito de conferência das medidas judiciais cadastradas no Sistema de Informações de Crédito do Banco Central - SCR, de que trata a Carta-Circular 3.107, de 26 de novembro de 2003."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11949"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011949
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-777"
+id: "bcb:ato-do-presidente:777"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "777"
 titulo: "ATO-PRESI N. 000777"
-data_publicacao: "1998-01-07"
+data: "1998-01-07"
 orgao: "Banco Central do Brasil"
+resumo: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida pelo Ato PRESI N. 625, de 21.02.97, publica- do no Diario Oficial da Uniao de 24.02.97, a VITORIA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 62.339.981/0001-53), com sede em Sao Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=777"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-01-07"
 ementa: "I - declarar cessada a liquidacao extrajudi- cial a que foi submetida pelo Ato PRESI N. 625, de 21.02.97, publica- do no Diario Oficial da Uniao de 24.02.97, a VITORIA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A. (CGC n. 62.339.981/0001-53), com sede em Sao Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=777"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000777
 

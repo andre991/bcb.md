@@ -1,15 +1,20 @@
 ---
-id: "circular-3256"
+id: "bcb:circular:3256"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3256"
 titulo: "Circular Nº 3.256"
-data_publicacao: "2004-09-02"
+data: "2004-09-02"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a possibilidade de integração de aplicações em ações e em contratos referenciados em ações e índices de ações à conta corrente de depósito para investimento, a transferência de recursos sem a incidência da CPMF, bem como sobre a abrangência da conceituação de contas correntes de depósitos, alterando a Circular 3.248, de 2004."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3256"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-09-02"
 ementa: "Dispõe sobre a possibilidade de integração de aplicações em ações e em contratos referenciados em ações e índices de ações à conta corrente de depósito para investimento, a transferência de recursos sem a incidência da CPMF, bem como sobre a abrangência da conceituação de contas correntes de depósitos, alterando a Circular 3.248, de 2004."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3256"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.256
 

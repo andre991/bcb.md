@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3739"
+id: "bcb:carta-circular:3739"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3739"
 titulo: "Carta Circular N° 3.739"
-data_publicacao: "2015-12-11"
+data: "2015-12-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga modelos de documentos necessários à instrução dos processos de interesse das cooperativas de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3739"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-12-11"
 ementa: "Divulga modelos de documentos necessários à instrução dos processos de interesse das cooperativas de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3739"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.739
 

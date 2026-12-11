@@ -1,15 +1,20 @@
 ---
-id: "resolucao-289"
+id: "bcb:resolucao:289"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "289"
 titulo: "Resolução Nº 289"
-data_publicacao: "1974-06-24"
+data: "1974-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "IMPORTACAO DE MERCADORIAS CUJA INCIDENCIA DE IMPOSTO E IGUAL OU SUPERIOR A 55%. CONDICIONA A PREVIA COMPROVACAO DE LIQUIDACAO DO RESPECTIVO CONTRATO DE CAMBIO O DESEMBARACO ALFANDEGARIO DESSAS MERCADORIAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=289"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1974-06-24"
 ementa: "IMPORTACAO DE MERCADORIAS CUJA INCIDENCIA DE IMPOSTO E IGUAL OU SUPERIOR A 55%. CONDICIONA A PREVIA COMPROVACAO DE LIQUIDACAO DO RESPECTIVO CONTRATO DE CAMBIO O DESEMBARACO ALFANDEGARIO DESSAS MERCADORIAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=289"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 289
 

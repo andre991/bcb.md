@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39730"
+id: "bcb:comunicado:39730"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39730"
 titulo: "Comunicado N° 39.730"
-data_publicacao: "2023-01-26"
+data: "2023-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39730"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-01-26"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39730"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.730
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27813"
+id: "bcb:comunicado:27813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27813"
 titulo: "Comunicado Nº 27.813"
-data_publicacao: "2015-05-07"
+data: "2015-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Unaí e Noroeste de Minas Ltda. - Sicoob Noroeste de Minas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão de Unaí e Noroeste de Minas Ltda. - Sicoob Noroeste de Minas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.813
 

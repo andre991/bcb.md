@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9399"
+id: "bcb:comunicado:9399"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9399"
 titulo: "COMUNICADO N. 009399"
-data_publicacao: "2002-04-12"
+data: "2002-04-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operação de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9399"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-12"
 ementa: "Divulga as condições de oferta pública para a realização de operação de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9399"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009399
 

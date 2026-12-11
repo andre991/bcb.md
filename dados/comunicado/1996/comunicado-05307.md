@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5307"
+id: "bcb:comunicado:5307"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5307"
 titulo: "COMUNICADO N. 005307"
-data_publicacao: "1996-09-24"
+data: "1996-09-24"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece a respeito da circular n. 2.720, de 06.09.96 - taxas medias de aplicacao e saldos das carteiras de emprestimos (valores dos estoques)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5307"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-09-24"
 ementa: "Esclarece a respeito da circular n. 2.720, de 06.09.96 - taxas medias de aplicacao e saldos das carteiras de emprestimos (valores dos estoques)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5307"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005307
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5412"
+id: "bcb:comunicado:5412"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5412"
 titulo: "COMUNICADO N. 005412"
-data_publicacao: "1996-12-10"
+data: "1996-12-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 07, 08 e 09 de de- zembro de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5412"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-12-10"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 07, 08 e 09 de de- zembro de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5412"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005412
 

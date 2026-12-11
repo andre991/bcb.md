@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12464"
+id: "bcb:comunicado:12464"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12464"
 titulo: "COMUNICADO N. 012464"
-data_publicacao: "2004-08-27"
+data: "2004-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga novo código de Programa para registro de operações de crédito rural no RECOR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12464"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-08-27"
 ementa: "Divulga novo código de Programa para registro de operações de crédito rural no RECOR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12464"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012464
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21400"
+id: "bcb:comunicado:21400"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21400"
 titulo: "COMUNICADO N. 021400"
-data_publicacao: "2011-08-23"
+data: "2011-08-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de administração na Brazilian Mortgages Companhia Hipotecária."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21400"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-23"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de administração na Brazilian Mortgages Companhia Hipotecária."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21400"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021400
 

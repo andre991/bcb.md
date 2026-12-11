@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-214"
+id: "bcb:resolucao-bcb:214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "214"
 titulo: "Resolução BCB N° 214"
-data_publicacao: "2022-03-30"
+data: "2022-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga expressamente circulares do Banco Central do Brasil já revogadas tacitamente ou cujos efeitos tenham se exaurido no tempo, conforme determina o Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-30"
 ementa: "Revoga expressamente circulares do Banco Central do Brasil já revogadas tacitamente ou cujos efeitos tenham se exaurido no tempo, conforme determina o Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 214
 

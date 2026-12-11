@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20667"
+id: "bcb:comunicado:20667"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20667"
 titulo: "COMUNICADO N. 020667"
-data_publicacao: "2011-02-28"
+data: "2011-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Empresarial do Vale São Patrício Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20667"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito Empresarial do Vale São Patrício Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20667"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020667
 

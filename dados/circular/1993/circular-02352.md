@@ -1,15 +1,20 @@
 ---
-id: "circular-2352"
+id: "bcb:circular:2352"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2352"
 titulo: "Circular Nº 2.352"
-data_publicacao: "1993-08-04"
+data: "1993-08-04"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A REMESSA DE INFORMAÇÕES AOS CONDÔMINOS DE FUNDOS MÚTUOS DE RENDA FIXA, FUNDOS DE APLICAÇÃO FINANCEIRA, FUNDOS DE INVESTIMENTO EM QUOTAS DE FUNDOS DE APLICAÇÃO FINANCEIRA E FUNDOS DE INVESTIMENTO EM \"COMMODITIES\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2352"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-08-04"
 ementa: "DISPÕE SOBRE A REMESSA DE INFORMAÇÕES AOS CONDÔMINOS DE FUNDOS MÚTUOS DE RENDA FIXA, FUNDOS DE APLICAÇÃO FINANCEIRA, FUNDOS DE INVESTIMENTO EM QUOTAS DE FUNDOS DE APLICAÇÃO FINANCEIRA E FUNDOS DE INVESTIMENTO EM \"COMMODITIES\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2352"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.352
 

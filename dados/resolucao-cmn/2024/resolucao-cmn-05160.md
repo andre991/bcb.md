@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5160"
+id: "bcb:resolucao-cmn:5160"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5160"
 titulo: "Resolução CMN N° 5.160"
-data_publicacao: "2024-07-24"
+data: "2024-07-24"
 orgao: "Conselho Monetário Nacional"
+resumo: "Disciplina a aplicação de recursos captados por emissão de Letra de Crédito do Agronegócio – LCA (MCR 6-7) em operações sujeitas à subvenção econômica da União, sob a forma de equalização de encargos financeiros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5160"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-24"
 ementa: "Disciplina a aplicação de recursos captados por emissão de Letra de Crédito do Agronegócio – LCA (MCR 6-7) em operações sujeitas à subvenção econômica da União, sob a forma de equalização de encargos financeiros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5160"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.160
 

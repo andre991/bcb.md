@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-315"
+id: "bcb:resolucao-bcb:315"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "315"
 titulo: "Resolução BCB N° 315"
-data_publicacao: "2023-04-27"
+data: "2023-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Institui o Comitê Executivo de Gestão (CEG) do Projeto-Piloto da Plataforma do Real Digital (Piloto RD) e aprova o Regulamento do Piloto RD."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=315"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-04-27"
 ementa: "Institui o Comitê Executivo de Gestão (CEG) do Projeto-Piloto da Plataforma do Real Digital (Piloto RD) e aprova o Regulamento do Piloto RD."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=315"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 315
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2350"
+id: "bcb:carta-circular:2350"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2350"
 titulo: "Carta Circular Nº 2.350"
-data_publicacao: "1993-02-10"
+data: "1993-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A CLASSIFICACAO DOS BANCOS COM DIREITO A GUICHES NA CAMARA DE COMPENSACAO DE SAO PAULO (SP)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2350"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-02-10"
 ementa: "DIVULGA A CLASSIFICACAO DOS BANCOS COM DIREITO A GUICHES NA CAMARA DE COMPENSACAO DE SAO PAULO (SP)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2350"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.350
 

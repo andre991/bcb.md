@@ -1,15 +1,20 @@
 ---
-id: "resolucao-248"
+id: "bcb:resolucao:248"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "248"
 titulo: "Resolução Nº 248"
-data_publicacao: "1973-02-20"
+data: "1973-02-20"
 orgao: "Banco Central do Brasil"
+resumo: "MEDIDAS COMPLEMENTARES A RESOLUCAO 247 - EXPORTACAO DE SOJA EM GRAO, FARELO E TORTA - TRANSFERENCIA AO PRODUTOR DOS BENEFICIOS DA COMERCIALIZACAO EXTERNA - COMERCIALIZACAO INTERNA E EXTERNA DA SOJA E DA CARNE - FIXACAO DO PRECO DE COMERCIALIZACAO DO TRIGO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=248"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1973-02-20"
 ementa: "MEDIDAS COMPLEMENTARES A RESOLUCAO 247 - EXPORTACAO DE SOJA EM GRAO, FARELO E TORTA - TRANSFERENCIA AO PRODUTOR DOS BENEFICIOS DA COMERCIALIZACAO EXTERNA - COMERCIALIZACAO INTERNA E EXTERNA DA SOJA E DA CARNE - FIXACAO DO PRECO DE COMERCIALIZACAO DO TRIGO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=248"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 248
 

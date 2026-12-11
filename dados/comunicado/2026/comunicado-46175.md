@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46175"
+id: "bcb:comunicado:46175"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46175"
 titulo: "Comunicado N° 46.175"
-data_publicacao: "2026-10-23"
+data: "2026-10-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de banco múltiplo, conforme consta do pedido de autorização para alteração de controle de 29 de abril de 2026."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46175"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-23"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de banco múltiplo, conforme consta do pedido de autorização para alteração de controle de 29 de abril de 2026."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46175"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.175
 

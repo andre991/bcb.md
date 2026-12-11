@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4241"
+id: "bcb:comunicado:4241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4241"
 titulo: "COMUNICADO N. 004241"
-data_publicacao: "1994-10-20"
+data: "1994-10-20"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-20"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004241
 

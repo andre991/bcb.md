@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15533"
+id: "bcb:comunicado:15533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15533"
 titulo: "COMUNICADO N. 015533"
-data_publicacao: "2007-04-03"
+data: "2007-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o lançamento de moedas de prata e de cuproníquel comemorativas aos XV Jogos Pan-americanos Rio2007."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-04-03"
 ementa: "Divulga o lançamento de moedas de prata e de cuproníquel comemorativas aos XV Jogos Pan-americanos Rio2007."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015533
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-557"
+id: "bcb:circular:557"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "557"
 titulo: "Circular Nº 557"
-data_publicacao: "1980-07-28"
+data: "1980-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Inclui municípios na relação dos beneficiados pela linha de crédito destinada ao aproveitamento de recursos hídricos do Nordeste Semi-Árido, de que trata a Resolução nº 570/1979."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=557"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-07-28"
 ementa: "Inclui municípios na relação dos beneficiados pela linha de crédito destinada ao aproveitamento de recursos hídricos do Nordeste Semi-Árido, de que trata a Resolução nº 570/1979."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=557"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 557
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4114"
+id: "bcb:resolucao:4114"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4114"
 titulo: "Resolução Nº 4.114"
-data_publicacao: "2012-07-26"
+data: "2012-07-26"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a contratação de correspondentes no País para atendimento em operações de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4114"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-07-26"
 ementa: "Dispõe sobre a contratação de correspondentes no País para atendimento em operações de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4114"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.114
 

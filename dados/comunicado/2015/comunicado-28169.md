@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28169"
+id: "bcb:comunicado:28169"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28169"
 titulo: "Comunicado Nº 28.169"
-data_publicacao: "2015-07-16"
+data: "2015-07-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Paraná Banco S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28169"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-07-16"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Paraná Banco S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28169"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 28.169
 

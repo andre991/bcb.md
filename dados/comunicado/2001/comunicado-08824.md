@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8824"
+id: "bcb:comunicado:8824"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8824"
 titulo: "COMUNICADO N. 008824"
-data_publicacao: "2001-09-06"
+data: "2001-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 10/09 a 14/09/2001"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8824"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-06"
 ementa: "Comunica mensagens para teste no Sistema de Pagamentos Brasileiro no período de 10/09 a 14/09/2001"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8824"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008824
 

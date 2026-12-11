@@ -1,15 +1,20 @@
 ---
-id: "resolucao-670"
+id: "bcb:resolucao:670"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "670"
 titulo: "Resolução Nº 670"
-data_publicacao: "1980-12-17"
+data: "1980-12-17"
 orgao: "Banco Central do Brasil"
+resumo: "LIMITE PARA CONCESSAO DE CHEQUES ESPECIAIS PELOS BANCOS COMERCIAIS E CAIXAS ECONOMICAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=670"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-12-17"
 ementa: "LIMITE PARA CONCESSAO DE CHEQUES ESPECIAIS PELOS BANCOS COMERCIAIS E CAIXAS ECONOMICAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=670"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 670
 

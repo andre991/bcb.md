@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11431"
+id: "bcb:comunicado:11431"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11431"
 titulo: "COMUNICADO N. 011431"
-data_publicacao: "2003-09-16"
+data: "2003-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Colorado - Sicredi Colorado, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11431"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-16"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Colorado - Sicredi Colorado, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11431"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011431
 

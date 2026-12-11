@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-480"
+id: "bcb:resolucao-bcb:480"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "480"
 titulo: "Resolução BCB N° 480"
-data_publicacao: "2025-06-04"
+data: "2025-06-04"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos relacionados à celebração de convênios, acordos e instrumentos congêneres entre o Banco Central do Brasil e outras instituições, à designação formal de seus representantes em relacionamentos institucionais e ao registro dessas informações."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=480"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-06-04"
 ementa: "Estabelece procedimentos relacionados à celebração de convênios, acordos e instrumentos congêneres entre o Banco Central do Brasil e outras instituições, à designação formal de seus representantes em relacionamentos institucionais e ao registro dessas informações."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=480"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 480
 

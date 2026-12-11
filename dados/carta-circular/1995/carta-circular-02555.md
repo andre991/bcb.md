@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2555"
+id: "bcb:carta-circular:2555"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2555"
 titulo: "Carta Circular Nº 2.555"
-data_publicacao: "1995-06-13"
+data: "1995-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Dispoe sobre as importacoes de livros, mapas, jornais, revistas e publicacoes similares."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2555"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-13"
 ementa: "Dispoe sobre as importacoes de livros, mapas, jornais, revistas e publicacoes similares."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2555"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.555
 

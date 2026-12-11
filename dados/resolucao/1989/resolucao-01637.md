@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1637"
+id: "bcb:resolucao:1637"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1637"
 titulo: "Resolução Nº 1.637"
-data_publicacao: "1989-09-06"
+data: "1989-09-06"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS DE CUSTEIO (VBC), CONVERTIDOS EM BONUS DO TESOURO NACIONAL (BTN), PARA DIVERSOS PRODUTOS, SAFRA DAS AGUAS 1989 1990, BEM COMO O CALENDARIO DE LIBERACOES E LIMITES DE FINANCIAMENTOS - REVOGACAO DA RESOLUCAO 1506, DE 04/08/89, SEM PREJUIZO DO DISPOSTO NO MCR 3-2-11, REVOGACAO, A PARTIR DE 01/09/89, DO DISPOSTO NO MCR 6-6-3, DIVULGADO PELA RESOLUCAO 1635, DE 28/08/89."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1637"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-09-06"
 ementa: "CREDITO RURAL - ESTABELECE OS VALORES BASICOS DE CUSTEIO (VBC), CONVERTIDOS EM BONUS DO TESOURO NACIONAL (BTN), PARA DIVERSOS PRODUTOS, SAFRA DAS AGUAS 1989 1990, BEM COMO O CALENDARIO DE LIBERACOES E LIMITES DE FINANCIAMENTOS - REVOGACAO DA RESOLUCAO 1506, DE 04/08/89, SEM PREJUIZO DO DISPOSTO NO MCR 3-2-11, REVOGACAO, A PARTIR DE 01/09/89, DO DISPOSTO NO MCR 6-6-3, DIVULGADO PELA RESOLUCAO 1635, DE 28/08/89."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1637"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.637
 

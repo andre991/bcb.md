@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8553"
+id: "bcb:comunicado:8553"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8553"
 titulo: "COMUNICADO N. 008553"
-data_publicacao: "2001-06-19"
+data: "2001-06-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Brascan Cia. Hipotecaria"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8553"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-06-19"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Brascan Cia. Hipotecaria"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8553"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008553
 

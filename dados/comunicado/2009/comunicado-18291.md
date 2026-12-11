@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18291"
+id: "bcb:comunicado:18291"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18291"
 titulo: "COMUNICADO N. 018291"
-data_publicacao: "2009-04-03"
+data: "2009-04-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18291"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-04-03"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18291"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018291
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6231"
+id: "bcb:comunicado:6231"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6231"
 titulo: "COMUNICADO N. 006231"
-data_publicacao: "1998-06-23"
+data: "1998-06-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 20, 21 e 22 de junho de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6231"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-06-23"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 20, 21 e 22 de junho de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6231"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006231
 

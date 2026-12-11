@@ -1,15 +1,20 @@
 ---
-id: "comunicado-43891"
+id: "bcb:comunicado:43891"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "43891"
 titulo: "Comunicado N° 43.891"
-data_publicacao: "2025-09-18"
+data: "2025-09-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43891"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-18"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=43891"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 43.891
 

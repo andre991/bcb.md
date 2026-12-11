@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-50"
+id: "bcb:ato-do-presidente:50"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "50"
 titulo: "ATO-PRESI N. 000050"
-data_publicacao: "1994-07-21"
+data: "1994-07-21"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar o Sr. DALTON GONCALVES FERREIRA das funcoes de liquidante da CAIXA ECONOMICA DO ESTADO DE MINAS GERAIS - Em Liquidacao Extrajudicial, com sede em Belo Horizonte (MG);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=50"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-07-21"
 ementa: "I - dispensar o Sr. DALTON GONCALVES FERREIRA das funcoes de liquidante da CAIXA ECONOMICA DO ESTADO DE MINAS GERAIS - Em Liquidacao Extrajudicial, com sede em Belo Horizonte (MG);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=50"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000050
 

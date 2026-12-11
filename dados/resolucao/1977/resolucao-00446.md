@@ -1,15 +1,20 @@
 ---
-id: "resolucao-446"
+id: "bcb:resolucao:446"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "446"
 titulo: "Resolução Nº 446"
-data_publicacao: "1977-10-19"
+data: "1977-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO COMPULSORIO DOS BANCOS COMERCIAIS - ELEVACAO DA TAXA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=446"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-10-19"
 ementa: "RECOLHIMENTO COMPULSORIO DOS BANCOS COMERCIAIS - ELEVACAO DA TAXA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=446"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 446
 

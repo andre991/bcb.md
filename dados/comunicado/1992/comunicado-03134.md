@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3134"
+id: "bcb:comunicado:3134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3134"
 titulo: "COMUNICADO N. 003134"
-data_publicacao: "1992-12-31"
+data: "1992-12-31"
 orgao: "Banco Central do Brasil"
+resumo: "FIXA A TRD PARA OS DIAS 04 E 05 DE JA- NEIRO DE 1993."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-12-31"
 ementa: "FIXA A TRD PARA OS DIAS 04 E 05 DE JA- NEIRO DE 1993."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003134
 

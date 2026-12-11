@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31711"
+id: "bcb:comunicado:31711"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31711"
 titulo: "Comunicado N° 31.711"
-data_publicacao: "2018-02-28"
+data: "2018-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Região de Tiros e Matutina Ltda SICOOB Creditiros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31711"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-02-28"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão da Região de Tiros e Matutina Ltda SICOOB Creditiros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31711"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.711
 

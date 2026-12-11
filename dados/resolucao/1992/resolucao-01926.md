@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1926"
+id: "bcb:resolucao:1926"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1926"
 titulo: "Resolução Nº 1.926"
-data_publicacao: "1992-05-13"
+data: "1992-05-13"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE FINANCIAMENTOS COM RECURSOS DAS OPERAÇÕES OFICIAIS DE CRÉDITO, DESTINADOS À AQUISIÇÃO DE CORRETIVOS DE SOLO POR PRODUTORES DE ALIMENTOS NO CERRADO NORDESTINO E À CAPITALIZAÇÃO DE COOPERATIVAS AGRÍCOLAS DE PEQUENOS PRODUTORES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1926"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-05-13"
 ementa: "DISPÕE SOBRE FINANCIAMENTOS COM RECURSOS DAS OPERAÇÕES OFICIAIS DE CRÉDITO, DESTINADOS À AQUISIÇÃO DE CORRETIVOS DE SOLO POR PRODUTORES DE ALIMENTOS NO CERRADO NORDESTINO E À CAPITALIZAÇÃO DE COOPERATIVAS AGRÍCOLAS DE PEQUENOS PRODUTORES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1926"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.926
 

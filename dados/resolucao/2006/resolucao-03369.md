@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3369"
+id: "bcb:resolucao:3369"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3369"
 titulo: "Resolução Nº 3.369"
-data_publicacao: "2006-06-14"
+data: "2006-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre ajustes nas normas de financiamentos contratados com recursos controlados do crédito rural, a partir da safra 2006/2007, e concessão de prazo adicional para as parcelas relativas ao custeio da safra 2005/2006, de operações formalizadas com recursos equalizáveis pelos bancos cooperativos e Banco do Brasil S.A., ao amparo do Proger Rural e Pronaf (Grupos \"D\" e \"E\")."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3369"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-14"
 ementa: "Dispõe sobre ajustes nas normas de financiamentos contratados com recursos controlados do crédito rural, a partir da safra 2006/2007, e concessão de prazo adicional para as parcelas relativas ao custeio da safra 2005/2006, de operações formalizadas com recursos equalizáveis pelos bancos cooperativos e Banco do Brasil S.A., ao amparo do Proger Rural e Pronaf (Grupos \"D\" e \"E\")."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3369"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.369
 

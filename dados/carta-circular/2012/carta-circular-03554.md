@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3554"
+id: "bcb:carta-circular:3554"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3554"
 titulo: "Carta Circular Nº 3.554"
-data_publicacao: "2012-05-18"
+data: "2012-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) título e subtítulos contábeis criados para o registro dos valores dos depósitos para investimentos isentos de cobrança da Contribuição Provisória sobre Movimentação ou Transmissão de Valores e de Créditos e Direitos de Natureza Financeira (CPMF)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3554"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-18"
 ementa: "Exclui do Plano Contábil das Instituições do Sistema Financeiro Nacional (Cosif) título e subtítulos contábeis criados para o registro dos valores dos depósitos para investimentos isentos de cobrança da Contribuição Provisória sobre Movimentação ou Transmissão de Valores e de Créditos e Direitos de Natureza Financeira (CPMF)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3554"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.554
 

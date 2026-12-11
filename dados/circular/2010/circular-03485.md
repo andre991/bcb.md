@@ -1,15 +1,20 @@
 ---
-id: "circular-3485"
+id: "bcb:circular:3485"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3485"
 titulo: "Circular Nº 3.485"
-data_publicacao: "2010-02-25"
+data: "2010-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.091, de 2002, que trata do recolhimento compulsório e do encaixe obrigatório sobre recursos a prazo, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3485"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-02-25"
 ementa: "Altera a Circular nº 3.091, de 2002, que trata do recolhimento compulsório e do encaixe obrigatório sobre recursos a prazo, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3485"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.485
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3339"
+id: "bcb:resolucao:3339"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3339"
 titulo: "Resolução Nº 3.339"
-data_publicacao: "2006-01-26"
+data: "2006-01-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera e consolida as normas que disciplinam as operações compromissadas envolvendo títulos de renda fixa."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3339"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-01-26"
 ementa: "Altera e consolida as normas que disciplinam as operações compromissadas envolvendo títulos de renda fixa."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3339"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.339
 

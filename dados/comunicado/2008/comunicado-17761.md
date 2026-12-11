@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17761"
+id: "bcb:comunicado:17761"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17761"
 titulo: "COMUNICADO N. 017761"
-data_publicacao: "2008-12-04"
+data: "2008-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Sul Financeira S.A. - Crédito, Financiamentos e Investimentos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17761"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Sul Financeira S.A. - Crédito, Financiamentos e Investimentos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17761"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017761
 

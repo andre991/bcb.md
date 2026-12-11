@@ -1,15 +1,20 @@
 ---
-id: "circular-3845"
+id: "bcb:circular:3845"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3845"
 titulo: "Circular N° 3.845"
-data_publicacao: "2017-09-13"
+data: "2017-09-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que dispõe sobre o mercado de câmbio, e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3845"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-13"
 ementa: "Altera a Circular nº 3.691, de 16 de dezembro de 2013, que dispõe sobre o mercado de câmbio, e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3845"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular N° 3.845
 

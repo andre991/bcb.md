@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-226"
+id: "bcb:instrucao-normativa-bcb:226"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "226"
 titulo: "Instrução Normativa BCB N° 226"
-data_publicacao: "2022-01-06"
+data: "2022-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das instituições financeiras pertencentes ao \"Grupo A\" e ao \"Grupo B\", para fins do recolhimento compulsório sobre recursos à vista."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=226"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-01-06"
 ementa: "Divulga relação das instituições financeiras pertencentes ao \"Grupo A\" e ao \"Grupo B\", para fins do recolhimento compulsório sobre recursos à vista."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=226"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 226
 

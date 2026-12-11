@@ -1,15 +1,20 @@
 ---
-id: "circular-3601"
+id: "bcb:circular:3601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3601"
 titulo: "Circular Nº 3.601"
-data_publicacao: "2012-06-20"
+data: "2012-06-20"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Circular nº 3.327, de 26 de setembro de 2006, que altera e consolida as disposições relativas à base de cálculo e ao recolhimento das contribuições ordinárias das instituições associadas ao Fundo Garantidor de Créditos (FGC), e estabelece procedimento para o recolhimento relativo ao mês de maio de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-20"
 ementa: "Altera a Circular nº 3.327, de 26 de setembro de 2006, que altera e consolida as disposições relativas à base de cálculo e ao recolhimento das contribuições ordinárias das instituições associadas ao Fundo Garantidor de Créditos (FGC), e estabelece procedimento para o recolhimento relativo ao mês de maio de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.601
 

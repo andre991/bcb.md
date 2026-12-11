@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37956"
+id: "bcb:comunicado:37956"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37956"
 titulo: "Comunicado N° 37.956"
-data_publicacao: "2021-11-23"
+data: "2021-11-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37956"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-11-23"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37956"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.956
 

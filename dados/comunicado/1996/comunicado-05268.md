@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5268"
+id: "bcb:comunicado:5268"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5268"
 titulo: "COMUNICADO N. 005268"
-data_publicacao: "1996-08-27"
+data: "1996-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 24, 25 e 26 de agosto de 1996."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5268"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-27"
 ementa: "Divulga as taxas referenciais-TR e as taxas basicas financeiras-TBF referen- tes aos dias 24, 25 e 26 de agosto de 1996."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5268"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005268
 

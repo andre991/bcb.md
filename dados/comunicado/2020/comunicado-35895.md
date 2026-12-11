@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35895"
+id: "bcb:comunicado:35895"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35895"
 titulo: "Comunicado N° 35.895"
-data_publicacao: "2020-07-06"
+data: "2020-07-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as associações e grupos de associações elegíveis a participar do processo eletivo para a indicação de representantes para o Conselho Deliberativo da estrutura inicial responsável pela governança do processo de implementação no País do Sistema Financeiro Aberto (Open Banking), bem como divulga o cronograma do processo eletivo e orientações para o registro de voto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35895"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-06"
 ementa: "Divulga as associações e grupos de associações elegíveis a participar do processo eletivo para a indicação de representantes para o Conselho Deliberativo da estrutura inicial responsável pela governança do processo de implementação no País do Sistema Financeiro Aberto (Open Banking), bem como divulga o cronograma do processo eletivo e orientações para o registro de voto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35895"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.895
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-68"
+id: "bcb:ato-de-diretor:68"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "68"
 titulo: "ATO-DE-DIRETOR N. 000068"
-data_publicacao: "1997-11-28"
+data: "1997-11-28"
 orgao: "Banco Central do Brasil"
+resumo: "arquivar o INQUERITO a que procedeu no BANCO SHECK S.A. (CGC N. 62.158.126/0001-46), em liquidacao extrajudicial (por forca do Ato PRESI N. 633, de 21.02.97, retificado pelo Ato PRESI N. 763, de 25.11.97), com sede no Rio de Janeiro (RJ)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=68"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-28"
 ementa: "arquivar o INQUERITO a que procedeu no BANCO SHECK S.A. (CGC N. 62.158.126/0001-46), em liquidacao extrajudicial (por forca do Ato PRESI N. 633, de 21.02.97, retificado pelo Ato PRESI N. 763, de 25.11.97), com sede no Rio de Janeiro (RJ)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=68"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000068
 

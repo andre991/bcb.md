@@ -1,15 +1,20 @@
 ---
-id: "circular-2"
+id: "bcb:circular:2"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2"
 titulo: "Circular Nº 2"
-data_publicacao: "1965-06-11"
+data: "1965-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "Recomenda que as instituições financeiras mantenham atualizados, para efeitos de fiscalização, os registros especiais de pessoas físicas ou jurídicas, tendo em vista as proibições de concessão de empréstimos ou adiantamentos estipulados na Lei nº 4.595/1964."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-06-11"
 ementa: "Recomenda que as instituições financeiras mantenham atualizados, para efeitos de fiscalização, os registros especiais de pessoas físicas ou jurídicas, tendo em vista as proibições de concessão de empréstimos ou adiantamentos estipulados na Lei nº 4.595/1964."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2
 

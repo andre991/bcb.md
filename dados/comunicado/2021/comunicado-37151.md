@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37151"
+id: "bcb:comunicado:37151"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37151"
 titulo: "Comunicado N° 37.151"
-data_publicacao: "2021-05-18"
+data: "2021-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 15, 16 e 17 de maio de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37151"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-05-18"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 15, 16 e 17 de maio de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37151"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.151
 

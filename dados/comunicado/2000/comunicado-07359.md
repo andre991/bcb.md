@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7359"
+id: "bcb:comunicado:7359"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7359"
 titulo: "COMUNICADO N. 007359"
-data_publicacao: "2000-03-16"
+data: "2000-03-16"
 orgao: "Banco Central do Brasil"
+resumo: "RDE _ Registro Declaratorio Eletronico _ Modulo ROF _ Registro de Operacoes Financeiras - Informa os procedimentos para o registro das operacoes de refinanciamento de importacao, de renegociacao de arrendamento mercantil/leasing, de renegociacao, financiamento e prorrogacao de arrendamento simples, aluguel e afretamento, e de assuncao de obrigacao."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7359"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-03-16"
 ementa: "RDE _ Registro Declaratorio Eletronico _ Modulo ROF _ Registro de Operacoes Financeiras - Informa os procedimentos para o registro das operacoes de refinanciamento de importacao, de renegociacao de arrendamento mercantil/leasing, de renegociacao, financiamento e prorrogacao de arrendamento simples, aluguel e afretamento, e de assuncao de obrigacao."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7359"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007359
 

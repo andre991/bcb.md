@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3997"
+id: "bcb:carta-circular:3997"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3997"
 titulo: "Carta Circular N° 3.997"
-data_publicacao: "2019-12-27"
+data: "2019-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o percentual máximo da remuneração da Instituição Custodiante."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3997"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-12-27"
 ementa: "Altera o percentual máximo da remuneração da Instituição Custodiante."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3997"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.997
 

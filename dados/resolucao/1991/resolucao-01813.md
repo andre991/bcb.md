@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1813"
+id: "bcb:resolucao:1813"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1813"
 titulo: "Resolução Nº 1.813"
-data_publicacao: "1991-04-05"
+data: "1991-04-05"
 orgao: "Banco Central do Brasil"
+resumo: "AUTORIZA O BANCO CENTRAL DO BRASIL A EMITIR LETRAS DO BANCO CENTRAL (LBC) E A VENDÊ-LAS A INSTITUIÇÕES FINANCEIRAS ESTADUAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1813"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-04-05"
 ementa: "AUTORIZA O BANCO CENTRAL DO BRASIL A EMITIR LETRAS DO BANCO CENTRAL (LBC) E A VENDÊ-LAS A INSTITUIÇÕES FINANCEIRAS ESTADUAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1813"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.813
 

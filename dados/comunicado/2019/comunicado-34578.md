@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34578"
+id: "bcb:comunicado:34578"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34578"
 titulo: "Comunicado N° 34.578"
-data_publicacao: "2019-11-01"
+data: "2019-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a entrada em circulação de moedas metálicas com aposição de letra A, indicadora de casa cunhadora."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34578"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-11-01"
 ementa: "Divulga a entrada em circulação de moedas metálicas com aposição de letra A, indicadora de casa cunhadora."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34578"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.578
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5124"
+id: "bcb:resolucao-cmn:5124"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5124"
 titulo: "Resolução CMN N° 5.124"
-data_publicacao: "2024-03-28"
+data: "2024-03-28"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução nº 4.624, de 18 de janeiro de 2018, que dispõe sobre a metodologia de cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5124"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-03-28"
 ementa: "Altera a Resolução nº 4.624, de 18 de janeiro de 2018, que dispõe sobre a metodologia de cálculo da Taxa Básica Financeira (TBF) e da Taxa Referencial (TR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5124"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.124
 

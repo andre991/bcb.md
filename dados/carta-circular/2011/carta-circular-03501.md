@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3501"
+id: "bcb:carta-circular:3501"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3501"
 titulo: "Carta Circular Nº 3.501"
-data_publicacao: "2011-04-27"
+data: "2011-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções sobre o cadastramento de dados e informações de compras de produtos vinculadas a financiamentos de EGF, LEC e FAC, no Registro Comum de Operações Rurais (Recor), a partir de 1º de julho de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3501"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-04-27"
 ementa: "Divulga instruções sobre o cadastramento de dados e informações de compras de produtos vinculadas a financiamentos de EGF, LEC e FAC, no Registro Comum de Operações Rurais (Recor), a partir de 1º de julho de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3501"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.501
 

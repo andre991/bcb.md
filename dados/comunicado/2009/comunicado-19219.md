@@ -1,15 +1,20 @@
 ---
-id: "comunicado-19219"
+id: "bcb:comunicado:19219"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "19219"
 titulo: "COMUNICADO N. 019219"
-data_publicacao: "2009-12-29"
+data: "2009-12-29"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica alterações nas instruções de preenchimento e nos esquemas de validação do Demonstrativo de Risco de Mercado (DRM), de que tratam a Circular n° 3.429 e a Carta-Circular n° 3.376, ambas de 2009."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19219"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-12-29"
 ementa: "Comunica alterações nas instruções de preenchimento e nos esquemas de validação do Demonstrativo de Risco de Mercado (DRM), de que tratam a Circular n° 3.429 e a Carta-Circular n° 3.376, ambas de 2009."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=19219"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 019219
 

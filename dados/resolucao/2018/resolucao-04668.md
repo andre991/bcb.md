@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4668"
+id: "bcb:resolucao:4668"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4668"
 titulo: "Resolução N° 4.668"
-data_publicacao: "2018-06-06"
+data: "2018-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Define as Taxas de Juros do Crédito Rural (TCR) a serem aplicadas às operações contratadas a partir de 1º de julho de 2018."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4668"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-06-06"
 ementa: "Define as Taxas de Juros do Crédito Rural (TCR) a serem aplicadas às operações contratadas a partir de 1º de julho de 2018."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4668"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.668
 

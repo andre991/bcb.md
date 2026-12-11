@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4882"
+id: "bcb:resolucao-cmn:4882"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4882"
 titulo: "Resolução CMN N° 4.882"
-data_publicacao: "2020-12-23"
+data: "2020-12-23"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a cobrança de encargos em decorrência de atraso no pagamento ou na liquidação de obrigações relativas a operações de crédito, a arrendamento mercantil financeiro e a faturas de cartão de crédito e de demais instrumentos de pagamento pós-pagos."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4882"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-23"
 ementa: "Dispõe sobre a cobrança de encargos em decorrência de atraso no pagamento ou na liquidação de obrigações relativas a operações de crédito, a arrendamento mercantil financeiro e a faturas de cartão de crédito e de demais instrumentos de pagamento pós-pagos."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4882"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.882
 

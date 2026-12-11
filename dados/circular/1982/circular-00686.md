@@ -1,15 +1,20 @@
 ---
-id: "circular-686"
+id: "bcb:circular:686"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "686"
 titulo: "Circular Nº 686"
-data_publicacao: "1982-03-30"
+data: "1982-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova a relação das praças selecionadas para representarem os depósitos sujeitos a recolhimento compulsório durante as duas semanas do período de cálculo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=686"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-03-30"
 ementa: "Aprova a relação das praças selecionadas para representarem os depósitos sujeitos a recolhimento compulsório durante as duas semanas do período de cálculo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=686"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 686
 

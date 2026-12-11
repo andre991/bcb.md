@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-132"
+id: "bcb:resolucao-bcb:132"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "132"
 titulo: "Resolução BCB N° 132"
-data_publicacao: "2021-08-24"
+data: "2021-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre os procedimentos para a elaboração e a remessa do documento Estatísticas Bancárias Internacionais (EBI)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=132"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-08-24"
 ementa: "Dispõe sobre os procedimentos para a elaboração e a remessa do documento Estatísticas Bancárias Internacionais (EBI)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=132"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 132
 

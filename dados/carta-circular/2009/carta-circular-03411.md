@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3411"
+id: "bcb:carta-circular:3411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3411"
 titulo: "Carta Circular Nº 3.411"
-data_publicacao: "2009-08-26"
+data: "2009-08-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos relativos à liquidação interbancária de cheques e à Centralizadora da Compensação de Cheques - Compe."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-26"
 ementa: "Divulga procedimentos relativos à liquidação interbancária de cheques e à Centralizadora da Compensação de Cheques - Compe."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.411
 

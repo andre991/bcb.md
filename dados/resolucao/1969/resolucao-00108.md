@@ -1,15 +1,20 @@
 ---
-id: "resolucao-108"
+id: "bcb:resolucao:108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "108"
 titulo: "Resolução Nº 108"
-data_publicacao: "1969-02-04"
+data: "1969-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "NORMAS SOBRE INDICE DE IMOBILIZACAO DOS ESTABELECIMENTOS BANCARIOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1969-02-04"
 ementa: "NORMAS SOBRE INDICE DE IMOBILIZACAO DOS ESTABELECIMENTOS BANCARIOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 108
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12214"
+id: "bcb:comunicado:12214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12214"
 titulo: "COMUNICADO N. 012214"
-data_publicacao: "2004-06-02"
+data: "2004-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito de Santa Cruz das Palmeiras e Região-Crediçúcar, em constituição"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-02"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de direção na Cooperativa de Crédito de Santa Cruz das Palmeiras e Região-Crediçúcar, em constituição"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012214
 

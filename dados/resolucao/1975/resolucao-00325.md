@@ -1,15 +1,20 @@
 ---
-id: "resolucao-325"
+id: "bcb:resolucao:325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "325"
 titulo: "Resolução Nº 325"
-data_publicacao: "1975-06-05"
+data: "1975-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas referentes ao contrato de câmbio e desembaraço alfandegário de mercadorias importadas através da Zona Franca de Manaus."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-06-05"
 ementa: "Altera normas referentes ao contrato de câmbio e desembaraço alfandegário de mercadorias importadas através da Zona Franca de Manaus."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 325
 

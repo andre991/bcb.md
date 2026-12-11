@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8290"
+id: "bcb:comunicado:8290"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8290"
 titulo: "COMUNICADO N. 008290"
-data_publicacao: "2001-03-21"
+data: "2001-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes aprovados de pessoas eleitas para cargos de orgaos estatuta- rios de instituicoes financeiras e de- mais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8290"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-03-21"
 ementa: "Divulga nomes aprovados de pessoas eleitas para cargos de orgaos estatuta- rios de instituicoes financeiras e de- mais sociedades autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8290"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008290
 

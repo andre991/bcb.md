@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5253"
+id: "bcb:resolucao-cmn:5253"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5253"
 titulo: "Resolução CMN N° 5.253"
-data_publicacao: "2025-09-25"
+data: "2025-09-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta regras aplicáveis à alteração de fonte de recursos de operações de crédito rural."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5253"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-25"
 ementa: "Ajusta regras aplicáveis à alteração de fonte de recursos de operações de crédito rural."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5253"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.253
 

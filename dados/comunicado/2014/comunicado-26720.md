@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26720"
+id: "bcb:comunicado:26720"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26720"
 titulo: "Comunicado Nº 26.720"
-data_publicacao: "2014-11-06"
+data: "2014-11-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Nova Serrana e Região Centro-Oeste Ltda. - Sicoob Credinova."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26720"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-06"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Livre Admissão de Nova Serrana e Região Centro-Oeste Ltda. - Sicoob Credinova."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26720"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.720
 

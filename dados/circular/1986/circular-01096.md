@@ -1,15 +1,20 @@
 ---
-id: "circular-1096"
+id: "bcb:circular:1096"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1096"
 titulo: "Circular Nº 1.096"
-data_publicacao: "1986-12-16"
+data: "1986-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "FUNAGRI FNRR PROFIR - ACORDO DE EMPRESTIMO BZ-P4 ENTRE O OECF, DO JAPAO E O BCB. REGULAMENTO DA LINHA ESPECIAL DE CREDITO. THE OVERSEAS ECONOMIC COOPERATION FUND E BANCO CENTRAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1096"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-12-16"
 ementa: "FUNAGRI FNRR PROFIR - ACORDO DE EMPRESTIMO BZ-P4 ENTRE O OECF, DO JAPAO E O BCB. REGULAMENTO DA LINHA ESPECIAL DE CREDITO. THE OVERSEAS ECONOMIC COOPERATION FUND E BANCO CENTRAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1096"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.096
 

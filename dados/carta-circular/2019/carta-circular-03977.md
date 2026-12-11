@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3977"
+id: "bcb:carta-circular:3977"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3977"
 titulo: "Carta Circular N° 3.977"
-data_publicacao: "2019-09-30"
+data: "2019-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Especifica e esclarece aspectos operacionais dos procedimentos estabelecidos na Circular nº 3.942, de 21 de maio de 2019, para a execução de medidas determinadas pela Lei nº 13.810, de 8 de março de 2019, que dispõe sobre o cumprimento de sanções impostas por resoluções do Conselho de Segurança das Nações Unidas, incluída a indisponibilidade de ativos de pessoas naturais e jurídicas e de entidades, bem como a designação nacional de pessoas investigadas ou acusadas de terrorismo, seu financiamento ou atos correlacionados."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3977"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-09-30"
 ementa: "Especifica e esclarece aspectos operacionais dos procedimentos estabelecidos na Circular nº 3.942, de 21 de maio de 2019, para a execução de medidas determinadas pela Lei nº 13.810, de 8 de março de 2019, que dispõe sobre o cumprimento de sanções impostas por resoluções do Conselho de Segurança das Nações Unidas, incluída a indisponibilidade de ativos de pessoas naturais e jurídicas e de entidades, bem como a designação nacional de pessoas investigadas ou acusadas de terrorismo, seu financiamento ou atos correlacionados."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3977"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.977
 

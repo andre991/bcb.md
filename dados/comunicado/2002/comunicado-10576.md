@@ -1,15 +1,20 @@
 ---
-id: "comunicado-10576"
+id: "bcb:comunicado:10576"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "10576"
 titulo: "COMUNICADO N. 010576"
-data_publicacao: "2002-12-27"
+data: "2002-12-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 25 e 26 de dezembro de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10576"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-12-27"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 25 e 26 de dezembro de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=10576"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 010576
 

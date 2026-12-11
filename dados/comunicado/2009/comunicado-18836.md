@@ -1,14 +1,18 @@
 ---
-id: "comunicado-18836"
+id: "bcb:comunicado:18836"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18836"
 titulo: "COMUNICADO N. 018836"
-data_publicacao: "2009-08-25"
+data: "2009-08-25"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18836"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-25"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18836"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018836
 

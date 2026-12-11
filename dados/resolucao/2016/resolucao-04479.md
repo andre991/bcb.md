@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4479"
+id: "bcb:resolucao:4479"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4479"
 titulo: "Resolução N° 4.479"
-data_publicacao: "2016-04-25"
+data: "2016-04-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.694, de 26 de março de 2009, que dispõe sobre a prevenção de riscos na contratação de operações e na prestação de serviços por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4479"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-04-25"
 ementa: "Altera a Resolução nº 3.694, de 26 de março de 2009, que dispõe sobre a prevenção de riscos na contratação de operações e na prestação de serviços por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4479"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.479
 

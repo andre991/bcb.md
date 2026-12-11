@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3883"
+id: "bcb:comunicado:3883"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3883"
 titulo: "COMUNICADO N. 003883"
-data_publicacao: "1994-05-10"
+data: "1994-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "Fixa o valor da Unidade Padrao de Fi- nanciamento (UPF)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3883"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-10"
 ementa: "Fixa o valor da Unidade Padrao de Fi- nanciamento (UPF)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3883"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003883
 

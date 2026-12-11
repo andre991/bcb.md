@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-267"
+id: "bcb:resolucao-bcb:267"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "267"
 titulo: "Resolução BCB N° 267"
-data_publicacao: "2022-11-25"
+data: "2022-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento anexo à Circular nº 3.743, de 8 de janeiro de 2015, disciplinando a exigência de estrutura de governança para a interoperabilidade entre sistemas de registro que ofertem o registro de um mesmo tipo de ativo financeiro para constituição de ônus e gravames sobre esses ativos."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=267"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-11-25"
 ementa: "Altera o Regulamento anexo à Circular nº 3.743, de 8 de janeiro de 2015, disciplinando a exigência de estrutura de governança para a interoperabilidade entre sistemas de registro que ofertem o registro de um mesmo tipo de ativo financeiro para constituição de ônus e gravames sobre esses ativos."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=267"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 267
 

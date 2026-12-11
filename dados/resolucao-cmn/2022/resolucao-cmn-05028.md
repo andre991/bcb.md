@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5028"
+id: "bcb:resolucao-cmn:5028"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5028"
 titulo: "Resolução CMN N° 5.028"
-data_publicacao: "2022-06-29"
+data: "2022-06-29"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera os percentuais dos subdirecionamentos dos recursos à vista (MCR 6-2) destinados à contratação de operações no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp), institui novos fatores de ponderação incidentes sobre as operações de custeio ao amparo do Pronaf e ajusta as condições para o cumprimento do direcionamento dos recursos captados por emissão das Letras de Crédito do Agronegócio (MCR 6-7)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5028"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-06-29"
 ementa: "Altera os percentuais dos subdirecionamentos dos recursos à vista (MCR 6-2) destinados à contratação de operações no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e do Programa Nacional de Apoio ao Médio Produtor Rural (Pronamp), institui novos fatores de ponderação incidentes sobre as operações de custeio ao amparo do Pronaf e ajusta as condições para o cumprimento do direcionamento dos recursos captados por emissão das Letras de Crédito do Agronegócio (MCR 6-7)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5028"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.028
 

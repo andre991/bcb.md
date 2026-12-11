@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14582"
+id: "bcb:comunicado:14582"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14582"
 titulo: "COMUNICADO N. 014582"
-data_publicacao: "2006-06-08"
+data: "2006-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Pequenos Empresários, Microem- presários e Microempreendedores da Grande Curitiba - Sicoob Curitiba"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14582"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-08"
 ementa: "Divulga Declaração de Propósito de pretendentes aos cargos de direção na Cooperativa de Economia e Crédito Mútuo dos Pequenos Empresários, Microem- presários e Microempreendedores da Grande Curitiba - Sicoob Curitiba"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14582"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014582
 

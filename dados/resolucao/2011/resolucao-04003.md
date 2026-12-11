@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4003"
+id: "bcb:resolucao:4003"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4003"
 titulo: "Resolução Nº 4.003"
-data_publicacao: "2011-08-25"
+data: "2011-08-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.605, de 29 de agosto de 2008, no tocante à classificação contábil das reservas de capital por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4003"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-25"
 ementa: "Altera a Resolução nº 3.605, de 29 de agosto de 2008, no tocante à classificação contábil das reservas de capital por parte de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4003"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.003
 

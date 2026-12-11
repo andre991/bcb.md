@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3946"
+id: "bcb:comunicado:3946"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3946"
 titulo: "COMUNICADO N. 003946"
-data_publicacao: "1994-06-06"
+data: "1994-06-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o gabarito oficial da prova objetiva, o padrao de res- postas e as notas discursivas do Concurso Publico para a Carreira de Procurador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3946"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-06-06"
 ementa: "Divulga o gabarito oficial da prova objetiva, o padrao de res- postas e as notas discursivas do Concurso Publico para a Carreira de Procurador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3946"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003946
 

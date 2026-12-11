@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3221"
+id: "bcb:carta-circular:3221"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3221"
 titulo: "Carta Circular Nº 3.221"
-data_publicacao: "2006-01-02"
+data: "2006-01-02"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga normas e disposições regulamentares editadas pelo Banco Central do Brasil, relativas a fundos de investimento, em decorrência da Lei 10.303, de 2001, ou sem função."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3221"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-01-02"
 ementa: "Revoga normas e disposições regulamentares editadas pelo Banco Central do Brasil, relativas a fundos de investimento, em decorrência da Lei 10.303, de 2001, ou sem função."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3221"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.221
 

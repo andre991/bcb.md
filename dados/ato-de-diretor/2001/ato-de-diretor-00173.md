@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-173"
+id: "bcb:ato-de-diretor:173"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "173"
 titulo: "ATO-DE-DIRETOR N. 000173"
-data_publicacao: "2001-08-28"
+data: "2001-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "nomear, para proceder a INQUERITO na empresa MARLIN S.A. CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS - Em liquidacao extrajudicial - (CNPJ 28.317.501/0001-15), com sede no Rio de Janeiro (RJ), COMISSAO composta por LADISLAU CORREA DE SOUZA NETO (matricula 6.100.660-2), na funcao de Presidente, WILSON FERREIRA RIBEIRO (matricula 9.874.070-9), na funcao de Relator e LEA MARIA DOMINGUES (matricula 6.170.104-1), como Secretaria, todos funcionarios do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=173"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-28"
 ementa: "nomear, para proceder a INQUERITO na empresa MARLIN S.A. CORRETORA DE CAMBIO, TITULOS E VALORES MOBILIARIOS - Em liquidacao extrajudicial - (CNPJ 28.317.501/0001-15), com sede no Rio de Janeiro (RJ), COMISSAO composta por LADISLAU CORREA DE SOUZA NETO (matricula 6.100.660-2), na funcao de Presidente, WILSON FERREIRA RIBEIRO (matricula 9.874.070-9), na funcao de Relator e LEA MARIA DOMINGUES (matricula 6.170.104-1), como Secretaria, todos funcionarios do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=173"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000173
 

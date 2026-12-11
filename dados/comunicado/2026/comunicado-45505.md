@@ -1,15 +1,20 @@
 ---
-id: "comunicado-45505"
+id: "bcb:comunicado:45505"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "45505"
 titulo: "Comunicado N° 45.505"
-data_publicacao: "2026-07-03"
+data: "2026-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45505"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-03"
 ementa: "Divulga, para fins de recebimento de eventuais objeções, nomes de pessoas eleitas ou nomeadas para ocupar cargos de administração em instituições autorizadas a funcionar"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=45505"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 45.505
 

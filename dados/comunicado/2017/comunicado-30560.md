@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30560"
+id: "bcb:comunicado:30560"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30560"
 titulo: "Comunicado N° 30.560"
-data_publicacao: "2017-03-28"
+data: "2017-03-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteração do endereço das representações regionais do Banco Central do Brasil em Salvador"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30560"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-03-28"
 ementa: "Divulga alteração do endereço das representações regionais do Banco Central do Brasil em Salvador"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30560"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.560
 

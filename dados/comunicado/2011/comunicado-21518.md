@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21518"
+id: "bcb:comunicado:21518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21518"
 titulo: "COMUNICADO N. 021518"
-data_publicacao: "2011-09-22"
+data: "2011-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à constituição da Clear Corretora de Títulos e Valores Mobiliários Ltda. e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-09-22"
 ementa: "Divulga Declaração de Propósito relativa à constituição da Clear Corretora de Títulos e Valores Mobiliários Ltda. e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021518
 

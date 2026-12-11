@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-383"
+id: "bcb:instrucao-normativa-bcb:383"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "383"
 titulo: "Instrução Normativa BCB N° 383"
-data_publicacao: "2023-05-18"
+data: "2023-05-18"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 32, de 26 de outubro de 2020, que estabelece o formato, a periodicidade e as informações a serem prestadas pelos participantes do Pix, para inserir novas informações que devem ser enviadas periodicamente."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=383"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-05-18"
 ementa: "Altera a Instrução Normativa BCB nº 32, de 26 de outubro de 2020, que estabelece o formato, a periodicidade e as informações a serem prestadas pelos participantes do Pix, para inserir novas informações que devem ser enviadas periodicamente."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=383"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 383
 

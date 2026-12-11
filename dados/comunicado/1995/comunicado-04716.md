@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4716"
+id: "bcb:comunicado:4716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4716"
 titulo: "COMUNICADO N. 004716"
-data_publicacao: "1995-08-11"
+data: "1995-08-11"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a suspensao da exigencia de confirmacao previa dos ingressos de que trata o art. 3. da Circular n. 2.491, de 19.10.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-08-11"
 ementa: "Comunica a suspensao da exigencia de confirmacao previa dos ingressos de que trata o art. 3. da Circular n. 2.491, de 19.10.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004716
 

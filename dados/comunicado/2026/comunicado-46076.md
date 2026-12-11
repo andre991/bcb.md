@@ -1,15 +1,20 @@
 ---
-id: "comunicado-46076"
+id: "bcb:comunicado:46076"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "46076"
 titulo: "Comunicado N° 46.076"
-data_publicacao: "2026-10-06"
+data: "2026-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoa com interesse em assumir a condição de controlador de administradora de consórcio, conforme consta do pedido de alteração de controle de 21 de agosto de 2025 (PE 297030)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46076"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-10-06"
 ementa: "Divulga nome de pessoa com interesse em assumir a condição de controlador de administradora de consórcio, conforme consta do pedido de alteração de controle de 21 de agosto de 2025 (PE 297030)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=46076"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 46.076
 

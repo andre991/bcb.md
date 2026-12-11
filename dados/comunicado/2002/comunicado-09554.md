@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9554"
+id: "bcb:comunicado:9554"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9554"
 titulo: "COMUNICADO N. 009554"
-data_publicacao: "2002-05-27"
+data: "2002-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Designa substituto de liquidante, por motivo de afastamento temporario do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9554"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-05-27"
 ementa: "Designa substituto de liquidante, por motivo de afastamento temporario do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9554"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009554
 

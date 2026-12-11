@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2061"
+id: "bcb:carta-circular:2061"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2061"
 titulo: "Carta Circular Nº 2.061"
-data_publicacao: "1990-04-06"
+data: "1990-04-06"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece alcance do prazo previsto na Circular n°. 1.641, de 30.03.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2061"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-04-06"
 ementa: "Esclarece alcance do prazo previsto na Circular n°. 1.641, de 30.03.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2061"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.061
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-16764"
+id: "bcb:comunicado:16764"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "16764"
 titulo: "COMUNICADO N. 016764"
-data_publicacao: "2008-04-09"
+data: "2008-04-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Pains Ltda. - SICOOB CREDIPAINS"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16764"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-04-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Crédito de Pains Ltda. - SICOOB CREDIPAINS"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=16764"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 016764
 

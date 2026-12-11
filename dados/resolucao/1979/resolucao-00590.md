@@ -1,15 +1,20 @@
 ---
-id: "resolucao-590"
+id: "bcb:resolucao:590"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "590"
 titulo: "Resolução Nº 590"
-data_publicacao: "1979-12-07"
+data: "1979-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITOS RURAIS E AGROINDUSTRIAIS - ALTERACAO DOS ENCARGOS FINANCEIROS - SUBSIDIOS CREDITICIOS - DETERMINA QUE OS ENCARGOS FINANCEIROS SEJAM ESTABELECIDOS EM FUNCAO DA VARIACAO DA ORTN NO PERIODO DE DEZEMBRO A DEZEMBRO IMEDIATAMENTE ANTERIOR. RELATORIO DO GRUPO DE TRABALHO COM REPRESENTANTES DO MINISTERIO DA FAZENDA, BANCO CENTRAL, BANCO DO BRASIL E CAIXA ECONOMICA FEDERAL."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=590"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-12-07"
 ementa: "CREDITOS RURAIS E AGROINDUSTRIAIS - ALTERACAO DOS ENCARGOS FINANCEIROS - SUBSIDIOS CREDITICIOS - DETERMINA QUE OS ENCARGOS FINANCEIROS SEJAM ESTABELECIDOS EM FUNCAO DA VARIACAO DA ORTN NO PERIODO DE DEZEMBRO A DEZEMBRO IMEDIATAMENTE ANTERIOR. RELATORIO DO GRUPO DE TRABALHO COM REPRESENTANTES DO MINISTERIO DA FAZENDA, BANCO CENTRAL, BANCO DO BRASIL E CAIXA ECONOMICA FEDERAL."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=590"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 590
 

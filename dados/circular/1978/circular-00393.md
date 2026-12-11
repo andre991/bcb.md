@@ -1,15 +1,20 @@
 ---
-id: "circular-393"
+id: "bcb:circular:393"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "393"
 titulo: "Circular Nº 393"
-data_publicacao: "1978-09-27"
+data: "1978-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Institui, para adoção obrigatória a partir do balanço de 31/12/1978, o \"Plano Contábil dos Bancos de Desenvolvimento - Codes\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=393"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-09-27"
 ementa: "Institui, para adoção obrigatória a partir do balanço de 31/12/1978, o \"Plano Contábil dos Bancos de Desenvolvimento - Codes\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=393"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 393
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-109"
+id: "bcb:resolucao-bcb:109"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "109"
 titulo: "Resolução BCB N° 109"
-data_publicacao: "2021-06-24"
+data: "2021-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os cronogramas de submissão de convenção e de implementação, por parte das instituições participantes do Open Banking, do compartilhamento de dados e serviços de que trata a Resolução Conjunta nº 1, de 4 de maio de 2020."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=109"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-24"
 ementa: "Estabelece os cronogramas de submissão de convenção e de implementação, por parte das instituições participantes do Open Banking, do compartilhamento de dados e serviços de que trata a Resolução Conjunta nº 1, de 4 de maio de 2020."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=109"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 109
 

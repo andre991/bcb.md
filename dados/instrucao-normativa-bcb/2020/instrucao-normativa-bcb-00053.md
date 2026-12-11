@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-53"
+id: "bcb:instrucao-normativa-bcb:53"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "53"
 titulo: "Instrução Normativa BCB N° 53"
-data_publicacao: "2020-12-04"
+data: "2020-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga o inciso IV do item 10 da Carta Circular nº 3.265, de 13 de fevereiro de 2007, que dispõe sobre os procedimentos operacionais do Sistema do Meio Circulante - CIR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=53"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-12-04"
 ementa: "Revoga o inciso IV do item 10 da Carta Circular nº 3.265, de 13 de fevereiro de 2007, que dispõe sobre os procedimentos operacionais do Sistema do Meio Circulante - CIR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=53"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 53
 

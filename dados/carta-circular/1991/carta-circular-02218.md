@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2218"
+id: "bcb:carta-circular:2218"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2218"
 titulo: "Carta Circular Nº 2.218"
-data_publicacao: "1991-09-11"
+data: "1991-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA MAXIMA PARA EFEITO DE EQUALIZACAO DE TAXAS DE JUROS NOS FINANCIAMENTOS A EXPORTACAO, OBJETO DA RESOLUCAO N. 1.845, DE 31.07.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2218"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-11"
 ementa: "DIVULGA A TAXA MAXIMA PARA EFEITO DE EQUALIZACAO DE TAXAS DE JUROS NOS FINANCIAMENTOS A EXPORTACAO, OBJETO DA RESOLUCAO N. 1.845, DE 31.07.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2218"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.218
 

@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1396"
+id: "bcb:ato-do-presidente:1396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1396"
 titulo: "Ato do Presidente N° 1.396"
-data_publicacao: "2026-12-04"
+data: "2026-12-04"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta a liquidação extrajudicial da BMP Sociedade de Crédito Direto S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-12-04"
 ementa: "Decreta a liquidação extrajudicial da BMP Sociedade de Crédito Direto S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.396
 

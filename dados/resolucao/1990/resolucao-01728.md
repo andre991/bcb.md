@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1728"
+id: "bcb:resolucao:1728"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1728"
 titulo: "Resolução Nº 1.728"
-data_publicacao: "1990-07-10"
+data: "1990-07-10"
 orgao: "Banco Central do Brasil"
+resumo: "PREVÊ A POSSIBILIDADE DE O BANCO CENTRAL VEDAR A REALIZAÇÃO DE OPERAÇÕES COMPROMISSADAS TENDO POR OBJETO DETERMINADO TÍTULO, BEM COMO SUSPENDER A REALIZAÇÃO DE QUAISQUER TIPOS DE OPERAÇÕES E COMPROMISSOS DA ESPÉCIE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1728"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-10"
 ementa: "PREVÊ A POSSIBILIDADE DE O BANCO CENTRAL VEDAR A REALIZAÇÃO DE OPERAÇÕES COMPROMISSADAS TENDO POR OBJETO DETERMINADO TÍTULO, BEM COMO SUSPENDER A REALIZAÇÃO DE QUAISQUER TIPOS DE OPERAÇÕES E COMPROMISSOS DA ESPÉCIE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1728"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.728
 

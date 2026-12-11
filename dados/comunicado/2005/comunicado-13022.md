@@ -1,15 +1,20 @@
 ---
-id: "comunicado-13022"
+id: "bcb:comunicado:13022"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "13022"
 titulo: "COMUNICADO N. 013022"
-data_publicacao: "2005-02-23"
+data: "2005-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira ou assemelhada sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13022"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-23"
 ementa: "Divulga nome de representante de instituição financeira ou assemelhada sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=13022"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 013022
 

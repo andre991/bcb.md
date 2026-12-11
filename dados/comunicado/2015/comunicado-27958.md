@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27958"
+id: "bcb:comunicado:27958"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27958"
 titulo: "Comunicado Nº 27.958"
-data_publicacao: "2015-06-02"
+data: "2015-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 30 e 31 de maio e 01 de junho de 2015."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27958"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-02"
 ementa: "Divulga a Taxa Básica Financeira-TBF, o Redutor-R e a Taxa Referencial-TR relativos aos dias 30 e 31 de maio e 01 de junho de 2015."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27958"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.958
 

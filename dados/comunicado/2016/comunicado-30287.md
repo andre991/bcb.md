@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30287"
+id: "bcb:comunicado:30287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30287"
 titulo: "Comunicado N° 30.287"
-data_publicacao: "2016-12-30"
+data: "2016-12-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Sorocred - Crédito, Financiamento e Investimento S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-12-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Sorocred - Crédito, Financiamento e Investimento S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.287
 

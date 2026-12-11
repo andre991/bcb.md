@@ -1,15 +1,20 @@
 ---
-id: "circular-2059"
+id: "bcb:circular:2059"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2059"
 titulo: "Circular Nº 2.059"
-data_publicacao: "1991-10-10"
+data: "1991-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O PRAZO PARA RECOLHIMENTO DO ADICIONAL DO PROAGRO"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2059"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-10"
 ementa: "ALTERA O PRAZO PARA RECOLHIMENTO DO ADICIONAL DO PROAGRO"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2059"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.059
 

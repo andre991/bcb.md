@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-939"
+id: "bcb:ato-do-presidente:939"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "939"
 titulo: "ATO-PRESI N. 000939"
-data_publicacao: "2001-08-27"
+data: "2001-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar ANTONIO LUIZ BOHNERT das funcoes de liquidante da URUGUAIANA ADMINISTRADORA DE CONSORCIOS S/C LTDA. - Em liquidacao extrajudicial - (CNPJ 90.796.871/0001-56), com sede em Uruguaiana (RS);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=939"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-08-27"
 ementa: "I - dispensar ANTONIO LUIZ BOHNERT das funcoes de liquidante da URUGUAIANA ADMINISTRADORA DE CONSORCIOS S/C LTDA. - Em liquidacao extrajudicial - (CNPJ 90.796.871/0001-56), com sede em Uruguaiana (RS);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=939"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000939
 

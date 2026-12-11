@@ -1,15 +1,20 @@
 ---
-id: "circular-2626"
+id: "bcb:circular:2626"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2626"
 titulo: "Circular Nº 2.626"
-data_publicacao: "1995-10-04"
+data: "1995-10-04"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a concessão de empréstimos por entidades fechadas de previdência privada a seus participantes."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2626"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-04"
 ementa: "Dispõe sobre a concessão de empréstimos por entidades fechadas de previdência privada a seus participantes."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2626"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.626
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20380"
+id: "bcb:comunicado:20380"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20380"
 titulo: "COMUNICADO N. 020380"
-data_publicacao: "2010-12-08"
+data: "2010-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2010, relativamente às operações de câmbio e respectivos registros no Sisbacen."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20380"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2010-12-08"
 ementa: "Define os procedimentos a serem observados nos dias 24 e 31 de dezembro de 2010, relativamente às operações de câmbio e respectivos registros no Sisbacen."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20380"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020380
 

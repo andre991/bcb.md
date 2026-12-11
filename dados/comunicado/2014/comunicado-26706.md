@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26706"
+id: "bcb:comunicado:26706"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26706"
 titulo: "Comunicado Nº 26.706"
-data_publicacao: "2014-11-04"
+data: "2014-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01, 02 e 03 de novembro de 2014"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26706"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-11-04"
 ementa: "Divulga as Taxas Básicas Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 01, 02 e 03 de novembro de 2014"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26706"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.706
 

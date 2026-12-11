@@ -1,15 +1,20 @@
 ---
-id: "circular-1255"
+id: "bcb:circular:1255"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1255"
 titulo: "Circular Nº 1.255"
-data_publicacao: "1987-11-17"
+data: "1987-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "CADERNETA DE POUPANCA RURAL - ESTENDE AO BANCO DO NORDESTE DO BRASIL S/A (BNB), AO BANCO DA AMAZONIA S/A (BASA) E AO BANCO NACIONAL DE CREDITO COOPERATIVO (BNCC) A PERMISSAO PARA OPERAR CADERNETA DE POUPANCA RURAL - OBEDECIDAS AS NORMAS FIXADAS PARA OS DEPOSITOS DE POUPANCA LIVRES PELAS RESOLUCOES 1235 E 1236, DE 30/12/86, 1380, DE 27/08/87, E PELAS CIRCULARES 1102, DE 30/12/86 E 1221, DE 27/08/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1255"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-11-17"
 ementa: "CADERNETA DE POUPANCA RURAL - ESTENDE AO BANCO DO NORDESTE DO BRASIL S/A (BNB), AO BANCO DA AMAZONIA S/A (BASA) E AO BANCO NACIONAL DE CREDITO COOPERATIVO (BNCC) A PERMISSAO PARA OPERAR CADERNETA DE POUPANCA RURAL - OBEDECIDAS AS NORMAS FIXADAS PARA OS DEPOSITOS DE POUPANCA LIVRES PELAS RESOLUCOES 1235 E 1236, DE 30/12/86, 1380, DE 27/08/87, E PELAS CIRCULARES 1102, DE 30/12/86 E 1221, DE 27/08/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1255"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.255
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21425"
+id: "bcb:comunicado:21425"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21425"
 titulo: "COMUNICADO N. 021425"
-data_publicacao: "2011-08-30"
+data: "2011-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o endereço eletrônico da nova versão do Sistema de Informações de Créditos (SCR), a ser observado no envio dos documentos de códigos 3025, 3026, 3040, 3045 e 3046 de que trata a Carta Circular nº 3.517, de 27 de julho de 2011."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21425"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-30"
 ementa: "Comunica o endereço eletrônico da nova versão do Sistema de Informações de Créditos (SCR), a ser observado no envio dos documentos de códigos 3025, 3026, 3040, 3045 e 3046 de que trata a Carta Circular nº 3.517, de 27 de julho de 2011."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21425"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021425
 

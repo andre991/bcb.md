@@ -1,15 +1,20 @@
 ---
-id: "circular-1062"
+id: "bcb:circular:1062"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1062"
 titulo: "Circular Nº 1.062"
-data_publicacao: "1986-08-27"
+data: "1986-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DE ASSISTENCIA A AGROINDUSTRIA (PRONAGRI) - CONTRATO DE EMPRESTIMO BIRD 2268/BR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1062"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-08-27"
 ementa: "PROGRAMA NACIONAL DE ASSISTENCIA A AGROINDUSTRIA (PRONAGRI) - CONTRATO DE EMPRESTIMO BIRD 2268/BR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1062"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.062
 

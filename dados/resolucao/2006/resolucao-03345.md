@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3345"
+id: "bcb:resolucao:3345"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3345"
 titulo: "Resolução Nº 3.345"
-data_publicacao: "2006-02-03"
+data: "2006-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Reprograma o pagamento das dívidas de financiamentos ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3345"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-02-03"
 ementa: "Reprograma o pagamento das dívidas de financiamentos ao amparo do Programa de Recuperação da Lavoura Cacaueira Baiana."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3345"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.345
 

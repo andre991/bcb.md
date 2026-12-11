@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2247"
+id: "bcb:comunicado:2247"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2247"
 titulo: "COMUNICADO N. 002247"
-data_publicacao: "1990-12-06"
+data: "1990-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA TRANSACOES DO SISBACEN PARA USO NO RECOLHIMENTO, AO TESOURO NACIONAL, DO IMPOSTO SOBRE A PROPRIEDADE TERRITO- RIAL RURAL - ITR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2247"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-06"
 ementa: "DIVULGA TRANSACOES DO SISBACEN PARA USO NO RECOLHIMENTO, AO TESOURO NACIONAL, DO IMPOSTO SOBRE A PROPRIEDADE TERRITO- RIAL RURAL - ITR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2247"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002247
 

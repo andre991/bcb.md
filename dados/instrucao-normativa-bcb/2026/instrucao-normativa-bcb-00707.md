@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-707"
+id: "bcb:instrucao-normativa-bcb:707"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "707"
 titulo: "Instrução Normativa BCB N° 707"
-data_publicacao: "2026-01-29"
+data: "2026-01-29"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca das condições a serem observadas na contratação de operações de crédito imobiliário que compartilhem o mesmo imóvel como garantia."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=707"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-01-29"
 ementa: "Esclarece acerca das condições a serem observadas na contratação de operações de crédito imobiliário que compartilhem o mesmo imóvel como garantia."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=707"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 707
 

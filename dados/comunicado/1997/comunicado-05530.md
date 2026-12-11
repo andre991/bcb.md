@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5530"
+id: "bcb:comunicado:5530"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5530"
 titulo: "COMUNICADO N. 005530"
-data_publicacao: "1997-02-25"
+data: "1997-02-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 22, 23 e 24 de fe- vereiro de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5530"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-02-25"
 ementa: "Divulga as Taxas Referenciais-TR e as Taxas Basicas Financeiras-TBF referentes aos dias 22, 23 e 24 de fe- vereiro de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5530"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005530
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2300"
+id: "bcb:circular:2300"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2300"
 titulo: "Circular Nº 2.300"
-data_publicacao: "1993-04-28"
+data: "1993-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "CIRCULAR 2292, DE 24/03/93 - REMESSA DE INFORMACOES DIARIAS AO BANCO CENTRAL RELATIVAS A TAXAS E VOLUMES MEDIOS DE APLICACAO - PRORROGACAO DO PRAZO PARA 01/06/93."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2300"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-04-28"
 ementa: "CIRCULAR 2292, DE 24/03/93 - REMESSA DE INFORMACOES DIARIAS AO BANCO CENTRAL RELATIVAS A TAXAS E VOLUMES MEDIOS DE APLICACAO - PRORROGACAO DO PRAZO PARA 01/06/93."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2300"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.300
 

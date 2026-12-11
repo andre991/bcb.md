@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41504"
+id: "bcb:comunicado:41504"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41504"
 titulo: "Comunicado N° 41.504"
-data_publicacao: "2024-04-16"
+data: "2024-04-16"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 13, 14 e 15 de abril de 2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41504"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-04-16"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 13, 14 e 15 de abril de 2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41504"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.504
 

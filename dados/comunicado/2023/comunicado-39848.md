@@ -1,15 +1,20 @@
 ---
-id: "comunicado-39848"
+id: "bcb:comunicado:39848"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "39848"
 titulo: "Comunicado N° 39.848"
-data_publicacao: "2023-02-28"
+data: "2023-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39848"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-28"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Sociedade de Crédito Direto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=39848"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 39.848
 

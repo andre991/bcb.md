@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31792"
+id: "bcb:comunicado:31792"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31792"
 titulo: "Comunicado N° 31.792"
-data_publicacao: "2018-03-20"
+data: "2018-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Desenbahia Agência de Fomento do Estado da Bahia S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31792"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-20"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Desenbahia Agência de Fomento do Estado da Bahia S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31792"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.792
 

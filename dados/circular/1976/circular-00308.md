@@ -1,15 +1,20 @@
 ---
-id: "circular-308"
+id: "bcb:circular:308"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "308"
 titulo: "Circular Nº 308"
-data_publicacao: "1976-09-20"
+data: "1976-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "Estende os benefícios divulgados pela Circular nº 305/1976 aos municípios que indica."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=308"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-09-20"
 ementa: "Estende os benefícios divulgados pela Circular nº 305/1976 aos municípios que indica."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=308"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 308
 

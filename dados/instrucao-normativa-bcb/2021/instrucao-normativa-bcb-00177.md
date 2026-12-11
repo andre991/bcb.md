@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-177"
+id: "bcb:instrucao-normativa-bcb:177"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "177"
 titulo: "Instrução Normativa BCB N° 177"
-data_publicacao: "2021-10-21"
+data: "2021-10-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Instrução Normativa BCB nº 129, de 22 de julho de 2021, que estabelece os procedimentos necessários para a adesão ao Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=177"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-10-21"
 ementa: "Altera a Instrução Normativa BCB nº 129, de 22 de julho de 2021, que estabelece os procedimentos necessários para a adesão ao Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=177"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 177
 

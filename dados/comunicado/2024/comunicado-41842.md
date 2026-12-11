@@ -1,15 +1,20 @@
 ---
-id: "comunicado-41842"
+id: "bcb:comunicado:41842"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "41842"
 titulo: "Comunicado N° 41.842"
-data_publicacao: "2024-07-09"
+data: "2024-07-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/09/2024."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41842"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-09"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 02/09/2024."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=41842"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 41.842
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31747"
+id: "bcb:comunicado:31747"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31747"
 titulo: "Comunicado N° 31.747"
-data_publicacao: "2018-03-08"
+data: "2018-03-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco CSF S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31747"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-03-08"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco CSF S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31747"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.747
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23900"
+id: "bcb:comunicado:23900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23900"
 titulo: "Comunicado Nº 23.900"
-data_publicacao: "2013-05-08"
+data: "2013-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimento para o fornecimento, pelo Departamento de Organização do Sistema Financeiro - Deorf, de certidão eletrônica para entidades supervisionadas pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-08"
 ementa: "Divulga procedimento para o fornecimento, pelo Departamento de Organização do Sistema Financeiro - Deorf, de certidão eletrônica para entidades supervisionadas pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.900
 

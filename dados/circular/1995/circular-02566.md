@@ -1,15 +1,20 @@
 ---
-id: "circular-2566"
+id: "bcb:circular:2566"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2566"
 titulo: "Circular Nº 2.566"
-data_publicacao: "1995-04-28"
+data: "1995-04-28"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece novos limites para a posição de câmbio vendida e mantém as demais disposições em vigor."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2566"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-04-28"
 ementa: "Estabelece novos limites para a posição de câmbio vendida e mantém as demais disposições em vigor."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2566"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.566
 

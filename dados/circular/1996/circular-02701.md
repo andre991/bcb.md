@@ -1,15 +1,20 @@
 ---
-id: "circular-2701"
+id: "bcb:circular:2701"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2701"
 titulo: "Circular Nº 2.701"
-data_publicacao: "1996-06-28"
+data: "1996-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Redefine regras para efeito do recolhimento compulsório sobre recursos de depósitos e de garantias realizadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2701"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-28"
 ementa: "Redefine regras para efeito do recolhimento compulsório sobre recursos de depósitos e de garantias realizadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2701"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.701
 

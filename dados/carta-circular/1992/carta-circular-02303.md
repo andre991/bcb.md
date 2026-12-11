@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2303"
+id: "bcb:carta-circular:2303"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2303"
 titulo: "Carta Circular Nº 2.303"
-data_publicacao: "1992-08-14"
+data: "1992-08-14"
 orgao: "Banco Central do Brasil"
+resumo: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - DIVULGA NOVOS PROCEDIMENTOS SOBRE O DOCUMENTO DE MOVIMENTACAO DE RESERVAS (DMR) E O DOCUMENTO DE ACERTO DE DIFERENCA (DAD)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2303"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-14"
 ementa: "SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS - DIVULGA NOVOS PROCEDIMENTOS SOBRE O DOCUMENTO DE MOVIMENTACAO DE RESERVAS (DMR) E O DOCUMENTO DE ACERTO DE DIFERENCA (DAD)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2303"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.303
 

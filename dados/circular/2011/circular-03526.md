@@ -1,15 +1,20 @@
 ---
-id: "circular-3526"
+id: "bcb:circular:3526"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3526"
 titulo: "Circular Nº 3.526"
-data_publicacao: "2011-02-23"
+data: "2011-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o termo final do prazo de entrega da declaração de Capitais Brasileiros no Exterior (CBE) referente à data-base de 31 de dezembro de 2010."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3526"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-23"
 ementa: "Prorroga o termo final do prazo de entrega da declaração de Capitais Brasileiros no Exterior (CBE) referente à data-base de 31 de dezembro de 2010."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3526"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.526
 

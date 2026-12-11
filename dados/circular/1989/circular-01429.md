@@ -1,15 +1,20 @@
 ---
-id: "circular-1429"
+id: "bcb:circular:1429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1429"
 titulo: "Circular Nº 1.429"
-data_publicacao: "1989-01-20"
+data: "1989-01-20"
 orgao: "Banco Central do Brasil"
+resumo: "Dá nova redação ao Plano Contábil das Instituições do Sistema Financeiro Nacional (COSIF). Altera os itens 1.7.3 e 1.11.8 e inclui os itens 1.11.9.6 e 1.11.10.8."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-01-20"
 ementa: "Dá nova redação ao Plano Contábil das Instituições do Sistema Financeiro Nacional (COSIF). Altera os itens 1.7.3 e 1.11.8 e inclui os itens 1.11.9.6 e 1.11.10.8."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.429
 

@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21410"
+id: "bcb:comunicado:21410"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21410"
 titulo: "COMUNICADO N. 021410"
-data_publicacao: "2011-08-25"
+data: "2011-08-25"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21410"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-25"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21410"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021410
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3598"
+id: "bcb:carta-circular:3598"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3598"
 titulo: "Carta Circular Nº 3.598"
-data_publicacao: "2013-05-23"
+data: "2013-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga modelos de documentos necessários à instrução de processos de constituição, autorização para funcionamento, alteração de controle societário, aquisição de participação qualificada, expansão de participação qualificada, reorganização societária e cancelamento da autorização para funcionamento de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, exceto administradoras de consórcio, cooperativas de crédito e sociedades de crédito ao microempreendedor e à empresa de pequeno porte, nos termos da Circular nº 3.649, de 11 de março de 2013."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3598"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-23"
 ementa: "Divulga modelos de documentos necessários à instrução de processos de constituição, autorização para funcionamento, alteração de controle societário, aquisição de participação qualificada, expansão de participação qualificada, reorganização societária e cancelamento da autorização para funcionamento de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, exceto administradoras de consórcio, cooperativas de crédito e sociedades de crédito ao microempreendedor e à empresa de pequeno porte, nos termos da Circular nº 3.649, de 11 de março de 2013."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3598"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.598
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2780"
+id: "bcb:resolucao:2780"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2780"
 titulo: "Resolução Nº 2.780"
-data_publicacao: "2000-10-18"
+data: "2000-10-18"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre alteração nos prazos de reembolsos de financiamentos lastreados em programas ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2780"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-18"
 ementa: "Dispõe sobre alteração nos prazos de reembolsos de financiamentos lastreados em programas ao amparo de recursos administrados pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2780"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.780
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4601"
+id: "bcb:comunicado:4601"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4601"
 titulo: "COMUNICADO N. 004601"
-data_publicacao: "1995-05-26"
+data: "1995-05-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relacao de novos codigos de em- preendimentos para registro de opera- coes de credito rural"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4601"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-05-26"
 ementa: "Divulga relacao de novos codigos de em- preendimentos para registro de opera- coes de credito rural"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4601"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004601
 

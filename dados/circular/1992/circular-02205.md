@@ -1,15 +1,20 @@
 ---
-id: "circular-2205"
+id: "bcb:circular:2205"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2205"
 titulo: "Circular Nº 2.205"
-data_publicacao: "1992-07-24"
+data: "1992-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a constituição e o funcionamento de fundos de investimento em \"commodities\", de que trata a Resolução nº 1.912, de 11/03/1992."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2205"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-24"
 ementa: "Regulamenta a constituição e o funcionamento de fundos de investimento em \"commodities\", de que trata a Resolução nº 1.912, de 11/03/1992."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2205"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.205
 

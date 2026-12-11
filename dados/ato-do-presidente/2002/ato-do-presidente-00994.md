@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-994"
+id: "bcb:ato-do-presidente:994"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "994"
 titulo: "ATO-PRESI N. 000994"
-data_publicacao: "2002-10-25"
+data: "2002-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "I - dispensar, a pedido, NELSON JOSÉ DE OLIVEIRA das funções de liquidante das empresas BANCO LAVRA S.A. (CNPJ 57.950.982/0001-08) e LAVRA DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. (CNPJ 61.780.391/0001-07), ambas em liquidação extrajudicial, com sede em São Paulo (SP);"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=994"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-10-25"
 ementa: "I - dispensar, a pedido, NELSON JOSÉ DE OLIVEIRA das funções de liquidante das empresas BANCO LAVRA S.A. (CNPJ 57.950.982/0001-08) e LAVRA DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. (CNPJ 61.780.391/0001-07), ambas em liquidação extrajudicial, com sede em São Paulo (SP);"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=994"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000994
 

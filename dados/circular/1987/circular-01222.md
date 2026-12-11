@@ -1,15 +1,20 @@
 ---
-id: "circular-1222"
+id: "bcb:circular:1222"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1222"
 titulo: "Circular Nº 1.222"
-data_publicacao: "1987-08-31"
+data: "1987-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "OBRIGACOES DO TESOURO NACIONAL (OTN) - DIVULGACAO DO COEFICIENTE DE ATUALIZACAO MENSAL, ITEM V DA RESOLUCAO 1338, DE 15/06/87. OS VALORES DA (OTN) SERAO DIVULGADOS POR MEIO DE COMUNICADO, DO DEPARTAMENTO DE OPERACOES COM TITULOS E VALORES MOBILIARIOS (DEMOB)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1222"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-08-31"
 ementa: "OBRIGACOES DO TESOURO NACIONAL (OTN) - DIVULGACAO DO COEFICIENTE DE ATUALIZACAO MENSAL, ITEM V DA RESOLUCAO 1338, DE 15/06/87. OS VALORES DA (OTN) SERAO DIVULGADOS POR MEIO DE COMUNICADO, DO DEPARTAMENTO DE OPERACOES COM TITULOS E VALORES MOBILIARIOS (DEMOB)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1222"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.222
 

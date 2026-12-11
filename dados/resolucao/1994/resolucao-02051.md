@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2051"
+id: "bcb:resolucao:2051"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2051"
 titulo: "Resolução Nº 2.051"
-data_publicacao: "1994-02-10"
+data: "1994-02-10"
 orgao: "Banco Central do Brasil"
+resumo: "Prorroga o prazo estabelecido no art. 5º da Resolução nº 1.923/92, relativo ao cômputo das letras hipotecárias de emissão especial no direcionamento obrigatório de recursos captados em depósitos de poupança para fins habitacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2051"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-02-10"
 ementa: "Prorroga o prazo estabelecido no art. 5º da Resolução nº 1.923/92, relativo ao cômputo das letras hipotecárias de emissão especial no direcionamento obrigatório de recursos captados em depósitos de poupança para fins habitacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2051"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.051
 

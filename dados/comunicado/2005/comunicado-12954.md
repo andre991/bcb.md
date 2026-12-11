@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12954"
+id: "bcb:comunicado:12954"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12954"
 titulo: "COMUNICADO N. 012954"
-data_publicacao: "2005-02-03"
+data: "2005-02-03"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de Tokyo-Mitsubishi Brasil S/A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12954"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-02-03"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco de Tokyo-Mitsubishi Brasil S/A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12954"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012954
 

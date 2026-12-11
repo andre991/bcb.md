@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-225"
+id: "bcb:ato-do-presidente:225"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "225"
 titulo: "ATO-PRESI N. 000225"
-data_publicacao: "1995-02-23"
+data: "1995-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. WILSON JANUARIO IENO das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=225"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-02-23"
 ementa: "dispensar o Sr. WILSON JANUARIO IENO das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=225"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000225
 

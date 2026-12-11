@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-411"
+id: "bcb:resolucao-bcb:411"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "411"
 titulo: "Resolução BCB N° 411"
-data_publicacao: "2024-09-19"
+data: "2024-09-19"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as condições para depósito centralizado de Letra de Crédito do Desenvolvimento – LCD em entidade autorizada pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=411"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-19"
 ementa: "Dispõe sobre as condições para depósito centralizado de Letra de Crédito do Desenvolvimento – LCD em entidade autorizada pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=411"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 411
 

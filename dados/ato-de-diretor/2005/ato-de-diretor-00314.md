@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-314"
+id: "bcb:ato-de-diretor:314"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "314"
 titulo: "ATO-DE-DIRETOR N. 000314"
-data_publicacao: "2005-09-15"
+data: "2005-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na empresa GARANTIA ADMINISTRADORA DE CONSÓRCIO S/C LTDA. - Em liquidação extrajudicial (CNPJ 40.201.931/0001-72), com sede em Criciúma (SC), COMISSÃO composta por Luis Fernando Trasel (matrícula 6.365.475-X), na função de Presidente, Roberto Luis Miozzo Klein (matrícula 8.665.738-0), na função de Relator e Luiz Carlos Grippa (matrícula 6.428.020-9),como Secretário, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=314"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2005-09-15"
 ementa: "I - designar, para proceder a INQUÉRITO na empresa GARANTIA ADMINISTRADORA DE CONSÓRCIO S/C LTDA. - Em liquidação extrajudicial (CNPJ 40.201.931/0001-72), com sede em Criciúma (SC), COMISSÃO composta por Luis Fernando Trasel (matrícula 6.365.475-X), na função de Presidente, Roberto Luis Miozzo Klein (matrícula 8.665.738-0), na função de Relator e Luiz Carlos Grippa (matrícula 6.428.020-9),como Secretário, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=314"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000314
 

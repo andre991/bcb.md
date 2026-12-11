@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3545"
+id: "bcb:resolucao:3545"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3545"
 titulo: "Resolução Nº 3.545"
-data_publicacao: "2008-02-29"
+data: "2008-02-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MCR 2-1 para estabelecer exigência de documentação comprobatória de regularidade ambiental e outras condicionantes, para fins de financiamento agropecuário no Bioma Amazônia."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3545"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-02-29"
 ementa: "Altera o MCR 2-1 para estabelecer exigência de documentação comprobatória de regularidade ambiental e outras condicionantes, para fins de financiamento agropecuário no Bioma Amazônia."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3545"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.545
 

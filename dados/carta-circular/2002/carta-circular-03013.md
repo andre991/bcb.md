@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3013"
+id: "bcb:carta-circular:3013"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3013"
 titulo: "Carta Circular Nº 3.013"
-data_publicacao: "2002-04-19"
+data: "2002-04-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para liquidação de obrigações no âmbito da reestruturação do Sistema de Pagamentos Brasileiro e dá outras informações"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3013"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-04-19"
 ementa: "Divulga procedimentos para liquidação de obrigações no âmbito da reestruturação do Sistema de Pagamentos Brasileiro e dá outras informações"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3013"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.013
 

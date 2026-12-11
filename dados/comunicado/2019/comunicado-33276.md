@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33276"
+id: "bcb:comunicado:33276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33276"
 titulo: "Comunicado N° 33.276"
-data_publicacao: "2019-03-15"
+data: "2019-03-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Bauru Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-03-15"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Bauru Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.276
 

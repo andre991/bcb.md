@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17460"
+id: "bcb:comunicado:17460"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17460"
 titulo: "COMUNICADO N. 017460"
-data_publicacao: "2008-10-02"
+data: "2008-10-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para instrução de processo administrativo punitivo e os critérios para aplicação de multas às administradoras de consórcio, por infrações a dispositivos legais e regulamentares que disciplinam a atividade de administração de grupos de consórcios, e às pessoas que atuem no segmento de consórcio sem autorização do Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17460"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-10-02"
 ementa: "Divulga os procedimentos para instrução de processo administrativo punitivo e os critérios para aplicação de multas às administradoras de consórcio, por infrações a dispositivos legais e regulamentares que disciplinam a atividade de administração de grupos de consórcios, e às pessoas que atuem no segmento de consórcio sem autorização do Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17460"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017460
 

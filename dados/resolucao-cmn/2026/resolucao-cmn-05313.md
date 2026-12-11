@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5313"
+id: "bcb:resolucao-cmn:5313"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5313"
 titulo: "Resolução CMN N° 5.313"
-data_publicacao: "2026-06-25"
+data: "2026-06-25"
 orgao: "Conselho Monetário Nacional"
+resumo: "Altera a Resolução CMN nº 5.309, de 19 de junho de 2026, que estabelece as definições, os encargos financeiros, as condições e as demais normas regulamentadoras aplicáveis às linhas de financiamento reembolsável para investimentos em infraestruturas, equipamentos e renovação da frota de veículos de serviços de transporte urbano individual de passageiros ou de cargas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5313"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-06-25"
 ementa: "Altera a Resolução CMN nº 5.309, de 19 de junho de 2026, que estabelece as definições, os encargos financeiros, as condições e as demais normas regulamentadoras aplicáveis às linhas de financiamento reembolsável para investimentos em infraestruturas, equipamentos e renovação da frota de veículos de serviços de transporte urbano individual de passageiros ou de cargas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5313"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.313
 

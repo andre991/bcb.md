@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27722"
+id: "bcb:comunicado:27722"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27722"
 titulo: "Comunicado Nº 27.722"
-data_publicacao: "2015-04-27"
+data: "2015-04-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Vale do Jamari - Sicoob Vale do Jamari."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27722"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-04-27"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Cooperativa de Crédito de Livre Admissão do Vale do Jamari - Sicoob Vale do Jamari."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27722"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.722
 

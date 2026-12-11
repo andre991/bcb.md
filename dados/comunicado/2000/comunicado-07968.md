@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7968"
+id: "bcb:comunicado:7968"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7968"
 titulo: "COMUNICADO N. 007968"
-data_publicacao: "2000-11-01"
+data: "2000-11-01"
 orgao: "Banco Central do Brasil"
+resumo: "Define codigo a ser utilizado no Sistema Especial de Liquidacao e de Custodia (SELIC) para as Notas do Tesouro Nacio- nal Serie A6 (NTN-A6)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7968"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-11-01"
 ementa: "Define codigo a ser utilizado no Sistema Especial de Liquidacao e de Custodia (SELIC) para as Notas do Tesouro Nacio- nal Serie A6 (NTN-A6)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7968"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007968
 

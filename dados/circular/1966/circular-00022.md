@@ -1,15 +1,20 @@
 ---
-id: "circular-22"
+id: "bcb:circular:22"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "22"
 titulo: "Circular Nº 22"
-data_publicacao: "1966-01-11"
+data: "1966-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa novas instruções para a execução dos serviços de inspeção indireta dos estabelecimentos bancários."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=22"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1966-01-11"
 ementa: "Baixa novas instruções para a execução dos serviços de inspeção indireta dos estabelecimentos bancários."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=22"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 22
 

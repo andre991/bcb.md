@@ -1,15 +1,20 @@
 ---
-id: "circular-1635"
+id: "bcb:circular:1635"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1635"
 titulo: "Circular Nº 1.635"
-data_publicacao: "1990-03-30"
+data: "1990-03-30"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - NOVO VALOR LIMITE PARA OS CHEQUES A SEREM TROCADOS NAS SESSOES ESPECIFICAS DO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1635"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-30"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - NOVO VALOR LIMITE PARA OS CHEQUES A SEREM TROCADOS NAS SESSOES ESPECIFICAS DO SERVICO DE COMPENSACAO DE CHEQUES E OUTROS PAPEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1635"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.635
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2843"
+id: "bcb:circular:2843"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2843"
 titulo: "Circular Nº 2.843"
-data_publicacao: "1998-09-30"
+data: "1998-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a forma de remuneração do recolhimento compulsório/encaixe obrigatório, em espécie, sobre depósitos a prazo, recursos de aceites cambiais, cédulas de debêntures e títulos de emissão própria."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2843"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-09-30"
 ementa: "Altera a forma de remuneração do recolhimento compulsório/encaixe obrigatório, em espécie, sobre depósitos a prazo, recursos de aceites cambiais, cédulas de debêntures e títulos de emissão própria."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2843"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.843
 

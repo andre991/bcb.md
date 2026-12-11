@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1082"
+id: "bcb:resolucao:1082"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1082"
 titulo: "Resolução Nº 1.082"
-data_publicacao: "1986-01-30"
+data: "1986-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "PROPOE A REGULAMENTACAO DE POSTOS DE ATENDIMENTO BANCARIO ESPECIAL (PAB), POSTO DE ATENDIMENTO BANCARIO TRANSITORIO E POSTO DE ATENDIMENTO ELETRONICO (PAE), NA FORMA DE MINUTA DE RESOLUCAO ANEXA. REVOGACAO DAS RESOLUCOES 726, DE 25/01/82, 1046, DE 15/08/85 E DA CIRCULAR SUMOC 110, DE 30/11/64."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1082"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-30"
 ementa: "PROPOE A REGULAMENTACAO DE POSTOS DE ATENDIMENTO BANCARIO ESPECIAL (PAB), POSTO DE ATENDIMENTO BANCARIO TRANSITORIO E POSTO DE ATENDIMENTO ELETRONICO (PAE), NA FORMA DE MINUTA DE RESOLUCAO ANEXA. REVOGACAO DAS RESOLUCOES 726, DE 25/01/82, 1046, DE 15/08/85 E DA CIRCULAR SUMOC 110, DE 30/11/64."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1082"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.082
 

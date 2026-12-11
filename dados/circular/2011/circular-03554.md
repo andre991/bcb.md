@@ -1,15 +1,20 @@
 ---
-id: "circular-3554"
+id: "bcb:circular:3554"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3554"
 titulo: "Circular Nº 3.554"
-data_publicacao: "2011-08-03"
+data: "2011-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3554"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-03"
 ementa: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3554"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.554
 

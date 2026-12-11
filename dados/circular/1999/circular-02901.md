@@ -1,15 +1,20 @@
 ---
-id: "circular-2901"
+id: "bcb:circular:2901"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2901"
 titulo: "Circular Nº 2.901"
-data_publicacao: "1999-06-24"
+data: "1999-06-24"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga as Circulares nºs 1.444, de 1989, 2.634, de 1995, e e 2.707, de 1996."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2901"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-06-24"
 ementa: "Revoga as Circulares nºs 1.444, de 1989, 2.634, de 1995, e e 2.707, de 1996."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2901"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.901
 

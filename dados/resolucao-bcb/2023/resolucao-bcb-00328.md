@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-328"
+id: "bcb:resolucao-bcb:328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "328"
 titulo: "Resolução BCB N° 328"
-data_publicacao: "2023-06-14"
+data: "2023-06-14"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução BCB nº 84, de 31 de março de 2021, que consolida os procedimentos para a remessa de informações relativas às exposições ao risco de mercado, ao risco de variação das taxas de juros em instrumentos classificados na carteira bancária (IRRBB) e às exposições referentes à apuração dos Ativos Ponderados pelo Risco (RWA) para risco de mercado, utilizados para fins de cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I, de Capital Principal e do Adicional de Capital Principal."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-06-14"
 ementa: "Altera a Resolução BCB nº 84, de 31 de março de 2021, que consolida os procedimentos para a remessa de informações relativas às exposições ao risco de mercado, ao risco de variação das taxas de juros em instrumentos classificados na carteira bancária (IRRBB) e às exposições referentes à apuração dos Ativos Ponderados pelo Risco (RWA) para risco de mercado, utilizados para fins de cálculo dos requerimentos mínimos de Patrimônio de Referência (PR), de Nível I, de Capital Principal e do Adicional de Capital Principal."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 328
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15716"
+id: "bcb:comunicado:15716"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15716"
 titulo: "COMUNICADO N. 015716"
-data_publicacao: "2007-05-22"
+data: "2007-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Rio Grande do Norte S.ª"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15716"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2007-05-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Agência de Fomento do Rio Grande do Norte S.ª"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15716"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015716
 

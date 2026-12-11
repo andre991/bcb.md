@@ -1,15 +1,20 @@
 ---
-id: "circular-3240"
+id: "bcb:circular:3240"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3240"
 titulo: "Circular Nº 3.240"
-data_publicacao: "2004-06-09"
+data: "2004-06-09"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a elaboração e a remessa, ao Banco Central do Brasil, de informações relativas às contas simplificadas, ao direcionamento de recursos de depósitos à vista para microcrédito e às operações de crédito consignadas em folha de pagamento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3240"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-06-09"
 ementa: "Estabelece procedimentos para a elaboração e a remessa, ao Banco Central do Brasil, de informações relativas às contas simplificadas, ao direcionamento de recursos de depósitos à vista para microcrédito e às operações de crédito consignadas em folha de pagamento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3240"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.240
 

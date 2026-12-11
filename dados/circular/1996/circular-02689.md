@@ -1,15 +1,20 @@
 ---
-id: "circular-2689"
+id: "bcb:circular:2689"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2689"
 titulo: "Circular Nº 2.689"
-data_publicacao: "1996-06-05"
+data: "1996-06-05"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre a aplicação de recursos de entidades fechadas de previdência privada."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2689"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-06-05"
 ementa: "Dispõe sobre a aplicação de recursos de entidades fechadas de previdência privada."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2689"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.689
 

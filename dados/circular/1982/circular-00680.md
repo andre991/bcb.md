@@ -1,15 +1,20 @@
 ---
-id: "circular-680"
+id: "bcb:circular:680"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "680"
 titulo: "Circular Nº 680"
-data_publicacao: "1982-02-12"
+data: "1982-02-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica que os bancos de desenvolvimento estão dispensados da consulta prévia para poder contratar e repassar recursos ao amparo da Resolução nº 63/1967."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=680"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-02-12"
 ementa: "Comunica que os bancos de desenvolvimento estão dispensados da consulta prévia para poder contratar e repassar recursos ao amparo da Resolução nº 63/1967."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=680"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 680
 

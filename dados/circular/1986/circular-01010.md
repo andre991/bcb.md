@@ -1,15 +1,20 @@
 ---
-id: "circular-1010"
+id: "bcb:circular:1010"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1010"
 titulo: "Circular Nº 1.010"
-data_publicacao: "1986-03-20"
+data: "1986-03-20"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza o MNI e altera a Circular BCB nº 963/1985."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1010"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-03-20"
 ementa: "Atualiza o MNI e altera a Circular BCB nº 963/1985."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1010"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.010
 

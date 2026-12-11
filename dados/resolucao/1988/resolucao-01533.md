@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1533"
+id: "bcb:resolucao:1533"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1533"
 titulo: "Resolução Nº 1.533"
-data_publicacao: "1988-11-30"
+data: "1988-11-30"
 orgao: "Banco Central do Brasil"
+resumo: "JOIAS E GEMAS - EXPORTACAO DE PEDRAS PRECIOSAS E ARTEFATOS DE OURO - ALTERACOES NO ESQUEMA IMPLANTADO PELA RESOLUCAO 1121, DE 04/04/86, PODENDO AS EMPRESAS QUE EXPORTAREM PEDRAS PRECIOSAS E ARTEFATOS DE OURO ADQUIRIREM DO BANCO CENTRAL, POR INTERMEDIO DE BANCO AUTORIZADO A OPERAR EM CAMBIO, OURO EM VALOR EQUIVALENTE AO MONTANTE DE MOEDA ESTRANGEIRA DO CAMBIO CONTRATADO - ANEXA MINUTA DE CIRCULAR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1533"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-11-30"
 ementa: "JOIAS E GEMAS - EXPORTACAO DE PEDRAS PRECIOSAS E ARTEFATOS DE OURO - ALTERACOES NO ESQUEMA IMPLANTADO PELA RESOLUCAO 1121, DE 04/04/86, PODENDO AS EMPRESAS QUE EXPORTAREM PEDRAS PRECIOSAS E ARTEFATOS DE OURO ADQUIRIREM DO BANCO CENTRAL, POR INTERMEDIO DE BANCO AUTORIZADO A OPERAR EM CAMBIO, OURO EM VALOR EQUIVALENTE AO MONTANTE DE MOEDA ESTRANGEIRA DO CAMBIO CONTRATADO - ANEXA MINUTA DE CIRCULAR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1533"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.533
 

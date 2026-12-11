@@ -1,15 +1,20 @@
 ---
-id: "circular-2594"
+id: "bcb:circular:2594"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2594"
 titulo: "Circular Nº 2.594"
-data_publicacao: "1995-07-27"
+data: "1995-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Regulamenta a constituição e o funcionamento de fundos de investimento financeiro e de fundos de aplicação em quotas de fundos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2594"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-27"
 ementa: "Regulamenta a constituição e o funcionamento de fundos de investimento financeiro e de fundos de aplicação em quotas de fundos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2594"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.594
 

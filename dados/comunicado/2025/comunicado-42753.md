@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42753"
+id: "bcb:comunicado:42753"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42753"
 titulo: "Comunicado N° 42.753"
-data_publicacao: "2025-01-28"
+data: "2025-01-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 25, 26 e 27 de janeiro de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42753"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-01-28"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 25, 26 e 27 de janeiro de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42753"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.753
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11356"
+id: "bcb:comunicado:11356"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11356"
 titulo: "COMUNICADO N. 011356"
-data_publicacao: "2003-08-28"
+data: "2003-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os novos preços de venda de moedas comemorativas de ouro e de prata."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11356"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-08-28"
 ementa: "Divulga os novos preços de venda de moedas comemorativas de ouro e de prata."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11356"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011356
 

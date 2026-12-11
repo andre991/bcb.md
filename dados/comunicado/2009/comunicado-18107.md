@@ -1,15 +1,20 @@
 ---
-id: "comunicado-18107"
+id: "bcb:comunicado:18107"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "18107"
 titulo: "COMUNICADO N. 018107"
-data_publicacao: "2009-02-26"
+data: "2009-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituição financeira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18107"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-26"
 ementa: "Divulga nome aprovado de pessoa eleita para cargo de órgão estatutário de instituição financeira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=18107"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 018107
 

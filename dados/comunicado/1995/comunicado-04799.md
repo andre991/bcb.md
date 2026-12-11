@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4799"
+id: "bcb:comunicado:4799"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4799"
 titulo: "COMUNICADO N. 004799"
-data_publicacao: "1995-09-28"
+data: "1995-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracao do prazo para renego- ciacao de dividas decorrentes de finan- ciamentos rurais, de que trata a Reso- lucao n. 2.164, de 19.06.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4799"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-28"
 ementa: "Divulga alteracao do prazo para renego- ciacao de dividas decorrentes de finan- ciamentos rurais, de que trata a Reso- lucao n. 2.164, de 19.06.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4799"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004799
 

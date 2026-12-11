@@ -1,15 +1,20 @@
 ---
-id: "resolucao-327"
+id: "bcb:resolucao:327"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "327"
 titulo: "Resolução Nº 327"
-data_publicacao: "1975-07-04"
+data: "1975-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares para os fundos mútuos de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=327"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1975-07-04"
 ementa: "Baixa normas complementares para os fundos mútuos de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=327"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 327
 

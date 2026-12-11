@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5174"
+id: "bcb:resolucao-cmn:5174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5174"
 titulo: "Resolução CMN N° 5.174"
-data_publicacao: "2024-09-26"
+data: "2024-09-26"
 orgao: "Conselho Monetário Nacional"
+resumo: "Define os preços de referência dos produtos agropecuários para as operações de crédito rural de comercialização."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-09-26"
 ementa: "Define os preços de referência dos produtos agropecuários para as operações de crédito rural de comercialização."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.174
 

@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-435"
+id: "bcb:instrucao-normativa-bcb:435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "435"
 titulo: "Instrução Normativa BCB N° 435"
-data_publicacao: "2023-12-05"
+data: "2023-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece a data para a entrada em vigor dos novos códigos de classificação da finalidade para a fundamentação econômica das operações registradas nos Sistemas dos Convênios SML com o Banco Central da República Argentina (BCRA), Banco Central do Uruguai (BCU) e Banco Central do Paraguai (BCP)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-12-05"
 ementa: "Estabelece a data para a entrada em vigor dos novos códigos de classificação da finalidade para a fundamentação econômica das operações registradas nos Sistemas dos Convênios SML com o Banco Central da República Argentina (BCRA), Banco Central do Uruguai (BCU) e Banco Central do Paraguai (BCP)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 435
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1885"
+id: "bcb:resolucao:1885"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1885"
 titulo: "Resolução Nº 1.885"
-data_publicacao: "1991-11-27"
+data: "1991-11-27"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE SOBRE A ALIENAÇÃO DE AÇÕES DE COMPANHIAS FECHADAS DESESTATIZADAS NA FORMA DA LEI Nº 8.031, DE 12.04.90, INTEGRANTES DAS CARTEIRAS DAS ENTIDADES FECHADAS DE PREVIDÊNCIA PRIVADA, SOCIEDADES SEGURADORAS, SOCIEDADES DE CAPITALIZAÇÃO E ENTIDADES ABERTAS DE PREVIDÊNCIA PRIVADA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1885"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-11-27"
 ementa: "DISPÕE SOBRE A ALIENAÇÃO DE AÇÕES DE COMPANHIAS FECHADAS DESESTATIZADAS NA FORMA DA LEI Nº 8.031, DE 12.04.90, INTEGRANTES DAS CARTEIRAS DAS ENTIDADES FECHADAS DE PREVIDÊNCIA PRIVADA, SOCIEDADES SEGURADORAS, SOCIEDADES DE CAPITALIZAÇÃO E ENTIDADES ABERTAS DE PREVIDÊNCIA PRIVADA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1885"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.885
 

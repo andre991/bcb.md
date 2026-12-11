@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2106"
+id: "bcb:carta-circular:2106"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2106"
 titulo: "Carta Circular Nº 2.106"
-data_publicacao: "1990-07-30"
+data: "1990-07-30"
 orgao: "Banco Central do Brasil"
+resumo: "Introduz alterações no Manual ENOC, que estabelece critérios de classificação para a Estatística Nacional das Operações de Câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2106"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-07-30"
 ementa: "Introduz alterações no Manual ENOC, que estabelece critérios de classificação para a Estatística Nacional das Operações de Câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2106"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.106
 

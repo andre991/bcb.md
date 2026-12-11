@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9896"
+id: "bcb:comunicado:9896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9896"
 titulo: "COMUNICADO N. 009896"
-data_publicacao: "2002-08-13"
+data: "2002-08-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda, que faculta a rea- lização de operação de venda de Letras Financeiras do Tesouro a cotações pre- determinadas."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-13"
 ementa: "Divulga condições para a realização de operação de compra de títulos com com- promisso de revenda, que faculta a rea- lização de operação de venda de Letras Financeiras do Tesouro a cotações pre- determinadas."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009896
 

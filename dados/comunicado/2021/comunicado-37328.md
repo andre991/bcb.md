@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37328"
+id: "bcb:comunicado:37328"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37328"
 titulo: "Comunicado N° 37.328"
-data_publicacao: "2021-06-29"
+data: "2021-06-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 26, 27 e 28 de junho de 2021."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37328"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-29"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 26, 27 e 28 de junho de 2021."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37328"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.328
 

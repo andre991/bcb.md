@@ -1,15 +1,20 @@
 ---
-id: "circular-511"
+id: "bcb:circular:511"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "511"
 titulo: "Circular Nº 511"
-data_publicacao: "1980-03-10"
+data: "1980-03-10"
 orgao: "Banco Central do Brasil"
+resumo: "CREDITO RURAL - PROAGRO - ADESAO FACULTATIVA NOS FINANCIAMENTOS PARA CUSTEIO AGRIICOLA OU PECUARIO, SUJEITOS A OUTRA MODALIDADE DE SEGURO OBRIGATORIO, NOS TERMOS DO DECRETO-LEI 73, DE 21/11/66, E DAS NORMAS FIXADAS PELO CONSELHO NACIONAL DE SEGUROS PRIVADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=511"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-03-10"
 ementa: "CREDITO RURAL - PROAGRO - ADESAO FACULTATIVA NOS FINANCIAMENTOS PARA CUSTEIO AGRIICOLA OU PECUARIO, SUJEITOS A OUTRA MODALIDADE DE SEGURO OBRIGATORIO, NOS TERMOS DO DECRETO-LEI 73, DE 21/11/66, E DAS NORMAS FIXADAS PELO CONSELHO NACIONAL DE SEGUROS PRIVADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=511"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 511
 

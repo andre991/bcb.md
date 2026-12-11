@@ -1,15 +1,20 @@
 ---
-id: "ato-de-diretor-287"
+id: "bcb:ato-de-diretor:287"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato de Diretor"
 numero: "287"
 titulo: "ATO-DE-DIRETOR N. 000287"
-data_publicacao: "2004-12-06"
+data: "2004-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "I - designar, para proceder a INQUÉRITO na empresa TEDESCO ADMINISTRADORA DE BENS S/C LTDA., em liquidação extrajudicial (CNPJ 54.708.375/0001-30), situada em São Manuel (SP), COMISSÃO composta por Raimundo Nonato Almeida Filho (matrícula 8.393.928-8), na função de Presidente, Dílson Carvalho da Cunha Filho (matrícula 2.429.104-8), na função de Relator, e Maria Aparecida Pereira (matrícula 6.828.824-7), como Secretária, todos servidores do Banco Central do Brasil;"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=287"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-06"
 ementa: "I - designar, para proceder a INQUÉRITO na empresa TEDESCO ADMINISTRADORA DE BENS S/C LTDA., em liquidação extrajudicial (CNPJ 54.708.375/0001-30), situada em São Manuel (SP), COMISSÃO composta por Raimundo Nonato Almeida Filho (matrícula 8.393.928-8), na função de Presidente, Dílson Carvalho da Cunha Filho (matrícula 2.429.104-8), na função de Relator, e Maria Aparecida Pereira (matrícula 6.828.824-7), como Secretária, todos servidores do Banco Central do Brasil;"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20de%20Diretor&numero=287"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-DE-DIRETOR N. 000287
 

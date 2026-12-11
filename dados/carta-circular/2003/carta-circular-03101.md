@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3101"
+id: "bcb:carta-circular:3101"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3101"
 titulo: "Carta Circular Nº 3.101"
-data_publicacao: "2003-07-11"
+data: "2003-07-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga instruções para comunicação, por meio da transação PCAF500 do Sisbacen, de operações e situações com indício do crime previstos na Lei 9.613, de 1998."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3101"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-07-11"
 ementa: "Divulga instruções para comunicação, por meio da transação PCAF500 do Sisbacen, de operações e situações com indício do crime previstos na Lei 9.613, de 1998."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3101"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.101
 

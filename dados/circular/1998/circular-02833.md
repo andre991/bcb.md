@@ -1,15 +1,20 @@
 ---
-id: "circular-2833"
+id: "bcb:circular:2833"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2833"
 titulo: "Circular Nº 2.833"
-data_publicacao: "1998-08-24"
+data: "1998-08-24"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece condições para aplicação em títulos públicos nos casos de contratação, renovação e prorrogação de empréstimos de que trata a Resolução nº 2.483, de 26.03.98."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2833"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1998-08-24"
 ementa: "Estabelece condições para aplicação em títulos públicos nos casos de contratação, renovação e prorrogação de empréstimos de que trata a Resolução nº 2.483, de 26.03.98."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2833"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.833
 

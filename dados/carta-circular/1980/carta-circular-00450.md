@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-450"
+id: "bcb:carta-circular:450"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "450"
 titulo: "Carta Circular Nº 450"
-data_publicacao: "1980-06-11"
+data: "1980-06-11"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA A SUSPENSAO DAS OPERACOES DE CREDITO RELATIVAS A COMERCIALIZACAO DE ARROZ E FEIJAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=450"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-06-11"
 ementa: "COMUNICA A SUSPENSAO DAS OPERACOES DE CREDITO RELATIVAS A COMERCIALIZACAO DE ARROZ E FEIJAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=450"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 450
 

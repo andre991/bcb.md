@@ -1,15 +1,20 @@
 ---
-id: "circular-1984"
+id: "bcb:circular:1984"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1984"
 titulo: "Circular Nº 1.984"
-data_publicacao: "1991-07-04"
+data: "1991-07-04"
 orgao: "Banco Central do Brasil"
+resumo: "ESTABELECE NORMAS COMPLEMENTARES AO CONTINGENCIAMENTO DE CRÉDITO DETERMINADO PELAS RESOLUÇÕES NºS 1.715 E 1.718, AMBAS DE 29.05.90."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1984"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-07-04"
 ementa: "ESTABELECE NORMAS COMPLEMENTARES AO CONTINGENCIAMENTO DE CRÉDITO DETERMINADO PELAS RESOLUÇÕES NºS 1.715 E 1.718, AMBAS DE 29.05.90."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1984"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.984
 

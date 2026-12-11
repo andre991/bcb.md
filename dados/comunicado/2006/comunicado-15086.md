@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15086"
+id: "bcb:comunicado:15086"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15086"
 titulo: "COMUNICADO N. 015086"
-data_publicacao: "2006-11-24"
+data: "2006-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Trabalhadores em Transportes Rodoviários de Concórdia e Região- Sicoob/SC-Transcredi em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15086"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-24"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Economia e Crédito Mútuo dos Trabalhadores em Transportes Rodoviários de Concórdia e Região- Sicoob/SC-Transcredi em transformação para cooperativa de crédito de pequenos empresários, microempresários e microempreendedores"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15086"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015086
 

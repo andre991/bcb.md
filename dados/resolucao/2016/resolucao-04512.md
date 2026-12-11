@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4512"
+id: "bcb:resolucao:4512"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4512"
 titulo: "Resolução N° 4.512"
-data_publicacao: "2016-07-28"
+data: "2016-07-28"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos contábeis aplicáveis na avaliação e no registro de provisão passiva para garantias financeiras prestadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4512"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-07-28"
 ementa: "Dispõe sobre procedimentos contábeis aplicáveis na avaliação e no registro de provisão passiva para garantias financeiras prestadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4512"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.512
 

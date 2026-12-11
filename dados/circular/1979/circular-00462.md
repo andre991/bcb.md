@@ -1,15 +1,20 @@
 ---
-id: "circular-462"
+id: "bcb:circular:462"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "462"
 titulo: "Circular Nº 462"
-data_publicacao: "1979-09-20"
+data: "1979-09-20"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERA O REGULAMENTO APROVADO PELA RES CMN 301/74 (REGULAMENTO DO PROAGRO)."
+situacao: "cancelada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=462"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-09-20"
 ementa: "ALTERA O REGULAMENTO APROVADO PELA RES CMN 301/74 (REGULAMENTO DO PROAGRO)."
 revogada: false
 cancelada: true
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=462"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 462
 

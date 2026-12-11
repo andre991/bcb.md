@@ -1,15 +1,20 @@
 ---
-id: "circular-1518"
+id: "bcb:circular:1518"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1518"
 titulo: "Circular Nº 1.518"
-data_publicacao: "1989-08-03"
+data: "1989-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Torna sem efeito as normas da Circular n º 1.463/1989, referentes a operações formalizadas antes de sua publicação no DOU de 23/3/89, e dispõe sobre atualização monetária nos contratos de crédito rural e agroindustrial."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1518"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-08-03"
 ementa: "Torna sem efeito as normas da Circular n º 1.463/1989, referentes a operações formalizadas antes de sua publicação no DOU de 23/3/89, e dispõe sobre atualização monetária nos contratos de crédito rural e agroindustrial."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1518"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.518
 

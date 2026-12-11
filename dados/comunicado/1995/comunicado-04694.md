@@ -1,14 +1,18 @@
 ---
-id: "comunicado-4694"
+id: "bcb:comunicado:4694"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4694"
 titulo: "COMUNICADO N. 004694"
-data_publicacao: "1995-07-25"
+data: "1995-07-25"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4694"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-07-25"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4694"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004694
 

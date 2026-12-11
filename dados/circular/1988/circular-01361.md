@@ -1,15 +1,20 @@
 ---
-id: "circular-1361"
+id: "bcb:circular:1361"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1361"
 titulo: "Circular Nº 1.361"
-data_publicacao: "1988-09-30"
+data: "1988-09-30"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA BRASILEIRO DE POUPANCA E EMPRESTIMO - AUTORIZACAO A DESEMBOLSOS FUTUROS COMPUTADOS NOS LIMITES OPERACIONAIS PARA FINANCIAMENTO DE CONSTRUCAO DE NOVAS UNIDADES HABITACIONAIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1361"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-09-30"
 ementa: "SISTEMA BRASILEIRO DE POUPANCA E EMPRESTIMO - AUTORIZACAO A DESEMBOLSOS FUTUROS COMPUTADOS NOS LIMITES OPERACIONAIS PARA FINANCIAMENTO DE CONSTRUCAO DE NOVAS UNIDADES HABITACIONAIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1361"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.361
 

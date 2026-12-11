@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2981"
+id: "bcb:comunicado:2981"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2981"
 titulo: "COMUNICADO N. 002981"
-data_publicacao: "1992-08-26"
+data: "1992-08-26"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2981"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-08-26"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2981"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002981
 

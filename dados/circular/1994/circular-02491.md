@@ -1,15 +1,20 @@
 ---
-id: "circular-2491"
+id: "bcb:circular:2491"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2491"
 titulo: "Circular Nº 2.491"
-data_publicacao: "1994-10-19"
+data: "1994-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as disposições que regem a autorização e registro das operações de crédito externo."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2491"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-10-19"
 ementa: "Altera as disposições que regem a autorização e registro das operações de crédito externo."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2491"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.491
 

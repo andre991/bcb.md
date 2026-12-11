@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5900"
+id: "bcb:comunicado:5900"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5900"
 titulo: "COMUNICADO N. 005900"
-data_publicacao: "1997-11-12"
+data: "1997-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica o levantamento da indispo- nibilidade de bens de ex-administra- dores das empresas Grande Rio S.A. Corretora de Cambio, Titulos e Valo- res Mobiliarios e Construtora Libra S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5900"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-11-12"
 ementa: "Comunica o levantamento da indispo- nibilidade de bens de ex-administra- dores das empresas Grande Rio S.A. Corretora de Cambio, Titulos e Valo- res Mobiliarios e Construtora Libra S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5900"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005900
 

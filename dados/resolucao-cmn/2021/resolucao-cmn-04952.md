@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-4952"
+id: "bcb:resolucao-cmn:4952"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "4952"
 titulo: "Resolução CMN N° 4.952"
-data_publicacao: "2021-09-30"
+data: "2021-09-30"
 orgao: "Conselho Monetário Nacional"
+resumo: "Dispõe sobre a atuação das câmaras e dos prestadores de serviços de compensação e de liquidação no âmbito do Sistema de Pagamentos Brasileiro."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4952"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-09-30"
 ementa: "Dispõe sobre a atuação das câmaras e dos prestadores de serviços de compensação e de liquidação no âmbito do Sistema de Pagamentos Brasileiro."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4952"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 4.952
 

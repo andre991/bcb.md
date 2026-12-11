@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-308"
+id: "bcb:ato-do-presidente:308"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "308"
 titulo: "ATO-PRESI N. 000308"
-data_publicacao: "1995-06-26"
+data: "1995-06-26"
 orgao: "Banco Central do Brasil"
+resumo: "nomear o Sr. REGINALDO BENTES DOS SANTOS, funcionario do Banco Central do Brasil (matricula n. 8.507.488-8), em substituicao ao Sr. ARILDO DA SILVA OLIVEIRA, para integrar a comissao que procede a inquerito no BANCO DO ESTADO DE RONDONIA S.A. e na RONDONIA CREDITO IMOBILIARIO S.A., ambos sob regime de administracao especial temporaria e com sede em Porto Velho (RO)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=308"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-06-26"
 ementa: "nomear o Sr. REGINALDO BENTES DOS SANTOS, funcionario do Banco Central do Brasil (matricula n. 8.507.488-8), em substituicao ao Sr. ARILDO DA SILVA OLIVEIRA, para integrar a comissao que procede a inquerito no BANCO DO ESTADO DE RONDONIA S.A. e na RONDONIA CREDITO IMOBILIARIO S.A., ambos sob regime de administracao especial temporaria e com sede em Porto Velho (RO)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=308"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000308
 

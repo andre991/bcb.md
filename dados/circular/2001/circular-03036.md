@@ -1,15 +1,20 @@
 ---
-id: "circular-3036"
+id: "bcb:circular:3036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3036"
 titulo: "Circular Nº 3.036"
-data_publicacao: "2001-05-16"
+data: "2001-05-16"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga parâmetro para a fixação do valor das contraprestações de arrendamento mercantil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-05-16"
 ementa: "Revoga parâmetro para a fixação do valor das contraprestações de arrendamento mercantil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.036
 

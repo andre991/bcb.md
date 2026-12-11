@@ -1,15 +1,20 @@
 ---
-id: "circular-102"
+id: "bcb:circular:102"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "102"
 titulo: "Circular Nº 102"
-data_publicacao: "1967-11-22"
+data: "1967-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova normas e formulários a fim de orientar as entidades interessadas na constituição de sociedades distribuidoras e para acelerar o andamento dos respectivos processos de autorização e registro no Banco Central."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=102"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-11-22"
 ementa: "Aprova normas e formulários a fim de orientar as entidades interessadas na constituição de sociedades distribuidoras e para acelerar o andamento dos respectivos processos de autorização e registro no Banco Central."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=102"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 102
 

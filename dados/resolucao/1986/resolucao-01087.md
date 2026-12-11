@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1087"
+id: "bcb:resolucao:1087"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1087"
 titulo: "Resolução Nº 1.087"
-data_publicacao: "1986-01-30"
+data: "1986-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "SOCIEDADE DE CREDITO, FINANCIAAMENTO E INVESTISMENTO - REVISAO DO PRAZO DE FINANCIAMENTO DE MOTOCICLETA E BICICLETA - ESTABELECE O PRAZO DE 12 MESES PARA FINANCIAMENTO, PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO, DA AQUISICAO DE MOTOCICLETAS, BICICLETAS E BENS ASSEMELHADOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1087"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-01-30"
 ementa: "SOCIEDADE DE CREDITO, FINANCIAAMENTO E INVESTISMENTO - REVISAO DO PRAZO DE FINANCIAMENTO DE MOTOCICLETA E BICICLETA - ESTABELECE O PRAZO DE 12 MESES PARA FINANCIAMENTO, PELAS SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO, DA AQUISICAO DE MOTOCICLETAS, BICICLETAS E BENS ASSEMELHADOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1087"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.087
 

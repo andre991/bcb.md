@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4429"
+id: "bcb:resolucao:4429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4429"
 titulo: "Resolução Nº 4.429"
-data_publicacao: "2015-06-25"
+data: "2015-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o anexo à Resolução nº 4.418, de 22 de junho de 2015, que trata de condições do Programa de Garantia da Atividade Agropecuária (Proagro) no Capítulo 16 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-25"
 ementa: "Altera o anexo à Resolução nº 4.418, de 22 de junho de 2015, que trata de condições do Programa de Garantia da Atividade Agropecuária (Proagro) no Capítulo 16 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.429
 

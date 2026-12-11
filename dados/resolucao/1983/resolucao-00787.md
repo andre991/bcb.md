@@ -1,15 +1,20 @@
 ---
-id: "resolucao-787"
+id: "bcb:resolucao:787"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "787"
 titulo: "Resolução Nº 787"
-data_publicacao: "1983-01-11"
+data: "1983-01-11"
 orgao: "Banco Central do Brasil"
+resumo: "IOF - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - REDUCAO DE ALIQUOTAS EM 1/3, NAS OPERACOES DE CREDITO, EXCETO NAS DE CREDITO DIRETO AO CONSUMIDOR E NAS DE CREDITO IMOBILIARIO CUJO VALOR DO PRINCIPAL EXCEDER A 2250 UPC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=787"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-01-11"
 ementa: "IOF - IMPOSTO SOBRE OPERACOES DE CREDITO, CAMBIO E SEGURO, E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS - REDUCAO DE ALIQUOTAS EM 1/3, NAS OPERACOES DE CREDITO, EXCETO NAS DE CREDITO DIRETO AO CONSUMIDOR E NAS DE CREDITO IMOBILIARIO CUJO VALOR DO PRINCIPAL EXCEDER A 2250 UPC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=787"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 787
 

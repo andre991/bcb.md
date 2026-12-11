@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-31"
+id: "bcb:resolucao-bcb:31"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "31"
 titulo: "Resolução BCB N° 31"
-data_publicacao: "2020-10-29"
+data: "2020-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Aprova o Manual de Penalidades do Pix."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=31"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-10-29"
 ementa: "Aprova o Manual de Penalidades do Pix."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=31"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 31
 

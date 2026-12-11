@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17773"
+id: "bcb:comunicado:17773"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17773"
 titulo: "COMUNICADO N. 017773"
-data_publicacao: "2008-12-08"
+data: "2008-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasileiro"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17773"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-08"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Mensagens do Sistema de Pagamentos Brasileiro"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17773"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017773
 

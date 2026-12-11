@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2030"
+id: "bcb:resolucao:2030"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2030"
 titulo: "Resolução Nº 2.030"
-data_publicacao: "1993-11-25"
+data: "1993-11-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre transformação de financiamento de lavouras de café da safra 1992/1993 em crédito de pré-comercialização."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2030"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-11-25"
 ementa: "Dispõe sobre transformação de financiamento de lavouras de café da safra 1992/1993 em crédito de pré-comercialização."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2030"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.030
 

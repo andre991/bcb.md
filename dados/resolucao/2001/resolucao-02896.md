@@ -1,15 +1,20 @@
 ---
-id: "resolucao-2896"
+id: "bcb:resolucao:2896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "2896"
 titulo: "Resolução Nº 2.896"
-data_publicacao: "2001-10-24"
+data: "2001-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre financiamento destinado à aquisição de Cédulas de Produto Rural (CPR) representativas da venda antecipada de leite, ao amparo de Recursos Obrigatórios (MCR 6-2)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-24"
 ementa: "Dispõe sobre financiamento destinado à aquisição de Cédulas de Produto Rural (CPR) representativas da venda antecipada de leite, ao amparo de Recursos Obrigatórios (MCR 6-2)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=2896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 2.896
 

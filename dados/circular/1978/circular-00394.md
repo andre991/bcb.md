@@ -1,15 +1,20 @@
 ---
-id: "circular-394"
+id: "bcb:circular:394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "394"
 titulo: "Circular Nº 394"
-data_publicacao: "1978-09-28"
+data: "1978-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "FGTS - COMPATIBILIZACAO DO MNI 16-11-7-3 COM OS TERMOS DA NORMA BASICA CODIFICADA - CIRCULAR 267, DE 13/8/75."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-09-28"
 ementa: "FGTS - COMPATIBILIZACAO DO MNI 16-11-7-3 COM OS TERMOS DA NORMA BASICA CODIFICADA - CIRCULAR 267, DE 13/8/75."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 394
 

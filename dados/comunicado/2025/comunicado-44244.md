@@ -1,15 +1,20 @@
 ---
-id: "comunicado-44244"
+id: "bcb:comunicado:44244"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "44244"
 titulo: "Comunicado N° 44.244"
-data_publicacao: "2025-11-18"
+data: "2025-11-18"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado de leilões de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44244"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-11-18"
 ementa: "Divulga o resultado de leilões de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=44244"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 44.244
 

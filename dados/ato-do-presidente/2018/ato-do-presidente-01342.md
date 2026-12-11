@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1342"
+id: "bcb:ato-do-presidente:1342"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1342"
 titulo: "Ato do Presidente N° 1.342"
-data_publicacao: "2018-11-07"
+data: "2018-11-07"
 orgao: "Banco Central do Brasil"
+resumo: "Decreta o encerramento da liquidação extrajudicial do Banco Azteca do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1342"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-11-07"
 ementa: "Decreta o encerramento da liquidação extrajudicial do Banco Azteca do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1342"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.342
 

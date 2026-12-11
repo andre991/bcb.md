@@ -1,15 +1,20 @@
 ---
-id: "circular-1393"
+id: "bcb:circular:1393"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1393"
 titulo: "Circular Nº 1.393"
-data_publicacao: "1988-12-07"
+data: "1988-12-07"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas sobre emissão de letras hipotecárias."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1393"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-12-07"
 ementa: "Baixa normas sobre emissão de letras hipotecárias."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1393"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.393
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-309"
+id: "bcb:circular:309"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "309"
 titulo: "Circular Nº 309"
-data_publicacao: "1976-10-06"
+data: "1976-10-06"
 orgao: "Banco Central do Brasil"
+resumo: "OPERACOES A PRECOS FIXOS - DIVULGACAO DE INFORMACOES - EXPEDICAO DE NORMA COMPLEMENTAR - REFERENCIA A RESOLUCAO 366, DE 09/04/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=309"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-10-06"
 ementa: "OPERACOES A PRECOS FIXOS - DIVULGACAO DE INFORMACOES - EXPEDICAO DE NORMA COMPLEMENTAR - REFERENCIA A RESOLUCAO 366, DE 09/04/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=309"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 309
 

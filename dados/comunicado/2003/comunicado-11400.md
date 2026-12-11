@@ -1,15 +1,20 @@
 ---
-id: "comunicado-11400"
+id: "bcb:comunicado:11400"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "11400"
 titulo: "COMUNICADO N. 011400"
-data_publicacao: "2003-09-10"
+data: "2003-09-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Faxinal do Soturno - Sicredi Faxinal do Soturno, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11400"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-09-10"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de Faxinal do Soturno - Sicredi Faxinal do Soturno, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=11400"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 011400
 

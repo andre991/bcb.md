@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3827"
+id: "bcb:carta-circular:3827"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3827"
 titulo: "Carta Circular N° 3.827"
-data_publicacao: "2017-06-13"
+data: "2017-06-13"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Documento 6 do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3827"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-06-13"
 ementa: "Altera o Documento 6 do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3827"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 3.827
 

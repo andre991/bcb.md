@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22154"
+id: "bcb:comunicado:22154"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22154"
 titulo: "Comunicado Nº 22.154"
-data_publicacao: "2012-03-21"
+data: "2012-03-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Nordeste de Minas Gerais e Sul da Bahia Ltda. - SICOOB CREDINORTE."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22154"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-21"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo na administração da Cooperativa de Crédito de Livre Admissão do Nordeste de Minas Gerais e Sul da Bahia Ltda. - SICOOB CREDINORTE."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22154"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.154
 

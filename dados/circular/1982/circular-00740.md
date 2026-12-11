@@ -1,15 +1,20 @@
 ---
-id: "circular-740"
+id: "bcb:circular:740"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "740"
 titulo: "Circular Nº 740"
-data_publicacao: "1982-10-29"
+data: "1982-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o capítulo 28-5 do Manual de Normas e Instruções (MNI), em decorrência da participação do Banco Internacional para Reconstrução e Desenvolvimento (BIRD) no financiamento de operações industriais do Proálcool."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=740"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-10-29"
 ementa: "Altera o capítulo 28-5 do Manual de Normas e Instruções (MNI), em decorrência da participação do Banco Internacional para Reconstrução e Desenvolvimento (BIRD) no financiamento de operações industriais do Proálcool."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=740"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 740
 

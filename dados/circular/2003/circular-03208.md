@@ -1,15 +1,20 @@
 ---
-id: "circular-3208"
+id: "bcb:circular:3208"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3208"
 titulo: "Circular Nº 3.208"
-data_publicacao: "2003-10-30"
+data: "2003-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "Programa Nacional de Desburocratização - Institui a Rede de Informações de Capitais Estrangeiros e Câmbio RedeCEC."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3208"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2003-10-30"
 ementa: "Programa Nacional de Desburocratização - Institui a Rede de Informações de Capitais Estrangeiros e Câmbio RedeCEC."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3208"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.208
 

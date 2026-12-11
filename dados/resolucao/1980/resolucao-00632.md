@@ -1,15 +1,20 @@
 ---
-id: "resolucao-632"
+id: "bcb:resolucao:632"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "632"
 titulo: "Resolução Nº 632"
-data_publicacao: "1980-08-27"
+data: "1980-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "CAPITAL MINIMO PARA INSTALACAO DE BANCOS ESTRANGEIROS NO PAIS - 420.000 VEZES O MVR. ESTE VOTO SUBSTITUIU O CMN 217/80. VER VOTO BCB 308/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=632"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-08-27"
 ementa: "CAPITAL MINIMO PARA INSTALACAO DE BANCOS ESTRANGEIROS NO PAIS - 420.000 VEZES O MVR. ESTE VOTO SUBSTITUIU O CMN 217/80. VER VOTO BCB 308/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=632"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 632
 

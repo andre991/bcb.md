@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9351"
+id: "bcb:comunicado:9351"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9351"
 titulo: "COMUNICADO N. 009351"
-data_publicacao: "2002-03-26"
+data: "2002-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 23, 24 e 25 de marco de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9351"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-03-26"
 ementa: "Divulga as Taxas Basica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 23, 24 e 25 de marco de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9351"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009351
 

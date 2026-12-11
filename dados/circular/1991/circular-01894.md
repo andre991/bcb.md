@@ -1,15 +1,20 @@
 ---
-id: "circular-1894"
+id: "bcb:circular:1894"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1894"
 titulo: "Circular Nº 1.894"
-data_publicacao: "1991-02-04"
+data: "1991-02-04"
 orgao: "Banco Central do Brasil"
+resumo: "ESCLARECE SOBRE O CONTIDO NO ART. 6º DA MEDIDA PROVISÓRIA Nº 294, DE 31.01.91."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1894"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-02-04"
 ementa: "ESCLARECE SOBRE O CONTIDO NO ART. 6º DA MEDIDA PROVISÓRIA Nº 294, DE 31.01.91."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1894"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.894
 

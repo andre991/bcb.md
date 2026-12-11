@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2975"
+id: "bcb:carta-circular:2975"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2975"
 titulo: "Carta Circular Nº 2.975"
-data_publicacao: "2001-09-14"
+data: "2001-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "Cria titulos no Cosif e altera o Conef."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2975"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-09-14"
 ementa: "Cria titulos no Cosif e altera o Conef."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2975"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.975
 

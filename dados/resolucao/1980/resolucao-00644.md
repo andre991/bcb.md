@@ -1,15 +1,20 @@
 ---
-id: "resolucao-644"
+id: "bcb:resolucao:644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "644"
 titulo: "Resolução Nº 644"
-data_publicacao: "1980-10-22"
+data: "1980-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "\"COMMERCIAL PAPER\" - REDUCAO DE 100% DA ALIQUOTA DO IMPOSTO IMPOSTO DE RENDA INCIDENTE SOBRE REMESSAS PARA O EXTERIOR DE JUROS E DEMAIS ENCARGOS DECORRENTES DE COLOCACOES NO EXTERIOR, PREVIAMENTE AUTORIZADAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-10-22"
 ementa: "\"COMMERCIAL PAPER\" - REDUCAO DE 100% DA ALIQUOTA DO IMPOSTO IMPOSTO DE RENDA INCIDENTE SOBRE REMESSAS PARA O EXTERIOR DE JUROS E DEMAIS ENCARGOS DECORRENTES DE COLOCACOES NO EXTERIOR, PREVIAMENTE AUTORIZADAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 644
 

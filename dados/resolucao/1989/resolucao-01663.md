@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1663"
+id: "bcb:resolucao:1663"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1663"
 titulo: "Resolução Nº 1.663"
-data_publicacao: "1989-11-29"
+data: "1989-11-29"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - ENQUADRAMENTO DE BANCO MULTIPLO COM CARTEIRA DE CREDITO IMOBILIARIO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1663"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-11-29"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO (SFH) - ENQUADRAMENTO DE BANCO MULTIPLO COM CARTEIRA DE CREDITO IMOBILIARIO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1663"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.663
 

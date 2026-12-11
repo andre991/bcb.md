@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-665"
+id: "bcb:instrucao-normativa-bcb:665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "665"
 titulo: "Instrução Normativa BCB N° 665"
-data_publicacao: "2025-09-16"
+data: "2025-09-16"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MCR - Documento 4 (Súmula de Julgamento e de Revisão do Pedido de Cobertura), do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-09-16"
 ementa: "Altera o MCR - Documento 4 (Súmula de Julgamento e de Revisão do Pedido de Cobertura), do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 665
 

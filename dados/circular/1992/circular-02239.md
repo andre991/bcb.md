@@ -1,15 +1,20 @@
 ---
-id: "circular-2239"
+id: "bcb:circular:2239"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2239"
 titulo: "Circular Nº 2.239"
-data_publicacao: "1992-10-07"
+data: "1992-10-07"
 orgao: "Banco Central do Brasil"
+resumo: "LIMITA O CÔMPUTO DE APLICAÇÕES EM LETRAS HIPOTECÁRIAS GARANTIDAS POR CRÉDITOS HIPOTECÁRIOS HABITACIONAIS COMO FINANCIAMENTO NO ÂMBITO DO SFH. REVOGA A CIRCULAR Nº 2.201, DE 21.07.92."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2239"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-10-07"
 ementa: "LIMITA O CÔMPUTO DE APLICAÇÕES EM LETRAS HIPOTECÁRIAS GARANTIDAS POR CRÉDITOS HIPOTECÁRIOS HABITACIONAIS COMO FINANCIAMENTO NO ÂMBITO DO SFH. REVOGA A CIRCULAR Nº 2.201, DE 21.07.92."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2239"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.239
 

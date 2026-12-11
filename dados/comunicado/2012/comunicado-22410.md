@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22410"
+id: "bcb:comunicado:22410"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22410"
 titulo: "Comunicado Nº 22.410"
-data_publicacao: "2012-05-04"
+data: "2012-05-04"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargos de administração no Banco Mercedes-Benz do Brasil S.A. e na Mercedes-Benz Leasing do Brasil Arrendamento Mercantil S/A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22410"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-05-04"
 ementa: "Divulga Declaração de Propósito de pretendente a cargos de administração no Banco Mercedes-Benz do Brasil S.A. e na Mercedes-Benz Leasing do Brasil Arrendamento Mercantil S/A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22410"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.410
 

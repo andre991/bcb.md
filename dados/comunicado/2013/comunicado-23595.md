@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23595"
+id: "bcb:comunicado:23595"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23595"
 titulo: "Comunicado Nº 23.595"
-data_publicacao: "2013-03-13"
+data: "2013-03-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Fronteira do Iguaçu - Sicredi Fronteira PR/SC"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23595"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-03-13"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão Fronteira do Iguaçu - Sicredi Fronteira PR/SC"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23595"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.595
 

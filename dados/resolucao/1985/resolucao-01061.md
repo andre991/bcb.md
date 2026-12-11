@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1061"
+id: "bcb:resolucao:1061"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1061"
 titulo: "Resolução Nº 1.061"
-data_publicacao: "1985-11-20"
+data: "1985-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "CAPITAL MINIMO DOS BANCOS COMERCIAIS PRIVADOS - MODIFICACAO DOS PARAMETROS DE CALCULO QUE TERA COMO BASE A LOCALIZACAO DAS SEDES, A CATEGORIA DA AGENCIA E A REALIZACAO DE OPERACAO DE CAMBIO - REVOGACAO DAS RESOLUCOES 429, DE 23/06/77, 492, DE 14/09/78 E 664, DE 17/02/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1061"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-11-20"
 ementa: "CAPITAL MINIMO DOS BANCOS COMERCIAIS PRIVADOS - MODIFICACAO DOS PARAMETROS DE CALCULO QUE TERA COMO BASE A LOCALIZACAO DAS SEDES, A CATEGORIA DA AGENCIA E A REALIZACAO DE OPERACAO DE CAMBIO - REVOGACAO DAS RESOLUCOES 429, DE 23/06/77, 492, DE 14/09/78 E 664, DE 17/02/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1061"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.061
 

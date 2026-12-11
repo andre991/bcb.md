@@ -1,15 +1,20 @@
 ---
-id: "comunicado-21757"
+id: "bcb:comunicado:21757"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21757"
 titulo: "COMUNICADO N. 021757"
-data_publicacao: "2011-12-05"
+data: "2011-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Define procedimentos a serem observados no dia 30 de dezembro de 2011, relativamente às opera- ções de câmbio e respectivos registros no Sisbacen e no Sis- tema Câmbio."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21757"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-12-05"
 ementa: "Define procedimentos a serem observados no dia 30 de dezembro de 2011, relativamente às opera- ções de câmbio e respectivos registros no Sisbacen e no Sis- tema Câmbio."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21757"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021757
 

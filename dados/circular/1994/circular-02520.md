@@ -1,15 +1,20 @@
 ---
-id: "circular-2520"
+id: "bcb:circular:2520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2520"
 titulo: "Circular Nº 2.520"
-data_publicacao: "1994-12-15"
+data: "1994-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o recadastramento de contas de depósitos, de que tratam as Resoluções nºs 2.025/93 e 2.078/94, e regulamentação subseqüente."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-15"
 ementa: "Dispõe sobre o recadastramento de contas de depósitos, de que tratam as Resoluções nºs 2.025/93 e 2.078/94, e regulamentação subseqüente."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.520
 

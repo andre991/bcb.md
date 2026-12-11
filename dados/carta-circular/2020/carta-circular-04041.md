@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-4041"
+id: "bcb:carta-circular:4041"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "4041"
 titulo: "Carta Circular N° 4.041"
-data_publicacao: "2020-04-29"
+data: "2020-04-29"
 orgao: "Banco Central do Brasil"
+resumo: "Revoga a Carta Circular nº 3.001, de 11 de abril de 2002."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4041"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-04-29"
 ementa: "Revoga a Carta Circular nº 3.001, de 11 de abril de 2002."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=4041"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular N° 4.041
 

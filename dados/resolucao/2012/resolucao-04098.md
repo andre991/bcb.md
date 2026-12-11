@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4098"
+id: "bcb:resolucao:4098"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4098"
 titulo: "Resolução Nº 4.098"
-data_publicacao: "2012-06-28"
+data: "2012-06-28"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o art. 9º-S da Resolução nº 2.827, de 30 de março de 2001, incluindo a possibilidade de contratação de operações para contrapartida de empreendimentos de mobilidade urbana diretamente associados à realização da Copa do Mundo FIFA 2014 (Copa 2014) e inclui o Banco do Brasil entre os agentes financeiros autorizados para operar com a linha de crédito."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4098"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-06-28"
 ementa: "Altera o art. 9º-S da Resolução nº 2.827, de 30 de março de 2001, incluindo a possibilidade de contratação de operações para contrapartida de empreendimentos de mobilidade urbana diretamente associados à realização da Copa do Mundo FIFA 2014 (Copa 2014) e inclui o Banco do Brasil entre os agentes financeiros autorizados para operar com a linha de crédito."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4098"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.098
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1865"
+id: "bcb:resolucao:1865"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1865"
 titulo: "Resolução Nº 1.865"
-data_publicacao: "1991-09-05"
+data: "1991-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Programa Federal de Desregulamentação Decreto nº 99.179, de 15.03.90 - Altera o art. 1º da Resolução nº 1.764, de 31.10.90, que trata da celebração de convênios de prestação de serviços."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1865"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-09-05"
 ementa: "Programa Federal de Desregulamentação Decreto nº 99.179, de 15.03.90 - Altera o art. 1º da Resolução nº 1.764, de 31.10.90, que trata da celebração de convênios de prestação de serviços."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1865"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.865
 

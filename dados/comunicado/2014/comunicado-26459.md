@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26459"
+id: "bcb:comunicado:26459"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26459"
 titulo: "Comunicado Nº 26.459"
-data_publicacao: "2014-09-17"
+data: "2014-09-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa a constituição do Commerzbank Brasil S.A. - Banco Múltiplo e de pretendentes a cargos na sua administração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26459"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-09-17"
 ementa: "Divulga Declaração de Propósito relativa a constituição do Commerzbank Brasil S.A. - Banco Múltiplo e de pretendentes a cargos na sua administração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26459"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.459
 

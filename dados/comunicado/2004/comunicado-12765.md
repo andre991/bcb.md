@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12765"
+id: "bcb:comunicado:12765"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12765"
 titulo: "COMUNICADO N. 012765"
-data_publicacao: "2004-12-15"
+data: "2004-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção na Administradora de Consórcios Rodobens Administração e Promoções Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12765"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-12-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção na Administradora de Consórcios Rodobens Administração e Promoções Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12765"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012765
 

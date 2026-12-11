@@ -1,15 +1,20 @@
 ---
-id: "comunicado-42992"
+id: "bcb:comunicado:42992"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "42992"
 titulo: "Comunicado N° 42.992"
-data_publicacao: "2025-03-25"
+data: "2025-03-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga intenção de cancelar a autorização para funcionamento da Dank Sociedade de Crédito Direto S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42992"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-03-25"
 ementa: "Divulga intenção de cancelar a autorização para funcionamento da Dank Sociedade de Crédito Direto S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=42992"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 42.992
 

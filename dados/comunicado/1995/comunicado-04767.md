@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4767"
+id: "bcb:comunicado:4767"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4767"
 titulo: "COMUNICADO N. 004767"
-data_publicacao: "1995-09-12"
+data: "1995-09-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracao do prazo para renegociacao de dividas decor- rentes de financiamentos ru- rais, de que trata a Resolucao n. 2.164, de 19.06.95."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4767"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-09-12"
 ementa: "Divulga alteracao do prazo para renegociacao de dividas decor- rentes de financiamentos ru- rais, de que trata a Resolucao n. 2.164, de 19.06.95."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4767"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004767
 

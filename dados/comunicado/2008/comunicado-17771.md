@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17771"
+id: "bcb:comunicado:17771"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17771"
 titulo: "COMUNICADO N. 017771"
-data_publicacao: "2008-12-05"
+data: "2008-12-05"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração nas Instruções de Preenchimento do Demonstrativo de Limites Operacionais - DLO (Circular 3398/08 e Carta-Circular 3332/08)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17771"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-05"
 ementa: "Comunica a alteração nas Instruções de Preenchimento do Demonstrativo de Limites Operacionais - DLO (Circular 3398/08 e Carta-Circular 3332/08)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17771"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017771
 

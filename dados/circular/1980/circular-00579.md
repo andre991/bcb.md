@@ -1,15 +1,20 @@
 ---
-id: "circular-579"
+id: "bcb:circular:579"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "579"
 titulo: "Circular Nº 579"
-data_publicacao: "1980-11-12"
+data: "1980-11-12"
 orgao: "Banco Central do Brasil"
+resumo: "BAIXA NORMAS COMPLEMENTARES A RES CMN 651/80."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=579"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-11-12"
 ementa: "BAIXA NORMAS COMPLEMENTARES A RES CMN 651/80."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=579"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 579
 

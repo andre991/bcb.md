@@ -1,15 +1,20 @@
 ---
-id: "circular-3009"
+id: "bcb:circular:3009"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3009"
 titulo: "Circular Nº 3.009"
-data_publicacao: "2000-10-11"
+data: "2000-10-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial - TR e da Taxa Básica Financeira - TBF."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3009"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-10-11"
 ementa: "Divulga relação das instituições financeiras integrantes da amostra constituída para fins de cálculo da Taxa Referencial - TR e da Taxa Básica Financeira - TBF."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3009"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.009
 

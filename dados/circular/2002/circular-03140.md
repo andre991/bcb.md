@@ -1,15 +1,20 @@
 ---
-id: "circular-3140"
+id: "bcb:circular:3140"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3140"
 titulo: "Circular Nº 3.140"
-data_publicacao: "2002-08-01"
+data: "2002-08-01"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece fator de ponderação de risco de que trata a Tabela de Classificação dos Ativos do Regulamento Anexo IV da Resolução 2.099, de 1994, para ativos representados por títulos de emissão de entidades financeiras integrantes de grupos pertencentes a organismos oficiais internacionais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3140"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-08-01"
 ementa: "Estabelece fator de ponderação de risco de que trata a Tabela de Classificação dos Ativos do Regulamento Anexo IV da Resolução 2.099, de 1994, para ativos representados por títulos de emissão de entidades financeiras integrantes de grupos pertencentes a organismos oficiais internacionais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3140"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.140
 

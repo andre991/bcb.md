@@ -1,15 +1,20 @@
 ---
-id: "circular-363"
+id: "bcb:circular:363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "363"
 titulo: "Circular Nº 363"
-data_publicacao: "1978-02-22"
+data: "1978-02-22"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas para pagamentos de abonos ou rendimentos dos programas PIS/PASEP, em horário especial, pelas instituições financeiras, no período previsto até 31/5/1978."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1978-02-22"
 ementa: "Baixa normas para pagamentos de abonos ou rendimentos dos programas PIS/PASEP, em horário especial, pelas instituições financeiras, no período previsto até 31/5/1978."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 363
 

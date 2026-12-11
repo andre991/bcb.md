@@ -1,15 +1,20 @@
 ---
-id: "comunicado-28383"
+id: "bcb:comunicado:28383"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "28383"
 titulo: "Comunicado N° 28.383"
-data_publicacao: "2015-08-31"
+data: "2015-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Santander (Brasil) S.A"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28383"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-08-31"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Santander (Brasil) S.A"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=28383"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 28.383
 

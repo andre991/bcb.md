@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4068"
+id: "bcb:resolucao:4068"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4068"
 titulo: "Resolução Nº 4.068"
-data_publicacao: "2012-04-26"
+data: "2012-04-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera as condições das linhas de financiamento ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé) e estabelece o direcionamento dos recursos para o exercício de 2012."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4068"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-26"
 ementa: "Altera as condições das linhas de financiamento ao amparo do Fundo de Defesa da Economia Cafeeira (Funcafé) e estabelece o direcionamento dos recursos para o exercício de 2012."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4068"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.068
 

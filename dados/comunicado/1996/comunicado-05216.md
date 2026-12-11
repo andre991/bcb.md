@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5216"
+id: "bcb:comunicado:5216"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5216"
 titulo: "COMUNICADO N. 005216"
-data_publicacao: "1996-07-19"
+data: "1996-07-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga condicoes para acolhimento de propostas de instituicoes finan- ceiras para compra de Bonus do Ban- co Central do Brasil (BBC)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5216"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-07-19"
 ementa: "Divulga condicoes para acolhimento de propostas de instituicoes finan- ceiras para compra de Bonus do Ban- co Central do Brasil (BBC)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5216"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005216
 

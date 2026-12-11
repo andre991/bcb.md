@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8987"
+id: "bcb:comunicado:8987"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8987"
 titulo: "COMUNICADO N. 008987"
-data_publicacao: "2001-10-31"
+data: "2001-10-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Comercial S/A Corretora de Valores e Cambio"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8987"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-10-31"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao na Comercial S/A Corretora de Valores e Cambio"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8987"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008987
 

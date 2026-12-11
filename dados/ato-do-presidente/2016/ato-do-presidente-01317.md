@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1317"
+id: "bcb:ato-do-presidente:1317"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1317"
 titulo: "Ato do Presidente N° 1.317"
-data_publicacao: "2016-01-06"
+data: "2016-01-06"
 orgao: "Banco Central do Brasil"
+resumo: "Declara cessada a liquidação extrajudicial do Banco Prosper S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1317"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-01-06"
 ementa: "Declara cessada a liquidação extrajudicial do Banco Prosper S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1317"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Ato do Presidente N° 1.317
 

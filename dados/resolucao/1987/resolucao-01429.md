@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1429"
+id: "bcb:resolucao:1429"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1429"
 titulo: "Resolução Nº 1.429"
-data_publicacao: "1987-12-15"
+data: "1987-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe que é privativa das instituições autorizadas pelo BCB a captação de recursos do público, sob qualquer forma, para aplicação em ouro ou certificados de depósito desse metal."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1429"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-15"
 ementa: "Dispõe que é privativa das instituições autorizadas pelo BCB a captação de recursos do público, sob qualquer forma, para aplicação em ouro ou certificados de depósito desse metal."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1429"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.429
 

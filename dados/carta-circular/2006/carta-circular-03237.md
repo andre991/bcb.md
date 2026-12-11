@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3237"
+id: "bcb:carta-circular:3237"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3237"
 titulo: "Carta Circular Nº 3.237"
-data_publicacao: "2006-06-12"
+data: "2006-06-12"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece acerca do oferecimento de vantagens na captação de depósitos vinculados à prestação de serviços de pagamentos e de recebimentos por conta de clientes, bem como do alcance da vedação prevista na Resolução 2.475, de 1998."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3237"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-06-12"
 ementa: "Esclarece acerca do oferecimento de vantagens na captação de depósitos vinculados à prestação de serviços de pagamentos e de recebimentos por conta de clientes, bem como do alcance da vedação prevista na Resolução 2.475, de 1998."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3237"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.237
 

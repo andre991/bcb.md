@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17681"
+id: "bcb:comunicado:17681"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17681"
 titulo: "COMUNICADO N. 017681"
-data_publicacao: "2008-11-14"
+data: "2008-11-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os locais e respectivos telefones para atendimento dos assuntos da área de gestão da informação do Departamento de Monitoramento do Sistema Financeiro e de Gestão da Informação - Desig"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17681"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-11-14"
 ementa: "Divulga os locais e respectivos telefones para atendimento dos assuntos da área de gestão da informação do Departamento de Monitoramento do Sistema Financeiro e de Gestão da Informação - Desig"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17681"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017681
 

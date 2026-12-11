@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-485"
+id: "bcb:resolucao-bcb:485"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "485"
 titulo: "Resolução BCB N° 485"
-data_publicacao: "2025-07-03"
+data: "2025-07-03"
 orgao: "Banco Central do Brasil"
+resumo: "Atualiza a nomenclatura de rubricas contábeis relacionadas ao cálculo de custo financeiro por deficiência no cumprimento das exigibilidades do crédito rural (MCR 6-5) e dispõe sobre o período de cálculo aplicável às confederações de centrais de cooperativas de crédito, aos bancos cooperativos, às cooperativas centrais de crédito e às cooperativas singulares de crédito sujeitos à exigibilidade dos recursos obrigatórios (MCR 6-2) no período de cumprimento que se inicia no primeiro dia útil do mês de julho de 2025 e se encerra no último dia útil do mês de junho de 2026, na forma estabelecida pela Resolução CMN nº 5.216, de 22 de maio de 2025."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=485"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2025-07-03"
 ementa: "Atualiza a nomenclatura de rubricas contábeis relacionadas ao cálculo de custo financeiro por deficiência no cumprimento das exigibilidades do crédito rural (MCR 6-5) e dispõe sobre o período de cálculo aplicável às confederações de centrais de cooperativas de crédito, aos bancos cooperativos, às cooperativas centrais de crédito e às cooperativas singulares de crédito sujeitos à exigibilidade dos recursos obrigatórios (MCR 6-2) no período de cumprimento que se inicia no primeiro dia útil do mês de julho de 2025 e se encerra no último dia útil do mês de junho de 2026, na forma estabelecida pela Resolução CMN nº 5.216, de 22 de maio de 2025."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=485"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 485
 

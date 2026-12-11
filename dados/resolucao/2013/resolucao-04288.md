@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4288"
+id: "bcb:resolucao:4288"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4288"
 titulo: "Resolução Nº 4.288"
-data_publicacao: "2013-11-22"
+data: "2013-11-22"
 orgao: "Banco Central do Brasil"
+resumo: "Define a remuneração das instituições financeiras pelos serviços de análise de viabilidade econômico-financeira dos projetos de financiamentos contratadas com recursos dos Fundos Constitucionais de Financiamento do Centro-Oeste (FCO), Nordeste (FNE) e Norte (FNO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4288"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-11-22"
 ementa: "Define a remuneração das instituições financeiras pelos serviços de análise de viabilidade econômico-financeira dos projetos de financiamentos contratadas com recursos dos Fundos Constitucionais de Financiamento do Centro-Oeste (FCO), Nordeste (FNE) e Norte (FNO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4288"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.288
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-2914"
+id: "bcb:comunicado:2914"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2914"
 titulo: "COMUNICADO N. 002914"
-data_publicacao: "1992-07-08"
+data: "1992-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "PROAGRO - PRESTA ESCLARECIMENTOS SOBRE A REMESSA DE INFORMACOES AO BANCO CEN- TRAL."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2914"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-08"
 ementa: "PROAGRO - PRESTA ESCLARECIMENTOS SOBRE A REMESSA DE INFORMACOES AO BANCO CEN- TRAL."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2914"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002914
 

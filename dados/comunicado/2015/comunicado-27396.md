@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27396"
+id: "bcb:comunicado:27396"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27396"
 titulo: "Comunicado Nº 27.396"
-data_publicacao: "2015-03-09"
+data: "2015-03-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de representante de instituição financeira sediada no exterior."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27396"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-09"
 ementa: "Divulga nome de representante de instituição financeira sediada no exterior."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27396"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.396
 

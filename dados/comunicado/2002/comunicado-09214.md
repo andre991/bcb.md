@@ -1,15 +1,20 @@
 ---
-id: "comunicado-9214"
+id: "bcb:comunicado:9214"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "9214"
 titulo: "COMUNICADO N. 009214"
-data_publicacao: "2002-01-25"
+data: "2002-01-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargos de direcao no Banco Citibank S.A., Citibank Corretora de Cambio, Titulos e Valores Mobiliarios S.A. e Citibank Distribuidora de Titulos e Valores Mobiliarios S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9214"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2002-01-25"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargos de direcao no Banco Citibank S.A., Citibank Corretora de Cambio, Titulos e Valores Mobiliarios S.A. e Citibank Distribuidora de Titulos e Valores Mobiliarios S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=9214"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 009214
 

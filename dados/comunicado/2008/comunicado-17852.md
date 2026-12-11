@@ -1,14 +1,18 @@
 ---
-id: "comunicado-17852"
+id: "bcb:comunicado:17852"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17852"
 titulo: "COMUNICADO N. 017852"
-data_publicacao: "2008-12-29"
+data: "2008-12-29"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17852"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2008-12-29"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17852"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017852
 

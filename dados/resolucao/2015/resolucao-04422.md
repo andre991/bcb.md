@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4422"
+id: "bcb:resolucao:4422"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4422"
 titulo: "Resolução Nº 4.422"
-data_publicacao: "2015-06-25"
+data: "2015-06-25"
 orgao: "Banco Central do Brasil"
+resumo: "Ajusta as disposições gerais do crédito rural de que trata a Seção 1 (Disposições Gerais) do Capítulo 2 (Condições Básicas) do Manual de Crédito Rural (MCR)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4422"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-06-25"
 ementa: "Ajusta as disposições gerais do crédito rural de que trata a Seção 1 (Disposições Gerais) do Capítulo 2 (Condições Básicas) do Manual de Crédito Rural (MCR)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4422"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 4.422
 

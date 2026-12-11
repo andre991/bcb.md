@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-758"
+id: "bcb:instrucao-normativa-bcb:758"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "758"
 titulo: "Instrução Normativa BCB N° 758"
-data_publicacao: "2026-07-08"
+data: "2026-07-08"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o MCR - Documento 1 do Manual de Crédito Rural (MCR) para ajustar prazos aplicáveis à alteração de registros e para orientar as instituições financeiras sobre procedimentos aplicáveis à reversão de desclassificação, no âmbito do Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=758"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2026-07-08"
 ementa: "Altera o MCR - Documento 1 do Manual de Crédito Rural (MCR) para ajustar prazos aplicáveis à alteração de registros e para orientar as instituições financeiras sobre procedimentos aplicáveis à reversão de desclassificação, no âmbito do Sistema de Operações do Crédito Rural e do Proagro (Sicor)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=758"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 758
 

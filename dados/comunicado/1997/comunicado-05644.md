@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5644"
+id: "bcb:comunicado:5644"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5644"
 titulo: "COMUNICADO N. 005644"
-data_publicacao: "1997-05-21"
+data: "1997-05-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de As- s i stencia do Banco Central (TBAN) para o mes de junho de 1997."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5644"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-21"
 ementa: "Divulga a Taxa Basica do Banco Central (TBC) e a Taxa de As- s i stencia do Banco Central (TBAN) para o mes de junho de 1997."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5644"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005644
 

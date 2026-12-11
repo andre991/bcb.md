@@ -1,15 +1,20 @@
 ---
-id: "circular-1724"
+id: "bcb:circular:1724"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1724"
 titulo: "Circular Nº 1.724"
-data_publicacao: "1990-05-10"
+data: "1990-05-10"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - ATUALIZA DEMONSTRATIVO PARA A APURACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS DE QUE TRATAM AS CIRCULARES 1663 E 1687, AMBAS DE 11/03/90 - QUE INSTITUI PENALIDADE PARA ATRASO NO FORNECIMENTO DE INFORMACOES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1724"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-10"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - ATUALIZA DEMONSTRATIVO PARA A APURACAO DO LIMITE DE DEFICIENCIA EM CRUZADOS NOVOS DE QUE TRATAM AS CIRCULARES 1663 E 1687, AMBAS DE 11/03/90 - QUE INSTITUI PENALIDADE PARA ATRASO NO FORNECIMENTO DE INFORMACOES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1724"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.724
 

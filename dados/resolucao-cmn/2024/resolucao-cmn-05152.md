@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5152"
+id: "bcb:resolucao-cmn:5152"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5152"
 titulo: "Resolução CMN N° 5.152"
-data_publicacao: "2024-07-03"
+data: "2024-07-03"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas na Seção 2 (Créditos de Custeio) do Capítulo 3 (Operações) do Manual de Crédito Rural – MCR."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5152"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-07-03"
 ementa: "Ajusta normas na Seção 2 (Créditos de Custeio) do Capítulo 3 (Operações) do Manual de Crédito Rural – MCR."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5152"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.152
 

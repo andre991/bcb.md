@@ -1,15 +1,20 @@
 ---
-id: "circular-1295"
+id: "bcb:circular:1295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1295"
 titulo: "Circular Nº 1.295"
-data_publicacao: "1988-02-26"
+data: "1988-02-26"
 orgao: "Banco Central do Brasil"
+resumo: "MEDICAO DE LAVOURAS E PASTAGENS - EXIGENCIA REGULAMENTAR - ALTERACAO - DISPENSA DA MEDICAO OBRIGATORIA AS LAVOURAS E PASTAGENS COM AREA SUPERIOR A 1000HA, QUANDO OS FINANCIAMENTOS FOREM DESTINADOS A COMPRA ISOLADA DE DEFENSIVOS AGRICOLAS OU A APLICACAO DOS MESMOS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1988-02-26"
 ementa: "MEDICAO DE LAVOURAS E PASTAGENS - EXIGENCIA REGULAMENTAR - ALTERACAO - DISPENSA DA MEDICAO OBRIGATORIA AS LAVOURAS E PASTAGENS COM AREA SUPERIOR A 1000HA, QUANDO OS FINANCIAMENTOS FOREM DESTINADOS A COMPRA ISOLADA DE DEFENSIVOS AGRICOLAS OU A APLICACAO DOS MESMOS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.295
 

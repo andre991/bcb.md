@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40896"
+id: "bcb:comunicado:40896"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40896"
 titulo: "Comunicado N° 40.896"
-data_publicacao: "2023-11-10"
+data: "2023-11-10"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40896"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-11-10"
 ementa: "Divulga nome de pessoas com interesse em integrar o grupo de controle de Instituição de Pagamento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40896"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.896
 

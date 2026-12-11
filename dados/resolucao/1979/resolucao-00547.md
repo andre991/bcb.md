@@ -1,15 +1,20 @@
 ---
-id: "resolucao-547"
+id: "bcb:resolucao:547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "547"
 titulo: "Resolução Nº 547"
-data_publicacao: "1979-05-23"
+data: "1979-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece nova sistemática para a fixação de taxas de juros nos créditos rurais de investimento."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1979-05-23"
 ementa: "Estabelece nova sistemática para a fixação de taxas de juros nos créditos rurais de investimento."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 547
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-32715"
+id: "bcb:comunicado:32715"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "32715"
 titulo: "Comunicado N° 32.715"
-data_publicacao: "2018-10-26"
+data: "2018-10-26"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32715"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-10-26"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associado ao Catálogo de Serviços do SFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=32715"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 32.715
 

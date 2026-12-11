@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2295"
+id: "bcb:carta-circular:2295"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2295"
 titulo: "Carta Circular Nº 2.295"
-data_publicacao: "1992-07-07"
+data: "1992-07-07"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Carta-Circular nº 2.108, de 17.08.90, que dispõe sobre a utilização de linhas de crédito destinadas ao financiamento à exportação e à pré-exportação com recursos do BIRD - \"PRO-EXPORT\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2295"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-07-07"
 ementa: "Altera a Carta-Circular nº 2.108, de 17.08.90, que dispõe sobre a utilização de linhas de crédito destinadas ao financiamento à exportação e à pré-exportação com recursos do BIRD - \"PRO-EXPORT\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2295"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.295
 

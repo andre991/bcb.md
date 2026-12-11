@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-1161"
+id: "bcb:ato-do-presidente:1161"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "1161"
 titulo: "ATO-PRESI N. 001161"
-data_publicacao: "2009-08-19"
+data: "2009-08-19"
 orgao: "Banco Central do Brasil"
+resumo: "Declarar cessada a liquidação extrajudicial a que BFC BANCO S.A.(CNPJ 25.635.129/0001-05) e BFC DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. (CNPJ 17.392.929/0001-06), ambos com sede no Rio de Janeiro (RJ), foram submetidos pelos Atos PRESI ns. 419 e 420, de 4 de dezembro de 1995, respectivamente, publicados no Diário Oficial da União de 6 de dezembro de 1995."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1161"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-08-19"
 ementa: "Declarar cessada a liquidação extrajudicial a que BFC BANCO S.A.(CNPJ 25.635.129/0001-05) e BFC DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. (CNPJ 17.392.929/0001-06), ambos com sede no Rio de Janeiro (RJ), foram submetidos pelos Atos PRESI ns. 419 e 420, de 4 de dezembro de 1995, respectivamente, publicados no Diário Oficial da União de 6 de dezembro de 1995."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=1161"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 001161
 

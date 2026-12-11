@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34508"
+id: "bcb:comunicado:34508"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34508"
 titulo: "Comunicado N° 34.508"
-data_publicacao: "2019-10-24"
+data: "2019-10-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Socinal S. A. Crédito Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34508"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-24"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Socinal S. A. Crédito Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34508"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.508
 

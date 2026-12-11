@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1052"
+id: "bcb:resolucao:1052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1052"
 titulo: "Resolução Nº 1.052"
-data_publicacao: "1985-10-30"
+data: "1985-10-30"
 orgao: "Banco Central do Brasil"
+resumo: "REDUCAO A ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), NAS IMPORTACOES DE COUROS E PELOS DE BOVINOS NO PERIODO DE 19/07/85 A 18/07/86 - REVALIDACAO DA RESOLUCAO 920, DE 14/05/84, LIMITADA AOS COUROS BOVINOS EM BRUTO ATE O ESTAGIO EM \"WET BLUE\", CUJAS IMPORTACOES SAO DE INTERESSE PRIMEIRO DA INDUSTRIA DE CURTUMES."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-10-30"
 ementa: "REDUCAO A ZERO DA ALIQUOTA DO IMPOSTO SOBRE OPERACOES DE CREDITO CAMBIO E SEGURO E SOBRE OPERACOES RELATIVAS A TITULOS E VALORES MOBILIARIOS (IOF), NAS IMPORTACOES DE COUROS E PELOS DE BOVINOS NO PERIODO DE 19/07/85 A 18/07/86 - REVALIDACAO DA RESOLUCAO 920, DE 14/05/84, LIMITADA AOS COUROS BOVINOS EM BRUTO ATE O ESTAGIO EM \"WET BLUE\", CUJAS IMPORTACOES SAO DE INTERESSE PRIMEIRO DA INDUSTRIA DE CURTUMES."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.052
 

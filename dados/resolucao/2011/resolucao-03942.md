@@ -1,15 +1,20 @@
 ---
-id: "resolucao-3942"
+id: "bcb:resolucao:3942"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "3942"
 titulo: "Resolução Nº 3.942"
-data_publicacao: "2011-01-21"
+data: "2011-01-21"
 orgao: "Banco Central do Brasil"
+resumo: "Altera a Resolução nº 3.759, de 9 de julho de 2009, para estabelecer condições para contratação de financiamentos destinados a capital de giro e investimento de empresas e microempreendedores individuais localizados em municípios do Estado do Rio de Janeiro que decretaram situação de emergência ou calamidade pública e dá outras providências."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3942"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-01-21"
 ementa: "Altera a Resolução nº 3.759, de 9 de julho de 2009, para estabelecer condições para contratação de financiamentos destinados a capital de giro e investimento de empresas e microempreendedores individuais localizados em municípios do Estado do Rio de Janeiro que decretaram situação de emergência ou calamidade pública e dá outras providências."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=3942"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 3.942
 

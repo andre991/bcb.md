@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1675"
+id: "bcb:resolucao:1675"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1675"
 titulo: "Resolução Nº 1.675"
-data_publicacao: "1989-12-21"
+data: "1989-12-21"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece critérios para inscrição de valores nas contas de créditos em liquidação e provisão para créditos de liquidação duvidosa."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1675"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-12-21"
 ementa: "Estabelece critérios para inscrição de valores nas contas de créditos em liquidação e provisão para créditos de liquidação duvidosa."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1675"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.675
 

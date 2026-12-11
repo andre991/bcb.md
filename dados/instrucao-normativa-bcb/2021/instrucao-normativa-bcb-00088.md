@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-88"
+id: "bcb:instrucao-normativa-bcb:88"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "88"
 titulo: "Instrução Normativa BCB N° 88"
-data_publicacao: "2021-03-19"
+data: "2021-03-19"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga orientações operacionais a respeito da utilização de títulos públicos federais para recomposição de garantias no âmbito da Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG), de que trata a Resolução nº 4.795, de 2 de abril de 2020."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=88"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-03-19"
 ementa: "Divulga orientações operacionais a respeito da utilização de títulos públicos federais para recomposição de garantias no âmbito da Linha Temporária Especial de Liquidez para aquisição de Letra Financeira com garantia em ativos financeiros ou valores mobiliários (LTEL-LFG), de que trata a Resolução nº 4.795, de 2 de abril de 2020."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=88"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 88
 

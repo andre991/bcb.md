@@ -1,15 +1,20 @@
 ---
-id: "comunicado-4331"
+id: "bcb:comunicado:4331"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "4331"
 titulo: "COMUNICADO N. 004331"
-data_publicacao: "1994-12-08"
+data: "1994-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga alteracoes na relacao de agen- cias de turismo e meios de hospedagem de turismo credenciados a operar no Mercado de Cambio de Taxas Flutuantes com posicao em 30.11.94."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4331"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-12-08"
 ementa: "Divulga alteracoes na relacao de agen- cias de turismo e meios de hospedagem de turismo credenciados a operar no Mercado de Cambio de Taxas Flutuantes com posicao em 30.11.94."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=4331"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 004331
 

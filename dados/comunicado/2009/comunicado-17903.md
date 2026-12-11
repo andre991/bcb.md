@@ -1,15 +1,20 @@
 ---
-id: "comunicado-17903"
+id: "bcb:comunicado:17903"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "17903"
 titulo: "COMUNICADO N. 017903"
-data_publicacao: "2009-01-12"
+data: "2009-01-12"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a alteração e a publicação do Dicionário de Domínios associa- do ao Catálogo de Mensagens e de Arquivos da RSFN."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17903"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-01-12"
 ementa: "Comunica a alteração e a publicação do Dicionário de Domínios associa- do ao Catálogo de Mensagens e de Arquivos da RSFN."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=17903"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 017903
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-2870"
+id: "bcb:carta-circular:2870"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "2870"
 titulo: "Carta Circular Nº 2.870"
-data_publicacao: "1999-08-30"
+data: "1999-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Cria e elimina título e subtítulos no COSIF para o registro de adiantamentos ao FGC e operações de câmbio."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2870"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-08-30"
 ementa: "Cria e elimina título e subtítulos no COSIF para o registro de adiantamentos ao FGC e operações de câmbio."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=2870"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 2.870
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-413"
+id: "bcb:resolucao:413"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "413"
 titulo: "Resolução Nº 413"
-data_publicacao: "1977-01-24"
+data: "1977-01-24"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO RESTITUIVEL PARA OLEO PARA COMBUSTIVEL EFETIVADO PELO BANCO DO BRASIL S/A."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=413"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-01-24"
 ementa: "RECOLHIMENTO RESTITUIVEL PARA OLEO PARA COMBUSTIVEL EFETIVADO PELO BANCO DO BRASIL S/A."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=413"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 413
 

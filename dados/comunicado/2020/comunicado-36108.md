@@ -1,15 +1,20 @@
 ---
-id: "comunicado-36108"
+id: "bcb:comunicado:36108"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "36108"
 titulo: "Comunicado N° 36.108"
-data_publicacao: "2020-08-28"
+data: "2020-08-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o processo e o cronograma do primeiro ciclo de aprimoramento da qualidade dos dados na base do Cadastro de Clientes do Sistema Financeiro Nacional (CCS)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36108"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-08-28"
 ementa: "Divulga o processo e o cronograma do primeiro ciclo de aprimoramento da qualidade dos dados na base do Cadastro de Clientes do Sistema Financeiro Nacional (CCS)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=36108"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 36.108
 

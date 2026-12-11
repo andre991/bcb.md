@@ -1,15 +1,20 @@
 ---
-id: "circular-1589"
+id: "bcb:circular:1589"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1589"
 titulo: "Circular Nº 1.589"
-data_publicacao: "1990-03-02"
+data: "1990-03-02"
 orgao: "Banco Central do Brasil"
+resumo: "LINHAS DE CREDITO EM MOEDAS ESTRANGEIRAS - FINANCIAMENTO A EXPORTACAO PARA FINS DE ISENCAO DO IMPOSTO DE RENDA NA REMESSA DE JUROS AO EXTERIOR. CRIACAO DE FORMULARIO PARA COMPROVACAO DA APLICACAO DE RECURSOS EXTERNOS. DECRETO-LEI 2303 DE 21/11/86."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1589"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-03-02"
 ementa: "LINHAS DE CREDITO EM MOEDAS ESTRANGEIRAS - FINANCIAMENTO A EXPORTACAO PARA FINS DE ISENCAO DO IMPOSTO DE RENDA NA REMESSA DE JUROS AO EXTERIOR. CRIACAO DE FORMULARIO PARA COMPROVACAO DA APLICACAO DE RECURSOS EXTERNOS. DECRETO-LEI 2303 DE 21/11/86."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1589"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.589
 

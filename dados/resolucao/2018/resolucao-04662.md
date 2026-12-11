@@ -1,15 +1,20 @@
 ---
-id: "resolucao-4662"
+id: "bcb:resolucao:4662"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "4662"
 titulo: "Resolução N° 4.662"
-data_publicacao: "2018-05-25"
+data: "2018-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre o requerimento de margem bilateral de garantia em operações com instrumentos financeiros derivativos realizadas no País ou no exterior por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, não liquidadas por meio de entidade que se interponha como contraparte central."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4662"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2018-05-25"
 ementa: "Dispõe sobre o requerimento de margem bilateral de garantia em operações com instrumentos financeiros derivativos realizadas no País ou no exterior por instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, não liquidadas por meio de entidade que se interponha como contraparte central."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4662"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução N° 4.662
 

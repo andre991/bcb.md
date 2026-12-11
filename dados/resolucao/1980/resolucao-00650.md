@@ -1,15 +1,20 @@
 ---
-id: "resolucao-650"
+id: "bcb:resolucao:650"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "650"
 titulo: "Resolução Nº 650"
-data_publicacao: "1980-10-22"
+data: "1980-10-22"
 orgao: "Banco Central do Brasil"
+resumo: "FUNDO DE PARTICIPACAO DO PIS/PASEP - REMUNERACAO DOS AGENTES - (CAIXA ECONOMICA FEDERAL, BANCO DO BRASIL S/A, BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=650"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-10-22"
 ementa: "FUNDO DE PARTICIPACAO DO PIS/PASEP - REMUNERACAO DOS AGENTES - (CAIXA ECONOMICA FEDERAL, BANCO DO BRASIL S/A, BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=650"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 650
 

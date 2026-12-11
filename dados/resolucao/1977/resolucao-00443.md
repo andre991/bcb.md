@@ -1,15 +1,20 @@
 ---
-id: "resolucao-443"
+id: "bcb:resolucao:443"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "443"
 titulo: "Resolução Nº 443"
-data_publicacao: "1977-09-14"
+data: "1977-09-14"
 orgao: "Banco Central do Brasil"
+resumo: "RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES - ESTABELECE PRAZO MINIMO PARA AS OPERACOES DE CREDITO EXTERNO DESTINADAS AS IMPORTACOES - FICAM REVOGADAS AS RESOLUCOES 354, DE 02/12/75, 358, DE 05/02/76, 387, DE 18/06/76, 7422, DE 28/03/77, 425, DE 22/04/77 E 433, DE 23/06/77."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=443"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1977-09-14"
 ementa: "RECOLHIMENTO RESTITUIVEL SOBRE IMPORTACOES - ESTABELECE PRAZO MINIMO PARA AS OPERACOES DE CREDITO EXTERNO DESTINADAS AS IMPORTACOES - FICAM REVOGADAS AS RESOLUCOES 354, DE 02/12/75, 358, DE 05/02/76, 387, DE 18/06/76, 7422, DE 28/03/77, 425, DE 22/04/77 E 433, DE 23/06/77."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=443"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 443
 

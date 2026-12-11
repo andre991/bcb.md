@@ -1,15 +1,20 @@
 ---
-id: "circular-1705"
+id: "bcb:circular:1705"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1705"
 titulo: "Circular Nº 1.705"
-data_publicacao: "1990-05-02"
+data: "1990-05-02"
 orgao: "Banco Central do Brasil"
+resumo: "PLANO DE ESTABILIZACAO ECONOMICA - FUNDOS DE APLICACOES DE CURTO PRAZO E FUNDOS MUTUOS DE RENDA FIXA - CONVERSAO ADICIONAL DE SALDOS DE APLICACOES EXISTENTES EM 16/03/90 - REGULAMENTACAO."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1705"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-05-02"
 ementa: "PLANO DE ESTABILIZACAO ECONOMICA - FUNDOS DE APLICACOES DE CURTO PRAZO E FUNDOS MUTUOS DE RENDA FIXA - CONVERSAO ADICIONAL DE SALDOS DE APLICACOES EXISTENTES EM 16/03/90 - REGULAMENTACAO."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1705"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.705
 

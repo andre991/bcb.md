@@ -1,14 +1,18 @@
 ---
-id: "ato-do-presidente-112"
+id: "bcb:ato-do-presidente:112"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "112"
 titulo: "ATO-PRESI N. 000112"
-data_publicacao: "1994-11-08"
+data: "1994-11-08"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=112"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-08"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=112"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000112
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2628"
+id: "bcb:circular:2628"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2628"
 titulo: "Circular Nº 2.628"
-data_publicacao: "1995-10-19"
+data: "1995-10-19"
 orgao: "Banco Central do Brasil"
+resumo: "Exclui operações do prazo máximo e do recolhimento compulsório de que tratam a Resolução nº 2.118, de 19.10.94, e a Circular nº 2.499, de 21.10.94."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2628"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1995-10-19"
 ementa: "Exclui operações do prazo máximo e do recolhimento compulsório de que tratam a Resolução nº 2.118, de 19.10.94, e a Circular nº 2.499, de 21.10.94."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2628"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.628
 

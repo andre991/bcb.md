@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31516"
+id: "bcb:comunicado:31516"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31516"
 titulo: "Comunicado N° 31.516"
-data_publicacao: "2017-12-22"
+data: "2017-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da MIRAE ASSET WEALTH MANAGEMENT (BRAZIL) CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31516"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-12-22"
 ementa: "Divulga Declaração de Propósito de responsabilidade da MIRAE ASSET WEALTH MANAGEMENT (BRAZIL) CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31516"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.516
 

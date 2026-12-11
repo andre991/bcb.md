@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2211"
+id: "bcb:comunicado:2211"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2211"
 titulo: "COMUNICADO N. 002211"
-data_publicacao: "1990-10-24"
+data: "1990-10-24"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2211"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-10-24"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2211"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002211
 

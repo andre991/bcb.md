@@ -1,15 +1,20 @@
 ---
-id: "circular-3008"
+id: "bcb:circular:3008"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3008"
 titulo: "Circular Nº 3.008"
-data_publicacao: "2000-09-28"
+data: "2000-09-28"
 orgao: "Banco Central do Brasil"
+resumo: "Isenta do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista os recebimentos de contribuições previdenciárias federais."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3008"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-09-28"
 ementa: "Isenta do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista os recebimentos de contribuições previdenciárias federais."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3008"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.008
 

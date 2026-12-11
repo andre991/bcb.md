@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31231"
+id: "bcb:comunicado:31231"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31231"
 titulo: "Comunicado N° 31.231"
-data_publicacao: "2017-09-27"
+data: "2017-09-27"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito de que trata o Requerimento de Criação de CPI nº 375, de 2017, do Senado Federal (CPI do BNDES)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31231"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-27"
 ementa: "Divulga os procedimentos para a remessa, por meio eletrônico, de informações solicitadas pela Comissão Parlamentar de Inquérito de que trata o Requerimento de Criação de CPI nº 375, de 2017, do Senado Federal (CPI do BNDES)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31231"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.231
 

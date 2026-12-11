@@ -1,15 +1,20 @@
 ---
-id: "comunicado-20665"
+id: "bcb:comunicado:20665"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "20665"
 titulo: "COMUNICADO N. 020665"
-data_publicacao: "2011-02-28"
+data: "2011-02-28"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Poupança e Crédito de Livre Admissão da Região de Maringá - Sicoob Metropolitano."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20665"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-02-28"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Poupança e Crédito de Livre Admissão da Região de Maringá - Sicoob Metropolitano."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=20665"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 020665
 

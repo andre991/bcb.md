@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34547"
+id: "bcb:comunicado:34547"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34547"
 titulo: "Comunicado N° 34.547"
-data_publicacao: "2019-10-29"
+data: "2019-10-29"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Maxinvest S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34547"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-29"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Maxinvest S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34547"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.547
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-3448"
+id: "bcb:circular:3448"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3448"
 titulo: "Circular Nº 3.448"
-data_publicacao: "2009-03-26"
+data: "2009-03-26"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3448"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-03-26"
 ementa: "Altera o Regulamento do Mercado de Câmbio e Capitais Internacionais (RMCCI)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3448"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.448
 

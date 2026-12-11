@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22159"
+id: "bcb:comunicado:22159"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22159"
 titulo: "Comunicado Nº 22.159"
-data_publicacao: "2012-03-22"
+data: "2012-03-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Iguatama Ltda. - SICOOB CREDITAMA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22159"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-03-22"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos na administração da Cooperativa de Crédito de Livre Admissão de Iguatama Ltda. - SICOOB CREDITAMA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22159"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.159
 

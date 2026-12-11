@@ -1,15 +1,20 @@
 ---
-id: "ato-do-presidente-137"
+id: "bcb:ato-do-presidente:137"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Ato do Presidente"
 numero: "137"
 titulo: "ATO-PRESI N. 000137"
-data_publicacao: "1994-11-24"
+data: "1994-11-24"
 orgao: "Banco Central do Brasil"
+resumo: "dispensar o Sr. ANTONIO PINTO MARINHO NETO das funcoes de liquidante."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=137"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-11-24"
 ementa: "dispensar o Sr. ANTONIO PINTO MARINHO NETO das funcoes de liquidante."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Ato%20do%20Presidente&numero=137"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # ATO-PRESI N. 000137
 

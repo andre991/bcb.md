@@ -1,15 +1,20 @@
 ---
-id: "circular-3692"
+id: "bcb:circular:3692"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3692"
 titulo: "Circular Nº 3.692"
-data_publicacao: "2013-12-16"
+data: "2013-12-16"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre procedimentos relativos à conversão em ações e à extinção do saldo devedor de instrumentos de captação elegíveis a compor o Patrimônio de Referência (PR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3692"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-12-16"
 ementa: "Dispõe sobre procedimentos relativos à conversão em ações e à extinção do saldo devedor de instrumentos de captação elegíveis a compor o Patrimônio de Referência (PR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3692"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.692
 

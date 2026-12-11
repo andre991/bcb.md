@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1166"
+id: "bcb:resolucao:1166"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1166"
 titulo: "Resolução Nº 1.166"
-data_publicacao: "1986-07-25"
+data: "1986-07-25"
 orgao: "Banco Central do Brasil"
+resumo: "GANHO DE CAPITAL - TRIBUTACAO - REDUCAO A ZERO DA ALIQUOTA DO IMPOSTO DE RENDA NA FONTE - INCIDENTE SOBRE O GANHO DE CAPITAL AUFERIDO POR INSTITUICOES FINANCEIRAS, SOCIEDADES DE ARRENDAMENTO MERCANTIL E SOCIEDADES CORRETORAS E DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS NA CESSAO OU LIQUIDACAO DE TITULOS, OBRIGACOES OU APLICACOES DE RENDA FIXA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1166"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1986-07-25"
 ementa: "GANHO DE CAPITAL - TRIBUTACAO - REDUCAO A ZERO DA ALIQUOTA DO IMPOSTO DE RENDA NA FONTE - INCIDENTE SOBRE O GANHO DE CAPITAL AUFERIDO POR INSTITUICOES FINANCEIRAS, SOCIEDADES DE ARRENDAMENTO MERCANTIL E SOCIEDADES CORRETORAS E DISTRIBUIDORAS DE TITULOS E VALORES MOBILIARIOS NA CESSAO OU LIQUIDACAO DE TITULOS, OBRIGACOES OU APLICACOES DE RENDA FIXA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1166"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.166
 

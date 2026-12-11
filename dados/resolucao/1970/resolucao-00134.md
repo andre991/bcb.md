@@ -1,15 +1,20 @@
 ---
-id: "resolucao-134"
+id: "bcb:resolucao:134"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "134"
 titulo: "Resolução Nº 134"
-data_publicacao: "1970-02-18"
+data: "1970-02-18"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS COMERCIAIS - TAXA DE JUROS - FIXACAO DAS TAXAS MAXIMAS PARA AS OPERACOES ATIVAS, QUANDO LASTREADAS EM DUPLICATAS, CONTRATOS OU OUTROS TITULOS, INCLUSIVE NOTAS PROMISSORIAS REPRESENTATIVAS DE FINANCIAMENTO A PRODUCAO E A COMERCIALIZACAO - ELEVACAO DE 30% PARA 55% DA PARCELA REMUNERADA DOS DEPOSITOS COMPULSORIOS QUE OS BANCOS PODERAO APLICAR EM ORTN - REVOGACAO DA RESOLUCAO 05, DE 26/08/65."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=134"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1970-02-18"
 ementa: "BANCOS COMERCIAIS - TAXA DE JUROS - FIXACAO DAS TAXAS MAXIMAS PARA AS OPERACOES ATIVAS, QUANDO LASTREADAS EM DUPLICATAS, CONTRATOS OU OUTROS TITULOS, INCLUSIVE NOTAS PROMISSORIAS REPRESENTATIVAS DE FINANCIAMENTO A PRODUCAO E A COMERCIALIZACAO - ELEVACAO DE 30% PARA 55% DA PARCELA REMUNERADA DOS DEPOSITOS COMPULSORIOS QUE OS BANCOS PODERAO APLICAR EM ORTN - REVOGACAO DA RESOLUCAO 05, DE 26/08/65."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=134"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 134
 

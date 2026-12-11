@@ -1,15 +1,20 @@
 ---
-id: "circular-3657"
+id: "bcb:circular:3657"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3657"
 titulo: "Circular Nº 3.657"
-data_publicacao: "2013-05-27"
+data: "2013-05-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera o Regulamento da Centralizadora da Compensação de Cheques (Compe), anexo à Circular nº 3.532, de 25 de abril de 2011."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3657"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-27"
 ementa: "Altera o Regulamento da Centralizadora da Compensação de Cheques (Compe), anexo à Circular nº 3.532, de 25 de abril de 2011."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3657"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.657
 

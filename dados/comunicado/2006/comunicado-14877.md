@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14877"
+id: "bcb:comunicado:14877"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14877"
 titulo: "COMUNICADO N. 014877"
-data_publicacao: "2006-09-15"
+data: "2006-09-15"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no HSBC Bank Brasil S.A. - Banco Múltiplo e HSBC Corretora de Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14877"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-09-15"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no HSBC Bank Brasil S.A. - Banco Múltiplo e HSBC Corretora de Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14877"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014877
 

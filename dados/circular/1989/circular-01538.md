@@ -1,15 +1,20 @@
 ---
-id: "circular-1538"
+id: "bcb:circular:1538"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1538"
 titulo: "Circular Nº 1.538"
-data_publicacao: "1989-10-05"
+data: "1989-10-05"
 orgao: "Banco Central do Brasil"
+resumo: "Altera parcialmente o Regulamento anexo à Resolução nº 1.598/1989, dispondo sobre os custos de empréstimos de liquidez, empréstimo especial e assistência financeira do Banco Central do Brasil às instituições financeiras."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1538"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-10-05"
 ementa: "Altera parcialmente o Regulamento anexo à Resolução nº 1.598/1989, dispondo sobre os custos de empréstimos de liquidez, empréstimo especial e assistência financeira do Banco Central do Brasil às instituições financeiras."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1538"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.538
 

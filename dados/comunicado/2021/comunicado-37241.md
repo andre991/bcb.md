@@ -1,15 +1,20 @@
 ---
-id: "comunicado-37241"
+id: "bcb:comunicado:37241"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "37241"
 titulo: "Comunicado N° 37.241"
-data_publicacao: "2021-06-08"
+data: "2021-06-08"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga nomes de pessoas com interesse em exercer o controle de Sociedade de Crédito Direto."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37241"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-06-08"
 ementa: "Divulga nomes de pessoas com interesse em exercer o controle de Sociedade de Crédito Direto."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=37241"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 37.241
 

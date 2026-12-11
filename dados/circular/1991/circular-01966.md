@@ -1,15 +1,20 @@
 ---
-id: "circular-1966"
+id: "bcb:circular:1966"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1966"
 titulo: "Circular Nº 1.966"
-data_publicacao: "1991-05-28"
+data: "1991-05-28"
 orgao: "Banco Central do Brasil"
+resumo: "PRORROGA O PRAZO DE VIGÊNCIA DA CIRCULAR Nº 1.861, DE 14.12.90, E REVOGA A CIRCULAR Nº 1.920, DE 26.03.91, QUE TRATAM DE DEPÓSITOS DE ENTIDADES PÚBLICAS EM INSTITUIÇÕES FINANCEIRAS PRIVADAS"
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1966"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-05-28"
 ementa: "PRORROGA O PRAZO DE VIGÊNCIA DA CIRCULAR Nº 1.861, DE 14.12.90, E REVOGA A CIRCULAR Nº 1.920, DE 26.03.91, QUE TRATAM DE DEPÓSITOS DE ENTIDADES PÚBLICAS EM INSTITUIÇÕES FINANCEIRAS PRIVADAS"
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1966"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.966
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-16"
+id: "bcb:circular:16"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "16"
 titulo: "Circular Nº 16"
-data_publicacao: "1965-10-27"
+data: "1965-10-27"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas sobre crédito rural e recolhimento compulsório."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=16"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1965-10-27"
 ementa: "Altera normas sobre crédito rural e recolhimento compulsório."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=16"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 16
 

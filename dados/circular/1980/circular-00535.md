@@ -1,15 +1,20 @@
 ---
-id: "circular-535"
+id: "bcb:circular:535"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "535"
 titulo: "Circular Nº 535"
-data_publicacao: "1980-05-22"
+data: "1980-05-22"
 orgao: "Banco Central do Brasil"
+resumo: "PROGRAMA NACIONAL DO ALCOOL - LINHA DE CREDITO INDUSTRIAL - INCLUSAO DO IMPOSTO SOBRE OPERACOES DE CREDITO ENTRE OS INVESTIMENTOS FINANCIAVEIS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=535"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-22"
 ementa: "PROGRAMA NACIONAL DO ALCOOL - LINHA DE CREDITO INDUSTRIAL - INCLUSAO DO IMPOSTO SOBRE OPERACOES DE CREDITO ENTRE OS INVESTIMENTOS FINANCIAVEIS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=535"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 535
 

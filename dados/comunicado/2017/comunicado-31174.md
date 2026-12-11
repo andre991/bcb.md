@@ -1,15 +1,20 @@
 ---
-id: "comunicado-31174"
+id: "bcb:comunicado:31174"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "31174"
 titulo: "Comunicado N° 31.174"
-data_publicacao: "2017-09-11"
+data: "2017-09-11"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco GMAC S.A. e da GMAC Administradora de Consórcios Ltda."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31174"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-09-11"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco GMAC S.A. e da GMAC Administradora de Consórcios Ltda."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=31174"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 31.174
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-2394"
+id: "bcb:circular:2394"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2394"
 titulo: "Circular Nº 2.394"
-data_publicacao: "1993-12-22"
+data: "1993-12-22"
 orgao: "Banco Central do Brasil"
+resumo: "Altera normas que regulamentam a constituição e o funcionamento de grupos de consórcio referenciados em caminhões, ônibus, tratores, equipamentos rodoviários, máquinas e equipamentos agrícolas, aeronaves, embarcações, automóveis, camionetas, utilitários, \"buggies\", motocicletas e motonetas, e estabelece outros procedimentos para consórcios."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2394"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-12-22"
 ementa: "Altera normas que regulamentam a constituição e o funcionamento de grupos de consórcio referenciados em caminhões, ônibus, tratores, equipamentos rodoviários, máquinas e equipamentos agrícolas, aeronaves, embarcações, automóveis, camionetas, utilitários, \"buggies\", motocicletas e motonetas, e estabelece outros procedimentos para consórcios."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2394"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.394
 

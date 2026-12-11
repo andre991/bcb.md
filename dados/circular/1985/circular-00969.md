@@ -1,15 +1,20 @@
 ---
-id: "circular-969"
+id: "bcb:circular:969"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "969"
 titulo: "Circular Nº 969"
-data_publicacao: "1985-11-20"
+data: "1985-11-20"
 orgao: "Banco Central do Brasil"
+resumo: "MERCADO DE CAPITAIS - TAXAS DE APLICACAO DE RECURSOS PRATICADAS POR SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - PUBLICACAO SEMANAL PELA RESPECTIVA ASSOCIACAO DE CLASSE."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=969"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1985-11-20"
 ementa: "MERCADO DE CAPITAIS - TAXAS DE APLICACAO DE RECURSOS PRATICADAS POR SOCIEDADES DE CREDITO, FINANCIAMENTO E INVESTIMENTO - PUBLICACAO SEMANAL PELA RESPECTIVA ASSOCIACAO DE CLASSE."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=969"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 969
 

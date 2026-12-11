@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-37"
+id: "bcb:resolucao-bcb:37"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "37"
 titulo: "Resolução BCB N° 37"
-data_publicacao: "2020-11-04"
+data: "2020-11-04"
 orgao: "Banco Central do Brasil"
+resumo: "Institui a Política de Transparência do Banco Central do Brasil."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=37"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-11-04"
 ementa: "Institui a Política de Transparência do Banco Central do Brasil."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=37"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 37
 

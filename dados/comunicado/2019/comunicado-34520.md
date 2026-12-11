@@ -1,15 +1,20 @@
 ---
-id: "comunicado-34520"
+id: "bcb:comunicado:34520"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "34520"
 titulo: "Comunicado N° 34.520"
-data_publicacao: "2019-10-25"
+data: "2019-10-25"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34520"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-10-25"
 ementa: "Divulga o resultado conjunto da oferta simultânea de dólar à vista e de contratos de swap"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=34520"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 34.520
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15144"
+id: "bcb:comunicado:15144"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15144"
 titulo: "COMUNICADO N. 015144"
-data_publicacao: "2006-12-14"
+data: "2006-12-14"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga informações a respeito do mecanismo eletrônico de transmissão de dados de que trata a Portaria Conjunta SRF/BCB 1.064, de 26 de outubro de 2006 e Resolução CMN 3.417, de 27 de outubro de 2006."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15144"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-12-14"
 ementa: "Divulga informações a respeito do mecanismo eletrônico de transmissão de dados de que trata a Portaria Conjunta SRF/BCB 1.064, de 26 de outubro de 2006 e Resolução CMN 3.417, de 27 de outubro de 2006."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15144"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015144
 

@@ -1,15 +1,20 @@
 ---
-id: "circular-748"
+id: "bcb:circular:748"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "748"
 titulo: "Circular Nº 748"
-data_publicacao: "1982-12-20"
+data: "1982-12-20"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica aprovação de documentos relativos à reedição dos Planos Contábeis dos Bancos de Investimento (COBIN) e das Sociedades de Arrendamento Mercantil (CODAM)."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=748"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1982-12-20"
 ementa: "Comunica aprovação de documentos relativos à reedição dos Planos Contábeis dos Bancos de Investimento (COBIN) e das Sociedades de Arrendamento Mercantil (CODAM)."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=748"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 748
 

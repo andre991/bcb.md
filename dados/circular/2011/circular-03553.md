@@ -1,15 +1,20 @@
 ---
-id: "circular-3553"
+id: "bcb:circular:3553"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3553"
 titulo: "Circular Nº 3.553"
-data_publicacao: "2011-08-03"
+data: "2011-08-03"
 orgao: "Banco Central do Brasil"
+resumo: "Dispõe sobre as condições para registro de operações de cessão de créditos em sistemas de registro e de liquidação financeira de ativos autorizados pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3553"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-08-03"
 ementa: "Dispõe sobre as condições para registro de operações de cessão de créditos em sistemas de registro e de liquidação financeira de ativos autorizados pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3553"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.553
 

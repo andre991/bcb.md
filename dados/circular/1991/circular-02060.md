@@ -1,15 +1,20 @@
 ---
-id: "circular-2060"
+id: "bcb:circular:2060"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2060"
 titulo: "Circular Nº 2.060"
-data_publicacao: "1991-10-10"
+data: "1991-10-10"
 orgao: "Banco Central do Brasil"
+resumo: "Esclarece as hipóteses de cobertura do FCVS."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2060"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1991-10-10"
 ementa: "Esclarece as hipóteses de cobertura do FCVS."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2060"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.060
 

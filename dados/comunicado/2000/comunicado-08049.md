@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8049"
+id: "bcb:comunicado:8049"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8049"
 titulo: "COMUNICADO N. 008049"
-data_publicacao: "2000-12-06"
+data: "2000-12-06"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao dos Liquidantes da Companhia Internacional de Seguros."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8049"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-12-06"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores comunicacao dos Liquidantes da Companhia Internacional de Seguros."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8049"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008049
 

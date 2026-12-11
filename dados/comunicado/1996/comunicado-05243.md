@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5243"
+id: "bcb:comunicado:5243"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5243"
 titulo: "COMUNICADO N. 005243"
-data_publicacao: "1996-08-09"
+data: "1996-08-09"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica, as Instituicoes Financei- ras e Bolsas de Valores, o arquiva- mento do Inquerito da INVESTCORP DTVM LTDA."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5243"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-09"
 ementa: "Comunica, as Instituicoes Financei- ras e Bolsas de Valores, o arquiva- mento do Inquerito da INVESTCORP DTVM LTDA."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5243"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005243
 

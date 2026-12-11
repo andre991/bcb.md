@@ -1,15 +1,20 @@
 ---
-id: "comunicado-35965"
+id: "bcb:comunicado:35965"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "35965"
 titulo: "Comunicado N° 35.965"
-data_publicacao: "2020-07-24"
+data: "2020-07-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da XP Investimentos Corretora de Câmbio, Títulos e Valores Mobiliários S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35965"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2020-07-24"
 ementa: "Divulga Declaração de Propósito de responsabilidade da XP Investimentos Corretora de Câmbio, Títulos e Valores Mobiliários S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=35965"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 35.965
 

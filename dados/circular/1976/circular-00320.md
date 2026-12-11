@@ -1,15 +1,20 @@
 ---
-id: "circular-320"
+id: "bcb:circular:320"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "320"
 titulo: "Circular Nº 320"
-data_publicacao: "1976-12-08"
+data: "1976-12-08"
 orgao: "Banco Central do Brasil"
+resumo: "BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO INVESTIMENTO - PROVISAO PARA CREDITOS DE LIQUIDACAO DUVIDOSA."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=320"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1976-12-08"
 ementa: "BANCOS DE INVESTIMENTO E SOCIEDADES DE CREDITO, FINANCIAMENTO INVESTIMENTO - PROVISAO PARA CREDITOS DE LIQUIDACAO DUVIDOSA."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=320"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 320
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5092"
+id: "bcb:resolucao-cmn:5092"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5092"
 titulo: "Resolução CMN N° 5.092"
-data_publicacao: "2023-07-20"
+data: "2023-07-20"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas aplicáveis às operações contratadas com recursos do Fundo de Terras e da Reforma Agrária de que trata a Seção 7 (Fundo de Terras e da Reforma Agrária Mais) do Capítulo 4 (Finalidades e Instrumentos Especiais de Política Agrícola) do Manual de Crédito Rural (MCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5092"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-07-20"
 ementa: "Ajusta normas aplicáveis às operações contratadas com recursos do Fundo de Terras e da Reforma Agrária de que trata a Seção 7 (Fundo de Terras e da Reforma Agrária Mais) do Capítulo 4 (Finalidades e Instrumentos Especiais de Política Agrícola) do Manual de Crédito Rural (MCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5092"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.092
 

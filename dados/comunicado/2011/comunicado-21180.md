@@ -1,14 +1,18 @@
 ---
-id: "comunicado-21180"
+id: "bcb:comunicado:21180"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "21180"
 titulo: "COMUNICADO N. 021180"
-data_publicacao: "2011-06-17"
+data: "2011-06-17"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21180"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2011-06-17"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=21180"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 021180
 

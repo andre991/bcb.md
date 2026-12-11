@@ -1,15 +1,20 @@
 ---
-id: "resolucao-821"
+id: "bcb:resolucao:821"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "821"
 titulo: "Resolução Nº 821"
-data_publicacao: "1983-05-25"
+data: "1983-05-25"
 orgao: "Banco Central do Brasil"
+resumo: "IMPOSTO DE EXPORTACAO INCIDENTE SOBRE AS EXPORTACOES DE FARELO DE POLPA CITRICA (NBM 23-06-01-00), DE QUE TRATA O ANEXO A RESOLUCAO 811, DE 29/03/83 - REDUCAO DE 5% NO PERIODO ENTRE 25/05/83 E 31/03/84, INCLUSIVE E REDUCAO A ZERO A PARTIR DE 01/04/84 INCLUSIVE, EM RELACAO AOS EMBARQUES QUE SE PROCESSEM AO ABRIGO DE GUIAS DE EXPORTACAO OU DOCUMENTOS EQUIVALENTES, EMITIDOS OU FORMALIZADOS PELA CACEX."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=821"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1983-05-25"
 ementa: "IMPOSTO DE EXPORTACAO INCIDENTE SOBRE AS EXPORTACOES DE FARELO DE POLPA CITRICA (NBM 23-06-01-00), DE QUE TRATA O ANEXO A RESOLUCAO 811, DE 29/03/83 - REDUCAO DE 5% NO PERIODO ENTRE 25/05/83 E 31/03/84, INCLUSIVE E REDUCAO A ZERO A PARTIR DE 01/04/84 INCLUSIVE, EM RELACAO AOS EMBARQUES QUE SE PROCESSEM AO ABRIGO DE GUIAS DE EXPORTACAO OU DOCUMENTOS EQUIVALENTES, EMITIDOS OU FORMALIZADOS PELA CACEX."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=821"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 821
 

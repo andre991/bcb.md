@@ -1,15 +1,20 @@
 ---
-id: "resolucao-1427"
+id: "bcb:resolucao:1427"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "1427"
 titulo: "Resolução Nº 1.427"
-data_publicacao: "1987-12-15"
+data: "1987-12-15"
 orgao: "Banco Central do Brasil"
+resumo: "SISTEMA FINANCEIRO DA HABITACAO - PROPOE PRORROGAR PARA 30/06/88, O PRAZO PARA ELIMINACAO DOS EVENTUAIS EXCESSOS DO LIMITE DE ENDIVIDAMENTO FIXADO PARA AS SOCIEDADES DE CREDITO IMOBILIARIO - ALTERACAO DO ITEM II DA RESOLUCAO 1408, DE 29/10/87."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1427"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-12-15"
 ementa: "SISTEMA FINANCEIRO DA HABITACAO - PROPOE PRORROGAR PARA 30/06/88, O PRAZO PARA ELIMINACAO DOS EVENTUAIS EXCESSOS DO LIMITE DE ENDIVIDAMENTO FIXADO PARA AS SOCIEDADES DE CREDITO IMOBILIARIO - ALTERACAO DO ITEM II DA RESOLUCAO 1408, DE 29/10/87."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=1427"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 1.427
 

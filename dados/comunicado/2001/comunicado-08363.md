@@ -1,15 +1,20 @@
 ---
-id: "comunicado-8363"
+id: "bcb:comunicado:8363"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "8363"
 titulo: "COMUNICADO N. 008363"
-data_publicacao: "2001-04-17"
+data: "2001-04-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Honda S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8363"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2001-04-17"
 ementa: "Divulga Declaracao de Proposito de pretendentes a cargos de direcao no Banco Honda S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=8363"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 008363
 

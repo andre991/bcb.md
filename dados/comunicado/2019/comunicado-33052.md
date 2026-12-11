@@ -1,15 +1,20 @@
 ---
-id: "comunicado-33052"
+id: "bcb:comunicado:33052"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "33052"
 titulo: "Comunicado N° 33.052"
-data_publicacao: "2019-01-22"
+data: "2019-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/02/2019."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33052"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2019-01-22"
 ementa: "Divulga as condições de oferta pública para a realização de operações de swap para fins de rolagem do vencimento de 01/02/2019."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=33052"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 33.052
 

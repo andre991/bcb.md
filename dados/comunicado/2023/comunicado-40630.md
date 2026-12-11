@@ -1,15 +1,20 @@
 ---
-id: "comunicado-40630"
+id: "bcb:comunicado:40630"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "40630"
 titulo: "Comunicado N° 40.630"
-data_publicacao: "2023-09-05"
+data: "2023-09-05"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 2, 3 e 4 de setembro de 2023."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40630"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-09-05"
 ementa: "Divulga as Taxas Básicas Financeiras (TBF), os Redutores \"R\" e as Taxas Referenciais (TR) relativos a 2, 3 e 4 de setembro de 2023."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=40630"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 40.630
 

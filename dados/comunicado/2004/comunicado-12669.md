@@ -1,15 +1,20 @@
 ---
-id: "comunicado-12669"
+id: "bcb:comunicado:12669"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "12669"
 titulo: "COMUNICADO N. 012669"
-data_publicacao: "2004-11-17"
+data: "2004-11-17"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 13, 14, 15 e 16 de novembro de 2004."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12669"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2004-11-17"
 ementa: "Divulga as Taxas Básica Financeiras-TBF, os Redutores-R e as Taxas Referenciais-TR relativos aos dias 13, 14, 15 e 16 de novembro de 2004."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=12669"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 012669
 

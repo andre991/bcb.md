@@ -1,15 +1,20 @@
 ---
-id: "circular-1867"
+id: "bcb:circular:1867"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1867"
 titulo: "Circular Nº 1.867"
-data_publicacao: "1990-12-19"
+data: "1990-12-19"
 orgao: "Banco Central do Brasil"
+resumo: "BANCO DO BRASIL S/A - REMUNERACAO PELOS SERVICOS DE PROCESSAMENTO DE DOCUMENTOS NO SISTEMA \"CAIXA-UNICO.\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1867"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1990-12-19"
 ementa: "BANCO DO BRASIL S/A - REMUNERACAO PELOS SERVICOS DE PROCESSAMENTO DE DOCUMENTOS NO SISTEMA \"CAIXA-UNICO.\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1867"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.867
 

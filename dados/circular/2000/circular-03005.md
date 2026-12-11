@@ -1,15 +1,20 @@
 ---
-id: "circular-3005"
+id: "bcb:circular:3005"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "3005"
 titulo: "Circular Nº 3.005"
-data_publicacao: "2000-08-31"
+data: "2000-08-31"
 orgao: "Banco Central do Brasil"
+resumo: "Suspende a vigência da Circular nº 2.995, de 2000, referente ao critério de apropriação contábil de receitas e despesas decorrentes de operações ativas e passivas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3005"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-08-31"
 ementa: "Suspende a vigência da Circular nº 2.995, de 2000, referente ao critério de apropriação contábil de receitas e despesas decorrentes de operações ativas e passivas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=3005"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 3.005
 

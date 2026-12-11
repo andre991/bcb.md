@@ -1,15 +1,20 @@
 ---
-id: "circular-93"
+id: "bcb:circular:93"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "93"
 titulo: "Circular Nº 93"
-data_publicacao: "1967-07-18"
+data: "1967-07-18"
 orgao: "Banco Central do Brasil"
+resumo: "PACEB - PADRONIZACAO DA CONTABILIDADE DOS ESTABELECIMENTOS BANCARIOS, QUE SUBSTITUIRA TAMBEM AS NORMAS E OS MODELOS DE BALANCOS E BALANCETES DIVULGADOS PELA INSTRUCAO 11, DE 24/01/46, DA EXTINTA SUPERINTENDENCIA DA MOEDA E DO CREDITO (SUMOC) - FIXACAO DE DATA PARA A ADAPTACAO DAS INSTITUICOES AO NOVO SISTEMA - 01/01/68."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=93"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1967-07-18"
 ementa: "PACEB - PADRONIZACAO DA CONTABILIDADE DOS ESTABELECIMENTOS BANCARIOS, QUE SUBSTITUIRA TAMBEM AS NORMAS E OS MODELOS DE BALANCOS E BALANCETES DIVULGADOS PELA INSTRUCAO 11, DE 24/01/46, DA EXTINTA SUPERINTENDENCIA DA MOEDA E DO CREDITO (SUMOC) - FIXACAO DE DATA PARA A ADAPTACAO DAS INSTITUICOES AO NOVO SISTEMA - 01/01/68."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=93"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 93
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5276"
+id: "bcb:comunicado:5276"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5276"
 titulo: "COMUNICADO N. 005276"
-data_publicacao: "1996-08-30"
+data: "1996-08-30"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica, as Instituicoes Financei- ras e Bolsas de Valores, o arquiva- mento dos Inqueritos do BANCO NAC- .INVEST.S.A., NACIONAL DTVM LTDA., NACIONAL LEASING S.A. e SINAL S.A. SOC.CV, e o levantamento do gravame de indisponiblidade de bens de ex- administradores."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5276"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1996-08-30"
 ementa: "Comunica, as Instituicoes Financei- ras e Bolsas de Valores, o arquiva- mento dos Inqueritos do BANCO NAC- .INVEST.S.A., NACIONAL DTVM LTDA., NACIONAL LEASING S.A. e SINAL S.A. SOC.CV, e o levantamento do gravame de indisponiblidade de bens de ex- administradores."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5276"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005276
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30351"
+id: "bcb:comunicado:30351"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30351"
 titulo: "Comunicado N° 30.351"
-data_publicacao: "2017-01-23"
+data: "2017-01-23"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Sofisa S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30351"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-23"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Sofisa S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30351"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.351
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-22230"
+id: "bcb:comunicado:22230"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "22230"
 titulo: "Comunicado Nº 22.230"
-data_publicacao: "2012-04-02"
+data: "2012-04-02"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica a postergação do ressarcimento por utilização dos recursos computacionais do Banco Central do Brasil, referente ao mês de março de 2012, relativamente ao envio do documento de código 3040 do Sistema de Informações de Créditos (SCR)."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22230"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2012-04-02"
 ementa: "Comunica a postergação do ressarcimento por utilização dos recursos computacionais do Banco Central do Brasil, referente ao mês de março de 2012, relativamente ao envio do documento de código 3040 do Sistema de Informações de Créditos (SCR)."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=22230"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 22.230
 

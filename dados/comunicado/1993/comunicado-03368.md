@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3368"
+id: "bcb:comunicado:3368"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3368"
 titulo: "COMUNICADO N. 003368"
-data_publicacao: "1993-06-16"
+data: "1993-06-16"
 orgao: "Banco Central do Brasil"
+resumo: "COMUNICA O IMPEDIMENTO PARA PRESTAR SERVICOS PARA O PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA-PROAGRO, NA FOR- MA DO MCR 1-6-2."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3368"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-16"
 ementa: "COMUNICA O IMPEDIMENTO PARA PRESTAR SERVICOS PARA O PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUARIA-PROAGRO, NA FOR- MA DO MCR 1-6-2."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3368"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003368
 

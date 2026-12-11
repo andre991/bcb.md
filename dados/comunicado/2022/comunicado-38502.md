@@ -1,15 +1,20 @@
 ---
-id: "comunicado-38502"
+id: "bcb:comunicado:38502"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "38502"
 titulo: "Comunicado N° 38.502"
-data_publicacao: "2022-03-31"
+data: "2022-03-31"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o segundo trimestre de 2022."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38502"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2022-03-31"
 ementa: "Divulga a Taxa de Juros de Longo Prazo (TJLP) para o segundo trimestre de 2022."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=38502"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 38.502
 

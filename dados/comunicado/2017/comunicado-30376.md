@@ -1,15 +1,20 @@
 ---
-id: "comunicado-30376"
+id: "bcb:comunicado:30376"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "30376"
 titulo: "Comunicado N° 30.376"
-data_publicacao: "2017-01-30"
+data: "2017-01-30"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade do Banco Pecúnia S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30376"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2017-01-30"
 ementa: "Divulga Declaração de Propósito de responsabilidade do Banco Pecúnia S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=30376"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 30.376
 

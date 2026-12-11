@@ -1,15 +1,20 @@
 ---
-id: "resolucao-637"
+id: "bcb:resolucao:637"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "637"
 titulo: "Resolução Nº 637"
-data_publicacao: "1980-08-27"
+data: "1980-08-27"
 orgao: "Banco Central do Brasil"
+resumo: "FINANCIAMENTO A EXPORTACAO COM RECURSOS EXTERNOS - INSTITUICAO DE MECANISMO COMPLEMENTAR."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=637"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-08-27"
 ementa: "FINANCIAMENTO A EXPORTACAO COM RECURSOS EXTERNOS - INSTITUICAO DE MECANISMO COMPLEMENTAR."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=637"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 637
 

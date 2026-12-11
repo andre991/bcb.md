@@ -1,15 +1,20 @@
 ---
-id: "circular-1435"
+id: "bcb:circular:1435"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1435"
 titulo: "Circular Nº 1.435"
-data_publicacao: "1989-02-01"
+data: "1989-02-01"
 orgao: "Banco Central do Brasil"
+resumo: "Baixa normas complementares à Resolução CMN nº 1.537/1988, estabelecendo condições para o enquadramento de importações com cobertura cambial e prazo para pagamento das importações financiadas."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1435"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1989-02-01"
 ementa: "Baixa normas complementares à Resolução CMN nº 1.537/1988, estabelecendo condições para o enquadramento de importações com cobertura cambial e prazo para pagamento das importações financiadas."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1435"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.435
 

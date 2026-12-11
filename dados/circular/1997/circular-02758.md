@@ -1,15 +1,20 @@
 ---
-id: "circular-2758"
+id: "bcb:circular:2758"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2758"
 titulo: "Circular Nº 2.758"
-data_publicacao: "1997-05-23"
+data: "1997-05-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a efetivação do recolhimento de que trata o art. 9º, parágrafo 1º, da Resolução nº 1.980/93 e altera a remuneração dos recursos correspondentes a cartas de crédito recolhidos ao Banco Central."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2758"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-05-23"
 ementa: "Estabelece procedimentos para a efetivação do recolhimento de que trata o art. 9º, parágrafo 1º, da Resolução nº 1.980/93 e altera a remuneração dos recursos correspondentes a cartas de crédito recolhidos ao Banco Central."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2758"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.758
 

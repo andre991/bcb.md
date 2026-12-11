@@ -1,15 +1,20 @@
 ---
-id: "comunicado-26528"
+id: "bcb:comunicado:26528"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "26528"
 titulo: "Comunicado Nº 26.528"
-data_publicacao: "2014-10-01"
+data: "2014-10-01"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito relativa à aquisição do controle societário indireto do Banco Confidence de Câmbio S.A. e da Confidence Corretora de Câmbio S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26528"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2014-10-01"
 ementa: "Divulga Declaração de Propósito relativa à aquisição do controle societário indireto do Banco Confidence de Câmbio S.A. e da Confidence Corretora de Câmbio S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=26528"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 26.528
 

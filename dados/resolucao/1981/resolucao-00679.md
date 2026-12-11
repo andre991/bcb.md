@@ -1,15 +1,20 @@
 ---
-id: "resolucao-679"
+id: "bcb:resolucao:679"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "679"
 titulo: "Resolução Nº 679"
-data_publicacao: "1981-01-22"
+data: "1981-01-22"
 orgao: "Banco Central do Brasil"
+resumo: "ALTERACAO NA SISTEMATICA DE DISTRIBUICAO DAS CONTRIBUICOES PAGAS PELAS COMPANHIAS ABERTAS AS BOLSAS DE VALORES (ALINEA \"C\" DO ITEM VI DA RESOLUCAO 504, DE 20/12/78 - DISTRIBUICAO DO PERCENTUAL DESTINADO AS BOLSAS DE PEQUENO PORTE NAO MAIS DE ACORDO COM SEU VOLUME NEGOCIADO, MAS DE FORMA EQUITATIVA ENTRE ELAS."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=679"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1981-01-22"
 ementa: "ALTERACAO NA SISTEMATICA DE DISTRIBUICAO DAS CONTRIBUICOES PAGAS PELAS COMPANHIAS ABERTAS AS BOLSAS DE VALORES (ALINEA \"C\" DO ITEM VI DA RESOLUCAO 504, DE 20/12/78 - DISTRIBUICAO DO PERCENTUAL DESTINADO AS BOLSAS DE PEQUENO PORTE NAO MAIS DE ACORDO COM SEU VOLUME NEGOCIADO, MAS DE FORMA EQUITATIVA ENTRE ELAS."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=679"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 679
 

@@ -1,15 +1,20 @@
 ---
-id: "carta-circular-3378"
+id: "bcb:carta-circular:3378"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Carta Circular"
 numero: "3378"
 titulo: "Carta Circular Nº 3.378"
-data_publicacao: "2009-02-13"
+data: "2009-02-13"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga procedimentos para entrega do contrato de empréstimo em moeda estrangeira e dos documentos e garantias correspondentes. Resolução n° 3.672, de 17 de dezembro de 2008, Circular n° 3.434, de 4 de fevereiro de 2009 e Comunicado n° 18.040, de 5 de fevereiro de 2009."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3378"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2009-02-13"
 ementa: "Divulga procedimentos para entrega do contrato de empréstimo em moeda estrangeira e dos documentos e garantias correspondentes. Resolução n° 3.672, de 17 de dezembro de 2008, Circular n° 3.434, de 4 de fevereiro de 2009 e Comunicado n° 18.040, de 5 de fevereiro de 2009."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Carta%20Circular&numero=3378"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Carta Circular Nº 3.378
 

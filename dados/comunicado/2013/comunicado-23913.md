@@ -1,15 +1,20 @@
 ---
-id: "comunicado-23913"
+id: "bcb:comunicado:23913"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "23913"
 titulo: "Comunicado Nº 23.913"
-data_publicacao: "2013-05-09"
+data: "2013-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito de Livre Admissão da Serra da Cantareira - Sicoob Cantareira."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23913"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2013-05-09"
 ementa: "Divulga Declaração de Propósito de pretendentes a cargos de administração na Cooperativa de Economia e Crédito de Livre Admissão da Serra da Cantareira - Sicoob Cantareira."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=23913"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 23.913
 

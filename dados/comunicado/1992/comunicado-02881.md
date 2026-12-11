@@ -1,14 +1,18 @@
 ---
-id: "comunicado-2881"
+id: "bcb:comunicado:2881"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "2881"
 titulo: "COMUNICADO N. 002881"
-data_publicacao: "1992-06-11"
+data: "1992-06-11"
 orgao: "Banco Central do Brasil"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2881"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1992-06-11"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=2881"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 002881
 

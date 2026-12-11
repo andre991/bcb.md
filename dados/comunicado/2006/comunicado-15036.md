@@ -1,15 +1,20 @@
 ---
-id: "comunicado-15036"
+id: "bcb:comunicado:15036"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "15036"
 titulo: "COMUNICADO N. 015036"
-data_publicacao: "2006-11-09"
+data: "2006-11-09"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Mercantil do Brasil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15036"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-11-09"
 ementa: "Divulga Declaração de Propósito de pretendente a cargo de direção no Banco Mercantil do Brasil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=15036"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 015036
 

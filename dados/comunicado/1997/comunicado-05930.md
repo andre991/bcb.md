@@ -1,15 +1,20 @@
 ---
-id: "comunicado-5930"
+id: "bcb:comunicado:5930"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "5930"
 titulo: "COMUNICADO N. 005930"
-data_publicacao: "1997-12-01"
+data: "1997-12-01"
 orgao: "Banco Central do Brasil"
+resumo: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito da TIBAGI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. e o levantamento da indisponi- bilidade de bens do controlador e ex-administrador."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5930"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1997-12-01"
 ementa: "Comunica as Instituicoes Financeiras e Bolsas de Valores o arquivamento do inquerito da TIBAGI DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. e o levantamento da indisponi- bilidade de bens do controlador e ex-administrador."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=5930"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 005930
 

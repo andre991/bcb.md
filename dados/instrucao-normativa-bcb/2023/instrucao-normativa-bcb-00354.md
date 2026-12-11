@@ -1,15 +1,20 @@
 ---
-id: "instrucao-normativa-bcb-354"
+id: "bcb:instrucao-normativa-bcb:354"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Instrução Normativa BCB"
 numero: "354"
 titulo: "Instrução Normativa BCB N° 354"
-data_publicacao: "2023-02-16"
+data: "2023-02-16"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece os procedimentos para a remessa de informações diárias ao Banco Central do Brasil referentes aos saldos contábeis de natureza ativa e passiva e ao volume financeiro das transações de pagamento realizadas no dia, de que trata o art. 2º, incisos I e III, da Resolução BCB nº 208, de 22 de março de 2022."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=354"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2023-02-16"
 ementa: "Estabelece os procedimentos para a remessa de informações diárias ao Banco Central do Brasil referentes aos saldos contábeis de natureza ativa e passiva e ao volume financeiro das transações de pagamento realizadas no dia, de que trata o art. 2º, incisos I e III, da Resolução BCB nº 208, de 22 de março de 2022."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=354"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Instrução Normativa BCB N° 354
 

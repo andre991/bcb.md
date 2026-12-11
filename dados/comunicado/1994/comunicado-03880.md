@@ -1,15 +1,20 @@
 ---
-id: "comunicado-3880"
+id: "bcb:comunicado:3880"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "3880"
 titulo: "COMUNICADO N. 003880"
-data_publicacao: "1994-05-09"
+data: "1994-05-09"
 orgao: "Banco Central do Brasil"
+resumo: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 05 DE MAIO DE 1994."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3880"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1994-05-09"
 ementa: "DIVULGA A TAXA REFERENCIAL - TR RELATIVA AO DIA 05 DE MAIO DE 1994."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=3880"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 003880
 

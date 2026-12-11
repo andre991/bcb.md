@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27811"
+id: "bcb:comunicado:27811"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27811"
 titulo: "Comunicado Nº 27.811"
-data_publicacao: "2015-05-07"
+data: "2015-05-07"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da Sax S.A., Crédito, Financiamento e Investimento."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27811"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-05-07"
 ementa: "Divulga Declaração de Propósito de responsabilidade da Sax S.A., Crédito, Financiamento e Investimento."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27811"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.811
 

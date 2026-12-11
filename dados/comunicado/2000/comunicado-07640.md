@@ -1,15 +1,20 @@
 ---
-id: "comunicado-7640"
+id: "bcb:comunicado:7640"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "7640"
 titulo: "COMUNICADO N. 007640"
-data_publicacao: "2000-06-21"
+data: "2000-06-21"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Sudameris Arrendamento Mercantil S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7640"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2000-06-21"
 ementa: "Divulga Declaracao de Proposito de pretendente a cargo de direcao na Sudameris Arrendamento Mercantil S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=7640"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 007640
 

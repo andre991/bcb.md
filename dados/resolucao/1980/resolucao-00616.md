@@ -1,15 +1,20 @@
 ---
-id: "resolucao-616"
+id: "bcb:resolucao:616"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução"
 numero: "616"
 titulo: "Resolução Nº 616"
-data_publicacao: "1980-05-08"
+data: "1980-05-08"
 orgao: "Banco Central do Brasil"
+resumo: "INCLUSAO DO FUNDO DE RECUPERACAO ECONOMICA DO ESPIRITO SANTO (FUNRES), (CRIADO PELO DECRETO-LEI 880, DE 18/09/69 E OPERADO PELO BANCO DE DESENVOLVIMENTO DO ESPIRITO SANTO S/A (BANDES), SOB A SUPERVISAO DO GRUPO EXECUTIVO ECONOMICO DO ESTADO DO ESPIRITO SANTO (GERES) NA SISTEMATICA INSTITUIDA PELA RESOLUCAO 381, DE 24/06/76."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=616"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1980-05-08"
 ementa: "INCLUSAO DO FUNDO DE RECUPERACAO ECONOMICA DO ESPIRITO SANTO (FUNRES), (CRIADO PELO DECRETO-LEI 880, DE 18/09/69 E OPERADO PELO BANCO DE DESENVOLVIMENTO DO ESPIRITO SANTO S/A (BANDES), SOB A SUPERVISAO DO GRUPO EXECUTIVO ECONOMICO DO ESTADO DO ESPIRITO SANTO (GERES) NA SISTEMATICA INSTITUIDA PELA RESOLUCAO 381, DE 24/06/76."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=616"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução Nº 616
 

@@ -1,15 +1,20 @@
 ---
-id: "resolucao-bcb-74"
+id: "bcb:resolucao-bcb:74"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução BCB"
 numero: "74"
 titulo: "Resolução BCB N° 74"
-data_publicacao: "2021-02-23"
+data: "2021-02-23"
 orgao: "Banco Central do Brasil"
+resumo: "Estabelece procedimentos para a remessa de informações relativas a ativos, passivos e fluxos financeiros do setor público pelas instituições financeiras e demais instituições autorizadas pelo Banco Central do Brasil."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=74"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2021-02-23"
 ementa: "Estabelece procedimentos para a remessa de informações relativas a ativos, passivos e fluxos financeiros do setor público pelas instituições financeiras e demais instituições autorizadas pelo Banco Central do Brasil."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=74"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução BCB N° 74
 

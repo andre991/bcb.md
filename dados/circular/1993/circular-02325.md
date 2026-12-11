@@ -1,15 +1,20 @@
 ---
-id: "circular-2325"
+id: "bcb:circular:2325"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "2325"
 titulo: "Circular Nº 2.325"
-data_publicacao: "1993-06-30"
+data: "1993-06-30"
 orgao: "Banco Central do Brasil"
+resumo: "DISPÕE ACERCA DE APLICAÇÕES DOS FUNDOS DE INVESTIMENTO EM \"COMMODITIES\"."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2325"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1993-06-30"
 ementa: "DISPÕE ACERCA DE APLICAÇÕES DOS FUNDOS DE INVESTIMENTO EM \"COMMODITIES\"."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=2325"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 2.325
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-29556"
+id: "bcb:comunicado:29556"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "29556"
 titulo: "Comunicado N° 29.556"
-data_publicacao: "2016-06-02"
+data: "2016-06-02"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito de responsabilidade da BM Bezerra de Menezes Corretora de Câmbio e Valores S.A."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29556"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2016-06-02"
 ementa: "Divulga Declaração de Propósito de responsabilidade da BM Bezerra de Menezes Corretora de Câmbio e Valores S.A."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=29556"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado N° 29.556
 

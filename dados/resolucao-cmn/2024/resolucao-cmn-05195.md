@@ -1,15 +1,20 @@
 ---
-id: "resolucao-cmn-5195"
+id: "bcb:resolucao-cmn:5195"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Resolução CMN"
 numero: "5195"
 titulo: "Resolução CMN N° 5.195"
-data_publicacao: "2024-12-19"
+data: "2024-12-19"
 orgao: "Conselho Monetário Nacional"
+resumo: "Ajusta normas aplicáveis aos financiamentos de avicultura, suinocultura e piscicultura exploradas sob regime de integração."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5195"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2024-12-19"
 ementa: "Ajusta normas aplicáveis aos financiamentos de avicultura, suinocultura e piscicultura exploradas sob regime de integração."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5195"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Resolução CMN N° 5.195
 

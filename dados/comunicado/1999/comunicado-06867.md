@@ -1,15 +1,20 @@
 ---
-id: "comunicado-6867"
+id: "bcb:comunicado:6867"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "6867"
 titulo: "COMUNICADO N. 006867"
-data_publicacao: "1999-07-27"
+data: "1999-07-27"
 orgao: "Banco Central do Brasil"
+resumo: "Transmite as Instituicoes Financeiras e Bolsas de Valores, comunicacao sobre ex- administradores da Fundacao PRODUBAN, em liquidacao extrajudicial."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6867"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1999-07-27"
 ementa: "Transmite as Instituicoes Financeiras e Bolsas de Valores, comunicacao sobre ex- administradores da Fundacao PRODUBAN, em liquidacao extrajudicial."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=6867"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 006867
 

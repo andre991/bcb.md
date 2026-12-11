@@ -1,15 +1,20 @@
 ---
-id: "circular-1231"
+id: "bcb:circular:1231"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Circular"
 numero: "1231"
 titulo: "Circular Nº 1.231"
-data_publicacao: "1987-09-22"
+data: "1987-09-22"
 orgao: "Banco Central do Brasil"
+resumo: "PROCEDIMENTOS PARA CONTABILIZACAO DE TITULOS DE RENDA FIXA E DE CORRETAGEM POR PARTE DAS INSTITUICOES AUTORIZADAS A INTERMEDIAR COM TITULOS E VALORES MOBILIARIOS - ALTERA O COBAN, COBIN, COFIN, CODAM, CODIC E CODIS. ESTABELIMENTO DE DIRETRIZES PARA SANEAR PENDENCIAS, COM FUNDAMENTO NO ARTIGO QUARTO, INCISO XII, DA LEI 4595, DE 31/12/64."
+situacao: "revogada"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1231"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "1987-09-22"
 ementa: "PROCEDIMENTOS PARA CONTABILIZACAO DE TITULOS DE RENDA FIXA E DE CORRETAGEM POR PARTE DAS INSTITUICOES AUTORIZADAS A INTERMEDIAR COM TITULOS E VALORES MOBILIARIOS - ALTERA O COBAN, COBIN, COFIN, CODAM, CODIC E CODIS. ESTABELIMENTO DE DIRETRIZES PARA SANEAR PENDENCIAS, COM FUNDAMENTO NO ARTIGO QUARTO, INCISO XII, DA LEI 4595, DE 31/12/64."
 revogada: true
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Circular&numero=1231"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Circular Nº 1.231
 

@@ -1,15 +1,20 @@
 ---
-id: "comunicado-27519"
+id: "bcb:comunicado:27519"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "27519"
 titulo: "Comunicado Nº 27.519"
-data_publicacao: "2015-03-24"
+data: "2015-03-24"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27519"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2015-03-24"
 ementa: "Divulga designação de substituto de liquidante, por motivo de afastamento temporário do titular."
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=27519"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # Comunicado Nº 27.519
 

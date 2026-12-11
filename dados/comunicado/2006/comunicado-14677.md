@@ -1,15 +1,20 @@
 ---
-id: "comunicado-14677"
+id: "bcb:comunicado:14677"
+fonte: "bcb"
+categoria: "norma"
 tipo: "Comunicado"
 numero: "14677"
 titulo: "COMUNICADO N. 014677"
-data_publicacao: "2006-07-12"
+data: "2006-07-12"
 orgao: "Banco Central do Brasil"
+resumo: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de São Francisco de Sales Ltda. - Siccob Credicoopertril, em transformação para cooperativa de crédito de livre admissão de associados"
+situacao: "vigente"
+url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14677"
+fonte_nome: "Banco Central do Brasil - Busca de Normas"
+data_publicacao: "2006-07-12"
 ementa: "Divulga Declaração de Propósito dos administradores da Cooperativa de Crédito Rural de São Francisco de Sales Ltda. - Siccob Credicoopertril, em transformação para cooperativa de crédito de livre admissão de associados"
 revogada: false
 cancelada: false
-url: "https://www.bcb.gov.br/estabilidadefinanceira/exibeoutrasnormas?tipo=Comunicado&numero=14677"
-fonte: "Banco Central do Brasil - Busca de Normas"
 ---
 # COMUNICADO N. 014677
 
